@@ -1,7 +1,7 @@
 # Player Core 2 pp. 58-59. Grants the Alchemical Crafting feat, a blank formula book, trained proficiency in
 # alchemical bombs (the bomb group’s martial weapons), and Quick Alchemy. The formula book’s own formulas are two for common
 # alchemical items of exactly 1st level, and two at each later level for common alchemical items of that level or lower; a
-# build chooses them, beside Alchemical Crafting’s four and the research field’s two. Versatile vials are the declared resource pool `versatile-vials`: its maximum is 2 plus the Intelligence
+# build chooses them, beside Alchemical Crafting’s four and the research field’s two. The versatile vial, which has no formula, is left out. Versatile vials are the declared resource pool `versatile-vials`: its maximum is 2 plus the Intelligence
 # modifier (at least 0), the alchemist starts and prepares full, and each 10 minutes of exploration regains 2 vials,
 # never beyond the maximum; Quick Alchemy, in two actions (Create Consumable spends a vial, Quick Vial none), creates
 # the items it makes as real items; the vial is thrown as a bomb by Throw Versatile Vial, an uncarried Strike of the
@@ -59,6 +59,8 @@ formulas:
     count: 2
   allLabels:
   - alchemical
+  noLabels:
+  - versatile-vial
 presentation:
   name: Alchemy
   slug: alchemy

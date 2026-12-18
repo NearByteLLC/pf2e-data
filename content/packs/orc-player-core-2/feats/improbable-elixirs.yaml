@@ -1,12 +1,20 @@
-# Player Core 2 p. 69. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: its formulas, for potions of 9th level or lower. Their number is the Intelligence modifier (at least 1), and
-# a formula grant's count is a fixed number. Its
+# Player Core 2 p. 69. Its formulas are for potions of 9th level or lower, as many as the Intelligence modifier (at
+# least 1) at the level the feat is taken; a build chooses them. Not declared: crafting them as alchemical elixirs with
+# alchemical reagents and an alchemist's toolkit or lab, which the host applies. Its
 # alchemist prerequisite also admits the alchemist dedication, whose class feat slots take alchemist feats.
 id: improbable-elixirs
 level: 18
 traits:
 - alchemist
 category: class
+formulas:
+  count:
+    of:
+      attribute: intelligence
+    minimum: 1
+  itemLevel: 9
+  allLabels:
+  - potion
 presentation:
   name: Improbable Elixirs
   slug: improbable-elixirs

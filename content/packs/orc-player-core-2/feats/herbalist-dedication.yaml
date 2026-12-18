@@ -1,5 +1,8 @@
-# Player Core 2 p. 202. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. No
-# formulas are declared: the feat says herbal item formulas need no formula book, and prints no number of formulas it gives.
+# Player Core 2 p. 202. The advanced alchemy benefits (p. 174) grant Alchemical Crafting if the character lacks it,
+# with its four formulas; its Crafting prerequisite is waived, since the feat says the herbalist need not be trained in
+# Crafting. No formulas of its own are declared: the feat says herbal item formulas need no formula book, and prints no
+# number of formulas it gives. Not declared: the advanced alchemy items, the expert rank in Nature, and Crafting healing
+# consumables with Nature, which the host applies.
 id: herbalist-dedication
 level: 2
 traits:
@@ -11,6 +14,10 @@ prerequisites:
   rank: trained
 - kind: feat
   feat: natural-medicine
+grants:
+- kind: feat
+  value: alchemical-crafting
+  waivesPrerequisites: true
 category: archetype
 presentation:
   name: Herbalist Dedication

@@ -1,6 +1,6 @@
 # Player Core 2 p. 14. Grants the Alchemical Crafting skill feat, waiving its prerequisites. The feat's own formulas are
 # one for a common alchemical item of exactly 1st level, and one at each later level for a common alchemical item of exactly
-# that level; a build chooses them. Not declared: taking a different 1st-level Crafting skill feat when the character would
+# that level; a build chooses them. The versatile vial, which has no formula, is left out. Not declared: taking a different 1st-level Crafting skill feat when the character would
 # gain Alchemical Crafting anyway.
 id: alchemical-scholar
 level: 1
@@ -23,6 +23,8 @@ formulas:
     exactLevel: true
   allLabels:
   - alchemical
+  noLabels:
+  - versatile-vial
 presentation:
   name: Alchemical Scholar
   slug: alchemical-scholar

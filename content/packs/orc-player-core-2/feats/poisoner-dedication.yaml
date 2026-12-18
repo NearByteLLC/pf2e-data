@@ -1,6 +1,6 @@
-# Player Core 2 p. 210. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. No
-# formulas are declared: the feat says alchemical poison formulas need no formula book, and prints no number of formulas it
-# gives.
+# Player Core 2 p. 210. The advanced alchemy benefits (p. 174) grant Alchemical Crafting if the character lacks it,
+# with its four formulas. No formulas of its own are declared: the feat says alchemical poison formulas need no formula
+# book, and prints no number of formulas it gives. Not declared: the four advanced alchemy poisons, which the host applies.
 id: poisoner-dedication
 level: 2
 traits:
@@ -10,6 +10,10 @@ prerequisites:
 - kind: training
   statistic: crafting
   rank: trained
+grants:
+- kind: feat
+  value: alchemical-crafting
+  waivesPrerequisites: true
 category: archetype
 presentation:
   name: Poisoner Dedication

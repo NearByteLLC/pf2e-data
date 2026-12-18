@@ -1,7 +1,7 @@
 # Player Core 2 p. 108. The increase in the number of versatile vials (one if expert in Crafting, two if master, three if legendary)
 # is added to the pool's maximum, so it adds to the highest source when several give vials. The methodology gives one
 # formula at each level, so the second is this feat's: one more common alchemical elixir or tool at each level after the
-# one the feat is taken at, of that level or lower; a build chooses it.
+# one the feat is taken at, of that level or lower; a build chooses it. The versatile vial, which has no formula, is left out.
 id: alchemical-discoveries
 level: 4
 traits:
@@ -34,6 +34,8 @@ formulas:
   anyLabels:
   - elixir
   - tool
+  noLabels:
+  - versatile-vial
 presentation:
   name: Alchemical Discoveries
   slug: alchemical-discoveries

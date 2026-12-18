@@ -4,7 +4,7 @@
 # and the one pool serves every ability that needs a vial, with the highest number from several sources. Quick
 # Tincture creates the elixir or tool as a real item. The formula book’s formulas are two for common
 # alchemical elixirs or tools of exactly 1st level, and one at each later level for one of that level or lower; a build
-# chooses them, beside Alchemical Crafting’s four.
+# chooses them, beside Alchemical Crafting’s four. The versatile vial, which has no formula, is left out.
 id: alchemical-sciences
 grants:
 - kind: proficiency
@@ -39,6 +39,8 @@ formulas:
   anyLabels:
   - elixir
   - tool
+  noLabels:
+  - versatile-vial
 presentation:
   name: Alchemical Sciences
   slug: alchemical-sciences

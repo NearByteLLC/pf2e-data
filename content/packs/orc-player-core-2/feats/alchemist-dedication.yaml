@@ -3,8 +3,10 @@
 # alchemist’s) and the Throw Versatile Vial actions. Refused to an alchemist. The four versatile vials are the maximum
 # of the pool `versatile-vials`, built full and refilled at daily preparations; the pool does not refill during the
 # day, and with several sources of vials the highest number is the maximum. The four more formulas are for common
-# alchemical items; the book prints no item level for them, so none is declared, and a build chooses them. Not declared:
-# Alchemical Crafting, which the Quick Alchemy benefits give a character that lacks it (p. 174), and so its four formulas.
+# alchemical items; the book prints no item level for them, so none is declared, and a build chooses them; the versatile
+# vial, which has no formula, is left out. The Quick Alchemy benefits grant Alchemical Crafting if the character lacks it
+# (p. 174), so its four formulas are owed from the dedication's level; a character that already has the feat gains no
+# second copy.
 id: alchemist-dedication
 level: 2
 traits:
@@ -35,6 +37,9 @@ grants:
   value: quick-alchemy-quick-vial
 - kind: feature
   value: versatile-vial-throws
+- kind: feat
+  value: alchemical-crafting
+  waivesPrerequisites: true
 proficiencyIncreases:
 - level: 2
   statistic: classDc
@@ -51,6 +56,8 @@ formulas:
   count: 4
   allLabels:
   - alchemical
+  noLabels:
+  - versatile-vial
 presentation:
   name: Alchemist Dedication
   slug: alchemist-dedication

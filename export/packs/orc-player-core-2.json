@@ -33857,6 +33857,9 @@
           "anyLabels": [
             "elixir",
             "tool"
+          ],
+          "noLabels": [
+            "versatile-vial"
           ]
         }
       },
@@ -34285,6 +34288,9 @@
           "allLabels": [
             "alchemical",
             "bomb"
+          ],
+          "noLabels": [
+            "versatile-vial"
           ]
         }
       },
@@ -34406,6 +34412,9 @@
             "alchemical",
             "elixir",
             "healing"
+          ],
+          "noLabels": [
+            "versatile-vial"
           ]
         }
       },
@@ -36600,6 +36609,9 @@
           "allLabels": [
             "alchemical",
             "mutagen"
+          ],
+          "noLabels": [
+            "versatile-vial"
           ]
         }
       },
@@ -37128,6 +37140,9 @@
           "allLabels": [
             "alchemical",
             "poison"
+          ],
+          "noLabels": [
+            "bomb"
           ]
         }
       },
@@ -37446,6 +37461,11 @@
           }
         ],
         "grants": [
+          {
+            "kind": "feat",
+            "value": "alchemical-crafting",
+            "waivesPrerequisites": true
+          },
           {
             "kind": "feature",
             "value": "advanced-alchemy-items"
@@ -38195,6 +38215,9 @@
           "anyLabels": [
             "elixir",
             "tool"
+          ],
+          "noLabels": [
+            "versatile-vial"
           ]
         }
       },
@@ -38279,6 +38302,9 @@
           },
           "allLabels": [
             "alchemical"
+          ],
+          "noLabels": [
+            "versatile-vial"
           ]
         }
       },
@@ -38333,6 +38359,11 @@
           {
             "kind": "feature",
             "value": "versatile-vial-throws"
+          },
+          {
+            "kind": "feat",
+            "value": "alchemical-crafting",
+            "waivesPrerequisites": true
           }
         ],
         "proficiencyIncreases": [
@@ -38357,6 +38388,9 @@
           "count": 4,
           "allLabels": [
             "alchemical"
+          ],
+          "noLabels": [
+            "versatile-vial"
           ]
         }
       },
@@ -46068,6 +46102,13 @@
             "feat": "natural-medicine"
           }
         ],
+        "grants": [
+          {
+            "kind": "feat",
+            "value": "alchemical-crafting",
+            "waivesPrerequisites": true
+          }
+        ],
         "category": "archetype"
       },
       {
@@ -46530,7 +46571,19 @@
         "traits": [
           "alchemist"
         ],
-        "category": "class"
+        "category": "class",
+        "formulas": {
+          "count": {
+            "of": {
+              "attribute": "intelligence"
+            },
+            "minimum": 1
+          },
+          "itemLevel": 9,
+          "allLabels": [
+            "potion"
+          ]
+        }
       },
       {
         "id": "improved-familiar",
@@ -50304,6 +50357,13 @@
             "rank": "trained"
           }
         ],
+        "grants": [
+          {
+            "kind": "feat",
+            "value": "alchemical-crafting",
+            "waivesPrerequisites": true
+          }
+        ],
         "category": "archetype"
       },
       {
@@ -52948,7 +53008,27 @@
             "rank": "trained"
           }
         ],
-        "category": "archetype"
+        "grants": [
+          {
+            "kind": "feat",
+            "value": "snare-crafting"
+          }
+        ],
+        "category": "archetype",
+        "formulas": {
+          "allLabels": [
+            "snare"
+          ],
+          "atRank": {
+            "statistic": "crafting",
+            "ranks": [
+              "expert",
+              "master",
+              "legendary"
+            ],
+            "count": 3
+          }
+        }
       },
       {
         "id": "sneaky",
@@ -57067,6 +57147,9 @@
           },
           "allLabels": [
             "alchemical"
+          ],
+          "noLabels": [
+            "versatile-vial"
           ]
         }
       },

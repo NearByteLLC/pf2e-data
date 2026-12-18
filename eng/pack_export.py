@@ -48,6 +48,7 @@ ITEM_FIELDS = (
     "carriedBulk",
     "container",
     "bundle",
+    "formulas",
     "usage",
     "freeHandTrait",
     "traits",
@@ -62,6 +63,7 @@ ITEM_FIELDS = (
     "ruleExceptions",
     "companionUse",
     "light",
+    "access",
 )
 
 ACTOR_FIELDS = (
@@ -100,6 +102,7 @@ ACTOR_FIELDS = (
     "support",
     "mountAbility",
     "senses",
+    "access",
     "statistics",
     "grants",
     "spellcasting",
@@ -113,6 +116,7 @@ ACTOR_FIELDS = (
 # The members every option kind shares, in the engine's order.
 OPTION_FIELDS = (
     "id",
+    "accessGrants",
     "level",
     "traits",
     "creatureTraits",
