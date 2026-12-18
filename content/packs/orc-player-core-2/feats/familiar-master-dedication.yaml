@@ -1,9 +1,15 @@
-# Player Core 2 p. 200. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 200. Grants the familiar, or Enhanced Familiar to a character who already has one.
 id: familiar-master-dedication
 level: 2
 traits:
 - archetype
 - dedication
+grants:
+- kind: companion
+  value: familiar-template
+  role: familiar
+  replacement: downtime
+  ifHeld: enhanced-familiar-sorcerer
 category: archetype
 presentation:
   name: Familiar Master Dedication

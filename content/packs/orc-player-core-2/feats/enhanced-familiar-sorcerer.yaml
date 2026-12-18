@@ -1,4 +1,5 @@
-# Player Core 2 p. 153. Raises the familiar abilities selected each day by two.
+# Player Core 2 p. 153. Raises the familiar abilities selected each day by two. Its prerequisite, a familiar, is any of
+# the feats in the packs that give one.
 id: enhanced-familiar-sorcerer
 level: 2
 traits:
@@ -6,12 +7,22 @@ traits:
 prerequisites:
 - kind: any
   requirements:
-  - kind: class
-    class: sorcerer
   - kind: feat
-    feat: sorcerer-dedication
-- kind: feat
-  feat: familiar-sorcerer
+    feat: familiar-sorcerer
+  - kind: feat
+    feat: familiar-master-dedication
+  - kind: feat
+    feat: familiar
+  - kind: feat
+    feat: witch-dedication
+  - kind: feat
+    feat: animal-accomplice
+  - kind: feat
+    feat: rat-familiar
+  - kind: feat
+    feat: hyena-familiar
+  - kind: feat
+    feat: alchemical-familiar
 additionalFamiliarAbilities: 2
 category: class
 presentation:
