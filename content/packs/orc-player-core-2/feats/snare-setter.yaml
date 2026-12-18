@@ -1,8 +1,12 @@
 # Player Core 2 p. 22. Trains a skill of the player’s choice (the prerequisite already trains Crafting) and grants the
-# Snare Crafting skill feat, whose `formulas` give the four formulas. Not declared: access to uncommon kobold snares, and
-# that the four formulas may be for them. A formula grant takes common items only, and no member widens another option's
-# grant to the uncommon items of an ancestry.
+# Snare Crafting skill feat, whose `formulas` give the four formulas. Grants access to every uncommon kobold snare, so
+# Snare Crafting's four formulas, and any other formula selection, may be for one. No uncommon kobold snare in the packs
+# is of 1st level, so Snare Crafting's own candidates do not change.
 id: snare-setter
+accessGrants:
+- allLabels:
+  - kobold
+  - snare
 level: 1
 traits:
 - kobold

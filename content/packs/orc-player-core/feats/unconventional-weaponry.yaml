@@ -1,11 +1,29 @@
-# Player Core p. 64. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 64. The weapon is a choice among the uncommon simple and martial weapons with an ancestry's trait that
+# this pack carries, and the feat grants access to the answer. Not declared: a weapon of another book's ancestry (this
+# pack depends on none), a weapon common in another culture (a call for the GM), the advanced weapon a character trained
+# in all martial weapons may choose instead, and treating the weapon as simple (or the advanced one as martial) for
+# proficiency, since a choice cannot name the weapon a category grant takes.
 id: unconventional-weaponry
+accessGrants:
+- choice: unconventionalWeapon
 level: 1
 traits:
 - human
 prerequisites:
 - kind: trait
   trait: human
+choices:
+- name: unconventionalWeapon
+  kind: option
+  options:
+  - clan-dagger
+  - dogslicer
+  - elven-curve-blade
+  - filchers-fork
+  - gnome-hooked-hammer
+  - halfling-sling-staff
+  - horsechopper
+  - orc-knuckle-dagger
 category: ancestry
 presentation:
   name: Unconventional Weaponry

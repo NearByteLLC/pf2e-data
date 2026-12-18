@@ -784,6 +784,7 @@
           }
         ],
         "labels": [
+          "uncommon",
           "dwarf"
         ]
       },
@@ -5588,7 +5589,16 @@
         "minion": true,
         "size": "small",
         "traits": [
-          "plant"
+          "plant",
+          "uncommon"
+        ],
+        "access": [
+          {
+            "requirement": {
+              "kind": "classOption",
+              "classOption": "leaf-order"
+            }
+          }
         ],
         "attributes": {
           "strength": 3,
@@ -11470,7 +11480,8 @@
         "minion": true,
         "size": "large",
         "traits": [
-          "dragon"
+          "dragon",
+          "uncommon"
         ],
         "attributes": {
           "strength": 2,
@@ -20543,7 +20554,8 @@
       {
         "id": "changeling",
         "traits": [
-          "changeling"
+          "changeling",
+          "uncommon"
         ],
         "creatureTraits": [
           "changeling"
@@ -20936,7 +20948,8 @@
       {
         "id": "nephilim",
         "traits": [
-          "nephilim"
+          "nephilim",
+          "uncommon"
         ],
         "creatureTraits": [
           "nephilim"
@@ -23428,6 +23441,11 @@
       },
       {
         "id": "cleric",
+        "accessGrants": [
+          {
+            "favoredWeapon": true
+          }
+        ],
         "traits": [
           "cleric"
         ],
@@ -32222,6 +32240,14 @@
       },
       {
         "id": "dwarven-weapon-familiarity",
+        "accessGrants": [
+          {
+            "category": "weapon",
+            "allLabels": [
+              "dwarf"
+            ]
+          }
+        ],
         "level": 1,
         "traits": [
           "dwarf"
@@ -32496,6 +32522,14 @@
       },
       {
         "id": "elven-weapon-familiarity",
+        "accessGrants": [
+          {
+            "category": "weapon",
+            "allLabels": [
+              "elf"
+            ]
+          }
+        ],
         "level": 1,
         "traits": [
           "elf"
@@ -34029,6 +34063,19 @@
       },
       {
         "id": "gnome-weapon-familiarity",
+        "accessGrants": [
+          {
+            "category": "weapon",
+            "allLabels": [
+              "gnome"
+            ]
+          },
+          {
+            "ids": [
+              "kukri"
+            ]
+          }
+        ],
         "level": 1,
         "traits": [
           "gnome"
@@ -34126,6 +34173,14 @@
       },
       {
         "id": "goblin-weapon-familiarity",
+        "accessGrants": [
+          {
+            "category": "weapon",
+            "allLabels": [
+              "goblin"
+            ]
+          }
+        ],
         "level": 1,
         "traits": [
           "goblin"
@@ -34469,6 +34524,14 @@
       },
       {
         "id": "halfling-weapon-familiarity",
+        "accessGrants": [
+          {
+            "category": "weapon",
+            "allLabels": [
+              "halfling"
+            ]
+          }
+        ],
         "level": 1,
         "traits": [
           "halfling"
@@ -37842,6 +37905,14 @@
       },
       {
         "id": "orc-weapon-familiarity",
+        "accessGrants": [
+          {
+            "category": "weapon",
+            "allLabels": [
+              "orc"
+            ]
+          }
+        ],
         "level": 1,
         "traits": [
           "orc"
@@ -42620,6 +42691,11 @@
       },
       {
         "id": "unconventional-weaponry",
+        "accessGrants": [
+          {
+            "choice": "unconventionalWeapon"
+          }
+        ],
         "level": 1,
         "traits": [
           "human"
@@ -42628,6 +42704,22 @@
           {
             "kind": "trait",
             "trait": "human"
+          }
+        ],
+        "choices": [
+          {
+            "name": "unconventionalWeapon",
+            "kind": "option",
+            "options": [
+              "clan-dagger",
+              "dogslicer",
+              "elven-curve-blade",
+              "filchers-fork",
+              "gnome-hooked-hammer",
+              "halfling-sling-staff",
+              "horsechopper",
+              "orc-knuckle-dagger"
+            ]
           }
         ],
         "category": "ancestry"

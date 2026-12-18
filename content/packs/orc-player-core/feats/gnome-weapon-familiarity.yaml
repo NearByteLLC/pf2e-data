@@ -1,6 +1,13 @@
 # Player Core p. 52. The listed martial weapons count as simple. The gnome weapons count one category lower.
-# Access to the kukri and uncommon gnome weapons and the 5th-level critical specialization are not declared.
+# Grants access to the kukri and every uncommon weapon with the gnome trait. The 5th-level critical specialization is
+# not declared.
 id: gnome-weapon-familiarity
+accessGrants:
+- category: weapon
+  allLabels:
+  - gnome
+- ids:
+  - kukri
 level: 1
 traits:
 - gnome

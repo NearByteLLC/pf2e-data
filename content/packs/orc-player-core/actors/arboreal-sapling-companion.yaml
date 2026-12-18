@@ -4,8 +4,9 @@
 # `specialized-nimble` or `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six
 # specializations requires one of those two, and a build holds one specialization for each selection of Specialized
 # Companion. Both shared specialization entries grant `throw-rock-specialized`, dealing 3d6, in place of `throw-rock`.
-# The Support benefit is declared: the first square the struck creature moves into is difficult terrain. Not declared:
-# the access through the leaf order; and the text-only benefits of the ambusher, daredevil, tracker, and wrecker. A
+# The Support benefit is declared: the first square the struck creature moves into is difficult terrain. Its Access line,
+# membership in the leaf order, is a requirement entry; Order Explorer's membership counts only for feat prerequisites
+# and does not meet it. Not declared: the text-only benefits of the ambusher, daredevil, tracker, and wrecker. A
 # finesse attack is declared on Dexterity, the higher modifier of every type that has one.
 id: arboreal-sapling-companion
 levelFrom: owner
@@ -13,6 +14,11 @@ minion: true
 size: small
 traits:
 - plant
+- uncommon
+access:
+- requirement:
+    kind: classOption
+    classOption: leaf-order
 attributes:
   strength: 3
   dexterity: 1

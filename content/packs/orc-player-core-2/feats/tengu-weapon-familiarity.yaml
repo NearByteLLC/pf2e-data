@@ -1,7 +1,16 @@
-# Player Core 2 p. 34. The listed martial weapons count as simple. Not declared: access to the uncommon tengu weapons,
-# familiarity with weapons carrying the tengu trait, the sword practised each day, and the critical specialization at
+# Player Core 2 p. 34. Grants access to every uncommon weapon with the tengu trait and to the katana, khakkara, temple
+# sword, and wakizashi. The listed martial weapons count as simple. Not declared: familiarity with weapons carrying the tengu trait, the sword practised each day, and the critical specialization at
 # 5th level.
 id: tengu-weapon-familiarity
+accessGrants:
+- category: weapon
+  allLabels:
+  - tengu
+- ids:
+  - katana
+  - khakkara
+  - temple-sword
+  - wakizashi
 level: 1
 traits:
 - tengu
