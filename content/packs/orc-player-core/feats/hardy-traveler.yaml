@@ -1,4 +1,4 @@
-# Player Core p. 65. The Bulk limits and the overland travel Speed are the host's.
+# Player Core p. 65. The Bulk limits rise through the bulkLimit fact; the overland travel Speed is the host's.
 id: hardy-traveler
 level: 9
 traits:
@@ -8,6 +8,11 @@ prerequisites:
   trait: human
 
 category: ancestry
+effects:
+- kind: modify
+  fact: bulkLimit
+  type: untyped
+  value: 1
 presentation:
   name: Hardy Traveler
   slug: hardy-traveler

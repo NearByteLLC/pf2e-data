@@ -1,4 +1,4 @@
-# Player Core p. 256. Bulk limits are the host's: the engine derives no carried Bulk.
+# Player Core p. 256. The feat raises both Bulk limits through the bulkLimit fact.
 id: hefty-hauler
 level: 1
 traits:
@@ -9,6 +9,11 @@ prerequisites:
   statistic: athletics
   rank: trained
 category: skill
+effects:
+- kind: modify
+  fact: bulkLimit
+  type: untyped
+  value: 2
 presentation:
   name: Hefty Hauler
   slug: hefty-hauler
