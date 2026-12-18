@@ -1,14 +1,23 @@
-# Player Core p. 186. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: its formulas, four for common oils or potions of exactly 1st level and one more at 4th level and every 2
-# levels after for an oil or potion of that level or lower. The grant would be `formulas: { count: 4, itemLevel: 1,
-# exactLevel: true, later: { count: 1, fromLevel: 4, every: 2 }, anyLabels: [oil, potion] }`. The engine judges the later
-# formula by the first formulas' level when the feat is taken at one of those later levels (4th, 6th and so on), so the
-# fifth formula owed at that level must be 1st level and the packs hold four such items: the opening cannot be filled.
+# Player Core p. 186. The four formulas are for common oils or potions of exactly 1st level, and one more at 4th level
+# and every 2 levels after is for an oil or potion of that level or lower; a build chooses them. Not declared: Crafting
+# oils and potions, a familiar that learns the formulas, and the temporary oils or potions made at the daily preparations,
+# which the host applies.
 id: cauldron
 level: 1
 traits:
 - witch
 category: class
+formulas:
+  count: 4
+  itemLevel: 1
+  exactLevel: true
+  later:
+    count: 1
+    fromLevel: 4
+    every: 2
+  anyLabels:
+  - oil
+  - potion
 presentation:
   name: Cauldron
   slug: cauldron
