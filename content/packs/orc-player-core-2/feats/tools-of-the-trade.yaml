@@ -1,4 +1,7 @@
-# Player Core 2 p. 191. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 191. Carried for builds, prerequisites, and its stat-block text. Declared: no penalty on a nonlethal
+# attack with a weapon without the nonlethal trait, one rule exception for each weapon category (simple, martial,
+# advanced), which leaves unarmed attacks out (ADR 0379). Not declared: familiarity with the three weapons and the
+# precision damage against the prey.
 id: tools-of-the-trade
 level: 4
 traits:
@@ -6,6 +9,22 @@ traits:
 prerequisites:
 - kind: feat
   feat: bounty-hunter-dedication
+ruleExceptions:
+- key: nonlethal-attack-penalty
+  value: 0
+  scope:
+    kind: category
+    name: simple
+- key: nonlethal-attack-penalty
+  value: 0
+  scope:
+    kind: category
+    name: martial
+- key: nonlethal-attack-penalty
+  value: 0
+  scope:
+    kind: category
+    name: advanced
 category: archetype
 presentation:
   name: Tools of the Trade

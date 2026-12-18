@@ -1,4 +1,6 @@
-# Player Core 2 p. 222. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 222. Carried for builds, prerequisites, and its stat-block text. Declared: the exemption from the -2
+# on a lethal attack with a nonlethal unarmed attack, a rule exception scoped to the unarmed trait (ADR 0379). Not
+# declared: expert Athletics and Titan Wrestler, and the bonus to Fortitude DC against Grapple and Swallow Whole.
 id: wrestler-dedication
 level: 2
 traits:
@@ -8,6 +10,12 @@ prerequisites:
 - kind: training
   statistic: athletics
   rank: trained
+ruleExceptions:
+- key: lethal-attack-penalty
+  value: 0
+  scope:
+    kind: trait
+    name: unarmed
 category: archetype
 presentation:
   name: Wrestler Dedication

@@ -1,11 +1,16 @@
 # Player Core 2 p. 107. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
 # declared: Intelligence on a stratagem's attack roll, and strategic strike, for a one-handed weapon of the club
 # group, because no strike kind reads how many hands a Strike is made with (a club-group test alone would also admit
-# two-handed weapons), and making Strikes nonlethal without the penalty.
+# two-handed weapons). Declared: any Strike made nonlethal without the penalty, a rule exception for every Strike (ADR 0379).
 id: takedown-expert
 level: 1
 traits:
 - investigator
+ruleExceptions:
+- key: nonlethal-attack-penalty
+  value: 0
+  scope:
+    kind: everything
 category: class
 presentation:
   name: Takedown Expert

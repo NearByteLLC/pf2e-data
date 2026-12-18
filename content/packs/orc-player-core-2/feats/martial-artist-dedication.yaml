@@ -1,6 +1,6 @@
 # Player Core 2 p. 206. The fist becomes a d6 unarmed attack and stays nonlethal, declared as Powerful Fist declares it:
-# the replacement names the nonlethal category. Not declared: the exemption from the -2 penalty on a lethal attack with a
-# nonlethal unarmed attack (the engine has no choice of a lethal attack with a nonlethal weapon).
+# the replacement names the nonlethal category. The exemption from the -2 on a lethal attack with a nonlethal unarmed
+# attack is a rule exception scoped to the unarmed trait (ADR 0379).
 id: martial-artist-dedication
 level: 2
 traits:
@@ -20,6 +20,12 @@ strikes:
   - agile
   - finesse
   - unarmed
+ruleExceptions:
+- key: lethal-attack-penalty
+  value: 0
+  scope:
+    kind: trait
+    name: unarmed
 category: archetype
 presentation:
   name: Martial Artist Dedication

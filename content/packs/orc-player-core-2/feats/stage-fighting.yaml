@@ -1,4 +1,5 @@
-# Player Core 2 p. 201. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 201. No -2 on a nonlethal attack with a weapon or unarmed attack that lacks the nonlethal trait: a
+# rule exception to that penalty for every Strike (ADR 0379).
 id: stage-fighting
 level: 4
 traits:
@@ -6,6 +7,11 @@ traits:
 prerequisites:
 - kind: feat
   feat: gladiator-dedication
+ruleExceptions:
+- key: nonlethal-attack-penalty
+  value: 0
+  scope:
+    kind: everything
 category: archetype
 presentation:
   name: Stage Fighting
