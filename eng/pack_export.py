@@ -272,7 +272,7 @@ DEFINITION_FIELDS = {
         "classOptions",
         *OPTION_TRAILING_FIELDS,
     ),
-    "archetypes": (*OPTION_FIELDS, "dedication", "featList", "additionalFeatList", *OPTION_TRAILING_FIELDS),
+    "archetypes": (*OPTION_FIELDS, "dedication", "featList", "additionalFeatList", "skillSubstitute", *OPTION_TRAILING_FIELDS),
     "classOptions": (*OPTION_FIELDS, "class", "choice", "keyAttribute", "domains", "spellcasting", *OPTION_TRAILING_FIELDS),
     "feats": (*GENERIC_OPTION_FIELDS, "limits"),
     # A feature may carry an aura; one an actor template grants may also bind parameters, and one a build reaches declares none.

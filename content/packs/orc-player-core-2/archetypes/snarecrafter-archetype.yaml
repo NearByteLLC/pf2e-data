@@ -1,4 +1,6 @@
-# Player Core 2 p. 216. The snarecrafter archetype: its dedication and the feats it offers.
+# Player Core 2 p. 216. The snarecrafter archetype: its dedication and the feats it offers. The dedication's Special: a
+# ranger may use Survival instead of Crafting for all prerequisites and functions of the archetype's feats, including
+# Crafting a snare (skillSubstitute; the host offers Survival for the archetype's Craft checks).
 id: snarecrafter-archetype
 dedication: snarecrafter-dedication
 featList:
@@ -7,6 +9,12 @@ featList:
 - giant-snare
 - lightning-snares
 - plentiful-snares
+skillSubstitute:
+  from: crafting
+  to: survival
+  when:
+    kind: class
+    class: ranger
 presentation:
   name: Snarecrafter
   slug: snarecrafter-archetype
