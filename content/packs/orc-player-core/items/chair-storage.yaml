@@ -1,11 +1,14 @@
-# Player Core p. 293. An assistive item from the Assistive Items table. Not declared: the 2 Bulk of stowed items it
-# leaves uncounted. A container must declare a capacity, and the book prints none for the chair's storage.
+# Player Core p. 293. An assistive item from the Assistive Items table. A container with no capacity, since the book
+# prints none: it leaves the first 2 Bulk stowed in it uncounted, and the engine's cap on what containers ignore together
+# is the printed 2 Bulk shared with a backpack.
 id: chair-storage
 category: gear
 level: 0
 price:
   gold: 1
 bulk: '-'
+container:
+  ignored: 2
 usage:
   kind: worn
 presentation:
