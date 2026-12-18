@@ -1,7 +1,7 @@
 # Player Core 2 p. 285. A lesser frost vial, an alchemical bomb of level 1; its alchemical, consumable, bomb, splash,
 # and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet that
 # adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
-# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. Not
+# where it has some, and its splash damage, which reaches 5 feet, and a flat amount of damage is declared as flat. Not
 # declared: the status penalty to Speeds a hit causes.
 id: lesser-frost-vial
 category: weapon
@@ -23,8 +23,7 @@ weapon:
   rangeIncrementFeet: 20
   extraDamage:
   - damage:
-      count: 1
-      sides: 1
+      flat: 1
     damageType: cold
     category: splash
     splashRadiusFeet: 5

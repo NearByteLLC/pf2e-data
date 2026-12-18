@@ -1,7 +1,7 @@
 # Player Core 2 p. 284. A major crystal shards, an alchemical bomb of level 18; its alchemical, consumable, bomb,
 # splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
 # that adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
-# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. The bleed
+# where it has some, and its splash damage, which reaches 5 feet, and a flat amount of damage is declared as flat. The bleed
 # the crystals cause is a bleed component, which the engine gains as persistent damage. Not declared: the Speed
 # penalty while the bleeding lasts and the Interact action that removes the crystals. Its +3 item bonus to attack
 # rolls is the weapon’s `attackItemBonus`.
@@ -25,12 +25,10 @@ weapon:
   rangeIncrementFeet: 20
   extraDamage:
   - damage:
-      count: 1
-      sides: 1
+      flat: 1
     damageType: bleed
   - damage:
-      count: 6
-      sides: 1
+      flat: 6
     damageType: piercing
     category: splash
     splashRadiusFeet: 5
