@@ -2,7 +2,8 @@
 # 383), and the grant gives the answer. Declares the ranger's warden spells source (p. 155): a primal focus source keyed
 # on Wisdom, trained when the first warden spell is gained; Ranger Expertise and Masterful Hunter raise it. The later
 # warden feats send their spells to it. Taken through the beastmaster archetype, the spell joins that archetype's source
-# instead. Not declared: another warden spell you have access to (a choice lists its spells).
+# instead. Another warden spell you have
+# access to is admitted by `another` (ranger and focus traits, rank 1, the tier's rank) and judged by access (ADR 0380).
 id: initiate-warden
 level: 1
 traits:
@@ -16,6 +17,11 @@ choices:
   - gravity-weapon
   - heal-companion
   - magic-hide
+  another:
+    traits:
+    - ranger
+    - focus
+    rank: 1
 grants:
 - kind: spell
   choice: initiateWardenSpell

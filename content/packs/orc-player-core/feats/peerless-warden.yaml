@@ -1,6 +1,7 @@
 # Player Core p. 161. Repeatable, a different warden spell each time (distinctAnswers): the peerless warden spells (p.
-# 384), granted into the warden spells source Initiate Warden declares. Not declared: another warden spell you have
-# access to (a choice lists its spells).
+# 384), granted into the warden spells source Initiate Warden declares.
+# Another warden spell you have access to is admitted by `another` (ranger and focus traits, rank 5, the tier's rank)
+# and judged by access (ADR 0380).
 id: peerless-warden
 level: 10
 traits:
@@ -16,6 +17,11 @@ choices:
   options:
   - hunters-vision
   - terrain-transposition
+  another:
+    traits:
+    - ranger
+    - focus
+    rank: 5
 grants:
 - kind: spell
   choice: peerlessWardenSpell

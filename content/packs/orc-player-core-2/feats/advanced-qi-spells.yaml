@@ -1,6 +1,6 @@
 # Player Core 2 p. 121. Grants the 3rd-rank qi spell chosen, qi blast or shrink the span, as a focus spell of the qi
-# spells source. Repeatable, a different spell each time (distinctAnswers). Not declared: another qi spell of that rank
-# you have access to, which the host applies (a choice lists its spells).
+# spells source. Repeatable, a different spell each time (distinctAnswers).  Another qi spell of that rank you have
+# access to is admitted by `another` (monk and focus traits, rank 3) and judged by access (ADR 0380).
 id: advanced-qi-spells
 level: 6
 traits:
@@ -16,6 +16,11 @@ choices:
   options:
   - qi-blast
   - shrink-the-span
+  another:
+    traits:
+    - monk
+    - focus
+    rank: 3
 grants:
 - kind: spell
   choice: advancedQiSpell

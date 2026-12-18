@@ -1,6 +1,7 @@
 # Player Core p. 159. Repeatable, a different warden spell each time (distinctAnswers): the master warden spells (p.
-# 384), granted into the warden spells source Initiate Warden declares. Not declared: another warden spell you have
-# access to (a choice lists its spells).
+# 384), granted into the warden spells source Initiate Warden declares.
+# Another warden spell you have access to is admitted by `another` (ranger and focus traits, rank 3, the tier's rank)
+# and judged by access (ADR 0380).
 id: masterful-warden
 level: 6
 traits:
@@ -16,6 +17,11 @@ choices:
   options:
   - ephemeral-tracking
   - rangers-bramble
+  another:
+    traits:
+    - ranger
+    - focus
+    rank: 3
 grants:
 - kind: spell
   choice: masterfulWardenSpell
