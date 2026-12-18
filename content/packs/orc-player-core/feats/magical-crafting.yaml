@@ -1,4 +1,5 @@
-# Player Core p. 258. The engine runs none of it; the host applies the rule.
+# Player Core p. 258. The four formulas are for common magic items of 2nd level or lower; a build chooses them. Not
+# declared: that the feat lets the character Craft magic items, which the host applies.
 id: magical-crafting
 level: 2
 traits:
@@ -9,6 +10,11 @@ prerequisites:
   statistic: crafting
   rank: expert
 category: skill
+formulas:
+  count: 4
+  itemLevel: 2
+  allLabels:
+  - magical
 presentation:
   name: Magical Crafting
   slug: magical-crafting

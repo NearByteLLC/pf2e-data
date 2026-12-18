@@ -1,8 +1,10 @@
 # Player Core p. 443 (also p. 427). Encumbered is clumsy 1 and a 10-foot penalty to all Speeds. The condition grants clumsy,
 # which a granted condition takes at value 1, so the Dexterity penalties come from clumsy and are not restated here; the
-# 5-foot minimum Speed is the kernel's.
+# 5-foot minimum Speed is the kernel's. The role lets the kernel apply and remove the condition as a creature's carried
+# Bulk crosses its limit (p. 269).
 id: encumbered
 valued: false
+role: encumbered
 grants:
 - clumsy
 effects:

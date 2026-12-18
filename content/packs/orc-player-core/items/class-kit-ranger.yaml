@@ -1,0 +1,30 @@
+# Player Core p. 268, Quick Equipment Packages. The ranger's starting kit: a list of gear to buy, not an item that is carried. The
+# contents are the base package; the Options the kit suggests are text only. The Price is the printed total, which is
+# the sum of the contents. Every item must declare a usage; nothing reads a bundle's. No level and no Bulk: the book
+# prints no level for a kit, and its Bulk is that of the contents.
+id: class-kit-ranger
+category: gear
+price:
+  gold: 3
+  silver: 7
+usage:
+  kind: worn
+bundle:
+  for: ranger
+  contents:
+  - item: leather-armor
+  - item: dagger
+  - item: adventurers-pack
+presentation:
+  name: Ranger Kit
+  slug: class-kit-ranger
+  description: |-
+    **Bulk** 2 Bulk, 1 light; **Money Left Over** 11 gp, 3 sp
+
+    **Armor** leather armor
+
+    **Weapons** dagger
+
+    **Gear** adventurer’s pack
+
+    **Options** longbow with 20 arrows (6 gp, 2 sp), longsword and steel shield (3 gp), 2 shortswords (1 gp, 8 sp)

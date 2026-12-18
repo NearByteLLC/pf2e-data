@@ -1,17 +1,17 @@
 # Player Core 2 pp. 58-59. Grants the Alchemical Crafting feat, a blank formula book, trained proficiency in
-# alchemical bombs (the bomb group’s martial weapons), and Quick Alchemy. The book’s formulas (two common 1st-level
-# alchemical items, and two more at each level) belong to the host, which keeps formula ownership; the engine tracks
-# none. Versatile vials are the declared resource pool `versatile-vials`: its maximum is 2 plus the Intelligence
+# alchemical bombs (the bomb group’s martial weapons), and Quick Alchemy. The formula book’s own formulas are two for common
+# alchemical items of exactly 1st level, and two at each later level for common alchemical items of that level or lower; a
+# build chooses them, beside Alchemical Crafting’s four and the research field’s two. Versatile vials are the declared resource pool `versatile-vials`: its maximum is 2 plus the Intelligence
 # modifier (at least 0), the alchemist starts and prepares full, and each 10 minutes of exploration regains 2 vials,
 # never beyond the maximum; Quick Alchemy, in two actions (Create Consumable spends a vial, Quick Vial none), creates
 # the items it makes as real items; the vial is thrown as a bomb by Throw Versatile Vial, an uncarried Strike of the
 # highest type for the level whose item bonus (+1, +2, +3 from the moderate type) is the weapon’s. Advanced alchemy is
 # the feature advanced-alchemy-items, whose free actions create the 4 plus Intelligence modifier infused alchemical
 # consumables at the daily preparations (6 plus with Efficient Alchemy, 8 or 10 plus with Advanced Efficient Alchemy),
-# each lasting until the next daily preparations. Not declared: that each item must be in the formula book (the host
-# keeps it), the toolkit it is made with and the days and raw materials it ignores, automatically identifying the alchemical items the formula book covers; the vials as
+# each lasting until the next daily preparations. Not declared: that each item must be in the formula book (no action reads
+# the formulas a character knows), the toolkit it is made with and the days and raw materials it ignores, automatically identifying the alchemical items the formula book covers; the vials as
 # items kept in the pool (the pool is the count; a vial exists only when it is thrown, and the toolkit’s storage is
-# not declared); and that the host keeps the formula book.
+# not declared).
 id: alchemy
 level: 1
 traits:
@@ -51,6 +51,14 @@ effects:
   key: versatile-vials
   mode: atLeast
   value: 2
+formulas:
+  count: 2
+  itemLevel: 1
+  exactLevel: true
+  later:
+    count: 2
+  allLabels:
+  - alchemical
 presentation:
   name: Alchemy
   slug: alchemy

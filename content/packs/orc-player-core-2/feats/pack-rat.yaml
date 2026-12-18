@@ -1,4 +1,6 @@
-# Player Core 2 p. 30. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 30. Every container's capacity is half again as large, through the containerCapacity fact (a
+# percentage). Not declared: the same for a vehicle, and that a magical or extradimensional container is left as it is; the
+# packs carry no such container.
 id: pack-rat
 level: 1
 traits:
@@ -7,6 +9,11 @@ prerequisites:
 - kind: trait
   trait: ratfolk
 category: ancestry
+effects:
+- kind: modify
+  fact: containerCapacity
+  type: untyped
+  value: 50
 presentation:
   name: Pack Rat
   slug: pack-rat

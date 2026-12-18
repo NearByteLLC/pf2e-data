@@ -2,8 +2,9 @@
 # DC, and alchemical bombs (the bomb group’s martial weapons), and grants Quick Alchemy (its two options, as the
 # alchemist’s) and the Throw Versatile Vial actions. Refused to an alchemist. The four versatile vials are the maximum
 # of the pool `versatile-vials`, built full and refilled at daily preparations; the pool does not refill during the
-# day, and with several sources of vials the highest number is the maximum. Not declared: the four more formulas,
-# which the host keeps.
+# day, and with several sources of vials the highest number is the maximum. The four more formulas are for common
+# alchemical items; the book prints no item level for them, so none is declared, and a build chooses them. Not declared:
+# Alchemical Crafting, which the Quick Alchemy benefits give a character that lacks it (p. 174), and so its four formulas.
 id: alchemist-dedication
 level: 2
 traits:
@@ -46,6 +47,10 @@ effects:
   type: item
   value: 4
 category: archetype
+formulas:
+  count: 4
+  allLabels:
+  - alchemical
 presentation:
   name: Alchemist Dedication
   slug: alchemist-dedication

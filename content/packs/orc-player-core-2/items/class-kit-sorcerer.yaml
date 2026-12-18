@@ -1,0 +1,34 @@
+# Player Core 2 p. 277, Quick Equipment Packages. The sorcerer's starting kit: a list of gear to buy, not an item that is carried. The
+# contents are the base package; the Options the kit suggests are text only. The Price is the printed total, which is
+# the sum of the contents. Every item must declare a usage; nothing reads a bundle's. No level and no Bulk: the book
+# prints no level for a kit, and its Bulk is that of the contents.
+id: class-kit-sorcerer
+category: gear
+price:
+  gold: 2
+  silver: 4
+  copper: 2
+usage:
+  kind: worn
+bundle:
+  for: sorcerer
+  contents:
+  - item: explorers-clothing
+  - item: dagger
+  - item: sling
+  - item: sling-bullets
+    quantity: 2
+  - item: adventurers-pack
+  - item: caltrops
+    quantity: 2
+presentation:
+  name: Sorcerer Kit
+  slug: class-kit-sorcerer
+  description: |-
+    **Bulk** 1 Bulk, 7 light; **Money Left Over** 12 gp, 5 sp, 8 cp
+
+    **Armor** explorer’s clothing
+
+    **Weapons** dagger, sling with 20 sling bullets
+
+    **Gear** adventurer’s pack, caltrops (2 sets)

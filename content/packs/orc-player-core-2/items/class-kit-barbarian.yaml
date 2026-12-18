@@ -1,0 +1,31 @@
+# Player Core 2 p. 277, Quick Equipment Packages. The barbarian's starting kit: a list of gear to buy, not an item that is carried. The
+# contents are the base package; the Options the kit suggests are text only. The Price is the printed total, which is
+# the sum of the contents. Every item must declare a usage; nothing reads a bundle's. No level and no Bulk: the book
+# prints no level for a kit, and its Bulk is that of the contents.
+id: class-kit-barbarian
+category: gear
+price:
+  gold: 4
+usage:
+  kind: worn
+bundle:
+  for: barbarian
+  contents:
+  - item: hide-armor
+  - item: javelin
+    quantity: 4
+  - item: adventurers-pack
+  - item: grappling-hook
+presentation:
+  name: Barbarian Kit
+  slug: class-kit-barbarian
+  description: |-
+    **Bulk** 3 Bulk, 5 light; **Money Left Over** 11 gp
+
+    **Armor** hide armor
+
+    **Weapons** javelins (4)
+
+    **Gear** adventurer’s pack, grappling hook
+
+    **Options** greataxe (2 gp), greatclub (1 gp), greatsword (2 gp), or battle axe and steel shield (3 gp)

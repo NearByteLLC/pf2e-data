@@ -1,0 +1,34 @@
+# Player Core 2 p. 277, Quick Equipment Packages. The oracle's starting kit: a list of gear to buy, not an item that is carried. The
+# contents are the base package; the Options the kit suggests are text only. The Price is the printed total, which is
+# the sum of the contents. Every item must declare a usage; nothing reads a bundle's. No level and no Bulk: the book
+# prints no level for a kit, and its Bulk is that of the contents.
+id: class-kit-oracle
+category: gear
+price:
+  gold: 5
+  silver: 5
+  copper: 2
+usage:
+  kind: worn
+bundle:
+  for: oracle
+  contents:
+  - item: studded-leather-armor
+  - item: mace
+  - item: sling
+  - item: sling-bullets
+    quantity: 2
+  - item: adventurers-pack
+presentation:
+  name: Oracle Kit
+  slug: class-kit-oracle
+  description: |-
+    **Bulk** 3 Bulk, 3 light; **Money Left Over** 9 gp, 4 sp, 8 cp
+
+    **Armor** studded leather armor
+
+    **Weapons** mace, sling with 20 sling bullets
+
+    **Gear** adventurer’s pack
+
+    **Options** steel shield (2 gp), healer’s toolkit (5 gp)

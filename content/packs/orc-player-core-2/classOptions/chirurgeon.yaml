@@ -1,4 +1,4 @@
-# Player Core 2 p. 61. Two common 1st-level healing elixirs join the formula book, which the host keeps. Not declared:
+# Player Core 2 p. 61. The field’s two formulas are for common alchemical elixirs with the healing trait, of exactly 1st level; a build chooses them. Not declared:
 # using the Crafting rank and modifier for Medicine, the engine has no statistic substitution; the errata clarifies that
 # a bonus or penalty to Crafting or Medicine applies to a Medicine check made with Crafting, if it is relevant to the
 # action; and the field vials’ healing, which the host applies. Grants the field’s discoveries at 5th, 11th, and 13th
@@ -22,6 +22,14 @@ grants:
     minimum: 13
 class: alchemist
 choice: researchField
+formulas:
+  count: 2
+  itemLevel: 1
+  exactLevel: true
+  allLabels:
+  - alchemical
+  - elixir
+  - healing
 presentation:
   name: Chirurgeon
   slug: chirurgeon

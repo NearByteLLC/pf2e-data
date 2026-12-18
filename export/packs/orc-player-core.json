@@ -144,6 +144,12 @@
         "price": {
           "silver": 1
         },
+        "bulk": "-",
+        "carriedBulk": "L",
+        "container": {
+          "capacity": "4",
+          "ignored": 2
+        },
         "usage": {
           "kind": "worn"
         }
@@ -585,6 +591,9 @@
           "silver": 6
         },
         "bulk": "2",
+        "container": {
+          "capacity": "8"
+        },
         "usage": {
           "kind": "held",
           "hands": 2
@@ -625,6 +634,249 @@
         ]
       },
       {
+        "id": "class-kit-bard",
+        "category": "gear",
+        "price": {
+          "gold": 7,
+          "silver": 5,
+          "copper": 2
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "bundle": {
+          "for": "bard",
+          "contents": [
+            {
+              "item": "studded-leather-armor"
+            },
+            {
+              "item": "dagger"
+            },
+            {
+              "item": "rapier"
+            },
+            {
+              "item": "sling"
+            },
+            {
+              "item": "sling-bullets",
+              "quantity": 2
+            },
+            {
+              "item": "adventurers-pack"
+            },
+            {
+              "item": "handheld-musical-instrument"
+            }
+          ]
+        }
+      },
+      {
+        "id": "class-kit-cleric",
+        "category": "gear",
+        "price": {
+          "gold": 1,
+          "silver": 7
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "bundle": {
+          "for": "cleric",
+          "contents": [
+            {
+              "item": "explorers-clothing"
+            },
+            {
+              "item": "adventurers-pack"
+            },
+            {
+              "item": "wooden-religious-symbol"
+            }
+          ]
+        }
+      },
+      {
+        "id": "class-kit-druid",
+        "category": "gear",
+        "price": {
+          "gold": 4
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "bundle": {
+          "for": "druid",
+          "contents": [
+            {
+              "item": "hide-armor"
+            },
+            {
+              "item": "javelin",
+              "quantity": 4
+            },
+            {
+              "item": "spear"
+            },
+            {
+              "item": "adventurers-pack"
+            },
+            {
+              "item": "primal-symbol"
+            }
+          ]
+        }
+      },
+      {
+        "id": "class-kit-fighter",
+        "category": "gear",
+        "price": {
+          "gold": 5,
+          "silver": 8
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "bundle": {
+          "for": "fighter",
+          "contents": [
+            {
+              "item": "scale-mail"
+            },
+            {
+              "item": "dagger"
+            },
+            {
+              "item": "adventurers-pack"
+            },
+            {
+              "item": "grappling-hook"
+            }
+          ]
+        }
+      },
+      {
+        "id": "class-kit-ranger",
+        "category": "gear",
+        "price": {
+          "gold": 3,
+          "silver": 7
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "bundle": {
+          "for": "ranger",
+          "contents": [
+            {
+              "item": "leather-armor"
+            },
+            {
+              "item": "dagger"
+            },
+            {
+              "item": "adventurers-pack"
+            }
+          ]
+        }
+      },
+      {
+        "id": "class-kit-rogue",
+        "category": "gear",
+        "price": {
+          "gold": 6,
+          "silver": 2
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "bundle": {
+          "for": "rogue",
+          "contents": [
+            {
+              "item": "leather-armor"
+            },
+            {
+              "item": "dagger"
+            },
+            {
+              "item": "rapier"
+            },
+            {
+              "item": "adventurers-pack"
+            },
+            {
+              "item": "climbing-kit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "class-kit-witch",
+        "category": "gear",
+        "price": {
+          "gold": 1,
+          "silver": 8,
+          "copper": 2
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "bundle": {
+          "for": "witch",
+          "contents": [
+            {
+              "item": "explorers-clothing"
+            },
+            {
+              "item": "sickle"
+            },
+            {
+              "item": "sling"
+            },
+            {
+              "item": "sling-bullets",
+              "quantity": 2
+            },
+            {
+              "item": "staff"
+            },
+            {
+              "item": "adventurers-pack"
+            }
+          ]
+        }
+      },
+      {
+        "id": "class-kit-wizard",
+        "category": "gear",
+        "price": {
+          "gold": 2,
+          "silver": 6
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "bundle": {
+          "for": "wizard",
+          "contents": [
+            {
+              "item": "explorers-clothing"
+            },
+            {
+              "item": "staff"
+            },
+            {
+              "item": "adventurers-pack"
+            },
+            {
+              "item": "writing-set"
+            }
+          ]
+        }
+      },
+      {
         "id": "climbing-kit",
         "category": "gear",
         "level": 0,
@@ -641,6 +893,9 @@
         "id": "club",
         "category": "weapon",
         "level": 0,
+        "price": {
+          "copper": 0
+        },
         "usage": {
           "kind": "held",
           "hands": 1
@@ -757,6 +1012,10 @@
           "gold": 25
         },
         "bulk": "-",
+        "container": {
+          "capacity": "L",
+          "maximumItems": 1
+        },
         "usage": {
           "kind": "worn"
         }
@@ -3185,6 +3444,9 @@
         "id": "primal-symbol",
         "category": "gear",
         "level": 0,
+        "price": {
+          "copper": 0
+        },
         "bulk": "-",
         "usage": {
           "kind": "held",
@@ -3368,6 +3630,10 @@
           "copper": 1
         },
         "bulk": "L",
+        "container": {
+          "capacity": "8",
+          "wornCapacity": 2
+        },
         "usage": {
           "kind": "held",
           "hands": 1
@@ -3381,6 +3647,11 @@
           "silver": 2
         },
         "bulk": "L",
+        "carriedBulk": "1",
+        "container": {
+          "capacity": "6",
+          "ignored": 2
+        },
         "usage": {
           "kind": "held",
           "hands": 2
@@ -3865,6 +4136,9 @@
         "id": "sling",
         "category": "weapon",
         "level": 0,
+        "price": {
+          "copper": 0
+        },
         "usage": {
           "kind": "held",
           "hands": 1
@@ -4033,6 +4307,9 @@
         "id": "staff",
         "category": "weapon",
         "level": 0,
+        "price": {
+          "copper": 0
+        },
         "usage": {
           "kind": "held",
           "hands": 1
@@ -4252,6 +4529,7 @@
           "gold": 4
         },
         "bulk": "1",
+        "carriedBulk": "2",
         "usage": {
           "kind": "worn"
         }
@@ -27898,7 +28176,15 @@
             "rank": "trained"
           }
         ],
-        "category": "skill"
+        "category": "skill",
+        "formulas": {
+          "count": 4,
+          "itemLevel": 1,
+          "exactLevel": true,
+          "allLabels": [
+            "alchemical"
+          ]
+        }
       },
       {
         "id": "all-in-my-head",
@@ -35926,7 +36212,14 @@
             "rank": "expert"
           }
         ],
-        "category": "skill"
+        "category": "skill",
+        "formulas": {
+          "count": 4,
+          "itemLevel": 2,
+          "allLabels": [
+            "magical"
+          ]
+        }
       },
       {
         "id": "magical-shorthand",
@@ -66207,6 +66500,7 @@
       {
         "id": "encumbered",
         "valued": false,
+        "role": "encumbered",
         "grants": [
           "clumsy"
         ],

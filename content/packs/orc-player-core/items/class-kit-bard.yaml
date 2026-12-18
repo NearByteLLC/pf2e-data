@@ -1,0 +1,34 @@
+# Player Core p. 268, Quick Equipment Packages. The bard's starting kit: a list of gear to buy, not an item that is carried. The
+# contents are the base package; the Options the kit suggests are text only. The Price is the printed total, which is
+# the sum of the contents. Every item must declare a usage; nothing reads a bundle's. No level and no Bulk: the book
+# prints no level for a kit, and its Bulk is that of the contents.
+id: class-kit-bard
+category: gear
+price:
+  gold: 7
+  silver: 5
+  copper: 2
+usage:
+  kind: worn
+bundle:
+  for: bard
+  contents:
+  - item: studded-leather-armor
+  - item: dagger
+  - item: rapier
+  - item: sling
+  - item: sling-bullets
+    quantity: 2
+  - item: adventurers-pack
+  - item: handheld-musical-instrument
+presentation:
+  name: Bard Kit
+  slug: class-kit-bard
+  description: |-
+    **Bulk** 4 Bulk, 4 light; **Money Left Over** 7 gp, 4 sp, 8 cp
+
+    **Armor** studded leather
+
+    **Weapons** dagger, rapier, sling with 20 sling bullets
+
+    **Gear** adventurer’s pack, handheld musical instrument

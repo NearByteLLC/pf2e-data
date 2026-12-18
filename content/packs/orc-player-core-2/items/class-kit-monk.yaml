@@ -1,0 +1,34 @@
+# Player Core 2 p. 277, Quick Equipment Packages. The monk's starting kit: a list of gear to buy, not an item that is carried. The
+# contents are the base package; the Options the kit suggests are text only. The Price is the printed total, which is
+# the sum of the contents. Every item must declare a usage; nothing reads a bundle's. No level and no Bulk: the book
+# prints no level for a kit, and its Bulk is that of the contents.
+id: class-kit-monk
+category: gear
+price:
+  gold: 5
+  silver: 3
+usage:
+  kind: worn
+bundle:
+  for: monk
+  contents:
+  - item: explorers-clothing
+  - item: dart
+    quantity: 10
+  - item: adventurers-pack
+  - item: climbing-kit
+  - item: grappling-hook
+  - item: lesser-smoke-ball
+presentation:
+  name: Monk Kit
+  slug: class-kit-monk
+  description: |-
+    **Bulk** 3 Bulk, 3 light; **Money Left Over** 9 gp, 7 sp
+
+    **Armor** explorer’s clothing
+
+    **Weapons** darts (10)
+
+    **Gear** adventurer’s pack, climbing kit, grappling hook, lesser smoke ball
+
+    **Options** staff (0 gp), longspear (5 sp)

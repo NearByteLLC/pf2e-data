@@ -1,5 +1,5 @@
-# Player Core p. 252. Formulas are the host's; this pack carries no alchemical items. The engine runs none of it; the
-# host applies the rule.
+# Player Core p. 252. The four formulas are for common alchemical items of exactly 1st level; a build chooses them.
+# Not declared: that the feat lets the character Craft alchemical items, which the host applies.
 id: alchemical-crafting
 level: 1
 traits:
@@ -10,6 +10,12 @@ prerequisites:
   statistic: crafting
   rank: trained
 category: skill
+formulas:
+  count: 4
+  itemLevel: 1
+  exactLevel: true
+  allLabels:
+  - alchemical
 presentation:
   name: Alchemical Crafting
   slug: alchemical-crafting

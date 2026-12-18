@@ -1,0 +1,34 @@
+# Player Core 2 p. 277, Quick Equipment Packages. The champion's starting kit: a list of gear to buy, not an item that is carried. The
+# contents are the base package; the Options the kit suggests are text only. The Price is the printed total, which is
+# the sum of the contents. Every item must declare a usage; nothing reads a bundle's. No level and no Bulk: the book
+# prints no level for a kit, and its Bulk is that of the contents.
+id: class-kit-champion
+category: gear
+price:
+  gold: 8
+  silver: 7
+usage:
+  kind: worn
+bundle:
+  for: champion
+  contents:
+  - item: chain-mail
+  - item: dagger
+  - item: javelin
+    quantity: 4
+  - item: adventurers-pack
+  - item: crowbar
+  - item: grappling-hook
+presentation:
+  name: Champion Kit
+  slug: class-kit-champion
+  description: |-
+    **Bulk** 3 Bulk, 7 light; **Money Left Over** 6 gp, 3 sp
+
+    **Armor** chain mail
+
+    **Weapons** dagger, javelins (4)
+
+    **Gear** adventurer’s pack, crowbar, grappling hook
+
+    **Options** steel shield (2 gp), your deity’s favored weapon (see your deity’s entry; use the Price listed in the weapon’s entry)

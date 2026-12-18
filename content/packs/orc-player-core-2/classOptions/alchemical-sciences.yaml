@@ -2,8 +2,9 @@
 # for an elixir and one for a tool). The versatile vials are the maximum of the pool `versatile-vials`, the
 # Intelligence modifier (at least 0) built full and refilled at daily preparations; they do not refill during the day,
 # and the one pool serves every ability that needs a vial, with the highest number from several sources. Quick
-# Tincture creates the elixir or tool as a real item. Not declared: the formulas in the formula book (two common
-# 1st-level alchemical elixirs or tools, and one more each level), which the host keeps.
+# Tincture creates the elixir or tool as a real item. The formula book’s formulas are two for common
+# alchemical elixirs or tools of exactly 1st level, and one at each later level for one of that level or lower; a build
+# chooses them, beside Alchemical Crafting’s four.
 id: alchemical-sciences
 grants:
 - kind: proficiency
@@ -27,6 +28,17 @@ effects:
     minimum: 0
 class: investigator
 choice: methodology
+formulas:
+  count: 2
+  itemLevel: 1
+  exactLevel: true
+  later:
+    count: 1
+  allLabels:
+  - alchemical
+  anyLabels:
+  - elixir
+  - tool
 presentation:
   name: Alchemical Sciences
   slug: alchemical-sciences

@@ -45,6 +45,9 @@ ITEM_FIELDS = (
     "level",
     "price",
     "bulk",
+    "carriedBulk",
+    "container",
+    "bundle",
     "usage",
     "freeHandTrait",
     "traits",
@@ -142,6 +145,7 @@ OPTION_TRAILING_FIELDS = (
     "unlocksAdvancements",
     "innateSpells",
     "additionalFeats",
+    "formulas",
     "proficiencyIncreases",
     "strikes",
 )
