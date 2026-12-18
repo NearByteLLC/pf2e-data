@@ -1,11 +1,20 @@
 # Player Core 2 p. 200. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Enhanced Familiar is one feat printed for four classes, so the prerequisite accepts each class's entry.
 id: incredible-familiar-archetype
 level: 10
 traits:
 - archetype
 prerequisites:
-- kind: feat
-  feat: enhanced-familiar
+- kind: any
+  requirements:
+  - kind: feat
+    feat: enhanced-familiar
+  - kind: feat
+    feat: enhanced-familiar-druid
+  - kind: feat
+    feat: enhanced-familiar-witch
+  - kind: feat
+    feat: enhanced-familiar-sorcerer
 category: archetype
 presentation:
   name: Incredible Familiar
