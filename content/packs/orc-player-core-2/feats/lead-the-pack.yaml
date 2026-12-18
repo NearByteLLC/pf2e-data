@@ -1,5 +1,7 @@
-# Player Core 2 p. 189. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite you have multiple animal companions.
+# Player Core 2 p. 189. The prerequisite you have multiple animal companions is companionCount 2. Two companions may be
+# active at once: the active-companions rule is 2, which the host reads to keep two in play. Not declared: how one
+# Command an Animal is split between the two active companions (the engine has no minion grant limited to Stride or
+# Strike) and the uncommanded action shared between them.
 id: lead-the-pack
 level: 16
 traits:
@@ -8,6 +10,13 @@ traits:
 prerequisites:
 - kind: feat
   feat: mature-beastmaster-companion
+- kind: companionCount
+  minimum: 2
+ruleExceptions:
+- key: active-companions
+  value: 2
+  scope:
+    kind: everything
 category: archetype
 presentation:
   name: Lead the Pack

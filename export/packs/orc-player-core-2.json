@@ -37483,10 +37483,6 @@
             "kind": "companion",
             "choice": "companion",
             "alongside": 4
-          },
-          {
-            "kind": "action",
-            "value": "call-companion"
           }
         ],
         "repeatable": true,
@@ -39922,6 +39918,14 @@
             "kind": "companion",
             "choice": "companion",
             "alongside": 4
+          },
+          {
+            "kind": "action",
+            "value": "call-companion",
+            "when": {
+              "kind": "companionCount",
+              "minimum": 2
+            }
           }
         ],
         "spellcasting": {
@@ -39947,6 +39951,10 @@
           {
             "kind": "feat",
             "feat": "beastmaster-dedication"
+          },
+          {
+            "kind": "companionCount",
+            "minimum": 2
           }
         ],
         "category": "archetype"
@@ -47743,6 +47751,19 @@
           {
             "kind": "feat",
             "feat": "mature-beastmaster-companion"
+          },
+          {
+            "kind": "companionCount",
+            "minimum": 2
+          }
+        ],
+        "ruleExceptions": [
+          {
+            "key": "active-companions",
+            "value": 2,
+            "scope": {
+              "kind": "everything"
+            }
           }
         ],
         "category": "archetype"
@@ -54699,6 +54720,10 @@
           {
             "kind": "feat",
             "feat": "beastmaster-dedication"
+          },
+          {
+            "kind": "companionCount",
+            "minimum": 2
           }
         ],
         "category": "archetype"

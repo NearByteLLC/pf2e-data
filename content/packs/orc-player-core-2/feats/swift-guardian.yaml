@@ -1,5 +1,6 @@
 # Player Core 2 p. 188. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared. Not declared: the prerequisite Call Companion.
+# action is not declared. The prerequisite Call Companion is held exactly
+# when the character has more than one companion (Beastmaster Dedication grants it then), so it is companionCount 2.
 id: swift-guardian
 level: 6
 traits:
@@ -8,6 +9,8 @@ traits:
 prerequisites:
 - kind: feat
   feat: beastmaster-dedication
+- kind: companionCount
+  minimum: 2
 category: archetype
 presentation:
   name: Swift Guardian

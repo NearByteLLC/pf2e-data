@@ -2,9 +2,9 @@
 # as the ranger's Animal Companion lists them, and the grant adds it beside any companion the character already has, up
 # to the four the Beastmaster Animal Companions sidebar (p. 189) allows from all sources. Declares the beastmaster focus
 # source: primal, keyed on Charisma, trained in spell attack modifier and spell DC when the first beastmaster focus
-# spell is gained (the source is built only once it holds a spell). Not declared: Call Companion for a character whose
-# second companion comes from this feat (no requirement reads how many companions a build holds; Additional Companion
-# grants it), and Refocus by tending a companion.
+# spell is gained (the source is built only once it holds a spell). Grants Call Companion once the character has more
+# than one companion from any source (companionCount 2, decided after every option is applied). Not declared: Refocus
+# by tending a companion.
 id: beastmaster-dedication
 level: 2
 traits:
@@ -38,6 +38,11 @@ grants:
 - kind: companion
   choice: companion
   alongside: 4
+- kind: action
+  value: call-companion
+  when:
+    kind: companionCount
+    minimum: 2
 spellcasting:
   source:
     tradition: primal
