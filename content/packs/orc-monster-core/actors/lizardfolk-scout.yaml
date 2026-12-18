@@ -1,6 +1,6 @@
 # generated
 # Monster Core p. 227. Printed statistics; what no member carries is in the description as the printed line.
-# The blowgun Strike prints 1 piercing damage (a d1, as the blowgun item carries it) and the nonlethal trait, so it declares
+# The blowgun Strike prints 1 piercing damage, a flat amount with no die, and the nonlethal trait, so it declares
 # the nonlethal category and a dart that takes a creature to 0 Hit Points knocks it out.
 id: lizardfolk-scout
 level: 1
@@ -60,8 +60,7 @@ strikes:
   reload: 1
   damageCategory: nonlethal
   damage:
-    count: 1
-    sides: 1
+    flat: 1
   damageType: piercing
   damageModifier: 0
   traits:

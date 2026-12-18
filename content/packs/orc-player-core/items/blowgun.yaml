@@ -1,4 +1,5 @@
-# Player Core p. 281. The printed flat 1 piercing damage is a d1 die, so a striking rune adds 1 per die. The nonlethal trait is carried as the `nonlethal` weapon flag with the knockout it applies, and kept as a label.
+# Player Core p. 281. The printed 1 piercing damage is a flat amount with no die, so a weapon die a striking rune or an
+# effect adds has no die to add to (ADR 0369). The nonlethal trait is carried as the `nonlethal` weapon flag with the knockout it applies, and kept as a label.
 id: blowgun
 category: weapon
 level: 0
@@ -8,8 +9,7 @@ usage:
 weapon:
   category: simple
   damage:
-    count: 1
-    sides: 1
+    flat: 1
   damageType: piercing
   nonlethal: true
   knockoutCondition: unconscious
