@@ -116,6 +116,7 @@ ACTOR_FIELDS = (
 # The members every option kind shares, in the engine's order.
 OPTION_FIELDS = (
     "id",
+    "access",
     "accessGrants",
     "level",
     "traits",
@@ -316,7 +317,7 @@ DEFINITION_FIELDS = {
         "traits",
     ),
     "domains": ("id", "initialSpell", "advancedSpell", "classOptions"),
-    "languages": ("id", "access"),
+    "languages": ("id", "labels", "access"),
     "traditions": ("id",),
     "spells": (
         "id",
