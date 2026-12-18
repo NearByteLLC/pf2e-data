@@ -222,6 +222,7 @@ DEFINITION_FIELDS = {
         "dismissible",
         "sustain",
         "displayOnly",
+        "standalone",
         "parameters",
         "recovery",
         "withholds",
