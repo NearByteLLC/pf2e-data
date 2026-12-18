@@ -1,4 +1,5 @@
-# Player Core 2 p. 188. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 188. Grants the focus spell beastmaster trance (p. 189) into the beastmaster focus source the
+# dedication declares.
 id: beastmasters-trance
 level: 6
 traits:
@@ -6,6 +7,10 @@ traits:
 prerequisites:
 - kind: feat
   feat: beastmaster-dedication
+grants:
+- kind: spell
+  value: beastmaster-trance
+  source: beastmaster-dedication
 category: archetype
 presentation:
   name: Beastmaster’s Trance

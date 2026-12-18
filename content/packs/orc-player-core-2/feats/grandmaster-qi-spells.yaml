@@ -1,6 +1,6 @@
-# Player Core 2 p. 127. Grants the one 9th-rank qi spell chosen, embrace nothingness or qi form, as a focus spell of the
-# qi spells source. Not declared: selecting the feat more than once (a grant of a chosen spell into a named source
-# cannot be written for a repeatable feat) and another qi spell of that rank you have access to, which the host applies.
+# Player Core 2 p. 127. Grants the 9th-rank qi spell chosen, embrace nothingness or qi form, as a focus spell of the qi
+# spells source. Repeatable, a different spell each time (distinctAnswers). Not declared: another qi spell of that rank
+# you have access to, which the host applies (a choice lists its spells).
 id: grandmaster-qi-spells
 level: 18
 traits:
@@ -12,24 +12,15 @@ choices:
 - name: grandmasterQiSpell
   kind: spell
   count: 1
+  distinctAnswers: true
   options:
   - embrace-nothingness
   - qi-form
 grants:
 - kind: spell
-  value: embrace-nothingness
+  choice: grandmasterQiSpell
   source: qi-spells
-  when:
-    kind: choice
-    name: grandmasterQiSpell
-    is: embrace-nothingness
-- kind: spell
-  value: qi-form
-  source: qi-spells
-  when:
-    kind: choice
-    name: grandmasterQiSpell
-    is: qi-form
+repeatable: true
 category: class
 presentation:
   name: Grandmaster Qi Spells

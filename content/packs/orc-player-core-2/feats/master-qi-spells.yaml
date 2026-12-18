@@ -1,6 +1,6 @@
-# Player Core 2 p. 126. Grants the one 8th-rank qi spell chosen, medusa's wrath or touch of death, as a focus spell of
-# the qi spells source. Not declared: selecting the feat more than once (a grant of a chosen spell into a named source
-# cannot be written for a repeatable feat) and another qi spell of that rank you have access to, which the host applies.
+# Player Core 2 p. 126. Grants the 8th-rank qi spell chosen, medusa's wrath or touch of death, as a focus spell of the
+# qi spells source. Repeatable, a different spell each time (distinctAnswers). Not declared: another qi spell of that
+# rank you have access to, which the host applies (a choice lists its spells).
 id: master-qi-spells
 level: 16
 traits:
@@ -12,24 +12,15 @@ choices:
 - name: masterQiSpell
   kind: spell
   count: 1
+  distinctAnswers: true
   options:
   - medusas-wrath
   - touch-of-death
 grants:
 - kind: spell
-  value: medusas-wrath
+  choice: masterQiSpell
   source: qi-spells
-  when:
-    kind: choice
-    name: masterQiSpell
-    is: medusas-wrath
-- kind: spell
-  value: touch-of-death
-  source: qi-spells
-  when:
-    kind: choice
-    name: masterQiSpell
-    is: touch-of-death
+repeatable: true
 category: class
 presentation:
   name: Master Qi Spells

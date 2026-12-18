@@ -1,4 +1,6 @@
-# Player Core p. 161. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 161. Repeatable, a different warden spell each time (distinctAnswers): the peerless warden spells (p.
+# 384), granted into the warden spells source Initiate Warden declares. Not declared: another warden spell you have
+# access to (a choice lists its spells).
 id: peerless-warden
 level: 10
 traits:
@@ -6,6 +8,19 @@ traits:
 prerequisites:
 - kind: feat
   feat: initiate-warden
+choices:
+- name: peerlessWardenSpell
+  kind: spell
+  count: 1
+  distinctAnswers: true
+  options:
+  - hunters-vision
+  - terrain-transposition
+grants:
+- kind: spell
+  choice: peerlessWardenSpell
+  source: initiate-warden
+repeatable: true
 category: class
 presentation:
   name: Peerless Warden

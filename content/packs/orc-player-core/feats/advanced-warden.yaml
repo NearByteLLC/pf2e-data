@@ -1,4 +1,6 @@
-# Player Core p. 159. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 159. Repeatable, a different warden spell each time (distinctAnswers): the advanced warden spells (pp.
+# 383-384), granted into the warden spells source Initiate Warden declares. Not declared: another warden spell you have
+# access to (a choice lists its spells).
 id: advanced-warden
 level: 4
 traits:
@@ -6,6 +8,21 @@ traits:
 prerequisites:
 - kind: feat
   feat: initiate-warden
+choices:
+- name: advancedWardenSpell
+  kind: spell
+  count: 1
+  distinctAnswers: true
+  options:
+  - animal-feature
+  - enlarge-companion
+  - hunters-luck
+  - soothing-mist
+grants:
+- kind: spell
+  choice: advancedWardenSpell
+  source: initiate-warden
+repeatable: true
 category: class
 presentation:
   name: Advanced Warden

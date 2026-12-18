@@ -2,7 +2,8 @@
 # modifier and spell DC, divine or occult by the answer to the tradition choice (its class options are membership only),
 # expert at 9th level and master at 17th (monk expertise and graceful legend). Grants the one qi spell chosen, a 1st-
 # rank qi spell: inner upheaval or qi rush. Not declared: selecting the feat more than once, choosing a different spell
-# each time (a grant of a chosen spell into a named source cannot be written for a repeatable feat).
+# each time (each copy would answer the tradition choice again, which the printed feat asks once), and another 1st-rank
+# qi spell you have access to.
 id: qi-spells
 level: 1
 traits:
@@ -23,19 +24,7 @@ choices:
   - qi-rush
 grants:
 - kind: spell
-  value: inner-upheaval
-  source: qi-spells
-  when:
-    kind: choice
-    name: qiSpell
-    is: inner-upheaval
-- kind: spell
-  value: qi-rush
-  source: qi-spells
-  when:
-    kind: choice
-    name: qiSpell
-    is: qi-rush
+  choice: qiSpell
 spellcasting:
   source:
     tradition:

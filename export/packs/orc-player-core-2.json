@@ -33031,11 +33031,24 @@
           },
           {
             "feat": "initiate-warden",
-            "level": 4
+            "level": 4,
+            "answers": {
+              "initiateWardenSpell": [
+                "heal-companion",
+                "magic-hide"
+              ]
+            },
+            "source": "beastmaster-dedication"
           },
           {
             "feat": "advanced-warden",
-            "level": 6
+            "level": 6,
+            "answers": {
+              "advancedWardenSpell": [
+                "enlarge-companion"
+              ]
+            },
+            "source": "beastmaster-dedication"
           },
           {
             "feat": "companions-cry",
@@ -37441,7 +37454,36 @@
             "feat": "beastmaster-dedication"
           }
         ],
+        "choices": [
+          {
+            "name": "companion",
+            "kind": "option",
+            "options": [
+              "ape-companion",
+              "arboreal-sapling-companion",
+              "badger-companion",
+              "bat-companion",
+              "bear-companion",
+              "bird-companion",
+              "boar-companion",
+              "cat-companion",
+              "crocodile-companion",
+              "dromaeosaur-companion",
+              "horse-companion",
+              "riding-drake-companion",
+              "scorpion-companion",
+              "shark-companion",
+              "snake-companion",
+              "wolf-companion"
+            ]
+          }
+        ],
         "grants": [
+          {
+            "kind": "companion",
+            "choice": "companion",
+            "alongside": 4
+          },
           {
             "kind": "action",
             "value": "call-companion"
@@ -37920,6 +37962,7 @@
             "name": "advancedQiSpell",
             "kind": "spell",
             "count": 1,
+            "distinctAnswers": true,
             "options": [
               "qi-blast",
               "shrink-the-span"
@@ -37929,25 +37972,11 @@
         "grants": [
           {
             "kind": "spell",
-            "value": "qi-blast",
-            "source": "qi-spells",
-            "when": {
-              "kind": "choice",
-              "name": "advancedQiSpell",
-              "is": "qi-blast"
-            }
-          },
-          {
-            "kind": "spell",
-            "value": "shrink-the-span",
-            "source": "qi-spells",
-            "when": {
-              "kind": "choice",
-              "name": "advancedQiSpell",
-              "is": "shrink-the-span"
-            }
+            "choice": "advancedQiSpell",
+            "source": "qi-spells"
           }
         ],
+        "repeatable": true,
         "category": "class"
       },
       {
@@ -39857,6 +39886,45 @@
             "rank": "trained"
           }
         ],
+        "choices": [
+          {
+            "name": "companion",
+            "kind": "option",
+            "options": [
+              "ape-companion",
+              "arboreal-sapling-companion",
+              "badger-companion",
+              "bat-companion",
+              "bear-companion",
+              "bird-companion",
+              "boar-companion",
+              "cat-companion",
+              "crocodile-companion",
+              "dromaeosaur-companion",
+              "horse-companion",
+              "riding-drake-companion",
+              "scorpion-companion",
+              "shark-companion",
+              "snake-companion",
+              "wolf-companion"
+            ]
+          }
+        ],
+        "grants": [
+          {
+            "kind": "companion",
+            "choice": "companion",
+            "alongside": 4
+          }
+        ],
+        "spellcasting": {
+          "source": {
+            "tradition": "primal",
+            "type": "focus",
+            "keyAttribute": "charisma",
+            "proficiency": "trained"
+          }
+        },
         "category": "archetype"
       },
       {
@@ -39886,6 +39954,13 @@
           {
             "kind": "feat",
             "feat": "beastmaster-dedication"
+          }
+        ],
+        "grants": [
+          {
+            "kind": "spell",
+            "value": "beastmaster-trance",
+            "source": "beastmaster-dedication"
           }
         ],
         "category": "archetype"
@@ -45472,6 +45547,7 @@
             "name": "grandmasterQiSpell",
             "kind": "spell",
             "count": 1,
+            "distinctAnswers": true,
             "options": [
               "embrace-nothingness",
               "qi-form"
@@ -45481,25 +45557,11 @@
         "grants": [
           {
             "kind": "spell",
-            "value": "embrace-nothingness",
-            "source": "qi-spells",
-            "when": {
-              "kind": "choice",
-              "name": "grandmasterQiSpell",
-              "is": "embrace-nothingness"
-            }
-          },
-          {
-            "kind": "spell",
-            "value": "qi-form",
-            "source": "qi-spells",
-            "when": {
-              "kind": "choice",
-              "name": "grandmasterQiSpell",
-              "is": "qi-form"
-            }
+            "choice": "grandmasterQiSpell",
+            "source": "qi-spells"
           }
         ],
+        "repeatable": true,
         "category": "class"
       },
       {
@@ -46769,6 +46831,10 @@
             "kind": "feat",
             "feat": "mature-beastmaster-companion"
           }
+        ],
+        "unlocksAdvancements": [
+          "nimble",
+          "savage"
         ],
         "category": "archetype"
       },
@@ -48286,6 +48352,25 @@
           "archetype",
           "dedication"
         ],
+        "strikes": [
+          {
+            "key": "unarmed",
+            "replace": true,
+            "damage": {
+              "count": 1,
+              "sides": 6
+            },
+            "damageType": "bludgeoning",
+            "group": "brawling",
+            "weaponCategory": "unarmed",
+            "damageCategory": "nonlethal",
+            "traits": [
+              "agile",
+              "finesse",
+              "unarmed"
+            ]
+          }
+        ],
         "category": "archetype"
       },
       {
@@ -48397,6 +48482,7 @@
             "name": "masterQiSpell",
             "kind": "spell",
             "count": 1,
+            "distinctAnswers": true,
             "options": [
               "medusas-wrath",
               "touch-of-death"
@@ -48406,25 +48492,11 @@
         "grants": [
           {
             "kind": "spell",
-            "value": "medusas-wrath",
-            "source": "qi-spells",
-            "when": {
-              "kind": "choice",
-              "name": "masterQiSpell",
-              "is": "medusas-wrath"
-            }
-          },
-          {
-            "kind": "spell",
-            "value": "touch-of-death",
-            "source": "qi-spells",
-            "when": {
-              "kind": "choice",
-              "name": "masterQiSpell",
-              "is": "touch-of-death"
-            }
+            "choice": "masterQiSpell",
+            "source": "qi-spells"
           }
         ],
+        "repeatable": true,
         "category": "class"
       },
       {
@@ -48648,6 +48720,9 @@
             "kind": "feat",
             "feat": "beastmaster-dedication"
           }
+        ],
+        "unlocksAdvancements": [
+          "mature"
         ],
         "category": "archetype"
       },
@@ -50886,23 +50961,7 @@
         "grants": [
           {
             "kind": "spell",
-            "value": "inner-upheaval",
-            "source": "qi-spells",
-            "when": {
-              "kind": "choice",
-              "name": "qiSpell",
-              "is": "inner-upheaval"
-            }
-          },
-          {
-            "kind": "spell",
-            "value": "qi-rush",
-            "source": "qi-spells",
-            "when": {
-              "kind": "choice",
-              "name": "qiSpell",
-              "is": "qi-rush"
-            }
+            "choice": "qiSpell"
           }
         ],
         "spellcasting": {
@@ -53503,7 +53562,20 @@
             "feat": "incredible-beastmaster-companion"
           }
         ],
+        "unlocksAdvancements": [
+          "specialized-nimble",
+          "specialized-savage",
+          "ambusher",
+          "bully",
+          "daredevil",
+          "racer",
+          "tracker",
+          "wrecker"
+        ],
         "repeatable": true,
+        "limits": {
+          "maxSelections": 3
+        },
         "category": "archetype"
       },
       {

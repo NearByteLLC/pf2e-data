@@ -1,8 +1,9 @@
-# Player Core p. 156. The class DC increase is the class's 17th-level row. Against the hunted prey: no range penalty in
-# the third range increment, and +4 circumstance to Seek it. Deviation: the feature's riders each require master
-# proficiency (in the ranged weapon, in Perception); a ranger has both by 17th level through the class's own rows, so
-# the rank is not tested. Not declared: the +4 to Track, and each hunter's edge's upgrade (flurry's lower penalty,
-# precision's damage on the second and third hit, outwit's larger bonuses).
+# Player Core p. 156. The class DC increase is the class's 17th-level row. The warden spells increase is an optional
+# extension of the source Initiate Warden declares, raising it to master when the ranger has warden spells. Against the
+# hunted prey: no range penalty in the third range increment, and +4 circumstance to Seek it. Deviation: the feature's
+# riders each require master proficiency (in the ranged weapon, in Perception); a ranger has both by 17th level through
+# the class's own rows, so the rank is not tested. Not declared: the +4 to Track, and each hunter's edge's upgrade
+# (flurry's lower penalty, precision's damage on the second and third hit, outwit's larger bonuses).
 id: masterful-hunter
 level: 17
 traits:
@@ -26,6 +27,13 @@ effects:
       is: seek
     - kind: targetMarked
       mark: hunted-prey
+spellcasting:
+  extend:
+    source: initiate-warden
+    optional: true
+    proficiencyIncreases:
+    - level: 17
+      rank: master
 presentation:
   name: Masterful Hunter
   slug: masterful-hunter

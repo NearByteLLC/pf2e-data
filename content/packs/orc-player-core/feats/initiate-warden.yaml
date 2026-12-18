@@ -1,8 +1,31 @@
-# Player Core p. 157. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 157. Repeatable, a different warden spell each time (distinctAnswers): the initial warden spells (p.
+# 383), and the grant gives the answer. Declares the ranger's warden spells source (p. 155): a primal focus source keyed
+# on Wisdom, trained when the first warden spell is gained; Ranger Expertise and Masterful Hunter raise it. The later
+# warden feats send their spells to it. Taken through the beastmaster archetype, the spell joins that archetype's source
+# instead. Not declared: another warden spell you have access to (a choice lists its spells).
 id: initiate-warden
 level: 1
 traits:
 - ranger
+choices:
+- name: initiateWardenSpell
+  kind: spell
+  count: 1
+  distinctAnswers: true
+  options:
+  - gravity-weapon
+  - heal-companion
+  - magic-hide
+grants:
+- kind: spell
+  choice: initiateWardenSpell
+spellcasting:
+  source:
+    tradition: primal
+    type: focus
+    keyAttribute: wisdom
+    proficiency: trained
+repeatable: true
 category: class
 presentation:
   name: Initiate Warden

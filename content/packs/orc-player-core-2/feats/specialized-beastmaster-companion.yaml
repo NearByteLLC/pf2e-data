@@ -1,5 +1,7 @@
-# Player Core 2 p. 189. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the limit on its selections.
+# Player Core 2 p. 189. Unlocks the six specializations and the two entries that carry the first specialization's
+# shared benefits, `specialized-nimble` and `specialized-savage`, as the ranger's Specialized Companion does, chosen
+# separately for each companion. The feat may be taken up to three times, since a companion holds at most three
+# specializations, and each selection admits one more of the six for each companion.
 id: specialized-beastmaster-companion
 level: 14
 traits:
@@ -7,7 +9,18 @@ traits:
 prerequisites:
 - kind: feat
   feat: incredible-beastmaster-companion
+unlocksAdvancements:
+- specialized-nimble
+- specialized-savage
+- ambusher
+- bully
+- daredevil
+- racer
+- tracker
+- wrecker
 repeatable: true
+limits:
+  maxSelections: 3
 category: archetype
 presentation:
   name: Specialized Beastmaster Companion

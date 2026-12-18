@@ -1,8 +1,17 @@
-# Player Core p. 155. The class DC increase is the class's 9th-level row; warden spells are not in this pack.
+# Player Core p. 155. The class DC increase is the class's 9th-level row. The warden spells increase is an optional
+# extension of the source Initiate Warden declares: it raises the source to expert when the ranger has warden spells
+# and does nothing otherwise.
 id: ranger-expertise
 level: 9
 traits:
 - ranger
+spellcasting:
+  extend:
+    source: initiate-warden
+    optional: true
+    proficiencyIncreases:
+    - level: 9
+      rank: expert
 presentation:
   name: Ranger Expertise
   slug: ranger-expertise

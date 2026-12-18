@@ -1,5 +1,7 @@
-# Player Core 2 p. 188. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants Call Companion
-# (call-companion), which Beastmaster Animal Companions gives as soon as a second companion is gained.
+# Player Core 2 p. 188. Each selection adds a young companion, a choice among the sixteen templates as the dedication
+# lists them, beside those the character holds, to four from all sources (alongside 4); a fifth is refused. Grants Call
+# Companion (call-companion), which Beastmaster Animal Companions (p. 189) gives as soon as a second companion is gained.
+# Not declared: the minion trait of the new companion (a companion grant names a template and no added trait).
 id: additional-companion
 level: 4
 traits:
@@ -7,7 +9,30 @@ traits:
 prerequisites:
 - kind: feat
   feat: beastmaster-dedication
+choices:
+- name: companion
+  kind: option
+  options:
+  - ape-companion
+  - arboreal-sapling-companion
+  - badger-companion
+  - bat-companion
+  - bear-companion
+  - bird-companion
+  - boar-companion
+  - cat-companion
+  - crocodile-companion
+  - dromaeosaur-companion
+  - horse-companion
+  - riding-drake-companion
+  - scorpion-companion
+  - shark-companion
+  - snake-companion
+  - wolf-companion
 grants:
+- kind: companion
+  choice: companion
+  alongside: 4
 - kind: action
   value: call-companion
 repeatable: true

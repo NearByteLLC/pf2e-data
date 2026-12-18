@@ -28172,6 +28172,28 @@
             "feat": "initiate-warden"
           }
         ],
+        "choices": [
+          {
+            "name": "advancedWardenSpell",
+            "kind": "spell",
+            "count": 1,
+            "distinctAnswers": true,
+            "options": [
+              "animal-feature",
+              "enlarge-companion",
+              "hunters-luck",
+              "soothing-mist"
+            ]
+          }
+        ],
+        "grants": [
+          {
+            "kind": "spell",
+            "choice": "advancedWardenSpell",
+            "source": "initiate-warden"
+          }
+        ],
+        "repeatable": true,
         "category": "class"
       },
       {
@@ -35433,6 +35455,34 @@
         "traits": [
           "ranger"
         ],
+        "choices": [
+          {
+            "name": "initiateWardenSpell",
+            "kind": "spell",
+            "count": 1,
+            "distinctAnswers": true,
+            "options": [
+              "gravity-weapon",
+              "heal-companion",
+              "magic-hide"
+            ]
+          }
+        ],
+        "grants": [
+          {
+            "kind": "spell",
+            "choice": "initiateWardenSpell"
+          }
+        ],
+        "spellcasting": {
+          "source": {
+            "tradition": "primal",
+            "type": "focus",
+            "keyAttribute": "wisdom",
+            "proficiency": "trained"
+          }
+        },
+        "repeatable": true,
         "category": "class"
       },
       {
@@ -36990,6 +37040,26 @@
             "feat": "initiate-warden"
           }
         ],
+        "choices": [
+          {
+            "name": "masterfulWardenSpell",
+            "kind": "spell",
+            "count": 1,
+            "distinctAnswers": true,
+            "options": [
+              "ephemeral-tracking",
+              "rangers-bramble"
+            ]
+          }
+        ],
+        "grants": [
+          {
+            "kind": "spell",
+            "choice": "masterfulWardenSpell",
+            "source": "initiate-warden"
+          }
+        ],
+        "repeatable": true,
         "category": "class"
       },
       {
@@ -38221,6 +38291,26 @@
             "feat": "initiate-warden"
           }
         ],
+        "choices": [
+          {
+            "name": "peerlessWardenSpell",
+            "kind": "spell",
+            "count": 1,
+            "distinctAnswers": true,
+            "options": [
+              "hunters-vision",
+              "terrain-transposition"
+            ]
+          }
+        ],
+        "grants": [
+          {
+            "kind": "spell",
+            "choice": "peerlessWardenSpell",
+            "source": "initiate-warden"
+          }
+        ],
+        "repeatable": true,
         "category": "class"
       },
       {
@@ -44825,7 +44915,19 @@
               ]
             }
           }
-        ]
+        ],
+        "spellcasting": {
+          "extend": {
+            "source": "initiate-warden",
+            "optional": true,
+            "proficiencyIncreases": [
+              {
+                "level": 17,
+                "rank": "master"
+              }
+            ]
+          }
+        }
       },
       {
         "id": "medium-armor-expertise",
@@ -45032,7 +45134,19 @@
         "level": 9,
         "traits": [
           "ranger"
-        ]
+        ],
+        "spellcasting": {
+          "extend": {
+            "source": "initiate-warden",
+            "optional": true,
+            "proficiencyIncreases": [
+              {
+                "level": 9,
+                "rank": "expert"
+              }
+            ]
+          }
+        }
       },
       {
         "id": "ranger-weapon-expertise",
