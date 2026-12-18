@@ -455,7 +455,7 @@ DEFINITION_FIELDS = {
     "creatureTypes": VOCABULARY_FIELDS,
     # A material may declare labels (its rarity is read from them) and, on each grade, what an object, a weapon, armor and
     # each kind of shield made of it are (ADR 0376); the engine validates the grade members.
-    "specialMaterials": ("id", "appliesTo", "labels", "grades"),
+    "specialMaterials": ("id", "appliesTo", "labels", "immunity", "grades"),
     # A setting slot stands for a place or group of a game's setting. It carries no rules; its presentation name
     # is the generic fallback phrase a host shows when no game binds the slot.
     "settingSlots": ("id", "kind"),

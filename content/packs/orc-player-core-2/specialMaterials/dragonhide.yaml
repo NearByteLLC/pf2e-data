@@ -3,10 +3,13 @@
 # the printed level and price per Bulk; leather and plate armor (the leather group takes leather and hide armor, the
 # plate group the armor usually made of plates) at the dragonhide armor entry's level and price, with the Hardness and
 # Hit Points of the material's standard items; and a buckler and the wooden and steel shields at the levels, prices,
-# Hardness and Hit Points of the dragonhide buckler and shield entries. A tower shield has no row, as printed. The object
-# application takes every gear item: which gear is normally made of leather or hide is the GM's call, and no member
-# names it. Not declared: the immunity to one damage type by dragon tradition, the armor's circumstance bonus, and the
-# thin items' Hardness and Hit Points, which the engine keeps for no item it makes; they are in the text.
+# Hardness and Hit Points of the dragonhide buckler and shield entries. A tower shield has no row, as printed. The
+# object application takes only the gear normally made of ordinary leather or hide, as the material prints: the
+# Player Core gear whose make is leather or hide (saddlebags, tack, a waterskin, a parrying scabbard and cold-weather
+# clothing of furs and hides), not a backpack, a book or other gear; a GM may allow others. Each item is immune to the
+# damage type of its dragon's tradition (ADR 0383): force (arcane), spirit (divine), mental (occult) or poison (primal),
+# chosen for the item. Not declared: the armor's circumstance bonus against that type, and the thin items' Hardness and
+# Hit Points, which the engine keeps for no item it makes; they are in the text. Dragonhide reduces no Bulk.
 id: dragonhide
 appliesTo:
 - gear
@@ -15,12 +18,24 @@ appliesTo:
 labels:
 - uncommon
 - precious
+immunity:
+  choose:
+  - force
+  - spirit
+  - mental
+  - poison
 grades:
 - grade: standard
   object:
     level: 8
     pricePerBulk:
       gold: 350
+    items:
+    - saddlebags
+    - tack
+    - waterskin
+    - parrying-scabbard
+    - cold-weather-clothing
   armor:
     level: 12
     price:
@@ -53,6 +68,12 @@ grades:
     level: 16
     pricePerBulk:
       gold: 6000
+    items:
+    - saddlebags
+    - tack
+    - waterskin
+    - parrying-scabbard
+    - cold-weather-clothing
   armor:
     level: 19
     price:
