@@ -1,4 +1,4 @@
-# Player Core p. 60. Grants Adopted Ancestry and a 1st-level ancestry feat slot. As with Adopted Ancestry, the builder gates ancestry feats
+# Player Core p. 60. Grants Adopted Ancestry, whose ancestry is this feat's own choice, and a 1st-level ancestry feat slot. As with Adopted Ancestry, the builder gates ancestry feats
 # by the ancestry's trait, so the host grants access to the adopted ancestry's feats.
 id: cultural-adaptability
 level: 5
@@ -7,9 +7,23 @@ traits:
 prerequisites:
 - kind: trait
   trait: halfling
+choices:
+- name: culturalAdaptabilityAncestry
+  kind: option
+  options:
+  - dwarf
+  - elf
+  - gnome
+  - goblin
+  - halfling
+  - human
+  - leshy
+  - orc
 grants:
 - kind: feat
   value: adopted-ancestry
+  bind:
+    adoptedAncestry: culturalAdaptabilityAncestry
 additionalFeats:
 - category: ancestry
   maxLevel: 1

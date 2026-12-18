@@ -1,4 +1,6 @@
 # Player Core 2 p. 99. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# The champion's reaction is every champion's with the cause; the archetype gains it with its Champion's
+# Reaction feat.
 id: swift-retribution
 level: 18
 traits:
@@ -10,8 +12,12 @@ prerequisites:
     class: champion
   - kind: feat
     feat: champion-dedication
-- kind: feat
-  feat: champions-reaction
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champions-reaction
 category: class
 presentation:
   name: Swift Retribution

@@ -1,4 +1,5 @@
-# Player Core p. 86. Multilingual's two languages are answered as the granted feat's own choice.
+# Player Core p. 86. The granted Multilingual's languages are this background's own choice, bound to the feat's, so a
+# second Multilingual taken later answers its own.
 id: emissary
 choices:
 - name: emissaryBoost
@@ -15,9 +16,25 @@ choices:
 - name: emissaryLore
   kind: lore
   applies: lore
+- name: emissaryLanguages
+  kind: language
+  count:
+    of:
+      rankOf: society
+    steps:
+    - from: master
+      value: 3
+    - from: legendary
+      value: 4
+    otherwise: 2
+  applies: language
+  options:
+  - empyrean
 grants:
 - kind: feat
   value: multilingual
+  bind:
+    multilingualLanguages: emissaryLanguages
 boosts: []
 skills:
 - society

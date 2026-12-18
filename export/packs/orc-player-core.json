@@ -21527,12 +21527,39 @@
             "name": "emissaryLore",
             "kind": "lore",
             "applies": "lore"
+          },
+          {
+            "name": "emissaryLanguages",
+            "kind": "language",
+            "count": {
+              "of": {
+                "rankOf": "society"
+              },
+              "steps": [
+                {
+                  "from": "master",
+                  "value": 3
+                },
+                {
+                  "from": "legendary",
+                  "value": 4
+                }
+              ],
+              "otherwise": 2
+            },
+            "applies": "language",
+            "options": [
+              "empyrean"
+            ]
           }
         ],
         "grants": [
           {
             "kind": "feat",
-            "value": "multilingual"
+            "value": "multilingual",
+            "bind": {
+              "multilingualLanguages": "emissaryLanguages"
+            }
           }
         ],
         "boosts": [],
@@ -27973,6 +28000,32 @@
           "firstLevelOnly": true,
           "retrainable": false
         },
+        "choices": [
+          {
+            "name": "angelkinLanguages",
+            "kind": "language",
+            "count": {
+              "of": {
+                "rankOf": "society"
+              },
+              "steps": [
+                {
+                  "from": "master",
+                  "value": 3
+                },
+                {
+                  "from": "legendary",
+                  "value": 4
+                }
+              ],
+              "otherwise": 2
+            },
+            "applies": "language",
+            "options": [
+              "empyrean"
+            ]
+          }
+        ],
         "grants": [
           {
             "kind": "proficiency",
@@ -27984,7 +28037,10 @@
           },
           {
             "kind": "feat",
-            "value": "multilingual"
+            "value": "multilingual",
+            "bind": {
+              "multilingualLanguages": "angelkinLanguages"
+            }
           }
         ],
         "category": "ancestry"
@@ -30656,10 +30712,29 @@
             "trait": "halfling"
           }
         ],
+        "choices": [
+          {
+            "name": "culturalAdaptabilityAncestry",
+            "kind": "option",
+            "options": [
+              "dwarf",
+              "elf",
+              "gnome",
+              "goblin",
+              "halfling",
+              "human",
+              "leshy",
+              "orc"
+            ]
+          }
+        ],
         "grants": [
           {
             "kind": "feat",
-            "value": "adopted-ancestry"
+            "value": "adopted-ancestry",
+            "bind": {
+              "adoptedAncestry": "culturalAdaptabilityAncestry"
+            }
           }
         ],
         "additionalFeats": [

@@ -1,6 +1,8 @@
 # Player Core p. 79. A lineage feat: taken only at 1st level, never retrained, and one to a character. Trains Society
 # (another skill if already trained, by the overlap rule), teaches Empyrean, and grants Multilingual. The printed
 # sentence names a plane, which is Reserved Material; the plane is left out.
+# The granted Multilingual's languages are this feat's own choice, bound to the feat's, so a second Multilingual taken
+# later answers its own.
 id: angelkin
 level: 1
 traits:
@@ -13,6 +15,21 @@ limits:
   uniqueTrait: lineage
   firstLevelOnly: true
   retrainable: false
+choices:
+- name: angelkinLanguages
+  kind: language
+  count:
+    of:
+      rankOf: society
+    steps:
+    - from: master
+      value: 3
+    - from: legendary
+      value: 4
+    otherwise: 2
+  applies: language
+  options:
+  - empyrean
 grants:
 - kind: proficiency
   value: society
@@ -20,6 +37,8 @@ grants:
   value: empyrean
 - kind: feat
   value: multilingual
+  bind:
+    multilingualLanguages: angelkinLanguages
 category: ancestry
 presentation:
   name: Angelkin

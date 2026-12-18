@@ -40449,10 +40449,6 @@
           {
             "kind": "feat",
             "feat": "bone-magic"
-          },
-          {
-            "kind": "feat",
-            "feat": "bone-magic"
           }
         ],
         "choices": [
@@ -40775,10 +40771,6 @@
           {
             "kind": "trait",
             "trait": "ratfolk"
-          },
-          {
-            "kind": "feat",
-            "feat": "ratspeak"
           },
           {
             "kind": "feat",
@@ -42288,10 +42280,6 @@
           {
             "kind": "trait",
             "trait": "dragonblood"
-          },
-          {
-            "kind": "feat",
-            "feat": "draconic-aspect"
           },
           {
             "kind": "feat",
@@ -46737,10 +46725,6 @@
           {
             "kind": "feat",
             "feat": "breath-of-the-dragon"
-          },
-          {
-            "kind": "feat",
-            "feat": "breath-of-the-dragon"
           }
         ],
         "category": "ancestry"
@@ -46778,10 +46762,6 @@
           {
             "kind": "trait",
             "trait": "lizardfolk"
-          },
-          {
-            "kind": "feat",
-            "feat": "bone-magic"
           },
           {
             "kind": "feat",
@@ -47524,10 +47504,6 @@
           {
             "kind": "trait",
             "trait": "tengu"
-          },
-          {
-            "kind": "feat",
-            "feat": "long-nosed-form"
           },
           {
             "kind": "feat",
@@ -49760,10 +49736,6 @@
           {
             "kind": "feat",
             "feat": "eat-fortune"
-          },
-          {
-            "kind": "feat",
-            "feat": "eat-fortune"
           }
         ],
         "category": "ancestry"
@@ -50605,10 +50577,6 @@
           {
             "kind": "trait",
             "trait": "dragonblood"
-          },
-          {
-            "kind": "feat",
-            "feat": "breath-of-the-dragon"
           },
           {
             "kind": "feat",
@@ -53207,11 +53175,25 @@
             "rank": "expert"
           }
         ],
+        "choices": [
+          {
+            "name": "packStalkerTerrain",
+            "kind": "option",
+            "options": [
+              "rubble",
+              "snow",
+              "underbrush"
+            ]
+          }
+        ],
         "grants": [
           {
             "kind": "feat",
             "value": "terrain-stalker",
-            "waivesPrerequisites": true
+            "waivesPrerequisites": true,
+            "bind": {
+              "terrainStalkerTerrain": "packStalkerTerrain"
+            }
           }
         ],
         "category": "ancestry"
@@ -54673,10 +54655,6 @@
           {
             "kind": "feat",
             "feat": "cheek-pouches"
-          },
-          {
-            "kind": "feat",
-            "feat": "cheek-pouches"
           }
         ],
         "category": "ancestry"
@@ -55844,10 +55822,6 @@
           {
             "kind": "feat",
             "feat": "wall-jump"
-          },
-          {
-            "kind": "feat",
-            "feat": "wall-jump"
           }
         ],
         "category": "ancestry"
@@ -56981,8 +56955,17 @@
             "classOption": "blessed-shield"
           },
           {
-            "kind": "feat",
-            "feat": "champions-reaction"
+            "kind": "any",
+            "requirements": [
+              {
+                "kind": "class",
+                "class": "champion"
+              },
+              {
+                "kind": "feat",
+                "feat": "champions-reaction"
+              }
+            ]
           },
           {
             "kind": "feat",
@@ -57069,10 +57052,6 @@
           {
             "kind": "trait",
             "trait": "ratfolk"
-          },
-          {
-            "kind": "feat",
-            "feat": "overcrowd"
           },
           {
             "kind": "feat",
@@ -57505,10 +57484,6 @@
           {
             "kind": "trait",
             "trait": "tengu"
-          },
-          {
-            "kind": "feat",
-            "feat": "soaring-flight"
           },
           {
             "kind": "feat",
@@ -59481,8 +59456,17 @@
             ]
           },
           {
-            "kind": "feat",
-            "feat": "champions-reaction"
+            "kind": "any",
+            "requirements": [
+              {
+                "kind": "class",
+                "class": "champion"
+              },
+              {
+                "kind": "feat",
+                "feat": "champions-reaction"
+              }
+            ]
           }
         ],
         "category": "class"
@@ -60237,10 +60221,6 @@
           {
             "kind": "feat",
             "feat": "tengu-feather-fan"
-          },
-          {
-            "kind": "feat",
-            "feat": "tengu-feather-fan"
           }
         ],
         "category": "ancestry"
@@ -60745,10 +60725,6 @@
           {
             "kind": "trait",
             "trait": "dragonblood"
-          },
-          {
-            "kind": "feat",
-            "feat": "dragons-flight"
           },
           {
             "kind": "feat",
@@ -62249,10 +62225,6 @@
           {
             "kind": "trait",
             "trait": "tengu"
-          },
-          {
-            "kind": "feat",
-            "feat": "tengu-feather-fan"
           },
           {
             "kind": "feat",

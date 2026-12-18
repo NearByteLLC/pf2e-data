@@ -1,6 +1,8 @@
 # Player Core 2 p. 97. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
 # is not declared: it answers an attack that triggers both Shield Block and the champion's reaction at once, and
 # declaring it needs a reaction that runs both, which no program does.
+# The champion's reaction is every champion's with the cause; the archetype gains it with its Champion's
+# Reaction feat.
 id: shield-of-reckoning
 level: 10
 traits:
@@ -14,8 +16,12 @@ prerequisites:
     feat: champion-dedication
 - kind: classOption
   classOption: blessed-shield
-- kind: feat
-  feat: champions-reaction
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champions-reaction
 - kind: feat
   feat: shield-warden-champion
 category: class

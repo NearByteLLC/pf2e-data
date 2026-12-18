@@ -1,5 +1,5 @@
-# Player Core 2 p. 18. Grants the Terrain Stalker skill feat, waiving its prerequisites; the terrain is the player’s
-# answer. Not declared: extending its effect to allies within 10 feet.
+# Player Core 2 p. 18. Grants the Terrain Stalker skill feat, waiving its prerequisites; the terrain is this feat's own
+# choice. Not declared: extending its effect to allies within 10 feet.
 id: pack-stalker
 level: 5
 traits:
@@ -10,10 +10,19 @@ prerequisites:
 - kind: training
   statistic: stealth
   rank: expert
+choices:
+- name: packStalkerTerrain
+  kind: option
+  options:
+  - rubble
+  - snow
+  - underbrush
 grants:
 - kind: feat
   value: terrain-stalker
   waivesPrerequisites: true
+  bind:
+    terrainStalkerTerrain: packStalkerTerrain
 category: ancestry
 presentation:
   name: Pack Stalker
