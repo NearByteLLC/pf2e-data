@@ -1,0 +1,161 @@
+# generated
+# Monster Core p. 156. Printed statistics; what no member carries is in the description as the printed line.
+id: jann
+level: 4
+traits:
+- air
+- earth
+- elemental
+- fire
+- genie
+- metal
+- water
+- wood
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 2
+  intelligence: 3
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 11
+  armorClass: 20
+  fortitude: 10
+  reflex: 10
+  will: 13
+  acrobatics: 8
+  arcana: 10
+  crafting: 8
+  deception: 7
+  survival: 11
+speedFeet: 25
+speeds:
+  fly: 15
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: wood-elemental-language
+- settingSlot: earth-elemental-language
+- settingSlot: fire-elemental-language
+- settingSlot: air-elemental-language
+- settingSlot: metal-elemental-language
+- settingSlot: water-elemental-language
+startingItems:
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: scimitar
+  definition:
+    packId: orc-player-core
+    id: scimitar
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: scimitar
+  weapon: scimitar
+  attackModifier: 14
+  damageModifier: 7
+  riders:
+  - jann-all-made-one
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - magical
+  riders:
+  - jann-all-made-one
+- key: composite-shortbow
+  weapon: composite-shortbow
+  attackModifier: 12
+  damageModifier: 5
+  riders:
+  - jann-all-made-one
+grants:
+- kind: feature
+  value: jann-commanding-presence
+- kind: feature
+  value: jann-elemental-resistance
+- kind: action
+  value: jann-all-made-one
+- kind: action
+  value: jann-change-shape
+- kind: action
+  value: jann-wanderers-wish
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 21
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Jann
+  slug: jann
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** composite shortbow (20 arrows)
+
+    **Resistances** elemental resistance 5
+
+    **Ranged** [one-action] composite shortbow +12 (deadly d10, propulsive, range increment 60 feet, reload 0), **Damage** 1d6+5 piercing plus All Made One
+
+    **Arcane Innate Spells** *interplanar teleport* (to Astral Plane, Elemental Planes, or the Universe only)

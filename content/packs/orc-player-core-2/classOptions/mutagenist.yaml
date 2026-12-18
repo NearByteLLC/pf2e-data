@@ -1,0 +1,36 @@
+# Player Core 2 p. 61. Two common 1st-level mutagens join the formula book, which the host keeps. Spring 2025 errata:
+# the field vials suppress a drawback for 1 minute. The field benefit, the temporary Hit Points when you use a
+# mutagen, is the granted feature `mutagenist-field-benefit`, which answers an item activation. Not declared: the
+# field vials, which the host applies. Grants the field’s discoveries at 5th, 11th, and 13th level.
+id: mutagenist
+grants:
+- kind: feature
+  value: mutagenist-field-benefit
+- kind: feature
+  value: mutagenist-field-discovery
+  when:
+    kind: level
+    minimum: 5
+- kind: feature
+  value: mutagenist-advanced-vials
+  when:
+    kind: level
+    minimum: 11
+- kind: feature
+  value: mutagenist-greater-field-discovery
+  when:
+    kind: level
+    minimum: 13
+class: alchemist
+choice: researchField
+presentation:
+  name: Mutagenist
+  slug: mutagenist
+  description: |-
+    You focus on bizarre mutagenic transformations that sacrifice one aspect of a creature’s physical or psychological being in order to strengthen another.
+
+    **Formulas** Two common 1st-level alchemical mutagens.
+
+    **Field Benefit** When you use a mutagen, you gain a number of temporary Hit Points equal to your Intelligence modifier (minimum 0) plus half your level. These temporary Hit Points last for 1 minute or until the mutagen’s duration expires, whichever comes first. You can’t gain temporary HP from drinking a mutagen again for 1 minute.
+
+    **Field Vials** You can drink the contents of one your versatile vials to suppress the drawback you take from one mutagen currently affecting you for 1 minute. A vial used this way loses the acid, bomb, and splash traits and gains the elixir trait. If you have more than one drawback due to Combine Elixirs or a similar ability, drinking the vial suppresses one drawback of your choice.

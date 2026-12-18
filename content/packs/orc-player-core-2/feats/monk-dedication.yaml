@@ -1,0 +1,45 @@
+# Player Core 2 p. 179. Trains unarmed attacks, the monk class DC, and Acrobatics or Athletics (another skill when the
+# answer is already trained, by the overlap rule), and grants the powerful fist class feature. Refused to a monk.
+# Training in spell attack modifier and spell DC comes with the qi spells source of the Qi Spells feat, which is
+# trained.
+id: monk-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: attribute
+  attribute: strength
+  minimum: 2
+- kind: attribute
+  attribute: dexterity
+  minimum: 2
+- kind: not
+  requirement:
+    kind: class
+    class: monk
+choices:
+- name: monkDedicationSkill
+  kind: skill
+  applies: training
+  options:
+  - acrobatics
+  - athletics
+proficiencyIncreases:
+- level: 2
+  weaponCategory: unarmed
+  rank: trained
+- level: 2
+  statistic: classDc
+  class: monk
+  rank: trained
+grants:
+- kind: feature
+  value: powerful-fist
+category: archetype
+presentation:
+  name: Monk Dedication
+  slug: monk-dedication
+  description: |-
+    You become trained in unarmed attacks and gain the powerful fist class feature. You become trained in your choice of Acrobatics or Athletics; if you’re already trained in both of these skills, you become trained in a skill of your choice. You become trained in monk class DC; if you later gain a qi spell from a monk class feat, you also become trained in spell attack modifier and spell DC.

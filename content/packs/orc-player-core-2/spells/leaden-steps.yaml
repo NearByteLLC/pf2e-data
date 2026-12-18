@@ -1,0 +1,44 @@
+# Player Core 2 p. 247. Carried for spell lists, builds, and its stat-block text: the cast reports `leaden-steps` to the
+# host, which runs the spell.
+id: leaden-steps
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- metal
+- morph
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: leaden-steps
+presentation:
+  name: Leaden Steps
+  slug: leaden-steps
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You partially transform a foe’s feet into unwieldy slabs of metal, slowing their steps. The target attempts a Fortitude saving throw.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is encumbered and has weakness 2 to electricity until the end of your next turn. The spell can’t be sustained.
+
+    **Failure** The target is encumbered and has weakness 2 to electricity.
+
+    **Critical Failure** The target is encumbered and has weakness 3 to electricity.
+
+    **Heightened (+1)** The weakness increases by 1.

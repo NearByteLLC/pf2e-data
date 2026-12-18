@@ -1,0 +1,22 @@
+# Player Core p. 71. Grants Terrain Expertise with its terrain fixed to underground, and Combat Climber. The book
+# grants both feats outright, so each grant waives the feat’s prerequisites.
+id: deep-orc
+prerequisites:
+- kind: ancestry
+  ancestry: orc
+
+grants:
+- kind: feat
+  value: terrain-expertise
+  answers:
+    terrainExpertiseTerrain:
+    - underground
+  waivesPrerequisites: true
+- kind: feat
+  value: combat-climber
+  waivesPrerequisites: true
+presentation:
+  name: Deep Orc
+  slug: deep-orc
+  description: |-
+    Your calloused hands and red eyes speak to a life spent in the deep darkness of mountain caverns, where you learned to battle on rocky cliffs and survive with minimal resources. You gain the Terrain Expertise skill feat for underground terrain and the Combat Climber skill feat.

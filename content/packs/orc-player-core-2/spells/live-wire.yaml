@@ -1,0 +1,43 @@
+# Player Core 2 p. 248. Carried for spell lists, builds, and its stat-block text: the cast reports `live-wire` to the
+# host, which runs the spell.
+id: live-wire
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- cantrip
+- concentrate
+- electricity
+- manipulate
+- metal
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: live-wire
+presentation:
+  name: Live Wire
+  slug: live-wire
+  description: |-
+    You conjure up a length of sharp copper filament humming with electrical current that strikes out at your foe. The wire deals 1d4 slashing damage and 1d4 electricity damage, depending on your spell attack roll against the target’s AC.
+
+    **Critical Success** The target takes double damage and 1d4 persistent electricity damage.
+
+    **Success** The target takes full damage.
+
+    **Failure** The target takes the electricity damage, but not the slashing damage.
+
+    **Critical Failure** The target is unaffected.
+
+    **Heightened (+2)** The slashing damage, initial electricity damage, and persistent electricity damage on a critical hit each increase by 1d4.

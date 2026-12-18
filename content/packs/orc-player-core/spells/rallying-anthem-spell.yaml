@@ -1,0 +1,33 @@
+# Player Core p. 371. Carried for spell lists, builds, and its stat-block text: the cast reports `rallying-anthem-spell`
+# to the host, which runs the spell.
+id: rallying-anthem-spell
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- cantrip
+- composition
+- concentrate
+- emotion
+- mental
+cast:
+  variants:
+  - actions: 1
+area:
+  kind: emanation
+  sizeFeet: 60
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: rallying-anthem-spell
+presentation:
+  name: Rallying Anthem
+  slug: rallying-anthem-spell
+  description: |-
+    Your song moves allies to protect themselves more effectively. You and all allies in the area gain a +1 status bonus to AC and saving throws, as well as resistance equal to half the spell’s rank to physical damage.

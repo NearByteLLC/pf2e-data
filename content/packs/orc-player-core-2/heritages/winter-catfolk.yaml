@@ -1,0 +1,19 @@
+# Player Core 2 p. 9. The environmental cold step is left to the host.
+id: winter-catfolk
+prerequisites:
+- kind: ancestry
+  ancestry: catfolk
+effects:
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Winter Catfolk
+  slug: winter-catfolk
+  description: |-
+    You have a thick coat of fur that protects you from the cold. You gain cold resistance equal to half your level (minimum 1). You treat environmental cold effects as if they were one step less extreme (incredible cold becomes extreme, extreme cold becomes severe, and so on).

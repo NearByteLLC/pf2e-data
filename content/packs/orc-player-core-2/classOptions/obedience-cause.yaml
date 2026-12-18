@@ -1,0 +1,36 @@
+# Player Core 2 p. 93. Grants the champion's reaction Iron Command.
+# Declares the extra spirit damage on the champion's Strikes against the creature Iron Command was used against (1, then 2
+# at 9th level and 3 at 16th, until the end of the champion's next turn): the reaction marks that creature, and this reads
+# the mark. Not declared: that the damage gains the holy or unholy trait.
+id: obedience-cause
+grants:
+- kind: action
+  value: iron-command
+class: champion
+choice: cause
+effects:
+- kind: grantStrikeDamage
+  flat:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 9
+      value: 2
+    - from: 16
+      value: 3
+    otherwise: 1
+  damageType: spirit
+  where:
+    kind: targetEffect
+    source: iron-command
+    creator: self
+presentation:
+  name: Obedience
+  slug: obedience-cause
+  description: |-
+    Society is ordered with good reason, and people should conduct themselves as appropriate for their proper place.
+
+    **Edicts** enforce proper hierarchies, topple illegitimate hierarchies, lead when you’re the most suited to the task
+
+    **Anathema** let one who is lesser than you wield power over you or lead you

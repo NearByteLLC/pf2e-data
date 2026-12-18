@@ -1,0 +1,198 @@
+# Player Core 2 pp. 71-73. Strength is the class's key attribute. The instinct is the class option chosen at 1st level; the
+# class feats are the barbarian-trait feats. Not declared: the instincts' anathema (a behavior the host holds the
+# character to).
+id: barbarian
+traits:
+- barbarian
+featTrait: barbarian
+choices:
+- name: barbarianSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 3
+    minimum: 3
+  applies: training
+hitPoints: 12
+keyAttribute:
+- strength
+proficiencies:
+- statistic: perception
+  rank: expert
+- statistic: fortitude
+  rank: expert
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: expert
+- statistic: athletics
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: martial
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: medium
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - rage-feature
+  - quick-tempered-feature
+  - instinct
+- level: 3
+  features:
+  - furious-footfalls
+- level: 5
+  features:
+  - brutality
+- level: 7
+  features:
+  - juggernaut
+  - barbarian-weapon-specialization
+- level: 9
+  features:
+  - raging-resistance
+  - barbarian-reflex-expertise
+- level: 11
+  features:
+  - mighty-rage
+- level: 13
+  features:
+  - greater-juggernaut
+  - barbarian-medium-armor-expertise
+  - barbarian-weapon-mastery
+- level: 15
+  features:
+  - barbarian-greater-weapon-specialization
+  - indomitable-will
+- level: 17
+  features:
+  - barbarian-perception-mastery
+  - revitalizing-rage
+- level: 19
+  features:
+  - barbarian-armor-mastery
+  - devastator
+proficiencyIncreases:
+- level: 5
+  weaponCategory: simple
+  rank: expert
+- level: 5
+  weaponCategory: martial
+  rank: expert
+- level: 5
+  weaponCategory: unarmed
+  rank: expert
+- level: 7
+  statistic: fortitude
+  rank: master
+- level: 9
+  statistic: reflex
+  rank: expert
+- level: 11
+  statistic: classDc
+  rank: expert
+- level: 13
+  statistic: fortitude
+  rank: legendary
+- level: 13
+  armorCategory: light
+  rank: expert
+- level: 13
+  armorCategory: medium
+  rank: expert
+- level: 13
+  armorCategory: unarmored
+  rank: expert
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 13
+  weaponCategory: martial
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 15
+  statistic: will
+  rank: master
+- level: 17
+  statistic: perception
+  rank: master
+- level: 19
+  armorCategory: light
+  rank: master
+- level: 19
+  armorCategory: medium
+  rank: master
+- level: 19
+  armorCategory: unarmored
+  rank: master
+- level: 19
+  statistic: classDc
+  rank: master
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: instinct
+  level: 1
+presentation:
+  name: Barbarian
+  slug: barbarian

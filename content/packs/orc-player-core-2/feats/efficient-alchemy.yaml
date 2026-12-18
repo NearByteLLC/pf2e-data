@@ -1,0 +1,25 @@
+# Player Core 2 p. 64. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. The errata
+# prerequisite, advanced alchemy, is the class feature every alchemist has, which the class prerequisite covers. The
+# number of items advanced alchemy creates, 6 plus the Intelligence modifier, is read by each free action of the
+# feature advanced-alchemy-items (an item is offered only while this feat allows that many). Not declared: doubling the
+# batch of a Craft during downtime. Its alchemist prerequisite also admits the alchemist dedication, whose class feat
+# slots take alchemist feats; a character with the dedication and no advanced alchemy is given no items by it.
+id: efficient-alchemy
+level: 4
+traits:
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+category: class
+presentation:
+  name: Efficient Alchemy
+  slug: efficient-alchemy
+  description: |-
+    Thanks to the time you’ve spent studying and experimenting, you know how to scale your formulas into larger batches that don’t require any additional attention. Increase the number of items you can create each day with advanced alchemy to 6 + your Intelligence modifier.
+
+    In addition, when you Craft alchemical consumables during downtime, you can produce twice as many alchemical items in a single batch without spending additional preparatory time. For instance, if you are creating elixirs of life, you can craft up to eight elixirs in a single batch using downtime, rather than four. This doesn’t change the amount of alchemical reagents or other ingredients required to craft each item, nor does it change your rate of progress for days past the base downtime spent.

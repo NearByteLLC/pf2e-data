@@ -1,0 +1,28 @@
+# Player Core 2 p. 44. Uncommon. A versatile heritage open to any ancestry: the dragonblood trait, which opens the
+# dragonblood feats, and a success on a save against a fear effect becomes a critical success. Draconic needs no
+# declaration as a language option, because it carries no access token and a language choice takes any such language.
+# Dragonblood feats require the dragonblood trait.
+id: dragonblood
+traits:
+- dragonblood
+creatureTraits:
+- dragonblood
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - fear
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Dragonblood
+  slug: dragonblood
+  description: You’re descended in some way from a dragon. Your physical features might show this outwardly, with a pair of draconic horns, patches of scaly skin, or even a tail, or you might develop an internal reserve of draconic power. You gain the dragonblood trait, in addition to the traits from your ancestry. Add Draconic to your ancestry’s list of additional languages (allowing you to choose it as a language if your Intelligence modifier is positive). When you roll a success on a saving throw against a fear effect, you get a critical success instead. You can choose from dragonblood feats and feats from your ancestry whenever you gain an ancestry feat.

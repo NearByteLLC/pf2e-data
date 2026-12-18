@@ -1,0 +1,17 @@
+# Player Core 2 p. 133. Declares the cursebound condition’s maximum of 3 (the printed text is carried too), so a
+# cursebound ability is refused at cursebound 3.
+id: major-curse
+level: 11
+traits:
+- oracle
+effects:
+- kind: modify
+  fact: conditionMaximum
+  key: cursebound
+  mode: atLeast
+  value: 3
+presentation:
+  name: Major Curse
+  slug: major-curse
+  description: |-
+    You’ve learned to better tolerate the conflicting powers wreaking havoc on your body. The maximum cursebound value you can have increases from cursebound 2 to cursebound 3.

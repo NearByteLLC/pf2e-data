@@ -1,0 +1,33 @@
+# Player Core p. 374. Carried for spell lists, builds, and its stat-block text: the cast reports `cry-of-destruction` to
+# the host, which runs the spell.
+id: cry-of-destruction
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- manipulate
+- sonic
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: cone
+  sizeFeet: 15
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: cry-of-destruction
+presentation:
+  name: Cry of Destruction
+  slug: cry-of-destruction
+  description: |-
+    Your voice booms, smashing what’s in front of you. Each creature and unattended object in the area takes 1d8 sonic damage. If you already dealt damage to an enemy this turn with a Strike or spell, increase the damage dice from this spell to d12s.
+
+    **Heightened (+1)** The damage increases by 1d8.

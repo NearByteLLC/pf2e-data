@@ -1,0 +1,26 @@
+# Player Core 2 p. 118. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants
+# its stance action, dragon-stance-action, which carries the stance rule as far as the engine expresses it.
+id: dragon-stance
+level: 1
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+grants:
+- kind: action
+  value: dragon-stance-action
+category: class
+presentation:
+  name: Dragon Stance
+  slug: dragon-stance
+  description: |-
+    **Requirements** You are unarmored.
+
+    You enter the stance of a dragon and make powerful leg strikes like a lashing dragon’s tail. You can make dragon tail attacks that deal 1d10 bludgeoning damage. They are in the brawling group and have the backswing, nonlethal, and unarmed traits.
+
+    While in Dragon Stance, you can ignore the first square of difficult terrain while Striding.

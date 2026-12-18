@@ -1,0 +1,42 @@
+# Player Core 2 p. 52. A rare background. The Lore is about the deity who blessed the character, or the GM's choice: the
+# subject is an open choice. The printed example of a deity's Lore names a deity and is dropped (eng/reserved-terms.txt).
+# Not declared: the guidance blessing (an at-will divine innate spell, or a similar blessing the GM determines).
+# The book trains no skill, and a background must declare a skill source: a training choice with a count of zero asks for
+# no answer and trains nothing.
+id: blessed
+traits:
+- rare
+choices:
+- name: blessedBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - wisdom
+  - charisma
+- name: blessedFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: blessedLore
+  kind: lore
+  applies: lore
+- name: blessedSkill
+  kind: skill
+  count:
+    of: level
+    times: 0
+    minimum: 0
+    maximum: 0
+  applies: training
+boosts: []
+skills: []
+presentation:
+  name: Blessed
+  slug: blessed
+  description: |-
+    You have been blessed by a divinity. For an unknown reason, and irrespective of your actual beliefs, a deity has granted you a boon to use for good or ill. Your blessing grants wisdom and insight to aid you in your struggles. You may or may not even know the identity of the being who blessed you, and the blessing might come with a cost you discover later on.
+
+    Choose two attribute boosts. One must be to Wisdom or Charisma, and one is a free attribute boost.
+
+    You are trained in a Lore skill associated with the deity who blessed you if you know their identity, or else in a Lore skill of the GM’s choice if you don’t. Either you can cast *guidance* as a divine innate spell at will, or you gain a similar blessing determined by the GM.

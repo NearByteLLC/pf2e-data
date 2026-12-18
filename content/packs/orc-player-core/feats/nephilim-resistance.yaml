@@ -1,0 +1,69 @@
+# Player Core p. 80. Resistance 5 to the chosen energy type.
+id: nephilim-resistance
+level: 5
+traits:
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+choices:
+- name: nephilimResistanceType
+  kind: option
+  options:
+  - acid
+  - cold
+  - electricity
+  - fire
+  - sonic
+effects:
+- kind: modify
+  fact: resistance
+  key: acid
+  mode: atLeast
+  value: 5
+  when:
+    kind: choice
+    name: nephilimResistanceType
+    is: acid
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value: 5
+  when:
+    kind: choice
+    name: nephilimResistanceType
+    is: cold
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value: 5
+  when:
+    kind: choice
+    name: nephilimResistanceType
+    is: electricity
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value: 5
+  when:
+    kind: choice
+    name: nephilimResistanceType
+    is: fire
+- kind: modify
+  fact: resistance
+  key: sonic
+  mode: atLeast
+  value: 5
+  when:
+    kind: choice
+    name: nephilimResistanceType
+    is: sonic
+category: ancestry
+presentation:
+  name: Nephilim Resistance
+  slug: nephilim-resistance
+  description: |-
+    You resist energy like your extraplanar predecessors. Choose one of the following energy damage types: acid, cold, electricity, fire, or sonic. You gain resistance 5 to that damage type. The damage type typically matches an extraplanar entity associated with your bloodline. For instance, an angelkin might choose resistance to cold, while a hellspawn might choose resistance to fire.

@@ -1,0 +1,88 @@
+# Player Core 2 pp. 149-152. Sets the sorcerer's spellcasting tradition to arcane, trains the two bloodline skills,
+# grants the sorcerous gift spells (each at its rank: the cantrip and 1st-rank spell at 1st level, the others at the
+# level the sorcerer first casts that rank), the initial bloodline spell as a focus spell, and the blood magic effect.
+# The introductory paragraph is left out. The gift cantrip is a one-answer cantrip choice, because a granted cantrip
+# joins the known spells and cannot be heightened; the source adds the answer to its cantrips and heightens it. Blood
+# magic (Imperious Defense) is declared as free actions the sorcerer is offered after Casting a Spell that is one of the
+# bloodline's sorcerous gifts cast from a spell slot or one of its bloodline spells cast with a Focus Point:
+# `blood-magic-imperial-armor` and `blood-magic-imperial-saves` (a +1 status bonus to Armor Class or to saving throws
+# until the start of the sorcerer's next turn). Not declared: that the choice is made before the spell resolves (it is
+# offered after the cast), and the target choice against a foe for a gift spell that is carried as text, which makes no
+# attack or save for the engine to read (only the self choice is offered for it).
+id: imperial-bloodline
+choices:
+- name: bloodlineCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - detect-magic
+grants:
+- kind: proficiency
+  value: arcana
+- kind: proficiency
+  value: society
+- kind: spell
+  value: force-barrage
+- kind: spell
+  value: dispel-magic
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: haste
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: translocate
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: scouting-eye
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: disintegrate
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: retrocognition
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: quandary
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: implosion
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: ancestral-memories
+- kind: feature
+  value: blood-magic-imperial
+- kind: action
+  value: blood-magic-imperial-armor
+- kind: action
+  value: blood-magic-imperial-saves
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: arcane
+presentation:
+  name: Imperial
+  slug: imperial-bloodline
+  description: |-
+    **Tradition** arcane; **Bloodline Skills** Arcana, Society
+
+    **Sorcerous Gifts** cantrip: *detect magic*; 1st: *force barrage*; 2nd: *dispel magic*; 3rd: *haste*; 4th: *translocate*; 5th: *scouting eye*; 6th: *disintegrate*; 7th: *retrocognition*; 8th: *quandary*; 9th: *implosion*
+
+    **Bloodline Spells** initial: *ancestral memories*; advanced: *extend blood magic*; greater: *arcane countermeasure*
+
+    **Blood Magic—Imperious Defense** Raw magic emanates from every cell in your body, protecting you. Until the start of your next turn, you gain your choice of either a +1 status bonus to AC or a +1 status bonus to saving throws.

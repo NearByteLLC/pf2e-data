@@ -1,0 +1,28 @@
+# Player Core p. 220. Requires a class that grants 8 Hit Points per level or fewer. Adds 3 Hit Points for each feat the
+# character holds from the ranger archetype: the count reads the dedication and the archetype's list and leaves out this
+# feat, which is on the list, so the value adds 3 for it.
+id: ranger-resiliency
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: classHitPoints
+  atMost: 8
+- kind: feat
+  feat: ranger-dedication
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value:
+    of:
+      definitionCount:
+        archetype: ranger-archetype
+    times: 3
+    plus: 3
+category: archetype
+presentation:
+  name: Ranger Resiliency
+  slug: ranger-resiliency
+  description: |-
+    You gain 3 additional Hit Points for each ranger archetype class feat you have. As you continue selecting ranger archetype class feats, you continue to gain additional Hit Points in this way.

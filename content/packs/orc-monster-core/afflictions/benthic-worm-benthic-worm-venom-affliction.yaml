@@ -1,0 +1,60 @@
+# generated
+# Monster Core p. 56. Benthic Worm.
+id: benthic-worm-benthic-worm-venom-affliction
+level: 15
+traits:
+- poison
+save: fortitude
+dc: 37
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 6
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Benthic Worm Venom
+  slug: benthic-worm-benthic-worm-venom-affliction

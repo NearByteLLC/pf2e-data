@@ -1,0 +1,60 @@
+# Player Core 2 p. 170. A 10-foot cone: a Fortitude save against the master's class DC. Not declared: the spell DC when
+# it is higher than the class DC.
+id: euphoric-breath-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- arcane
+- poison
+area:
+  kind: cone
+  sizeFeet: 10
+frequency:
+  period: hour
+effects:
+- kind: requestSave
+  defense: fortitude
+  classDc:
+    of: owner
+  criticalSuccess:
+    noEffect: true
+  success:
+    noEffect: true
+  failure:
+  - kind: applyCondition
+    condition: stupefied
+    value: 2
+    duration:
+      kind: rounds
+      amount:
+        count: 1
+        sides: 4
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+    duration:
+      kind: rounds
+      amount:
+        count: 1
+        sides: 4
+  criticalFailure:
+  - kind: applyCondition
+    condition: stupefied
+    value: 2
+    duration:
+      kind: minutes
+      amount: 1
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+    duration:
+      kind: minutes
+      amount: 1
+presentation:
+  name: Euphoric Breath
+  slug: euphoric-breath-action
+  description: |-
+    **Frequency** once per hour
+
+    The fey dragonet breathes euphoric gas in a 10-foot cone. Each creature in the area must attempt a Fortitude save against your class DC or spell DC, whichever is higher. A creature that fails its save is stupefied 2 and slowed 1 for 1d4 rounds; on a critical failure, the duration is 1 minute.

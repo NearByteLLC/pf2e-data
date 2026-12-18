@@ -1,0 +1,26 @@
+# Player Core p. 362. Carried for spell lists, builds, and its stat-block text: the cast reports `telekinetic-haul` to
+# the host, which runs the spell.
+id: telekinetic-haul
+rank: 5
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: telekinetic-haul
+presentation:
+  name: Telekinetic Haul
+  slug: telekinetic-haul
+  description: |-
+    **Targets** 1 unattended object of up to 80 Bulk with no dimension longer than 20 feet; **Duration** sustained up to 1 minute
+
+    You move the target up to 20 feet, potentially suspending it in midair. When you Sustain the spell, you can do so again, or you can shift your telekinetic focus to a different eligible target within range, moving it instead.

@@ -1,0 +1,33 @@
+# Player Core 2 p. 112. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants
+# the Surgical Shock action.
+id: surgical-shock
+level: 12
+traits:
+- attack
+- investigator
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: investigator
+  - kind: feat
+    feat: investigator-dedication
+- kind: classOption
+  classOption: forensic-medicine
+grants:
+- kind: action
+  value: surgical-shock-action
+category: class
+presentation:
+  name: Surgical Shock
+  slug: surgical-shock
+  description: |-
+    With a few well-placed jabs with your fist or weapon, you render your opponent disoriented or ungainly. Attempt a Medicine check against the Fortitude DC of a target within your reach. The result of your check determines the severity of the condition you inflict.
+
+    **Critical Success** The target is either clumsy 3 or stupefied 3 until the end of your next turn. The target is then immune to Surgical Shock for 1 hour.
+
+    **Success** As critical success, but the target is either clumsy 2 or stupefied 2.
+
+    **Failure** The target is minorly inconvenienced. You gain a +1 circumstance bonus to the next attack action you attempt against it before the end of your turn.
+
+    **Critical Failure** The target is unaffected and you overextend yourself, triggering reactions as if you had used a manipulate action.

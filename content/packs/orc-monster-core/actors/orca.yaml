@@ -1,0 +1,62 @@
+# generated
+# Monster Core p. 103. Printed statistics; what no member carries is in the description as the printed line.
+id: orca
+level: 5
+size: huge
+traits:
+- animal
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 5
+  intelligence: -4
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 14
+  reflex: 11
+  will: 12
+  athletics: 14
+  stealth: 13
+speedFeet: 0
+speeds:
+  swim: 60
+maximumHitPoints: 75
+senses:
+- kind: echolocation
+  acuity: precise
+  rangeFeet: 120
+- kind: lowLightVision
+  acuity: precise
+strikes:
+- key: jaws
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: orca-aquatic-echolocation
+- kind: feature
+  value: orca-deep-breath
+- kind: action
+  value: aquatic-ambush
+- kind: action
+  value: orca-breach
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Orca
+  slug: orca
+  description: |-
+    **Perception** aquatic echolocation 120 feet
+
+    **Aquatic Ambush** [one-action] 30 feet. An orca can travel no further than 5 feet onto land as part of an Aquatic Ambush. After it does so, it’s prone until it Crawls to return to the water.

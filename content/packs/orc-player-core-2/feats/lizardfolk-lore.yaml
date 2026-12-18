@@ -1,0 +1,36 @@
+# Player Core 2 p. 26. Fixed training in Survival, with Nature or Occultism chosen; the build asks for a substitute when
+# one is already trained (p. 84). Additional Lore is granted for Astrology or Lizardfolk, chosen.
+id: lizardfolk-lore
+level: 1
+traits:
+- lizardfolk
+prerequisites:
+- kind: trait
+  trait: lizardfolk
+choices:
+- name: lizardfolkLoreSkill
+  kind: skill
+  applies: training
+  options:
+  - nature
+  - occultism
+- name: lizardfolkLoreSubject
+  kind: lore
+  options:
+  - Astrology
+  - Lizardfolk
+grants:
+- kind: proficiency
+  value: survival
+- kind: feat
+  value: additional-lore
+  bind:
+    additionalLoreSubject: lizardfolkLoreSubject
+category: ancestry
+presentation:
+  name: Lizardfolk Lore
+  slug: lizardfolk-lore
+  description: |-
+    You listened carefully to the tales passed down among your community. You gain the trained proficiency rank in Survival and either Nature or Occultism. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for either Astrology Lore or Lizardfolk Lore.

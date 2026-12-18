@@ -1,0 +1,111 @@
+# generated
+# Monster Core p. 299. Printed statistics; what no member carries is in the description as the printed line.
+id: sea-serpent
+level: 12
+size: gargantuan
+traits:
+- animal
+- aquatic
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 22
+  armorClass: 35
+  fortitude: 25
+  reflex: 21
+  will: 21
+  acrobatics: 18
+  athletics: 26
+  stealth: 28
+speedFeet: 20
+speeds:
+  swim: 60
+maximumHitPoints: 210
+senses:
+- kind: darkvision
+  acuity: precise
+strikes:
+- key: jaws
+  attackModifier: 27
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 14
+  riders:
+  - grab
+- key: tail
+  attackModifier: 27
+  reachFeet: 30
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - agile
+  riders:
+  - grab
+- key: water-spout
+  attackModifier: 25
+  rangeIncrementFeet: 100
+  effectTraits:
+  - water
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - brutal
+  riders:
+  - sea-serpent-sea-serpent-algae
+grants:
+- kind: feature
+  value: sea-serpent-undetectable
+- kind: action
+  value: sea-serpent-capsize
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 10
+        flat: 14
+    dc: 32
+- kind: action
+  value: sea-serpent-sea-serpent-algae
+- kind: action
+  value: sea-serpent-spine-rake
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 10
+        flat: 6
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Sea Serpent
+  slug: sea-serpent
+  description: |-
+    **Skills** Athletics +26 (+28 to Swim)
+
+    **Constrict** [one-action] 1d10+14 bludgeoning, DC 32
+
+    **Swallow Whole** [one-action] Huge, 2d10+6 bludgeoning, Rupture 20
+
+    **Ranged** [one-action] water spout +25 (brutal, range increment 100 feet, water), **Damage** 2d6+12 bludgeoning plus sea serpent algae

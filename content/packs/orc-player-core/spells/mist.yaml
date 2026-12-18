@@ -1,0 +1,30 @@
+id: mist
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 20
+duration:
+  kind: minutes
+  amount: 1
+dismissible: true
+effects:
+- kind: createManifestation
+  manifestation: mist-cloud
+  anchor: caller
+  rangeFeet: 120
+presentation:
+  name: Mist
+  slug: mist
+  description: |-
+    You call forth a cloud of mist. All creatures within the mist become concealed, and all creatures outside the mist become concealed to creatures within it. You can Dismiss the cloud.

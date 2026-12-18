@@ -1,0 +1,76 @@
+# generated
+# Monster Core p. 249. Printed statistics; what no member carries is in the description as the printed line.
+id: larval-ofalth
+level: 4
+traits:
+- aberration
+attributes:
+  strength: 5
+  dexterity: 1
+  constitution: 3
+  intelligence: -2
+  wisdom: 1
+  charisma: -2
+statistics:
+  perception: 9
+  armorClass: 20
+  fortitude: 11
+  reflex: 9
+  will: 9
+  athletics: 13
+  stealth: 9
+speedFeet: 25
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- effectTrait: disease
+- poison
+- effectTrait: poison
+strikes:
+- key: claw
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 5
+  riders:
+  - larval-ofalth-wretched-weeps
+- key: leachate
+  attackModifier: 11
+  rangeIncrementFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: acid
+  damageModifier: 0
+  riders:
+  - larval-ofalth-wretched-weeps
+grants:
+- kind: feature
+  value: larval-ofalth-hide-in-filth
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 19
+- kind: action
+  value: larval-ofalth-shield-block
+- kind: action
+  value: larval-ofalth-wretched-weeps
+presentation:
+  name: Larval Ofalth
+  slug: larval-ofalth
+  description: |-
+    **Skills** Stealth +9 (+13 in trash and rubbish)
+
+    **AC** 22 with trash shield raised
+
+    **Stench** 30 feet, DC 19
+
+    **Ranged** [one-action] leachate +11 (range 20 feet), **Damage** 3d8 acid plus wretched weeps

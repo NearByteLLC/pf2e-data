@@ -1,0 +1,25 @@
+# Monster Core p. 358. Declared: one action that makes a swim move and then a melee Strike, with the target off-guard to
+# that Strike. Left to the host: the requirements (the monster is hiding in water and a creature that has not detected it
+# is within the listed distance, which stays in the creature's text), the extra 10 feet of movement, movement that leaves
+# the water onto land, and that the move is toward the creature the Strike is made against.
+id: aquatic-ambush
+cost:
+  kind: actions
+  amount: 1
+subordinateActions:
+  steps:
+  - kind: specialMovement
+    mode: swim
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    targetOffGuard: true
+presentation:
+  name: Aquatic Ambush
+  slug: aquatic-ambush
+  description: |-
+    **Requirements** The monster is hiding in water and a creature that hasn’t detected it is within the listed number of feet.
+
+    **Effect** The monster moves up to its swim Speed + 10 feet toward the triggering creature, traveling on water and on land. Once the creature is in reach, the monster makes a Strike against it. The creature is off-guard against this Strike.

@@ -1,0 +1,190 @@
+# generated
+# Monster Core p. 264. Printed statistics; what no member carries is in the description as the printed line.
+id: phoenix
+level: 15
+size: gargantuan
+traits:
+- rare
+- beast
+- fire
+- holy
+attributes:
+  strength: 6
+  dexterity: 7
+  constitution: 5
+  intelligence: 7
+  wisdom: 6
+  charisma: 6
+statistics:
+  perception: 27
+  armorClass: 36
+  fortitude: 27
+  reflex: 31
+  will: 28
+  acrobatics: 30
+  athletics: 27
+  diplomacy: 31
+  intimidation: 27
+  nature: 25
+speedFeet: 25
+speeds:
+  fly: 70
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: fire-elemental-language
+- settingSlot: air-elemental-language
+immunities:
+- fire
+weaknesses:
+- type: cold
+  value: 10
+- trait: unholy
+  value: 10
+strikes:
+- key: beak
+  attackModifier: 30
+  effectTraits:
+  - fire
+  reachFeet: 20
+  damage:
+    count: 1
+    sides: 12
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 3
+      sides: 8
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 10
+    persistent: true
+  traits:
+  - finesse
+  - magical
+- key: talon
+  attackModifier: 30
+  effectTraits:
+  - fire
+  reachFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 3
+      sides: 8
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 10
+    persistent: true
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: flame-jet
+  attackModifier: 30
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 40
+  damage:
+    count: 6
+    sides: 6
+  damageType: fire
+  damageModifier: 0
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 10
+    persistent: true
+grants:
+- kind: feature
+  value: phoenix-shroud-of-flame
+- kind: feature
+  value: phoenix-self-resurrection
+- kind: action
+  value: phoenix-flaming-strafe
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 39
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: everlight
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 6
+    uses: 1
+presentation:
+  name: Phoenix
+  slug: phoenix
+  description: |-
+    **Perception** detect magic, see the unseen
+
+    **HP** regeneration 20 (deactivated by cold or unholy), self-resurrection
+
+    **Ranged** [one-action] flame jet +30 (fire, range increment 40 feet), **Damage** 6d6 fire plus 2d10 persistent fire
+
+    **Primal Innate Spells** *detect magic* (Constant, 8)

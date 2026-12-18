@@ -1,0 +1,36 @@
+# Player Core p. 327. Carried for spell lists, builds, and its stat-block text: the cast reports `earthbind` to the
+# host, which runs the spell.
+id: earthbind
+rank: 3
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- earth
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: earthbind
+presentation:
+  name: Earthbind
+  slug: earthbind
+  description: |-
+    **Targets** 1 flying creature; **Duration** varies
+
+    Using the weight of earth, you hamper a target’s flight, with effects based on its Fortitude save. If the creature reaches the ground safely, it doesn’t take falling damage.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target falls safely up to 120 feet.
+
+    **Failure** The target falls safely up to 120 feet. If it hits the ground, it can’t Fly, *levitate*, or otherwise leave the ground for 1 round.
+
+    **Critical Failure** The target falls safely up to 120 feet. If it hits the ground, it can’t Fly, *levitate*, or otherwise leave the ground for 1 minute.

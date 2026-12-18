@@ -1,0 +1,41 @@
+# Player Core p. 149. A stance that holds Dueling Parry's +2 circumstance bonus to AC while its requirements are met; the
+# stance ends when they lapse. Dueling Riposte reads this stance as it reads Dueling Parry.
+id: dueling-dance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- fighter
+- stance
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 1
+  maximum: 1
+  hands: 1
+- kind: freeHands
+  minimum: 1
+upkeep:
+- kind: wieldedWeaponCount
+  minimum: 1
+  maximum: 1
+  hands: 1
+- kind: freeHands
+  minimum: 1
+effects:
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 2
+presentation:
+  name: Dueling Dance
+  slug: dueling-dance-action
+  description: |-
+    **Requirements** You are wielding a single one-handed melee weapon and hold nothing else in your hands.
+
+    Using a free hand as pivot and balance, you both attack and defend with your weapon. While you are in this stance, you constantly have the benefits of Dueling Parry.

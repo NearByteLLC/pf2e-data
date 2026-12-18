@@ -1,0 +1,77 @@
+# generated
+# Monster Core p. 327. Printed statistics; what no member carries is in the description as the printed line.
+id: tooth-fairy
+level: -1
+size: tiny
+traits:
+- fey
+attributes:
+  strength: -2
+  dexterity: 3
+  constitution: 0
+  intelligence: -1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 15
+  fortitude: 2
+  reflex: 7
+  will: 4
+  acrobatics: 5
+  stealth: 5
+  thievery: 6
+speedFeet: 10
+speeds:
+  fly: 25
+maximumHitPoints: 8
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: pliers
+  attackModifier: 7
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - disarm
+  - finesse
+  riders:
+  - tooth-fairy-tooth-tug
+grants:
+- kind: feature
+  value: tooth-fairy-plaque-burst
+- kind: action
+  value: tooth-fairy-tooth-tug
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 13
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Tooth Fairy
+  slug: tooth-fairy
+  description: |-
+    **Items** pliers

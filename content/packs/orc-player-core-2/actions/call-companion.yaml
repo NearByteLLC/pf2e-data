@@ -1,0 +1,20 @@
+# Player Core 2 p. 189. An exploration activity of one minute, carried for its stat-block text: the action reports
+# `call-companion` to the host, which runs it. Granted by Additional Companion, the feat that gives a second animal
+# companion; Beastmaster Dedication, which can also give one, does not grant it. Not declared: the two active companions
+# and the limit on Commanding them.
+id: call-companion
+cost:
+  kind: clock
+  minutes: 1
+traits:
+- exploration
+effects:
+- kind: reportInformation
+  topic: call-companion
+presentation:
+  name: Call Companion
+  slug: call-companion
+  description: |-
+    You spend 1 minute calling for a different animal companion, switching your active companion for another of your animal companions.
+
+    You can have up to two animal companions active at once. However, when you do, it’s slightly more difficult to Command them. If you don’t Command either of your companions, one of the two (your choice) can still use 1 action on your turn to Stride or Strike, per Mature Beastmaster Companion, but not both. When you Command an Animal, either choose one of the companions to take 2 actions, as normal, or else each companion can take 1 action to Stride or Strike. Either way, you can’t Command an Animal to make either companion act again until your next turn.

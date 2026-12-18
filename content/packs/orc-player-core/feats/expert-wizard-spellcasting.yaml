@@ -1,0 +1,43 @@
+# Player Core p. 223; the expert spellcasting benefits are on p. 215. Raises the wizard archetype's source to expert
+# and adds a 4th-rank slot at 12th level, a 5th-rank slot at 14th, and a 6th-rank slot at 16th.
+# The basic feat's rule that each new rank adds two spells to the spellbook is read as standing, so each new rank here adds two (the
+# repertoire rows).
+id: expert-wizard-spellcasting
+level: 12
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-wizard-spellcasting
+- kind: training
+  statistic: arcana
+  rank: master
+spellcasting:
+  extend:
+    source: wizard-dedication
+    slots:
+    - level: 12
+      rank: 4
+      count: 1
+    - level: 14
+      rank: 5
+      count: 1
+    - level: 16
+      rank: 6
+      count: 1
+    repertoire:
+    - level: 12
+      count: 2
+    - level: 14
+      count: 2
+    - level: 16
+      count: 2
+    proficiencyIncreases:
+    - level: 12
+      rank: expert
+category: archetype
+presentation:
+  name: Expert Wizard Spellcasting
+  slug: expert-wizard-spellcasting
+  description: |-
+    You gain the expert spellcasting benefits.

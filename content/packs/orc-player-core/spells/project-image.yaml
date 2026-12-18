@@ -1,0 +1,30 @@
+# Player Core p. 351. Carried for spell lists, builds, and its stat-block text: the cast reports `project-image` to the
+# host, which runs the spell.
+id: project-image
+rank: 7
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- illusion
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: project-image
+presentation:
+  name: Project Image
+  slug: project-image
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You project an illusory image of yourself. You must stay within range of the image, and if at any point you can’t see the image, the spell ends. Whenever you Cast a Spell other than one whose area is an emanation, you can cause the spell effect to originate from either yourself or the image. Because the image is an illusion, it can’t benefit from spells, though visual manifestations of the spell appear. The image has the same AC and saves as you. If it is hit by an attack or fails a save, the spell ends.
+
+    **Heightened (+2)** The maximum duration you can Sustain the spell increases to 10 minutes.

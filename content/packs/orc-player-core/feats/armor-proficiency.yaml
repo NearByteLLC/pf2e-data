@@ -1,0 +1,22 @@
+# Player Core p. 252. Trains light armor, and makes it expert at 13th level. Not declared: a later selection's medium and heavy armor,
+# because which armor a selection trains depends on the training the character already has; the host applies it.
+id: armor-proficiency
+level: 1
+traits:
+- general
+proficiencyIncreases:
+- level: 1
+  armorCategory: light
+  rank: trained
+- level: 13
+  armorCategory: light
+  rank: expert
+repeatable: true
+category: general
+presentation:
+  name: Armor Proficiency
+  slug: armor-proficiency
+  description: |-
+    You become trained in light armor. If you already were trained in light armor, you gain training in medium armor. If you were trained in both, you become trained in heavy armor. If you are at least 13th level, you become an expert in this armor type.
+
+    **Special** You can select this feat more than once. Each time, you become trained in the next type of armor, as detailed above.

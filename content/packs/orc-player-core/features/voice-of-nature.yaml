@@ -1,0 +1,29 @@
+# Player Core p. 126. The chosen feat is granted.
+id: voice-of-nature
+level: 1
+traits:
+- druid
+choices:
+- name: voiceOfNature
+  kind: option
+  options:
+  - animal-empathy
+  - plant-empathy
+grants:
+- kind: feat
+  value: animal-empathy
+  when:
+    kind: choice
+    name: voiceOfNature
+    is: animal-empathy
+- kind: feat
+  value: plant-empathy
+  when:
+    kind: choice
+    name: voiceOfNature
+    is: plant-empathy
+presentation:
+  name: Voice of Nature
+  slug: voice-of-nature
+  description: |-
+    You gain your choice of the Animal Empathy or Plant Empathy druid feat.

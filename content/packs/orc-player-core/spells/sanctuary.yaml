@@ -1,0 +1,37 @@
+# Player Core p. 355. Carried for spell lists, builds, and its stat-block text: the cast reports `sanctuary` to the
+# host, which runs the spell.
+id: sanctuary
+rank: 1
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: sanctuary
+presentation:
+  name: Sanctuary
+  slug: sanctuary
+  description: |-
+    **Range** touch
+
+    You ward a creature with protective energy that deters attacks. Creatures attempting to attack the target must attempt a Will save each time. If the target uses a hostile action, the spell ends.
+
+    **Critical Success** *Sanctuary* ends.
+
+    **Success** The creature can attempt its attack and any other attacks against the target this turn.
+
+    **Failure** The creature can’t attack the target and wastes the action. It can’t attempt further attacks against the target this turn.
+
+    **Critical Failure** The creature wastes the action and can’t attempt to attack the target for the rest of *sanctuary*’s duration.

@@ -1,0 +1,158 @@
+# generated
+# Monster Core p. 314. Printed statistics; what no member carries is in the description as the printed line.
+id: skulltaker
+level: 18
+size: huge
+traits:
+- uncommon
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 6
+  intelligence: 2
+  wisdom: 8
+  charisma: 7
+statistics:
+  perception: 33
+  armorClass: 42
+  fortitude: 31
+  reflex: 33
+  will: 35
+  acrobatics: 34
+  intimidation: 35
+  religion: 30
+  stealth: 32
+  lore:
+  - subject: Skeletal
+    value: 30
+speedFeet: 30
+speeds:
+  fly: 60
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: undead-language
+immunities:
+- bleed
+- cold
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: piercing
+  value: 15
+- type: slashing
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 35
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 3
+      sides: 6
+  riders:
+  - skulltaker-vitality-drain
+- key: claw
+  attackModifier: 35
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 14
+  traits:
+  - agile
+  - magical
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 3
+      sides: 6
+  riders:
+  - skulltaker-vitality-drain
+- key: bone-javelin
+  attackModifier: 33
+  rangeIncrementFeet: 100
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: skulltaker-skeletal-lore
+- kind: feature
+  value: skulltaker-shard-storm
+- kind: feature
+  value: skulltaker-bonetaker
+- kind: action
+  value: skulltaker-splintered-ground
+- kind: action
+  value: skulltaker-vitality-drain
+- kind: feature
+  value: saves-vs-vitality-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 40
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: desiccate
+    rank: 8
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 8
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: punishing-winds
+    rank: 8
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+presentation:
+  name: Skulltaker
+  slug: skulltaker
+  description: |-
+    **Perception** truesight
+
+    **Languages** Skeletal Lore languages
+
+    **Melee** [one-action] jaws +35 (deadly 2d12, magical, reach 10 feet), **Damage** 3d10+14 piercing plus 3d6 void and vitality drain
+
+    **Melee** [one-action] claw +35 (agile, deadly 2d12, magical, reach 15 feet), **Damage** 3d6+14 slashing plus 3d6 void and vitality drain
+
+    **Rituals** DC 40; *collective memories* (see Skeletal Lore)

@@ -1,0 +1,44 @@
+# Player Core p. 376. Carried for spell lists, builds, and its stat-block text: the cast reports `rebuke-death` to the
+# host, which runs the spell.
+# Each form declares its targets: one creature per action, within the 20-foot emanation, which is declared as a range.
+id: rebuke-death
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- healing
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 1
+    rangeFeet: 20
+    target:
+      kind: creature
+      count: 1
+  - actions: 2
+    rangeFeet: 20
+    target:
+      kind: creature
+      count: 2
+  - actions: 3
+    rangeFeet: 20
+    target:
+      kind: creature
+      count: 3
+effects:
+- kind: reportInformation
+  topic: rebuke-death
+presentation:
+  name: Rebuke Death
+  slug: rebuke-death
+  description: |-
+    **Area** 20-foot emanation; **Targets** 1 living creature per action spent to Cast this Spell
+
+    You snatch creatures from the jaws of death, restoring them without the strain of a typical close call. You can spend 1 to 3 actions Casting this Spell, and you can target a number of creatures equal to the actions spent. Each target regains 3d6 Hit Points. If the target had the dying condition, coming back from dying due to this healing doesn’t increase its wounded condition.
+
+    **Heightened (+1)** Increase the healing by 1d6.

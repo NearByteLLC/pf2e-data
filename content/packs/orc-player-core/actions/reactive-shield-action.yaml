@@ -1,0 +1,33 @@
+# Player Core p. 140. Raise a Shield when an enemy's melee Strike hits; the shield's bonus applies when the
+# triggering attack is reclassified.
+id: reactive-shield-action
+cost:
+  kind: reaction
+traits:
+- fighter
+trigger:
+  event: hit
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: enemy
+    - kind: eventAttack
+      mode: melee
+      strike: true
+requirements:
+- kind: wieldedShield
+appliesToTriggeringAttack: true
+subordinateActions:
+  steps:
+  - kind: raiseShield
+presentation:
+  name: Reactive Shield
+  slug: reactive-shield-action
+  description: |-
+    **Trigger** An enemy hits you with a melee Strike.
+
+    **Requirements** You are wielding a shield.
+
+    You can snap your shield into place just as you would take a blow, avoiding the hit at the last second. You immediately use the Raise a Shield action and gain your shield’s bonus to AC. The circumstance bonus from the shield applies to your AC when you’re determining the outcome of the triggering attack.

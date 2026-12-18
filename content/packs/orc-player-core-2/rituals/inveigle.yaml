@@ -1,0 +1,68 @@
+# Player Core 2 p. 268. A rank-2 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: until dismissed; the Will save of an
+# unwilling target; the Heightened (6th) range, base cost, and duration by the part of the body used.
+id: inveigle
+rank: 2
+traits:
+- uncommon
+- mental
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 10
+  currency: gp
+  consumed: true
+  scaling:
+  - targetLevel
+primaryCaster:
+  proficiency: expert
+  skills:
+  - arcana
+  - occultism
+  - religion
+secondaryCasters: 0
+dc:
+  byCastRank: veryHard
+rangeFeet: 10
+targetLevelLimit:
+  of: castRank
+  times: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: days
+  amount: 365
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Inveigle
+  slug: inveigle
+  description: |-
+    **Cast** 1 day; **Cost** rare oils worth a total value of 10 gp × the target’s level
+
+    **Primary Check** Arcana (expert), Occultism (expert), or Religion (expert)
+
+    **Range** 10 feet; **Targets** 1 creature of a level no greater than double the *inveigle* ritual’s rank
+
+    **Duration** 1 year or until dismissed
+
+    You win over the target’s mind, causing it to see you as a close and trusted friend and look upon your every suggestion as reasonable. The target is helpful toward you, so it will go out of its way to help you. As with any other helpful creature, there are limits to what you can ask of it. If you ever ask the target to do something completely against its nature or needlessly harmful to the target or its interests, not only does it refuse, but it also can attempt a Will save to end the effect early. Because of the casting time and range, it’s generally difficult to cast this ritual unless the target is willing (perhaps convinced the ritual will have some other effect) or restrained. If the creature is unwilling to accept the ritual, it can attempt a Will save to negate the effect.
+
+    **Critical Success** The ritual succeeds and the target takes a –4 status penalty to Will saves to end the effect.
+
+    **Success** The ritual succeeds.
+
+    **Failure** The ritual fails.
+
+    **Critical Failure** The ritual fails and the target instead hates you, becoming hostile to you for the duration.
+
+    **Heightened (6th)** You can use *inveigle* on a creature up to 1 mile away throughout the casting, as long as you have a piece of the creature’s body, which you mix into the oils used in the cost. The base cost is 100 gp. The duration is shorter, and based on how large a piece of the creature’s body you use: 1 week for blood, hair, scales, and the like, or 1 month for a hand or similarly substantial body part.

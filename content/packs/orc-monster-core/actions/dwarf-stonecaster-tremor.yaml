@@ -1,0 +1,27 @@
+# generated
+# Monster Core p. 135. Dwarf Stonecaster: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: dwarf-stonecaster-tremor
+cost:
+  kind: actions
+  amount: 1
+traits:
+- earth
+- primal
+area:
+  kind: emanation
+  sizeFeet: 10
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 21
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 2
+      sides: 8
+presentation:
+  name: Tremor
+  slug: dwarf-stonecaster-tremor
+  description: |-
+    The stonecaster causes the earth below to tremble. Each creature on the ground in a 10-foot emanation takes 2d8 bludgeoning damage with a DC 21 basic Fortitude save. A creature that critically fails is knocked prone.

@@ -1,0 +1,58 @@
+# Player Core 2 p. 244. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `drop-dead` to the host, which runs the spell. Not declared: that the target is within range of
+# the caster.
+id: drop-dead
+rank: 5
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- uncommon
+- illusion
+- manipulate
+- subtle
+- visual
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: attack
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventDegree
+        in:
+        - success
+        - criticalSuccess
+      - kind: eventSource
+        is: enemy
+      - kind: any
+        requirements:
+        - kind: eventTarget
+          is: self
+        - kind: eventTarget
+          is: ally
+rangeFeet: 120
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: drop-dead
+presentation:
+  name: Drop Dead
+  slug: drop-dead
+  description: |-
+    **Targets** 1 creature
+
+    **Duration** sustained up to 1 minute
+
+    **Trigger** A creature within range is hit by an attack from an enemy.
+
+    The target appears to fall down dead, though it actually turns invisible. Its illusory corpse remains where it fell, complete with a believable fatal wound. This illusion looks and feels like a dead body. If the target’s death seems absurd—for instance, a barbarian at full health appears to be slain by 2 damage—the GM can grant the attacker an immediate Perception check to disbelieve the illusion. If the target uses hostile actions, the spell ends. This ends the entire spell, so the illusory corpse disappears too.
+
+    **Heightened (7th)** The spell doesn’t end if the target uses a hostile action.

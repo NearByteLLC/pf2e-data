@@ -1,0 +1,45 @@
+# Player Core p. 235. Athletics against Fortitude DC under the kernel's shove tag; the push is forced movement away from
+# the actor. Not declared: the size limit, and the Stride after the target, which the host offers.
+id: shove
+cost:
+  kind: actions
+  amount: 1
+traits:
+- attack
+requirements:
+- kind: freeHands
+  minimum: 1
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: athletics
+  defense: fortitude
+  tag: shove
+outcomes:
+  criticalSuccess:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 10
+  success:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 5
+  criticalFailure:
+  - kind: applyCondition
+    condition: prone
+    recipient: actor
+presentation:
+  name: Shove
+  slug: shove
+  description: |-
+    **Requirements** You have at least one hand free. The target can’t be more than one size larger than you.
+
+    You push a creature away from you. Attempt an Athletics check against your target’s Fortitude DC.
+
+    **Critical Success** You push your target up to 10 feet away from you. You can Stride after it, but you must move the same distance and in the same direction.
+
+    **Success** You push your target back 5 feet. You can Stride after it, but you must move the same distance and in the same direction.
+
+    **Critical Failure** You lose your balance, fall, and land prone.

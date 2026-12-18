@@ -1,0 +1,63 @@
+# Monster Core p. 359. Parameters: `radius` (the listed feet) and `dc` (the listed DC). Declared: an aura of that radius
+# that asks a creature entering it (by its own or the monster's movement, or at the start of the encounter under the
+# host's setting) for a Will save, applies frightened 1, 2, or 4 by degree, and leaves the creature immune to this
+# monster's aura for 1 minute whatever the result. The aura affects the monster's enemies only: the book leaves a
+# monster's allies to the GM. Not declared: a tradition trait a creature's entry adds (divine); it stays in that
+# creature's text.
+id: frightful-presence
+traits:
+- aura
+- emotion
+- fear
+- mental
+parameters:
+- name: radius
+  kind: integer
+- name: dc
+  kind: dc
+aura:
+  radiusFeet:
+    parameter: radius
+  traits:
+  - emotion
+  - fear
+  - mental
+  applies:
+  - enter
+  targetFilter:
+    sides:
+    - enemy
+  immunity:
+    kind: minutes
+    amount: 1
+  program:
+    effects:
+    - kind: requestSave
+      defense: will
+      dc:
+        parameter: dc
+      success:
+      - kind: applyCondition
+        condition: frightened
+        value: 1
+      failure:
+      - kind: applyCondition
+        condition: frightened
+        value: 2
+      criticalFailure:
+      - kind: applyCondition
+        condition: frightened
+        value: 4
+presentation:
+  name: Frightful Presence
+  slug: frightful-presence
+  description: |-
+    A creature that first enters the area must attempt a Will save. Regardless of the result of the saving throw, the creature is temporarily immune to this monster’s Frightful Presence for 1 minute.
+
+    **Critical Success** The creature is unaffected by the presence.
+
+    **Success** The creature is frightened 1.
+
+    **Failure** The creature is frightened 2.
+
+    **Critical Failure** The creature is frightened 4.

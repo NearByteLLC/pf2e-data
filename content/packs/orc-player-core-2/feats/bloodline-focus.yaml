@@ -1,0 +1,33 @@
+# Player Core 2 p. 155. Carried for builds, prerequisites, and its stat-block text. Refocusing restores every Focus
+# Point of the pool (the amount is the largest pool, 3, and a restore stops at the pool's maximum), declared by a
+# trigger on the Refocus activity.
+id: bloodline-focus
+level: 12
+traits:
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: refocus
+effects:
+- kind: restoreFocus
+  amount: 3
+category: class
+presentation:
+  name: Bloodline Focus
+  slug: bloodline-focus
+  description: |-
+    By listening to the beating of your heart, your focus recovers faster. Whenever you Refocus, completely refill your focus pool.

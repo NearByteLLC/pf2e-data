@@ -1,0 +1,36 @@
+# Player Core p. 369. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `water-breathing` to the host, which runs the spell.
+id: water-breathing
+rank: 2
+traditions:
+- arcane
+- divine
+- primal
+traits:
+- concentrate
+- manipulate
+- water
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+rangeFeet: 30
+target:
+  kind: creature
+  minimum: 1
+  maximum: 5
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: water-breathing
+presentation:
+  name: Water Breathing
+  slug: water-breathing
+  description: |-
+    The targets can breathe underwater.
+
+    **Heightened (3rd)** The duration is 8 hours.
+
+    **Heightened (4th)** The duration is until your next daily preparations.

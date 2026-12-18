@@ -1,0 +1,41 @@
+# Player Core 2 p. 249. Carried for spell lists, builds, and its stat-block text: the cast reports `puff-of-poison` to
+# the host, which runs the spell.
+id: puff-of-poison
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- cantrip
+- concentrate
+- manipulate
+- poison
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 10
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: puff-of-poison
+presentation:
+  name: Puff of Poison
+  slug: puff-of-poison
+  description: |-
+    You exhale a shimmering cloud of toxic breath at an enemy’s face. The target takes 1d4 poison damage and 1d4 persistent poison damage, depending on its Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The target takes half initial damage and no persistent damage.
+
+    **Failure** The target takes full initial and persistent damage.
+
+    **Critical Failure** The target takes double initial and persistent damage.
+
+    **Heightened (+2)** The initial poison damage increases by 1d4, and the persistent poison damage increases by 1d4.

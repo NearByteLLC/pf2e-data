@@ -1,0 +1,39 @@
+# Player Core p. 145. A +2 circumstance bonus to an ally's AC against the triggering attack, offered only when it would
+# lower the attack's degree. Not declared: that the fighter can see the attacker; the host checks it.
+id: guardians-deflection-action
+cost:
+  kind: reaction
+traits:
+- fighter
+trigger:
+  event: hit
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventArmorClassMargin
+      bonus: 2
+    - kind: eventTarget
+      is: ally
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 1
+  maximum: 1
+  hands: 1
+- kind: freeHands
+  minimum: 1
+appliesToTriggeringAttack: true
+effects:
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 2
+presentation:
+  name: Guardian’s Deflection
+  slug: guardians-deflection-action
+  description: |-
+    **Trigger** An ally within your melee reach is hit by an attack, you can see the attacker, and the ally gaining a +2 circumstance bonus to AC would turn the critical hit into a hit or the hit into a miss.
+
+    **Requirements** You are wielding a single one-handed melee weapon and hold nothing else in your hands.
+
+    You use your weapon to deflect the attack against your ally, granting a +2 circumstance bonus to their Armor Class against the triggering attack. This turns the triggering critical hit into a hit, or the triggering hit into a miss.

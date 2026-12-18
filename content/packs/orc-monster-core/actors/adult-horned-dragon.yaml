@@ -1,0 +1,159 @@
+# generated
+# Monster Core p. 120. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-horned-dragon
+level: 12
+size: huge
+traits:
+- amphibious
+- dragon
+- primal
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 3
+  intelligence: 4
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 22
+  armorClass: 34
+  fortitude: 20
+  reflex: 22
+  will: 23
+  acrobatics: 19
+  arcana: 22
+  athletics: 24
+  deception: 19
+  diplomacy: 23
+  intimidation: 23
+  nature: 20
+  occultism: 24
+  society: 22
+  stealth: 21
+  lore:
+  - subject: Forest
+    value: 22
+speedFeet: 40
+speeds:
+  fly: 160
+  swim: 40
+maximumHitPoints: 215
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+immunities:
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 26
+  effectTraits:
+  - poison
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 12
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 3
+      sides: 4
+  traits:
+  - magical
+- key: claw
+  attackModifier: 26
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 24
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - magical
+- key: horn
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 31
+- kind: action
+  value: adult-horned-dragon-twisting-tail
+- kind: action
+  value: adult-horned-dragon-draconic-frenzy
+- kind: feature
+  value: adult-horned-dragon-draconic-momentum
+- kind: feature
+  value: adult-horned-dragon-forest-passage
+- kind: action
+  value: adult-horned-dragon-impaling-charge
+- kind: action
+  value: adult-horned-dragon-poison-breath
+- kind: feature
+  value: adult-horned-dragon-trackless-journey
+- kind: feature
+  value: saves-vs-primal-status-1
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 32
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+    uses: 2
+presentation:
+  name: Adult Horned Dragon
+  slug: adult-horned-dragon
+  description: |-
+    **Speed** forest passage, trackless journey
+
+    **Frightful Presence** 90 feet, DC 31

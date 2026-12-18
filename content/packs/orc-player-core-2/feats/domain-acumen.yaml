@@ -1,0 +1,34 @@
+# Player Core 2 pp. 138-139. The domain choice applies initialSpell and lists the related domains of the mystery the build holds
+# (by answer or, through the oracle dedication, by membership) whose initial spell it holds from no other source, a different
+# domain each time as the printed Special says (repeatable, distinctAnswers). The spell is a focus spell of the oracle's
+# class source, which casts it as a revelation spell; taken through the dedication by a character whose class has a
+# source of its own, it goes to that class source and not the dedication's: a general routing limit.
+# The oracle prerequisite is the class or the oracle dedication, so the archetype's feats reach it.
+id: domain-acumen
+level: 2
+traits:
+- oracle
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+choices:
+- name: domain
+  kind: domain
+  applies: initialSpell
+  domainList:
+    from: classOption
+    initialSpell: notHeld
+  distinctAnswers: true
+category: class
+repeatable: true
+presentation:
+  name: Domain Acumen
+  slug: domain-acumen
+  description: |-
+    Every oracle’s mystery touches on a divine domain of the deities that fuel it; you can access that power. Choose one of the domains associated with your mystery for which you don’t already have an initial domain spell. You gain an initial domain spell from that domain, which you cast as a revelation spell.
+
+    **Special** You can select this feat multiple times, selecting a different domain each time and gaining its domain spell as a revelation spell.

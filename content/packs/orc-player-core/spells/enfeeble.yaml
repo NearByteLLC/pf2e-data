@@ -1,0 +1,56 @@
+# Player Core p. 329. Enfeebled by the Fortitude save, each degree with its own duration.
+id: enfeeble
+rank: 1
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: untilStartOfTurn
+  failure:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: minutes
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 3
+    duration:
+      kind: minutes
+      amount: 1
+presentation:
+  name: Enfeeble
+  slug: enfeeble
+  description: |-
+    You sap the target’s strength, depending on its Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is enfeebled 1 until the start of your next turn.
+
+    **Failure** The target is enfeebled 2 for 1 minute.
+
+    **Critical Failure** The target is enfeebled 3 for 1 minute.

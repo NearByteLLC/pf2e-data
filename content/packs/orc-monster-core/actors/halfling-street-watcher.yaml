@@ -1,0 +1,77 @@
+# generated
+# Monster Core p. 192. Printed statistics; what no member carries is in the description as the printed line.
+id: halfling-street-watcher
+level: -1
+size: small
+traits:
+- halfling
+- humanoid
+attributes:
+  strength: -1
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 15
+  fortitude: 3
+  reflex: 8
+  will: 5
+  acrobatics: 5
+  athletics: 4
+  diplomacy: 3
+  stealth: 5
+  thievery: 5
+speedFeet: 25
+maximumHitPoints: 8
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: halfling-language
+startingItems:
+- key: halfling-sling-staff
+  definition:
+    packId: orc-player-core
+    id: halfling-sling-staff
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: frying-pan
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: -1
+  traits:
+  - fatal: d8
+- key: halfling-sling-staff
+  attackModifier: 7
+  rangeIncrementFeet: 80
+  reload: 1
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: -1
+  traits:
+  - propulsive
+grants:
+- kind: feature
+  value: halfling-street-watcher-keen-eyes
+presentation:
+  name: Halfling Street Watcher
+  slug: halfling-street-watcher
+  description: |-
+    **Items** frying pan
+
+    **Ranged** [one-action] halfling sling staff +7 (propulsive, range increment 80 feet, reload 1), **Damage** 1d10–1 bludgeoning

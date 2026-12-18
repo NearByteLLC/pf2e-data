@@ -1,0 +1,136 @@
+# generated
+# Monster Core p. 181. Printed statistics; what no member carries is in the description as the printed line.
+id: pugwampi
+level: 0
+size: tiny
+traits:
+- fey
+- gremlin
+attributes:
+  strength: -3
+  dexterity: 3
+  constitution: 0
+  intelligence: 0
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 6
+  armorClass: 14
+  fortitude: 5
+  reflex: 8
+  will: 6
+  crafting: 2
+  deception: 2
+  nature: 4
+  stealth: 5
+  thievery: 5
+speedFeet: 25
+maximumHitPoints: 17
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- kholo-language
+- settingSlot: underground-common-language
+startingItems:
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-3
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-4
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-5
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-6
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: shortsword
+  attackModifier: 8
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: -3
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 8
+  damageModifier: 0
+grants:
+- kind: feature
+  value: pugwampi-unluck-aura
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 16
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Pugwampi
+  slug: pugwampi
+  description: |-
+    **Perception** –2 to hear things
+
+    **Items** shortbow (60 arrows)
+
+    **Ranged** [one-action] shortbow +8 (deadly d10, range increment 60 feet, reload 0), **Damage** 1d6 piercing

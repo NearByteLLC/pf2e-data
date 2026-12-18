@@ -1,0 +1,51 @@
+# Player Core 2 pp. 160, 163. Records panache when a swashbuckler’s check for Tumble Through or Dirty Trick succeeds: it
+# lasts until the encounter ends, is held in the exclusive group `panache`, and carries the status bonus to Speed of
+# Stylish Combatant and Vivacious Speed. Only the swashbuckler’s own checks count (the event’s source is the
+# swashbuckler), and a check is read by its tag (tumbleThrough, dirty-trick).
+id: rascal-panache
+level: 1
+traits:
+- swashbuckler
+trigger:
+  event: check
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventCheckTag
+      any:
+      - tumbleThrough
+      - dirty-trick
+    - kind: eventDegree
+      in:
+      - success
+      - criticalSuccess
+duration:
+  kind: encounter
+exclusiveGroup: panache
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: status
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 5
+    - from: 3
+      value: 10
+    - from: 7
+      value: 15
+    - from: 11
+      value: 20
+    - from: 15
+      value: 25
+    - from: 19
+      value: 30
+    otherwise: 5
+presentation:
+  name: Rascal Panache
+  slug: rascal-panache

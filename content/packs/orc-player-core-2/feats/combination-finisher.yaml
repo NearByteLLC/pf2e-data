@@ -1,0 +1,22 @@
+# Player Core 2 p. 166. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the lower multiple attack penalty of a finisher’s Strikes (a penalty exception that reads that a Strike is
+# part of a finisher has no such requirement). A composite activity reads its penalty steps once, when it starts, before
+# its `finisher-underway` step has recorded that a finisher is under way, so an exception gated on that effect is never met
+# by a finisher’s Strikes; a gate on panache would also lower a plain Strike’s penalty.
+id: combination-finisher
+level: 6
+traits:
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+category: class
+presentation:
+  name: Combination Finisher
+  slug: combination-finisher
+  description: |-
+    You combine a series of attacks with a powerful finishing blow. Your finishers’ Strikes have a lower multiple attack penalty: –4 (or –3 with an agile weapon) if it’s the second attack on your turn, or –8 (or –6 with an agile weapon) if it’s the third or subsequent attack on your turn, instead of –5 and –10, respectively.

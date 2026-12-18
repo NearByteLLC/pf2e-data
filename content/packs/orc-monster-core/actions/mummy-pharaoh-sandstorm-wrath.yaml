@@ -1,0 +1,38 @@
+# generated
+# Monster Core p. 235. Mummy Pharaoh: the area, the damage, the basic save, and the recovery are declared.
+id: mummy-pharaoh-sandstorm-wrath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- concentrate
+- divine
+- earth
+- fire
+area:
+  kind: cone
+  sizeFeet: 60
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 28
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 5
+      sides: 6
+  - damageType: slashing
+    damage:
+      count: 5
+      sides: 6
+presentation:
+  name: Sandstorm Wrath
+  slug: mummy-pharaoh-sandstorm-wrath
+  description: |-
+    The mummy pharaoh exhales a 60-foot cone of superheated sand that deals 5d6 fire and 5d6 slashing damage (DC 28 basic Reflex save). The mummy pharaoh can’t use Sandstorm Wrath again for 1d4 rounds.

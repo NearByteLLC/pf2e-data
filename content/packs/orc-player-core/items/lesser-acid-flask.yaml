@@ -1,0 +1,50 @@
+# Player Core p. 292. An alchemical item from the Alchemical Gear table, level 1; its alchemical, consumable, bomb,
+# splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
+# that adds no Strength modifier to damage and is used up by the Strike; it declares its persistent damage and its
+# splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. Not declared: that it takes no runes,
+# which no bomb is etched with.
+id: lesser-acid-flask
+category: weapon
+level: 1
+price:
+  gold: 3
+bulk: 'L'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 1
+  damageType: acid
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 6
+    damageType: acid
+    persistent: true
+  - damage:
+      count: 1
+      sides: 1
+    damageType: acid
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+traits:
+- thrown
+labels:
+- alchemical
+- consumable
+- acid
+- bomb
+- splash
+presentation:
+  name: Lesser Acid Flask
+  slug: lesser-acid-flask
+  description: |-
+    This alchemical bomb deals 1 acid damage, 1d6 persistent acid damage, and 1 acid splash damage.

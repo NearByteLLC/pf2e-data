@@ -1,0 +1,55 @@
+# Player Core 2 pp. 92-93. The Liberation champion's reaction. Declares the damage alternative: the ally that an enemy
+# damages gains resistance to all damage against the triggering damage equal to 2 + the champion's level (the engine's
+# pending resistance, ADR 0317), offered when the ally and the enemy that damages it
+# are both in the champion's aura (`withinAura` on the champion's aura, so Expand Aura widens it; the 30-foot range is the
+# widest the aura reaches). Not declared: the reaction to an enemy that grabs or restrains
+# the ally (no window answers a condition applied to another creature), the ally's new save or Escape and its free
+# Step, the relentless benefit (persistent spirit damage on the enemy, which a `when` branch cannot address), the
+# exalted benefit (free Steps for the character and its allies in the aura: a reaction's program has one target, so a
+# benefit for each creature in the aura is not declared).
+id: liberating-step
+cost:
+  kind: reaction
+traits:
+- champion
+- divine
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: ally
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventTarget
+    - kind: eventSource
+      is: enemy
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventSource
+target:
+  kind: ally
+  count: 1
+rangeFeet: 30
+effects:
+- kind: modify
+  fact: resistance
+  key: all
+  mode: atLeast
+  value:
+    of: level
+    plus: 2
+    minimum: 1
+presentation:
+  name: Liberating Step
+  slug: liberating-step
+  description: |-
+    **Trigger** An enemy damages, grabs, or restrains your ally, and both are in your champion’s aura
+
+    You free an ally from restraint. If the trigger was an ally taking damage, the ally gains resistance to all damage against the triggering damage equal to 2 + your level. The ally can attempt to break free of effects grabbing, restraining, immobilizing, or paralyzing them. They either attempt a new save against one such effect that allows a save, or attempt to Escape from one effect as a free action. Whether or not it needed to escape, the ally can then Step as a free action if it’s able to move.
+
+    **Relentless Reaction (9th Level)** You punish those who ensnare your allies. If the triggering enemy was using any effects to make your ally grabbed, restrained, immobilized, or paralyzed when you used Liberating Step, that enemy takes persistent spirit damage equal to your Charisma modifier.
+
+    **Exalted Reaction (11th Level)** In addition to the ally affected by Liberating Step, you and all other allies in your champion’s aura can Step as a free action. You and your allies gain the benefit even if the ally who benefited from Liberating Step can’t move.

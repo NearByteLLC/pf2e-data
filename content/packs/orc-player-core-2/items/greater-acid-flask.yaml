@@ -1,0 +1,53 @@
+# Player Core 2 p. 283. A greater acid flask, an alchemical bomb of level 11; its alchemical, consumable, bomb,
+# splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
+# that adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
+# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. Not
+# declared:. Its +2 item bonus to attack rolls is the weapon’s `attackItemBonus`.
+id: greater-acid-flask
+category: weapon
+level: 11
+price:
+  gold: 250
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 1
+  damageType: acid
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 3
+      sides: 6
+    damageType: acid
+    persistent: true
+  - damage:
+      count: 3
+      sides: 1
+    damageType: acid
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 2
+traits:
+- thrown
+labels:
+- acid
+- alchemical
+- bomb
+- consumable
+- splash
+presentation:
+  name: Greater Acid Flask
+  slug: greater-acid-flask
+  description: |-
+    This flask filled with corrosive acid deals 1 acid damage, the listed persistent acid damage, and the listed acid splash damage. Many types grant an item bonus to attack rolls.
+
+    You gain a +2 item bonus to attack rolls. The bomb deals 3d6 persistent acid damage and 3 acid splash damage.

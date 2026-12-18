@@ -1,0 +1,43 @@
+# Player Core p. 378. Carried for spell lists, builds, and its stat-block text: the cast reports `savor-the-sting` to
+# the host, which runs the spell.
+id: savor-the-sting
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+- mental
+- nonlethal
+cast:
+  variants:
+  - actions: 1
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: savor-the-sting
+presentation:
+  name: Savor the Sting
+  slug: savor-the-sting
+  description: |-
+    **Range** touch
+
+    You inflict pain upon the target and revel in their anguish. This deals 1d4 mental damage and 1d4 persistent mental damage; the target must attempt a Will save. As long as the target is taking persistent damage from this spell, you gain a +1 status bonus to attack rolls and skill checks against the target.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage and no persistent damage.
+
+    **Failure** The target takes full initial and persistent damage.
+
+    **Critical Failure** The target takes double initial and persistent damage.
+
+    **Heightened (+1)** The initial damage increases by 1d4 and the persistent damage increases by 1d4.

@@ -1,0 +1,89 @@
+# generated
+# Monster Core p. 174. Printed statistics; what no member carries is in the description as the printed line.
+id: goblin-commando
+level: 1
+size: small
+traits:
+- goblin
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 2
+  intelligence: -1
+  wisdom: 0
+  charisma: 2
+statistics:
+  perception: 5
+  armorClass: 17
+  fortitude: 7
+  reflex: 8
+  will: 5
+  acrobatics: 6
+  athletics: 6
+  intimidation: 5
+  nature: 5
+  stealth: 6
+speedFeet: 25
+maximumHitPoints: 18
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: horsechopper
+  definition:
+    packId: orc-player-core
+    id: horsechopper
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: horsechopper
+  weapon: horsechopper
+  attackModifier: 8
+  damageModifier: 3
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 8
+  damageModifier: 0
+grants:
+- kind: action
+  value: goblin-commando-goblin-scuttle
+presentation:
+  name: Goblin Commando
+  slug: goblin-commando
+  description: |-
+    **Items** shortbow (20 arrows)
+
+    **Ranged** [one-action] shortbow +8 (deadly d10, range increment 60 feet, reload 0), **Damage** 1d6 piercing

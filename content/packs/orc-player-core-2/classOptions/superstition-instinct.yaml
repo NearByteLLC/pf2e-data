@@ -1,0 +1,54 @@
+# Player Core 2 pp. 75-77, with the errata that the greater specialization is the greater weapon specialization.
+# Declares the +2 status bonus to saves against magic while raging; the Rage damage of 3 (then 7, then 13) is declared
+# by the Rage action. Not declared: the 4 damage (8, then 16) against a creature witnessed Casting a Spell in the last
+# hour, regaining Hit Points equal to the temporary Hit Points of the Rage (once each 10 minutes), the frightened 1 for
+# willingly accepting a magic effect, the raging resistance to damage from spells of two chosen traditions, and the
+# anathema.
+id: superstition-instinct
+effects:
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: useMagical
+      is: true
+    - kind: activeEffect
+      group: rage
+- kind: modify
+  fact: reflex
+  type: status
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: useMagical
+      is: true
+    - kind: activeEffect
+      group: rage
+- kind: modify
+  fact: will
+  type: status
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: useMagical
+      is: true
+    - kind: activeEffect
+      group: rage
+class: barbarian
+choice: instinct
+presentation:
+  name: Superstition Instinct
+  slug: superstition-instinct
+  description: |-
+    **Instinct Ability—Superstitious Resilience** Your deep superstition means it’s anathema for you to learn or Cast a Spell, or to wield or use an item that can be activated to Cast a Spell. If you violate this anathema, you lose the instinct’s abilities and any feats that list the instinct as a prerequisite until you spend 1 day of downtime re-centering yourself, though you keep all your other barbarian abilities.
+
+    While raging, you gain a +2 status bonus to all saves against magic. Increase your damage from Rage from 2 to 3, or 4 against creatures you have witnessed Casting a Spell within the last hour. When you Rage, you regain Hit Point equal to the temporary HP you gained from the Rage action; you then can’t regain HP in this way again for 10 minutes. While raging, if you willingly accept the effects of a magic spell or effect, you are frightened 1. You cannot reduce your frightened condition below 1 as long as you are affected by the spell or effect.
+
+    **Specialization Ability (7th)** Increase the damage from Rage from 3 to 7, or 8 against creatures you have witnessed Casting a Spell within the last hour. If you have greater weapon specialization, instead increase the damage from Rage to 13, or 16 against creatures you have witnessed Casting a Spell within the last hour.
+
+    **Raging Resistance (9th)** Choose two associated magical traditions: arcane and occult, arcane and primal, divine and occult, or divine and primal. The resistance from your raging resistance class feature applies against all damage you take from spells cast with these two traditions of magic, regardless of the type of damage dealt by the spell.

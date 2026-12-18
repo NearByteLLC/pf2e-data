@@ -1,0 +1,40 @@
+# generated
+# Monster Core p. 225. Giant Monitor Lizard.
+id: giant-monitor-lizard-monitor-lizard-venom-affliction
+level: 2
+traits:
+- poison
+save: fortitude
+dc: 17
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Monitor Lizard Venom
+  slug: giant-monitor-lizard-monitor-lizard-venom-affliction

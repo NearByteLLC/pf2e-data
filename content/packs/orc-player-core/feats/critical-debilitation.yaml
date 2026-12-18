@@ -1,0 +1,25 @@
+# Player Core p. 175. After a critical hit, Debilitating Strike's choice offers the debilitation to a rogue with this
+# feat: a Fortitude save against the class DC that leaves the target slowed 1, slowed 2, or paralyzed. The conditions
+# last as long as the debilitation. Not declared: the incapacitation trait's effect on the save, which the host
+# applies.
+id: critical-debilitation
+level: 12
+traits:
+- incapacitation
+- rogue
+category: class
+presentation:
+  name: Critical Debilitation
+  slug: critical-debilitation
+  description: |-
+    Your debilitations are especially effective on your most powerful attacks. Whenever you critically succeed at an attack roll against an enemy and use Debilitating Strike, add the following debilitation to the list you can choose from.
+
+    **• Debilitation** The target attempts a Fortitude save against your class DC with the following effects.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is slowed 1 until the end of your next turn.
+
+    **Failure** The target is slowed 2 until the end of your next turn.
+
+    **Critical Failure** The target is paralyzed until the end of your next turn.

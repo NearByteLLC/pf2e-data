@@ -1,0 +1,26 @@
+# Player Core p. 333. Carried for spell lists, builds, and its stat-block text: the cast reports `ghostly-weapon` to the
+# host, which runs the spell.
+id: ghostly-weapon
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 5
+effects:
+- kind: reportInformation
+  topic: ghostly-weapon
+presentation:
+  name: Ghostly Weapon
+  slug: ghostly-weapon
+  description: |-
+    **Range** touch; **Targets** 1 weapon that is either unattended or wielded by you or a willing ally
+
+    The target weapon becomes translucent and ghostly, and it can affect material and incorporeal creatures and objects. It gains the effects of the *ghost touch* property rune, meaning it is magical if it wasn’t already, is especially effective against incorporeal creatures, and can be wielded by a corporeal or incorporeal creature.

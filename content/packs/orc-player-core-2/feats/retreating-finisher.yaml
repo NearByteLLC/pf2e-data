@@ -1,0 +1,25 @@
+# Player Core 2 p. 165. Carried for builds, prerequisites, and its stat-block text. Grants the action `retreating-
+# finisher-action`, which declares the Strike and its precision dice; the free Step is not declared (see the action).
+id: retreating-finisher
+level: 2
+traits:
+- finisher
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+grants:
+- kind: action
+  value: retreating-finisher-action
+category: class
+presentation:
+  name: Retreating Finisher
+  slug: retreating-finisher
+  description: |-
+    You make a calculated attack without letting down your guard. Make a melee Strike with the following failure effect.
+
+    **Failure** You Step as a free action.

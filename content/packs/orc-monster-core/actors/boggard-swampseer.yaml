@@ -1,0 +1,118 @@
+# generated
+# Monster Core p. 45. Printed statistics; what no member carries is in the description as the printed line.
+id: boggard-swampseer
+level: 3
+traits:
+- amphibious
+- boggard
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 0
+  constitution: 2
+  intelligence: 0
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 11
+  armorClass: 18
+  fortitude: 9
+  reflex: 7
+  will: 11
+  athletics: 8
+  intimidation: 8
+  medicine: 9
+  nature: 11
+  performance: 8
+  religion: 9
+speedFeet: 20
+speeds:
+  swim: 25
+maximumHitPoints: 40
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- boggard-language
+- packId: orc-player-core
+  id: common
+- chthonian
+startingItems:
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 10
+  damageModifier: 6
+- key: tongue
+  attackModifier: 10
+  reachFeet: 10
+  riders:
+  - boggard-swampseer-tongue-grab
+grants:
+- kind: action
+  value: boggard-swampseer-destructive-croak
+- kind: action
+  value: boggard-swampseer-drowning-drone
+- kind: feature
+  value: boggard-swampseer-swamp-passage
+- kind: action
+  value: boggard-swampseer-terrifying-croak
+- kind: action
+  value: boggard-swampseer-tongue-grab
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 21
+  attack: 11
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: acid-grip
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: jump
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-weapon
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: Boggard Swampseer
+  slug: boggard-swampseer
+  description: |-
+    **Speed** swamp passage

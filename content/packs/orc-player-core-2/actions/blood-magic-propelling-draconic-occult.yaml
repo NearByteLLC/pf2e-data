@@ -1,0 +1,40 @@
+# Player Core 2 p. 153. The self choice of Propelling Sorcery: the sorcerer Steps as a free action, after Casting a
+# Spell that is a sorcerous gift spell of the draconic occult bloodline cast from a spell slot or a bloodline spell
+# cast with a Focus Point. Not declared: the other choice, moving a target 5 feet in a direction of the sorcerer’s
+# choice (a triggered program cannot ask for a direction).
+id: blood-magic-propelling-draconic-occult
+cost:
+  kind: free
+traits:
+- move
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [fear, blood-vendetta, haste, fly, slither, dragon-form, mask-of-terror, unrelenting-observation, overwhelming-presence]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [flurry-of-claws, dragon-breath, dragon-wings]
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: blood-magic-propelling-step
+presentation:
+  name: Blood Magic—Propelling Sorcery (Draconic Occult)
+  slug: blood-magic-propelling-draconic-occult

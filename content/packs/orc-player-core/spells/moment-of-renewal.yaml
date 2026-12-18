@@ -1,0 +1,28 @@
+# Player Core p. 344. Carried for spell lists, builds, and its stat-block text: the cast reports `moment-of-renewal` to
+# the host, which runs the spell.
+id: moment-of-renewal
+rank: 8
+traditions:
+- divine
+- primal
+traits:
+- concentrate
+- healing
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  minimum: 1
+  maximum: 6
+effects:
+- kind: reportInformation
+  topic: moment-of-renewal
+presentation:
+  name: Moment of Renewal
+  slug: moment-of-renewal
+  description: |-
+    **Range** touch
+
+    The targets experience a day’s worth of recovery in an instant. Any detrimental effects that would be gone after 24 hours end, though this doesn’t shorten the duration of any active spells affecting the targets. The targets regain Hit Points and recover from conditions as if they had taken 24 hours of rest, but they do not make their daily preparations again or gain any benefits of rest other than healing. The targets are then temporarily immune for 1 day.

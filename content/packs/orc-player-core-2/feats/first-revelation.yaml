@@ -1,0 +1,68 @@
+# Player Core 2 p. 180. Grants the initial revelation spell of the mystery chosen at Oracle Dedication as a focus spell
+# of the archetype's source, with the focus pool that goes with it: each grant reads the build's mystery membership.
+# Refocusing lowers the cursebound value by 1 through the oracular curse that Oracle Dedication grants. Not declared:
+# Refocusing by reconciling the mystery's conflict as the way to Refocus.
+id: first-revelation
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: oracle-dedication
+grants:
+- kind: spell
+  value: ancestral-touch
+  source: oracle-dedication
+  when:
+    kind: classOption
+    classOption: ancestors-mystery
+- kind: spell
+  value: weapon-trance
+  source: oracle-dedication
+  when:
+    kind: classOption
+    classOption: battle-mystery
+- kind: spell
+  value: soul-siphon
+  source: oracle-dedication
+  when:
+    kind: classOption
+    classOption: bones-mystery
+- kind: spell
+  value: spray-of-stars
+  source: oracle-dedication
+  when:
+    kind: classOption
+    classOption: cosmos-mystery
+- kind: spell
+  value: incendiary-aura
+  source: oracle-dedication
+  when:
+    kind: classOption
+    classOption: flames-mystery
+- kind: spell
+  value: life-link
+  source: oracle-dedication
+  when:
+    kind: classOption
+    classOption: life-mystery
+- kind: spell
+  value: brain-drain
+  source: oracle-dedication
+  when:
+    kind: classOption
+    classOption: lore-mystery
+- kind: spell
+  value: tempest-touch
+  source: oracle-dedication
+  when:
+    kind: classOption
+    classOption: tempest-mystery
+category: archetype
+presentation:
+  name: First Revelation
+  slug: first-revelation
+  description: |-
+    You gain your mystery’s initial revelation spell.
+
+    If you don’t have one, you gain a focus pool of 1 Focus Point. You can Refocus by reconciling the conflicting nature of your mystery, which also reduces your cursebound value by 1.

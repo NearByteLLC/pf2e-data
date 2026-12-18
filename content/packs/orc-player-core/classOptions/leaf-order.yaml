@@ -1,0 +1,28 @@
+# Player Core p. 125. Trains Diplomacy (another skill if already trained, by the overlap rule), and grants Leshy
+# Familiar, carried as text, the order spell cornucopia, and Shield Block (every druid gains it at 1st level; it rides
+# here because a class takes no grants). Not declared: the order's anathema.
+id: leaf-order
+grants:
+- kind: proficiency
+  value: diplomacy
+- kind: feat
+  value: leshy-familiar
+- kind: spell
+  value: cornucopia
+- kind: feat
+  value: shield-block
+class: druid
+choice: druidicOrder
+presentation:
+  name: Leaf
+  slug: leaf-order
+  description: |-
+    You revere the bounty of nature, acting as both a gardener and warden for the wilderness. With your leshy familiar at your side, you help areas regrow after disasters or negligent expansion and turn flora against those who would abuse them.
+
+    **Order Skill** Diplomacy
+
+    **Druid Feat** Leshy Familiar
+
+    **Order Spell** *cornucopia*
+
+    **Anathema** Commit wanton cruelty to plants or fungi or kill them unnecessarily. (This doesn’t prevent you from defending yourself or harvesting them for survival.)

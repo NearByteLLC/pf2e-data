@@ -1,0 +1,97 @@
+# generated
+# Monster Core p. 149. Printed statistics; what no member carries is in the description as the printed line.
+id: quatoid
+level: 7
+size: small
+traits:
+- aquatic
+- elemental
+- water
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 0
+  intelligence: 4
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 18
+  armorClass: 25
+  fortitude: 13
+  reflex: 15
+  will: 18
+  athletics: 15
+  diplomacy: 12
+  occultism: 17
+  society: 17
+  stealth: 13
+  lore:
+  - subject: Elemental
+    value: 17
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 120
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: water-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: bludgeoning
+  value: 5
+- type: fire
+  value: 5
+strikes:
+- key: tentacle
+  attackModifier: 16
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 6
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: quatoid-calming-bioluminescence
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 12
+        flat: 6
+    dc: 25
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 27
+  attack: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 2
+    uses: atWill
+presentation:
+  name: Quatoid
+  slug: quatoid
+  description: |-
+    **Constrict** [one-action] 1d12+6 bludgeoning, DC 25

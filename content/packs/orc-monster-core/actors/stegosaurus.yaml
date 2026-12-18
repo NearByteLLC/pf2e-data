@@ -1,0 +1,59 @@
+# generated
+# Monster Core p. 99. Printed statistics; what no member carries is in the description as the printed line.
+id: stegosaurus
+level: 7
+size: huge
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 15
+  armorClass: 23
+  fortitude: 17
+  reflex: 13
+  will: 13
+  athletics: 20
+speedFeet: 25
+maximumHitPoints: 125
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: tail
+  attackModifier: 18
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - sweep
+- key: foot
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+grants:
+- kind: action
+  value: stegosaurus-dorsal-deflection
+- kind: action
+  value: trample
+presentation:
+  name: Stegosaurus
+  slug: stegosaurus
+  description: |-
+    **Trample** [three-actions] Large or smaller, foot, DC 25

@@ -1,0 +1,63 @@
+# generated
+# Monster Core p. 101. Printed statistics; what no member carries is in the description as the printed line.
+id: brontosaurus
+level: 10
+size: gargantuan
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 9
+  dexterity: 0
+  constitution: 5
+  intelligence: -4
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 16
+  armorClass: 28
+  fortitude: 21
+  reflex: 14
+  will: 16
+  athletics: 23
+speedFeet: 35
+maximumHitPoints: 220
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: tail
+  attackModifier: 23
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - sweep
+  riders:
+  - improved-knockdown
+- key: foot
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 13
+grants:
+- kind: action
+  value: brontosaurus-tail-sweep
+- kind: action
+  value: trample
+- kind: action
+  value: improved-knockdown
+presentation:
+  name: Brontosaurus
+  slug: brontosaurus
+  description: |-
+    **Trample** [three-actions] Huge or smaller, foot, DC 29

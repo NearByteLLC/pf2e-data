@@ -1,0 +1,137 @@
+# generated
+# Monster Core p. 279. Printed statistics; what no member carries is in the description as the printed line.
+id: pukwudgie
+level: 7
+size: small
+traits:
+- fey
+attributes:
+  strength: 4
+  dexterity: 6
+  constitution: 3
+  intelligence: 4
+  wisdom: 6
+  charisma: 3
+statistics:
+  perception: 17
+  armorClass: 25
+  fortitude: 12
+  reflex: 15
+  will: 17
+  crafting: 15
+  deception: 14
+  medicine: 15
+  nature: 17
+  stealth: 17
+  thievery: 15
+speedFeet: 25
+maximumHitPoints: 100
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- packId: orc-player-core
+  id: gnomish
+startingItems:
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+resistances:
+- type: poison
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: hatchet
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  - sweep
+  riders:
+  - pukwudgie-pukwudgie-poison
+- key: hatchet-ranged
+  attackModifier: 19
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - magical
+  - thrown
+  riders:
+  - pukwudgie-pukwudgie-poison
+- key: shortbow
+  attackModifier: 18
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - deadly: d10
+  riders:
+  - pukwudgie-pukwudgie-poison
+grants:
+- kind: feature
+  value: pukwudgie-defensive-quills
+- kind: action
+  value: pukwudgie-change-shape
+- kind: action
+  value: pukwudgie-pukwudgie-poison
+- kind: feature
+  value: pukwudgie-pukwudgie-poison-exposure
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 25
+  attack: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-thorns
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+presentation:
+  name: Pukwudgie
+  slug: pukwudgie
+  description: |-
+    **Items** +1 hatchet
+
+    **Ranged** [one-action] shortbow +18 (deadly d10, range increment 60 feet), **Damage** 1d6+6 piercing plus pukwudgie poison
+
+    **Primal Innate Spells** *invisibility* (self only)

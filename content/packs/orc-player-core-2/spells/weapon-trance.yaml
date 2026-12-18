@@ -1,0 +1,26 @@
+# Player Core 2 p. 259. Carried for spell lists, builds, and its stat-block text: the cast reports `weapon-trance` to
+# the host, which runs the spell.
+id: weapon-trance
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- concentrate
+- focus
+- oracle
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: weapon-trance
+presentation:
+  name: Weapon Trance
+  slug: weapon-trance
+  description: |-
+    The serenity of violence fills your mind, giving you a heightened sense of knowing exactly where your weapons need to be. For the duration, your proficiency with martial weapons is equal to your proficiency with simple weapons.

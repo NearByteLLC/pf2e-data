@@ -1,0 +1,56 @@
+# Player Core 2 p. 98. Carried for builds, prerequisites, and its stat-block text. Declares the +1 status bonus to saving
+# throws against mental, morph, and polymorph effects that the character and each ally inside the champion's aura hold
+# while there (`auraEffects` on the champion's aura).
+id: aura-of-determination
+level: 14
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+auraEffects:
+- aura: champions-aura
+  affects:
+  - self
+  - ally
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: status
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - mental
+      - morph
+      - polymorph
+  - kind: modify
+    fact: reflex
+    type: status
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - mental
+      - morph
+      - polymorph
+  - kind: modify
+    fact: will
+    type: status
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - mental
+      - morph
+      - polymorph
+category: class
+presentation:
+  name: Aura of Determination
+  slug: aura-of-determination
+  description: |-
+    **Requirements** champion’s aura Your aura protects against powers that would twist the mind and body. You and all allies in your champion’s aura gain a +1 status bonus to saving throws against mental, morph, and polymorph effects.

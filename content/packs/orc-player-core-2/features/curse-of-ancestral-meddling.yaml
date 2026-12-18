@@ -1,0 +1,227 @@
+# Player Core 2 p. 135. Carried as text, with the clumsy value declared as far as the members express it: while
+# cursebound, a status penalty equal to the cursebound value to Armor Class, Reflex saves, Acrobatics, Stealth, and
+# Thievery, and to ranged attack rolls, each read from the cursebound condition’s value. Not declared: that the oracle
+# is clumsy as a condition, and the other Dexterity-based rolls and DCs a clumsy creature takes the penalty to (a
+# Dexterity-based melee attack roll with a finesse weapon, and a class or spell DC keyed on Dexterity); the host applies
+# them.
+id: curse-of-ancestral-meddling
+level: 1
+traits:
+- curse
+- divine
+- oracle
+- spirit
+effects:
+- kind: modify
+  fact: armorClass
+  type: status
+  value: -1
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: reflex
+  type: status
+  value: -1
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: acrobatics
+  type: status
+  value: -1
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: stealth
+  type: status
+  value: -1
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: thievery
+  type: status
+  value: -1
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: attack
+  type: status
+  value: -1
+  when:
+    kind: all
+    requirements:
+    - kind: conditionValue
+      condition: cursebound
+      atLeast: 1
+    - kind: strikeMode
+      is: ranged
+- kind: modify
+  fact: armorClass
+  type: status
+  value: -2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 2
+- kind: modify
+  fact: reflex
+  type: status
+  value: -2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 2
+- kind: modify
+  fact: acrobatics
+  type: status
+  value: -2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 2
+- kind: modify
+  fact: stealth
+  type: status
+  value: -2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 2
+- kind: modify
+  fact: thievery
+  type: status
+  value: -2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 2
+- kind: modify
+  fact: attack
+  type: status
+  value: -2
+  when:
+    kind: all
+    requirements:
+    - kind: conditionValue
+      condition: cursebound
+      atLeast: 2
+    - kind: strikeMode
+      is: ranged
+- kind: modify
+  fact: armorClass
+  type: status
+  value: -3
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: reflex
+  type: status
+  value: -3
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: acrobatics
+  type: status
+  value: -3
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: stealth
+  type: status
+  value: -3
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: thievery
+  type: status
+  value: -3
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: attack
+  type: status
+  value: -3
+  when:
+    kind: all
+    requirements:
+    - kind: conditionValue
+      condition: cursebound
+      atLeast: 3
+    - kind: strikeMode
+      is: ranged
+- kind: modify
+  fact: armorClass
+  type: status
+  value: -4
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 4
+- kind: modify
+  fact: reflex
+  type: status
+  value: -4
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 4
+- kind: modify
+  fact: acrobatics
+  type: status
+  value: -4
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 4
+- kind: modify
+  fact: stealth
+  type: status
+  value: -4
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 4
+- kind: modify
+  fact: thievery
+  type: status
+  value: -4
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 4
+- kind: modify
+  fact: attack
+  type: status
+  value: -4
+  when:
+    kind: all
+    requirements:
+    - kind: conditionValue
+      condition: cursebound
+      atLeast: 4
+    - kind: strikeMode
+      is: ranged
+presentation:
+  name: Curse of Ancestral Meddling
+  slug: curse-of-ancestral-meddling
+  description: |-
+    The ancestral spirits you commune with haunt you and meddle with your belongings and actions, either out of a well-intentioned (but ultimately detrimental) attempt to assist you, as punishment for your audacity in circumventing the traditional means of achieving divine power, for their own amusement, or a mixture of the above. When you have the cursebound condition, you are clumsy with a value equal to your cursebound value as the spirits of your ancestors temporarily possess you and vie for control in your mind, hindering your movements.

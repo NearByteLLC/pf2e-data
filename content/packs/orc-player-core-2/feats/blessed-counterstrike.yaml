@@ -1,0 +1,23 @@
+# Player Core 2 p. 98. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared. Not declared: the prerequisite champion’s reaction that grants an ally resistance to an enemy’s
+# damage (including the grandeur; the prerequisite justice; the prerequisite liberation, and redemption causes).
+id: blessed-counterstrike
+level: 12
+traits:
+- champion
+- flourish
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+category: class
+presentation:
+  name: Blessed Counterstrike
+  slug: blessed-counterstrike
+  description: |-
+    **Requirements** An enemy triggered your champion’s reaction since the end of your last turn.
+
+    You call upon divine power and make a weapon or unarmed Strike against the enemy who triggered your champion’s reaction. The Strike deals one extra weapon damage die. If this Strike hits, until the start of your next turn, the target gains weakness equal to half your level to all Strikes made by you and your allies.

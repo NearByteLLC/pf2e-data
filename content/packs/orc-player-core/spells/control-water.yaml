@@ -1,0 +1,28 @@
+# Player Core p. 321. Carried for spell lists, builds, and its stat-block text: the cast reports `control-water` to the
+# host, which runs the spell.
+id: control-water
+rank: 5
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 500
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: control-water
+presentation:
+  name: Control Water
+  slug: control-water
+  description: |-
+    **Area** 50 feet long by 50 feet wide; **Defense** Fortitude (see text)
+
+    By imposing your will upon the water, you can raise or lower the level of water in the chosen area by 10 feet. Creatures that have the water trait and that are in the area when you Cast the Spell must attempt a Fortitude save, with the effects of the *slow* spell (and lasting for the duration described in that spell).

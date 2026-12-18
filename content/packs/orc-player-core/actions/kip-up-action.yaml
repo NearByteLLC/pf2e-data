@@ -1,0 +1,13 @@
+# Player Core p. 257. A free action that stands a prone creature without triggering reactions; the stand step refuses an
+# actor that is not prone.
+id: kip-up-action
+cost:
+  kind: free
+subordinateActions:
+  steps:
+  - kind: stand
+    triggersReactions: false
+presentation:
+  name: Kip Up
+  slug: kip-up-action
+  description: You stand up. This movement doesn’t trigger reactions.

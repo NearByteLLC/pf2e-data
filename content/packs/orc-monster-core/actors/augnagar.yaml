@@ -1,0 +1,123 @@
+# generated
+# Monster Core p. 282. Printed statistics; what no member carries is in the description as the printed line.
+id: augnagar
+level: 14
+size: huge
+traits:
+- uncommon
+- fiend
+- qlippoth
+- unholy
+attributes:
+  strength: 8
+  dexterity: 5
+  constitution: 8
+  intelligence: -2
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 27
+  armorClass: 36
+  fortitude: 28
+  reflex: 23
+  will: 25
+  acrobatics: 27
+  athletics: 28
+  intimidation: 26
+speedFeet: 40
+speeds:
+  climb: 40
+  fly: 40
+maximumHitPoints: 225
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+telepathy:
+  rangeFeet: 100
+languages:
+- chthonian
+immunities:
+- condition: controlled
+- effectTrait: fear
+resistances:
+- type: mental
+  value: 15
+- type: bludgeoning
+  value: 15
+  except:
+  - cold-iron
+- type: piercing
+  value: 15
+  except:
+  - cold-iron
+- type: slashing
+  value: 15
+  except:
+  - cold-iron
+strikes:
+- key: jaws
+  attackModifier: 28
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+  riders:
+  - augnagar-rotting-curse
+- key: sting
+  attackModifier: 28
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 14
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - agile
+  - magical
+  - finesse
+grants:
+- kind: action
+  value: augnagar-confusing-display
+- kind: action
+  value: augnagar-inhale-vitality
+- kind: action
+  value: augnagar-rotting-curse
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 31
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 7
+    uses: constant
+presentation:
+  name: Augnagar
+  slug: augnagar
+  description: |-
+    **Perception** truesight
+
+    **Melee** [one-action] jaws +28 (magical, reach 10 feet, unholy), **Damage** 3d12+14 piercing plus 3d6 persistent bleed and rotting curse

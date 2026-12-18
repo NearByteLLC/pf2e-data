@@ -1,0 +1,59 @@
+# Player Core 2 p. 293. Mindfog Mist: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: mindfog-mist-affliction
+level: 15
+traits:
+- inhaled
+- poison
+save: fortitude
+dc: 35
+onset:
+  kind: rounds
+  amount: 1
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: applyCondition
+    condition: stupefied
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: confused
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: stupefied
+    value: 3
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: confused
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: stupefied
+    value: 4
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Mindfog Mist
+  slug: mindfog-mist-affliction

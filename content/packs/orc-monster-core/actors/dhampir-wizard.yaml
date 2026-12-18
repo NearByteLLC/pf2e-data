@@ -1,0 +1,150 @@
+# generated
+# Monster Core p. 95. Printed statistics; what no member carries is in the description as the printed line.
+id: dhampir-wizard
+level: 2
+traits:
+- dhampir
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 0
+  intelligence: 4
+  wisdom: 0
+  charisma: 1
+statistics:
+  perception: 4
+  armorClass: 17
+  fortitude: 4
+  reflex: 7
+  will: 6
+  acrobatics: 7
+  arcana: 8
+  deception: 5
+  intimidation: 5
+  society: 8
+  stealth: 7
+  lore:
+  - subject: Vampire
+    value: 8
+speedFeet: 25
+maximumHitPoints: 22
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: stowed
+voidHealing: true
+strikes:
+- key: dagger
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: staff
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - two-hand: d8
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+- key: dagger-ranged
+  attackModifier: 7
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: dhampir-wizard-blood-of-the-night
+- kind: feature
+  value: saves-vs-disease-circumstance-2
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 18
+  attack: 8
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 1
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+presentation:
+  name: Dhampir Wizard
+  slug: dhampir-wizard
+  description: |-
+    **Items** spellbook containing their prepared spells

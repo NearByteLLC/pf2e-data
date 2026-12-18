@@ -1,0 +1,20 @@
+# Player Core p. 49. A climb Speed of at least 10 feet.
+id: tree-climber
+level: 9
+traits:
+- elf
+prerequisites:
+- kind: trait
+  trait: elf
+effects:
+- kind: modify
+  fact: speed
+  key: climb
+  mode: atLeast
+  value: 10
+category: ancestry
+presentation:
+  name: Tree Climber
+  slug: tree-climber
+  description: |-
+    You’ve spent much of your life among the treetops and have become an expert at quickly and safely climbing them. You gain a climb Speed of 10 feet.

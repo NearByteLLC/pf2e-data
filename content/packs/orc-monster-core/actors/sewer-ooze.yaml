@@ -1,0 +1,62 @@
+# generated
+# Monster Core p. 256. Printed statistics; what no member carries is in the description as the printed line.
+id: sewer-ooze
+level: 1
+traits:
+- mindless
+- ooze
+attributes:
+  strength: 2
+  dexterity: -5
+  constitution: 4
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 3
+  armorClass: 8
+  fortitude: 9
+  reflex: 1
+  will: 3
+  stealth: 1
+speedFeet: 10
+maximumHitPoints: 40
+senses:
+- kind: motionSense
+  channel: other
+  acuity: precise
+  rangeFeet: 60
+immunities:
+- acid
+- bleed
+- criticalHits
+- mental
+- effectTrait: mental
+- precision
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: pseudopod
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 1
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 4
+grants:
+- kind: feature
+  value: sewer-ooze-motion-sense
+- kind: action
+  value: sewer-ooze-filth-wave
+presentation:
+  name: Sewer Ooze
+  slug: sewer-ooze
+  description: |-
+    **Perception** no vision
+
+    **Skills** Stealth +1 (+4 in sewers)

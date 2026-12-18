@@ -1,0 +1,26 @@
+# Player Core 2 p. 181. Grants a sorcerer feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-blood-potency
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-blood-potency
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - sorcerer
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Blood Potency
+  slug: advanced-blood-potency
+  description: |-
+    You gain one sorcerer feat. For the purpose of prerequisites, your sorcerer level is half your character level.
+
+    **Special** You can select this feat more than once. Each time you do, you gain another sorcerer feat.

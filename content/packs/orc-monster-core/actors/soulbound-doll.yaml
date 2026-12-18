@@ -1,0 +1,105 @@
+# generated
+# Monster Core p. 318. Printed statistics; what no member carries is in the description as the printed line.
+id: soulbound-doll
+level: 2
+size: tiny
+traits:
+- construct
+- soulbound
+living: false
+attributes:
+  strength: -2
+  dexterity: 4
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 7
+  reflex: 10
+  will: 6
+  acrobatics: 8
+  occultism: 4
+  stealth: 8
+speedFeet: 20
+maximumHitPoints: 23
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 3
+- type: piercing
+  value: 5
+- type: slashing
+  value: 3
+strikes:
+- key: fist
+  attackModifier: 10
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: soulbound-doll-personalityfragments
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 18
+  attack: 10
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: levitate
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Soulbound Doll
+  slug: soulbound-doll
+  description: |-
+    **Languages** one spoken by its creator (typically Common)
+
+    **Occult Innate Spells** *one spell based on donor soul’s personality trait* (2)

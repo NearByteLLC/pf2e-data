@@ -1,0 +1,27 @@
+# Player Core p. 147. A melee Strike that on a failure, and not a critical failure, deals its damage with every die removed.
+id: certain-strike-action
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: enemy
+  count: 1
+traits:
+- fighter
+- press
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    failureDamage:
+      kind: static
+presentation:
+  name: Certain Strike
+  slug: certain-strike-action
+  description: |-
+    Even when you don’t hit squarely, you can still score a glancing blow. Make a melee Strike. It gains the following failure effect.
+
+    **Failure** Your attack deals any damage it would have dealt on a hit, excluding all damage dice. (This removes damage dice from weapon runes, spells, and special abilities, in addition to weapon damage dice.)

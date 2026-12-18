@@ -1,0 +1,46 @@
+# Player Core 2 p. 33. Uncommon. Sharp Beak is a natural beak unarmed attack. The ancestry has no attribute flaw.
+id: tengu
+traits:
+- humanoid
+- tengu
+creatureTraits:
+- humanoid
+- tengu
+hitPoints: 6
+size: medium
+speedFeet: 25
+boosts:
+- dexterity
+languages:
+- common
+- tengu-language
+choices:
+- name: tenguFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: tenguLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - dwarven
+  - elven
+  - halfling-language
+  - gnomish
+  - goblin-language
+  - fey
+grants:
+- kind: feature
+  value: tengu-sharp-beak
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Tengu
+  slug: tengu

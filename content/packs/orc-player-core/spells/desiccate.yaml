@@ -1,0 +1,30 @@
+# Player Core p. 323. Carried for spell lists, builds, and its stat-block text: the cast reports `desiccate` to the
+# host, which runs the spell.
+id: desiccate
+rank: 8
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 500
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: desiccate
+presentation:
+  name: Desiccate
+  slug: desiccate
+  description: |-
+    **Targets** any number of living creatures
+
+    You pull the moisture from the targets’ bodies, dealing 10d10 void damage. Creatures made of water (such as water elementals) and plant creatures use the outcome for one degree of success worse than the result of their saving throw. Creatures whose bodies contain no significant moisture (such as earth elementals) are immune to *desiccate*.
+
+    **Heightened (+1)** The damage increases by 1d10.

@@ -1,0 +1,45 @@
+# Player Core p. 171. You're Next as a free action, for a rogue with legendary Intimidation.
+id: youre-next-free-action
+cost:
+  kind: free
+traits:
+- emotion
+- fear
+- mental
+- rogue
+- visual
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: enemy
+    - kind: eventTargetAtZeroHitPoints
+      is: true
+requirements:
+- kind: training
+  statistic: intimidation
+  rank: legendary
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: demoralize
+    rangeFeet: 60
+    checkModifier:
+      value: 2
+      type: circumstance
+    targets:
+    - kind: chosen
+presentation:
+  name: You’re Next
+  slug: youre-next-free-action
+  description: |-
+    **Trigger** You reduce an enemy to 0 Hit Points.
+
+    After downing a foe, you menace another. Attempt to Demoralize a creature within 60 feet, with a +2 circumstance bonus. If you have legendary proficiency in Intimidation, you can use this as a free action with the same trigger.

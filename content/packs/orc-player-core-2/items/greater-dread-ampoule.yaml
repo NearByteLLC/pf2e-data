@@ -1,0 +1,52 @@
+# Player Core 2 p. 285. A greater dread ampoule, an alchemical bomb of level 11; its alchemical, consumable, bomb,
+# splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
+# that adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
+# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. Not
+# declared: the frightened condition a hit causes. Its +2 item bonus to attack rolls is the weapon’s
+# `attackItemBonus`.
+id: greater-dread-ampoule
+category: weapon
+level: 11
+price:
+  gold: 300
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 3
+    sides: 6
+  damageType: mental
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 3
+      sides: 1
+    damageType: mental
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 2
+traits:
+- thrown
+labels:
+- alchemical
+- bomb
+- consumable
+- emotion
+- fear
+- mental
+- poison
+- splash
+presentation:
+  name: Greater Dread Ampoule
+  slug: greater-dread-ampoule
+  description: |-
+    This flask is filled with a murky purple gas that briefly interferes with normal brain activity. A dread ampoule deals the listed mental damage and mental splash damage. On a hit, the target becomes frightened 1, or frightened 2 on a critical hit. Many types also grant an item bonus to attack rolls.
+
+    You gain a +2 item bonus to attack rolls. The bomb deals 3d6 mental damage and 3 mental splash damage.

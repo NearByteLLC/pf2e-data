@@ -1,0 +1,24 @@
+# Player Core 2 p. 124. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared.
+id: dodging-roll
+level: 12
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: training
+  statistic: acrobatics
+  rank: master
+category: class
+presentation:
+  name: Dodging Roll
+  slug: dodging-roll
+  description: |-
+    **Trigger** You take damage from an area effect that allows a Reflex save.
+
+    You dodge a blow at the last possible moment. You Step and gain resistance to all damage equal to your level against the triggering effect. If your Step moves you out of the triggering effect’s area, this resistance is instead equal to your level plus your Dexterity modifier.

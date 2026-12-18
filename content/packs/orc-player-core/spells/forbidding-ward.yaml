@@ -1,0 +1,30 @@
+# Player Core p. 332. Carried for spell lists, builds, and its stat-block text: the cast reports `forbidding-ward` to
+# the host, which runs the spell.
+id: forbidding-ward
+rank: 1
+cantrip: true
+traditions:
+- divine
+- occult
+traits:
+- cantrip
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: forbidding-ward
+presentation:
+  name: Forbidding Ward
+  slug: forbidding-ward
+  description: |-
+    **Targets** 1 ally and 1 enemy; **Duration** sustained up to 1 minute
+
+    You ward an ally against the attacks and hostile spells from the target enemy. The target ally gains a +1 status bonus to Armor Class and saving throws against the target enemy’s attacks, spells, and other effects.
+
+    **Heightened (6th)** The status bonus increases to +2.

@@ -1,0 +1,120 @@
+# generated
+# Monster Core p. 127. Printed statistics; what no member carries is in the description as the printed line.
+id: fey-dragonet
+level: 2
+size: tiny
+traits:
+- uncommon
+- dragon
+- fey
+attributes:
+  strength: -2
+  dexterity: 4
+  constitution: 0
+  intelligence: 2
+  wisdom: 0
+  charisma: 2
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 5
+  reflex: 12
+  will: 11
+  acrobatics: 8
+  deception: 8
+  diplomacy: 8
+  nature: 4
+  stealth: 10
+speedFeet: 15
+speeds:
+  fly: 40
+  swim: 20
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+immunities:
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 8
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - magical
+  - finesse
+grants:
+- kind: action
+  value: fey-dragonet-euphoric-breath
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 21
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 1
+- key: arcane-spontaneous
+  tradition: arcane
+  type: spontaneous
+  dc: 18
+  attack: 10
+  cantripRank: 1
+  slots:
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+presentation:
+  name: Fey Dragonet
+  slug: fey-dragonet
+  description: |-
+    **Arcane Innate Spells** *invisibility* (self only)

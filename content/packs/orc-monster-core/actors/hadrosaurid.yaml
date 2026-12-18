@@ -1,0 +1,58 @@
+# generated
+# Monster Core p. 98. Printed statistics; what no member carries is in the description as the printed line.
+id: hadrosaurid
+level: 4
+size: huge
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 3
+  intelligence: -4
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 13
+  armorClass: 21
+  fortitude: 12
+  reflex: 10
+  will: 11
+  athletics: 12
+  stealth: 10
+speedFeet: 30
+maximumHitPoints: 60
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: tail
+  attackModifier: 14
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+- key: foot
+  attackModifier: 12
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+grants:
+- kind: action
+  value: hadrosaurid-sprint
+- kind: action
+  value: trample
+presentation:
+  name: Hadrosaurid
+  slug: hadrosaurid
+  description: |-
+    **Trample** [three-actions] Large or smaller, foot, DC 21

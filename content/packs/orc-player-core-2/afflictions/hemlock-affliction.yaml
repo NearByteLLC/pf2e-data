@@ -1,0 +1,64 @@
+# Player Core 2 p. 293. Hemlock: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: hemlock-affliction
+level: 17
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 38
+onset:
+  kind: minutes
+  amount: 30
+maximumDuration:
+  kind: minutes
+  amount: 60
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 16
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: minutes
+      amount: 10
+  duration:
+    kind: minutes
+    amount: 10
+- effects:
+  - kind: damage
+    damage:
+      count: 17
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 3
+    duration:
+      kind: minutes
+      amount: 10
+  duration:
+    kind: minutes
+    amount: 10
+- effects:
+  - kind: damage
+    damage:
+      count: 18
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 4
+    duration:
+      kind: minutes
+      amount: 10
+  duration:
+    kind: minutes
+    amount: 10
+presentation:
+  name: Hemlock
+  slug: hemlock-affliction

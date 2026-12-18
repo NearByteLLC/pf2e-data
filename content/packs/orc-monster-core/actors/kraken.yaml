@@ -1,0 +1,134 @@
+# generated
+# Monster Core p. 212. Printed statistics; what no member carries is in the description as the printed line.
+id: kraken
+level: 18
+size: gargantuan
+traits:
+- uncommon
+- aquatic
+- beast
+attributes:
+  strength: 9
+  dexterity: 4
+  constitution: 9
+  intelligence: 5
+  wisdom: 6
+  charisma: 5
+statistics:
+  perception: 34
+  armorClass: 42
+  fortitude: 35
+  reflex: 28
+  will: 32
+  athletics: 38
+  intimidation: 32
+  nature: 35
+  stealth: 33
+speedFeet: 10
+speeds:
+  swim: 40
+maximumHitPoints: 360
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: water-elemental-language
+immunities:
+- condition: controlled
+- effectTrait: emotion
+resistances:
+- type: cold
+  value: 10
+- type: poison
+  value: 20
+strikes:
+- key: arm
+  attackModifier: 37
+  reachFeet: 40
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - grab
+- key: tentacle
+  attackModifier: 37
+  reachFeet: 60
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+  riders:
+  - grab
+- key: beak
+  attackModifier: 37
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 17
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: kraken-altered-weather
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 10
+        flat: 17
+    dc: 40
+- kind: action
+  value: kraken-double-attack
+- kind: action
+  value: kraken-ink-cloud
+- kind: action
+  value: kraken-jet
+- kind: feature
+  value: kraken-kraken-ink
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 40
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: punishing-winds
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: resist-energy
+    rank: 7
+    uses: 1
+presentation:
+  name: Kraken
+  slug: kraken
+  description: |-
+    **Constrict** [one-action] 2d10+17 bludgeoning, DC 40. On a failed save, a creature that is holding its breath loses 1d4 rounds worth of air.
+
+    **Primal Innate Spells** *dominate* (animals only)

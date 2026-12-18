@@ -1,0 +1,66 @@
+# Player Core 2 p. 119. Declares the monk's qi spells source: a focus pool keyed on Wisdom, trained in spell attack
+# modifier and spell DC, divine or occult by the answer to the tradition choice (its class options are membership only),
+# expert at 9th level and master at 17th (monk expertise and graceful legend). Grants the one qi spell chosen, a 1st-
+# rank qi spell: inner upheaval or qi rush. Not declared: selecting the feat more than once, choosing a different spell
+# each time (a grant of a chosen spell into a named source cannot be written for a repeatable feat).
+id: qi-spells
+level: 1
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+choices:
+- name: qiTradition
+  kind: classOption
+  count: 1
+  applies: membership
+  options:
+  - qi-tradition-divine
+  - qi-tradition-occult
+- name: qiSpell
+  kind: spell
+  count: 1
+  options:
+  - inner-upheaval
+  - qi-rush
+grants:
+- kind: spell
+  value: inner-upheaval
+  source: qi-spells
+  when:
+    kind: choice
+    name: qiSpell
+    is: inner-upheaval
+- kind: spell
+  value: qi-rush
+  source: qi-spells
+  when:
+    kind: choice
+    name: qiSpell
+    is: qi-rush
+spellcasting:
+  source:
+    tradition:
+      classOption: qiTradition
+    type: focus
+    keyAttribute: wisdom
+    proficiency: trained
+  extend:
+    proficiencyIncreases:
+    - level: 9
+      rank: expert
+    - level: 17
+      rank: master
+category: class
+presentation:
+  name: Qi Spells
+  slug: qi-spells
+  description: |-
+    You have cultivated your qi to produce magical effects. You gain *inner upheaval*, *qi rush*, or another 1st-rank monk qi spell you have access to. The rules for qi spells are summarized in the sidebar on this page, and qi spells appear.
+
+    **Special** You can select this feat more than once, choosing a different spell each time.

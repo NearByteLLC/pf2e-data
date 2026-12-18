@@ -1,0 +1,25 @@
+# Player Core 2 p. 10. Well-Groomed’s second binding: a success on a save against a disease becomes a critical success.
+id: well-groomed-success
+level: 0
+traits:
+- catfolk
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - disease
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Well-Groomed (Success)
+  slug: well-groomed-success
+  description: |-
+    If you roll a success on a saving throw against a disease, you get a critical success instead.

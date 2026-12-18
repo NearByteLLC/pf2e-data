@@ -1,0 +1,105 @@
+# generated
+# Monster Core p. 312. Printed statistics; what no member carries is in the description as the printed line.
+id: skeleton-guard
+level: -1
+traits:
+- mindless
+- skeleton
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 0
+  intelligence: -5
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 2
+  armorClass: 16
+  fortitude: 2
+  reflex: 8
+  will: 2
+  acrobatics: 6
+  athletics: 3
+speedFeet: 25
+maximumHitPoints: 4
+senses:
+- kind: darkvision
+  acuity: precise
+startingItems:
+- key: scimitar
+  definition:
+    packId: orc-player-core
+    id: scimitar
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 5
+- type: electricity
+  value: 5
+- type: fire
+  value: 5
+- type: piercing
+  value: 5
+- type: slashing
+  value: 5
+strikes:
+- key: scimitar
+  weapon: scimitar
+  attackModifier: 6
+  damageModifier: 2
+- key: claw
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 6
+  damageModifier: 0
+presentation:
+  name: Skeleton Guard
+  slug: skeleton-guard
+  description: |-
+    **Items** shortbow (20 arrows)
+
+    **Ranged** [one-action] shortbow +6 (deadly d10, range increment 60 feet, reload 0), **Damage** 1d6 piercing

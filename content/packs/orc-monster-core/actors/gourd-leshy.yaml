@@ -1,0 +1,85 @@
+# generated
+# Monster Core p. 217. Printed statistics; what no member carries is in the description as the printed line.
+id: gourd-leshy
+level: 1
+size: small
+traits:
+- leshy
+- plant
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: -1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 5
+  armorClass: 17
+  fortitude: 5
+  reflex: 9
+  will: 7
+  nature: 5
+  stealth: 7
+speedFeet: 25
+maximumHitPoints: 20
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+strikes:
+- key: fist
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  riders:
+  - gourd-leshy-ensnare
+- key: seed
+  attackModifier: 9
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  riders:
+  - gourd-leshy-ensnare
+grants:
+- kind: feature
+  value: gourd-leshy-keepsake
+- kind: feature
+  value: gourd-leshy-verdant-burst
+- kind: action
+  value: gourd-leshy-change-shape
+- kind: action
+  value: gourd-leshy-ensnare
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 15
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 3
+    uses: constant
+presentation:
+  name: Gourd Leshy
+  slug: gourd-leshy
+  description: |-
+    **Languages** *speak with plants* (gourds only)
+
+    **Ranged** [one-action] seed +9 (range increment 30 feet), **Damage** 1d6+2 bludgeoning plus ensnare
+
+    **Primal Innate Spells** *speak with plants* (gourds only)

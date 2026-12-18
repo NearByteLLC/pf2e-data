@@ -1,0 +1,184 @@
+# generated
+# Monster Core p. 287. Printed statistics; what no member carries is in the description as the printed line.
+id: raja-krodha
+level: 10
+traits:
+- rakshasa
+- spirit
+- unholy
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 4
+  intelligence: 2
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 18
+  armorClass: 30
+  fortitude: 18
+  reflex: 20
+  will: 18
+  athletics: 19
+  deception: 21
+  diplomacy: 21
+  intimidation: 21
+  performance: 19
+  religion: 18
+  stealth: 23
+speedFeet: 35
+maximumHitPoints: 180
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: underground-common-language
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: taravari
+  attackModifier: 23
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - forceful
+  - magical
+  - sweep
+- key: fangs
+  attackModifier: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+  riders:
+  - grab
+- key: claw
+  attackModifier: 22
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: raja-krodha-knowledge-of-delusion
+- kind: action
+  value: raja-krodha-reassert-fate
+- kind: feature
+  value: raja-krodha-cleric-domain-spells
+- kind: action
+  value: raja-krodha-change-shape
+- kind: action
+  value: raja-krodha-cruel-majesty
+- kind: feature
+  value: raja-krodha-sneak-attack
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 12
+        flat: 6
+- kind: feature
+  value: saves-vs-magic-status-2
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: crisis-of-faith
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hallucination
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invoke-spirits
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vampiric-feast
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+presentation:
+  name: Raja-krodha
+  slug: raja-krodha
+  description: |-
+    **Items** +1 striking taravari (functions as a scimitar)
+
+    **Weaknesses** Immunities fear, fortune, misfortune
+
+    **Swallow Whole** [one-action] Medium, 2d12+6 bludgeoning, Rupture 15

@@ -1,0 +1,29 @@
+# Player Core p. 383. Carried for spell lists, builds, and its stat-block text: the cast reports `magic-hide` to the
+# host, which runs the spell.
+id: magic-hide
+rank: 1
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- focus
+- manipulate
+- ranger
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: magic-hide
+presentation:
+  name: Magic Hide
+  slug: magic-hide
+  description: |-
+    **Targets** your animal companion
+
+    Your animal companion grows a thicker hide, matted fur, or a harder shell, granting it a +1 status bonus to AC.

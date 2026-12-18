@@ -1,0 +1,31 @@
+# Player Core p. 140. A failure does not count toward the multiple attack penalty; a critical failure does.
+id: exacting-strike-action
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: enemy
+  count: 1
+traits:
+- fighter
+- press
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: any
+    targets:
+      kind: chosen
+    contribution:
+      kind: byDegree
+      criticalSuccess: 1
+      success: 1
+      failure: 0
+      criticalFailure: 1
+presentation:
+  name: Exacting Strike
+  slug: exacting-strike-action
+  description: |-
+    You make a controlled follow-up attack, fully accounting for your momentum. Make a Strike. The Strike gains the following failure effect.
+
+    **Failure** This attack doesn’t count toward your multiple attack penalty.

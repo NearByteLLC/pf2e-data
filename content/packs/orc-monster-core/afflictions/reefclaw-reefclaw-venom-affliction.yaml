@@ -1,0 +1,45 @@
+# generated
+# Monster Core p. 291. Reefclaw.
+id: reefclaw-reefclaw-venom-affliction
+level: 1
+traits:
+- poison
+save: fortitude
+dc: 17
+maximumDuration:
+  kind: rounds
+  amount: 4
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Reefclaw Venom
+  slug: reefclaw-reefclaw-venom-affliction

@@ -1,0 +1,73 @@
+# Monster Core p. 359. A Strike names this ability in its `riders`. Parameter `distance`: the feet the Strike's entry
+# lists, 5 when it lists none. Declared: usable only when the monster's previous Strike this turn hit and names Pull; the
+# Reposition check (Athletics against Fortitude DC, under the kernel's reposition tag) against that Strike's target; a
+# success pulls the creature the listed distance straight toward the monster, and a critical success Reposition's 10 feet
+# or the listed distance when that is greater. The action carries no attack trait, so the check neither takes nor adds to
+# the multiple attack penalty, and it needs no free hand. Not declared: Reposition's size limit, and the target moving the
+# monster on a critical failure, reported to the host as `reposition-critical-failure`.
+id: pull
+cost:
+  kind: actions
+  amount: 1
+parameters:
+- name: distance
+  kind: integer
+requirements:
+- kind: previousStrike
+  minimumDegree: success
+  where:
+    kind: strikeRider
+    action: pull
+target:
+  kind: creature
+  count: 1
+  from: previousStrike
+check:
+  context: skill
+  statistic: athletics
+  defense: fortitude
+  tag: reposition
+outcomes:
+  criticalSuccess:
+  - kind: forcedMove
+    movement: pull
+    distanceFeet:
+      of:
+        parameter: distance
+      steps:
+      - from: 15
+        value: 15
+      - from: 20
+        value: 20
+      - from: 25
+        value: 25
+      - from: 30
+        value: 30
+      - from: 35
+        value: 35
+      - from: 40
+        value: 40
+      - from: 45
+        value: 45
+      - from: 50
+        value: 50
+      - from: 55
+        value: 55
+      - from: 60
+        value: 60
+      otherwise: 10
+  success:
+  - kind: forcedMove
+    movement: pull
+    distanceFeet:
+      parameter: distance
+  criticalFailure:
+  - kind: reportInformation
+    topic: reposition-critical-failure
+presentation:
+  name: Pull
+  slug: pull
+  description: |-
+    **Requirements** The monster’s last action was a success with a Strike that lists Pull in its damage entry.
+
+    **Effect** The monster attempts to Reposition the creature, moving it closer to the monster. This attempt neither applies nor counts toward the monster’s multiple attack penalty. If Pull lists a distance, change the distance the creature is pulled on a success to that distance.

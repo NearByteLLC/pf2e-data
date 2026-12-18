@@ -1,0 +1,33 @@
+# Player Core 2 p. 49. Fixed training in Medicine and Religion; the build asks for a substitute when one is already
+# trained (p. 84). The Additional Lore subject is the player's, since the plane it names is carried as a setting slot.
+# Plane slot `realm-of-the-dead` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: duskwalker-lore
+level: 1
+traits:
+- duskwalker
+prerequisites:
+- kind: trait
+  trait: duskwalker
+choices:
+- name: duskwalkerLoreSubject
+  kind: lore
+grants:
+- kind: proficiency
+  value: medicine
+- kind: proficiency
+  value: religion
+- kind: feat
+  value: additional-lore
+  bind:
+    additionalLoreSubject: duskwalkerLoreSubject
+category: ancestry
+presentation:
+  name: Duskwalker Lore
+  slug: duskwalker-lore
+  slots:
+    realmOfTheDead:
+      id: realm-of-the-dead
+  description: |-
+    You either found another duskwalker who taught you the secrets of your kind, or you managed to research your unusual heritage. You gain the trained proficiency rank in Medicine and Religion. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for a Lore skill about {{slot:realmOfTheDead}}.

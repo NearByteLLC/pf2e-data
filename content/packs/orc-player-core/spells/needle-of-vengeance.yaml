@@ -1,0 +1,43 @@
+# Player Core p. 385. Carried for spell lists, builds, and its stat-block text: the cast reports `needle-of-vengeance`
+# to the host, which runs the spell.
+id: needle-of-vengeance
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- hex
+- manipulate
+- mental
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: enemy
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: true
+effects:
+- kind: reportInformation
+  topic: needle-of-vengeance
+presentation:
+  name: Needle of Vengeance
+  slug: needle-of-vengeance
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    **Lesson** vengeance
+
+    A long, jagged needle jabs into the target foe’s psyche whenever it tries to attack a creature your patron holds in special regard. Name yourself or one of your allies. The target takes 2 mental damage any time it uses a hostile action against the named creature, with a basic Will save.
+
+    **Heightened (+1)** Increase the damage by 2.

@@ -1,0 +1,19 @@
+# Player Core 2 p. 62. The resistance is half the level, at least 1.
+id: toxicologist-field-discovery
+level: 5
+traits:
+- alchemist
+effects:
+- kind: modify
+  fact: resistance
+  key: poison
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Toxicologist Field Discovery
+  slug: toxicologist-field-discovery
+  description: |-
+    You have handled enough poisons to become inured to their effects. You gain poison resistance equal to half your level.

@@ -1,0 +1,30 @@
+# Player Core 2 p. 259. Carried for spell lists, builds, and its stat-block text: the cast reports `ancestral-form` to
+# the host, which runs the spell.
+id: ancestral-form
+rank: 6
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- oracle
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: ancestral-form
+presentation:
+  name: Ancestral Form
+  slug: ancestral-form
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You take the form of your ancestral spirits, becoming invisible and quasi-corporeal. You gain resistance 10 to all damage (except force, spirit, and damage from Strikes with the *ghost* *touch* property rune), and this resistance is doubled against non-magical damage or Strikes that includes precision damage. You gain a fly Speed equal to your land Speed; when Flying, moving upward isn’t difficult terrain for you. You can’t move through solid objects, but you can float through tiny gaps. You can’t Cast Spells (but you can Sustain spells), activate items, or use actions that have the attack or manipulate trait.
+
+    **Heightened (+2)** The resistance increases by 5.

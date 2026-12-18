@@ -1,0 +1,61 @@
+# Player Core p. 166. The scoundrel racket's Feint (the Feint text is p. 239), against the target's Perception DC: a
+# success leaves the target off-guard against the scoundrel's melee attacks until the end of the
+# scoundrel's next turn, and a critical success against all melee attacks. The description is Feint's own; the racket's
+# text is on the Scoundrel entry. Not declared: the free Step after a Feint while wielding an agile or finesse melee
+# weapon, and melee reach.
+id: scoundrel-feint
+cost:
+  kind: actions
+  amount: 1
+traits:
+- mental
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: deception
+  defense: perception
+  tag: feint
+requirements:
+- kind: feat
+  feat: scoundrel
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: off-guard
+    offGuardTo:
+      against: any
+      attacks: melee
+    duration:
+      kind: untilEndOfNextTurn
+  success:
+  - kind: applyCondition
+    condition: off-guard
+    offGuardTo:
+      against: source
+      attacks: melee
+    duration:
+      kind: untilEndOfNextTurn
+  criticalFailure:
+  - kind: applyCondition
+    condition: off-guard
+    recipient: actor
+    offGuardTo:
+      against: target
+      attacks: melee
+    duration:
+      kind: untilEndOfNextTurn
+presentation:
+  name: Feint
+  slug: scoundrel-feint
+  description: |-
+    **Requirements** You are within melee reach of the target you attempt to Feint.
+
+    With a misleading flourish, you leave an opponent unprepared for your real attack. Attempt a Deception check against your target’s Perception DC.
+
+    **Critical Success** You throw your enemy’s defenses against you entirely off. The target is off-guard against melee attacks that you attempt against it until the end of your next turn.
+
+    **Success** Your foe is fooled, but only momentarily. The target is off-guard against the next melee attack that you attempt against it before the end of your current turn.
+
+    **Critical Failure** Your feint backfires. You are off-guard against melee attacks the target attempts against you until the end of your next turn.

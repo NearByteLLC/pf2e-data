@@ -1,0 +1,110 @@
+# generated
+# Monster Core p. 263. Printed statistics; what no member carries is in the description as the printed line.
+id: phantom-beast
+level: 8
+traits:
+- uncommon
+- ethereal
+- incorporeal
+- phantom
+- spirit
+attributes:
+  strength: -5
+  dexterity: 6
+  constitution: 1
+  intelligence: 0
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 18
+  armorClass: 26
+  fortitude: 13
+  reflex: 18
+  will: 16
+  diplomacy: 16
+  intimidation: 18
+  occultism: 14
+  thievery: 18
+speedFeet: 0
+speeds:
+  fly: 35
+maximumHitPoints: 120
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+immunities:
+- bleed
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+resistances:
+- type: all
+  value: 8
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  nonMagicalMultiplier: 2
+strikes:
+- key: phantom-horn
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: action
+  value: phantom-beast-walk-the-ethereal-line
+- kind: feature
+  value: phantom-beast-susceptible-to-death
+- kind: action
+  value: phantom-beast-grab-item
+- kind: feature
+  value: phantom-beast-phantom-touch
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 28
+  attack: 20
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: spiritual-armament
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Phantom Beast
+  slug: phantom-beast
+  description: |-
+    **Saves** –1 status penalty to all saves vs. death effects

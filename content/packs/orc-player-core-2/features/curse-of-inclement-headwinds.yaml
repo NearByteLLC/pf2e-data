@@ -1,0 +1,58 @@
+# Player Core 2 p. 137. Carried as text, with the numbers declared: electricity weakness 2 at cursebound 1 and 5 plus
+# the oracle’s level at cursebound 3, and a –2 circumstance penalty to ranged attack rolls at cursebound 2. Not
+# declared: that electricity effects treat the oracle as wearing metal, the suppressed immunity and resistance to them,
+# and the –10-foot status penalty to all Speeds at cursebound 4 (no modifier to Speed can read the cursebound value);
+# the host applies them.
+id: curse-of-inclement-headwinds
+level: 1
+traits:
+- curse
+- divine
+- oracle
+effects:
+- kind: modify
+  fact: weakness
+  key: electricity
+  mode: atLeast
+  value: 2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: weakness
+  key: electricity
+  mode: atLeast
+  value:
+    of: level
+    plus: 5
+    minimum: 6
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: attack
+  type: circumstance
+  value: -2
+  when:
+    kind: all
+    requirements:
+    - kind: conditionValue
+      condition: cursebound
+      atLeast: 2
+    - kind: strikeMode
+      is: ranged
+presentation:
+  name: Curse of Inclement Headwinds
+  slug: curse-of-inclement-headwinds
+  description: |-
+    The weather seems to always oppose you in ways large and small. Even when you are calm and at rest, your hair and clothing are inconveniently blown about by gentle winds, you are slightly damp from the faintest drizzle, and your touch often comes with a static shock. When you have the cursebound condition, you are opposed by the elements, with the following effects.
+
+    **Cursebound 1** Lightning is drawn to you. You gain electricity weakness 2 and electricity spells or effects that have additional effects for a creature wearing or holding metal treat you as though you were wearing metal. Any immunity or resistance you have to such spells and effects is suppressed.
+
+    **Cursebound 2** Blowing winds impose a -2 circumstance penalty to ranged attack rolls you make.
+
+    **Cursebound 3** Your weakness to electricity is equal to 5 + your level.
+
+    **Cursebound 4** The raging winds push you back, imposing a -10-foot status penalty to all your Speeds.

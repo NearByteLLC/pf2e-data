@@ -1,0 +1,28 @@
+# Player Core 2 p. 252. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `spell-riposte` to the host, which runs the spell. Not declared: that the caster is the target
+# of the spell, and the counteract attempt.
+id: spell-riposte
+rank: 7
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- uncommon
+- manipulate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: spellCast
+    timing: before
+effects:
+- kind: reportInformation
+  topic: spell-riposte
+presentation:
+  name: Spell Riposte
+  slug: spell-riposte
+  description: |-
+    **Trigger** You’re the target of a spell you’re aware of.
+
+    You attempt to counteract the triggering spell. If the spell would be counteracted, it instead continues with the caster as a target instead of you. *Spell riposte* can’t affect spells that aren’t targeted (such as area spells).

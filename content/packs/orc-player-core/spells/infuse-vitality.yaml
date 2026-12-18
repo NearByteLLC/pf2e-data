@@ -1,0 +1,45 @@
+# Player Core p. 338. Carried for spell lists, builds, and its stat-block text: the cast reports `infuse-vitality` to
+# the host, which runs the spell.
+# Each form declares its targets: one creature per action, within 30 feet.
+id: infuse-vitality
+rank: 1
+traditions:
+- divine
+traits:
+- concentrate
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 1
+    rangeFeet: 30
+    target:
+      kind: creature
+      count: 1
+  - actions: 2
+    rangeFeet: 30
+    target:
+      kind: creature
+      count: 2
+  - actions: 3
+    rangeFeet: 30
+    target:
+      kind: creature
+      count: 3
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: infuse-vitality
+presentation:
+  name: Infuse Vitality
+  slug: infuse-vitality
+  description: |-
+    **Targets** 1 to 3 willing creatures
+
+    You empower attacks with vital energy. The number of targets is equal to the number of actions you spent casting this spell. Each target’s unarmed and weapon Strikes deal an extra 1d4 vitality damage. (This damage typically damages only undead). If you have the holy trait, you can add that trait to this spell and to the Strikes affected by the spell.
+
+    **Heightened (3rd)** The damage increases to 2d4 damage.
+
+    **Heightened (5th)** The damage increases to 3d4 damage.

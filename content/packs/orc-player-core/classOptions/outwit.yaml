@@ -1,0 +1,40 @@
+# Player Core p. 154. Against the hunted prey: +2 circumstance to Deception, Intimidation, and Stealth checks, and +1
+# circumstance to AC against its attacks. Not declared: the bonus to Recall Knowledge about the prey, a check the GM
+# runs, and Masterful Hunter's upgrades to +4 and +2.
+id: outwit
+class: ranger
+choice: hunterEdge
+effects:
+- kind: modify
+  fact: deception
+  type: circumstance
+  value: 2
+  when:
+    kind: targetMarked
+    mark: hunted-prey
+- kind: modify
+  fact: intimidation
+  type: circumstance
+  value: 2
+  when:
+    kind: targetMarked
+    mark: hunted-prey
+- kind: modify
+  fact: stealth
+  type: circumstance
+  value: 2
+  when:
+    kind: targetMarked
+    mark: hunted-prey
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 1
+  when:
+    kind: attackerMarked
+    mark: hunted-prey
+presentation:
+  name: Outwit
+  slug: outwit
+  description: |-
+    You are talented at outwitting your prey. You gain a +1 circumstance bonus to AC against your prey’s attacks and a +2 circumstance bonus to Deception checks, Intimidation checks, Stealth checks, and any checks to Recall Knowledge about the prey.

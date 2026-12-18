@@ -1,0 +1,70 @@
+# generated
+# Monster Core p. 197. Printed statistics; what no member carries is in the description as the printed line.
+id: hippogriff
+level: 2
+size: large
+traits:
+- animal
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 2
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 8
+  reflex: 9
+  will: 6
+  acrobatics: 7
+  athletics: 7
+  survival: 6
+speedFeet: 30
+speeds:
+  fly: 65
+maximumHitPoints: 32
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: beak
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 3
+- key: talon
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 3
+  traits:
+  - agile
+- key: wing
+  attackModifier: 9
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+grants:
+- kind: action
+  value: buck
+  parameters:
+    dc: 17
+- kind: action
+  value: hippogriff-flying-strafe
+presentation:
+  name: Hippogriff
+  slug: hippogriff
+  description: |-
+    **Buck** [reaction] DC 17

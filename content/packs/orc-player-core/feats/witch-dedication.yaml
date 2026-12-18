@@ -1,0 +1,99 @@
+# Player Core p. 222. Declares the archetype's spellcasting source: the patron's tradition of prepared spells keyed on
+# Intelligence, trained, with 1 cantrip; the spellcasting feats add its slots. Refused to a witch. The patron is
+# chosen for membership only: it sets the source's tradition and meets a patron prerequisite, and this feat trains the
+# skill of that tradition by the answer (another skill if already trained, by the overlap rule). Grants a familiar
+# with the ordinary number of abilities. The familiar holds 2 cantrips, and no ranked spell
+# until the spellcasting feats add them.
+id: witch-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: witch
+- kind: attribute
+  attribute: intelligence
+  minimum: 2
+choices:
+- name: patron
+  kind: classOption
+  count: 1
+  applies: membership
+  classOptionList:
+    class: witch
+    choice: patron
+grants:
+- kind: companion
+  value: familiar-template
+  role: familiar
+  replacement: downtime
+- kind: proficiency
+  value: religion
+  when:
+    kind: choice
+    name: patron
+    is: faiths-flamekeeper
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: patron
+    is: silence-in-snow
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: patron
+    is: spinner-of-threads
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: patron
+    is: starless-shadow
+- kind: proficiency
+  value: arcana
+  when:
+    kind: choice
+    name: patron
+    is: the-inscribed-one
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: patron
+    is: the-resentment
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: patron
+    is: wilding-steward
+spellcasting:
+  source:
+    tradition:
+      classOption: patron
+    type: prepared
+    keyAttribute: intelligence
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 1
+    storedCantrips:
+    - level: 2
+      count: 2
+    repertoire:
+    - level: 2
+      count: 0
+category: archetype
+presentation:
+  name: Witch Dedication
+  slug: witch-dedication
+  description: |-
+    You cast spells like a witch. Choose a patron; you gain a familiar with two common cantrips of your choice from your chosen patron’s tradition, but aside from the tradition, you don’t gain any other effects the patron would usually grant. Your familiar gains the normal number of abilities for a familiar instead of those a witch familiar normally gets. (See page 212 for more on familiars.)
+
+    You gain the Cast a Spell activity. You can prepare one cantrip each day from your familiar. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for witch archetype spells is Intelligence, and they are witch spells of your patron’s tradition. You become trained in the skill associated with the patron’s tradition; if you were already trained in it, you instead become trained in a skill of your choice.

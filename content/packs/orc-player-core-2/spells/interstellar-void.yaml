@@ -1,0 +1,38 @@
+# Player Core 2 p. 260. Carried for spell lists, builds, and its stat-block text: the cast reports `interstellar-void`
+# to the host, which runs the spell.
+id: interstellar-void
+rank: 3
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cold
+- concentrate
+- focus
+- manipulate
+- oracle
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: interstellar-void
+presentation:
+  name: Interstellar Void
+  slug: interstellar-void
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You call upon the frigid depths of outer space to bring a terrible chill to your enemy. The target is cloaked in the freezing void, which deals 3d6 cold damage immediately and the first time each round you Sustain the spell on future turns, with a basic Fortitude save. The target is fatigued for as long as the effect persists.
+
+    **Heightened (+1)** The cold damage increases by 1d6.

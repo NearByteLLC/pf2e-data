@@ -1,0 +1,19 @@
+# Player Core p. 71. Ancestry Hit Points of 12 instead of 10 are declared as 2 more maximum Hit Points. It grants
+# the Diehard general feat.
+id: hold-scarred-orc
+prerequisites:
+- kind: ancestry
+  ancestry: orc
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value: 2
+grants:
+- kind: feat
+  value: diehard
+presentation:
+  name: Hold Scarred Orc
+  slug: hold-scarred-orc
+  description: |-
+    You are part of an orc community that participates in ritual scarification or tattooing. The marks on your skin show your exceptional hardiness and vitality. You gain 12 Hit Points from your ancestry instead of 10. You also gain the Diehard feat.

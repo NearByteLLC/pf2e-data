@@ -1,0 +1,51 @@
+# Player Core 2 p. 118. A lasting stance. It requires, and ends when it stops holding, that the monk is unarmored, and
+# it adds the dragon tail Strike (1d10 bludgeoning, brawling, backswing) to the monk's Strikes. The dragon tail is nonlethal, as printed (the Strikes table, p. 118). Not declared: choosing a lethal
+# attack at the printed -2 (the engine has no such choice); ignoring the
+# first square of difficult terrain while Striding.
+id: dragon-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+requirements:
+- kind: wornArmor
+  in:
+  - unarmored
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+- kind: wornArmor
+  in:
+  - unarmored
+effects:
+- kind: grantStrikes
+  strikes:
+  - key: dragon-tail
+    damage:
+      count: 1
+      sides: 10
+    damageType: bludgeoning
+    group: brawling
+    weaponCategory: unarmed
+    damageCategory: nonlethal
+    traits:
+    - backswing
+presentation:
+  name: Dragon Stance
+  slug: dragon-stance-action
+  description: |-
+    **Requirements** You are unarmored.
+
+    You enter the stance of a dragon and make powerful leg strikes like a lashing dragon’s tail. You can make dragon tail attacks that deal 1d10 bludgeoning damage. They are in the brawling group and have the backswing, nonlethal, and unarmed traits.
+
+    While in Dragon Stance, you can ignore the first square of difficult terrain while Striding.

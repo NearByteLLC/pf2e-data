@@ -1,0 +1,49 @@
+# Player Core p. 79. A lineage feat: taken only at 1st level, never retrained, and one to a character. A +1
+# circumstance bonus to saves against emotion effects; the granted feature turns a success on such a save into a
+# critical success. The printed sentence names a plane, which is Reserved Material; the plane is left out.
+id: lawbringer
+level: 1
+traits:
+- lineage
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+limits:
+  uniqueTrait: lineage
+  firstLevelOnly: true
+  retrainable: false
+grants:
+- kind: feature
+  value: lawbringer-success
+effects:
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - emotion
+- kind: modify
+  fact: reflex
+  type: circumstance
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - emotion
+- kind: modify
+  fact: will
+  type: circumstance
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - emotion
+category: ancestry
+presentation:
+  name: Lawbringer
+  slug: lawbringer
+  description: |-
+    You trace your lineage to archons, guardians and nurturers of law and virtue within mortals. You gain a +1 circumstance bonus to saves against emotion effects, and if you roll a success on a save against an emotion effect, you get a critical success instead.

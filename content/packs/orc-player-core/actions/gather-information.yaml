@@ -1,0 +1,21 @@
+# Player Core p. 239. A Diplomacy action (untrained). Carried for its stat-block text: the action reports `gather-
+# information` to the host, which runs it. The clock cost is the typical 2 hours.
+id: gather-information
+cost:
+  kind: clock
+  minutes: 120
+traits:
+- exploration
+- secret
+effects:
+- kind: reportInformation
+  topic: gather-information
+presentation:
+  name: Gather Information
+  slug: gather-information
+  description: |-
+    You canvass local markets, taverns, and gathering places in an attempt to learn about a specific individual or topic. The GM determines the DC of the check and the amount of time it takes (typically 2 hours, but sometimes more), along with any benefit you might be able to gain by spending coin on bribes, drinks, or gifts.
+
+    **Success** You collect information about the individual or topic. The GM determines the specifics.
+
+    **Critical Failure** You collect incorrect information about the individual or topic.

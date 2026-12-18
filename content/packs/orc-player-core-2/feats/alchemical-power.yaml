@@ -1,0 +1,25 @@
+# Player Core 2 p. 175. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: changing the DC of an infused alchemical item you create to your class DC. The Quick Alchemy action that
+# carries Powerful Alchemy’s class DC cannot serve this feat, because the engine records the class DC of the creator’s
+# own class (the ranger’s, for a ranger who took the dedication), not the alchemist class DC the feat names.
+id: alchemical-power
+level: 12
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: alchemist-dedication
+- kind: training
+  statistic: crafting
+  rank: master
+proficiencyIncreases:
+- level: 12
+  statistic: classDc
+  class: alchemist
+  rank: expert
+category: archetype
+presentation:
+  name: Alchemical Power
+  slug: alchemical-power
+  description: |-
+    You become an expert in the alchemist class DC. When you create an infused alchemical item that allows a saving throw, you can change its DC to your class DC.

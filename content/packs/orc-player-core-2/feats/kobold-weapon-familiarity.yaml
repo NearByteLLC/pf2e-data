@@ -1,0 +1,27 @@
+# Player Core 2 p. 22. The greatpick, light pick, and pick count as simple. Access to uncommon kobold weapons and the
+# 5th-level critical specialization are not declared. The kobold weapons are not defined in this pack.
+id: kobold-weapon-familiarity
+level: 1
+traits:
+- kobold
+prerequisites:
+- kind: trait
+  trait: kobold
+grants:
+- kind: weaponAsCategory
+  value: greatpick
+  as: simple
+- kind: weaponAsCategory
+  value: light-pick
+  as: simple
+- kind: weaponAsCategory
+  value: pick
+  as: simple
+category: ancestry
+presentation:
+  name: Kobold Weapon Familiarity
+  slug: kobold-weapon-familiarity
+  description: |-
+    You gain access to all uncommon weapons with the kobold trait. You have familiarity with weapons with the kobold trait plus the greatpick, light pick, and pick—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.
+
+    At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.

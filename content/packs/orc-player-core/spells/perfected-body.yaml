@@ -1,0 +1,52 @@
+# Player Core p. 378. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `perfected-body` to the host, which runs the spell.
+id: perfected-body
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: savingThrow
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventDegree
+        in:
+        - failure
+        - criticalFailure
+      - kind: any
+        requirements:
+        - kind: eventTrait
+          any:
+          - morph
+          - poison
+          - polymorph
+        - kind: eventAppliesCondition
+          id: clumsy
+        - kind: eventAppliesCondition
+          id: doomed
+        - kind: eventAppliesCondition
+          id: enfeebled
+        - kind: eventAppliesCondition
+          id: petrified
+        - kind: eventAppliesCondition
+          id: sickened
+effects:
+- kind: reportInformation
+  topic: perfected-body
+presentation:
+  name: Perfected Body
+  slug: perfected-body
+  description: |-
+    **Trigger** You fail or critically fail a saving throw against an effect that has the morph, poison, or polymorph trait, or that would make you clumsy, doomed, enfeebled, petrified, or sickened.
+
+    Your body’s perfection keeps you just a little bit healthier than most. You get a failure if you rolled a critical failure or a success if you rolled a failure.

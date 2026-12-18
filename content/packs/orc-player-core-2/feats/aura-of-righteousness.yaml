@@ -1,0 +1,24 @@
+# Player Core 2 p. 98. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the resistance 5 to unholy spells, Strikes, and effects that the character and its allies in the champion's
+# aura would hold (an aura gives its creatures effects, but a `modify` on resistance is keyed by damage type and not by a
+# trait of the damage, so no declared effect resists unholy damage) and the counteract of a teleportation out of the
+# aura.
+id: aura-of-righteousness
+level: 14
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+- kind: classOption
+  classOption: holy-sanctification
+category: class
+presentation:
+  name: Aura of Righteousness
+  slug: aura-of-righteousness
+  description: |-
+    Your righteous aura dampens evil’s might and prevents the unholy from escaping you. You and all allies in your champion’s aura gain resistance 5 to unholy spells, unholy Strikes, and other unholy effects. If a teleportation spell or effect would teleport an unholy creature out of your champion’s aura, your aura attempts to counteract it, using the spell rank and DC of your devotion spells.

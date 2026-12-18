@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 89. Sarglagon: exposes a creature its Strike damages.
+id: sarglagon-sarglagon-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: sarglagon-sarglagon-venom
+effects:
+- kind: applyAffliction
+  affliction: sarglagon-sarglagon-venom-affliction
+  recipient: target
+presentation:
+  name: Sarglagon Venom
+  slug: sarglagon-sarglagon-venom-exposure

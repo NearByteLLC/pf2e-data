@@ -1,0 +1,162 @@
+# generated
+# Monster Core p. 123. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-mirage-dragon
+level: 18
+size: huge
+traits:
+- uncommon
+- arcane
+- dragon
+attributes:
+  strength: 7
+  dexterity: 7
+  constitution: 6
+  intelligence: 6
+  wisdom: 7
+  charisma: 9
+statistics:
+  perception: 33
+  armorClass: 41
+  fortitude: 28
+  reflex: 29
+  will: 33
+  acrobatics: 33
+  arcana: 32
+  athletics: 34
+  crafting: 32
+  deception: 37
+  diplomacy: 35
+  performance: 35
+  stealth: 35
+  thievery: 33
+  lore:
+  - subject: Illusion
+    value: 34
+speedFeet: 60
+speeds:
+  climb: 40
+  fly: 180
+maximumHitPoints: 345
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+- settingSlot: shadow-language
+immunities:
+- condition: fascinated
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 33
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - magical
+- key: claws
+  attackModifier: 33
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 31
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 15
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: ancient-mirage-dragon-camouflage
+- kind: feature
+  value: ancient-mirage-dragon-illusion-sense
+- kind: action
+  value: ancient-mirage-dragon-scintillating-defense
+- kind: action
+  value: ancient-mirage-dragon-captivating-display
+- kind: action
+  value: ancient-mirage-dragon-draconic-frenzy
+- kind: feature
+  value: ancient-mirage-dragon-draconic-momentum
+- kind: action
+  value: ancient-mirage-dragon-hallucinatory-breath
+- kind: action
+  value: ancient-mirage-dragon-lunging-bite
+- kind: feature
+  value: ancient-mirage-dragon-sneak-attack
+- kind: feature
+  value: saves-vs-arcane-status-2
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 43
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-creature
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vibrant-pattern
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+presentation:
+  name: Ancient Mirage Dragon
+  slug: ancient-mirage-dragon
+  description: |-
+    **Perception** illusion sense

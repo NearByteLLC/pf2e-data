@@ -1,0 +1,36 @@
+# Player Core 2 p. 62. Two common 1st-level alchemical poisons join the formula book, which the host keeps. The Spring
+# 2025 errata replaces the field benefit. Not declared: activating an injury poison as a single action, the acid damage
+# in place of poison damage, and the field vials, which the host applies. Grants the field’s discoveries at 5th, 11th,
+# and 13th level.
+id: toxicologist
+grants:
+- kind: feature
+  value: toxicologist-field-discovery
+  when:
+    kind: level
+    minimum: 5
+- kind: feature
+  value: toxicologist-advanced-vials
+  when:
+    kind: level
+    minimum: 11
+- kind: feature
+  value: toxicologist-greater-field-discovery
+  when:
+    kind: level
+    minimum: 13
+class: alchemist
+choice: researchField
+presentation:
+  name: Toxicologist
+  slug: toxicologist
+  description: |-
+    You specialize in toxins and venoms of all types.
+
+    **Formulas** Two common 1st-level alchemical poisons.
+
+    **Field Benefit** You can Activate an injury poison as a single action, provided you apply it to a weapon you’re holding or a piece of ammunition on your person or loaded in a weapon you’re holding. This can be an item you’re holding or you can Interact to draw an eligible item or make one using Quick Alchemy as part of the single action; if you can make more than one item with Quick Alchemy (such as with the double brew class feature), you can still Activate only one.
+
+    In addition, you flexibly mix acidic and poisonous alchemical compounds. Your infused items with the poison trait can affect creatures immune to poison. A creature takes acid damage instead of poison damage from such items if either the creature is immune to poison or that would be more detrimental to the creature (as determined by the GM).
+
+    **Field Vials** Your versatile vials have the poison trait and deal poison damage instead of having the acid trait and dealing acid damage (though your field benefit still applies). You can apply the contents of a versatile vial to a weapon or piece of ammunition as an injury poison. Add the versatile vial’s initial damage to the first successful Strike with that weapon or ammunition. The substance becomes inert at the end of your current turn.

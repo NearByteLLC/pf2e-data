@@ -1,0 +1,33 @@
+# generated
+# Monster Core p. 88. Coarti: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: coarti-despairing-shriek
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- sonic
+- unholy
+area:
+  kind: emanation
+  sizeFeet: 30
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: will
+  dc: 25
+  basic: true
+  damage:
+  - damageType: sonic
+    damage:
+      count: 4
+      sides: 6
+presentation:
+  name: Despairing Shriek
+  slug: coarti-despairing-shriek
+  description: |-
+    The coarti lets out a terrible cry, dealing 4d6 sonic damage to all creatures in a 30-foot emanation with a DC 25 basic Will save. Holy creatures that fail this save are also frightened 2; this added effect has the emotion, fear, and mental traits. The coarti can’t use Despairing Shriek again for 1d4 rounds.

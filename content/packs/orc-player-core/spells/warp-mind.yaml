@@ -1,0 +1,39 @@
+# Player Core p. 368. Carried for spell lists, builds, and its stat-block text: the cast reports `warp-mind` to the
+# host, which runs the spell.
+id: warp-mind
+rank: 7
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- emotion
+- incapacitation
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: warp-mind
+presentation:
+  name: Warp Mind
+  slug: warp-mind
+  description: |-
+    You scramble a creature’s mental faculties and sensory input. The target must attempt a Will saving throw. Regardless of the result of that save, the target is then temporarily immune for 10 minutes. *Warp mind*’s effects happen instantly, so *dispel magic* and other effects that counteract spells can’t counteract them. However, *wish* rituals and abilities that can remove non-magical effects can still counteract the effects.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target spends the first action on its next turn with the confused condition.
+
+    **Failure** The target is confused for 1 minute.
+
+    **Critical Failure** The target is confused permanently.

@@ -1,0 +1,91 @@
+# Player Core 2 pp. 149-152. Sets the sorcerer's spellcasting tradition to divine, trains the two bloodline skills,
+# grants the sorcerous gift spells (each at its rank: the cantrip and 1st-rank spell at 1st level, the others at the
+# level the sorcerer first casts that rank), the initial bloodline spell as a focus spell, and the blood magic effect.
+# The introductory paragraph is left out. The gift cantrip is a one-answer cantrip choice, because a granted cantrip
+# joins the known spells and cannot be heightened; the source adds the answer to its cantrips and heightens it. Blood
+# magic (Stolen Life) is declared as free actions the sorcerer is offered after Casting a Spell that is one of the
+# bloodline's sorcerous gifts cast from a spell slot or one of its bloodline spells cast with a Focus Point:
+# `blood-magic-undead-hit-points` (temporary Hit Points equal to the spell's rank) and `blood-magic-undead-target` (1
+# void damage per spell rank to a foe, after a hit or a failed save). Not declared: that the choice is made before the
+# spell resolves (it is offered after the cast), and the target choice against a foe for a gift spell that is carried as
+# text, which makes no attack or save for the engine to read (only the self choice is offered for it); that the
+# temporary Hit Points end at the start of the sorcerer's next turn (an operation that grants them has no duration);
+# that the void damage combines with the spell's own initial void damage before weaknesses and resistances (it is dealt
+# as a separate 1 void damage per rank).
+id: undead-bloodline
+choices:
+- name: bloodlineCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - void-warp
+grants:
+- kind: proficiency
+  value: intimidation
+- kind: proficiency
+  value: religion
+- kind: spell
+  value: harm
+- kind: spell
+  value: see-the-unseen
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: bind-undead
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: talking-corpse
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: invoke-spirits
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: vampiric-exsanguination
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: execute
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: canticle-of-everlasting-grief
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: wails-of-the-damned
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: undeaths-blessing
+- kind: feature
+  value: blood-magic-undead
+- kind: action
+  value: blood-magic-undead-hit-points
+- kind: action
+  value: blood-magic-undead-target
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: divine
+presentation:
+  name: Undead
+  slug: undead-bloodline
+  description: |-
+    **Tradition** divine; **Bloodline Skills** Intimidation, Religion
+
+    **Sorcerous Gifts** cantrip: *void warp*; 1st: *harm*; 2nd: *see the unseen*; 3rd: *bind undead*; 4th: *talking corpse*; 5th: *invoke spirits*; 6th: *vampiric exsanguination*; 7th: *execute*; 8th: *canticle of everlasting grief*; 9th: *wails of the damned*
+
+    **Bloodline Spells** initial: *undeath’s blessing*; advanced: *drain life*; greater: *grasping grave*
+
+    **Blood Magic—Stolen Life** You can channel the necromantic energy in your blood. Either you gain temporary Hit Points equal to the spell’s rank that last until the start of your next turn, or a target takes 1 void damage per spell rank (if the spell already deals initial void damage, combine this with the spell’s initial damage before determining weaknesses and resistances).

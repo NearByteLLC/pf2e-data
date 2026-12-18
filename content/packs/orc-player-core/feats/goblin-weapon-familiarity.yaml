@@ -1,0 +1,24 @@
+# Player Core p. 56. The goblin weapons count as simple. Access to uncommon goblin weapons and the 5th-level critical
+# specialization are not declared.
+id: goblin-weapon-familiarity
+level: 1
+traits:
+- goblin
+prerequisites:
+- kind: trait
+  trait: goblin
+grants:
+- kind: weaponAsCategory
+  value: dogslicer
+  as: simple
+- kind: weaponAsCategory
+  value: horsechopper
+  as: simple
+category: ancestry
+presentation:
+  name: Goblin Weapon Familiarity
+  slug: goblin-weapon-familiarity
+  description: |-
+    Others might look upon them with disdain, but you know that the weapons of your people are as effective as they are sharp. You gain access to all uncommon weapons with the goblin trait. You have familiarity with weapons with the goblin trait—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.
+
+    At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.

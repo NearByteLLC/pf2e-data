@@ -1,0 +1,33 @@
+# Player Core p. 61. A success on a save against an emotion effect becomes a critical success; the granted feature improves a gutsy
+# halfling's critical failure.
+id: irrepressible
+level: 9
+traits:
+- halfling
+prerequisites:
+- kind: trait
+  trait: halfling
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - emotion
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+grants:
+- kind: feature
+  value: irrepressible-gutsy
+category: ancestry
+presentation:
+  name: Irrepressible
+  slug: irrepressible
+  description: |-
+    You are easily able to ward off attempts to play on your fears and emotions. When you roll a success on a saving throw against an emotion effect, you get a critical success instead. If your heritage is gutsy halfling, when you roll a critical failure on a saving throw against an emotion effect, you get a failure instead.

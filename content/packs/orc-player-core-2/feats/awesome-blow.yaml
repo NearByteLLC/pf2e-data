@@ -1,0 +1,28 @@
+# Player Core 2 p. 83. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+id: awesome-blow
+level: 14
+traits:
+- barbarian
+- concentrate
+- rage
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: barbarian
+  - kind: feat
+    feat: barbarian-dedication
+- kind: feat
+  feat: knockback
+category: class
+presentation:
+  name: Awesome Blow
+  slug: awesome-blow
+  description: |-
+    Your attacks are so powerful, they can flatten your opponents. When you use Knockback, you can attempt an Athletics check against your target’s Fortitude DC.
+
+    **Critical Success** You gain the critical success effect of a Shove, then the critical success effect of a Trip against the target.
+
+    **Success** You gain the success effect of a Shove, then the success effect of a Trip against the target.
+
+    **Failure** You gain the normal effect of Knockback.

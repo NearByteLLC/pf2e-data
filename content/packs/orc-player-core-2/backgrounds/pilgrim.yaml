@@ -1,0 +1,34 @@
+# Player Core 2 p. 50. The Lore is about the character's patron deity: the choice is answered from the deity the build
+# selects, which a game pack supplies.
+id: pilgrim
+choices:
+- name: pilgrimBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - wisdom
+  - charisma
+- name: pilgrimFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: pilgrimLore
+  kind: lore
+  applies: lore
+  source: deityLore
+grants:
+- kind: feat
+  value: pilgrims-token
+boosts: []
+skills:
+- religion
+presentation:
+  name: Pilgrim
+  slug: pilgrim
+  description: |-
+    In your youth, you made several pilgrimages to important shrines and sacred sites. You might have been a mendicant friar, a seller of religious relics (real or fraudulent), or just a simple farmer following the dictates of your faith. Whatever the aims of your wanderings now, your faith still protects you on the road.
+
+    Choose two attribute boosts. One must be to Wisdom or Charisma, and one is a free attribute boost.
+
+    You’re trained in the Religion skill and the Lore skill for your patron deity. You gain the Pilgrim’s Token skill feat (page 232).

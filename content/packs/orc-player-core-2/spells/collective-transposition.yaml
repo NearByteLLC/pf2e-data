@@ -1,0 +1,36 @@
+# Player Core 2 p. 243. Carried for spell lists, builds, and its stat-block text: the cast reports `collective-
+# transposition` to the host, which runs the spell.
+id: collective-transposition
+rank: 6
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- teleportation
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  minimum: 1
+  maximum: 2
+effects:
+- kind: reportInformation
+  topic: collective-transposition
+presentation:
+  name: Collective Transposition
+  slug: collective-transposition
+  description: |-
+    **Area** 30-foot emanation; **Defense** Will (see text)
+
+    You teleport the targets to new positions within the area. The creatures must each be able to fit in their new space, and their positions must be unoccupied, entirely within the area, and in your line of sight. Unwilling creatures can attempt a Will save.
+
+    **Critical Success** The target can teleport if it wants, but it chooses the destination within range.
+
+    **Success** The target is unaffected.
+
+    **Failure** You teleport the target and choose its destination.
+
+    **Heightened (+1)** The number of targets increases by 1.

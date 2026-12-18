@@ -1,0 +1,36 @@
+# Player Core p. 337. Carried for spell lists, builds, and its stat-block text: the cast reports `illusory-object` to
+# the host, which runs the spell.
+id: illusory-object
+rank: 1
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- illusion
+- manipulate
+- visual
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 500
+area:
+  kind: burst
+  sizeFeet: 20
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: illusory-object
+presentation:
+  name: Illusory Object
+  slug: illusory-object
+  description: |-
+    You create an illusory visual image of a stationary object. The entire image must fit within the spell’s area. The object appears to animate naturally, but it doesn’t make sounds or generate smells. For example, water would appear to pour down an illusory waterfall, but it would be silent.
+
+    Any creature that touches the image or uses the Seek action to examine it can attempt to disbelieve your illusion.
+
+    **Heightened (2nd)** Your image makes appropriate sounds, generates normal smells, and feels right to the touch. The spell gains the auditory and olfactory traits. The duration increases to 1 hour.
+
+    **Heightened (5th)** As the 2nd-rank version, but the duration is unlimited.

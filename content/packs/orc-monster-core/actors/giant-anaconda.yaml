@@ -1,0 +1,99 @@
+# generated
+# Monster Core p. 317. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-anaconda
+level: 8
+size: huge
+traits:
+- animal
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 6
+  intelligence: -4
+  wisdom: 3
+  charisma: -2
+statistics:
+  perception: 17
+  armorClass: 25
+  fortitude: 20
+  reflex: 17
+  will: 15
+  acrobatics: 15
+  athletics: 21
+  stealth: 15
+  survival: 15
+speedFeet: 30
+speeds:
+  climb: 30
+  swim: 30
+maximumHitPoints: 175
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: jaws
+  attackModifier: 19
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - grab
+- key: tail
+  attackModifier: 19
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  riders:
+  - push
+grants:
+- kind: action
+  value: giant-anaconda-tighten-coils
+- kind: action
+  value: greater-constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 10
+        flat: 7
+    dc: 26
+- kind: action
+  value: giant-anaconda-slither
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 10
+        flat: 7
+- kind: action
+  value: giant-anaconda-wrap-in-coils
+- kind: action
+  value: grab
+- kind: action
+  value: push
+  parameters:
+    distance: 10
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Anaconda
+  slug: giant-anaconda
+  description: |-
+    **Greater Constrict** [one-action] 1d10+7 bludgeoning, DC 26
+
+    **Swallow Whole** [one-action] Large, 1d10+7 bludgeoning, Rupture 21

@@ -1,0 +1,36 @@
+# Player Core p. 366. Carried for spell lists, builds, and its stat-block text: the cast reports `vitality-lash` to the
+# host, which runs the spell.
+# The printed plane name is carried as the setting slot `vitality-plane` (eng/setting-terms.yaml).
+id: vitality-lash
+rank: 1
+cantrip: true
+traditions:
+- divine
+- primal
+traits:
+- cantrip
+- concentrate
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: vitality-lash
+presentation:
+  name: Vitality Lash
+  slug: vitality-lash
+  slots:
+    plane:
+      id: vitality-plane
+  description: |-
+    **Targets** 1 creature that is undead or otherwise has void healing
+
+    You demolish the target’s corrupted essence with energy from {{slot:plane}}. You deal 2d6 vitality damage with a basic Fortitude save. If the creature critically fails the save, it is also enfeebled 1 until the start of your next turn.
+
+    **Heightened (+1)** The damage increases by 1d6.

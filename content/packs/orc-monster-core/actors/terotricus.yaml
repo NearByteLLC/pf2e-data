@@ -1,0 +1,123 @@
+# generated
+# Monster Core p. 326. Printed statistics; what no member carries is in the description as the printed line.
+id: terotricus
+level: 19
+size: gargantuan
+traits:
+- rare
+- fungus
+- unholy
+attributes:
+  strength: 10
+  dexterity: 5
+  constitution: 9
+  intelligence: -1
+  wisdom: 6
+  charisma: 5
+statistics:
+  perception: 31
+  armorClass: 42
+  fortitude: 34
+  reflex: 28
+  will: 33
+  athletics: 37
+  deception: 32
+  intimidation: 35
+  nature: 31
+  survival: 31
+speedFeet: 35
+maximumHitPoints: 370
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- chthonian
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+immunities:
+- condition: controlled
+- effectTrait: disease
+- condition: paralyzed
+- effectTrait: sleep
+resistances:
+- type: fire
+  value: 15
+weaknesses:
+- type: cold
+  value: 15
+- trait: holy
+  value: 15
+- type: slashing
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+regeneration:
+  amount: 25
+  deactivatedBy:
+  - cold
+strikes:
+- key: tentacle
+  attackModifier: 37
+  reachFeet: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - magical
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - improved-grab
+  - improved-push
+- key: spores
+  attackModifier: 37
+  rangeIncrementFeet: 80
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 8
+  damageType: poison
+  damageModifier: 8
+  traits:
+  - brutal
+  - magical
+grants:
+- kind: feature
+  value: terotricus-sporecloud
+- kind: action
+  value: terotricus-infestenvirons
+- kind: feature
+  value: terotricus-sporeblight
+- kind: feature
+  value: terotricus-stickyspores
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-grab
+- kind: action
+  value: improved-push
+  parameters:
+    distance: 20
+- kind: action
+  value: grab-extend
+presentation:
+  name: Terotricus
+  slug: terotricus
+  description: |-
+    **Speed** burrow 25 feet, climb 25 feet, swim 35 feet
+
+    **Ranged** [one-action] spores +37 (brutal, magical, range increment 80 feet, unholy), **Damage** 4d8+8 poison plus 2d6 spirit, spore blight, and sticky spores

@@ -1,0 +1,29 @@
+# Player Core p. 81. Translocate as a 5th-rank divine innate spell, once a day; the grant states the tradition, which
+# the spell’s own list lacks. The prerequisite lists this book’s three fiendish lineages.
+id: slip-sideways
+level: 13
+traits:
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+- kind: any
+  requirements:
+  - kind: feat
+    feat: grimspawn
+  - kind: feat
+    feat: hellspawn
+  - kind: feat
+    feat: pitborn
+innateSpells:
+- spell: translocate
+  tradition: divine
+  uses: 1
+  heighten:
+    spellRank: 5
+category: ancestry
+presentation:
+  name: Slip Sideways
+  slug: slip-sideways
+  description: |-
+    Like many fiends, you have the supernatural ability to teleport yourself to safety. Once per day, you can cast *translocate* as a 5th-rank divine innate spell.

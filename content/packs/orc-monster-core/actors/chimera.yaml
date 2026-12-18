@@ -1,0 +1,86 @@
+# generated
+# Monster Core p. 62. Printed statistics; what no member carries is in the description as the printed line.
+id: chimera
+level: 8
+size: large
+traits:
+- uncommon
+- beast
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 4
+  intelligence: -3
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 18
+  reflex: 16
+  will: 14
+  acrobatics: 14
+  athletics: 18
+  stealth: 18
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: draconic
+strikes:
+- key: dragon-jaws
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+- key: lion-jaws
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+- key: goat-horns
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: chimera-multiple-reactions
+- kind: feature
+  value: chimera-three-headed
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: chimera-draconic-bite
+- kind: action
+  value: chimera-dragon-breath
+- kind: action
+  value: chimera-three-headed-strike
+presentation:
+  name: Chimera
+  slug: chimera
+  description: |-
+    **Melee** [one-action] dragon jaws +20, **Damage** 2d6+9 piercing plus 2d6 energy damage (see draconic bite)

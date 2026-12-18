@@ -1,0 +1,32 @@
+# Player Core 2 p. 259. Carried for spell lists, builds, and its stat-block text: the cast reports `revel-in-
+# retribution` to the host, which runs the spell.
+id: revel-in-retribution
+rank: 6
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- mental
+- oracle
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: revel-in-retribution
+presentation:
+  name: Revel in Retribution
+  slug: revel-in-retribution
+  description: |-
+    Time seems to slow for you, allowing you to strike your opponents mid-move. You gain the Reactive Strike ability, and you immediately gain a second reaction that you can use only to use Reactive Strike. At the start of each of your subsequent turns when you regain your actions, you gain an additional reaction that can be used only to attempt a Reactive Strike.
+
+    Lashing out at a defenseless enemy invigorates you with the thrill of combat, granting you 5 temporary Hit Points whenever you successfully hit with a Reactive Strike. The temporary Hit Points last for the spell’s duration.
+
+    **Heightened (+1)** The temporary Hit Points you gain from a successful Reactive Strike increase by 1.

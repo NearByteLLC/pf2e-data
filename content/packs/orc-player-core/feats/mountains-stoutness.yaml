@@ -1,0 +1,34 @@
+# Player Core p. 45. Hit Points equal to level. The recovery DC base is at most 9, or 7 with Toughness, whose own -1 adjustment then
+# brings it to the printed 6.
+id: mountains-stoutness
+level: 9
+traits:
+- dwarf
+prerequisites:
+- kind: trait
+  trait: dwarf
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value:
+    of: level
+    times: 1
+    minimum: 1
+- kind: modify
+  fact: recoveryCheckBaseDc
+  mode: atMost
+  value: 9
+- kind: modify
+  fact: recoveryCheckBaseDc
+  mode: atMost
+  value: 7
+  when:
+    kind: feat
+    feat: toughness
+category: ancestry
+presentation:
+  name: Mountain's Stoutness
+  slug: mountains-stoutness
+  description: |-
+    Your hardiness lets you withstand more punishment than most. Increase your maximum Hit Points by your level. When you have the dying condition, the DC of your recovery checks is equal to 9 + your dying value (instead of 10 + your dying value). If you also have the Toughness feat, the Hit Points gained from it and this feat are cumulative, and the DC of your recovery checks is equal to 6 + your dying value.

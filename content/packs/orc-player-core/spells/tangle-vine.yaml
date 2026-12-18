@@ -1,0 +1,40 @@
+# Player Core p. 362. Carried for spell lists, builds, and its stat-block text: the cast reports `tangle-vine` to the
+# host, which runs the spell.
+id: tangle-vine
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- cantrip
+- concentrate
+- manipulate
+- plant
+- wood
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: tangle-vine
+presentation:
+  name: Tangle Vine
+  slug: tangle-vine
+  description: |-
+    **Defense** AC A vine appears from thin air, flicking from your hand and lashing itself to the target. Attempt a spell attack roll against the target.
+
+    **Critical Success** The target gains the immobilized condition and takes a –10-foot circumstance penalty to its Speeds for 1 round. It can attempt to Escape against your spell DC to remove the penalty and the immobilized condition.
+
+    **Success** The target takes a –10-foot circumstance penalty to its Speeds for 1 round. It can attempt to Escape against your spell DC to remove the penalty.
+
+    **Failure** The target is unaffected.
+
+    **Heightened (2nd)** The effects last for 2 rounds.
+
+    **Heightened (4th)** The effects last for 1 minute.

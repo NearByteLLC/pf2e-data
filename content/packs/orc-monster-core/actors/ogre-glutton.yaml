@@ -1,0 +1,86 @@
+# generated
+# Monster Core p. 251. Printed statistics; what no member carries is in the description as the printed line.
+id: ogre-glutton
+level: 4
+size: large
+traits:
+- giant
+- humanoid
+attributes:
+  strength: 6
+  dexterity: -1
+  constitution: 4
+  intelligence: -2
+  wisdom: 0
+  charisma: -2
+statistics:
+  perception: 6
+  armorClass: 18
+  fortitude: 14
+  reflex: 7
+  will: 6
+  athletics: 12
+  survival: 6
+speedFeet: 30
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: giant-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+strikes:
+- key: greataxe
+  weapon: greataxe
+  attackModifier: 14
+  damageModifier: 8
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  riders:
+  - grab
+  - ogre-glutton-gluttons-feast
+grants:
+- kind: action
+  value: ogre-glutton-gluttons-feast
+- kind: action
+  value: ogre-glutton-gluttons-rush
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 4
+        flat: 4
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Ogre Glutton
+  slug: ogre-glutton
+  description: |-
+    **Skills** Intimidate +10
+
+    **Swallow Whole** [one-action] Small, 2d4+4 bludgeoning, Rupture 14

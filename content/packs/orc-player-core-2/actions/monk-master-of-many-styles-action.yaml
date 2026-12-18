@@ -1,0 +1,24 @@
+# Player Core 2 p. 126. A free action at the start of the monk's turn that uses one stance action the monk has.
+id: monk-master-of-many-styles-action
+cost:
+  kind: free
+traits:
+- monk
+trigger:
+  event: turnStart
+  timing: after
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    select:
+      trait: stance
+presentation:
+  name: Master of Many Styles
+  slug: monk-master-of-many-styles-action
+  description: |-
+    **Trigger** Your turn begins.
+
+    You can shift between stances without a thought, your movements an unceasing dance of martial arts forms. You use an action with the stance trait.

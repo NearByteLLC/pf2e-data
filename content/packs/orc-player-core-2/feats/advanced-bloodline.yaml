@@ -1,0 +1,79 @@
+# Player Core 2 p. 154. Grants the advanced bloodline spell of the chosen bloodline as a focus spell, each grant reading
+# the build's bloodline. Not declared: the prerequisite bloodline spell, which a sorcerer's bloodline always gives; a
+# character who took the sorcerer archetype receives the spell on the class source.
+id: advanced-bloodline
+level: 6
+traits:
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+grants:
+- kind: spell
+  value: aberrant-whispers
+  when:
+    kind: classOption
+    classOption: aberrant-bloodline
+- kind: spell
+  value: angelic-wings
+  when:
+    kind: classOption
+    classOption: angelic-bloodline
+- kind: spell
+  value: swamp-of-sloth
+  when:
+    kind: classOption
+    classOption: demonic-bloodline
+- kind: spell
+  value: embrace-the-pit
+  when:
+    kind: classOption
+    classOption: diabolic-bloodline
+- kind: spell
+  value: elemental-motion
+  when:
+    kind: classOption
+    classOption: elemental-bloodline
+- kind: spell
+  value: fey-disappearance
+  when:
+    kind: classOption
+    classOption: fey-bloodline
+- kind: spell
+  value: horrific-visage
+  when:
+    kind: classOption
+    classOption: hag-bloodline
+- kind: spell
+  value: extend-blood-magic
+  when:
+    kind: classOption
+    classOption: imperial-bloodline
+- kind: spell
+  value: drain-life
+  when:
+    kind: classOption
+    classOption: undead-bloodline
+- kind: spell
+  value: dragon-breath
+  when:
+    kind: any
+    requirements:
+    - kind: classOption
+      classOption: draconic-bloodline-arcane
+    - kind: classOption
+      classOption: draconic-bloodline-divine
+    - kind: classOption
+      classOption: draconic-bloodline-occult
+    - kind: classOption
+      classOption: draconic-bloodline-primal
+category: class
+presentation:
+  name: Advanced Bloodline
+  slug: advanced-bloodline
+  description: |-
+    You draw more power from your bloodline. You gain the advanced bloodline spell associated with your bloodline.

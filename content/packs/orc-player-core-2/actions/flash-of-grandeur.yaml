@@ -1,0 +1,72 @@
+# Player Core 2 p. 91, with the Spring 2025 erratum: the attacker is affected by revealing light until the end of the
+# champion's next turn. The Grandeur champion's reaction. Declares that the ally gains resistance to all damage against
+# the triggering damage equal to 2 + the champion's level (the engine's pending resistance, ADR 0317), offered when the
+# ally and the enemy that damages it are both in the champion's aura (`withinAura` on the champion's aura, so Expand
+# Aura widens it; the 30-foot range is the widest the aura reaches), and the relentless benefit: persistent spirit damage
+# equal to the Charisma modifier on the attacker (a `when` branch on the champion's relentless reaction that names the
+# creature that dealt the damage, ADR 0321; the amount is at least 1, because a damage amount must provably be at least 1,
+# so a Charisma modifier of +0 or less, which would deal none, deals 1). Not declared: revealing light on the
+# attacker (a spell that is carried as text), that the attacker cannot recover from this persistent damage while affected
+# by revealing light, that the damage gains the holy or unholy trait, and the exalted benefit (revealing light on every
+# other enemy in the aura: a reaction's program has one target, so a benefit for each creature in the aura is not
+# declared).
+id: flash-of-grandeur
+cost:
+  kind: reaction
+traits:
+- champion
+- divine
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: ally
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventTarget
+    - kind: eventSource
+      is: enemy
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventSource
+target:
+  kind: ally
+  count: 1
+rangeFeet: 30
+effects:
+- kind: modify
+  fact: resistance
+  key: all
+  mode: atLeast
+  value:
+    of: level
+    plus: 2
+    minimum: 1
+- kind: when
+  subject: actor
+  when:
+    kind: feat
+    feat: relentless-reaction
+  effects:
+  - kind: persistentDamage
+    damage:
+      flat:
+        of:
+          attribute: charisma
+        minimum: 1
+    damageType: spirit
+    recipient: eventSource
+presentation:
+  name: Flash of Grandeur
+  slug: flash-of-grandeur
+  description: |-
+    **Trigger** An enemy damages your ally, and both are in your champion’s aura
+
+    Imperious divine light flashes out from you to surround your foe. The ally gains resistance to all damage against the triggering damage equal to 2 + your level. Until the end of your next turn, the attacker is affected by *revealing light*.
+
+    **Relentless Reaction (9th Level)** The enemy also takes persistent spirit damage equal to your Charisma modifier, and it can’t recover from this persistent damage while affected by the *revealing light* from your Flash of Grandeur.
+
+    **Exalted Reaction (11th Level)** In addition to the enemy affected by Flash of Grandeur, each other enemy in your champion’s aura is affected by the *revealing light* spell for 1 round.

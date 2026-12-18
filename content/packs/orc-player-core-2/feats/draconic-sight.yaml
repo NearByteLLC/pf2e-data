@@ -1,0 +1,23 @@
+# Player Core 2 p. 46. Low-light vision, upgraded to darkvision when the ancestry already has low-light vision (the
+# errata removes the printed prerequisite).
+id: draconic-sight
+level: 1
+traits:
+- dragonblood
+prerequisites:
+- kind: trait
+  trait: dragonblood
+grants:
+- kind: sense
+  value: lowLightVision
+  acuity: precise
+  upgrade:
+    when:
+      kind: sense
+      minimumLight: lowLight
+    sense: darkvision
+category: ancestry
+presentation:
+  name: Draconic Sight
+  slug: draconic-sight
+  description: You have a fraction of the senses of your draconic forebear. You gain low-light vision, or you gain darkvision if your ancestry already grants you low-light vision.

@@ -1,0 +1,49 @@
+# Player Core p. 332. Cold damage with a basic Fortitude save; a critical failure adds weakness to bludgeoning equal to
+# the cast rank until the start of the caster's next turn. The spell declares that duration so the weakness has an
+# effect to live on; on any other degree the effect holds nothing.
+id: frostbite
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- cantrip
+- cold
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: untilStartOfTurn
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 4
+  damageType: cold
+outcomes:
+  criticalFailure:
+  - kind: modify
+    fact: weakness
+    key: bludgeoning
+    mode: atLeast
+    value:
+      of: castRank
+presentation:
+  name: Frostbite
+  slug: frostbite
+  description: |-
+    An orb of biting cold coalesces around your target, freezing its body. The target takes {{effects.0.damage|2d4}} cold damage with a basic Fortitude save. On a critical failure, the target also gains weakness {{outcomes.criticalFailure.0.value|1}} to bludgeoning until the start of your next turn.
+
+    **Heightened (+1)** The damage increases by 1d4 and the weakness on a critical failure increases by 1.

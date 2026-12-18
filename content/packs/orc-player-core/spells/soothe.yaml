@@ -1,0 +1,31 @@
+# Player Core p. 357. Carried for spell lists, builds, and its stat-block text: the cast reports `soothe` to the host,
+# which runs the spell.
+id: soothe
+rank: 1
+traditions:
+- occult
+traits:
+- concentrate
+- emotion
+- healing
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: soothe
+presentation:
+  name: Soothe
+  slug: soothe
+  description: |-
+    **Targets** 1 willing creature
+
+    You grace the target’s mind, boosting its mental defenses and healing its wounds. The target regains 1d10+4 Hit Points when you Cast the Spell and gains a +2 status bonus to saves against mental effects for the duration.
+
+    **Heightened (+1)** The amount of healing increases by 1d10+4.

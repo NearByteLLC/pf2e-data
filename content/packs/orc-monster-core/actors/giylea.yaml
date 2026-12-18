@@ -1,0 +1,158 @@
+# generated
+# Monster Core p. 29. Printed statistics; what no member carries is in the description as the printed line.
+id: giylea
+level: 16
+size: huge
+traits:
+- rare
+- archon
+- celestial
+- holy
+attributes:
+  strength: 6
+  dexterity: 9
+  constitution: 6
+  intelligence: 5
+  wisdom: 6
+  charisma: 3
+statistics:
+  perception: 28
+  armorClass: 41
+  fortitude: 26
+  reflex: 31
+  will: 28
+  acrobatics: 31
+  athletics: 30
+  intimidation: 29
+  religion: 28
+  lore:
+  - subject: Warfare
+    value: 29
+speedFeet: 0
+speeds:
+  fly: 50
+maximumHitPoints: 230
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- utopian
+immunities:
+- effectTrait: fear
+weaknesses:
+- trait: unholy
+  value: 15
+strikes:
+- key: slam
+  attackModifier: 30
+  effectTraits:
+  - holy
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 14
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: tongue-of-flame
+  attackModifier: 33
+  effectTraits:
+  - fire
+  - holy
+  rangeIncrementFeet: 30
+  damage:
+    count: 7
+    sides: 6
+  damageType: fire
+  damageModifier: 0
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: giylea-all-knowing-eyes
+- kind: action
+  value: giylea-archons-protection
+- kind: action
+  value: giylea-fiery-spokes
+- kind: action
+  value: giylea-focus-gaze
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 37
+  attack: 29
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: detonate-magic
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-wrath
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-decree
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: scouting-eye
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: zealous-conviction
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 8
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 8
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 8
+    uses: constant
+presentation:
+  name: Giylea
+  slug: giylea
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*
+
+    **Ranged** [one-action] tongue of flame +33 (fire, holy, magical, range 30 feet), **Damage** 7d6 fire

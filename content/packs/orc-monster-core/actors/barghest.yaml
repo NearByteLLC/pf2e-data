@@ -1,0 +1,122 @@
+# generated
+# Monster Core p. 38. Printed statistics; what no member carries is in the description as the printed line.
+id: barghest
+level: 4
+traits:
+- beast
+- unholy
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 3
+  intelligence: 2
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 12
+  armorClass: 20
+  fortitude: 11
+  reflex: 12
+  will: 8
+  athletics: 13
+  deception: 11
+  diplomacy: 9
+  intimidation: 11
+  stealth: 10
+  survival: 12
+speedFeet: 25
+maximumHitPoints: 50
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- packId: orc-player-core
+  id: goblin-language
+- settingSlot: giant-language
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - cold-iron
+- type: piercing
+  value: 5
+  except:
+  - cold-iron
+- type: slashing
+  value: 5
+  except:
+  - cold-iron
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 13
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 5
+  riders:
+  - knockdown
+- key: claw
+  attackModifier: 13
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - agile
+  riders:
+  - barghest-unhealing-wound
+grants:
+- kind: action
+  value: barghest-primal-hunt
+- kind: action
+  value: barghest-change-shape
+- kind: action
+  value: barghest-unhealing-wound
+- kind: action
+  value: knockdown
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 21
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Barghest
+  slug: barghest

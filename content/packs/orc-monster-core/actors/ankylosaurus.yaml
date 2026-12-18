@@ -1,0 +1,61 @@
+# generated
+# Monster Core p. 99. Printed statistics; what no member carries is in the description as the printed line.
+id: ankylosaurus
+level: 6
+size: huge
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 7
+  dexterity: 0
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 12
+  armorClass: 26
+  fortitude: 16
+  reflex: 10
+  will: 12
+  athletics: 17
+speedFeet: 25
+maximumHitPoints: 90
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: tail
+  attackModifier: 17
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - backswing
+  riders:
+  - ankylosaurus-punishing-tail
+- key: foot
+  attackModifier: 17
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+grants:
+- kind: action
+  value: ankylosaurus-punishing-tail
+- kind: action
+  value: trample
+presentation:
+  name: Ankylosaurus
+  slug: ankylosaurus
+  description: |-
+    **Trample** [three-actions] Medium or smaller, foot, DC 24

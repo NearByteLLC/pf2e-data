@@ -1,0 +1,31 @@
+# Player Core 2 p. 298. A snare, level 2, price 6 gp. The book prints no usage or Bulk for a snare and says a found
+# snare cannot be collected or sold; the held usage is the schema's required member, not a claim that the snare is
+# carried. Not declared: its trigger, damage, saves, and effects, which are the host's.
+id: deadweight-snare
+category: gear
+level: 2
+price:
+  gold: 6
+usage:
+  kind: held
+  hands: 1
+labels:
+- uncommon
+- consumable
+- kobold
+- mechanical
+- snare
+- trap
+presentation:
+  name: Deadweight Snare
+  slug: deadweight-snare
+  description: |-
+    This snare is made of magnetized weights and heavy ropes rigged to a trip wire or pressure plate. When a creature enters the square, the magnets and ropes deploy, weighing down the creature’s weapons and limbs. The creature must attempt a DC 18 Reflex save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes a –1 status penalty to attack rolls for 1 round or until it Escapes (DC 18).
+
+    **Failure** The creature takes a –2 status penalty to attack rolls for 1 minute or until it Escapes (DC 18).
+
+    **Critical Failure** As failure, but the creature drops any metallic items it’s holding.

@@ -1,0 +1,46 @@
+id: shield
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- cantrip
+- concentrate
+- force
+cast:
+  variants:
+  - actions: 1
+target:
+  kind: self
+duration:
+  kind: untilStartOfTurn
+effects:
+- kind: grantShield
+  armorClassBonus: 1
+  hardness:
+    of: castRank
+    steps:
+    - from: 3
+      value: 10
+    - from: 5
+      value: 15
+    - from: 7
+      value: 20
+    - from: 9
+      value: 25
+    otherwise: 5
+  blockScope: any
+  cooldown:
+    kind: minutes
+    amount: 10
+presentation:
+  name: Shield
+  slug: shield
+  description: |-
+    You raise a magical shield of force. This counts as using the Raise a Shield action (page 419), giving you a +1 circumstance bonus to AC until the start of your next turn, but it doesn’t require a hand to use.
+
+    While the spell is in effect, you can use the Shield Block reaction (page 262) with your magic shield. The shield has Hardness {{effects.0.hardness|5}}. You can use the spell’s reaction to reduce damage from any spell or magical effect, even if it doesn’t deal physical damage. After you use Shield Block, the spell ends and you can’t cast it again for 10 minutes.
+
+    **Heightened (+2)** The shield’s Hardness increases by 5.

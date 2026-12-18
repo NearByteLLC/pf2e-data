@@ -1,0 +1,85 @@
+# Player Core 2 p. 136. Carried as text, with the errata applied (the effects hold only while cursebound, and the oracle
+# can be targeted by both energies) and the numbers declared: weakness 2 to vitality and void damage at cursebound 1 and
+# 5 plus the oracle’s level at cursebound 3, and a status penalty to Fortitude saves of –1 at cursebound 2 and –2 at
+# cursebound 4. Not declared: that the oracle can be targeted and hurt by both energies, and the suppressed immunity and
+# resistance to them; the host applies them.
+id: curse-of-living-death
+level: 1
+traits:
+- curse
+- divine
+- oracle
+- vitality
+- void
+effects:
+- kind: modify
+  fact: weakness
+  key: vitality
+  mode: atLeast
+  value: 2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: weakness
+  key: void
+  mode: atLeast
+  value: 2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: weakness
+  key: vitality
+  mode: atLeast
+  value:
+    of: level
+    plus: 5
+    minimum: 6
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: weakness
+  key: void
+  mode: atLeast
+  value:
+    of: level
+    plus: 5
+    minimum: 6
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: fortitude
+  type: status
+  value: -1
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 2
+- kind: modify
+  fact: fortitude
+  type: status
+  value: -2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 4
+presentation:
+  name: Curse of Living Death
+  slug: curse-of-living-death
+  description: |-
+    Your body is slowly decaying even though you are alive, and using your powers furthers this unnatural living death. You carry a touch of the grave about you, manifesting as bloodless pallor, a faint smell of earth, or deathly cold skin.
+
+    **Cursebound 1** You gain weakness 2 to vitality and void damage. You can be targeted by and are hurt by both vitality and void damage even if one or the other normally has no effect on you (such as being targeted and damaged by *heal* even if you aren’t undead). Any immunity or resistance you have to vitality or void is suppressed.
+
+    **Cursebound 2** You take a –1 status penalty to Fortitude saves.
+
+    **Cursebound 3** Your weakness to vitality and void damage is equal to 5 + your level.
+
+    **Cursebound 4** Your status penalty to Fortitude saving throws increases to –2.

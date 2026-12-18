@@ -1,0 +1,39 @@
+# Player Core p. 342. Carried for spell lists, builds, and its stat-block text: the cast reports `mariners-curse` to the
+# host, which runs the spell.
+id: mariners-curse
+rank: 5
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- curse
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: mariners-curse
+presentation:
+  name: Mariner’s Curse
+  slug: mariners-curse
+  description: |-
+    **Range** touch
+
+    You afflict the target with the curse of the roiling, unforgiving sea. The target must attempt a Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target becomes sickened 1. Reducing its sickened condition to 0 ends the curse.
+
+    **Failure** The target becomes sickened 1 and can’t reduce its sickened condition below 1 while the curse remains. The curse can be lifted by 4th-rank *cleanse affliction* or similar magic. Whenever the target is sickened and on the water at least a mile from shore, it is also slowed 1.
+
+    **Critical Failure** As failure, but the target becomes sickened 2.

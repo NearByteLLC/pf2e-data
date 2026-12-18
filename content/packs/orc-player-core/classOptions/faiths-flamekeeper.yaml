@@ -1,0 +1,26 @@
+# Player Core pp. 183-184. Sets the witch's spellcasting tradition to divine, trains the patron skill, and grants the
+# lesson's hex. The description carries the patron's entries; the introductory paragraph, which names setting beings, is
+# left out. Also grants the spell the familiar learns with
+# the initial lesson, which the class's store prepares from without holding it. Not declared: the patron's familiar ability,
+# which the host applies.
+id: faiths-flamekeeper
+grants:
+- kind: proficiency
+  value: religion
+- kind: spell
+  value: stoke-the-heart
+- kind: spell
+  value: command
+class: witch
+choice: patron
+spellcasting:
+  tradition: divine
+presentation:
+  name: Faith’s Flamekeeper
+  slug: faiths-flamekeeper
+  description: |-
+    **Spell List** divine; **Patron Skill** Religion
+
+    **Lesson of Fervor’s Grasp** Your patron has taught you that nothing can seize the heart like faith, whether used to inspire or direct. You gain the *stoke the heart* hex cantrip and your familiar learns *command*.
+
+    **Familiar of Restored Spirit** Your familiar is pleasantly warm and soft, seeming to wash away worries with its mere presence. When you Cast or Sustain a hex, one willing creature within 15 feet of your familiar gains temporary Hit Points equal to 2 + half your level, which last until the start of your next turn.

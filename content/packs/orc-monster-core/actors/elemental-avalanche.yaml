@@ -1,0 +1,86 @@
+# generated
+# Monster Core p. 143. Printed statistics; what no member carries is in the description as the printed line.
+id: elemental-avalanche
+level: 11
+size: huge
+traits:
+- earth
+- elemental
+attributes:
+  strength: 7
+  dexterity: -1
+  constitution: 8
+  intelligence: 0
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 20
+  armorClass: 32
+  fortitude: 26
+  reflex: 17
+  will: 21
+  athletics: 24
+  stealth: 14
+speedFeet: 25
+speeds:
+  burrow: 25
+maximumHitPoints: 215
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 90
+languages:
+- settingSlot: earth-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: fist
+  attackModifier: 24
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 11
+  riders:
+  - knockdown
+- key: rock
+  attackModifier: 24
+  rangeIncrementFeet: 80
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - brutal
+grants:
+- kind: feature
+  value: elemental-avalanche-earthbound
+- kind: feature
+  value: elemental-avalanche-spike-stones
+- kind: action
+  value: elemental-avalanche-crumble
+- kind: feature
+  value: elemental-avalanche-earth-glide
+- kind: action
+  value: elemental-avalanche-grinding-stones
+- kind: action
+  value: trample
+- kind: action
+  value: knockdown
+presentation:
+  name: Elemental Avalanche
+  slug: elemental-avalanche
+  description: |-
+    **Speed** earth glide
+
+    **Trample** [three-actions] Large or smaller, fist, DC 30
+
+    **Ranged** [one-action] rock +24 (brutal, range increment 80 feet), **Damage** 2d12+7 bludgeoning

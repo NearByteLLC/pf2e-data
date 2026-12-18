@@ -1,0 +1,76 @@
+# generated
+# Monster Core p. 146. Printed statistics; what no member carries is in the description as the printed line.
+id: earth-scamp
+level: 1
+size: small
+traits:
+- earth
+- elemental
+attributes:
+  strength: 3
+  dexterity: -1
+  constitution: 2
+  intelligence: -2
+  wisdom: 0
+  charisma: -1
+statistics:
+  perception: 3
+  armorClass: 15
+  fortitude: 8
+  reflex: 4
+  will: 3
+  athletics: 6
+  stealth: 2
+speedFeet: 20
+speeds:
+  burrow: 20
+  fly: 15
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: earth-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: body
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+grants:
+- kind: action
+  value: earth-scamp-scree-breath
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: one-with-stone
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: enlarge
+    rank: 2
+    uses: 1
+presentation:
+  name: Earth Scamp
+  slug: earth-scamp
+  description: |-
+    **HP** fast healing 2 (while underground)
+
+    **Arcane Innate Spells** *enlarge* (self only)

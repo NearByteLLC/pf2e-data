@@ -1,0 +1,96 @@
+# generated
+# Monster Core p. 44. Printed statistics; what no member carries is in the description as the printed line.
+id: boggard-scout
+level: 1
+traits:
+- amphibious
+- boggard
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 4
+  intelligence: -1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 9
+  reflex: 5
+  will: 7
+  acrobatics: 5
+  athletics: 8
+  stealth: 7
+speedFeet: 20
+speeds:
+  swim: 25
+maximumHitPoints: 24
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- boggard-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: morningstar
+  definition:
+    packId: orc-player-core
+    id: morningstar
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: morningstar
+  weapon: morningstar
+  attackModifier: 8
+  damageModifier: 3
+- key: tongue
+  attackModifier: 8
+  reachFeet: 10
+  riders:
+  - boggard-scout-tongue-grab
+- key: sling
+  weapon: sling
+  attackModifier: 7
+  damageModifier: 1
+grants:
+- kind: feature
+  value: boggard-scout-swamp-passage
+- kind: action
+  value: boggard-scout-terrifying-croak
+- kind: action
+  value: boggard-scout-tongue-grab
+presentation:
+  name: Boggard Scout
+  slug: boggard-scout
+  description: |-
+    **Skills** Stealth +7 (+9 in water)
+
+    **Items** sling (10 bullets)
+
+    **Speed** swamp passage
+
+    **Ranged** [one-action] sling +7 (propulsive, range increment 50 feet, reload 1), **Damage** 1d6+1 bludgeoning

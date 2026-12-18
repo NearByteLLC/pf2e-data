@@ -1,0 +1,106 @@
+# generated
+# Monster Core p. 166. Printed statistics; what no member carries is in the description as the printed line.
+id: frost-giant
+level: 9
+size: large
+traits:
+- cold
+- giant
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 0
+  constitution: 5
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 17
+  armorClass: 29
+  fortitude: 23
+  reflex: 16
+  will: 16
+  athletics: 23
+  crafting: 18
+  intimidation: 18
+  nature: 17
+  stealth: 17
+speedFeet: 30
+maximumHitPoints: 150
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+immunities:
+- cold
+weaknesses:
+- type: fire
+  value: 10
+strikes:
+- key: greataxe
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - magical
+  - sweep
+- key: fist
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+- key: icicle
+  attackModifier: 19
+  effectTraits:
+  - cold
+  - primal
+  rangeIncrementFeet: 120
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 0
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 3
+      sides: 6
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: frost-giant-chill-breath
+- kind: feature
+  value: frost-giant-ice-stride
+- kind: action
+  value: frost-giant-wide-swing
+presentation:
+  name: Frost Giant
+  slug: frost-giant
+  description: |-
+    **Skills** Stealth +17 (+21 in snow)
+
+    **Items** +1 striking greataxe
+
+    **Speed** ice stride
+
+    **Ranged** [one-action] icicle +19 (cold, primal, range 120 feet), **Damage** 2d8 piercing plus 3d6 cold

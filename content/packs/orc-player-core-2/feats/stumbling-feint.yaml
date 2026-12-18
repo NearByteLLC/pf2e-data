@@ -1,0 +1,25 @@
+# Player Core 2 p. 122. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+id: stumbling-feint
+level: 6
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: training
+  statistic: deception
+  rank: expert
+- kind: feat
+  feat: stumbling-stance
+category: class
+presentation:
+  name: Stumbling Feint
+  slug: stumbling-feint
+  description: |-
+    **Requirements** You are in Stumbling Stance.
+
+    You lash out confusingly, with what seems to be a weak move, but instead allows you to unleash a dangerous flurry of blows upon your unsuspecting foe. When you use Flurry of Blows, you can attempt a check to Feint as a free action just before the first Strike. On a success, instead of making the target off-guard against your next attack, they become off-guard against both attacks from the Flurry of Blows.

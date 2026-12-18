@@ -1,0 +1,31 @@
+# Player Core p. 358. Carried for spell lists, builds, and its stat-block text: the cast reports `spirit-blast` to the
+# host, which runs the spell.
+id: spirit-blast
+rank: 6
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+- spirit
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: spirit-blast
+presentation:
+  name: Spirit Blast
+  slug: spirit-blast
+  description: |-
+    You concentrate ethereal energy and attack a creature’s spirit, dealing 16d6 spirit damage with a basic Fortitude save.
+
+    **Heightened (+1)** The damage increases by 2d6.

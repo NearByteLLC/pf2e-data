@@ -1,0 +1,161 @@
+# Player Core 2 p. 182 (with the Spring 2026 erratum: the panache and stylish combatant class features). Refused to a
+# swashbuckler. The style is chosen for membership only, so it meets a style prerequisite and grants nothing itself; the
+# panache features and Stylish Combatant bonuses of the chosen style are granted here by the answer, which is what
+# applies the bravado trait to Tumble Through and the style’s actions. Trains Acrobatics or the style’s skill (another
+# skill when already trained, by the overlap rule; the choice lists every style’s skill, so it does not enforce that the
+# skill is the style’s own) and the swashbuckler class DC. Not declared: the style’s other effects, which are not
+# gained.
+id: swashbuckler-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: swashbuckler
+- kind: attribute
+  attribute: charisma
+  minimum: 2
+- kind: attribute
+  attribute: dexterity
+  minimum: 2
+choices:
+- name: style
+  kind: classOption
+  count: 1
+  applies: membership
+  classOptionList:
+    class: swashbuckler
+    choice: swashbucklerStyle
+- name: swashbucklerDedicationSkill
+  kind: skill
+  applies: training
+  options:
+  - acrobatics
+  - performance
+  - intimidation
+  - deception
+  - athletics
+  - thievery
+  - diplomacy
+grants:
+- kind: feature
+  value: swashbuckler-panache
+- kind: feature
+  value: stylish-combatant
+- kind: feature
+  value: battledancer-panache
+  when:
+    kind: choice
+    name: style
+    is: battledancer
+- kind: feature
+  value: battledancer-panache-brief
+  when:
+    kind: choice
+    name: style
+    is: battledancer
+- kind: feature
+  value: braggart-panache
+  when:
+    kind: choice
+    name: style
+    is: braggart
+- kind: feature
+  value: braggart-panache-brief
+  when:
+    kind: choice
+    name: style
+    is: braggart
+- kind: feature
+  value: braggart-bravado
+  when:
+    kind: choice
+    name: style
+    is: braggart
+- kind: feature
+  value: fencer-panache
+  when:
+    kind: choice
+    name: style
+    is: fencer
+- kind: feature
+  value: fencer-panache-brief
+  when:
+    kind: choice
+    name: style
+    is: fencer
+- kind: feature
+  value: fencer-bravado
+  when:
+    kind: choice
+    name: style
+    is: fencer
+- kind: feature
+  value: gymnast-panache
+  when:
+    kind: choice
+    name: style
+    is: gymnast
+- kind: feature
+  value: gymnast-panache-brief
+  when:
+    kind: choice
+    name: style
+    is: gymnast
+- kind: feature
+  value: gymnast-bravado
+  when:
+    kind: choice
+    name: style
+    is: gymnast
+- kind: feature
+  value: rascal-panache
+  when:
+    kind: choice
+    name: style
+    is: rascal
+- kind: feature
+  value: rascal-panache-brief
+  when:
+    kind: choice
+    name: style
+    is: rascal
+- kind: feature
+  value: rascal-bravado
+  when:
+    kind: choice
+    name: style
+    is: rascal
+- kind: feature
+  value: wit-panache
+  when:
+    kind: choice
+    name: style
+    is: wit
+- kind: feature
+  value: wit-panache-brief
+  when:
+    kind: choice
+    name: style
+    is: wit
+- kind: feature
+  value: wit-bravado
+  when:
+    kind: choice
+    name: style
+    is: wit
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: swashbuckler
+  rank: trained
+category: archetype
+presentation:
+  name: Swashbuckler Dedication
+  slug: swashbuckler-dedication
+  description: |-
+    Choose a swashbuckler’s style. You gain the panache and stylish combatant class features, and you apply the bravado trait to Tumble Through and any actions indicated in your swashbuckler style, allowing you to gain panache. You become trained in Acrobatics or the skill associated with your style. If you were already trained in both skills, you instead become trained in a skill of your choice. You also become trained in swashbuckler class DC. You don’t gain any other effects of your chosen style.

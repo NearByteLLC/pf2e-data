@@ -1,0 +1,19 @@
+# Player Core p. 59. Difficult terrain from plants and fungi is ignored; a host's terrain must use the opaque
+# materials plant and fungus.
+id: wildwood-halfling
+prerequisites:
+- kind: ancestry
+  ancestry: halfling
+effects:
+- kind: grantTerrainAffinity
+  materials:
+  - plant
+  - fungus
+  ignoreDifficultTerrain: true
+  suppressSurfaceOffGuard: false
+  balanceDegreeBonus: 0
+presentation:
+  name: Wildwood Halfling
+  slug: wildwood-halfling
+  description: |-
+    You hail from deep within a jungle or forest, and you’ve learned how to use your small size to wriggle through undergrowth and other obstacles. You ignore any difficult terrain caused by plants and fungi, such as bushes, vines, and undergrowth.

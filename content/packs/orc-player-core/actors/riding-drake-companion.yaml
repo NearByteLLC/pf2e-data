@@ -1,0 +1,391 @@
+# Player Core p. 209. A young animal companion (uncommon; large), with its mature, nimble, savage, and specialized
+# advancements (p. 211). Its level is its owner’s, and its Hit Points are its type’s plus 6 and its Constitution
+# modifier for each level. Each specialization is its own entry and the first one’s shared benefits are
+# `specialized-nimble` or `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six
+# specializations requires one of those two, and a build holds one specialization for each selection of Specialized
+# Companion. The Support benefit is declared: 1d4 fire damage while the owner is riding the drake, 2d4 for a nimble or
+# savage drake. The drake has the mount ability. Not declared: Fire Breath’s damage and DC; and the text-only benefits
+# of the ambusher, daredevil, tracker, and wrecker. A finesse attack is declared on Dexterity, the higher modifier of
+# every type that has one.
+id: riding-drake-companion
+levelFrom: owner
+minion: true
+size: large
+traits:
+- dragon
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 2
+  intelligence: -4
+  wisdom: 1
+  charisma: 2
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: intimidation
+  rank: trained
+speedFeet: 45
+hitPoints:
+  base: 8
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: jaws
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+- key: tail
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+support:
+  range: reach
+  riders:
+  - kind: damage
+    components:
+    - damage:
+        count: 1
+        sides: 4
+      damageType: fire
+    when:
+      kind: mounted
+      mount: supporter
+advancement:
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: trained
+  - kind: proficiencyRank
+    statistic: survival
+    rank: trained
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 2
+      sides: 8
+  - kind: damageDice
+    strike: tail
+    damage:
+      count: 2
+      sides: 6
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: supportDamage
+    components:
+    - damage:
+        count: 2
+        sides: 4
+      damageType: fire
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: fire-breath
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: supportDamage
+    components:
+    - damage:
+        count: 2
+        sides: 4
+      damageType: fire
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: fire-breath
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 8
+  - kind: damageDice
+    strike: tail
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 8
+  - kind: damageDice
+    strike: tail
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    mode: land
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+mountAbility: true
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Riding Drake
+  slug: riding-drake-companion
+  description: |-
+    Your companion is a swift, flightless drake with limited intelligence, less vicious than most drakes but fiercely loyal to you. A riding drake has the dragon trait instead of the animal trait, but it otherwise functions normally as an animal companion.
+
+    **Size** Large
+
+    **Melee** [one-action] jaws, **Damage** 1d8 piercing
+
+    **Melee** [one-action] tail, **Damage** 1d6 bludgeoning
+
+    **Str** +2, **Dex** +1, **Con** +2, **Int** –4, **Wis** +1, **Cha** +2
+
+    **Hit Points** 8
+
+    **Skill** Intimidation
+
+    **Senses** darkvision
+
+    **Speed** 45 feet
+
+    **Special** mount
+
+    **Support Benefit** Your drake snorts fire in your foes’ faces. Until the start of your next turn, each time you Strike while riding the drake and hit a creature in the drake’s reach, the creature takes 1d4 fire damage from the drake. If your drake is nimble or savage, the fire damage increases to 2d4.
+
+    **Advanced Maneuver** Fire Breath

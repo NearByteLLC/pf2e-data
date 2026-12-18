@@ -1,0 +1,23 @@
+# Player Core p. 375. Carried for spell lists, builds, and its stat-block text: the cast reports `unimpeded-stride` to
+# the host, which runs the spell.
+id: unimpeded-stride
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 1
+effects:
+- kind: reportInformation
+  topic: unimpeded-stride
+presentation:
+  name: Unimpeded Stride
+  slug: unimpeded-stride
+  description: |-
+    Divine grace ensure that nothing can keep you prisoner or hold you back. You immediately escape from every magical effect that has you immobilized or grabbed unless the effect is of a higher rank than your *unimpeded stride* spell. You then Stride. During this movement, you ignore difficult terrain and any circumstance or status penalties to your Speed.

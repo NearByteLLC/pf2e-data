@@ -1,0 +1,33 @@
+# Player Core p. 328. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `energy-aegis` to the host, which runs the spell.
+id: energy-aegis
+rank: 7
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: energy-aegis
+presentation:
+  name: Energy Aegis
+  slug: energy-aegis
+  description: |-
+    **Range** touch
+
+    You protect the target with a powerful, long-lasting energy barrier. The target gains resistance 5 to acid, cold, electricity, fire, force, sonic, vitality, and void damage.
+
+    **Heightened (9th)** The resistances increase to 10.

@@ -1,0 +1,35 @@
+# Player Core p. 71. Two free boosts. The coined languages on the printed list are excluded (eng/reserved-terms.txt).
+id: orc
+traits: &id001
+- orc
+- humanoid
+creatureTraits: *id001
+hitPoints: 10
+size: medium
+speedFeet: 25
+boosts: []
+languages:
+- common
+- orcish
+choices:
+- name: orcFreeBoosts
+  kind: attribute
+  count: 2
+  applies: boost
+- name: orcLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - goblin-language
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Orc
+  slug: orc

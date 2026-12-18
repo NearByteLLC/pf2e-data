@@ -1,0 +1,25 @@
+# Player Core 2 p. 49. Void resistance 5, and false vitality as a 5th-rank divine innate spell once a day.
+id: resist-ruin
+level: 13
+traits:
+- duskwalker
+prerequisites:
+- kind: trait
+  trait: duskwalker
+effects:
+- kind: modify
+  fact: resistance
+  key: void
+  mode: atLeast
+  value: 5
+innateSpells:
+- spell: false-vitality
+  tradition: divine
+  uses: 1
+  heighten:
+    spellRank: 5
+category: ancestry
+presentation:
+  name: Resist Ruin
+  slug: resist-ruin
+  description: Your duskwalker heritage allows you to extend protection against void energy. You gain resistance 5 to void, and once per day, you can cast *false vitality* as a 5th-rank divine innate spell.

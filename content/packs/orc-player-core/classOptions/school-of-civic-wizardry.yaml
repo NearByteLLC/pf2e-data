@@ -1,0 +1,80 @@
+# Player Core p. 199. Grants the school's initial focus spell. The curriculum (every cantrip and ranked spell the school lists)
+# is a pair of pools: the extra cantrip and the extra slot at each rank. The store holds one curriculum cantrip and two 1st-rank
+# spells from 1st level, and one spell of each new rank from the level its slots arrive (3rd, 5th, ... 17th), as `stored` rows.
+id: school-of-civic-wizardry
+grants:
+- kind: spell
+  value: earthworks
+class: wizard
+choice: arcaneSchool
+spellcasting:
+  restrictedPools:
+  - level: 1
+    rank: 0
+    count: 1
+    spells:
+    - prestidigitation
+    - read-aura
+    stored:
+    - level: 1
+      rank: 0
+      count: 1
+  - level: 1
+    count: 1
+    everyRank: true
+    spells:
+    - hydraulic-push
+    - pummeling-rubble
+    - summon-construct
+    - revealing-light
+    - water-walk
+    - cozy-cabin
+    - safe-passage
+    - creation
+    - unfettered-movement
+    - control-water
+    - wall-of-stone
+    - disintegrate
+    - wall-of-force
+    - planar-palace
+    - retrocognition
+    - earthquake
+    - pinpoint
+    - foresight
+    stored:
+    - level: 1
+      rank: 1
+      count: 2
+    - level: 3
+      rank: 2
+      count: 1
+    - level: 5
+      rank: 3
+      count: 1
+    - level: 7
+      rank: 4
+      count: 1
+    - level: 9
+      rank: 5
+      count: 1
+    - level: 11
+      rank: 6
+      count: 1
+    - level: 13
+      rank: 7
+      count: 1
+    - level: 15
+      rank: 8
+      count: 1
+    - level: 17
+      rank: 9
+      count: 1
+presentation:
+  name: School of Civic Wizardry
+  slug: school-of-civic-wizardry
+  description: |-
+    You learned that the fruits of arcane studies—like any other field—should ultimately help the common citizen. You’ve learned the humble art of construction, of finding lost people and things, of moving speedily among buildings and moats—yet these same arts can be turned to demolition, and the constructs you animate to build bridges can just as easily tear them down.
+
+    **Curriculum** cantrips: *prestidigitation*, *read aura*; 1st: *hydraulic push*, *pummeling rubble*, *summon construct*; 2nd: *revealing light*, *water walk*; 3rd: *cozy cabin*, *safe passage*; 4th: *creation*, *unfettered movement*; 5th: *control water*, *wall of stone*; 6th: *disintegrate*, *wall of force*; 7th: *planar palace*, *retrocognition*; 8th: *earthquake*, *pinpoint*; 9th: *foresight*
+
+    **School Spells** initial: *earthworks*; advanced: *community restoration*

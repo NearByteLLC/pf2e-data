@@ -1,0 +1,147 @@
+# Player Core 2 p. 180. Trains Religion and the mystery's skill (another skill for each already trained, by the overlap
+# rule) and grants the mystery's curse and the oracular curse feature, so the cursebound maximum of 2 and the lowering
+# by Refocus apply. Declares the archetype's spellcasting source: divine spontaneous spells keyed on Charisma, trained,
+# with 2 cantrips; the spellcasting feats add its slots. Refused to an oracle. The mystery is chosen for membership
+# only, so it meets a mystery prerequisite and grants nothing but its skill and curse, which this feat reads by the
+# answer. Not declared: the Lore mystery's chosen Lore subject, the granted spells of the mystery, and the cursebound
+# feat, which the host applies.
+id: oracle-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: attribute
+  attribute: charisma
+  minimum: 2
+- kind: not
+  requirement:
+    kind: class
+    class: oracle
+grants:
+- kind: proficiency
+  value: religion
+- kind: feature
+  value: oracular-curse
+- kind: proficiency
+  value: society
+  when:
+    kind: choice
+    name: mystery
+    is: ancestors-mystery
+- kind: proficiency
+  value: athletics
+  when:
+    kind: choice
+    name: mystery
+    is: battle-mystery
+- kind: proficiency
+  value: medicine
+  when:
+    kind: choice
+    name: mystery
+    is: bones-mystery
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: mystery
+    is: cosmos-mystery
+- kind: proficiency
+  value: acrobatics
+  when:
+    kind: choice
+    name: mystery
+    is: flames-mystery
+- kind: proficiency
+  value: medicine
+  when:
+    kind: choice
+    name: mystery
+    is: life-mystery
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: mystery
+    is: lore-mystery
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: mystery
+    is: tempest-mystery
+- kind: feature
+  value: curse-of-ancestral-meddling
+  when:
+    kind: choice
+    name: mystery
+    is: ancestors-mystery
+- kind: feature
+  value: curse-of-the-mortal-warrior
+  when:
+    kind: choice
+    name: mystery
+    is: battle-mystery
+- kind: feature
+  value: curse-of-living-death
+  when:
+    kind: choice
+    name: mystery
+    is: bones-mystery
+- kind: feature
+  value: curse-of-the-skys-call
+  when:
+    kind: choice
+    name: mystery
+    is: cosmos-mystery
+- kind: feature
+  value: curse-of-engulfing-flames
+  when:
+    kind: choice
+    name: mystery
+    is: flames-mystery
+- kind: feature
+  value: curse-of-outpouring-life
+  when:
+    kind: choice
+    name: mystery
+    is: life-mystery
+- kind: feature
+  value: curse-of-torrential-knowledge
+  when:
+    kind: choice
+    name: mystery
+    is: lore-mystery
+- kind: feature
+  value: curse-of-inclement-headwinds
+  when:
+    kind: choice
+    name: mystery
+    is: tempest-mystery
+choices:
+- name: mystery
+  kind: classOption
+  count: 1
+  applies: membership
+  classOptionList:
+    class: oracle
+    choice: mystery
+spellcasting:
+  source:
+    tradition: divine
+    type: spontaneous
+    keyAttribute: charisma
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 2
+category: archetype
+presentation:
+  name: Oracle Dedication
+  slug: oracle-dedication
+  description: |-
+    Choose a mystery. You become trained in Religion and the mystery’s skill; if you were already trained, you become trained in a skill of your choice. You gain the curse associated with your mystery, which follows the normal rules for an oracular curse.
+
+    You cast spells like an oracle and gain the Cast a Spell activity. You gain a spell repertoire with two cantrips, either common divine cantrips or other divine cantrips you learn or discover. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for oracle archetype spells is Charisma, and they are divine oracle spells**.**

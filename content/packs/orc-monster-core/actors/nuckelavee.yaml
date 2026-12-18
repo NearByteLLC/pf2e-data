@@ -1,0 +1,133 @@
+# generated
+# Monster Core p. 243. Printed statistics; what no member carries is in the description as the printed line.
+id: nuckelavee
+level: 9
+size: large
+traits:
+- amphibious
+- fey
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 1
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 16
+  armorClass: 28
+  fortitude: 19
+  reflex: 16
+  will: 20
+  athletics: 19
+  intimidation: 19
+  nature: 16
+  stealth: 18
+  survival: 16
+speedFeet: 40
+speeds:
+  swim: 40
+maximumHitPoints: 190
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- effectTrait: disease
+- poison
+- effectTrait: poison
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: bastard-sword
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - magical
+  - two-hand: d12
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - nuckelavee-mortasheen
+- key: jaws
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - agile
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - nuckelavee-mortasheen
+- key: hoof
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 12
+  riders:
+  - nuckelavee-mortasheen
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 30
+    dc: 25
+- kind: feature
+  value: nuckelavee-purity-vulnerability
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: nuckelavee-blight-breath
+- kind: action
+  value: nuckelavee-mortasheen
+- kind: action
+  value: trample
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 28
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: aqueous-orb
+    rank: 3
+    uses: 1
+presentation:
+  name: Nuckelavee
+  slug: nuckelavee
+  description: |-
+    **Items** +1 striking bastard sword
+
+    **Frightful Presence** 30 feet, DC 25
+
+    **Trample** [three-actions] Medium or smaller, hoof, DC 28
+
+    **Rituals** DC 28; *blight*

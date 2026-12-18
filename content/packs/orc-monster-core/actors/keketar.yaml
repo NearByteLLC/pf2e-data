@@ -1,0 +1,218 @@
+# generated
+# Monster Core p. 273. Printed statistics; what no member carries is in the description as the printed line.
+id: keketar
+level: 17
+size: large
+traits:
+- monitor
+- protean
+attributes:
+  strength: 8
+  dexterity: 5
+  constitution: 7
+  intelligence: 5
+  wisdom: 7
+  charisma: 7
+statistics:
+  perception: 30
+  armorClass: 40
+  fortitude: 30
+  reflex: 28
+  will: 34
+  acrobatics: 26
+  athletics: 33
+  deception: 32
+  diplomacy: 34
+  intimidation: 34
+  religion: 30
+  stealth: 30
+speedFeet: 40
+speeds:
+  fly: 50
+  swim: 40
+maximumHitPoints: 260
+senses:
+- kind: entropySense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- chthonian
+- packId: orc-player-core
+  id: empyrean
+- protean
+resistances:
+- category: precision
+  value: 10
+fastHealing: 10
+strikes:
+- key: jaws
+  attackModifier: 33
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - magical
+  riders:
+  - keketar-warpwave-strike
+- key: claw
+  attackModifier: 33
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: slashing
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+  riders:
+  - keketar-warpwave-strike
+- key: tail
+  attackModifier: 33
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 16
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: keketar-entropy-sense
+- kind: feature
+  value: keketar-protean-anatomy
+- kind: feature
+  value: keketar-spatial-riptide
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: keketar-change-shape
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 10
+        flat: 15
+    dc: 42
+- kind: feature
+  value: keketar-reshape-reality
+- kind: action
+  value: keketar-warpwave-strike
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 42
+  attack: 32
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: divine-wrath
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfathomable-song
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cursed-metamorphosis
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: disintegrate
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: warp-mind
+    rank: 7
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: creation
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 5
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: 1
+presentation:
+  name: Keketar
+  slug: keketar
+  description: |-
+    **Languages** *truespeech*
+
+    **Resistances** protean anatomy 25
+
+    **Speed** unfettered movement
+
+    **Constrict** [one-action] 1d10+15 bludgeoning, DC 42
+
+    **Divine Innate Spells** *teleport* (self only); *mirage* (see reshape reality)

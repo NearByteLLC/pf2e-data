@@ -1,0 +1,28 @@
+# Player Core 2 p. 259. Carried for spell lists, builds, and its stat-block text: the cast reports `armor-of-bones` to
+# the host, which runs the spell.
+id: armor-of-bones
+rank: 3
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- focus
+- manipulate
+- oracle
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: armor-of-bones
+presentation:
+  name: Armor of Bones
+  slug: armor-of-bones
+  description: |-
+    You ossify your physical form, mimicking the durability of bone. You gain resistance 3 to cold, electricity, fire, piercing, and slashing damage.
+
+    **Heightened (+1)** The resistance increases by 1.

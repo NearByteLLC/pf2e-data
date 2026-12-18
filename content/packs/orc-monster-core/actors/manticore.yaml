@@ -1,0 +1,72 @@
+# generated
+# Monster Core p. 228. Printed statistics; what no member carries is in the description as the printed line.
+id: manticore
+level: 6
+size: large
+traits:
+- beast
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: -2
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 16
+  reflex: 12
+  will: 12
+  acrobatics: 10
+  athletics: 15
+  intimidation: 11
+  survival: 12
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: jaws
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+- key: claw
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+- key: spike
+  attackModifier: 14
+  rangeIncrementFeet: 40
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - propulsive
+grants:
+- kind: action
+  value: manticore-spike-volley
+presentation:
+  name: Manticore
+  slug: manticore
+  description: |-
+    **Ranged** [one-action] spike +14 (propulsive, range increment 40 feet), **Damage** 1d10+5 piercing

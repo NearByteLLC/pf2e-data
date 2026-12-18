@@ -1,0 +1,23 @@
+# Player Core 2 p. 113. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the up to ten designated allies, the off-guard condition against each one's first attack, and their extra
+# 2d6 precision damage; the same two gaps as Shared Stratagem (a trigger cannot read a stored die, and off-guard
+# cannot be scoped to chosen allies).
+id: didactic-strike
+level: 16
+traits:
+- investigator
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: investigator
+  - kind: feat
+    feat: investigator-dedication
+- kind: feat
+  feat: shared-stratagem
+category: class
+presentation:
+  name: Didactic Strike
+  slug: didactic-strike
+  description: |-
+    When you find a glaring weakness, you can set your allies up to annihilate your foe. When you use Shared Stratagem, you can designate up to 10 allies instead of just one. The foe is off-guard against the first attack from each designated ally before your next turn, and each ally’s first attack deals an extra 2d6 precision damage to the target if it hits.

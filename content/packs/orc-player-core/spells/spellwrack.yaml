@@ -1,0 +1,39 @@
+# Player Core p. 358. Carried for spell lists, builds, and its stat-block text: the cast reports `spellwrack` to the
+# host, which runs the spell.
+id: spellwrack
+rank: 6
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- curse
+- force
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: spellwrack
+presentation:
+  name: Spellwrack
+  slug: spellwrack
+  description: |-
+    You cause any spells cast on the target to spill out their energy in harmful surges. The target must attempt a Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** Whenever the target becomes affected by a spell with a duration, the target takes 2d12 persistent force damage. Each time it takes persistent force damage from *spellwrack*, it reduces the remaining duration of spells affecting it by 1 round. Only a successful Arcana check against your spell DC can help the target recover from the persistent damage; the curse and the persistent damage end after 1 minute.
+
+    **Failure** As success, but the curse and persistent damage do not end on their own.
+
+    **Critical Failure** As failure, but the persistent force damage is 4d12.

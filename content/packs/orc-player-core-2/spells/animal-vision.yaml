@@ -1,0 +1,28 @@
+# Player Core 2 p. 240. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `animal-vision` to the host, which runs the spell.
+id: animal-vision
+rank: 3
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+- mental
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+rangeFeet: 120
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: animal-vision
+presentation:
+  name: Animal Vision
+  slug: animal-vision
+  description: |-
+    **Targets** 1 animal
+
+    You tap into the target’s senses, allowing you to sense whatever it senses for the spell’s duration. If the target wishes to prevent you from doing so, it can attempt a Will save, negating the spell on a success, but most animals don’t bother to do so. While tapping into the target’s senses, you can’t use your own body’s senses, but you can change back and forth from your body’s senses to the target’s senses using a Sustain action.

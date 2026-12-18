@@ -1,0 +1,34 @@
+# Player Core 2 p. 264. Carried for spell lists, builds, and its stat-block text: the cast reports `fey-glamour` to the
+# host, which runs the spell.
+id: fey-glamour
+rank: 5
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- illusion
+- manipulate
+- sorcerer
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: fey-glamour
+presentation:
+  name: Fey Glamour
+  slug: fey-glamour
+  description: |-
+    **Area** 30-foot burst or **Targets** up to 10 willing creatures
+
+    You call upon fey glamours to cloak an area or the targets in illusion. This has the effect of either *illusory scene* on the area or *illusory disguise* on the creatures, as if heightened to a rank 1 rank lower than *fey glamour*, and using *fey glamour’s* range and duration.

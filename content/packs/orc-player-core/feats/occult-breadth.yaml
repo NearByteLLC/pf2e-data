@@ -1,0 +1,24 @@
+# Player Core p. 216. Adds a slot to the bard archetype’s source at every rank but its two highest, and a spell to its
+# repertoire for each of those ranks; both read the source’s highest rank.
+id: occult-breadth
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-bard-spellcasting
+spellcasting:
+  extend:
+    source: bard-dedication
+    slots:
+    - ranksBelowHighest: 2
+      count: 1
+    repertoire:
+    - ranksBelowHighest: 2
+      count: 1
+category: archetype
+presentation:
+  name: Occult Breadth
+  slug: occult-breadth
+  description: |-
+    Your repertoire expands, and you can cast more occult spells each day. Increase the number of spells in your repertoire and the number of spell slots you gain from bard archetype feats by 1 for each spell rank other than your two highest bard spell slots.

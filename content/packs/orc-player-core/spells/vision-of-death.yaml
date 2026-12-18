@@ -1,0 +1,41 @@
+# Player Core p. 366. Carried for spell lists, builds, and its stat-block text: the cast reports `vision-of-death` to
+# the host, which runs the spell.
+id: vision-of-death
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- death
+- emotion
+- fear
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: vision-of-death
+presentation:
+  name: Vision of Death
+  slug: vision-of-death
+  description: |-
+    **Targets** 1 living creature
+
+    You force the target to see a vision of its own death. It takes 8d6 mental damage with a Will save. If the target is reduced to 0 HP by this spell, its vision becomes reality and kills it instantly.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage and is frightened 1.
+
+    **Failure** The target takes full damage and is frightened 2.
+
+    **Critical Failure** The target takes double damage, is frightened 4, and is fleeing for as long as it’s frightened.
+
+    **Heightened (+1)** The damage increases by 2d6.

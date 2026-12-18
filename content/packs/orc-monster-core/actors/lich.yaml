@@ -1,0 +1,225 @@
+# generated
+# Monster Core p. 219. Printed statistics; what no member carries is in the description as the printed line.
+id: lich
+level: 12
+traits:
+- rare
+- undead
+- unholy
+- arcane
+- void
+living: false
+voidHealing: true
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 0
+  intelligence: 6
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 20
+  armorClass: 31
+  fortitude: 17
+  reflex: 21
+  will: 23
+  arcana: 28
+  crafting: 24
+  deception: 17
+  diplomacy: 19
+  religion: 22
+  stealth: 20
+speedFeet: 25
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- chthonian
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: elven
+- settingSlot: undead-language
+- settingSlot: underground-common-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 10
+- type: bludgeoning
+  value: 10
+- type: piercing
+  value: 10
+- type: slashing
+  value: 10
+strikes:
+- key: hand
+  attackModifier: 24
+  damage:
+    count: 4
+    sides: 8
+  damageType: void
+  damageModifier: 0
+  traits:
+  - finesse
+  - magical
+  riders:
+  - lich-siphon-life
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 60
+    dc: 29
+- kind: action
+  value: lich-counterspell
+- kind: action
+  value: lich-drain-soul-cage
+- kind: action
+  value: lich-siphon-life
+- kind: feature
+  value: lich-steady-spellcasting
+- kind: feature
+  value: lich-price
+- kind: feature
+  value: lich-usage
+- kind: feature
+  value: saves-vs-vitality-status-1
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 36
+  attack: 26
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: vampiric-exsanguination
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 5
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: toxic-cloud
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: wall-of-ice
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fire-shield
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: blindness
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: vampiric-feast
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: false-vitality
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: resist-energy
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+presentation:
+  name: Lich
+  slug: lich
+  description: |-
+    **Skills** Crafting +24 (can craft magic items)
+
+    **Items** invisibility potion, scroll of teleport, greater staff of fire
+
+    **Resistances** physical 10 (except magical bludgeoning)
+
+    **HP** rejuvenation
+
+    **Frightful Presence** 60 feet, DC 29

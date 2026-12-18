@@ -1,0 +1,38 @@
+# Player Core p. 349. Carried for spell lists, builds, and its stat-block text: the cast reports `phantasmagoria` to the
+# host, which runs the spell.
+id: phantasmagoria
+rank: 9
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- death
+- illusion
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: phantasmagoria
+presentation:
+  name: Phantasmagoria
+  slug: phantasmagoria
+  description: |-
+    **Targets** any number of creatures
+
+    You fill the targets’ minds with endless images, like countless dreams and lives colliding with each other. The onrushing information deals 16d6 mental damage to each target, depending on its Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage and can’t use reactions until the start of your next turn.
+
+    **Failure** The target takes full damage and is confused until the start of your next turn.
+
+    **Critical Failure** The target takes double damage and is confused for 1 minute.

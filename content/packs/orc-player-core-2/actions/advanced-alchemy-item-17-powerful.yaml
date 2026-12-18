@@ -1,0 +1,90 @@
+# Player Core 2 p. 58. Advanced alchemy's item number 17: a free action the alchemist is offered at each daily
+# preparation, once the preparation has run, which asks which alchemical consumable in the alchemist's formula book to
+# create and makes it as an item that lasts until the next daily preparations (the infused item). The action is offered
+# only while the character's advanced alchemy allows 17 or more items: 4 plus the Intelligence modifier, 6 plus it with
+# Efficient Alchemy, 8 plus it with Advanced Efficient Alchemy and 10 plus it from 16th level, and 4 with the Advanced
+# Alchemy archetype feat alone. The engine lists every alchemical consumable of the alchemist's level or lower and the
+# host answers with one it knows, or none, as for Quick Alchemy. The class DC replaces the saving throw DC of the item,
+# as Powerful Alchemy allows; this action is offered to a character that has it. Not declared: that the item must be in the formula book
+# (the host keeps it), the toolkit it is made with, a negative Intelligence modifier (the items are offered as though
+# it were 0), and a character whose advanced alchemy allows more than 18 items.
+id: advanced-alchemy-item-17-powerful
+cost:
+  kind: free
+traits:
+- alchemist
+trigger:
+  event: dailyPreparation
+  timing: after
+requirements:
+- kind: any
+  requirements:
+  - kind: all
+    requirements:
+    - kind: class
+      class: alchemist
+    - kind: attribute
+      attribute: intelligence
+      minimum: 13
+  - kind: all
+    requirements:
+    - kind: feat
+      feat: efficient-alchemy
+    - kind: any
+      requirements:
+      - kind: class
+        class: alchemist
+      - kind: feat
+        feat: advanced-alchemy
+    - kind: attribute
+      attribute: intelligence
+      minimum: 11
+  - kind: all
+    requirements:
+    - kind: feat
+      feat: advanced-efficient-alchemy
+    - kind: any
+      requirements:
+      - kind: class
+        class: alchemist
+      - kind: feat
+        feat: advanced-alchemy
+    - kind: attribute
+      attribute: intelligence
+      minimum: 9
+  - kind: all
+    requirements:
+    - kind: feat
+      feat: advanced-efficient-alchemy
+    - kind: any
+      requirements:
+      - kind: class
+        class: alchemist
+      - kind: feat
+        feat: advanced-alchemy
+    - kind: level
+      minimum: 16
+    - kind: attribute
+      attribute: intelligence
+      minimum: 7
+- kind: feat
+  feat: powerful-alchemy
+target:
+  kind: self
+  count: 1
+effects:
+- kind: createItem
+  labels:
+  - alchemical
+  - consumable
+  maximumLevel:
+    of: level
+    minimum: 0
+  expiry: untilDailyPreparation
+  mark: infused
+  saveDc: creatorClassDc
+presentation:
+  name: 'Advanced Alchemy: Item 17 (Powerful Alchemy)'
+  slug: advanced-alchemy-item-17-powerful
+  description: |-
+    During your daily preparations, you spend some time to create alchemical items that can be used over the course of the day. You don’t need to attempt a Crafting check to do this, you can use an alchemist’s toolkit instead of an alchemist’s lab, and you ignore both the number of days typically required to create the items and any alchemical raw materials requirements. You can Craft a number of alchemical items up to 4 + your Intelligence modifier. Each item must be in your formula book, have an item level equal to or lower than your level, and have the consumable trait. These items have the infused trait and remain potent for 24 hours or until your next daily preparations, whichever comes first.

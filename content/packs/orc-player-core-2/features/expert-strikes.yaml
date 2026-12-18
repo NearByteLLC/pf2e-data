@@ -1,0 +1,31 @@
+# Player Core 2 p. 117. The proficiency increase is the class's 5th-level rows. A critical hit with an unarmed attack in
+# the brawling group gains its critical specialization effect, and with Monastic Weaponry so does a critical hit with a
+# monk weapon, in the group the weapon belongs to.
+id: expert-strikes
+level: 5
+traits:
+- monk
+grants:
+- kind: criticalSpecialization
+  value: expert-strikes
+  groups:
+  - brawling
+  where:
+    kind: strikeSource
+    is: unarmed
+- kind: criticalSpecialization
+  value: expert-strikes-monk-weapons
+  where:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: monastic-weaponry
+    - kind: strikeSource
+      is: weapon
+    - kind: strikeLabel
+      is: monk
+presentation:
+  name: Expert Strikes
+  slug: expert-strikes
+  description: |-
+    You’ve practiced martial arts and have now surpassed your former skill. Your proficiency ranks for unarmed attacks and simple weapons increase to expert. When you get a critical hit with an unarmed attack in the brawling group, you get its critical specialization effect.

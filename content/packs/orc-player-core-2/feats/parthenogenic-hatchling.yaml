@@ -1,0 +1,37 @@
+# Player Core 2 p. 26. A +1 circumstance bonus to saves against diseases; the granted parthenogenic-hatchling-success
+# feature upgrades a success. Selectable only at 1st level. Not declared: damage from thirst and starvation every 2
+# hours and 2 days, and the rule for a second source of the upgrade.
+id: parthenogenic-hatchling
+level: 1
+traits:
+- lizardfolk
+prerequisites:
+- kind: trait
+  trait: lizardfolk
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - disease
+limits:
+  firstLevelOnly: true
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: feature
+  value: parthenogenic-hatchling-success
+category: ancestry
+presentation:
+  name: Parthenogenic Hatchling
+  slug: parthenogenic-hatchling
+  description: |-
+    You were hatched from an unfertilized egg during hard times for your people, and are a biological copy of your mother. You gain a +1 circumstance bonus to saving throws against diseases. If you roll a success on a saving throw against a disease, you get a critical success instead. If you have a different ability that would improve the save in this way (such as the battle hardened fighter class feature), if you roll a critical failure on the save you get a failure instead.
+
+    You take damage only every 2 hours from thirst and every 2 days from starvation, rather than every hour and every day.
+
+    **Special** You can select this feat only at 1st level.

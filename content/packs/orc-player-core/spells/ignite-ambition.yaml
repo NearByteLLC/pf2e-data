@@ -1,0 +1,60 @@
+# Player Core p. 372. Cast as a reaction when the caster or an ally within 60 feet rolls a check with a mental effect or
+# casts a spell. Carried for spell lists, builds, and its stat-block text: the cast reports `ignite-ambition` to the
+# host, which runs the spell. Not declared: that the check or spell is an attempt to convince a creature, the creature
+# being influenced as the target, and its Will save: the windows name the ally, not the creature it acts on.
+id: ignite-ambition
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- emotion
+- focus
+- mental
+- subtle
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    anyOf:
+    - event: check
+      timing: before
+      filter:
+        kind: all
+        requirements:
+        - kind: eventSource
+          is: ally
+        - kind: eventTrait
+          any:
+          - mental
+    - event: spellCast
+      timing: before
+      filter:
+        kind: eventSource
+        is: ally
+rangeFeet: 60
+effects:
+- kind: reportInformation
+  topic: ignite-ambition
+presentation:
+  name: Ignite Ambition
+  slug: ignite-ambition
+  description: |-
+    **Trigger** You or an ally in range attempt to use a mental effect to convince a creature to do something (such as a Coerce, Request, or a *suggestion* spell).
+
+    **Range** 60 feet; **Targets** one creature being influenced
+
+    **Defense** Will
+
+    You strengthen the target’s ambition, increase its resentment of its allies, and make its allegiances more susceptible to change. It must attempt a Will save.
+
+    **Critical Success** The target is unaffected and realized you attempted to influence its reaction with magic.
+
+    **Success** The target takes a –1 status penalty to its defenses against the triggering effect. This penalty is –2 if the target is being encouraged to advance its own ambitions. The target doesn’t realize you Cast the Spell on it.
+
+    **Failure** As success, but the status penalty is –4 if the target is being encouraged to advance its own ambitions.
+
+    **Critical Failure** As success, but the creature automatically follows a suggestion that advances its own ambitions.

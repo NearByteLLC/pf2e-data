@@ -1,0 +1,24 @@
+# Player Core p. 167. In the first round, when the rogue rolled Deception or Stealth for initiative, a creature that has
+# not acted is off-guard to the rogue's attacks.
+id: surprise-attack
+level: 1
+traits:
+- rogue
+effects:
+- kind: treatAsOffGuard
+  when:
+    kind: all
+    requirements:
+    - kind: encounterRound
+      atMost: 1
+    - kind: initiativeStatistic
+      in:
+      - deception
+      - stealth
+    - kind: targetHasActed
+      is: false
+presentation:
+  name: Surprise Attack
+  slug: surprise-attack
+  description: |-
+    You spring into combat faster than foes can react. On the first round of combat, if you roll Deception or Stealth for initiative, creatures that haven’t acted are off-guard to you.

@@ -1,0 +1,29 @@
+# Player Core p. 350. Carried for spell lists, builds, and its stat-block text: the cast reports `planar-seal` to the
+# host, which runs the spell.
+id: planar-seal
+rank: 7
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- uncommon
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 60
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: planar-seal
+presentation:
+  name: Planar Seal
+  slug: planar-seal
+  description: |-
+    You create a visible magical barrier that attempts to counteract teleportation effects and planar travel into or out of the area, including items that allow access to extradimensional spaces. *Planar seal* tries to counteract any attempt to summon a creature into the area but doesn’t stop the creature from departing when the summoning ends.

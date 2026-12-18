@@ -1,0 +1,34 @@
+# Player Core p. 154. Grants the Hunt Prey action and its standing benefits against the prey: +2 circumstance to
+# Perception checks to Seek it, and no range penalty in the second range increment. Not declared: the bonus to Survival
+# checks to Track, an exploration activity the engine does not run.
+id: hunt-prey
+level: 1
+traits:
+- ranger
+grants:
+- kind: action
+  value: hunt-prey-action
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: useCheckTag
+      is: seek
+    - kind: targetMarked
+      mark: hunted-prey
+- kind: modify
+  fact: rangeIncrementsWithoutPenalty
+  mode: atLeast
+  value: 1
+  when:
+    kind: targetMarked
+    mark: hunted-prey
+presentation:
+  name: Hunt Prey
+  slug: hunt-prey
+  description: |-
+    When you focus your attention on a single foe, you become unstoppable in your pursuit. You gain the Hunt Prey action.

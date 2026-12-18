@@ -1,0 +1,37 @@
+# Player Core 2 p. 109. The flat check to target a creature concealed from the investigator is DC 1, which cannot fail
+# (the lowest a flat check's difficulty class can be declared), and a hidden creature needs only a DC 5 flat check. Not
+# declared: that the investigator is not off-guard to a hidden creature, and that an undetected creature of the
+# investigator's level or lower adjacent to the investigator is only hidden from it.
+id: blind-fight-investigator
+level: 8
+traits:
+- investigator
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: investigator
+  - kind: feat
+    feat: investigator-dedication
+- kind: training
+  statistic: perception
+  rank: master
+effects:
+- kind: modify
+  fact: flatCheckDc
+  key: concealed
+  mode: atMost
+  value: 1
+- kind: modify
+  fact: flatCheckDc
+  key: hidden
+  mode: atMost
+  value: 5
+category: class
+presentation:
+  name: Blind-Fight
+  slug: blind-fight-investigator
+  description: |-
+    Your battle insights make you more aware of concealed and invisible opponents. You don’t need to succeed at a flat check to target concealed creatures. You’re not off-guard to creatures that are hidden from you (unless you’re off-guard to them for reasons other than the hidden condition), and you need only a successful DC 5 flat check to target a hidden creature.
+
+    While you’re adjacent to an undetected creature of your level or lower, it is instead only hidden from you.

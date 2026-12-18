@@ -1,0 +1,28 @@
+# Player Core 2 p. 109. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the information the GM tells the investigator on the first hit against a creature with a Strike that used
+# a stratagem; the GM's choice is the host's, and a trigger filter cannot read that a Strike used a stored die
+# (`strikeStoredRoll` is answered only where a Strike's damage is built).
+id: strategic-assessment
+level: 4
+traits:
+- investigator
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: investigator
+  - kind: feat
+    feat: investigator-dedication
+category: class
+presentation:
+  name: Strategic Assessment
+  slug: strategic-assessment
+  description: |-
+    You learn your foes’ strengths and weaknesses by watching them move. When you hit a creature with a Strike on which you substituted your attack roll due to Devising a Stratagem, the GM chooses one of the following pieces of information about the enemy to tell you.
+
+    - Which of the enemy’s weaknesses is highest
+    - Which of the enemy’s resistances is highest
+    - Which of the enemy’s saving throws is lowest
+    - One immunity the enemy has
+
+    The GM can choose deliberately or at random, but they can’t choose information that doesn’t apply (such as choosing an immunity for an enemy that has no immunities). This applies only the first time you hit a given creature.

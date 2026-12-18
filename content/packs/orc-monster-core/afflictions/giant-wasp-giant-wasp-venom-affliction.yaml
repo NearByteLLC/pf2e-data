@@ -1,0 +1,39 @@
+# generated
+# Monster Core p. 343. Giant Wasp.
+id: giant-wasp-giant-wasp-venom-affliction
+level: 3
+traits:
+- incapacitation
+- poison
+save: fortitude
+dc: 19
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects: []
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Giant Wasp Venom
+  slug: giant-wasp-giant-wasp-venom-affliction

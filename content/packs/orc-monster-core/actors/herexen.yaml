@@ -1,0 +1,91 @@
+# generated
+# Monster Core p. 195. Printed statistics; what no member carries is in the description as the printed line.
+id: herexen
+level: 2
+traits:
+- uncommon
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 1
+  intelligence: 0
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 5
+  reflex: 8
+  will: 10
+  athletics: 6
+  deception: 7
+  religion: 10
+  stealth: 6
+speedFeet: 25
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: dagger
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  - versatile:
+    - slashing
+  riders:
+  - herexen-heretics-smite
+grants:
+- kind: feature
+  value: herexen-final-blasphemy
+- kind: feature
+  value: herexen-cleric-domain-spells
+- kind: action
+  value: herexen-heretics-smite
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 18
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 1
+    count: 4
+presentation:
+  name: Herexen
+  slug: herexen
+  slots:
+    deathDeity:
+      id: death-deity
+  description: |-
+    **Items** defiled religious symbol of {{slot:deathDeity}}

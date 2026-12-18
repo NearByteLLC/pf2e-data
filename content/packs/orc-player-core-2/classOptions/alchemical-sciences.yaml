@@ -1,0 +1,40 @@
+# Player Core 2 p. 103. Trains Crafting and grants Alchemical Crafting, a formula book, and Quick Tincture (an action
+# for an elixir and one for a tool). The versatile vials are the maximum of the pool `versatile-vials`, the
+# Intelligence modifier (at least 0) built full and refilled at daily preparations; they do not refill during the day,
+# and the one pool serves every ability that needs a vial, with the highest number from several sources. Quick
+# Tincture creates the elixir or tool as a real item. Not declared: the formulas in the formula book (two common
+# 1st-level alchemical elixirs or tools, and one more each level), which the host keeps.
+id: alchemical-sciences
+grants:
+- kind: proficiency
+  value: crafting
+- kind: feat
+  value: alchemical-crafting
+- kind: item
+  value: formula-book
+- kind: action
+  value: quick-tincture
+- kind: action
+  value: quick-tincture-tool
+effects:
+- kind: modify
+  fact: resourceMaximum
+  key: versatile-vials
+  type: item
+  value:
+    of:
+      attribute: intelligence
+    minimum: 0
+class: investigator
+choice: methodology
+presentation:
+  name: Alchemical Sciences
+  slug: alchemical-sciences
+  description: |-
+    Your methodology emphasizes chemical and alchemical analysis, collecting information from unusual particles and fluids found on the scene. You possess enough alchemical know-how to whip up a few tinctures to help you with your cases.
+
+    You’re trained in Crafting and gain the Alchemical Crafting skill feat (*Player Core* 252). You start with a standard formula book (*Player Core* 288), which contains the formulas for two common 1st-level alchemical items of your choice (these must be elixirs or tools), in addition to the formulas gained from Alchemical Crafting. Each time you gain a level, you learn the formula for one common alchemical elixir or alchemical tool of any level of item you can create. Alchemical elixirs and tools begin on pages 286 and 295, respectively.
+
+    During your daily preparations, you can create a number of versatile vials equal to your Intelligence modifier. Statistics for versatile vials appear on page 58 of the alchemist class.
+
+    You gain the Quick Tincture action, which you can use to turn one of these vials into an elixir or alchemical tool for which you know the formula. If you have the ability to create versatile vials from more than one source (such as the alchemist multiclass archetype), you can use any of your versatile vials for any ability you have that requires them.

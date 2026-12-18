@@ -1,0 +1,19 @@
+# Player Core p. 210. The riding drake companion’s advanced maneuver, which a nimble or savage companion gains through
+# its advancement. Carried for its stat-block text: the action reports `fire-breath` to the host, which runs it,
+# because the basic Reflex save is against a trained DC (expert for a specialized drake) from the drake’s Constitution
+# modifier, and a save request takes only a fixed DC or the acting creature’s class DC. Not declared either: the
+# frequency of once per hour.
+id: fire-breath
+cost:
+  kind: actions
+  amount: 2
+effects:
+- kind: reportInformation
+  topic: fire-breath
+presentation:
+  name: Fire Breath
+  slug: fire-breath
+  description: |-
+    **Frequency** once per hour
+
+    The riding drake breathes a 30-foot cone of fire, dealing 1d6 fire damage for every 2 levels the drake has to all creatures in the area (basic Reflex save). This uses a trained DC using the drake’s Constitution modifier or an expert DC if the drake is specialized.

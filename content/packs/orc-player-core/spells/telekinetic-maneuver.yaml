@@ -1,0 +1,27 @@
+# Player Core p. 363. Carried for spell lists, builds, and its stat-block text: the cast reports `telekinetic-maneuver`
+# to the host, which runs the spell.
+id: telekinetic-maneuver
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- attack
+- concentrate
+- force
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: telekinetic-maneuver
+presentation:
+  name: Telekinetic Maneuver
+  slug: telekinetic-maneuver
+  description: |-
+    With a rush of telekinetic power, you move a foe or something they carry. You can attempt to Disarm, Reposition, Shove, or Trip the target using a spell attack roll instead of an Athletics check.

@@ -1,0 +1,22 @@
+# Player Core p. 208. The cat companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement. A Stride and then a melee Strike with either of the cat’s attacks. Not declared: that a cat undetected
+# when it starts the action stays undetected until after the attack; the host keeps it.
+id: cat-pounce
+cost:
+  kind: actions
+  amount: 1
+traits:
+- flourish
+subordinateActions:
+  steps:
+  - kind: stride
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+presentation:
+  name: Cat Pounce
+  slug: cat-pounce
+  description: |-
+    The cat Strides and then Strikes. If it was undetected at the start of its Cat Pounce, it remains undetected until after the attack.

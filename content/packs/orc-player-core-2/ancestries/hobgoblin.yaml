@@ -1,0 +1,44 @@
+# Player Core 2 p. 13. Uncommon. The language of giants on the printed list is excluded: it is a setting language with a
+# slot (eng/setting-terms.yaml), and a language choice takes language definitions.
+id: hobgoblin
+traits: &id001
+- hobgoblin
+- humanoid
+creatureTraits: *id001
+hitPoints: 8
+size: medium
+speedFeet: 25
+boosts:
+- constitution
+- intelligence
+flaws:
+- wisdom
+languages:
+- common
+- goblin-language
+choices:
+- name: hobgoblinFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: hobgoblinLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - dwarven
+  - halfling-language
+  - kholo-language
+  - orcish
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Hobgoblin
+  slug: hobgoblin

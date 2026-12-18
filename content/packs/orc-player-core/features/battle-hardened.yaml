@@ -1,0 +1,25 @@
+# Player Core p. 139. The save mastery is the class's 9th-level proficiency row.
+id: battle-hardened
+level: 9
+traits:
+- fighter
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - fortitude
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Battle Hardened
+  slug: battle-hardened
+  description: |-
+    Your experience in battle helps protect you against magic and toxins alike. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.

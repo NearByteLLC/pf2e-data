@@ -1,0 +1,50 @@
+# Player Core 2 p. 160. Declares the flat additional damage of a Strike with an agile or finesse melee weapon or unarmed
+# attack (2, then 3, 4, 5, and 6 at 5th, 9th, 13th, and 17th level) as precision damage, so a creature immune to precision
+# damage does not take it and it is kept once when damage combines. A Strike that is part of a finisher gets the finisher’s
+# precision dice instead, which each finisher action declares on its own Strike step; the grant is withheld from it while
+# the swashbuckler carries the effect of `finisher-underway`, which every finisher action records for the length of its
+# Strikes (no requirement reads that a Strike is part of an action with the finisher trait). Not declared: a thrown Strike
+# (Flying Blade).
+id: precise-strike
+level: 1
+traits:
+- swashbuckler
+effects:
+- kind: grantStrikeDamage
+  flat:
+    of: level
+    steps:
+    - from: 1
+      value: 2
+    - from: 5
+      value: 3
+    - from: 9
+      value: 4
+    - from: 13
+      value: 5
+    - from: 17
+      value: 6
+    otherwise: 2
+  category: precision
+  where:
+    kind: all
+    requirements:
+    - kind: not
+      requirement:
+        kind: activeEffect
+        source: finisher-underway
+    - kind: strikeMode
+      is: melee
+    - kind: any
+      requirements:
+      - kind: strikeTrait
+        is: agile
+      - kind: strikeTrait
+        is: finesse
+presentation:
+  name: Precise Strike
+  slug: precise-strike
+  description: |-
+    When you make a Strike with an agile or finesse melee weapon or agile or finesse unarmed attack, you deal 2 additional precision damage. If the Strike is part of a finisher, the additional damage is 2d6 precision damage instead.
+
+    As your swashbuckler level increases, so does your additional damage for precise strike. At 5th, 9th, 13th, and 17th level, increase the amount of additional damage on a Strike by 1 and the additional damage on a finisher by 1d6.

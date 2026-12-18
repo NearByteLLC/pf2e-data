@@ -1,0 +1,39 @@
+# Player Core p. 364. Carried for spell lists, builds, and its stat-block text: the cast reports `uncontrollable-dance`
+# to the host, which runs the spell.
+id: uncontrollable-dance
+rank: 8
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- incapacitation
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: uncontrollable-dance
+presentation:
+  name: Uncontrollable Dance
+  slug: uncontrollable-dance
+  description: |-
+    **Range** touch; **Duration** varies
+
+    The target is overcome with an all-consuming urge to dance. For the duration of the spell, the target is off-guard and can’t use reactions. It also can’t use move actions except to dance, using the Stride action to move up to half its Speed.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The spell’s duration is 3 rounds, and the target must spend at least 1 action each turn dancing.
+
+    **Failure** The spell’s duration is 1 minute, and the target must spend at least 2 actions each turn dancing.
+
+    **Critical Failure** The spell’s duration is 1 minute, and the target must spend all its actions each turn dancing.

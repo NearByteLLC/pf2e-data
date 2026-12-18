@@ -1,0 +1,53 @@
+# Player Core 2 p. 63. A Crafting check against a DC the host supplies (a standard-difficulty DC for the level, or the
+# GM's own), once per day: a critical success regains 3 versatile vials, a success 2, a failure 1, and a critical failure
+# none, each up to the pool's maximum, which the pool enforces. Not declared: that the alchemist has fewer than the
+# maximum number of vials, and that an alchemist's toolkit is held or worn.
+id: improvise-admixture-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- alchemist
+- concentrate
+- manipulate
+frequency:
+  period: day
+check:
+  context: skill
+  statistic: crafting
+  dc: host
+outcomes:
+  criticalSuccess:
+  - kind: modify
+    fact: resource
+    key: versatile-vials
+    type: untyped
+    value: 3
+  success:
+  - kind: modify
+    fact: resource
+    key: versatile-vials
+    type: untyped
+    value: 2
+  failure:
+  - kind: modify
+    fact: resource
+    key: versatile-vials
+    type: untyped
+    value: 1
+  criticalFailure:
+  - kind: reportInformation
+    topic: improvise-admixture-critical-failure
+presentation:
+  name: Improvise Admixture
+  slug: improvise-admixture-action
+  description: |-
+    You scrounge together enough ingredients from what’s left in your alchemist’s toolkit to produce a few more versatile vials on the fly. Attempt a Crafting check. The DC is usually a standard-difficulty DC for your level, but the GM can assign a different DC based on the circumstances. The number of vials you regain depends on the result of your check (up to your maximum).
+
+    **Critical Success** You regain 3 versatile vials.
+
+    **Success** You regain 2 versatile vials.
+
+    **Failure** You regain 1 versatile vial.
+
+    **Critical Failure** You don’t regain any versatile vials.

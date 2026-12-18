@@ -1,0 +1,30 @@
+# Player Core p. 169. A defender's reaction before an attack roll: +2 circumstance to AC against that attack only. Not
+# declared: that the rogue can see the attacker; the host checks it.
+id: nimble-dodge-action
+cost:
+  kind: reaction
+traits:
+- rogue
+trigger:
+  event: attack
+  timing: before
+requirements:
+- kind: not
+  requirement:
+    kind: condition
+    condition: encumbered
+appliesToTriggeringAttack: true
+effects:
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 2
+presentation:
+  name: Nimble Dodge
+  slug: nimble-dodge-action
+  description: |-
+    **Trigger** A creature targets you with an attack and you can see the attacker.
+
+    **Requirements** You are not encumbered.
+
+    You deftly dodge out of the way, gaining a +2 circumstance bonus to AC against the triggering attack.

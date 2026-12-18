@@ -1,0 +1,21 @@
+# Player Core 2 p. 69. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# alchemist prerequisite also admits the alchemist dedication, whose class feat slots take alchemist feats.
+id: miracle-worker
+level: 18
+traits:
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+category: class
+presentation:
+  name: Miracle Worker
+  slug: miracle-worker
+  description: |-
+    **Frequency** once every 10 minutes
+
+    Your alchemical mastery can resuscitate the recently slain. You can administer a major or true elixir of life to a creature who has been dead for no more than 2 rounds. When you do, that creature is immediately returned to life with 1 Hit Point and becomes wounded 1.

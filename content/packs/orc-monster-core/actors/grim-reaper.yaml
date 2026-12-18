@@ -1,0 +1,139 @@
+# generated
+# Monster Core p. 184. Printed statistics; what no member carries is in the description as the printed line.
+id: grim-reaper
+level: 21
+traits:
+- unique
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 8
+  dexterity: 10
+  constitution: 8
+  intelligence: 5
+  wisdom: 7
+  charisma: 8
+statistics:
+  perception: 41
+  armorClass: 47
+  fortitude: 37
+  reflex: 41
+  will: 38
+  acrobatics: 43
+  athletics: 38
+  deception: 40
+  intimidation: 43
+  religion: 39
+  society: 36
+  stealth: 43
+speedFeet: 50
+speeds:
+  fly: 75
+maximumHitPoints: 320
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: scythe
+  definition:
+    packId: orc-player-core
+    id: scythe
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: all
+  value: 15
+strikes:
+- key: keen-scythe
+  attackModifier: 40
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 10
+  damageType: slashing
+  damageModifier: 23
+  traits:
+  - agile
+  - magical
+  - trip
+  riders:
+  - grim-reaper-death-strike
+  - grim-reaper-energy-drain
+grants:
+- kind: feature
+  value: grim-reaper-status-sight
+- kind: feature
+  value: grim-reaper-aura-of-misfortune
+- kind: feature
+  value: grim-reaper-deaths-grace
+- kind: feature
+  value: void-healing
+- kind: action
+  value: grim-reaper-lurking-death
+- kind: action
+  value: grim-reaper-death-strike
+- kind: action
+  value: grim-reaper-energy-drain
+- kind: feature
+  value: grim-reaper-final-death
+- kind: feature
+  value: grim-reaper-infuse-weapon
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 47
+  attack: 37
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 10
+    uses: 4
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+    uses: 1
+presentation:
+  name: Grim Reaper
+  slug: grim-reaper
+  description: |-
+    **Perception** see the unseen, status sight, truesight
+
+    **HP** death’s grace
+
+    **Void Healing** The Grim Reaper can choose whether or not it takes vitality damage.
+
+    **Melee** [one-action] *keen scythe* +40 (agile, deadly 3d10, magical, reach 10 feet, trip), **Damage** 4d10+23 slashing plus death strike and energy drain

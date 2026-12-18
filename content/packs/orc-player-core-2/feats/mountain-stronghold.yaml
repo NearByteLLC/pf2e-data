@@ -1,0 +1,28 @@
+# Player Core 2 p. 122. Grants the action; the Dexterity cap increase of its Special is declared on Mountain Stance's
+# action for a holder of this feat.
+id: mountain-stronghold
+level: 6
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: mountain-stance
+grants:
+- kind: action
+  value: mountain-stronghold-action
+category: class
+presentation:
+  name: Mountain Stronghold
+  slug: mountain-stronghold
+  description: |-
+    **Requirements** You are in Mountain Stance.
+
+    You focus on your connection to the earth and call upon the mountain to block attacks against you. You gain a +2 circumstance bonus to AC until the beginning of your next turn.
+
+    **Special** If you have this feat, the Dexterity modifier cap to your AC while you’re in Mountain Stance increases from +0 to +1.

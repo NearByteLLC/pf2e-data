@@ -1,0 +1,35 @@
+# Player Core 2 p. 67. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Each
+# selection answers the type of invigoration, and the two selections must differ. Not declared: the conditions the type
+# adds to those an invigorating elixir can counteract. Its alchemist prerequisite also admits the alchemist dedication,
+# whose class feat slots take alchemist feats.
+id: improved-invigorating-elixir
+level: 8
+traits:
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+- kind: feat
+  feat: invigorating-elixir
+choices:
+- name: invigoration
+  kind: option
+  options:
+  - physical-invigoration
+  - mental-invigoration
+  distinctAnswers: true
+category: class
+repeatable: true
+limits:
+  maxSelections: 2
+presentation:
+  name: Improved Invigorating Elixir
+  slug: improved-invigorating-elixir
+  description: |-
+    Choose physical invigoration or mental invigoration, and add the listed conditions to those you can choose for an invigorating elixir you create to counteract: **Physical Invigoration** blinded, deafened, drained, paralyzed, slowed; **Mental Invigoration** confused, controlled, fleeing, frightened, paralyzed, slowed.
+
+    **Special** You can select this feat a second time to choose a different type of invigoration and add its options to those you can choose.

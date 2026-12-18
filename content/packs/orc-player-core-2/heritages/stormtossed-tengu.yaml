@@ -1,0 +1,23 @@
+# Player Core 2 p. 33. Electricity resistance equal to half the level, at least 1. The deity the printed text names is
+# carried as the setting slot `storm-deity` (eng/setting-terms.yaml). Not declared: the automatic success against
+# concealment from rain or fog.
+id: stormtossed-tengu
+prerequisites:
+- kind: ancestry
+  ancestry: tengu
+effects:
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Stormtossed Tengu
+  slug: stormtossed-tengu
+  slots:
+    stormDeity:
+      id: storm-deity
+  description: Whether due to a blessing from {{slot:stormDeity}} or hatching from your egg during a squall, you are resistant to storms. You gain electricity resistance equal to half your level (minimum 1). You automatically succeed at the flat check to target a concealed creature if that creature is concealed only by rain or fog.

@@ -1,0 +1,29 @@
+# Player Core 2 p. 300. A snare, level 12, price 320 gp. The book prints no usage or Bulk for a snare and says a found
+# snare cannot be collected or sold; the held usage is the schema's required member, not a claim that the snare is
+# carried. Not declared: its trigger, damage, saves, and effects, which are the host's.
+id: stunning-snare
+category: gear
+level: 12
+price:
+  gold: 320
+usage:
+  kind: held
+  hands: 1
+labels:
+- consumable
+- mechanical
+- snare
+- trap
+presentation:
+  name: Stunning Snare
+  slug: stunning-snare
+  description: |-
+    You rig a snare to disorient a creature with a quick bash, leaving it with little ability to defend itself. The trap deals 10d6 bludgeoning damage to the first creature to enter its square; that creature must attempt a DC 32 Reflex save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage and is off-guard for 1 round and stunned 1.
+
+    **Failure** The creature takes full damage and is off-guard for 1 round and stunned 2.
+
+    **Critical Failure** The creature takes double damage and is off-guard for 1 minute and stunned 4.

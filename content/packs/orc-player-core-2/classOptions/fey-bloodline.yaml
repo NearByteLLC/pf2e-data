@@ -1,0 +1,89 @@
+# Player Core 2 pp. 149-152. Sets the sorcerer's spellcasting tradition to primal, trains the two bloodline skills,
+# grants the sorcerous gift spells (each at its rank: the cantrip and 1st-rank spell at 1st level, the others at the
+# level the sorcerer first casts that rank), the initial bloodline spell as a focus spell, and the blood magic effect.
+# The introductory paragraph is left out. The gift cantrip is a one-answer cantrip choice, because a granted cantrip
+# joins the known spells and cannot be heightened; the source adds the answer to its cantrips and heightens it. Gift
+# spells not on the bloodline's tradition list (figment, laughing fit, enthrall, suggestion, hallucination, mislead,
+# visions of danger, uncontrollable dance) are granted as printed; the class source adopts a granted spell and casts it
+# as one of its own tradition's spells. Blood magic (Cloak of Ribbons) is declared as free actions the sorcerer is
+# offered after Casting a Spell that is one of the bloodline's sorcerous gifts cast from a spell slot or one of its
+# bloodline spells cast with a Focus Point: `blood-magic-fey-self` (a +2 status bonus to Performance checks for 1
+# round). Not declared: that the choice is made before the spell resolves (it is offered after the cast), and the target
+# choice against a foe for a gift spell that is carried as text, which makes no attack or save for the engine to read
+# (only the self choice is offered for it); the concealed choice, because the engine has no concealed condition to apply
+# (and the printed bar on using it to Hide).
+id: fey-bloodline
+choices:
+- name: bloodlineCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - figment
+grants:
+- kind: proficiency
+  value: deception
+- kind: proficiency
+  value: nature
+- kind: spell
+  value: charm
+- kind: spell
+  value: laughing-fit
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: enthrall
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: suggestion
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: hallucination
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: mislead
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: visions-of-danger
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: uncontrollable-dance
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: metamorphosis
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: faerie-dust
+- kind: feature
+  value: blood-magic-fey
+- kind: action
+  value: blood-magic-fey-self
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: primal
+presentation:
+  name: Fey
+  slug: fey-bloodline
+  description: |-
+    **Tradition** primal; **Bloodline Skills** Deception, Nature
+
+    **Sorcerous Gifts** cantrip: *figment*; 1st: *charm*; 2nd: *laughing fit*; 3rd: *enthrall*; 4th: *suggestion*; 5th: *hallucination*; 6th: *mislead*; 7th: *visions of danger*; 8th: *uncontrollable dance*; 9th: *metamorphosis*
+
+    **Bloodline Spells** initial: *faerie dust*; advanced: *fey disappearance*; greater: *fey glamour*
+
+    **Blood Magic—Cloak of Ribbons** Colorful fey ribbons dance around you. Either you gain a +2 status bonus to Performance checks for 1 round, or you can become concealed for 1 round. Such obvious concealment can’t be used to Hide.

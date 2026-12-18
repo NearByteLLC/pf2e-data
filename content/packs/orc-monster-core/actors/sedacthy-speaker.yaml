@@ -1,0 +1,102 @@
+# generated
+# Monster Core p. 301. Printed statistics; what no member carries is in the description as the printed line.
+id: sedacthy-speaker
+level: 6
+traits:
+- amphibious
+- humanoid
+- sedacthy
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 2
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 15
+  armorClass: 23
+  fortitude: 14
+  reflex: 13
+  will: 15
+  athletics: 16
+  crafting: 14
+  diplomacy: 13
+  intimidation: 15
+  nature: 15
+speedFeet: 20
+speeds:
+  swim: 40
+maximumHitPoints: 95
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: water-elemental-language
+strikes:
+- key: trident
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+- key: jaws
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 4
+- key: claw
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+- key: trident-ranged
+  attackModifier: 14
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: sedacthy-speaker-sea-speech
+- kind: action
+  value: sedacthy-speaker-speakers-privilege
+- kind: action
+  value: sedacthy-speaker-animal-shield
+- kind: feature
+  value: sedacthy-speaker-exploit-weakness
+- kind: action
+  value: sedacthy-speaker-painful-cry
+- kind: action
+  value: sedacthy-speaker-shared-feast
+- kind: action
+  value: sedacthy-speaker-swim-together
+presentation:
+  name: Sedacthy Speaker
+  slug: sedacthy-speaker
+  description: |-
+    **Languages** sea speech
+
+    **Items** +1 trident

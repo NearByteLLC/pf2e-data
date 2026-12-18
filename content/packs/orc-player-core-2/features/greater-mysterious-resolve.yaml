@@ -1,0 +1,26 @@
+# Player Core 2 p. 134. The proficiency increase is the class's 17th-level row, and Mysterious Resolve already turns a
+# success into a critical success. Not declared: half damage on a failed Will save against a damaging effect.
+id: greater-mysterious-resolve
+level: 17
+traits:
+- oracle
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Greater Mysterious Resolve
+  slug: greater-mysterious-resolve
+  description: |-
+    Your time spent in contemplation of the mysteries of creation has given you a powerful mind and soul. Your proficiency rank for Will saves increases to legendary. When you roll a success on a Will save, you get a critical success instead. When you roll a critical failure on a Will save, you get a failure instead. When you fail a Will save against a damaging effect, you take half damage.

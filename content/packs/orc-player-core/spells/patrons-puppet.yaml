@@ -1,0 +1,31 @@
+# Player Core p. 385. Cast as a free action in answer to its trigger. Carried for spell lists, builds, and its stat-
+# block text: the cast reports `patrons-puppet` to the host, which runs the spell.
+id: patrons-puppet
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- hex
+- witch
+cast:
+  cost:
+    kind: free
+  trigger:
+    event: turnStart
+    timing: after
+effects:
+- kind: reportInformation
+  topic: patrons-puppet
+presentation:
+  name: Patron’s Puppet
+  slug: patrons-puppet
+  description: |-
+    **Trigger** Your turn begins.
+
+    At your unspoken plea, your patron temporarily assumes control over your familiar. You Command your familiar, allowing it to take its normal actions this turn. Your Command does not have the auditory or concentrate traits; your patron simply moves its agent directly.

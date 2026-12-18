@@ -1,0 +1,52 @@
+# Player Core 2 p. 123. A lasting stance. It requires, and ends when it stops holding, that the monk is unarmored, and
+# it adds the lashing branch Strike (1d8 slashing, brawling, agile, finesse). The lashing branch is nonlethal, as printed. Not declared: choosing a lethal attack at the printed -2 (the engine has no
+# such choice); the save,
+# Acrobatics check, or Athletics check that an enemy in your reach needs to move away.
+id: tangled-forest-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+requirements:
+- kind: wornArmor
+  in:
+  - unarmored
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+- kind: wornArmor
+  in:
+  - unarmored
+effects:
+- kind: grantStrikes
+  strikes:
+  - key: lashing-branch
+    damage:
+      count: 1
+      sides: 8
+    damageType: slashing
+    group: brawling
+    weaponCategory: unarmed
+    damageCategory: nonlethal
+    traits:
+    - agile
+    - finesse
+presentation:
+  name: Tangled Forest Stance
+  slug: tangled-forest-stance-action
+  description: |-
+    **Requirements** You are unarmored.
+
+    You extend your arms like gnarled branches to interfere with your foes’ movements. You can make lashing branch unarmed attacks. These deal 1d8 slashing damage; are in the brawling group; and have the agile, finesse, nonlethal, and unarmed traits.
+
+    While you’re in Tangled Forest Stance and can act, every enemy in your reach that tries to move away from you must succeed at a Reflex save, Acrobatics check, or Athletics check against your class DC or be immobilized for that action. If you prefer, you can allow the enemy to move.

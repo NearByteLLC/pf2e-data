@@ -1,0 +1,29 @@
+# Player Core 2 p. 160. The +1 circumstance bonus (+2 from 9th level, with Swashbuckler Expertise) to Tumble Through is
+# declared here; each swashbuckler’s style declares the same bonus for the checks of its own bravado actions. The
+# +5-foot status bonus to Speed while the swashbuckler has panache (with Vivacious Speed’s increases) is part of the
+# effect each style’s panache features record. Not declared: that the bonus applies only while in a combat encounter
+# (Continuous Flair lifts the limit for exploration at 11th level).
+id: stylish-combatant
+level: 1
+traits:
+- swashbuckler
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 9
+      value: 2
+    otherwise: 1
+  when:
+    kind: useCheckTag
+    is: tumbleThrough
+presentation:
+  name: Stylish Combatant
+  slug: stylish-combatant
+  description: |-
+    You gain a +1 circumstance bonus to skill checks with the bravado trait while in a combat encounter. While you have panache, you gain a +5-foot status bonus to your Speeds.

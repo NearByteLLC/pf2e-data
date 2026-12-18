@@ -1,0 +1,59 @@
+# Player Core p. 375. Cast as a reaction in answer to its trigger. Declares the fire resistance 15 against the triggering
+# damage, 5 more for each two ranks above 4th (a reaction spell's pending resistance, reported to the damage window it
+# answers, ADR 0321), offered for the caster's own damage and an ally's when the pending damage includes fire damage
+# (`eventDamageType`). Not declared: the 60-foot range for an ally (a cast with no target declared reads no range against the
+# damaged ally, and a target would measure the caster's own damage against its attacker), and that the caster chooses any
+# creature within range as the one it protects (the window offers the spell for the damaged creature and no other).
+id: flame-barrier
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: damageTaken
+    timing: before
+    filter:
+      kind: all
+      requirements:
+      - kind: any
+        requirements:
+        - kind: eventTarget
+          is: self
+        - kind: eventTarget
+          is: ally
+      - kind: eventDamageType
+        in:
+        - fire
+rangeFeet: 60
+effects:
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of: castRank
+    above: 4
+    every: 2
+    times: 5
+    plus: 15
+presentation:
+  name: Flame Barrier
+  slug: flame-barrier
+  description: |-
+    **Range** 60 feet
+
+    **Targets** one creature that would take fire damage from the triggering effect
+
+    **Trigger** An effect would deal fire damage to you or an ally within range.
+
+    You swiftly deflect incoming flames. The target gains fire resistance 15 against the triggering effect.
+
+    **Heightened (+2)** The resistance increases by 5.

@@ -1,0 +1,33 @@
+# Player Core p. 147. A +4 circumstance bonus to AC against an enemy's ranged Strike. Not declared: that the Strike is physical, and the
+# requirements (aware, not off-guard, a free hand or a melee weapon), which no filter or requirement kind reads; the
+# host checks them.
+id: cut-from-the-air-action
+cost:
+  kind: reaction
+traits:
+- fighter
+trigger:
+  event: attack
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: enemy
+    - kind: eventAttack
+      mode: ranged
+      strike: true
+effects:
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 4
+presentation:
+  name: Cut from the Air
+  slug: cut-from-the-air-action
+  description: |-
+    **Trigger** You are the target of a physical ranged Strike.
+
+    **Requirements** You’re aware of the attack, not off-guard against it, and either have a hand free or are wielding a melee weapon.
+
+    You can knock aside ranged attacks. You gain a +4 circumstance bonus to AC against the triggering attack. If the attack misses, you knocked or cut it out of the air.

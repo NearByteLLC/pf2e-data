@@ -1,0 +1,68 @@
+# generated
+# Monster Core p. 20. Printed statistics; what no member carries is in the description as the printed line.
+id: ankhrav
+level: 3
+size: large
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: -4
+  wisdom: 0
+  charisma: -2
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 12
+  reflex: 8
+  will: 7
+  acrobatics: 6
+  athletics: 11
+  stealth: 8
+speedFeet: 25
+speeds:
+  burrow: 20
+maximumHitPoints: 40
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: mandibles
+  attackModifier: 13
+  effectTraits:
+  - acid
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 6
+- key: acid-spit
+  attackModifier: 10
+  effectTraits:
+  - acid
+  rangeIncrementFeet: 30
+  damage:
+    count: 3
+    sides: 6
+  damageType: acid
+  damageModifier: 0
+grants:
+- kind: action
+  value: ankhrav-armor-rending-bite
+- kind: action
+  value: ankhrav-spray-acid
+presentation:
+  name: Ankhrav
+  slug: ankhrav
+  description: |-
+    **Ranged** [one-action] acid spit +10 (acid, range 30 feet), **Damage** 3d6 acid

@@ -1,0 +1,127 @@
+# Player Core 2 p. 167. A melee Strike with an agile or finesse weapon or unarmed attack; if it hits, the foe attempts a
+# Fortitude save against the swashbuckler’s class DC (the action carries the incapacitation trait): a success bars its
+# reactions until its next turn, a failure stuns it 1, and a critical failure stuns it 3. The action is usable only while
+# the swashbuckler has panache, and as a finisher it ends panache (every panache effect, by its exclusive group) and
+# withholds every action with the attack trait until the end of the turn. Its Strike deals the finisher’s precision dice
+# (2d6, and 3d6, 4d6, 5d6, and 6d6 at 5th, 9th, 13th, and 17th level) in the weapon’s damage type, doubled on a critical
+# hit, in place of Precise Strike’s flat damage, which the referenced `finisher-underway` keeps off the Strike.
+id: stunning-finisher-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- finisher
+- incapacitation
+- swashbuckler
+target:
+  kind: enemy
+  count: 1
+requirements:
+- kind: activeEffect
+  group: panache
+duration:
+  kind: untilEndOfTurn
+withholds:
+  traits:
+  - attack
+afterSteps:
+- kind: removeEffect
+  group: panache
+- kind: removeEffect
+  source: finisher-underway#lasting#0
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: finisher-underway
+  - kind: strike
+    select:
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: any
+          requirements:
+          - kind: strikeTrait
+            is: agile
+          - kind: strikeTrait
+            is: finesse
+    mode: melee
+    targets:
+      kind: chosen
+    additionalDamage:
+      dice:
+        of: level
+        steps:
+        - from: 1
+          value: 2
+        - from: 5
+          value: 3
+        - from: 9
+          value: 4
+        - from: 13
+          value: 5
+        - from: 17
+          value: 6
+        otherwise: 2
+      sides: 6
+      category: precision
+    outcomes:
+      criticalSuccess:
+      - kind: requestSave
+        defense: fortitude
+        classDc: true
+        criticalSuccess:
+          noEffect: true
+        success:
+        - kind: lasting
+          duration:
+            kind: untilStartOfTurn
+            anchor: bearer
+          effects:
+          - kind: modify
+            fact: cannotReact
+        failure:
+        - kind: applyCondition
+          condition: stunned
+          value: 1
+        criticalFailure:
+        - kind: applyCondition
+          condition: stunned
+          value: 3
+      success:
+      - kind: requestSave
+        defense: fortitude
+        classDc: true
+        criticalSuccess:
+          noEffect: true
+        success:
+        - kind: lasting
+          duration:
+            kind: untilStartOfTurn
+            anchor: bearer
+          effects:
+          - kind: modify
+            fact: cannotReact
+        failure:
+        - kind: applyCondition
+          condition: stunned
+          value: 1
+        criticalFailure:
+        - kind: applyCondition
+          condition: stunned
+          value: 3
+presentation:
+  name: Stunning Finisher
+  slug: stunning-finisher-action
+  description: |-
+    You attempt a dizzying blow. Make a melee Strike. If you hit, your foe must attempt a Fortitude save against your class DC with the following results; the save has the incapacitation trait.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target can’t use reactions until its next turn.
+
+    **Failure** The target is stunned 1.
+
+    **Critical Failure** The target is stunned 3.

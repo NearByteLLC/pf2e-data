@@ -1,0 +1,122 @@
+# generated
+# Monster Core p. 158. Printed statistics; what no member carries is in the description as the printed line.
+id: jabali
+level: 7
+size: large
+traits:
+- earth
+- elemental
+- genie
+attributes:
+  strength: 6
+  dexterity: 1
+  constitution: 4
+  intelligence: 3
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 18
+  reflex: 12
+  will: 15
+  athletics: 19
+  crafting: 14
+  deception: 16
+  nature: 15
+  society: 14
+speedFeet: 25
+speeds:
+  burrow: 45
+  climb: 20
+maximumHitPoints: 110
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: earth-elemental-language
+strikes:
+- key: falchion
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - forceful
+  - magical
+  - sweep
+- key: fist
+  attackModifier: 19
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+  riders:
+  - push
+  - jabali-stone-clutch
+grants:
+- kind: feature
+  value: jabali-earth-glide
+- kind: action
+  value: jabali-stone-clutch
+- kind: action
+  value: push
+  parameters:
+    distance: 10
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 24
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-stone
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shape-stone
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Jabali
+  slug: jabali
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** +1 falchion
+
+    **Speed** earth glide
+
+    **Arcane Innate Spells** *interplanar teleport* (to Astral Plane, Elemental Planes, or the Universe only)

@@ -1,0 +1,29 @@
+# Player Core 2 p. 248. Carried for spell lists, builds, and its stat-block text: the cast reports `mud-pit` to the
+# host, which runs the spell.
+id: mud-pit
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- earth
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: mud-pit
+presentation:
+  name: Mud Pit
+  slug: mud-pit
+  description: |-
+    **Area** squares on the ground in a 15-foot burst
+
+    Thick, clinging mud covers the ground, 1 foot deep. The mud is difficult terrain.

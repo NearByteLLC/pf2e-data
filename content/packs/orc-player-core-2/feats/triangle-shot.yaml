@@ -1,0 +1,27 @@
+# Player Core 2 p. 127. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared.
+id: triangle-shot
+level: 18
+traits:
+- concentrate
+- fortune
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: monastic-archer-stance
+- kind: feat
+  feat: stunning-blows
+category: class
+presentation:
+  name: Triangle Shot
+  slug: triangle-shot
+  description: |-
+    **Requirements** You are in Monastic Archer Stance and wielding a bow usable with that stance.
+
+    You string three arrows to your bow and fire them all at once. Make three ranged Strikes against a single target with the required weapon, each using your current multiple attack penalty, and you take an additional –2 penalty. This counts as two attacks when calculating your multiple attack penalty, and you combine the attacks’ damage for the purpose of resistances and weaknesses. Your Stunning Blows benefit applies to Triangle Shot, even though it isn’t a Flurry of Blows. If all three Strikes hit, the target takes 3d6 persistent bleed damage.

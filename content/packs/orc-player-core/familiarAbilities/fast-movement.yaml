@@ -1,0 +1,18 @@
+# Player Core p. 259. A pet ability (p. 259), which a familiar may also select (p. 213). The Speed is chosen with the
+# ability, and a Speed the pet lacks gains nothing. Not declared: that the chosen Speed is one of 25 feet.
+id: fast-movement
+parameter:
+  name: speed
+  kind: movementMode
+  count: 1
+effects:
+- kind: modify
+  fact: speed
+  parameter: speed
+  mode: atLeast
+  value: 40
+presentation:
+  name: Fast Movement
+  slug: fast-movement
+  description: |-
+    Increase one of the pet’s Speeds from 25 feet to 40 feet.

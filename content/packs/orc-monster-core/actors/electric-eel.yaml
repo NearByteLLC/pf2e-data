@@ -1,0 +1,63 @@
+# generated
+# Monster Core p. 138. Printed statistics; what no member carries is in the description as the printed line.
+id: electric-eel
+level: 1
+size: small
+traits:
+- animal
+- aquatic
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: 2
+  intelligence: -5
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 4
+  armorClass: 16
+  fortitude: 7
+  reflex: 7
+  will: 4
+  athletics: 6
+  stealth: 7
+speedFeet: 5
+speeds:
+  swim: 30
+maximumHitPoints: 18
+senses:
+- kind: lowLightVision
+  acuity: precise
+resistances:
+- type: electricity
+  value: 7
+strikes:
+- key: jaws
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+- key: tail
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 4
+  riders:
+  - electric-eel-stunning-shock
+grants:
+- kind: action
+  value: electric-eel-stunning-shock
+presentation:
+  name: Electric Eel
+  slug: electric-eel

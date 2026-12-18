@@ -1,0 +1,97 @@
+# generated
+# Monster Core p. 352. Printed statistics; what no member carries is in the description as the printed line.
+id: xulgath-warrior
+level: 1
+traits:
+- humanoid
+- xulgath
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 14
+  fortitude: 8
+  reflex: 7
+  will: 4
+  athletics: 7
+  stealth: 5
+speedFeet: 25
+maximumHitPoints: 21
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: draconic
+- settingSlot: underground-common-language
+startingItems:
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: stowed
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: club
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+- key: claw
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+- key: club-ranged
+  attackModifier: 7
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - thrown
+- key: javelin
+  weapon: javelin
+  attackModifier: 7
+  damageModifier: 4
+grants:
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 16
+presentation:
+  name: Xulgath Warrior
+  slug: xulgath-warrior
+  description: |-
+    **Items** javelin (3)
+
+    **Stench** 30 feet, DC 16

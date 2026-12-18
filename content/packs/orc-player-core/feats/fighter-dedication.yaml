@@ -1,0 +1,40 @@
+# Player Core p. 219. Trains martial weapons, the fighter class DC, and Acrobatics or Athletics (another skill when
+# the answer is already trained, by the overlap rule). Refused to a fighter.
+id: fighter-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: fighter
+- kind: attribute
+  attribute: strength
+  minimum: 2
+- kind: attribute
+  attribute: dexterity
+  minimum: 2
+choices:
+- name: fighterDedicationSkill
+  kind: skill
+  applies: training
+  options:
+  - acrobatics
+  - athletics
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: fighter
+  rank: trained
+- level: 2
+  weaponCategory: martial
+  rank: trained
+category: archetype
+presentation:
+  name: Fighter Dedication
+  slug: fighter-dedication
+  description: |-
+    You become trained in martial weapons. You become trained in your choice of Acrobatics or Athletics; if you are already trained in both of these skills, you instead become trained in a skill of your choice. You become trained in fighter class DC.

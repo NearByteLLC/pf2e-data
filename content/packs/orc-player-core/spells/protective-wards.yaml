@@ -1,0 +1,34 @@
+# Player Core p. 387. A +1 status bonus to AC for the caster and allies in a 5-foot emanation. Not declared: the
+# 1-minute limit on sustaining (a sustained duration carries no maximum) and the radius growing by 5 feet each time the
+# spell is Sustained, to 30 feet; the host applies both.
+id: protective-wards
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- aura
+- focus
+- manipulate
+- wizard
+cast:
+  variants:
+  - actions: 1
+area:
+  kind: emanation
+  sizeFeet: 5
+duration:
+  kind: sustained
+effects:
+- kind: modify
+  fact: armorClass
+  type: status
+  value: 1
+presentation:
+  name: Protective Wards
+  slug: protective-wards
+  description: |-
+    **Area** 5-foot emanation centered on you; **Duration** sustained up to 1 minute
+
+    You expand a ring of glyphs that shields your allies. You and any allies in the area gain a +1 status bonus to AC. Each time you Sustain the spell, the emanation’s radius increases by 5 feet, to a maximum of 30 feet.

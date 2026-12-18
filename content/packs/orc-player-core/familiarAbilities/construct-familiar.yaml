@@ -1,0 +1,71 @@
+# Player Core p. 212. Replaces the animal trait with the construct trait; a familiar takes one such ability at most.
+# Requires the tough ability. Each immunity to a damage type is also an immunity to effects with that trait, the
+# immunities to death effects, disease, and healing are immunities to effects with those traits, the immunity to
+# nonlethal attacks is `nonlethalAttackImmunity`, and each listed condition is one the familiar cannot gain.
+id: construct-familiar
+creatureTraits:
+- construct
+removedCreatureTraits:
+- animal
+requiresAbilities:
+- tough
+changesCreatureTrait: true
+effects:
+- kind: modify
+  fact: immunity
+  key: poison
+- kind: modify
+  fact: immunity
+  key: spirit
+- kind: modify
+  fact: immunity
+  key: vitality
+- kind: modify
+  fact: immunity
+  key: void
+- kind: modify
+  fact: effectImmunity
+  key: death
+- kind: modify
+  fact: effectImmunity
+  key: disease
+- kind: modify
+  fact: effectImmunity
+  key: healing
+- kind: modify
+  fact: effectImmunity
+  key: poison
+- kind: modify
+  fact: effectImmunity
+  key: spirit
+- kind: modify
+  fact: effectImmunity
+  key: vitality
+- kind: modify
+  fact: effectImmunity
+  key: void
+- kind: modify
+  fact: nonlethalAttackImmunity
+- kind: modify
+  fact: conditionImmunity
+  key: doomed
+- kind: modify
+  fact: conditionImmunity
+  key: drained
+- kind: modify
+  fact: conditionImmunity
+  key: fatigued
+- kind: modify
+  fact: conditionImmunity
+  key: paralyzed
+- kind: modify
+  fact: conditionImmunity
+  key: sickened
+- kind: modify
+  fact: conditionImmunity
+  key: unconscious
+presentation:
+  name: Construct
+  slug: construct-familiar
+  description: |-
+    Your familiar has the construct trait instead of the animal trait. The familiar is immune to death effects, disease, doomed, drained, fatigued, healing, nonlethal attacks, paralyzed, poison, sickened, spirit, unconscious, vitality, and void. Your familiar must have the tough pet ability to select this.

@@ -1,0 +1,42 @@
+# Player Core p. 207. The bear companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement. A claw Strike whose hit grabs the target as a successful Grapple does: the hold records the bear’s
+# Athletics DC for Escape and ends at the end of the bear’s next turn or when the bear moves. Not declared: the
+# requirement that the bear’s last action was a successful claw Strike against the same target; the host checks it.
+id: bear-hug
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: creature
+  count: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    strike: claw
+    mode: melee
+    targets:
+      kind: chosen
+    outcomes:
+      criticalSuccess:
+      - kind: applyCondition
+        condition: grabbed
+        escapeDc:
+          dcOf: athletics
+        endsWhen: creatorMoves
+        duration:
+          kind: untilEndOfNextTurn
+      success:
+      - kind: applyCondition
+        condition: grabbed
+        escapeDc:
+          dcOf: athletics
+        endsWhen: creatorMoves
+        duration:
+          kind: untilEndOfNextTurn
+presentation:
+  name: Bear Hug
+  slug: bear-hug
+  description: |-
+    **Requirements** The bear’s last action was a successful claw Strike.
+
+    The bear makes another claw Strike against the same target. If this Strike hits, the target is also grabbed, as if the bear had successfully Grappled the target.

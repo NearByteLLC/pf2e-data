@@ -1,0 +1,27 @@
+# Player Core 2 p. 30. Replaces the jaws with a 1d6 piercing attack that has the backstabber trait. It can be selected
+# at any level and retrained into and out of.
+id: vicious-incisors
+level: 1
+traits:
+- ratfolk
+prerequisites:
+- kind: trait
+  trait: ratfolk
+strikes:
+- key: jaws
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - backstabber
+  - finesse
+  - unarmed
+  replace: true
+category: ancestry
+presentation:
+  name: Vicious Incisors
+  slug: vicious-incisors
+  description: Your jaws unarmed attack deals 1d6 piercing damage instead of 1d4, and gains the backstabber trait. You can file down your teeth and regrow them later on, enabling you to select this feat at any level, and to retrain into and out of this feat.

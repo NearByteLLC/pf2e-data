@@ -1,0 +1,107 @@
+# Player Core p. 335. Restores Hit Points to a living creature or deals vitality damage to an undead one. Each cast form
+# branches on whether the target is living; only the branch that deals damage asks for the basic Fortitude save. The
+# two-action form adds 8 Hit Points per rank to the healing. Each form declares its own shape: touch for one action, one
+# target within 30 feet for two, and a 30-foot emanation that reaches every creature in it for three. Not declared: that a
+# target of the healing is willing.
+id: heal
+rank: 1
+traditions:
+- divine
+- primal
+traits:
+- healing
+- manipulate
+- vitality
+
+cast:
+  variants:
+  - actions: 1
+    target:
+      kind: creature
+      count: 1
+    effects:
+    - kind: when
+      when:
+        kind: living
+      effects:
+      - kind: heal
+        dice:
+          count:
+            of: castRank
+          sides: 8
+        energy: vitality
+      otherwise:
+      - kind: damage
+        damage:
+          count:
+            of: castRank
+          sides: 8
+        damageType: vitality
+  - actions: 2
+    rangeFeet: 30
+    target:
+      kind: creature
+      count: 1
+    effects:
+    - kind: when
+      when:
+        kind: living
+      effects:
+      - kind: heal
+        dice:
+          count:
+            of: castRank
+          sides: 8
+        energy: vitality
+      - kind: heal
+        amount:
+          of: castRank
+          times: 8
+        energy: vitality
+      otherwise:
+      - kind: damage
+        damage:
+          count:
+            of: castRank
+          sides: 8
+        damageType: vitality
+  - actions: 3
+    area:
+      kind: emanation
+      sizeFeet: 30
+    effects:
+    - kind: when
+      when:
+        kind: living
+      effects:
+      - kind: heal
+        dice:
+          count:
+            of: castRank
+          sides: 8
+        energy: vitality
+      otherwise:
+      - kind: damage
+        damage:
+          count:
+            of: castRank
+          sides: 8
+        damageType: vitality
+defense:
+  kind: fortitude
+  basic: true
+presentation:
+  name: Heal
+  slug: heal
+  description: |-
+    **Range** varies; **Targets** 1 willing living creature or 1 undead creature
+
+    You channel vital energy to heal the living or damage the undead. If the target is a willing living creature, you restore {{cast.variants.0.effects.0.effects.0.dice|1d8}} Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a basic Fortitude save. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.
+
+    [one-action] The spell has a range of touch.
+
+    [two-actions] **(concentrate)** The spell has a range of 30 feet. If you’re healing a living creature, increase the Hit Points restored by {{cast.variants.1.effects.0.effects.1.amount|8}}.
+
+    [three-actions] **(concentrate)** You disperse vital energy in a 30-foot emanation. This targets all living and undead creatures in the burst.
+
+    **Heightened (+1)** The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.

@@ -1,0 +1,32 @@
+# Player Core 2 p. 262. Carried for spell lists, builds, and its stat-block text: the cast reports `tentacular-limbs` to
+# the host, which runs the spell.
+id: tentacular-limbs
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- manipulate
+- morph
+- sorcerer
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: tentacular-limbs
+presentation:
+  name: Tentacular Limbs
+  slug: tentacular-limbs
+  description: |-
+    Your arms turn into long, pliable tentacles, increasing your reach when you’re delivering touch range spells and making unarmed Strikes with your arms (such as fist and claw Strikes) to 10 feet. This doesn’t change the reach of your melee weapon attacks. During the duration, whenever you Cast a Spell, you can add an additional action to that spell’s casting to temporarily extend your reach to 20 feet to deliver that spell.
+
+    **Heightened (+2)** When you add an additional action to a spell to temporarily extend your reach, your reach increases by an additional 10 feet to deliver that spell.

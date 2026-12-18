@@ -1,0 +1,76 @@
+# generated
+# Monster Core p. 200. Printed statistics; what no member carries is in the description as the printed line.
+id: homunculus
+level: 0
+size: tiny
+traits:
+- construct
+living: false
+attributes:
+  strength: -1
+  dexterity: 3
+  constitution: 0
+  intelligence: 0
+  wisdom: 1
+  charisma: -2
+statistics:
+  perception: 3
+  armorClass: 17
+  fortitude: 2
+  reflex: 7
+  will: 3
+  acrobatics: 5
+  stealth: 5
+speedFeet: 15
+speeds:
+  fly: 40
+maximumHitPoints: 17
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: jaws
+  attackModifier: 7
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - finesse
+  - magical
+  riders:
+  - homunculus-homunculus-poison
+grants:
+- kind: feature
+  value: homunculus-master-link
+- kind: action
+  value: homunculus-homunculus-poison
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Homunculus
+  slug: homunculus
+  description: |-
+    **Languages** master link

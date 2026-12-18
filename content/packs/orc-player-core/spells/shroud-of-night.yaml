@@ -1,0 +1,46 @@
+# Player Core p. 387. Carried for spell lists, builds, and its stat-block text: the cast reports `shroud-of-night` to
+# the host, which runs the spell.
+id: shroud-of-night
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- cantrip
+- darkness
+- hex
+- manipulate
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: shroud-of-night
+presentation:
+  name: Shroud of Night
+  slug: shroud-of-night
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    **Patron** Starless Shadow
+
+    Your patron blankets the target’s eyes in darkness. If you cast this hex on a willing ally (for instance, one with light blindness), the ally can choose which result it gets without rolling.
+
+    **Success** The target is unaffected.
+
+    **Failure** The target is shrouded in murky darkness. It treats bright light as dim light, and unless it has greater darkvision, all creatures are concealed to it.

@@ -1,0 +1,27 @@
+# generated
+# Monster Core p. 159. Ifrit: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: ifrit-wings-of-flame
+cost:
+  kind: actions
+  amount: 1
+traits:
+- arcane
+- fire
+area:
+  kind: emanation
+  sizeFeet: 5
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 25
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Wings of Flame
+  slug: ifrit-wings-of-flame
+  description: |-
+    The ifrit grows flaming wings from their back. They gain a fly Speed of 35 feet for 1 minute. The flames also create an aura in a 5-foot emanation around the ifrit. Any creature that ends its turn in the aura takes 2d6 fire damage with a DC 25 basic Reflex save.

@@ -1,0 +1,33 @@
+# Player Core 2 p. 34. The listed martial weapons count as simple. Not declared: access to the uncommon tengu weapons,
+# familiarity with weapons carrying the tengu trait, the sword practised each day, and the critical specialization at
+# 5th level.
+id: tengu-weapon-familiarity
+level: 1
+traits:
+- tengu
+prerequisites:
+- kind: trait
+  trait: tengu
+grants:
+- kind: weaponAsCategory
+  value: katana
+  as: simple
+- kind: weaponAsCategory
+  value: khakkara
+  as: simple
+- kind: weaponAsCategory
+  value: temple-sword
+  as: simple
+- kind: weaponAsCategory
+  value: wakizashi
+  as: simple
+category: ancestry
+presentation:
+  name: Tengu Weapon Familiarity
+  slug: tengu-weapon-familiarity
+  description: |-
+    You gain access to all uncommon weapons with the tengu trait plus the katana, khakkara, temple sword, and wakizashi. You have familiarity with these weapons—for the purpose of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.
+
+    During your daily preparations, you can practice with a weapon from the sword group that’s in your possession. You gain familiarity with that weapon as well. This lasts until you practice with a different sword in the same way.
+
+    At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.

@@ -1,0 +1,40 @@
+# Player Core 2 p. 72. A free action when initiative is rolled, open to a barbarian who is not encumbered and is not
+# wearing heavy armor (a barbarian with Invulnerable Rager may wear it). Not declared: using Rage (a subordinate action
+# cannot be a lasting action, so the action reports `quick-tempered` to the host, which uses Rage).
+id: quick-tempered
+cost:
+  kind: free
+traits:
+- barbarian
+trigger:
+  event: initiative
+  timing: after
+requirements:
+- kind: not
+  requirement:
+    kind: condition
+    condition: encumbered
+- kind: any
+  requirements:
+  - kind: not
+    requirement:
+      kind: wornArmor
+      in:
+      - heavy
+  - kind: feat
+    feat: invulnerable-rager
+target:
+  kind: self
+  count: 1
+effects:
+- kind: reportInformation
+  topic: quick-tempered
+presentation:
+  name: Quick-Tempered
+  slug: quick-tempered
+  description: |-
+    **Trigger** You roll initiative.
+
+    **Requirements** You are not encumbered or wearing heavy armor.
+
+    So long as you are able to move freely, your fury is instinctive and instantaneous. You Rage.

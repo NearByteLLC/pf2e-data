@@ -1,0 +1,85 @@
+# generated
+# Monster Core p. 154. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-flytrap
+level: 10
+size: huge
+traits:
+- mindless
+- plant
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 5
+  intelligence: -5
+  wisdom: 3
+  charisma: -2
+statistics:
+  perception: 17
+  armorClass: 29
+  fortitude: 21
+  reflex: 17
+  will: 15
+  athletics: 23
+  stealth: 21
+speedFeet: 25
+maximumHitPoints: 185
+senses:
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+immunities:
+- mental
+- effectTrait: mental
+resistances:
+- type: acid
+  value: 10
+weaknesses:
+- type: fire
+  value: 10
+strikes:
+- key: leaf
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - improved-grab
+grants:
+- kind: action
+  value: giant-flytrap-quick-capture
+- kind: action
+  value: giant-flytrap-focused-assault
+- kind: action
+  value: giant-flytrap-hungry-flurry
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 3
+    - damageType: acid
+      damage:
+        count: 2
+        sides: 6
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Flytrap
+  slug: giant-flytrap
+  description: |-
+    **Skills** Stealth +21 (+24 in undergrowth)
+
+    **Swallow Whole** [one-action] Large, 2d8+3 bludgeoning plus 2d6 acid, Rupture 17

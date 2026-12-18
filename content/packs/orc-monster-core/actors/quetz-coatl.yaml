@@ -1,0 +1,147 @@
+# generated
+# Monster Core p. 65. Printed statistics; what no member carries is in the description as the printed line.
+id: quetz-coatl
+level: 10
+size: large
+traits:
+- uncommon
+- beast
+- coatl
+- holy
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 5
+  intelligence: 6
+  wisdom: 5
+  charisma: 5
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 19
+  reflex: 19
+  will: 21
+  acrobatics: 16
+  arcana: 19
+  athletics: 19
+  diplomacy: 22
+  nature: 22
+  occultism: 19
+  religion: 22
+  survival: 16
+speedFeet: 15
+speeds:
+  fly: 50
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: air-elemental-language
+- utopian
+strikes:
+- key: jaws
+  attackModifier: 23
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - magical
+  riders:
+  - quetz-coatl-quetz-coatl-venom
+  - grab
+grants:
+- kind: action
+  value: greater-constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 10
+        flat: 7
+    dc: 29
+- kind: action
+  value: quetz-coatl-quetz-coatl-venom
+- kind: action
+  value: quetz-coatl-radiant-wings
+- kind: action
+  value: quetz-coatl-wrap-in-coils
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: breath-of-life
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-wrath
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vapor-form
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+    uses: atWill
+presentation:
+  name: Quetz Coatl
+  slug: quetz-coatl
+  description: |-
+    **Greater Constrict** [one-action] 2d10+7 bludgeoning, DC 29
+
+    **Divine Innate Spells** *interplanar teleport* (self only)

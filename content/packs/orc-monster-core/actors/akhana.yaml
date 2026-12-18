@@ -1,0 +1,129 @@
+# generated
+# Monster Core p. 10. Printed statistics; what no member carries is in the description as the printed line.
+id: akhana
+level: 12
+traits:
+- aeon
+- monitor
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 7
+  intelligence: 3
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 27
+  armorClass: 32
+  fortitude: 23
+  reflex: 22
+  will: 23
+  acrobatics: 25
+  athletics: 24
+  medicine: 23
+  occultism: 21
+  religion: 23
+  lore:
+  - settingSlot: aeon-plane
+    value: 23
+speedFeet: 0
+speeds:
+  fly: 60
+maximumHitPoints: 225
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 120
+immunities:
+- vitality
+- void
+weaknesses:
+- type: spirit
+  value: 10
+strikes:
+- key: tail
+  attackModifier: 24
+  effectTraits:
+  - void
+  damage:
+    count: 5
+    sides: 10
+  damageType: void
+  damageModifier: 0
+  traits:
+  - magical
+  riders:
+  - grab
+- key: fist
+  attackModifier: 24
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: akhana-envisioning
+- kind: action
+  value: akhana-balance-life
+- kind: action
+  value: akhana-flying-fists
+- kind: action
+  value: akhana-reclaim-life
+- kind: action
+  value: akhana-sprout-life
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 32
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: peaceful-rest
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Akhana
+  slug: akhana
+  description: |-
+    **Languages** envisioning
+
+    **Melee** [one-action] fist +24 (agile, magical), **Damage** 3d6+12 bludgeoning plus 1d6 vitality or 1d6 void

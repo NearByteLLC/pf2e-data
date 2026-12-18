@@ -1,0 +1,244 @@
+# Player Core 2 pp. 87-91. A divine focus caster whose deity choice is answered by a game pack's pantheon; this pack carries
+# none, so a build made from it alone reports the unmet deity choice. The deity's divine skill is the sourced choice
+# `deitySkill`. The sanctification, the cause, and the blessing are class options; the devotion spell is chosen on the
+# devotion-spells feature. The class's spell attack modifier and spell DC are the focus source's proficiency, trained,
+# raised at 9th and 17th level with the class DC. Not declared: the deity's sanctification limits (see
+# champion-sanctification) and the deity's divine font limit on the first devotion spell.
+id: champion
+traits:
+- champion
+featTrait: champion
+choices:
+- name: deity
+  kind: deity
+- name: deitySkill
+  kind: skill
+  source: deitySkill
+  applies: training
+- name: championSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 2
+    minimum: 2
+  applies: training
+hitPoints: 10
+keyAttribute:
+- strength
+- dexterity
+proficiencies:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: expert
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: expert
+- statistic: religion
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: martial
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: medium
+  rank: trained
+- armorCategory: heavy
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - champion-deity
+  - champion-sanctification
+  - deific-weapon
+  - champions-aura
+  - champion-cause
+  - devotion-spells
+  - champion-shield-block
+- level: 3
+  features:
+  - blessing-of-the-devoted
+- level: 5
+  features:
+  - champion-weapon-expertise
+- level: 7
+  features:
+  - champion-armor-expertise
+  - champion-weapon-specialization
+- level: 9
+  features:
+  - champion-expertise
+  - champion-reflex-expertise
+  - relentless-reaction
+  - sacred-body
+- level: 11
+  features:
+  - divine-will
+  - exalted-reaction
+  - champion-perception-expertise
+- level: 13
+  features:
+  - champion-armor-mastery
+  - champion-weapon-mastery
+- level: 15
+  features:
+  - champion-greater-weapon-specialization
+- level: 17
+  features:
+  - champion-mastery
+  - legendary-armor
+- level: 19
+  features:
+  - heros-defiance-feature
+proficiencyIncreases:
+- level: 5
+  weaponCategory: simple
+  rank: expert
+- level: 5
+  weaponCategory: martial
+  rank: expert
+- level: 5
+  weaponCategory: unarmed
+  rank: expert
+- level: 7
+  armorCategory: light
+  rank: expert
+- level: 7
+  armorCategory: medium
+  rank: expert
+- level: 7
+  armorCategory: heavy
+  rank: expert
+- level: 7
+  armorCategory: unarmored
+  rank: expert
+- level: 9
+  statistic: classDc
+  rank: expert
+- level: 9
+  statistic: fortitude
+  rank: master
+- level: 9
+  statistic: reflex
+  rank: expert
+- level: 11
+  statistic: will
+  rank: master
+- level: 11
+  statistic: perception
+  rank: expert
+- level: 13
+  armorCategory: light
+  rank: master
+- level: 13
+  armorCategory: medium
+  rank: master
+- level: 13
+  armorCategory: heavy
+  rank: master
+- level: 13
+  armorCategory: unarmored
+  rank: master
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 13
+  weaponCategory: martial
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 17
+  statistic: classDc
+  rank: master
+- level: 17
+  armorCategory: light
+  rank: legendary
+- level: 17
+  armorCategory: medium
+  rank: legendary
+- level: 17
+  armorCategory: heavy
+  rank: legendary
+- level: 17
+  armorCategory: unarmored
+  rank: legendary
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: sanctification
+  level: 1
+- name: cause
+  level: 1
+- name: blessing
+  level: 3
+spellcasting:
+  tradition: divine
+  type: focus
+  keyAttribute: charisma
+  proficiency: trained
+  proficiencyIncreases:
+  - level: 9
+    rank: expert
+  - level: 17
+    rank: master
+presentation:
+  name: Champion
+  slug: champion

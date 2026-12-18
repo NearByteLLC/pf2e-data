@@ -1,0 +1,52 @@
+# Player Core 2 p. 292. Deathcap Powder: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+id: deathcap-powder-affliction
+level: 13
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 33
+onset:
+  kind: minutes
+  amount: 10
+maximumDuration:
+  kind: minutes
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 7
+      sides: 8
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 9
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: sickened
+    value: 2
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 8
+      sides: 10
+    damageType: poison
+  - kind: applyCondition
+    condition: sickened
+    value: 3
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Deathcap Powder
+  slug: deathcap-powder-affliction

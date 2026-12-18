@@ -1,0 +1,29 @@
+# Player Core p. 43. A success on a save against a void effect becomes a critical success; the granted
+# death-warden-undead feature does the same for an effect an undead creature created.
+id: death-warden-dwarf
+prerequisites:
+- kind: ancestry
+  ancestry: dwarf
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - void
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+grants:
+- kind: feature
+  value: death-warden-undead
+presentation:
+  name: Death Warden Dwarf
+  slug: death-warden-dwarf
+  description: |-
+    Your ancestors were tomb guardians, and their power to ward off death passed on to you. If you roll a success on a saving throw against an effect that has the void trait or was created by an undead creature, you get a critical success instead.

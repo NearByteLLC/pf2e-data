@@ -1,0 +1,198 @@
+# generated
+# Monster Core p. 283. Printed statistics; what no member carries is in the description as the printed line.
+id: thulgant
+level: 18
+size: large
+traits:
+- uncommon
+- fiend
+- qlippoth
+- unholy
+attributes:
+  strength: 9
+  dexterity: 6
+  constitution: 6
+  intelligence: 5
+  wisdom: 6
+  charisma: 9
+statistics:
+  perception: 30
+  armorClass: 42
+  fortitude: 30
+  reflex: 28
+  will: 32
+  acrobatics: 32
+  athletics: 35
+  occultism: 33
+  stealth: 32
+speedFeet: 30
+speeds:
+  climb: 30
+  fly: 50
+maximumHitPoints: 305
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- chthonian
+immunities:
+- condition: controlled
+- effectTrait: fear
+resistances:
+- type: mental
+  value: 15
+- type: bludgeoning
+  value: 15
+  except:
+  - cold-iron
+- type: piercing
+  value: 15
+  except:
+  - cold-iron
+- type: slashing
+  value: 15
+  except:
+  - cold-iron
+fastHealing: 10
+strikes:
+- key: stinger
+  attackModifier: 35
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 17
+  traits:
+  - magical
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 4
+      sides: 6
+  riders:
+  - thulgant-thulgant-venom
+- key: tentacle
+  attackModifier: 35
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 3
+      sides: 6
+  riders:
+  - grab
+grants:
+- kind: action
+  value: thulgant-demon-hunter
+- kind: action
+  value: greater-constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 6
+        flat: 17
+    - damageType: acid
+      damage:
+        count: 1
+        sides: 6
+    dc: 40
+- kind: action
+  value: thulgant-mind-rending-sting
+- kind: action
+  value: thulgant-stunning-display
+- kind: action
+  value: thulgant-thulgant-venom
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 40
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: petrify
+    rank: 9
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-calamity
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-decree
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: quandary
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: 1
+presentation:
+  name: Thulgant
+  slug: thulgant
+  description: |-
+    **Perception** truesight
+
+    **Speed** unfettered movement
+
+    **Greater Constrict** [one-action] 2d6+17 bludgeoning and 1d6 acid, DC 40
+
+    **Rituals** DC 40; **9th** *imprisonment*

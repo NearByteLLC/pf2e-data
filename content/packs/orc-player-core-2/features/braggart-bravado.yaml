@@ -1,0 +1,23 @@
+# Player Core 2 p. 160. Stylish Combatant’s circumstance bonus (+1, +2 from 9th level) to the checks of Demoralize.
+id: braggart-bravado
+level: 1
+traits:
+- swashbuckler
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 9
+      value: 2
+    otherwise: 1
+  when:
+    kind: useCheckTag
+    is: demoralize
+presentation:
+  name: Braggart Bravado
+  slug: braggart-bravado

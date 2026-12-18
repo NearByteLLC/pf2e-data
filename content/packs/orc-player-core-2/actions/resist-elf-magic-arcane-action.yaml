@@ -1,0 +1,29 @@
+# Player Core 2 p. 13. A +2 circumstance bonus to the pending save against an arcane effect; the other magical effects
+# are resist-elf-magic-action.
+id: resist-elf-magic-arcane-action
+cost:
+  kind: reaction
+traits:
+- hobgoblin
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTradition
+    any:
+    - arcane
+target:
+  kind: self
+  count: 1
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+presentation:
+  name: Resist Elf Magic
+  slug: resist-elf-magic-arcane-action
+  description: |-
+    **Trigger** You attempt a saving throw against a magical effect but haven’t rolled yet.
+
+    Your ancestral resistance to magic protects you. You gain a +1 circumstance bonus to the triggering saving throw. If the triggering effect is arcane, you gain a +2 circumstance bonus instead.

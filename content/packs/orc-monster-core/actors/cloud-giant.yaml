@@ -1,0 +1,99 @@
+# generated
+# Monster Core p. 167. Printed statistics; what no member carries is in the description as the printed line.
+id: cloud-giant
+level: 11
+size: huge
+traits:
+- air
+- giant
+- humanoid
+attributes:
+  strength: 7
+  dexterity: 0
+  constitution: 5
+  intelligence: 1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 22
+  armorClass: 30
+  fortitude: 25
+  reflex: 18
+  will: 21
+  athletics: 26
+  crafting: 21
+  diplomacy: 24
+  intimidation: 26
+  performance: 21
+speedFeet: 30
+maximumHitPoints: 220
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+- settingSlot: air-elemental-language
+strikes:
+- key: ranseur
+  attackModifier: 25
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - disarm
+  - magical
+- key: fist
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: cloud-giant-cloudsight
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: cloud-giant-crushing-cloud
+- kind: action
+  value: cloud-giant-wind-strike
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 30
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: vapor-form
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: levitate
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: atWill
+presentation:
+  name: Cloud Giant
+  slug: cloud-giant
+  description: |-
+    **Perception** cloudsight
+
+    **Items** +1 striking ranseur

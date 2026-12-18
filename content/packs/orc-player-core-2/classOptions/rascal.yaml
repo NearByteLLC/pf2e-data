@@ -1,0 +1,30 @@
+# Player Core 2 p. 161. Trains Thievery and grants the dirty trick feat. Its panache features (`rascal-panache`,
+# `rascal-panache-brief`) record panache from the swashbuckler’s successful and failed checks for Tumble Through and the
+# style’s own bravado actions. Its bravado feature declares Stylish Combatant’s bonus for the style’s actions. From 9th
+# level it grants the style’s exemplary finisher (`rascal-exemplary-finisher`): a free action offered when a finisher’s
+# Strike hits, which gives the foe a –10 circumstance penalty to its Speeds until the start of the swashbuckler’s next
+# turn.
+id: rascal
+grants:
+- kind: proficiency
+  value: thievery
+- kind: feat
+  value: dirty-trick
+- kind: feature
+  value: rascal-panache
+- kind: feature
+  value: rascal-panache-brief
+- kind: feature
+  value: rascal-bravado
+- kind: action
+  value: rascal-exemplary-finisher
+  when:
+    kind: level
+    minimum: 9
+class: swashbuckler
+choice: swashbucklerStyle
+presentation:
+  name: Rascal
+  slug: rascal
+  description: |-
+    You aren’t afraid to use underhanded tactics to get the edge over your opponents. You are trained in Thievery and gain the Dirty Trick general feat. When you use Dirty Trick, the action gains the bravado trait.

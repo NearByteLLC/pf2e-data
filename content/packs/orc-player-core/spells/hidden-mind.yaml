@@ -1,0 +1,28 @@
+# Player Core p. 335. Carried for spell lists, builds, and its stat-block text: the cast reports `hidden-mind` to the
+# host, which runs the spell.
+id: hidden-mind
+rank: 8
+traditions:
+- arcane
+- occult
+traits:
+- uncommon
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: hidden-mind
+presentation:
+  name: Hidden Mind
+  slug: hidden-mind
+  description: |-
+    **Duration** until your next daily preparations Powerful wards hide a creature from magic that would spy on it or affect its mind. The target gains a +4 status bonus to saves against mental effects. *Hidden mind* attempts to counteract any detection, revelation, and scrying effects as if its spell rank were 1 higher than its actual rank. On a success, the effect functions normally except that it detects nothing about the target and its possessions. For instance, *detect magic* would still detect other magic in the area, but not any magic on the target.

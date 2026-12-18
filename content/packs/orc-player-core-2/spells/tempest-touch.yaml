@@ -1,0 +1,43 @@
+# Player Core 2 p. 261. Carried for spell lists, builds, and its stat-block text: the cast reports `tempest-touch` to
+# the host, which runs the spell.
+id: tempest-touch
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cold
+- focus
+- manipulate
+- oracle
+- water
+cast:
+  variants:
+  - actions: 1
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: tempest-touch
+presentation:
+  name: Tempest Touch
+  slug: tempest-touch
+  description: |-
+    **Range** touch
+
+    Your touch calls forth a churning mass of icy water that clings to your target, dealing 1d4 bludgeoning damage and 1d4 cold damage. The target must attempt a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage and a –5-foot circumstance penalty to its Speeds until the end of your next turn.
+
+    **Failure** The target takes full damage and a –10-foot circumstance penalty to its Speeds until the end of your next turn.
+
+    **Critical Failure** As failure, but the target takes double damage.
+
+    **Heightened (+1)** The bludgeoning and cold damage each increase by 1d4.

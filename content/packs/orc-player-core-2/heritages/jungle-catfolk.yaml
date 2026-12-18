@@ -1,0 +1,18 @@
+# Player Core 2 p. 9. Difficult terrain from undergrowth is ignored and greater difficult terrain from undergrowth costs
+# as difficult terrain, by the terrain affinity for the material `undergrowth`, which a host’s terrain must use.
+id: jungle-catfolk
+prerequisites:
+- kind: ancestry
+  ancestry: catfolk
+effects:
+- kind: grantTerrainAffinity
+  materials:
+  - undergrowth
+  ignoreDifficultTerrain: true
+  suppressSurfaceOffGuard: false
+  balanceDegreeBonus: 0
+presentation:
+  name: Jungle Catfolk
+  slug: jungle-catfolk
+  description: |-
+    You’re descended from jungle stalkers and can move swiftly through scrub and underbrush. You ignore difficult terrain from undergrowth, and greater difficult terrain from undergrowth is only difficult terrain for you.

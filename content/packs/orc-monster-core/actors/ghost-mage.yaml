@@ -1,0 +1,162 @@
+# generated
+# Monster Core p. 161. Printed statistics; what no member carries is in the description as the printed line.
+id: ghost-mage
+level: 10
+traits:
+- ghost
+- incorporeal
+- spirit
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: -5
+  dexterity: 3
+  constitution: 0
+  intelligence: 6
+  wisdom: 3
+  charisma: 6
+statistics:
+  perception: 17
+  armorClass: 27
+  fortitude: 16
+  reflex: 19
+  will: 22
+  arcana: 22
+  intimidation: 22
+  stealth: 21
+speedFeet: 0
+speeds:
+  fly: 25
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+- condition: unconscious
+resistances:
+- type: all
+  value: 10
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - vitality
+  nonMagicalMultiplier: 2
+strikes:
+- key: ghostly-hand
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 8
+  damageType: void
+  damageModifier: 12
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: ghost-mage-site-bound
+- kind: feature
+  value: ghost-mage-rejuvenation
+- kind: action
+  value: ghost-mage-frightful-moan
+- kind: action
+  value: ghost-mage-telekinetic-assault
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 29
+  attack: 23
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: hallucination
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blindness
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: veil-of-privacy
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-maneuver
+    rank: 2
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Ghost Mage
+  slug: ghost-mage
+  description: |-
+    **HP** rejuvenation

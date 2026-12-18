@@ -1,0 +1,40 @@
+# Player Core 2 p. 37. +2 circumstance to the Fortitude or Reflex DC against Disarm, Shove, Reposition, and Trip (the
+# kernel's disarm, shove, and trip tags, and the `reposition` tag a Reposition activity declares). Not declared: the
+# critical success on a Climb of trees, vines, and foliage.
+id: stickytoe-tripkee
+prerequisites:
+- kind: ancestry
+  ancestry: tripkee
+effects:
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: disarm
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: shove
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: reposition
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: trip
+presentation:
+  name: Stickytoe Tripkee
+  slug: stickytoe-tripkee
+  description: Your hands and feet exude a film that helps them adhere to surfaces. You gain a +2 circumstance bonus to your Fortitude and Reflex DC against attempts to Disarm, Shove, Reposition, or Trip you. When ascending trees, vines, and other foliage, if you roll a success on the Athletics check to Climb, you get a critical success instead.

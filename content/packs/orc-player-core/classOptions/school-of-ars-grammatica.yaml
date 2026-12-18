@@ -1,0 +1,82 @@
+# Player Core pp. 198–199. Grants the school's initial focus spell. The curriculum (every cantrip and ranked spell the school lists)
+# is a pair of pools: the extra cantrip and the extra slot at each rank. The store holds one curriculum cantrip and two 1st-rank
+# spells from 1st level, and one spell of each new rank from the level its slots arrive (3rd, 5th, ... 17th), as `stored` rows.
+id: school-of-ars-grammatica
+grants:
+- kind: spell
+  value: protective-wards
+class: wizard
+choice: arcaneSchool
+spellcasting:
+  restrictedPools:
+  - level: 1
+    rank: 0
+    count: 1
+    spells:
+    - message
+    - sigil
+    stored:
+    - level: 1
+      rank: 0
+      count: 1
+  - level: 1
+    count: 1
+    everyRank: true
+    spells:
+    - command
+    - disguise-magic
+    - runic-body
+    - runic-weapon
+    - dispel-magic
+    - translate
+    - enthrall
+    - veil-of-privacy
+    - dispelling-globe
+    - suggestion
+    - sending
+    - truespeech
+    - repulsion
+    - spellwrack
+    - contingency
+    - planar-seal
+    - quandary
+    - unrelenting-observation
+    - detonate-magic
+    stored:
+    - level: 1
+      rank: 1
+      count: 2
+    - level: 3
+      rank: 2
+      count: 1
+    - level: 5
+      rank: 3
+      count: 1
+    - level: 7
+      rank: 4
+      count: 1
+    - level: 9
+      rank: 5
+      count: 1
+    - level: 11
+      rank: 6
+      count: 1
+    - level: 13
+      rank: 7
+      count: 1
+    - level: 15
+      rank: 8
+      count: 1
+    - level: 17
+      rank: 9
+      count: 1
+presentation:
+  name: School of Ars Grammatica
+  slug: school-of-ars-grammatica
+  # The printed block's second sentence names a setting organization (eng/reserved-terms.txt); it is dropped.
+  description: |-
+    Runes and wards, numbers and letters—they underpin all magic, making them the logical subject for a wizard who studies fundamental forces. Whether you’re lacing your words with magic to compel others, casting wards around your workshop, or destabilizing the very structure of an opponent’s spells, you know this unassuming school carries elegant power.
+
+    **Curriculum** cantrips: *message*, *sigil*; 1st: *command*, *disguise magic*, *runic body*, *runic weapon*; 2nd: *dispel magic*, *translate*; 3rd: *enthrall*, *veil of privacy*; 4th: *dispelling globe*, *suggestion*; 5th: *sending*, *truespeech*; 6th: *repulsion*, *spellwrack*; 7th: *contingency*, *planar seal*; 8th: *quandary*, *unrelenting observation*; 9th: *detonate magic*
+
+    **School Spells** initial: *protective wards*; advanced: *rune of observation*

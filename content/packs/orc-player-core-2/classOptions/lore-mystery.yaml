@@ -1,0 +1,60 @@
+# Player Core 2 p. 137. Trains the mystery skill, grants the cursebound oracle feat, the initial revelation spell, the
+# curse, the granted cantrip, and each granted spell as the oracle reaches the level that casts its rank (rank 1 at
+# 1st, 2 at 3rd, 3 at 5th, 4 at 7th, 5 at 9th, 6 at 11th). The introductory paragraph, which names setting beings and
+# places, is left out. The Lore skill is a choice that trains the subject. The granted spells mindlink,
+# hypercognition, never-mind are not on the divine list and are granted as printed: the class source adopts a granted
+# spell and casts it as a divine spell. The granted cantrip is a one-answer cantrip choice, because a granted cantrip
+# joins the source's known spells and not its cantrips; the source adds the answer to its cantrips. Declares the
+# related domains knowledge-domain, magic-domain, secrecy-domain, truth-domain, which Domain Acumen and Domain Fluency
+# read. Paradoxical Mystery and Divine Access stay text.
+id: lore-mystery
+choices:
+- name: loreMysterySubject
+  kind: lore
+  applies: lore
+- name: mysteryCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - read-aura
+grants:
+- kind: proficiency
+  value: occultism
+- kind: feat
+  value: whispers-of-weakness
+- kind: feature
+  value: curse-of-torrential-knowledge
+- kind: spell
+  value: brain-drain
+- kind: spell
+  value: mindlink
+- kind: spell
+  value: hypercognition
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: never-mind
+  when:
+    kind: level
+    minimum: 11
+class: oracle
+choice: mystery
+domains:
+- knowledge-domain
+- magic-domain
+- secrecy-domain
+- truth-domain
+presentation:
+  name: Lore
+  slug: lore-mystery
+  description: |-
+    **Granted Spells** cantrip: *read aura*; 1st: *mindlink*; 3rd: *hypercognition*; 6th: *never mind*
+
+    **Revelation Spells** initial: *brain drain*; advanced: *access lore*; greater: *dread secret*
+
+    **Related Domains** knowledge, magic, secrecy, truth
+
+    **Mystery Skill** Occultism and one Lore skill of your choice
+
+    **Oracle Feat** Whispers of Weakness

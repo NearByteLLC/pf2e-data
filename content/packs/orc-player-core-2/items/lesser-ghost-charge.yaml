@@ -1,0 +1,47 @@
+# Player Core 2 p. 285. A lesser ghost charge, an alchemical bomb of level 1; its alchemical, consumable, bomb,
+# splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
+# that adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
+# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. Not
+# declared: the enfeebled condition a hit on the primary target causes.
+id: lesser-ghost-charge
+category: weapon
+level: 1
+price:
+  gold: 3
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: vitality
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 1
+    damageType: vitality
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+traits:
+- thrown
+labels:
+- alchemical
+- bomb
+- consumable
+- splash
+- vitality
+presentation:
+  name: Lesser Ghost Charge
+  slug: lesser-ghost-charge
+  description: |-
+    These spring-loaded metal canisters contain a mixture of chemicals and salts that drain and disintegrate nearby undead creatures. A ghost charge deals the listed vitality damage and splash damage, though as usual for vitality damage, this damage harms only undead and creatures with void healing. Ghost charges are designed to explode even on contact with a spiritual substance, making them ideal for damaging incorporeal undead. A primary target that takes damage from a ghost charge becomes enfeebled until the start of your next turn. Many types grant an item bonus to attack rolls.
+
+    The bomb deals 1d8 vitality damage and 1 vitality splash damage, and the target is enfeebled 1 until the start of your next turn.

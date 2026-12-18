@@ -1,0 +1,19 @@
+# Player Core 2 p. 117. Every unarmed attack the monk has counts as cold iron and as silver at once, a stance's Strike
+# included; a creature weak to either takes its weakness, and the higher weakness and the higher resistance apply once.
+id: metal-strikes
+level: 9
+traits:
+- monk
+effects:
+- kind: grantStrikeTraits
+  where:
+    kind: strikeSource
+    is: unarmed
+  materials:
+  - cold-iron
+  - silver
+presentation:
+  name: Metal Strikes
+  slug: metal-strikes
+  description: |-
+    You can adjust your body to strike with the mystic energy of rare metals. Your unarmed attacks are treated as cold iron and silver. This allows you to deal more damage to a variety of supernatural creatures, such as demons, devils, and fey.

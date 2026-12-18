@@ -1,0 +1,27 @@
+# Player Core p. 253. A +1 circumstance bonus to saves against inhaled effects; the granted breath-control-success feature upgrades a
+# success. Holding the breath 25 times as long is the host's.
+id: breath-control
+level: 1
+traits:
+- general
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - inhaled
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: feature
+  value: breath-control-success
+category: general
+presentation:
+  name: Breath Control
+  slug: breath-control
+  description: |-
+    You can breathe even in hazardous or sparse air. You can hold your breath for 25 times as long as usual before suffocating. You gain a +1 circumstance bonus to saving throws against inhaled threats, such as inhaled poisons, and if you roll a success on such a saving throw, you get a critical success instead.

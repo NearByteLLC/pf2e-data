@@ -1,0 +1,29 @@
+# Player Core p. 142. A melee weapon Strike with 5 extra feet of reach. The activity declares no range, so the
+# strike step's reach plus 5 feet decides whether the target is in reach.
+id: lunge-action
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: enemy
+  count: 1
+traits:
+- fighter
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: melee
+    targets:
+      kind: chosen
+    reachBonusFeet: 5
+presentation:
+  name: Lunge
+  slug: lunge-action
+  description: |-
+    **Requirements** You are wielding a melee weapon.
+
+    You attack an enemy at the edge of your reach. Make a Strike with a melee weapon, increasing your reach by 5 feet for that Strike. If the weapon has the disarm, shove, or trip trait, you can use the corresponding action instead of a Strike.

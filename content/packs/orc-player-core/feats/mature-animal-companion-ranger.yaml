@@ -1,0 +1,23 @@
+# Player Core p. 160. Unlocks the companion’s `mature` advancement. Not declared: the one action the companion may take
+# on a turn it is not commanded. The text follows the errata, which adds Fly to the moves that action may be.
+id: mature-animal-companion-ranger
+level: 6
+traits:
+- ranger
+prerequisites:
+- kind: any
+  requirements:
+  - kind: feat
+    feat: animal-companion
+  - kind: feat
+    feat: animal-companion-ranger
+unlocksAdvancements:
+- mature
+category: class
+presentation:
+  name: Mature Animal Companion
+  slug: mature-animal-companion-ranger
+  description: |-
+    Your animal companion becomes a mature animal companion and gains additional capabilities.
+
+    Your animal companion has greater independence. During an encounter, even if you don’t use the Command an Animal action, your animal companion can still use 1 action that round on your turn to Strike or Stride (or Burrow, Climb, Fly, or Swim if it has that Speed). It can do this at any point during your turn, as long as you aren’t currently taking an action. If it does, that’s all the actions it gets that round—you can’t Command it later.

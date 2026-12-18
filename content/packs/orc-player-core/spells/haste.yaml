@@ -1,0 +1,31 @@
+# Player Core p. 335. Carried for spell lists, builds, and its stat-block text: the cast reports `haste` to the host,
+# which runs the spell.
+id: haste
+rank: 3
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: haste
+presentation:
+  name: Haste
+  slug: haste
+  description: |-
+    Magic empowers the target to act faster. It gains the quickened condition and can use the extra action each round for only Strike and Stride actions.
+
+    **Heightened (7th)** You can target up to 6 creatures.

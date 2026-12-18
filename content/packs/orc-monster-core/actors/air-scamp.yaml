@@ -1,0 +1,76 @@
+# generated
+# Monster Core p. 146. Printed statistics; what no member carries is in the description as the printed line.
+id: air-scamp
+level: 1
+size: small
+traits:
+- air
+- elemental
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 0
+  intelligence: -2
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 3
+  armorClass: 16
+  fortitude: 3
+  reflex: 9
+  will: 7
+  acrobatics: 7
+  stealth: 7
+speedFeet: 20
+speeds:
+  fly: 40
+maximumHitPoints: 12
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: air-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - finesse
+grants:
+- kind: feature
+  value: air-scamp-fog-vision
+- kind: action
+  value: air-scamp-sirocco-breath
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 1
+    uses: 1
+presentation:
+  name: Air Scamp
+  slug: air-scamp
+  description: |-
+    **Perception** fog vision
+
+    **HP** fast healing 2 (in open air)

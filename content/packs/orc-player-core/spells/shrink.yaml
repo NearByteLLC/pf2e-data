@@ -1,0 +1,30 @@
+# Player Core p. 356. Carried for spell lists, builds, and its stat-block text: the cast reports `shrink` to the host,
+# which runs the spell.
+id: shrink
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- polymorph
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 5
+effects:
+- kind: reportInformation
+  topic: shrink
+presentation:
+  name: Shrink
+  slug: shrink
+  description: |-
+    **Targets** 1 willing creature
+
+    You warp space to make a creature smaller. The target shrinks to become Tiny in size. Its equipment shrinks with it but returns to its original size if removed. The creature’s reach changes to 0 feet. This spell has no effect on a Tiny creature.
+
+    **Heightened (6th)** The spell can target up to 10 creatures.

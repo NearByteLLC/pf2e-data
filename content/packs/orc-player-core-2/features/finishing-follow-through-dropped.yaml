@@ -1,0 +1,34 @@
+# Player Core 2 p. 165. Marks, until the end of the turn, that a finisher’s Strike left its target at 0 Hit Points: it
+# watches the damage dealt by a Strike that a finisher made (the event names the activity, read by its trait) and is met
+# when the struck creature has 0 Hit Points once the damage is applied. The mark stands for no printed ability and changes
+# nothing itself (its one stored operation is a modifier of zero that records it); `finishing-follow-through-panache`
+# reads it once the finisher has finished. Not declared: that the damage is what brought the target to 0 (a target that
+# was already at 0 Hit Points also marks).
+id: finishing-follow-through-dropped
+level: 2
+traits:
+- swashbuckler
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      traits:
+      - finisher
+    - kind: eventTargetAtZeroHitPoints
+      is: true
+duration:
+  kind: untilEndOfTurn
+exclusiveGroup: finishing-follow-through-dropped
+effects:
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 0
+presentation:
+  name: Finishing Follow-Through (Target Dropped)
+  slug: finishing-follow-through-dropped

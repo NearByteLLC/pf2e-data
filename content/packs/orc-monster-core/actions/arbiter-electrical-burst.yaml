@@ -1,0 +1,27 @@
+# generated
+# Monster Core p. 8. Arbiter: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: arbiter-electrical-burst
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- electricity
+area:
+  kind: emanation
+  sizeFeet: 10
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 17
+  basic: true
+  damage:
+  - damageType: electricity
+    damage:
+      count: 3
+      sides: 6
+presentation:
+  name: Electrical Burst
+  slug: arbiter-electrical-burst
+  description: |-
+    The arbiter releases an electrical burst from its body that deals 3d6 electricity damage to all creatures in a 10-foot emanation, with a DC 17 basic Reflex save. The arbiter is then stunned for 24 hours.

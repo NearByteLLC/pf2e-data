@@ -1,0 +1,43 @@
+# Player Core 2 p. 150. Corruption of Sin, one choice of the demonic bloodline’s blood magic effect: a +2 status bonus
+# to your Intimidation checks for 1 round. A free action offered to the sorcerer after Casting a Spell that is a
+# sorcerous gift spell cast from a spell slot or a bloodline spell cast with a Focus Point, on the sorcerer. The
+# effect is offered after the cast and not chosen before the spell resolves.
+id: blood-magic-demonic-self
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [fear, enlarge, slow, divine-wrath, blister, disintegrate, divine-decree, canticle-of-everlasting-grief, implosion]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [gluttons-jaws, swamp-of-sloth, chthonian-wrath]
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: intimidation
+    type: status
+    value: 2
+presentation:
+  name: Blood Magic—Corruption of Sin (You)
+  slug: blood-magic-demonic-self

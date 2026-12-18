@@ -1,0 +1,27 @@
+# Player Core p. 60. Fixed training in two skills; the build asks for a substitute when one is already trained (p. 84).
+# Additional Lore is granted with its subject fixed to Halfling by the grant's answers.
+id: halfling-lore
+level: 1
+traits:
+- halfling
+prerequisites:
+- kind: trait
+  trait: halfling
+grants:
+- kind: proficiency
+  value: acrobatics
+- kind: proficiency
+  value: stealth
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Halfling
+category: ancestry
+presentation:
+  name: Halfling Lore
+  slug: halfling-lore
+  description: |-
+    You’ve dutifully learned how to keep your balance and how to stick to the shadows where it’s safe, important skills passed down through generations of halfling tradition. You gain the trained proficiency rank in Acrobatics and Stealth. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Halfling Lore.

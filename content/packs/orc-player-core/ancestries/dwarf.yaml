@@ -1,0 +1,45 @@
+id: dwarf
+traits:
+- dwarf
+- humanoid
+creatureTraits:
+- dwarf
+- humanoid
+grants:
+- kind: item
+  value: clan-dagger
+hitPoints: 10
+size: medium
+speedFeet: 20
+boosts:
+- constitution
+- wisdom
+flaws:
+- charisma
+languages:
+- common
+- dwarven
+choices:
+- name: dwarfFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: dwarfLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - gnomish
+  - goblin-language
+  - orcish
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Dwarf
+  slug: dwarf

@@ -1,0 +1,43 @@
+# Player Core p. 171. A reaction after the rogue's damage reduces an enemy to 0 Hit Points: the rogue Demoralizes a
+# creature it chooses within 60 feet, with a +2 circumstance bonus: the step runs Demoralize with its own range and
+# check modifier, so the target's 10-minute immunity is Demoralize's.
+id: youre-next-action
+cost:
+  kind: reaction
+traits:
+- emotion
+- fear
+- mental
+- rogue
+- visual
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: enemy
+    - kind: eventTargetAtZeroHitPoints
+      is: true
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: demoralize
+    rangeFeet: 60
+    checkModifier:
+      value: 2
+      type: circumstance
+    targets:
+    - kind: chosen
+presentation:
+  name: You’re Next
+  slug: youre-next-action
+  description: |-
+    **Trigger** You reduce an enemy to 0 Hit Points.
+
+    After downing a foe, you menace another. Attempt to Demoralize a creature within 60 feet, with a +2 circumstance bonus. If you have legendary proficiency in Intimidation, you can use this as a free action with the same trigger.

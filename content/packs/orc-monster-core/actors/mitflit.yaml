@@ -1,0 +1,105 @@
+# generated
+# Monster Core p. 180. Printed statistics; what no member carries is in the description as the printed line.
+id: mitflit
+level: -1
+size: small
+traits:
+- fey
+- gremlin
+attributes:
+  strength: -1
+  dexterity: 3
+  constitution: 0
+  intelligence: -1
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 4
+  armorClass: 14
+  fortitude: 2
+  reflex: 7
+  will: 4
+  acrobatics: 5
+  diplomacy: 1
+  nature: 3
+  stealth: 5
+  thievery: 5
+speedFeet: 20
+speeds:
+  climb: 20
+maximumHitPoints: 10
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: underground-common-language
+startingItems:
+- key: dart
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 8
+  damageModifier: -1
+- key: dart
+  weapon: dart
+  attackModifier: 8
+  damageModifier: -1
+grants:
+- kind: feature
+  value: mitflit-self-loathing
+- kind: feature
+  value: mitflit-vengeful-anger
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 16
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: bane
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Mitflit
+  slug: mitflit
+  description: |-
+    **Skills** Diplomacy +1 (+7 vs. arthropods)
+
+    **Items** dart (10)
+
+    **Ranged** [one-action] dart +8 (agile, range increment 20 feet, thrown), **Damage** 1d4–1 piercing
+
+    **Primal Innate Spells** *speak with animals* (arthropods only)

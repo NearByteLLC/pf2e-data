@@ -1,0 +1,48 @@
+# Player Core 2 p. 25. Uncommon. The printed language list also offers three setting languages (the languages of
+# catfolk, of giants, and of water elementals); they have setting slots and are left out, since a language choice takes
+# language definitions. Claws is a natural unarmed attack; Aquatic Adaptation grants the Breath Control general feat.
+id: lizardfolk
+traits:
+- lizardfolk
+- humanoid
+creatureTraits:
+- lizardfolk
+- humanoid
+hitPoints: 8
+size: medium
+speedFeet: 25
+boosts:
+- strength
+- wisdom
+flaws:
+- intelligence
+languages:
+- common
+- iruxi-language
+choices:
+- name: lizardfolkFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: lizardfolkLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - boggard-language
+  - draconic
+  - elven
+  - fey
+grants:
+- kind: feat
+  value: breath-control
+- kind: feature
+  value: lizardfolk-claws
+presentation:
+  name: Lizardfolk
+  slug: lizardfolk

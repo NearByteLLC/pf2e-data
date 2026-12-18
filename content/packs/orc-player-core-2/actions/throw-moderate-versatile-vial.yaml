@@ -1,0 +1,44 @@
+# Player Core 2 p. 59. The alchemist’s versatile vial of the moderate type, thrown as a bomb. A vial you create is
+# always the highest type you could Craft, so this action is offered only to a character of level 4 to 11. The Strike
+# is uncarried: the engine throws a transient moderate versatile vial from a free hand, and the pool `versatile-vials`
+# pays for it (the second step; a Strike refused for want of a target spends none). The vial’s +1 item bonus to attack
+# rolls is its `attackItemBonus`. Not declared: that the alchemist’s toolkit is held or worn (a worn toolkit draws the
+# vial as part of the action), the bomber’s choice of cold, electricity, or fire damage in place of acid, and the
+# other fields’ uses of a vial.
+id: throw-moderate-versatile-vial
+cost:
+  kind: actions
+  amount: 1
+traits:
+- attack
+target:
+  kind: enemy
+  count: 1
+requirements:
+- kind: freeHands
+  minimum: 1
+- kind: resource
+  resource: versatile-vials
+  minimum: 1
+- kind: level
+  minimum: 4
+- kind: not
+  requirement:
+    kind: level
+    minimum: 12
+subordinateActions:
+  steps:
+  - kind: strike
+    weapon: moderate-versatile-vial
+    uncarried: true
+    mode: ranged
+    targets:
+      kind: chosen
+  - kind: activity
+    action:
+      id: spend-versatile-vial
+presentation:
+  name: Throw Versatile Vial
+  slug: throw-moderate-versatile-vial
+  description: |-
+    You Strike with one of your versatile vials, throwing it as a bomb. The vial is used up by the Strike, as a bomb is.

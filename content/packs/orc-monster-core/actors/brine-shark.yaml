@@ -1,0 +1,60 @@
+# generated
+# Monster Core p. 148. Printed statistics; what no member carries is in the description as the printed line.
+id: brine-shark
+level: 3
+traits:
+- aquatic
+- elemental
+- water
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 2
+  intelligence: -4
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 19
+  fortitude: 9
+  reflex: 11
+  will: 6
+  athletics: 10
+  stealth: 11
+  survival: 8
+speedFeet: 15
+speeds:
+  swim: 50
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: fire
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 12
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - grab
+grants:
+- kind: action
+  value: brine-shark-deep-plunge
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Brine Shark
+  slug: brine-shark

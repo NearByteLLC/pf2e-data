@@ -1,0 +1,26 @@
+# Player Core 2 p. 46. Not declared: the +1 status bonus to AC and saves against spells of the lineage's tradition (+2
+# against sleep and paralysis), which depends on the lineage.
+id: traditional-resistances
+level: 5
+traits:
+- dragonblood
+prerequisites:
+- kind: trait
+  trait: dragonblood
+- kind: feat
+  feat: arcane-dragonblood
+- kind: any
+  requirements:
+  - kind: feat
+    feat: arcane-dragonblood
+  - kind: feat
+    feat: divine-dragonblood
+  - kind: feat
+    feat: occult-dragonblood
+  - kind: feat
+    feat: primal-dragonblood
+category: ancestry
+presentation:
+  name: Traditional Resistances
+  slug: traditional-resistances
+  description: Dragonblood, Occult Dragonblood, or Primal Dragonblood Due to your blood, you have some resistance to certain types of magic. You gain a +1 status bonus to AC and saves against spells and other magical effects from the same tradition as your lineage. This bonus increases to +2 against sleep and paralysis effects.

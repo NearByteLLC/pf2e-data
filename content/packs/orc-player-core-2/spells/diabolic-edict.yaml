@@ -1,0 +1,32 @@
+# Player Core 2 p. 263. Carried for spell lists, builds, and its stat-block text: the cast reports `diabolic-edict` to
+# the host, which runs the spell.
+id: diabolic-edict
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- sorcerer
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: diabolic-edict
+presentation:
+  name: Diabolic Edict
+  slug: diabolic-edict
+  description: |-
+    **Targets** 1 willing living creature
+
+    You issue a diabolic edict, demanding the target perform a particular task and offering rewards for its fulfillment. It gains a +1 status bonus to attack rolls and skill checks related to performing the task. If it refuses to perform the task you proclaimed, it instead takes a –1 status penalty to all its attack rolls and skill checks.

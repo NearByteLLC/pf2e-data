@@ -1,0 +1,71 @@
+# generated
+# Monster Core p. 332. Printed statistics; what no member carries is in the description as the printed line.
+id: twigjack
+level: 3
+size: tiny
+traits:
+- fey
+- plant
+- wood
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 9
+  armorClass: 19
+  fortitude: 9
+  reflex: 11
+  will: 7
+  acrobatics: 11
+  athletics: 9
+  nature: 7
+  stealth: 11
+speedFeet: 25
+maximumHitPoints: 50
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+weaknesses:
+- group: axe
+  value: 5
+- type: fire
+  value: 5
+strikes:
+- key: claw
+  attackModifier: 11
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+- key: splinter
+  attackModifier: 11
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+grants:
+- kind: action
+  value: twigjack-bramble-jump
+- kind: action
+  value: twigjack-splinter-spray
+presentation:
+  name: Twigjack
+  slug: twigjack
+  description: |-
+    **Ranged** [one-action] splinter +11 (deadly 1d6, range increment 30 feet), **Damage** 1d6+4 piercing

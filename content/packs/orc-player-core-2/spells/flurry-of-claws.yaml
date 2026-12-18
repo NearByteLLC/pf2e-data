@@ -1,0 +1,34 @@
+# Player Core 2 p. 263. Carried for spell lists, builds, and its stat-block text: the cast reports `flurry-of-claws` to
+# the host, which runs the spell.
+id: flurry-of-claws
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- attack
+- concentrate
+- focus
+- manipulate
+- sorcerer
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: flurry-of-claws
+presentation:
+  name: Flurry of Claws
+  slug: flurry-of-claws
+  description: |-
+    Vicious dragon claws appear and slash at two nearby foes. Make a spell attack roll against each creature. This counts as two attacks for your multiple attack penalty, but the penalty doesn’t increase until you’ve made both attacks. On a hit, the creatures takes 1d8 slashing plus 1d4 additional damage of a type determined by the magical tradition related to the dragon that influenced your bloodline: **arcane** force, **divine** spirit, **occult** mental, or **primal** fire.
+
+    **Heightened (+1)** The initial damage increases by 1d8 and the additional damage increases by 1d4.

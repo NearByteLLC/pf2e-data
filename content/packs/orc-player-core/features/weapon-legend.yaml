@@ -1,0 +1,30 @@
+# Player Core p. 139. The category masteries are the class's 13th-level proficiency rows.
+id: weapon-legend
+level: 13
+traits:
+- fighter
+choices:
+- name: weaponLegendGroup
+  kind: weaponGroup
+proficiencyIncreases:
+- level: 13
+  weaponGroup:
+    choice: weaponLegendGroup
+    categories:
+    - simple
+    - martial
+    - unarmed
+  rank: legendary
+- level: 13
+  weaponGroup:
+    choice: weaponLegendGroup
+    categories:
+    - advanced
+  rank: master
+presentation:
+  name: Weapon Legend
+  slug: weapon-legend
+  description: |-
+    You’ve learned fighting techniques that apply to all armaments, and you’ve developed unparalleled skill with your favorite weapons. Your proficiency ranks for simple weapons, martial weapons, and unarmed attacks increase to master. Your proficiency rank for advanced weapons increases to expert.
+
+    You can select one weapon group and increase your proficiency ranks to legendary for all simple weapons, martial weapons, and unarmed attacks in that weapon group, and to master for all advanced weapons in that weapon group.

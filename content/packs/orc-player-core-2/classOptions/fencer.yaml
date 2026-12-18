@@ -1,0 +1,29 @@
+# Player Core 2 p. 161. Trains Deception. Its panache features (`fencer-panache`, `fencer-panache-brief`) record panache
+# from the swashbuckler’s successful and failed checks for Tumble Through and the style’s own bravado actions. Its
+# bravado feature declares Stylish Combatant’s bonus for the style’s actions. Not declared: that Create a Diversion
+# gains the bravado trait (it has no check in this pack), so only Tumble Through and Feint give panache. The errata of
+# the Spring 2026 release is applied: the printed text said “Create a Distraction”. From 9th level it grants the style’s
+# exemplary finisher (`fencer-exemplary-finisher`): the foe a finisher’s Strike hits is off-guard until the start of the
+# swashbuckler’s next turn.
+id: fencer
+grants:
+- kind: proficiency
+  value: deception
+- kind: feature
+  value: fencer-panache
+- kind: feature
+  value: fencer-panache-brief
+- kind: feature
+  value: fencer-bravado
+- kind: feature
+  value: fencer-exemplary-finisher
+  when:
+    kind: level
+    minimum: 9
+class: swashbuckler
+choice: swashbucklerStyle
+presentation:
+  name: Fencer
+  slug: fencer
+  description: |-
+    You move carefully, feinting and creating false openings to lead your foes into inopportune attacks. You are trained in Deception. When you Create a Diversion or Feint, the action gains the bravado trait.

@@ -1,0 +1,28 @@
+# Player Core p. 318. Carried for spell lists, builds, and its stat-block text: the cast reports `bind-undead` to the
+# host, which runs the spell.
+id: bind-undead
+rank: 3
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: days
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: bind-undead
+presentation:
+  name: Bind Undead
+  slug: bind-undead
+  description: |-
+    **Targets** 1 mindless undead creature with a level no greater than *bind undead*’s spell rank
+
+    With a word of power, you seize control of the target. It gains the minion trait. If you or an ally uses any hostile actions against the target, the spell ends.

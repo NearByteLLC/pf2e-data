@@ -1,0 +1,40 @@
+# Player Core 2 p. 153. The self choice of Propelling Sorcery: the sorcerer Steps as a free action, after Casting a
+# Spell that is a sorcerous gift spell of the angelic bloodline cast from a spell slot or a bloodline spell cast with
+# a Focus Point. Not declared: the other choice, moving a target 5 feet in a direction of the sorcerer’s choice (a
+# triggered program cannot ask for a direction).
+id: blood-magic-propelling-angelic
+cost:
+  kind: free
+traits:
+- move
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [heal, spiritual-armament, holy-light, divine-wrath, divine-immolation, blessed-boundary, divine-decree, moment-of-renewal, foresight]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [angelic-halo, angelic-wings, celestial-brand]
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: blood-magic-propelling-step
+presentation:
+  name: Blood Magic—Propelling Sorcery (Angelic)
+  slug: blood-magic-propelling-angelic

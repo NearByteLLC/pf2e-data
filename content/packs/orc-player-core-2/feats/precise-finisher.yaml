@@ -1,0 +1,21 @@
+# Player Core 2 p. 166. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the prerequisite Confident Finisher, a class feature that a prerequisite cannot name, and the full precise
+# strike damage on a failure of Confident Finisher (a step’s failure damage deals half of its dice or a fixed amount,
+# never all of the dice).
+id: precise-finisher
+level: 6
+traits:
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+category: class
+presentation:
+  name: Precise Finisher
+  slug: precise-finisher
+  description: |-
+    Even when your foe avoids your Confident Finisher, you can still hit a vital spot. On a failure with Confident Finisher, you apply your full precise strike damage instead of half.

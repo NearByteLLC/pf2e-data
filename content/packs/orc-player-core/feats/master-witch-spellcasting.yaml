@@ -1,0 +1,76 @@
+# Player Core p. 222; the master spellcasting benefits are on p. 215. Raises the witch archetype's source to master
+# and adds a 7th-rank slot at 18th level and an 8th-rank slot at 20th. The prerequisite reads the skill of the chosen
+# patron's tradition.
+# The basic feat's rule that each new rank adds two spells to the familiar is read as standing, so each new rank here adds two (the
+# repertoire rows).
+id: master-witch-spellcasting
+level: 18
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: expert-witch-spellcasting
+- kind: any
+  requirements:
+  - kind: all
+    requirements:
+    - kind: classOption
+      classOption: the-inscribed-one
+    - kind: training
+      statistic: arcana
+      rank: legendary
+  - kind: all
+    requirements:
+    - kind: any
+      requirements:
+      - kind: classOption
+        classOption: silence-in-snow
+      - kind: classOption
+        classOption: wilding-steward
+    - kind: training
+      statistic: nature
+      rank: legendary
+  - kind: all
+    requirements:
+    - kind: any
+      requirements:
+      - kind: classOption
+        classOption: spinner-of-threads
+      - kind: classOption
+        classOption: starless-shadow
+      - kind: classOption
+        classOption: the-resentment
+    - kind: training
+      statistic: occultism
+      rank: legendary
+  - kind: all
+    requirements:
+    - kind: classOption
+      classOption: faiths-flamekeeper
+    - kind: training
+      statistic: religion
+      rank: legendary
+spellcasting:
+  extend:
+    source: witch-dedication
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    repertoire:
+    - level: 18
+      count: 2
+    - level: 20
+      count: 2
+    proficiencyIncreases:
+    - level: 18
+      rank: master
+category: archetype
+presentation:
+  name: Master Witch Spellcasting
+  slug: master-witch-spellcasting
+  description: |-
+    You gain the master spellcasting benefits.

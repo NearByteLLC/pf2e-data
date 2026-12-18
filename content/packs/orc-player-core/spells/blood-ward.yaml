@@ -1,0 +1,39 @@
+# Player Core p. 384. Carried for spell lists, builds, and its stat-block text: the cast reports `blood-ward` to the
+# host, which runs the spell.
+id: blood-ward
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- hex
+- manipulate
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: blood-ward
+presentation:
+  name: Blood Ward
+  slug: blood-ward
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    **Lesson** protection
+
+    Your patron’s aegis descends to shield a target from harm. Designate one of the following creature traits: aberration, animal, beast, celestial, construct, dragon, elemental, fey, fiend, fungus, monitor, ooze, plant, or undead. The target gains a +1 status bonus to its saving throws and AC against creatures with that trait.
+
+    **Heightened (5th)** The status bonus increases to +2.

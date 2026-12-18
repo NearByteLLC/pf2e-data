@@ -1,0 +1,23 @@
+# Player Core 2 p. 166. Carried for builds, prerequisites, and its stat-block text. Grants the action `bleeding-finisher-
+# action`, which declares the Strike, its damage types, and the persistent bleed damage.
+id: bleeding-finisher
+level: 8
+traits:
+- finisher
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+grants:
+- kind: action
+  value: bleeding-finisher-action
+category: class
+presentation:
+  name: Bleeding Finisher
+  slug: bleeding-finisher
+  description: |-
+    Your blow inflicts profuse bleeding. Make a slashing or piercing Strike. If you hit, the target also takes persistent bleed damage equal to your precise strike finisher damage.

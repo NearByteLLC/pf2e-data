@@ -1,0 +1,25 @@
+# Player Core p. 363. Carried for spell lists, builds, and its stat-block text: the cast reports `translocate` to the
+# host, which runs the spell.
+id: translocate
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- teleportation
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+effects:
+- kind: reportInformation
+  topic: translocate
+presentation:
+  name: Translocate
+  slug: translocate
+  description: |-
+    You instantly transport yourself and any items you’re wearing and holding from your current space to an unoccupied space within range you can see. If this would bring another creature with you—even if you’re carrying it in an extradimensional container—the spell is lost.
+
+    **Heightened (5th)** The range increases to 1 mile. You don’t need to be able to see your destination, as long as you have been there in the past and know its relative location and distance from you. You are then temporarily immune for 1 hour.

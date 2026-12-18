@@ -1,0 +1,35 @@
+# Player Core p. 336. Carried for spell lists, builds, and its stat-block text: the cast reports `hydraulic-push` to the
+# host, which runs the spell.
+id: hydraulic-push
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- concentrate
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: hydraulic-push
+presentation:
+  name: Hydraulic Push
+  slug: hydraulic-push
+  description: |-
+    **Targets** 1 creature or unattended object
+
+    You call forth a powerful blast of pressurized water that bludgeons the target and knocks it back. Make a ranged spell attack roll.
+
+    **Critical Success** The target takes 6d6 bludgeoning damage and is knocked back 10 feet.
+
+    **Success** The target takes 3d6 bludgeoning damage and is knocked back 5 feet.
+
+    **Heightened (+1)** The bludgeoning damage increases by 2d6.

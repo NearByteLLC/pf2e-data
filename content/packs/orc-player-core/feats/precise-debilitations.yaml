@@ -1,0 +1,42 @@
+# Player Core p. 175. Debilitating Strike's choice offers both debilitations to a rogue with this feat. The precision
+# debilitation adds 2d6 precision damage to the rogue's Strikes against a creature that carries the rogue's Debilitating
+# Strike effect answered with that option, as the first or the second debilitation. Not declared: the damage on the
+# rogue's attacks that are not Strikes.
+id: precise-debilitations
+level: 10
+traits:
+- rogue
+prerequisites:
+- kind: classOption
+  classOption: thief
+effects:
+- kind: grantStrikeDamage
+  dice:
+    count: 2
+    sides: 6
+  category: precision
+  where:
+    kind: any
+    requirements:
+    - kind: targetEffect
+      source: debilitating-strike-action
+      creator: self
+      answered:
+        choice: debilitation
+        is: precision
+    - kind: targetEffect
+      source: debilitating-strike-action
+      creator: self
+      answered:
+        choice: secondDebilitation
+        is: precision
+category: class
+presentation:
+  name: Precise Debilitations
+  slug: precise-debilitations
+  description: |-
+    You attack with great precision. Add the following debilitations to the list you can choose from when you use Debilitating Strike.
+
+    **• Debilitation** The target takes an additional 2d6 precision damage from your attacks.
+
+    **• Debilitation** The target becomes off-guard.

@@ -1,0 +1,104 @@
+# generated
+# Monster Core p. 289. Printed statistics; what no member carries is in the description as the printed line.
+id: ratfolk-grenadier
+level: 4
+size: small
+traits:
+- humanoid
+- ratfolk
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 2
+  intelligence: 4
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 11
+  reflex: 13
+  will: 9
+  acrobatics: 9
+  crafting: 12
+  deception: 7
+  society: 10
+  stealth: 12
+  thievery: 9
+speedFeet: 25
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- ratfolk-language
+startingItems:
+- key: alchemists-toolkit
+  definition:
+    packId: orc-player-core
+    id: alchemists-toolkit
+  placement:
+    kind: stowed
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: fangs
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 12
+  damageModifier: 0
+grants:
+- kind: feature
+  value: ratfolk-grenadier-alchemical-grenades
+- kind: feature
+  value: ratfolk-grenadier-cheek-pouches
+- kind: action
+  value: ratfolk-grenadier-quick-grenadier
+- kind: action
+  value: ratfolk-grenadier-quick-stow
+- kind: feature
+  value: ratfolk-grenadier-swarming
+presentation:
+  name: Ratfolk Grenadier
+  slug: ratfolk-grenadier
+  description: |-
+    **Items** hand crossbow (20 bolts)
+
+    **Ranged** [one-action] hand crossbow +12 (range increment 60 feet, reload 1), **Damage** 1d6 piercing
+
+    **Ranged** [one-action] alchemical grenade +13 (range increment 20 feet, splash), **Damage** 2d6 acid, cold, or fire plus 2 persistent damage and 2 splash damage of the same type

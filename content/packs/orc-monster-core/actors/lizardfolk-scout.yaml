@@ -1,0 +1,90 @@
+# generated
+# Monster Core p. 227. Printed statistics; what no member carries is in the description as the printed line.
+# The blowgun Strike prints 1 piercing damage (a d1, as the blowgun item carries it) and the nonlethal trait, so it declares
+# the nonlethal category and a dart that takes a creature to 0 Hit Points knocks it out.
+id: lizardfolk-scout
+level: 1
+traits:
+- humanoid
+- lizardfolk
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 1
+  intelligence: -1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 6
+  reflex: 8
+  will: 6
+  acrobatics: 6
+  athletics: 5
+  diplomacy: 4
+  nature: 6
+  stealth: 6
+  survival: 8
+speedFeet: 25
+speeds:
+  swim: 20
+maximumHitPoints: 17
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- iruxi-language
+strikes:
+- key: jaws
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+- key: tail
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+- key: blowgun
+  attackModifier: 8
+  rangeIncrementFeet: 20
+  reload: 1
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 1
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  riders:
+  - lizardfolk-scout-giant-centipede-venom
+grants:
+- kind: feature
+  value: lizardfolk-scout-deep-breath
+- kind: action
+  value: lizardfolk-scout-giant-centipede-venom
+- kind: feature
+  value: lizardfolk-scout-hidden-movement
+- kind: feature
+  value: lizardfolk-scout-sneak-attack
+- kind: feature
+  value: lizardfolk-scout-terrain-advantage
+- kind: feature
+  value: lizardfolk-scout-giant-centipede-venom-exposure
+presentation:
+  name: Lizardfolk Scout
+  slug: lizardfolk-scout
+  description: |-
+    **Items** blowgun (10 darts, 1 of which is coated with giant centipede venom)
+
+    **Ranged** [one-action] blowgun +8 (agile, nonlethal, range increment 20 feet, reload 1), **Damage** 1 piercing plus giant centipede venom

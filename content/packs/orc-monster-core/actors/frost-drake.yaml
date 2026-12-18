@@ -1,0 +1,84 @@
+# generated
+# Monster Core p. 132. Printed statistics; what no member carries is in the description as the printed line.
+id: frost-drake
+level: 7
+size: large
+traits:
+- cold
+- dragon
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 4
+  intelligence: -1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 14
+  armorClass: 25
+  fortitude: 17
+  reflex: 15
+  will: 14
+  acrobatics: 15
+  athletics: 17
+  intimidation: 14
+  stealth: 15
+speedFeet: 20
+maximumHitPoints: 115
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: draconic
+immunities:
+- cold
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- type: fire
+  value: 10
+strikes:
+- key: fangs
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 8
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+- key: tail
+  attackModifier: 17
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+grants:
+- kind: feature
+  value: frost-drake-snow-vision
+- kind: action
+  value: frost-drake-retaliatory-strike
+- kind: action
+  value: frost-drake-draconic-frenzy
+- kind: action
+  value: frost-drake-freezing-mist-breath
+- kind: feature
+  value: frost-drake-ice-stride
+- kind: action
+  value: frost-drake-speed-surge
+presentation:
+  name: Frost Drake
+  slug: frost-drake
+  description: |-
+    **Perception** snow vision
+
+    **Speed** burrow 20 feet (snow only), climb 20 feet (ice only), fly 50 feet, ice stride

@@ -1,0 +1,16 @@
+# Monster Core p. 360. Carried for its stat-block text: the action reports `trample` to the host, which runs it with
+# the creature's listed size, Strike, and DC. No movement step passes through other creatures' spaces or runs a program
+# on each creature whose space it enters, and a save's program cannot scale a rolled amount as a basic save does. A
+# creature whose entry prints two actions keeps its own definition.
+id: trample
+cost:
+  kind: actions
+  amount: 3
+effects:
+- kind: reportInformation
+  topic: trample
+presentation:
+  name: Trample
+  slug: trample
+  description: |-
+    The monster Strides up to double its Speed and can move through the spaces of creatures of the listed size, Trampling each creature whose space it enters. The monster can attempt to Trample the same creature only once in a single use of Trample. The monster deals the damage of the listed Strike, but trampled creatures can attempt a basic Reflex save at the listed DC (no damage on a critical success, half damage on a success, double damage on a critical failure).

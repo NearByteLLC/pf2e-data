@@ -1,0 +1,82 @@
+# generated
+# Monster Core p. 354. Printed statistics; what no member carries is in the description as the printed line.
+id: yeti
+level: 5
+size: large
+traits:
+- uncommon
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: -1
+  wisdom: 4
+  charisma: -1
+statistics:
+  perception: 15
+  armorClass: 21
+  fortitude: 15
+  reflex: 11
+  will: 13
+  athletics: 14
+  stealth: 12
+  survival: 11
+speedFeet: 35
+speeds:
+  climb: 20
+maximumHitPoints: 115
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+immunities:
+- cold
+weaknesses:
+- type: fire
+  value: 10
+strikes:
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 5
+  riders:
+  - rend
+grants:
+- kind: feature
+  value: yeti-snowblind
+- kind: feature
+  value: yeti-nightmare-guardian
+- kind: action
+  value: yeti-vanish
+- kind: feature
+  value: yeti-arctic-passage
+- kind: action
+  value: yeti-grisly-arrival
+- kind: action
+  value: rend
+  parameters:
+    damage:
+    - damageType: slashing
+      damage:
+        count: 2
+        sides: 10
+        flat: 5
+presentation:
+  name: Yeti
+  slug: yeti
+  description: |-
+    **Skills** Stealth +12 (+15 in snow)
+
+    **Saves** +4 status to all saves vs. fear and dreams
+
+    **Speed** arctic passage
+
+    **Rend** [one-action] claw

@@ -1,0 +1,45 @@
+# generated
+# Monster Core p. 89. Sarglagon.
+id: sarglagon-sarglagon-venom-affliction
+level: 8
+traits:
+- poison
+save: fortitude
+dc: 26
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Sarglagon Venom
+  slug: sarglagon-sarglagon-venom-affliction

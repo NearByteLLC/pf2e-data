@@ -1,0 +1,24 @@
+# Player Core 2 p. 67. Carried for builds, prerequisites, and its stat-block text. The number of items advanced alchemy
+# creates, 8 plus the Intelligence modifier, or 10 plus it from 16th level, is read by each free action of the feature
+# advanced-alchemy-items (an item is offered only while this feat allows that many). Its alchemist prerequisite also
+# admits the alchemist dedication, whose class feat slots take alchemist feats; a character with the dedication and no
+# advanced alchemy is given no items by it.
+id: advanced-efficient-alchemy
+level: 10
+traits:
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+- kind: feat
+  feat: efficient-alchemy
+category: class
+presentation:
+  name: Advanced Efficient Alchemy
+  slug: advanced-efficient-alchemy
+  description: |-
+    You make an even-larger batch of alchemical items each morning. Increase the maximum number of items you can create with advanced alchemy to 8 + your Intelligence modifier, or to 10 + your Intelligence modifier if you’re 16th level or higher.

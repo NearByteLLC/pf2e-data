@@ -1,0 +1,31 @@
+# Player Core 2 p. 299. A snare, level 10, price 170 gp. The book prints no usage or Bulk for a snare and says a found
+# snare cannot be collected or sold; the held usage is the schema's required member, not a claim that the snare is
+# carried. Not declared: its trigger, damage, saves, and effects, which are the host's.
+id: mudrock-snare
+category: gear
+level: 10
+price:
+  gold: 170
+usage:
+  kind: held
+  hands: 1
+labels:
+- uncommon
+- consumable
+- kobold
+- mechanical
+- snare
+- trap
+presentation:
+  name: Mudrock Snare
+  slug: mudrock-snare
+  description: |-
+    Fired clay covers a shallow pit of thin mud interspersed with fragile vials of a quick-drying agent. The first creature to step into the square breaks through the clay and sinks into the pit, fracturing the vials and releasing the chemicals that harden the mud. That creature must attempt a DC 29 Fortitude save as the mud solidifies over its legs.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes a –5-foot circumstance penalty to its Speed for 1 minute or until it Escapes (DC 27).
+
+    **Failure** The creature is stunned 2, and it takes a –10-foot circumstance penalty to its Speed for 1 minute or until it Escapes (DC 27).
+
+    **Critical Failure** The creature is stunned 3, and it’s immobilized for 1 minute or until it Escapes (DC 27).

@@ -1,0 +1,21 @@
+# Player Core 2 p. 175. Helper for the alchemist dedication: trained in alchemical bombs, the bomb group’s martial
+# weapons, with no later increase. The dedication grants this with the group answered.
+id: alchemical-bomb-training
+level: 1
+traits:
+- alchemist
+choices:
+- name: alchemistBombGroup
+  kind: weaponGroup
+  options:
+  - bomb
+proficiencyIncreases:
+- level: 1
+  weaponGroup:
+    choice: alchemistBombGroup
+    categories:
+    - martial
+  rank: trained
+presentation:
+  name: Alchemical Bombs (dedication)
+  slug: alchemical-bomb-training

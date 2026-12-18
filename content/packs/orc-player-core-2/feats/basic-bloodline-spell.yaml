@@ -1,0 +1,85 @@
+# Player Core 2 p. 181. Grants the initial bloodline spell of the bloodline chosen at Sorcerer Dedication as a focus
+# spell of the archetype's source, with the focus pool that goes with it: each grant reads the build's bloodline
+# membership.
+id: basic-bloodline-spell
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: sorcerer-dedication
+grants:
+- kind: spell
+  value: tentacular-limbs
+  source: sorcerer-dedication
+  when:
+    kind: classOption
+    classOption: aberrant-bloodline
+- kind: spell
+  value: angelic-halo
+  source: sorcerer-dedication
+  when:
+    kind: classOption
+    classOption: angelic-bloodline
+- kind: spell
+  value: gluttons-jaws
+  source: sorcerer-dedication
+  when:
+    kind: classOption
+    classOption: demonic-bloodline
+- kind: spell
+  value: diabolic-edict
+  source: sorcerer-dedication
+  when:
+    kind: classOption
+    classOption: diabolic-bloodline
+- kind: spell
+  value: elemental-toss
+  source: sorcerer-dedication
+  when:
+    kind: classOption
+    classOption: elemental-bloodline
+- kind: spell
+  value: faerie-dust
+  source: sorcerer-dedication
+  when:
+    kind: classOption
+    classOption: fey-bloodline
+- kind: spell
+  value: jealous-hex
+  source: sorcerer-dedication
+  when:
+    kind: classOption
+    classOption: hag-bloodline
+- kind: spell
+  value: ancestral-memories
+  source: sorcerer-dedication
+  when:
+    kind: classOption
+    classOption: imperial-bloodline
+- kind: spell
+  value: undeaths-blessing
+  source: sorcerer-dedication
+  when:
+    kind: classOption
+    classOption: undead-bloodline
+- kind: spell
+  value: flurry-of-claws
+  source: sorcerer-dedication
+  when:
+    kind: any
+    requirements:
+    - kind: classOption
+      classOption: draconic-bloodline-arcane
+    - kind: classOption
+      classOption: draconic-bloodline-divine
+    - kind: classOption
+      classOption: draconic-bloodline-occult
+    - kind: classOption
+      classOption: draconic-bloodline-primal
+category: archetype
+presentation:
+  name: Basic Bloodline Spell
+  slug: basic-bloodline-spell
+  description: |-
+    You gain your bloodline’s initial bloodline spell. If you don’t already have one, you also gain a focus pool of 1 Focus Point, which you can Refocus without any special effort. (For more on bloodline spells, see page 149.)

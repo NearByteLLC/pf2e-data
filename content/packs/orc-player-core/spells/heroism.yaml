@@ -1,0 +1,34 @@
+# Player Core p. 335. Carried for spell lists, builds, and its stat-block text: the cast reports `heroism` to the host,
+# which runs the spell.
+id: heroism
+rank: 3
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: heroism
+presentation:
+  name: Heroism
+  slug: heroism
+  description: |-
+    **Range** touch
+
+    You unlock the target’s inner heroism, granting it a +1 status bonus to attack rolls, Perception checks, saving throws, and skill checks.
+
+    **Heightened (6th)** The status bonus increases to +2.
+
+    **Heightened (9th)** The status bonus increases to +3.

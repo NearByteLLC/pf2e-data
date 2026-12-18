@@ -1,0 +1,53 @@
+# Player Core 2 p. 229. An Occultism check against one enemy's Will DC within 30 feet; the target is then immune for a day, which the per-target day frequency
+# declares (it restores at daily preparation). Not declared: targeting any number of enemies as a legendary character.
+id: disturbing-knowledge-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- emotion
+- fear
+- mental
+rangeFeet: 30
+target:
+  kind: enemy
+  count: 1
+frequency:
+  period: day
+  scope: target
+check:
+  context: skill
+  statistic: occultism
+  defense: will
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: confused
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+  success:
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+    recipient: actor
+presentation:
+  name: Disturbing Knowledge
+  slug: disturbing-knowledge-action
+  description: |-
+    You utter a litany of dreadful names, prophecies, and descriptions of realms beyond mortal comprehension, drawn from your study of forbidden tomes and scrolls. Even those who don’t understand your language are unsettled by these dire secrets. Attempt an Occultism check and compare the result to the Will DC of an enemy within 30 feet, or to the Will DCs of any number of enemies within 30 feet if you are legendary in Occultism. Those creatures are temporarily immune for 24 hours.
+
+    **Critical Success** The target becomes confused for 1 round and frightened 1.
+
+    **Success** The target becomes frightened 1.
+
+    **Failure** The target is unaffected.
+
+    **Critical Failure** You get overly caught up in your own words and become frightened 1.

@@ -1,0 +1,137 @@
+# generated
+# Monster Core p. 57. Printed statistics; what no member carries is in the description as the printed line.
+id: magma-worm
+level: 18
+size: gargantuan
+traits:
+- rare
+- beast
+- fire
+attributes:
+  strength: 10
+  dexterity: -1
+  constitution: 9
+  intelligence: -3
+  wisdom: -1
+  charisma: -1
+statistics:
+  perception: 25
+  armorClass: 40
+  fortitude: 36
+  reflex: 25
+  will: 27
+  athletics: 38
+speedFeet: 40
+speeds:
+  burrow: 40
+  swim: 20
+maximumHitPoints: 410
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 100
+immunities:
+- fire
+weaknesses:
+- type: cold
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 36
+  effectTraits:
+  - fire
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 18
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - improved-grab
+- key: stinger
+  attackModifier: 36
+  effectTraits:
+  - fire
+  - poison
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 18
+  traits:
+  - agile
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - magma-worm-magma-worm-venom
+- key: body
+  attackModifier: 34
+  effectTraits:
+  - fire
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 16
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+grants:
+- kind: feature
+  value: magma-worm-fire-healing
+- kind: feature
+  value: magma-worm-inexorable
+- kind: action
+  value: magma-worm-slough-skin
+- kind: action
+  value: magma-worm-fast-swallow
+- kind: action
+  value: magma-worm-fire-breath
+- kind: action
+  value: magma-worm-magma-worm-venom
+- kind: feature
+  value: magma-worm-rock-tunneler
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 10
+        flat: 10
+    - damageType: fire
+      damage:
+        count: 2
+        sides: 6
+- kind: action
+  value: magma-worm-thrash
+- kind: action
+  value: improved-grab
+- kind: feature
+  value: magma-worm-magma-worm-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Magma Worm
+  slug: magma-worm
+  description: |-
+    **HP** fire healing
+
+    **Swallow Whole** [one-action] Huge, 3d10+10 bludgeoning plus 2d6 fire, Rupture 36
+
+    **Melee** [one-action] jaws +36 (deadly 3d10, fire, reach 20 feet), **Damage** 3d10+18 piercing plus 2d6 fire and Improved Grab

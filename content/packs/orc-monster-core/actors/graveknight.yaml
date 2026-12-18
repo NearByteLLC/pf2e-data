@@ -1,0 +1,138 @@
+# generated
+# Monster Core p. 179. Printed statistics; what no member carries is in the description as the printed line.
+id: graveknight
+level: 10
+traits:
+- graveknight
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 4
+  intelligence: 2
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 19
+  armorClass: 31
+  fortitude: 21
+  reflex: 19
+  will: 18
+  athletics: 23
+  intimidation: 22
+  religion: 19
+  lore:
+  - subject: Warfare
+    value: 20
+speedFeet: 25
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: composite-longbow
+  definition:
+    packId: orc-player-core
+    id: composite-longbow
+  placement:
+    kind: stowed
+- key: greatsword
+  definition:
+    packId: orc-player-core
+    id: greatsword
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- cold
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: frost-greatsword
+  attackModifier: 24
+  effectTraits:
+  - cold
+  damage:
+    count: 2
+    sides: 12
+  damageType: slashing
+  damageModifier: 10
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: frost-fist
+  attackModifier: 24
+  effectTraits:
+  - cold
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+- key: frost-composite-longbow
+  attackModifier: 21
+  effectTraits:
+  - cold
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: feature
+  value: graveknight-sacrilegious-aura
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: graveknight-devastating-blast
+- kind: feature
+  value: graveknight-graveknights-curse
+- kind: action
+  value: graveknight-phantom-mount
+- kind: feature
+  value: graveknight-weapon-master
+presentation:
+  name: Graveknight
+  slug: graveknight
+  description: |-
+    **Items** composite longbow (20 arrows), +1 resilient full plate
+
+    **HP** rejuvenation
+
+    **Ranged** [one-action] *frost composite longbow* +21 (cold, deadly d10, magical, range increment 100 feet, propulsive, reload 0, volley 30 feet), **Damage** 2d8+6 piercing plus 1d6 cold

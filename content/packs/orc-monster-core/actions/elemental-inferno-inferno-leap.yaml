@@ -1,0 +1,31 @@
+# generated
+# Monster Core p. 145. Elemental Inferno: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: elemental-inferno-inferno-leap
+cost:
+  kind: actions
+  amount: 2
+traits:
+- fire
+area:
+  kind: emanation
+  sizeFeet: 30
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 30
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 12
+      sides: 6
+presentation:
+  name: Inferno Leap
+  slug: elemental-inferno-inferno-leap
+  description: |-
+    The elemental inferno jumps horizontally and vertically with a maximum height and distance each equal to its Speed. Its intense heat is suppressed until the end of the jump. Instead, at any point during the jump, flames explode from the elemental in a 30-foot emanation, dealing 12d6 fire damage to each creature within the area (DC 30 basic Reflex save). The elemental inferno can’t Inferno Leap again for 1d4 rounds.

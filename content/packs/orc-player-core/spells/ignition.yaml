@@ -1,0 +1,51 @@
+# Player Core p. 336. A spell attack that deals fire damage, doubled on a critical hit, which also adds persistent fire
+# damage. Not declared: the melee form, whose damage dice are d6s.
+id: ignition
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- cantrip
+- concentrate
+- fire
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 4
+  damageType: fire
+outcomes:
+  criticalSuccess:
+  - kind: persistentDamage
+    damage:
+      count:
+        of: castRank
+      sides: 4
+    damageType: fire
+presentation:
+  name: Ignition
+  slug: ignition
+  description: |-
+    You snap your fingers and point at a target, which begins to smolder. Make a spell attack roll against the target’s AC, dealing {{effects.0.damage|2d4}} fire damage on a hit. If the target is within your melee reach, you can choose to make a melee spell attack with the flame instead of a ranged spell attack, which increases all the spell’s damage dice to d6s.
+
+    **Critical Success** The target takes double damage and {{outcomes.criticalSuccess.0.damage|1d4}} persistent fire damage.
+
+    **Success** The target takes full damage.
+
+    **Heightened (+1)** The initial damage increases by 1d4 and the persistent fire damage on a critical hit increases by 1d4.

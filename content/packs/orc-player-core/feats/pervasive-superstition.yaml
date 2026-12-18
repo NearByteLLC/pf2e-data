@@ -1,0 +1,40 @@
+# Player Core p. 73. A +1 circumstance bonus to saves against magical effects at all times; it does not stack with Orc Superstition's.
+id: pervasive-superstition
+level: 9
+traits:
+- orc
+prerequisites:
+- kind: trait
+  trait: orc
+- kind: feat
+  feat: orc-superstition
+effects:
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+- kind: modify
+  fact: reflex
+  type: circumstance
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+- kind: modify
+  fact: will
+  type: circumstance
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+category: ancestry
+presentation:
+  name: Pervasive Superstition
+  slug: pervasive-superstition
+  description: |-
+    **Prerequisites** Orc Superstition
+
+    You steep yourself in superstition and practice ancient orc mental exercises for shrugging off the effects of magic. You gain a +1 circumstance bonus to saving throws against spells and magical effects at all times.

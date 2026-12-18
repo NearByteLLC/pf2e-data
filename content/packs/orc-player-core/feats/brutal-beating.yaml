@@ -1,0 +1,33 @@
+# Player Core p. 171. A critical hit with a Strike that deals damage frightens the target.
+id: brutal-beating
+level: 2
+traits:
+- emotion
+- fear
+- mental
+- rogue
+prerequisites:
+- kind: classOption
+  classOption: ruffian
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventAttack
+      strike: true
+    - kind: eventDegree
+      in:
+      - criticalSuccess
+effects:
+- kind: applyCondition
+  condition: frightened
+  value: 1
+  recipient: target
+category: class
+presentation:
+  name: Brutal Beating
+  slug: brutal-beating
+  description: |-
+    Your critical hits shakes your foes’ confidence. Whenever your Strike is a critical hit and deals damage, the target is frightened 1.

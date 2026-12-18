@@ -1,0 +1,25 @@
+# Player Core 2 p. 45. A lineage feat: selectable only at 1st level, never retrained, and only one lineage. Fixed
+# training in Arcana; the build asks for a substitute when it is already trained. Grants the Arcane Sense skill feat.
+# Not declared: the restriction on a draconic exemplar.
+id: arcane-dragonblood
+level: 1
+traits:
+- dragonblood
+- lineage
+prerequisites:
+- kind: trait
+  trait: dragonblood
+limits:
+  firstLevelOnly: true
+  retrainable: false
+grants:
+- kind: proficiency
+  value: arcana
+- kind: feat
+  value: arcane-sense
+  waivesPrerequisites: true
+category: ancestry
+presentation:
+  name: Arcane Dragonblood
+  slug: arcane-dragonblood
+  description: You descend from a dragon that wields mastery of their magical abilities, such as a fortune dragon or mirage dragon. As such, you can instinctively grasp the intricacies of magic. You gain the trained proficiency rank in Arcana. If you would automatically become trained in Arcana (from your background or class, for example), you instead become trained in a skill of your choice. You gain the Arcane Sense skill feat. If you choose a draconic exemplar, you must choose an arcane dragon.

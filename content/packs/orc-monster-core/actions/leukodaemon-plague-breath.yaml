@@ -1,0 +1,27 @@
+# generated
+# Monster Core p. 74. Leukodaemon: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: leukodaemon-plague-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- unholy
+area:
+  kind: cone
+  sizeFeet: 20
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 28
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 4
+      sides: 8
+presentation:
+  name: Plague Breath
+  slug: leukodaemon-plague-breath
+  description: |-
+    The leukodaemon exhales a cloud of corpse-bloated, biting black flies in a 20‑foot cone. Creatures within the cone take 4d8 piercing damage (DC 28 basic Reflex save). A creature that fails the save becomes sickened 1 (or sickened 2 on a critical failure).

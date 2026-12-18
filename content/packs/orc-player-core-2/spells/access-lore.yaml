@@ -1,0 +1,27 @@
+# Player Core 2 p. 261. Carried for spell lists, builds, and its stat-block text: the cast reports `access-lore` to the
+# host, which runs the spell.
+id: access-lore
+rank: 3
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- focus
+- fortune
+- manipulate
+- oracle
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: access-lore
+presentation:
+  name: Access Lore
+  slug: access-lore
+  description: |-
+    You sift through the multiverse’s divine knowledge, seeking out tidbits related to a particular subject. Choose one Lore skill. You temporarily gain the same proficiency rank in that Lore skill as your proficiency rank for your oracle spellcasting.

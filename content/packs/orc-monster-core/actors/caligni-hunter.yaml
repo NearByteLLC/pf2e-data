@@ -1,0 +1,95 @@
+# generated
+# Monster Core p. 49. Printed statistics; what no member carries is in the description as the printed line.
+id: caligni-hunter
+level: 4
+traits:
+- caligni
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 2
+  intelligence: -1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 10
+  reflex: 13
+  will: 8
+  acrobatics: 13
+  athletics: 8
+  stealth: 13
+  thievery: 11
+  survival: 12
+speedFeet: 25
+maximumHitPoints: 60
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- caligni-language
+- settingSlot: underground-common-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 13
+  damageModifier: 7
+grants:
+- kind: feature
+  value: caligni-hunter-final-fate
+- kind: action
+  value: caligni-hunter-double-slice
+- kind: action
+  value: caligni-hunter-encircling-command
+- kind: feature
+  value: caligni-hunter-sneak-attack
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 19
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+presentation:
+  name: Caligni Hunter
+  slug: caligni-hunter
+  description: |-
+    **Perception** light blindness
+
+    **Items** darkening poison (6 doses), shortsword (2)
+
+    **HP** final fate
+
+    **Melee** [one-action] shortsword +13 (agile, finesse, versatile S), **Damage** 1d6+7 piercing plus darkening poison

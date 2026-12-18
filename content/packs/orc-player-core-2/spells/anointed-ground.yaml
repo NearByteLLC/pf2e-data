@@ -1,0 +1,26 @@
+# Player Core 2 p. 240. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `anointed-ground` to the host, which runs the spell.
+id: anointed-ground
+rank: 3
+traditions:
+- divine
+traits:
+- concentrate
+- consecration
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: anointed-ground
+presentation:
+  name: Anointed Ground
+  slug: anointed-ground
+  description: |-
+    **Area** 30-foot burst centered on you
+
+    You sanctify the area, sprinkling it with certain oils and warding it against your foes. Choose aberrations, celestials, dragons, fiends, monitors, or undead. All creatures in the area gain a +1 status bonus to AC, attack rolls, damage rolls, and saving throws against the chosen creatures.

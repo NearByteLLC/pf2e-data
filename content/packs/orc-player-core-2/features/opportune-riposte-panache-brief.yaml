@@ -1,0 +1,53 @@
+# Player Core 2 pp. 161, 163. Records panache until the end of the swashbuckler’s next turn when the Strike of Opportune
+# Riposte (a bravado action) fails (a critical failure gives none). A swashbuckler who already has panache keeps it, so a
+# failure never shortens it. The trigger reads the Strike by the activity that made it. Not declared: panache from the
+# Disarm that Opportune Riposte may attempt instead of the Strike.
+id: opportune-riposte-panache-brief
+level: 3
+traits:
+- swashbuckler
+trigger:
+  event: attack
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: opportune-riposte
+    - kind: eventDegree
+      in:
+      - failure
+requirements:
+- kind: not
+  requirement:
+    kind: activeEffect
+    group: panache
+duration:
+  kind: untilEndOfNextTurn
+exclusiveGroup: panache
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: status
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 5
+    - from: 3
+      value: 10
+    - from: 7
+      value: 15
+    - from: 11
+      value: 20
+    - from: 15
+      value: 25
+    - from: 19
+      value: 30
+    otherwise: 5
+presentation:
+  name: Opportune Riposte Panache (Until Next Turn)
+  slug: opportune-riposte-panache-brief

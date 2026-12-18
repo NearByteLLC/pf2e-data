@@ -1,0 +1,106 @@
+# generated
+# Monster Core p. 31. Printed statistics; what no member carries is in the description as the printed line.
+id: azarketi-tide-tamer
+level: 7
+traits:
+- amphibious
+- azarketi
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 15
+  reflex: 18
+  will: 12
+  athletics: 15
+  intimidation: 15
+  nature: 12
+  stealth: 15
+  survival: 14
+  lore:
+  - subject: Underwater
+    value: 11
+speedFeet: 25
+maximumHitPoints: 115
+languages:
+- alghollthu-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: trident
+  attackModifier: 18
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - thrown
+- key: trident-ranged
+  attackModifier: 18
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - thrown
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 17
+  damageModifier: 0
+grants:
+- kind: feature
+  value: azarketi-tide-tamer-hydration
+- kind: feature
+  value: azarketi-tide-tamer-speaker-of-the-oceans
+- kind: feature
+  value: azarketi-tide-tamer-aquatic-predator
+presentation:
+  name: Azarketi Tide Tamer
+  slug: azarketi-tide-tamer
+  description: |-
+    **Skills** Athletics +15 (+17 to Swim)
+
+    **Skills** Stealth +15 (+17 underwater)
+
+    **Items** hand crossbow (20 bolts), +1 trident
+
+    **Speed** swim 25 feet
+
+    **Ranged** [one-action] hand crossbow +17 (range increment 60 feet, reload 1), **Damage** 1d6 piercing

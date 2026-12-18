@@ -1,0 +1,36 @@
+# Player Core p. 388. A spell attack against AC that reports a topic to the host on a hit. Not declared: the held
+# weapon's damage with the spellcasting attribute modifier in place of Strength, doubled with its critical
+# specialization effect on a critical hit, and the weapon's return; the host resolves them.
+id: hand-of-the-apprentice
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- attack
+- focus
+- manipulate
+- wizard
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 500
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: hand-of-the-apprentice
+presentation:
+  name: Hand of the Apprentice
+  slug: hand-of-the-apprentice
+  description: |-
+    **Range** 500 feet; **Targets** 1 creature
+
+    **Defense** AC
+
+    You take advantage of one of the most fundamental lessons of magic to levitate and propel your weapon. You hurl a held melee weapon with which you are trained at the target, making a spell attack roll. On a success, you deal the weapon’s damage as if you had hit with a melee Strike, but add your spellcasting attribute modifier to damage, rather than your Strength modifier. On a critical success, you deal double damage, and you add the weapon’s critical specialization effect. Regardless of the outcome, the weapon flies back to you and returns to your hand.

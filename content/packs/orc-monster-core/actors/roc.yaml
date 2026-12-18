@@ -1,0 +1,82 @@
+# generated
+# Monster Core p. 294. Printed statistics; what no member carries is in the description as the printed line.
+id: roc
+level: 9
+size: gargantuan
+traits:
+- animal
+attributes:
+  strength: 8
+  dexterity: 2
+  constitution: 5
+  intelligence: -4
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 18
+  armorClass: 27
+  fortitude: 20
+  reflex: 17
+  will: 16
+  acrobatics: 15
+  athletics: 21
+speedFeet: 20
+speeds:
+  fly: 60
+maximumHitPoints: 180
+senses:
+- kind: lowLightVision
+  acuity: precise
+strikes:
+- key: beak
+  attackModifier: 21
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 12
+- key: talon
+  attackModifier: 21
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  riders:
+  - improved-grab
+- key: wing
+  attackModifier: 21
+  reachFeet: 30
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  riders:
+  - improved-push
+grants:
+- kind: action
+  value: roc-wing-rebuff
+- kind: feature
+  value: roc-carry
+- kind: action
+  value: roc-flying-strafe
+- kind: feature
+  value: roc-snack
+- kind: action
+  value: improved-grab
+- kind: action
+  value: improved-push
+  parameters:
+    distance: 10
+- kind: action
+  value: grab-extend
+presentation:
+  name: Roc
+  slug: roc

@@ -1,0 +1,34 @@
+# Player Core p. 218; the expert spellcasting benefits are on p. 215. Raises the druid archetype's source to expert
+# and adds a 4th-rank slot at 12th level, a 5th-rank slot at 14th, and a 6th-rank slot at 16th.
+id: expert-druid-spellcasting
+level: 12
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-druid-spellcasting
+- kind: training
+  statistic: nature
+  rank: master
+spellcasting:
+  extend:
+    source: druid-dedication
+    slots:
+    - level: 12
+      rank: 4
+      count: 1
+    - level: 14
+      rank: 5
+      count: 1
+    - level: 16
+      rank: 6
+      count: 1
+    proficiencyIncreases:
+    - level: 12
+      rank: expert
+category: archetype
+presentation:
+  name: Expert Druid Spellcasting
+  slug: expert-druid-spellcasting
+  description: |-
+    You gain the expert spellcasting benefits.

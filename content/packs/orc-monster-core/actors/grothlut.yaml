@@ -1,0 +1,60 @@
+# generated
+# Monster Core p. 152. Printed statistics; what no member carries is in the description as the printed line.
+id: grothlut
+level: 3
+traits:
+- aberration
+- mindless
+attributes:
+  strength: 4
+  dexterity: -2
+  constitution: 4
+  intelligence: -5
+  wisdom: 0
+  charisma: -3
+statistics:
+  perception: 5
+  armorClass: 17
+  fortitude: 11
+  reflex: 5
+  will: 7
+  athletics: 11
+speedFeet: 20
+maximumHitPoints: 50
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- acid
+- mental
+- effectTrait: mental
+strikes:
+- key: claw
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+- key: digestive-spew
+  attackModifier: 7
+  effectTraits:
+  - acid
+  rangeIncrementFeet: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: acid
+  damageModifier: 0
+grants:
+- kind: feature
+  value: grothlut-disgusting-demise
+- kind: action
+  value: grothlut-piteous-moan
+presentation:
+  name: Grothlut
+  slug: grothlut
+  description: |-
+    **Ranged** [one-action] digestive spew +7 (acid, range increment 15 feet, splash), **Damage** 2d6 acid damage plus 1d6 acid splash damage

@@ -1,0 +1,24 @@
+# Player Core 2 p. 141. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared.
+# The oracle prerequisite is the class or the oracle dedication, so the archetype's feats reach it.
+id: quickened-casting-oracle
+level: 10
+traits:
+- concentrate
+- oracle
+- spellshape
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+category: class
+presentation:
+  name: Quickened Casting
+  slug: quickened-casting-oracle
+  description: |-
+    **Frequency** once per day
+
+    If your next action is to cast an oracle cantrip or an oracle spell that is at least 2 ranks lower than your highest-rank oracle spell slot, reduce the number of actions to cast it by 1 (minimum 1 action).

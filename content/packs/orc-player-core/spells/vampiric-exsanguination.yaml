@@ -1,0 +1,34 @@
+# Player Core p. 365. Carried for spell lists, builds, and its stat-block text: the cast reports `vampiric-
+# exsanguination` to the host, which runs the spell.
+id: vampiric-exsanguination
+rank: 6
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- death
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: cone
+  sizeFeet: 30
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: vampiric-exsanguination
+presentation:
+  name: Vampiric Exsanguination
+  slug: vampiric-exsanguination
+  description: |-
+    You draw in the blood and life force of other creatures through your outstretched arms. You deal 12d6 void damage to living creatures in the area with a basic Fortitude save.
+
+    You gain temporary Hit Points equal to half the damage a single creature takes from this spell; calculate these temporary Hit Points using the creature that took the most damage. You lose any remaining temporary Hit Points after 1 minute.
+
+    **Heightened (+1)** The damage increases by 2d6.

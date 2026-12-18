@@ -1,0 +1,39 @@
+id: human
+traits:
+- human
+- humanoid
+creatureTraits:
+- human
+- humanoid
+hitPoints: 8
+size: medium
+speedFeet: 25
+boosts: []
+languages:
+- common
+choices:
+- name: humanFreeBoosts
+  kind: attribute
+  count: 2
+  applies: boost
+- name: humanLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 1
+    minimum: 1
+  applies: language
+  options:
+  - draconic
+  - dwarven
+  - elven
+  - fey
+  - gnomish
+  - goblin-language
+  - halfling-language
+  - orcish
+presentation:
+  name: Human
+  slug: human

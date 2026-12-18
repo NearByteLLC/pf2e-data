@@ -1,0 +1,23 @@
+# Player Core 2 p. 125. Grants the action.
+id: reflexive-stance
+level: 12
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+grants:
+- kind: action
+  value: reflexive-stance-action
+category: class
+presentation:
+  name: Reflexive Stance
+  slug: reflexive-stance
+  description: |-
+    **Trigger** You roll initiative.
+
+    You enter a stance without a thought. Use an action that has the stance trait.

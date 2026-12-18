@@ -1,0 +1,16 @@
+# Player Core p. 416. The engine has no Drop Prone of its own, so the action executes: the acting actor gains prone.
+id: drop-prone
+cost:
+  kind: actions
+  amount: 1
+traits:
+- move
+effects:
+- kind: applyCondition
+  condition: prone
+  recipient: actor
+presentation:
+  name: Drop Prone
+  slug: drop-prone
+  description: |-
+    You fall prone.

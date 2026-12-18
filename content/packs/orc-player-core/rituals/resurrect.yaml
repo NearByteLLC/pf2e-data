@@ -1,0 +1,170 @@
+# Player Core p. 394. A rank-5 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (p. 389). The engine runs the resurrection: a success returns the
+# target with 1 Hit Point and leaves it clumsy 1, drained 1, and enfeebled 1 for a week, and a critical success
+# restores its Hit Points in full. The target is of 10th level at most at the base rank. The cost is 75 gp for each
+# level of the target; each higher rank raises the base cost, the level limit, and from the 7th the secondary casters.
+# The text’s one deity name and the plane it names are carried as the setting slots `death-deity` and
+# `realm-of-the-dead` (eng/setting-terms.yaml). Not declared: the critical
+# success’s week of +1 status bonus and the lasting change, the spells and pool points the target keeps or loses, that
+# the week’s conditions cannot be removed, how recently the target must have died and how much of the body is needed
+# at each rank, the casters’ minimum level, and the critical failure, which the GM narrates.
+id: resurrect
+rank: 5
+traits:
+- uncommon
+- healing
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 75
+  currency: gp
+  consumed: true
+  scaling:
+  - targetLevel
+primaryCaster:
+  proficiency: expert
+  skills:
+  - religion
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - medicine
+- skills:
+  - society
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 10
+targetLevelLimit: 10
+target:
+  kind: creature
+  count: 1
+outcomes:
+  criticalSuccess:
+  - kind: resurrect
+    amount: full
+    conditions:
+    - dying
+    levelLimit: 10
+  success:
+  - kind: resurrect
+    amount: 1
+    conditions:
+    - dying
+    levelLimit: 10
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: days
+      amount: 7
+  - kind: applyCondition
+    condition: drained
+    value: 1
+    duration:
+      kind: days
+      amount: 7
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: days
+      amount: 7
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+heightening:
+- rank: 6
+  targetLevelLimit: 12
+- rank: 6
+  cost:
+    kind: material
+    amount: 125
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 7
+  targetLevelLimit: 14
+- rank: 7
+  cost:
+    kind: material
+    amount: 200
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 7
+  secondaryCasters: 4
+- rank: 8
+  targetLevelLimit: 16
+- rank: 8
+  cost:
+    kind: material
+    amount: 300
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 8
+  secondaryCasters: 4
+- rank: 9
+  targetLevelLimit: 18
+- rank: 9
+  cost:
+    kind: material
+    amount: 600
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 9
+  secondaryCasters: 8
+- rank: 10
+  targetLevelLimit: 20
+- rank: 10
+  cost:
+    kind: material
+    amount: 1000
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 10
+  secondaryCasters: 16
+presentation:
+  name: Resurrect
+  slug: resurrect
+  slots:
+    realm:
+      id: realm-of-the-dead
+    deity:
+      id: death-deity
+  description: |-
+    **Cast** 1 day; **Cost** gemstones worth a total value of 75 gp × the target’s level; **Secondary Casters** 2
+
+    **Primary Check** Religion (expert); **Secondary Checks** Medicine, Society
+
+    **Range** 10 feet; **Targets** 1 dead creature of up to 10th level
+
+    You attempt to call forth the target’s soul and return it to its body. This requires the target’s body to be present and relatively intact. The target must have died within the past year. If {{slot:deity}} has decided that the target’s time has come or the target doesn’t wish to return, this ritual automatically fails, but you discover this after the successful Religion check and can end the ritual without paying the cost.
+
+    **Critical Success** You resurrect the target. They return to life with full Hit Points and the same spells prepared and points in their pools they had when they died, and still suffering from any long-term debilitations of the old body. The target meets an agent of their deity during the resurrection who inspires them, granting them a +1 status bonus to attack rolls, Perception, saving throws, and skill checks for 1 week. The target is also permanently changed in some way by their time in the afterlife, such as gaining a slight personality shift, a streak of white in the hair, or a strange new birthmark.
+
+    **Success** As critical success, except the target returns to life with 1 Hit Point and no spells prepared or points in any pools, and still is affected by any long-term debilitations of the old body. Instead of inspiring them, the character’s time in {{slot:realm}} has left them temporarily debilitated. The target is clumsy 1, drained 1, and enfeebled 1 for 1 week; these conditions can’t be removed or reduced by any means until the week has passed.
+
+    **Failure** Your attempt is unsuccessful.
+
+    **Critical Failure** Something goes horribly wrong—an evil spirit possesses the body, the body transforms into a special kind of undead, or some worse fate befalls the target.
+
+    **Heightened (6th)** You can resurrect a target of up to 12th level, and the base cost is 125 gp.
+
+    **Heightened (7th)** You can use *resurrect* even with only a small portion of the body; the ritual creates a new body on a success or critical success. The target must have died within the past decade. The ritual requires four secondary casters, each of whom must be at least half the target’s level. The target can be up to 14th level, and the base cost is 200 gp.
+
+    **Heightened (8th)** As 7th rank, but the target can be up to 16th level and the base cost is 300 gp.
+
+    **Heightened (9th)** You can use *resurrect* even without the body as long as you know the target’s name and have touched a portion of its body at any time. The target must have died within the past century, and it doesn’t gain the negative conditions on a success. The ritual requires eight secondary casters, each of whom must be at least half the target’s level. The target can be up to 18th level, and the base cost is 600 gp.
+
+    **Heightened (10th)** As 9th rank, except it doesn’t matter how long ago the target died. The ritual requires 16 secondary casters, each of whom must be at least half the target’s level. The target can be up to 20th level, and the ritual’s base cost is 1,000 gp.

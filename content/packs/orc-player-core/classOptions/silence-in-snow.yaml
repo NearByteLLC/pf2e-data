@@ -1,0 +1,26 @@
+# Player Core pp. 183-184. Sets the witch's spellcasting tradition to primal, trains the patron skill, and grants the
+# lesson's hex. The description carries the patron's entries; the introductory paragraph, which names setting beings, is
+# left out. Also grants the spell the familiar learns with
+# the initial lesson, which the class's store prepares from without holding it. Not declared: the patron's familiar ability,
+# which the host applies.
+id: silence-in-snow
+grants:
+- kind: proficiency
+  value: nature
+- kind: spell
+  value: clinging-ice
+- kind: spell
+  value: gust-of-wind
+class: witch
+choice: patron
+spellcasting:
+  tradition: primal
+presentation:
+  name: Silence in Snow
+  slug: silence-in-snow
+  description: |-
+    **Spell List** primal; **Patron Skill** Nature
+
+    **Lesson of Winter’s Chill** Your patron taught you the power of winter firsthand by subjecting you to frost and snow. You learn the *clinging ice* hex cantrip and your familiar learns *gust of wind.*
+
+    **Familiar of Freezing Rime** Your familiar is cold to the touch, its breath always visible. When you Cast or Sustain a hex, you can cause ice to form in a 5-foot burst centered on a square of your familiar’s space. Those squares are difficult terrain until the start of your next turn.

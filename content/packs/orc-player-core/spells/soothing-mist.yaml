@@ -1,0 +1,31 @@
+# Player Core p. 383. Carried for spell lists, builds, and its stat-block text: the cast reports `soothing-mist` to the
+# host, which runs the spell.
+id: soothing-mist
+rank: 2
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- healing
+- manipulate
+- ranger
+- vitality
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+effects:
+- kind: reportInformation
+  topic: soothing-mist
+presentation:
+  name: Soothing Mist
+  slug: soothing-mist
+  description: |-
+    **Targets** 1 willing living creature or 1 undead creature
+
+    You call forth a magical mist that envelops a creature. The mist restores 2d8 Hit Points to a target living creature and ends one source of persistent acid, bleed, fire, poison, or void damage affecting it. If the creature is taking persistent damage from multiple sources, you select which one is removed. Against an undead target, you deal 2d8 vitality damage (basic Fortitude save); if it fails the save, it also takes 2 persistent vitality damage.
+
+    **Heightened (+1)** The amount of healing (or damage to an undead target) increases by 1d8, and the persistent vitality damage to an undead creature increases by 1.

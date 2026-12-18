@@ -1,0 +1,50 @@
+# Player Core p. 319. Acid damage in a 5-foot burst with a basic Reflex save; a critical failure adds persistent acid
+# damage, declared as d1 dice because the amount is flat.
+id: caustic-blast
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- acid
+- cantrip
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+area:
+  kind: burst
+  sizeFeet: 5
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      above: 1
+      every: 2
+      plus: 1
+    sides: 8
+  damageType: acid
+outcomes:
+  criticalFailure:
+  - kind: persistentDamage
+    damage:
+      flat:
+        of: castRank
+        above: 1
+        every: 2
+        plus: 1
+    damageType: acid
+presentation:
+  name: Caustic Blast
+  slug: caustic-blast
+  description: |-
+    You fling a large glob of acid that immediately detonates, spraying nearby creatures. Creatures in the area take {{effects.0.damage|1d8}} acid damage with a basic Reflex save; on a critical failure, the creature also takes {{outcomes.criticalFailure.0.damage|1}} persistent acid damage.
+
+    **Heightened (+2)** The initial damage increases by 1d8, and the persistent damage on a critical failure increases by 1.

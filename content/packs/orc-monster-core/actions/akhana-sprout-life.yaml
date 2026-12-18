@@ -1,0 +1,30 @@
+# generated
+# Monster Core p. 10. Akhana: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: akhana-sprout-life
+cost:
+  kind: actions
+  amount: 2
+traits:
+- concentrate
+- divine
+- plant
+- vitality
+area:
+  kind: burst
+  sizeFeet: 5
+rangeFeet: 100
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 32
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 7
+      sides: 6
+presentation:
+  name: Sprout Life
+  slug: akhana-sprout-life
+  description: |-
+    A 5-foot burst within 100 feet fills with simple life appropriate to the environment. The newly forged animals bite those in the area for 7d6 piercing damage with a DC 32 basic Reflex save. The akhana can also have fungus or plants choke the area, even floating ones in the sky, creating difficult terrain. The created life lives or dies normally after its creation.

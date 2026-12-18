@@ -1,0 +1,23 @@
+id: toughness
+level: 1
+traits:
+- general
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value:
+    of: level
+    times: 1
+    minimum: 1
+ruleExceptions:
+- key: recovery-check-dc
+  value: -1
+  scope:
+    kind: everything
+category: general
+presentation:
+  name: Toughness
+  slug: toughness
+  description: |-
+    Your body can withstand more punishment than most before succumbing. Increase your maximum Hit Points by your level. You reduce the DC of recovery checks by 1 (page 411).

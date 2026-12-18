@@ -1,0 +1,96 @@
+# Player Core 2 p. 93. The Redemption champion's reaction. Offered when the ally and the enemy that damages it are both in
+# the champion's aura (`withinAura` on the champion's aura, so Expand Aura widens it; the 30-foot range is the widest the
+# aura reaches). Declares the enemy's choice (a `choice` the enemy that dealt the damage answers, ADR 0321, whose program
+# keeps that enemy across the pause, ADR 0322): to repent, which leaves the ally unharmed (the engine has no member that
+# negates pending damage outright, so this is a pending resistance to all damage of 1000, which no damage reaches), or to refuse, which gives the ally resistance to all damage against the triggering damage equal to 2 + the
+# champion's level (the engine's pending resistance, ADR 0317) and makes the enemy enfeebled 2 until the end of its next
+# turn; and the relentless benefit (on a refusal, persistent spirit damage equal to the Charisma modifier on the enemy, a
+# `when` branch on the relentless reaction inside the option; the amount is at least 1, because a damage amount must
+# provably be at least 1, so a Charisma modifier of +0 or less, which would deal none, deals 1). Not declared: that an
+# enemy that is mindless or otherwise unable to repent must refuse (the choice is offered to it whatever it is); that the
+# enfeebled condition applies after the damage (it applies as the reaction resolves, and the damage is already rolled); and
+# the exalted benefit (the champion can grant the resistance, reduced by 2, to themselves and every ally in the aura: a
+# reaction's program has one target, so a benefit for each creature in the aura is not declared).
+id: glimpse-of-redemption
+cost:
+  kind: reaction
+traits:
+- champion
+- divine
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: ally
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventTarget
+    - kind: eventSource
+      is: enemy
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventSource
+target:
+  kind: ally
+  count: 1
+rangeFeet: 30
+effects:
+- kind: choice
+  choice: glimpseOfRedemption
+  chooser: eventSource
+  options:
+  - id: repent
+    effects:
+    - kind: modify
+      fact: resistance
+      key: all
+      mode: atLeast
+      value: 1000
+  - id: refuse
+    effects:
+    - kind: modify
+      fact: resistance
+      key: all
+      mode: atLeast
+      value:
+        of: level
+        plus: 2
+        minimum: 1
+    - kind: applyCondition
+      condition: enfeebled
+      value: 2
+      duration:
+        kind: untilEndOfNextTurn
+        anchor: bearer
+      recipient: eventSource
+    - kind: when
+      subject: actor
+      when:
+        kind: feat
+        feat: relentless-reaction
+      effects:
+      - kind: persistentDamage
+        damage:
+          flat:
+            of:
+              attribute: charisma
+            minimum: 1
+        damageType: spirit
+        recipient: eventSource
+presentation:
+  name: Glimpse of Redemption
+  slug: glimpse-of-redemption
+  description: |-
+    **Trigger** An enemy damages your ally, and both are in your champion’s aura
+
+    Your enemy hesitates under the weight of sin as visions of redemption play in their mind’s eye. The enemy must choose to repent or refuse, with the following effects. If the enemy is mindless or otherwise unable to repent, use the refuse result.
+
+    - **Repent** The ally is unharmed by the triggering damage.
+    - **Refuse** The ally gains resistance to all damage against the triggering damage equal to 2 + your level. After the damaging effect is applied, the enemy becomes enfeebled 2 until the end of its next turn.
+
+    **Relentless Reaction (9th Level)** If the enemy refuses, it takes persistent spirit damage equal to your Charisma modifier.
+
+    **Exalted Reaction (11th Level)** If the enemy refuses, you can choose to grant the resistance to yourself and all allies in your champion’s aura, including the triggering ally. If you do, the resistance is reduced by 2 for all.

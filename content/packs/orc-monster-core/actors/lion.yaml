@@ -1,0 +1,64 @@
+# generated
+# Monster Core p. 50. Printed statistics; what no member carries is in the description as the printed line.
+id: lion
+level: 3
+size: large
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: -4
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 9
+  reflex: 10
+  will: 7
+  acrobatics: 8
+  athletics: 9
+  stealth: 10
+speedFeet: 30
+maximumHitPoints: 45
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - grab
+- key: claw
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: lion-pack-attack
+- kind: action
+  value: lion-pounce
+- kind: feature
+  value: lion-sneak-attack
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Lion
+  slug: lion

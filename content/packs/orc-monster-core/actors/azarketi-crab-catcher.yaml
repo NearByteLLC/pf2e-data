@@ -1,0 +1,69 @@
+# generated
+# Monster Core p. 31. Printed statistics; what no member carries is in the description as the printed line.
+id: azarketi-crab-catcher
+level: 0
+traits:
+- amphibious
+- azarketi
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 6
+  reflex: 9
+  will: 3
+  athletics: 4
+  diplomacy: 3
+  nature: 3
+  stealth: 5
+  survival: 5
+  lore:
+  - subject: Underwater
+    value: 4
+speedFeet: 25
+maximumHitPoints: 15
+languages:
+- alghollthu-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 7
+  damageModifier: 2
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 7
+  damageModifier: 2
+grants:
+- kind: feature
+  value: azarketi-crab-catcher-hydration
+- kind: action
+  value: azarketi-crab-catcher-swim-away
+presentation:
+  name: Azarketi Crab Catcher
+  slug: azarketi-crab-catcher
+  description: |-
+    **Skills** Athletics +4 (+6 to Swim)
+
+    **Skills** Stealth +5 (+7 underwater)
+
+    **Items** crab cage, sack
+
+    **Speed** swim 25 feet

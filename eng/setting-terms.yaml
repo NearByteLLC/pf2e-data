@@ -1,0 +1,386 @@
+# Setting terms and the neutral slots that stand in for them in every ORC pack.
+#
+# The printed names below belong to their owner's game setting (for Player Core, Paizo Inc.) and are Reserved
+# Material. They are listed here only so that the export gate can keep them out of the packs, so that every pack
+# uses the same slot for the same printed name, and so that a game's author can find the printed material a slot
+# stands for and write a replacement that suits their own setting. This file licenses nothing, grants no right to use
+# any term in it, is not part of any pack or export, and is not ORC Licensed Material.
+#
+# One entry per slot:
+#   slot      the neutral id packs and game configurations use; it names what the thing is, never the printed name
+#   kind      organization, region, settlement, plane, language, people, deity, or other; a deity is listed only
+#             when a carried entry names it
+#   fallback  the generic phrase a description reads as when a game supplies no replacement
+#   terms     the printed name and its other forms (plural, adjective, demonym); the scan refuses each of them
+#   unscannedTerms  a printed name that is an ordinary word, which the scan would refuse in ordinary text; it is
+#             recorded for the mapping and screened by hand (optional; an entry lists terms, unscannedTerms, or both)
+#   sources   where the name is printed, by book and page; no description of it, which would be setting lore
+#
+# A term lives here or in reserved-terms.txt, never both. A name that only appears in lore the packs do not carry
+# stays in reserved-terms.txt; it moves here, with a slot, the first time a stat block refers to it.
+slots:
+- slot: assassin-order
+  kind: organization
+  fallback: an order of assassins
+  terms:
+  - Red Mantis
+  sources:
+  - book: Player Core
+    pages: [280]
+- slot: fey-plane
+  kind: plane
+  fallback: the fey realm
+  terms:
+  - First World
+  sources:
+  - book: Player Core
+    pages: [51, 52, 53]
+  - book: Player Core 2
+    pages: [53]
+- slot: shadow-plane
+  kind: plane
+  fallback: the plane of shadow
+  terms:
+  - Netherworld
+  sources:
+  - book: Player Core
+    pages: [339, 356, 364]
+  - book: Player Core 2
+    pages: [270]
+- slot: realm-of-the-dead
+  kind: plane
+  fallback: the realm of the dead
+  terms:
+  - Boneyard
+  sources:
+  - book: Player Core
+    pages: [352, 395]
+  - book: Monster Core
+    pages: [274, 275, 276, 277]
+  - book: Player Core 2
+    pages: [49, 53]
+- slot: vitality-plane
+  kind: plane
+  fallback: the plane of vitality
+  terms:
+  - Creation’s Forge
+  - "Creation's Forge"
+  - Forge of Creation
+  sources:
+  - book: Player Core
+    pages: [366]
+  - book: Player Core 2
+    pages: [247]
+- slot: druid-language
+  kind: language
+  fallback: the druids’ secret language
+  terms:
+  - Wildsong
+  sources:
+  - book: Player Core
+    pages: [124, 126, 218]
+  - book: Monster Core
+    pages: [60]
+- slot: orc-hold-diplomacy
+  kind: organization
+  fallback: an orc hold
+  terms:
+  - Burning Sun
+  sources:
+  - book: Player Core
+    pages: [72]
+- slot: orc-hold-survival
+  kind: organization
+  fallback: an orc hold
+  terms:
+  - Death’s Head
+  - "Death's Head"
+  sources:
+  - book: Player Core
+    pages: [72]
+- slot: orc-hold-religion
+  kind: organization
+  fallback: an orc hold
+  terms:
+  - Defiled Corpse
+  sources:
+  - book: Player Core
+    pages: [72]
+- slot: orc-hold-intimidation
+  kind: organization
+  fallback: an orc hold
+  terms:
+  - Empty Hand
+  sources:
+  - book: Player Core
+    pages: [72]
+- slot: otherworldly-language
+  kind: language
+  fallback: the language of otherworldly creatures
+  terms:
+  - Aklo
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [13, 63, 73, 84, 85, 90]
+- slot: giant-language
+  kind: language
+  fallback: the language of giants
+  terms:
+  - Jotun
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [38, 70, 71, 121, 124, 125]
+- slot: wood-elemental-language
+  kind: language
+  fallback: the language of wood elementals
+  terms:
+  - Muan
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [156, 158, 245, 247]
+- slot: undead-language
+  kind: language
+  fallback: the language of the undead
+  terms:
+  - Necril
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [82, 95, 113, 114, 116, 134]
+- slot: earth-elemental-language
+  kind: language
+  fallback: the language of earth elementals
+  terms:
+  - Petran
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [35, 108, 109, 118, 135, 142]
+- slot: fire-elemental-language
+  kind: language
+  fallback: the language of fire elementals
+  terms:
+  - Pyric
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [77, 112, 113, 114, 144, 145]
+- slot: underground-common-language
+  kind: language
+  fallback: the common language of the underground
+  terms:
+  - Sakvroth
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [13, 49, 84, 85, 90, 106]
+- slot: shadow-language
+  kind: language
+  fallback: the language of shadow creatures
+  terms:
+  - Shadowtongue
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [110, 111, 112, 123, 168]
+- slot: air-elemental-language
+  kind: language
+  fallback: the language of air elementals
+  terms:
+  - Sussuran
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [65, 111, 112, 137, 140, 141]
+- slot: metal-elemental-language
+  kind: language
+  fallback: the language of metal elementals
+  terms:
+  - Talican
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [156, 158]
+- slot: water-elemental-language
+  kind: language
+  fallback: the language of water elementals
+  terms:
+  - Thalassic
+  sources:
+  - book: Player Core
+    pages: [89]
+  - book: Monster Core
+    pages: [12, 13, 30, 126, 147, 148]
+- slot: catfolk-language
+  kind: language
+  fallback: the language of catfolk
+  terms:
+  - Amurrun
+  sources:
+  - book: Monster Core
+    pages: [52]
+- slot: devil-plane
+  kind: plane
+  fallback: the plane of devils
+  unscannedTerms:
+  - Hell
+  sources:
+  - book: Monster Core
+    pages: [90, 92, 112, 113, 114]
+- slot: archon-plane
+  kind: plane
+  fallback: the plane of archons
+  unscannedTerms:
+  - Heaven
+  sources:
+  - book: Monster Core
+    pages: [114, 115, 116, 237]
+- slot: aeon-plane
+  kind: plane
+  fallback: the plane of aeons
+  unscannedTerms:
+  - Axis
+  sources:
+  - book: Monster Core
+    pages: [8, 9, 10]
+- slot: demon-plane
+  kind: plane
+  fallback: the plane of demons
+  terms:
+  - Outer Rifts
+  sources:
+  - book: Monster Core
+    pages: [267, 338]
+  - book: Player Core 2
+    pages: [263]
+- slot: hobgoblin-life-energy
+  kind: other
+  fallback: the hobgoblin life energy
+  terms:
+  - Cantorian
+  sources:
+  - book: Player Core 2
+    pages: [14, 15]
+- slot: soul-path
+  kind: other
+  fallback: the path of departed souls
+  terms:
+  - River of Souls
+  sources:
+  - book: Monster Core
+    pages: [262]
+- slot: death-deity
+  kind: deity
+  fallback: the deity who judges the dead
+  terms:
+  - Pharasma
+  sources:
+  - book: Player Core
+    pages: [352, 392, 394]
+  - book: Monster Core
+    pages: [195, 241]
+  - book: Player Core 2
+    pages: [253, 266, 269]
+- slot: sun-deity
+  kind: deity
+  fallback: a deity of the sun
+  terms:
+  - Sarenrae
+  sources:
+  - book: Player Core
+    pages: [392]
+  - book: Player Core 2
+    pages: [253]
+- slot: self-perfection-deity
+  kind: deity
+  fallback: a deity of self-perfection
+  terms:
+  - Irori
+  sources:
+  - book: Player Core
+    pages: [113]
+- slot: revenge-deity
+  kind: deity
+  fallback: a deity of revenge
+  terms:
+  - Calistria
+  sources:
+  - book: Player Core
+    pages: [360]
+- slot: undeath-deity
+  kind: deity
+  fallback: a deity of undeath
+  terms:
+  - Urgathoa
+  sources:
+  - book: Player Core
+    pages: [361]
+- slot: wealth-deity
+  kind: deity
+  fallback: a deity of wealth
+  terms:
+  - Abadar
+  sources:
+  - book: Player Core
+    pages: [88]
+- slot: hunt-deity
+  kind: deity
+  fallback: a deity of the hunt
+  terms:
+  - Erastil
+  sources:
+  - book: Player Core
+    pages: [284]
+- slot: toil-deity
+  kind: deity
+  fallback: a deity of toil
+  terms:
+  - Droskar
+  sources:
+  - book: Monster Core
+    pages: [203]
+- slot: storm-deity
+  kind: deity
+  fallback: a deity of storms
+  terms:
+  - Hei Feng
+  sources:
+  - book: Player Core 2
+    pages: [33]
+- slot: luck-deity
+  kind: deity
+  fallback: a deity of luck
+  terms:
+  - Desna
+  sources:
+  - book: Monster Core
+    pages: [241]
+- slot: fate-power
+  kind: other
+  fallback: a power of fate
+  terms:
+  - Magdh
+  sources:
+  - book: Monster Core
+    pages: [241]
+- slot: serpentfolk-deity
+  kind: deity
+  fallback: the deity of serpentfolk
+  terms:
+  - Ydersius
+  sources:
+  - book: Monster Core
+    pages: [305]

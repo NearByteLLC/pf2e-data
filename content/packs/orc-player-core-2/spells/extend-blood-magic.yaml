@@ -1,0 +1,27 @@
+# Player Core 2 p. 265. Carried for spell lists, builds, and its stat-block text: the cast reports `extend-blood-magic`
+# to the host, which runs the spell.
+id: extend-blood-magic
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- spellshape
+- sorcerer
+cast:
+  variants:
+  - actions: 1
+effects:
+- kind: reportInformation
+  topic: extend-blood-magic
+presentation:
+  name: Extend Blood Magic
+  slug: extend-blood-magic
+  description: |-
+    You call upon the arcane energy coursing through your blood to extend the magic it grants. If your next action is to Cast a Spell that grants you a blood magic effect that lasts for at least 1 round, you or a target gain the blood magic effect for an additional round. You can have only one extended blood magic effect at a time.

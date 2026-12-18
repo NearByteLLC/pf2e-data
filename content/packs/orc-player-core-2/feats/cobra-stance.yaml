@@ -1,0 +1,24 @@
+# Player Core 2 p. 121. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants
+# its stance action, cobra-stance-action, which carries the stance rule as far as the engine expresses it.
+id: cobra-stance
+level: 4
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+grants:
+- kind: action
+  value: cobra-stance-action
+category: class
+presentation:
+  name: Cobra Stance
+  slug: cobra-stance
+  description: |-
+    You enter a tightly coiled stance, with your hands poised as venomous fangs. While in this stance, the only Strikes you can make are cobra fang unarmed attacks. These deal 1d4 piercing damage; are in the brawling group; and have the agile, deadly d10, finesse, unarmed, and venomous traits.
+
+    While in Cobra Stance, you gain a +1 circumstance bonus to Fortitude saves and your Fortitude DC, and you gain poison resistance equal to half your level.

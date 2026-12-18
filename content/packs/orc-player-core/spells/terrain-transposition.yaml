@@ -1,0 +1,26 @@
+# Player Core p. 384. Carried for spell lists, builds, and its stat-block text: the cast reports `terrain-transposition`
+# to the host, which runs the spell.
+id: terrain-transposition
+rank: 5
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- ranger
+- teleportation
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 90
+effects:
+- kind: reportInformation
+  topic: terrain-transposition
+presentation:
+  name: Terrain Transposition
+  slug: terrain-transposition
+  description: |-
+    You mystically transpose your current location with another. While in a wilderness environment, you transport yourself and items you’re holding to a clear space you can see within range. If you have Favored Terrain and both your startin g and ending position are in your favored terrain, the range increases to 180 feet. If you have an animal companion and it is adjacent to you, you can transport it along with you to an adjacent open space, but if this spell would bring any other creature with you, even in an extradimensional container, the spell is lost.

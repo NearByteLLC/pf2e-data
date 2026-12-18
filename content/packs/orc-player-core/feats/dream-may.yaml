@@ -1,0 +1,48 @@
+# Player Core p. 77. A lineage feat: taken only at 1st level, never retrained, and one to a character. A +2
+# circumstance bonus to saves against sleep effects. Not declared: the bonus against effects that cause or alter
+# dreams, which carry no trait, and the better rest.
+id: dream-may
+level: 1
+traits:
+- changeling
+- lineage
+prerequisites:
+- kind: trait
+  trait: changeling
+limits:
+  uniqueTrait: lineage
+  firstLevelOnly: true
+  retrainable: false
+effects:
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - sleep
+- kind: modify
+  fact: reflex
+  type: circumstance
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - sleep
+- kind: modify
+  fact: will
+  type: circumstance
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - sleep
+category: ancestry
+presentation:
+  name: Dream May
+  slug: dream-may
+  description: |-
+    You are the child of a cuckoo hag, making one of your eyes violet or even black. Your mother’s powers over sleep and dreams have given you a degree of resistance to those effects, granting you a +2 circumstance bonus to all saving throws against sleep effects and effects that cause or alter dreams.
+
+    In addition, sleep is more restorative for you. You regain HP equal to your Constitution modifier × double your level (instead of just × your level), and you reduce any drained and doomed conditions you have by 2 instead of by 1.

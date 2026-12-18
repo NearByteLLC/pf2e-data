@@ -1,0 +1,30 @@
+# Player Core 2 p. 27. Dinosaur form as a 5th-rank innate spell once a day. The tradition is a choice that must match
+# Bone Magic's; the build does not check that.
+id: bone-investiture
+level: 13
+traits:
+- lizardfolk
+prerequisites:
+- kind: trait
+  trait: lizardfolk
+- kind: feat
+  feat: bone-magic
+- kind: feat
+  feat: bone-magic
+choices:
+- name: boneInvestitureTradition
+  kind: tradition
+  options:
+  - occult
+  - primal
+innateSpells:
+- spell: dinosaur-form
+  traditionChoice: boneInvestitureTradition
+  uses: 1
+  heighten:
+    spellRank: 5
+category: ancestry
+presentation:
+  name: Bone Investiture
+  slug: bone-investiture
+  description: You encase yourself in spiritual dinosaur bones to become a Huge dinosaur. You can cast *dinosaur form* on yourself as a 5th-rank innate spell once per day.

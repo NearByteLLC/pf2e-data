@@ -1,0 +1,49 @@
+# Player Core p. 388. Each action count places its own burst of difficult terrain. Not declared: clearing a square with
+# an Interact, and the 4th-rank heightening that hinders flying creatures; the host applies both.
+id: earthworks
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- earth
+- focus
+- manipulate
+- wizard
+cast:
+  variants:
+  - actions: 1
+    effects:
+    - kind: createManifestation
+      manifestation: earthworks-5
+      anchor: caller
+      rangeFeet: 60
+  - actions: 2
+    effects:
+    - kind: createManifestation
+      manifestation: earthworks-10
+      anchor: caller
+      rangeFeet: 60
+  - actions: 3
+    effects:
+    - kind: createManifestation
+      manifestation: earthworks-15
+      anchor: caller
+      rangeFeet: 60
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+presentation:
+  name: Earthworks
+  slug: earthworks
+  description: |-
+    **Range** 60 feet; **Area** 5-foot burst or more
+
+    **Duration** 1 minute
+
+    With a ripple of earth, you raise small barriers from the ground. The ground in the area becomes difficult terrain. The spell’s area is a 5-foot burst if you spent 1 action to cast it, a 10-foot burst if you spent 2 actions, or a 15-foot burst if you spent 3 actions. A creature can Interact to clear the barriers from one 5-foot square adjacent to it.
+
+    **Heightened (4th)** You pull the barriers to float in the air, causing the spell to function as difficult terrain for flying creatures.

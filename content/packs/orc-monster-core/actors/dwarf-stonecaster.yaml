@@ -1,0 +1,82 @@
+# generated
+# Monster Core p. 135. Printed statistics; what no member carries is in the description as the printed line.
+id: dwarf-stonecaster
+level: 4
+traits:
+- dwarf
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 2
+  wisdom: 5
+  charisma: -1
+statistics:
+  perception: 13
+  armorClass: 20
+  fortitude: 11
+  reflex: 8
+  will: 14
+  athletics: 11
+  crafting: 8
+  nature: 12
+  lore:
+  - subject: Dwarven
+    value: 8
+speedFeet: 20
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 10
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: dwarven
+- settingSlot: earth-elemental-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 12
+  damageModifier: 4
+- key: clan-dagger
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  - parry
+  - versatile:
+    - bludgeoning
+grants:
+- kind: action
+  value: dwarf-stonecaster-boulder-roll
+- kind: feature
+  value: dwarf-stonecaster-dwarven-doughtiness
+- kind: action
+  value: dwarf-stonecaster-tremor
+presentation:
+  name: Dwarf Stonecaster
+  slug: dwarf-stonecaster

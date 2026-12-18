@@ -1,0 +1,24 @@
+# Player Core 2 p. 118. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants
+# its stance action, crane-stance-action, which carries the stance rule as far as the engine expresses it.
+id: crane-stance
+level: 1
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+grants:
+- kind: action
+  value: crane-stance-action
+category: class
+presentation:
+  name: Crane Stance
+  slug: crane-stance
+  description: |-
+    **Requirements** You are unarmored.
+
+    Your arms flutter like a crane’s wings. You gain a +1 circumstance bonus to AC, but the only Strikes you can make are crane wing attacks. These deal 1d6 bludgeoning damage; are in the brawling group; and have the agile, finesse, nonlethal, and unarmed traits. While in Crane Stance, reduce the DC for High Jump and Long Jump by 5, and when you Leap, you can move an additional 5 feet horizontally or 2 feet vertically.

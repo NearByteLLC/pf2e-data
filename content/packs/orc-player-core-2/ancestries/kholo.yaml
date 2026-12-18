@@ -1,0 +1,48 @@
+# Player Core 2 p. 17. Uncommon. The language of the undead on the printed list is excluded: it is a setting language
+# with a slot (eng/setting-terms.yaml), and a language choice takes language definitions. Bite is the jaws unarmed
+# attack, in the brawling group.
+id: kholo
+traits: &id001
+- kholo
+- humanoid
+creatureTraits: *id001
+hitPoints: 8
+size: medium
+speedFeet: 25
+boosts:
+- strength
+- intelligence
+flaws:
+- wisdom
+languages:
+- common
+- kholo-language
+choices:
+- name: kholoFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: kholoLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - elven
+  - fey
+  - iruxi-language
+  - orcish
+senses:
+- kind: lowLightVision
+  acuity: precise
+grants:
+- kind: feature
+  value: kholo-bite
+presentation:
+  name: Kholo
+  slug: kholo

@@ -1,0 +1,203 @@
+# generated
+# Monster Core p. 237. Printed statistics; what no member carries is in the description as the printed line.
+id: vicharamuni
+level: 10
+size: large
+traits:
+- uncommon
+- beast
+- holy
+attributes:
+  strength: 5
+  dexterity: 6
+  constitution: 5
+  intelligence: 3
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 22
+  armorClass: 31
+  fortitude: 20
+  reflex: 21
+  will: 22
+  acrobatics: 22
+  athletics: 21
+  deception: 18
+  diplomacy: 21
+  stealth: 20
+  lore:
+  - settingSlot: archon-plane
+    value: 21
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+strikes:
+- key: fangs
+  attackModifier: 22
+  effectTraits:
+  - holy
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - finesse
+- key: tail
+  attackModifier: 22
+  effectTraits:
+  - holy
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  riders:
+  - vicharamuni-coils-of-knowledge
+grants:
+- kind: action
+  value: vicharamuni-coils-of-knowledge
+- kind: action
+  value: greater-constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 8
+        flat: 5
+    dc: 29
+- kind: feature
+  value: vicharamuni-spiritual-venom
+- kind: feature
+  value: vicharamuni-vicharamunivenom
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 29
+  attack: 21
+  cantripRank: 5
+  slots:
+  - rank: 5
+    count: 4
+  - rank: 4
+    count: 4
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: breath-of-life
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: crisis-of-faith
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: protection
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: spirit-link
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+presentation:
+  name: Vicharamuni
+  slug: vicharamuni
+  description: |-
+    **Greater Constrict** [one-action] 3d8+5 bludgeoning, DC 29
+
+    **Melee** [one-action] fangs +22 (finesse, holy, reach 10 feet), **Damage** 3d10+8 piercing plus vicharamuni venom
+
+    **Ranged** [one-action] spit +22 (agile, holy, poison, range increment 30 feet), **Effect** vicharamuni venom

@@ -1,0 +1,35 @@
+# Player Core p. 68. A ranged natural unarmed attack. Its critical rider is a -10-foot circumstance penalty to every
+# Speed until the start of the leshy's next turn, and it adds no critical specialization effect. The book prints no
+# weapon group.
+id: seedpod
+level: 1
+traits:
+- leshy
+prerequisites:
+- kind: trait
+  trait: leshy
+strikes:
+- key: seedpod
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  rangeIncrementFeet: 30
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+  criticalEffects:
+  - kind: modify
+    fact: speed
+    key: all
+    type: circumstance
+    value: -10
+  criticalEffectsDuration:
+    kind: untilStartOfTurn
+  criticalSpecialization: false
+category: ancestry
+presentation:
+  name: Seedpod
+  slug: seedpod
+  description: |-
+    Your body produces a nearly endless supply of hard seedpods. You gain a seedpod ranged unarmed attack with a range increment of 30 feet that deals 1d4 bludgeoning damage. On a critical hit, a seedpod bursts, issuing forth a tangle of vegetation that imposes a –10-foot circumstance penalty on the target’s Speed until the start of your next turn. Seedpods do not add critical specialization effects.

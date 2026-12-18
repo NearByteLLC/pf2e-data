@@ -1,0 +1,21 @@
+# Player Core 2 p. 68. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# alchemist prerequisite also admits the alchemist dedication, whose class feat slots take alchemist feats.
+id: uncanny-bombs
+level: 12
+traits:
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+- kind: feat
+  feat: far-lobber
+category: class
+presentation:
+  name: Uncanny Bombs
+  slug: uncanny-bombs
+  description: |-
+    You lob bombs unerringly, despite obstructions or distance. When you throw an alchemical item with the bomb trait, its range increment increases to 60 feet, you reduce any circumstance bonus to the target’s AC from cover by 1, and you automatically succeed at the flat check when targeting a concealed creature.

@@ -1,0 +1,24 @@
+# Player Core 2 p. 181. Adds a slot and a repertoire spell to the sorcerer archetype's source at every rank but its two
+# highest.
+id: bloodline-breadth
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-sorcerer-spellcasting
+spellcasting:
+  extend:
+    source: sorcerer-dedication
+    slots:
+    - ranksBelowHighest: 2
+      count: 1
+    repertoire:
+    - ranksBelowHighest: 2
+      count: 1
+category: archetype
+presentation:
+  name: Bloodline Breadth
+  slug: bloodline-breadth
+  description: |-
+    Your repertoire expands, and you can cast more spells of your bloodline’s tradition each day. Increase the number of spells in your repertoire and number of spell slots you gain from sorcerer archetype feats by 1 for each spell rank other than your two highest sorcerer spell slots.

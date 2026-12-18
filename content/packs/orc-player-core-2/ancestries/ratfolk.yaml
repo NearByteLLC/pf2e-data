@@ -1,0 +1,53 @@
+# Player Core 2 p. 29. Uncommon. The printed language list also offers two setting languages (the otherworldly language
+# and the common language of the underground); they have setting slots and are left out, since a language choice takes
+# language definitions. The ratfolk language is the one Monster Core carries as `ratfolk-language`. Sharp Teeth is a
+# natural jaws unarmed attack.
+id: ratfolk
+traits:
+- humanoid
+- ratfolk
+creatureTraits:
+- humanoid
+- ratfolk
+hitPoints: 6
+size: small
+speedFeet: 25
+boosts:
+- dexterity
+- intelligence
+flaws:
+- strength
+languages:
+- common
+- ratfolk-language
+choices:
+- name: ratfolkFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: ratfolkLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - dwarven
+  - gnomish
+  - goblin-language
+  - halfling-language
+  - kholo-language
+  - orcish
+grants:
+- kind: feature
+  value: ratfolk-sharp-teeth
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Ratfolk
+  slug: ratfolk

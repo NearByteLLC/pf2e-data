@@ -1,0 +1,59 @@
+# Player Core 2 p. 92. The Justice champion's reaction. Declares that the ally gains resistance to all damage against
+# the triggering damage equal to 2 + the champion's level (the engine's pending resistance, ADR 0317), offered when the
+# ally and the enemy that damages it are both in the champion's aura (`withinAura` on the champion's aura, so Expand
+# Aura widens it; the 30-foot range is the widest the aura reaches), and the melee Strike against the enemy (a trailing
+# Strike that selects among the melee Strikes the champion holds and asks the champion when several qualify, made when the
+# enemy is within that Strike's reach, ADR 0321). Not declared: the relentless benefit (persistent spirit damage when the
+# Strike hits: a reaction's trailing Strike carries no rider for its own hit, and a hit binding cannot tell this Strike
+# from any other), and the exalted benefit (each ally in the aura Strikes the target with a -5 penalty: a reaction's
+# program has one target, so a benefit for each creature in the aura is not declared).
+id: retributive-strike
+cost:
+  kind: reaction
+traits:
+- champion
+- divine
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: ally
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventTarget
+    - kind: eventSource
+      is: enemy
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventSource
+target:
+  kind: ally
+  count: 1
+rangeFeet: 30
+effects:
+- kind: modify
+  fact: resistance
+  key: all
+  mode: atLeast
+  value:
+    of: level
+    plus: 2
+    minimum: 1
+- kind: strike
+  target: enemy
+  mode: melee
+  select: {}
+presentation:
+  name: Retributive Strike
+  slug: retributive-strike
+  description: |-
+    **Trigger** An enemy damages your ally, and both are in your champion’s aura
+
+    You protect your ally and strike your enemy. The ally gains resistance to all damage against the triggering damage equal to 2 + your level. If the enemy is within reach, make a melee Strike against it.
+
+    **Relentless Reaction (9th Level)** If your Strike hits, the target takes persistent spirit damage equal to your Charisma modifier.
+
+    **Exalted Reaction (11th Level)** Each ally in your champion’s aura with the target in their melee reach can spend a reaction to Strike the target with a –5 penalty.

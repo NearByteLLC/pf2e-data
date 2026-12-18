@@ -1,0 +1,30 @@
+# Player Core 2 p. 299. A snare, level 6, price 40 gp. The book prints no usage or Bulk for a snare and says a found
+# snare cannot be collected or sold; the held usage is the schema's required member, not a claim that the snare is
+# carried. Not declared: its trigger, damage, saves, and effects, which are the host's.
+id: nauseating-snare
+category: gear
+level: 6
+price:
+  gold: 40
+usage:
+  kind: held
+  hands: 1
+labels:
+- consumable
+- mechanical
+- poison
+- snare
+- trap
+presentation:
+  name: Nauseating Snare
+  slug: nauseating-snare
+  description: |-
+    You position particularly foul substances to splash over a creature. The first creature to enter the square must attempt a DC 24 Fortitude saving throw.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature becomes sickened 1.
+
+    **Failure** The creature becomes sickened 2.
+
+    **Critical Failure** The creature becomes sickened 3.

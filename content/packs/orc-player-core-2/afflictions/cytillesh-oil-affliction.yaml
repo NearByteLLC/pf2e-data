@@ -1,0 +1,43 @@
+# Player Core 2 p. 292. Cytillesh Oil: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: cytillesh-oil-affliction
+level: 3
+traits:
+- injury
+- poison
+save: fortitude
+dc: 19
+maximumDuration:
+  kind: rounds
+  amount: 4
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 8
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 10
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 8
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Cytillesh Oil
+  slug: cytillesh-oil-affliction

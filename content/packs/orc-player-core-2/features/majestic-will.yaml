@@ -1,0 +1,26 @@
+# Player Core 2 p. 149. The Will master rank is the class's 17th-level row; a success on a Will save becomes a critical
+# success.
+id: majestic-will
+level: 17
+traits:
+- sorcerer
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Majestic Will
+  slug: majestic-will
+  description: |-
+    Your mind and will are tempered by your mastery of magical forces. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.

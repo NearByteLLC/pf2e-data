@@ -1,0 +1,20 @@
+# Player Core 2 p. 156. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared. Not declared: the prerequisite *dispel magic* in your spell repertoire.
+id: interweave-dispel
+level: 14
+traits:
+- sorcerer
+- spellshape
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+category: class
+presentation:
+  name: Interweave Dispel
+  slug: interweave-dispel
+  description: |-
+    You weave dispelling energy into a spell. If your next action is to cast a single-target spell against an enemy, and you either hit the enemy with the spell attack roll or the enemy fails its saving throw, you can cast *dispel magic* on the enemy as a free action, expending a spell slot as normal and targeting one spell effect affecting the enemy.

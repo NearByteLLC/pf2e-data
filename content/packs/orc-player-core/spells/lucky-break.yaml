@@ -1,0 +1,33 @@
+# Player Core p. 376. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `lucky-break` to the host, which runs the spell.
+id: lucky-break
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- fortune
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: savingThrow
+    timing: after
+    filter:
+      kind: eventDegree
+      in:
+      - failure
+effects:
+- kind: reportInformation
+  topic: lucky-break
+presentation:
+  name: Lucky Break
+  slug: lucky-break
+  description: |-
+    **Trigger** You fail, but don’t critically fail, a saving throw.
+
+    Reroll the saving throw and use the better result. You then become temporarily immune for 10 minutes.

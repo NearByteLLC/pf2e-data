@@ -1,0 +1,93 @@
+# generated
+# Monster Core p. 166. Printed statistics; what no member carries is in the description as the printed line.
+id: fire-giant
+level: 10
+size: large
+traits:
+- fire
+- giant
+- humanoid
+attributes:
+  strength: 7
+  dexterity: 0
+  constitution: 5
+  intelligence: 2
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 18
+  armorClass: 31
+  fortitude: 23
+  reflex: 16
+  will: 18
+  athletics: 25
+  crafting: 22
+  intimidation: 23
+  nature: 18
+speedFeet: 25
+maximumHitPoints: 175
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+- settingSlot: fire-elemental-language
+immunities:
+- fire
+weaknesses:
+- type: cold
+  value: 10
+strikes:
+- key: greatsword
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+- key: flame
+  attackModifier: 21
+  effectTraits:
+  - fire
+  - primal
+  rangeIncrementFeet: 120
+  damage:
+    count: 4
+    sides: 6
+  damageType: fire
+  damageModifier: 0
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+    persistent: true
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: fire-giant-flaming-stroke
+presentation:
+  name: Fire Giant
+  slug: fire-giant
+  description: |-
+    **Items** +1 striking greatsword, +1 half plate
+
+    **Ranged** [one-action] flame +21 (fire, primal, range 120 feet), **Damage** 4d6 fire plus 2d6 persistent fire

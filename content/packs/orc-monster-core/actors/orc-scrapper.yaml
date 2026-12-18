@@ -1,0 +1,76 @@
+# generated
+# Monster Core p. 258. Printed statistics; what no member carries is in the description as the printed line.
+id: orc-scrapper
+level: 0
+traits:
+- humanoid
+- orc
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 5
+  reflex: 4
+  will: 2
+  athletics: 5
+  intimidation: 2
+speedFeet: 25
+maximumHitPoints: 18
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: orcish
+startingItems:
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: orc-knuckle-dagger
+  definition:
+    packId: orc-player-core
+    id: orc-knuckle-dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: orc-knuckle-dagger
+  weapon: orc-knuckle-dagger
+  attackModifier: 7
+  damageModifier: 3
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+- key: javelin
+  weapon: javelin
+  attackModifier: 4
+  damageModifier: 3
+grants:
+- kind: action
+  value: ferocity
+presentation:
+  name: Orc Scrapper
+  slug: orc-scrapper
+  description: |-
+    **Items** shoddy breastplate, javelin (3), orc knuckle dagger (2)

@@ -1,0 +1,111 @@
+# generated
+# Monster Core p. 8. Printed statistics; what no member carries is in the description as the printed line.
+id: arbiter
+level: 1
+size: tiny
+traits:
+- aeon
+- monitor
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 5
+  reflex: 7
+  will: 7
+  acrobatics: 9
+  diplomacy: 6
+  stealth: 9
+  lore:
+  - settingSlot: aeon-plane
+    value: 5
+speedFeet: 20
+speeds:
+  fly: 40
+maximumHitPoints: 22
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: empyrean
+- utopian
+startingItems:
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: stowed
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- effectTrait: emotion
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: electricity
+  value: 3
+strikes:
+- key: shortsword
+  attackModifier: 7
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: arbiter-locate-aeon
+- kind: action
+  value: arbiter-electrical-burst
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mending
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+    uses: 1
+presentation:
+  name: Arbiter
+  slug: arbiter
+  description: |-
+    **Perception** locate aeon

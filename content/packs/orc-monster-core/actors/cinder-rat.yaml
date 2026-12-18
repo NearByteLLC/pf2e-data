@@ -1,0 +1,67 @@
+# generated
+# Monster Core p. 144. Printed statistics; what no member carries is in the description as the printed line.
+id: cinder-rat
+level: 3
+size: small
+traits:
+- elemental
+- fire
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 2
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 9
+  reflex: 12
+  will: 6
+  acrobatics: 10
+  stealth: 10
+  survival: 9
+speedFeet: 40
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 5
+- trait: water
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: fire
+  damageModifier: 4
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 4
+    persistent: true
+  traits:
+  - finesse
+grants:
+- kind: feature
+  value: cinder-rat-smoke-vision
+- kind: feature
+  value: cinder-rat-fetid-fumes
+presentation:
+  name: Cinder Rat
+  slug: cinder-rat
+  description: |-
+    **Perception** smoke vision

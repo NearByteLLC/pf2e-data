@@ -1,0 +1,25 @@
+# Player Core p. 77. A +1 circumstance bonus to Will saves against mental effects. Not declared: the critical success on a save against
+# a mental effect that would make the changeling controlled, because no filter reads the condition a save would apply;
+# the host applies it.
+id: called
+level: 5
+traits:
+- changeling
+prerequisites:
+- kind: trait
+  trait: changeling
+effects:
+- kind: modify
+  fact: will
+  type: circumstance
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - mental
+category: ancestry
+presentation:
+  name: Called
+  slug: called
+  description: |-
+    You’ve heard the Call, and by resisting it, you’ve developed a bulwark against effects that target your mind. You gain a +1 circumstance bonus to Will saving throws against mental effects. If you roll a success on your saving throw against a mental effect that would make you controlled, you get a critical success instead.

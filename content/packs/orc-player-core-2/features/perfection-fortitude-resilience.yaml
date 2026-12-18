@@ -1,0 +1,27 @@
+# Player Core 2 p. 117. The failure upgrade of the Fortitude save chosen with the third path to perfection (legendary
+# proficiency is the class option's row). Not declared: half damage on a failed Fortitude save against an effect that
+# deals damage.
+id: perfection-fortitude-resilience
+level: 15
+traits:
+- monk
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - fortitude
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Resilience of Fortitude
+  slug: perfection-fortitude-resilience
+  description: |-
+    When you roll a critical failure on a Fortitude save, you get a failure instead. When you roll a failure on a Fortitude save against an effect that deals damage, you take half damage.

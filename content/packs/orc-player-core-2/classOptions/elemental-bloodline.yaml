@@ -1,0 +1,355 @@
+# Player Core 2 p. 151. Sets the sorcerer's spellcasting tradition to primal, trains Intimidation and Nature, and asks
+# for the elemental influence, which decides the cantrip, 1st-, 3rd-, and 6th-rank sorcerous gift spells (each granted
+# at the level the sorcerer first casts that rank); the other gift spells, the initial bloodline spell, and the blood
+# magic effect are granted whatever the influence. The introductory paragraph is left out. The gift cantrip is a granted
+# spell and joins the known spells, so it does not heighten with the sorcerer's level; it stays a grant because a choice
+# cannot be limited to one influence's cantrip (a cantrip choice would ask for an answer under every influence). Every
+# gift spell is on the primal list or is granted as printed and adopted by the class source. Blood magic (Elemental
+# Fury) is declared for each influence as the free actions `blood-magic-elemental-<influence>-self` (a +2 status bonus
+# to Intimidation checks for 1 round) and `-target` (1 damage per spell rank to a foe, after a hit or a failed save, of
+# the influence's type: air slashing, earth bludgeoning, fire fire, metal piercing, water bludgeoning, wood
+# bludgeoning), offered after Casting a Spell that is one of that influence's sorcerous gifts cast from a spell slot or
+# one of the bloodline spells cast with a Focus Point. Not declared: that the choice is made before the spell resolves
+# (it is offered after the cast), and the target choice against a foe for a gift spell that is carried as text, which
+# makes no attack or save for the engine to read (only the self choice is offered for it); that the damage combines with
+# the spell's own initial damage of its type before weaknesses and resistances (it is dealt as a separate hit); that
+# *elemental form* is limited to the influence's form; the damage type of the bloodline spells, which the influence
+# sets.
+id: elemental-bloodline
+choices:
+- name: elementalInfluence
+  kind: option
+  options:
+  - air
+  - earth
+  - fire
+  - metal
+  - water
+  - wood
+grants:
+- kind: proficiency
+  value: intimidation
+- kind: proficiency
+  value: nature
+- kind: spell
+  value: gale-blast
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: air
+- kind: spell
+  value: tailwind
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: air
+- kind: spell
+  value: scatter-scree
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: earth
+- kind: spell
+  value: pummeling-rubble
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: earth
+- kind: spell
+  value: ignition
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: fire
+- kind: spell
+  value: breathe-fire
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: fire
+- kind: spell
+  value: electric-arc
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: metal
+- kind: spell
+  value: thunderstrike
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: metal
+- kind: spell
+  value: frostbite
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: water
+- kind: spell
+  value: hydraulic-push
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: water
+- kind: spell
+  value: tangle-vine
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: wood
+- kind: spell
+  value: cleanse-cuisine
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: wood
+- kind: spell
+  value: resist-energy
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: wall-of-wind
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: air
+    - kind: level
+      minimum: 5
+- kind: spell
+  value: earthbind
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: earth
+    - kind: level
+      minimum: 5
+- kind: spell
+  value: fireball
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: fire
+    - kind: level
+      minimum: 5
+- kind: spell
+  value: lightning-bolt
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: metal
+    - kind: level
+      minimum: 5
+- kind: spell
+  value: aqueous-orb
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: water
+    - kind: level
+      minimum: 5
+- kind: spell
+  value: wall-of-thorns
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: wood
+    - kind: level
+      minimum: 5
+- kind: spell
+  value: unfettered-movement
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: elemental-form
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: chain-lightning
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: air
+    - kind: level
+      minimum: 11
+- kind: spell
+  value: petrify
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: earth
+    - kind: level
+      minimum: 11
+- kind: spell
+  value: tree-of-seasons
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: fire
+    - kind: level
+      minimum: 11
+- kind: spell
+  value: chain-lightning
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: metal
+    - kind: level
+      minimum: 11
+- kind: spell
+  value: scintillating-safeguard
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: water
+    - kind: level
+      minimum: 11
+- kind: spell
+  value: tangling-creepers
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: elementalInfluence
+      is: wood
+    - kind: level
+      minimum: 11
+- kind: spell
+  value: energy-aegis
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: earthquake
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: wrathful-storm
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: elemental-toss
+- kind: feature
+  value: blood-magic-elemental
+- kind: action
+  value: blood-magic-elemental-wood-self
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: wood
+- kind: action
+  value: blood-magic-elemental-wood-target
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: wood
+- kind: action
+  value: blood-magic-elemental-water-self
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: water
+- kind: action
+  value: blood-magic-elemental-water-target
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: water
+- kind: action
+  value: blood-magic-elemental-metal-self
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: metal
+- kind: action
+  value: blood-magic-elemental-metal-target
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: metal
+- kind: action
+  value: blood-magic-elemental-fire-self
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: fire
+- kind: action
+  value: blood-magic-elemental-fire-target
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: fire
+- kind: action
+  value: blood-magic-elemental-earth-self
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: earth
+- kind: action
+  value: blood-magic-elemental-earth-target
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: earth
+- kind: action
+  value: blood-magic-elemental-air-self
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: air
+- kind: action
+  value: blood-magic-elemental-air-target
+  when:
+    kind: choice
+    name: elementalInfluence
+    is: air
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: primal
+presentation:
+  name: Elemental
+  slug: elemental-bloodline
+  description: |-
+    **Tradition** primal; **Bloodline Skills** Intimidation, Nature
+
+    **Sorcerous Gifts** cantrip: see Elemental Influences below; 1st: see Elemental Influences below; 2nd: *resist energy*; 3rd: see Elemental Influences below; 4th: *unfettered movement*; 5th: *elemental form* (elemental influence only); 6th: see Elemental Influences below; 7th: *energy aegis*; 8th: *earthquake*; 9th: *wrathful storm*
+
+    **Bloodline Spells** initial: *elemental toss*; advanced: *elemental motion*; greater: *elemental blast*
+
+    **Blood Magic—Elemental Fury** Elemental energy wreathes your form and infuses your magic. Either you gain a +2 status bonus to Intimidation checks for 1 round, or a target takes 1 damage per spell rank; this damage type is listed under your elemental influence. If the spell already deals that type of damage, combine it with the spell’s initial damage before determining weaknesses and resistances.
+
+    **Elemental Influences** At 1st level, choose the type of elemental that influenced your bloodline: air, earth, fire, metal, water, or wood. You can’t change this later. You are granted different spells at certain ranks according to this influence.
+
+    - **Air—Sorcerous Gifts** cantrip: *gale blast*; 1st: *tailwind*; 3rd: *wall of wind*; 6th: *chain lightning*; **Blood Magic Damage** slashing
+    - **Earth—Sorcerous Gifts** cantrip: *scatter scree*; 1st: *pummeling rubble*; 3rd: *earthbind*; 6th: *petrify*; **Blood Magic Damage** bludgeoning
+    - **Fire—Sorcerous Gifts** cantrip: *ignition*; 1st: *breathe fire*; 3rd: *fireball*; 6th: *tree of seasons*; **Blood Magic Damage** fire
+    - **Metal—Sorcerous Gifts** cantrip: *electric arc*; 1st: *thunderstrike*; 3rd: *lightning bolt*; 6th: *chain lightning*; **Blood Magic Damage** piercing
+    - **Water—Sorcerous Gifts** cantrip: *frostbite*; 1st: *hydraulic push*; 3rd: *aqueous orb*; 6th: *scintillating safeguard*; **Blood Magic Damage** bludgeoning
+    - **Wood—Sorcerous Gifts** cantrip: *tangle vine*; 1st: *cleanse cuisine*; 3rd: *wall of thorns*; 6th: *tangling creepers*; **Blood Magic Damage** bludgeoning

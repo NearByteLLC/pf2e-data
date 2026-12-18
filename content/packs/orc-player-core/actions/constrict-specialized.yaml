@@ -1,0 +1,17 @@
+# Player Core p. 210. Constrict as a specialized snake uses it, dealing 20. Its `specialized-nimble` and
+# `specialized-savage` entries grant it in place of `constrict`. Carried for its stat-block text: the action reports
+# `constrict-specialized` to the host, which runs it, for the reason `constrict` gives.
+id: constrict-specialized
+cost:
+  kind: actions
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: constrict-specialized
+presentation:
+  name: Constrict
+  slug: constrict-specialized
+  description: |-
+    **Requirements** The snake has a smaller creature grabbed.
+
+    The snake deals 12 bludgeoning damage to the grabbed creature; the creature must attempt a basic Fortitude save against your class DC. If the snake is a specialized animal companion, increase this damage to 20.

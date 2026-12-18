@@ -1,0 +1,121 @@
+# generated
+# Monster Core p. 319. Printed statistics; what no member carries is in the description as the printed line.
+id: sphinx
+level: 8
+size: large
+traits:
+- beast
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 1
+  constitution: 3
+  intelligence: 5
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 18
+  armorClass: 27
+  fortitude: 16
+  reflex: 14
+  will: 19
+  arcana: 17
+  athletics: 18
+  deception: 16
+  diplomacy: 16
+  intimidation: 18
+  occultism: 17
+  lore:
+  - subject: Bardic
+    value: 19
+speedFeet: 35
+speeds:
+  fly: 40
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- sphinx-language
+strikes:
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: sphinx-bardiclore
+- kind: action
+  value: sphinx-clawrake
+- kind: action
+  value: sphinx-pounce
+- kind: feature
+  value: sphinx-riddlers-rune
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 27
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+    uses: 1
+presentation:
+  name: Sphinx
+  slug: sphinx
+  description: |-
+    **Perception** see the unseen
+
+    **Languages** *truespeech*

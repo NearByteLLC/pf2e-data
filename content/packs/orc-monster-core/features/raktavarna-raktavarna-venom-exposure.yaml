@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 286. Raktavarna: exposes a creature its Strike damages.
+id: raktavarna-raktavarna-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: raktavarna-raktavarna-venom
+effects:
+- kind: applyAffliction
+  affliction: raktavarna-raktavarna-venom-affliction
+  recipient: target
+presentation:
+  name: Raktavarna Venom
+  slug: raktavarna-raktavarna-venom-exposure

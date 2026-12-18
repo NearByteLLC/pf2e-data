@@ -1,0 +1,25 @@
+# Player Core p. 383. Carried for spell lists, builds, and its stat-block text: the cast reports `gravity-weapon` to the
+# host, which runs the spell.
+id: gravity-weapon
+rank: 1
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- focus
+- ranger
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: gravity-weapon
+presentation:
+  name: Gravity Weapon
+  slug: gravity-weapon
+  description: |-
+    You build up gravitational force and funnel it into your blows, leading to more powerful attacks with blade and bow alike. On your first weapon Strike each round, you gain a status bonus to damage equal to twice the number of weapon damage dice.

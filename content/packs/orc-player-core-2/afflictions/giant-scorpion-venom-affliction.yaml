@@ -1,0 +1,61 @@
+# Player Core 2 p. 292. Giant Scorpion Venom: its saving throw, DC, onset, maximum duration, and stages, with the
+# damage and conditions each stage applies.
+id: giant-scorpion-venom-affliction
+level: 6
+traits:
+- injury
+- poison
+save: fortitude
+dc: 22
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 10
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Giant Scorpion Venom
+  slug: giant-scorpion-venom-affliction

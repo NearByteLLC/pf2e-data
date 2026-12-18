@@ -1,0 +1,30 @@
+# Player Core 2 p. 45. A lineage feat: selectable only at 1st level, never retrained, and only one lineage. Fixed
+# training in Religion; the build asks for a substitute when it is already trained. +1 circumstance to initiative. Not
+# declared: the restriction on a draconic exemplar.
+id: divine-dragonblood
+level: 1
+traits:
+- dragonblood
+- lineage
+prerequisites:
+- kind: trait
+  trait: dragonblood
+trigger:
+  event: initiative
+  timing: before
+limits:
+  firstLevelOnly: true
+  retrainable: false
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: proficiency
+  value: religion
+category: ancestry
+presentation:
+  name: Divine Dragonblood
+  slug: divine-dragonblood
+  description: You can trace your lineage to a dragon with almost deific powers, such as a diabolic dragon or empyreal dragon. You are blessed with a small bit of divine protection. You gain the trained proficiency rank in Religion. If you would automatically become trained in Religion (from your background or class, for example), you instead become trained in a skill of your choice. In addition, you are endowed quick reactions. You gain a +1 circumstance bonus to initiative rolls. If you choose a draconic exemplar, you must choose a divine dragon.

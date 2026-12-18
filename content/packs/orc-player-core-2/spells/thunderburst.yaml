@@ -1,0 +1,43 @@
+# Player Core 2 p. 261. Carried for spell lists, builds, and its stat-block text: the cast reports `thunderburst` to the
+# host, which runs the spell.
+id: thunderburst
+rank: 3
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- air
+- concentrate
+- focus
+- manipulate
+- oracle
+- sonic
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 100
+area:
+  kind: burst
+  sizeFeet: 20
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: thunderburst
+presentation:
+  name: Thunderburst
+  slug: thunderburst
+  description: |-
+    You create a powerful blast of air and a loud peal of thunder, dealing 2d6 bludgeoning damage and 2d6 sonic damage. Each creature in the area must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and is deafened for 1 minute.
+
+    **Critical Failure** The creature takes double damage and is deafened for 1 hour.
+
+    **Heightened (+2)** Each type of damage increases by 2d6, and the area increases by 5 feet.

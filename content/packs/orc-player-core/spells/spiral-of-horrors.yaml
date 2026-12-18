@@ -1,0 +1,35 @@
+# Player Core p. 388. Carried for spell lists, builds, and its stat-block text: the cast reports `spiral-of-horrors` to
+# the host, which runs the spell.
+id: spiral-of-horrors
+rank: 4
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- aura
+- concentrate
+- emotion
+- fear
+- focus
+- manipulate
+- mental
+- wizard
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: spiral-of-horrors
+presentation:
+  name: Spiral of Horrors
+  slug: spiral-of-horrors
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    Shades and spirits howl and whirl around you in a display that strikes fear into the hearts of all who witness it. Enemies in the area are frightened 1 and can’t reduce their frightened value below 1 for the spell’s duration.

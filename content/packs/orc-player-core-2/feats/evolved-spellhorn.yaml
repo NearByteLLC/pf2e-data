@@ -1,0 +1,40 @@
+# Player Core 2 p. 23. Two chosen arcane spells, each cast once per day as an innate spell, at 1st and 2nd rank. The
+# choice caps the rank and does not test that a spell is common or exactly of that rank; a lower-rank spell is cast at
+# the printed rank.
+id: evolved-spellhorn
+level: 9
+traits:
+- kobold
+prerequisites:
+- kind: trait
+  trait: kobold
+- kind: heritage
+  heritage: spellhorn-kobold
+choices:
+- name: evolvedSpellhornFirst
+  kind: spell
+  spellList:
+    tradition: arcane
+    maxRank: 1
+- name: evolvedSpellhornSecond
+  kind: spell
+  spellList:
+    tradition: arcane
+    maxRank: 2
+innateSpells:
+- choice: evolvedSpellhornFirst
+  tradition: arcane
+  uses: 1
+  heighten:
+    spellRank: 1
+- choice: evolvedSpellhornSecond
+  tradition: arcane
+  uses: 1
+  heighten:
+    spellRank: 2
+category: ancestry
+presentation:
+  name: Evolved Spellhorn
+  slug: evolved-spellhorn
+  description: |-
+    Your inborn arcane power grows. Choose one common 1st-rank arcane spell and one common 2nd-rank arcane spell. You can cast each of these spells once per day as arcane innate spells.

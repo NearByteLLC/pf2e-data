@@ -1,0 +1,33 @@
+# Player Core 2 p. 264. Carried for spell lists, builds, and its stat-block text: the cast reports `dragon-wings` to the
+# host, which runs the spell.
+id: dragon-wings
+rank: 5
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- morph
+- sorcerer
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: dragon-wings
+presentation:
+  name: Dragon Wings
+  slug: dragon-wings
+  description: |-
+    Leathery wings sprout from your back, giving you a fly Speed of 60 feet or your Speed, whichever is faster. If you’re still flying when this spell’s duration would end, you float to the ground, with the effects of *gentle landing*.
+
+    **Heightened (8th)** The duration increases to 10 minutes.

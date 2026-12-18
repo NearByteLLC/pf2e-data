@@ -1,0 +1,27 @@
+# Player Core p. 364. Carried for spell lists, builds, and its stat-block text: the cast reports `truesight` to the
+# host, which runs the spell.
+id: truesight
+rank: 6
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+- revelation
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: truesight
+presentation:
+  name: Truesight
+  slug: truesight
+  description: |-
+    You see things within 60 feet as they actually are. The GM rolls a secret counteract check against any illusion, morph, or polymorph effect in the area, but only for the purpose of determining whether you see through it (for instance, if the check succeeds against a polymorph spell, you can see the creature’s true form, but you don’t end the polymorph spell).

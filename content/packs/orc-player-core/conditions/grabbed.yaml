@@ -1,0 +1,16 @@
+# Player Core p. 444. The grabbed role, off-guard, and immobilized, and a DC 5 flat check that loses a manipulate
+# action. The activity that applies it records the escape DC and ends it when the grabber moves.
+id: grabbed
+valued: false
+grants:
+- off-guard
+- immobilized
+conditionalFlatCheck:
+  baseDc: 5
+  trait: manipulate
+role: grabbed
+presentation:
+  name: Grabbed
+  slug: grabbed
+  description: |-
+    You’re held in place by another creature, giving you the off-guard and immobilized conditions. If you attempt a manipulate action while grabbed, you must succeed at a DC 5 flat check or it is lost; roll the check after spending the action, but before any effects are applied.

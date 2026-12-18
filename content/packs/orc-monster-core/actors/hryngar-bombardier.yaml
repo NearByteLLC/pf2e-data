@@ -1,0 +1,99 @@
+# generated
+# Monster Core p. 203. Printed statistics; what no member carries is in the description as the printed line.
+id: hryngar-bombardier
+level: 1
+traits:
+- dwarf
+- hryngar
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 2
+  intelligence: 3
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 4
+  armorClass: 18
+  fortitude: 7
+  reflex: 8
+  will: 4
+  acrobatics: 6
+  crafting: 6
+  occultism: 6
+  stealth: 6
+  survival: 4
+speedFeet: 20
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: dwarven
+- settingSlot: underground-common-language
+startingItems:
+- key: alchemists-toolkit
+  definition:
+    packId: orc-player-core
+    id: alchemists-toolkit
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: warhammer
+  definition:
+    packId: orc-player-core
+    id: warhammer
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: warhammer
+  weapon: warhammer
+  attackModifier: 4
+  damageModifier: 1
+grants:
+- kind: feature
+  value: hryngar-bombardier-alchemical-grenades
+- kind: feature
+  value: light-blindness
+- kind: action
+  value: hryngar-bombardier-quick-bombardier
+- kind: feature
+  value: saves-vs-magic-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blood-vendetta
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+    uses: atWill
+presentation:
+  name: Hryngar Bombardier
+  slug: hryngar-bombardier
+  description: |-
+    **Ranged** [one-action] alchemical grenade +8 (range increment 20 feet, splash), **Damage** 1d6 acid, cold, or fire plus 1 persistent damage and 1 splash damage of the same type

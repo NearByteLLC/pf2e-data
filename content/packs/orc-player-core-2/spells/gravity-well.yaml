@@ -1,0 +1,36 @@
+# Player Core 2 p. 246. Carried for spell lists, builds, and its stat-block text: the cast reports `gravity-well` to the
+# host, which runs the spell.
+id: gravity-well
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 30
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: gravity-well
+presentation:
+  name: Gravity Well
+  slug: gravity-well
+  description: |-
+    You create a sphere of altered gravity. All creatures and unsecured objects in the area move toward the center, depending on their Reflex saving throws. This follows the rules for forced movement. If there’s not enough space near the center of the sphere, creatures and objects nearer to the center move first, and others move as far as they can without being blocked, up to the amount set by their saving throw outcomes.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature moves 5 feet toward the center.
+
+    **Failure** The creature moves 15 feet toward the center.
+
+    **Critical Failure** The creature moves 30 feet toward the center.

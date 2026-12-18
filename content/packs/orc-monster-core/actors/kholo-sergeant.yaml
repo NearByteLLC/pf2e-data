@@ -1,0 +1,100 @@
+# generated
+# Monster Core p. 209. Printed statistics; what no member carries is in the description as the printed line.
+id: kholo-sergeant
+level: 4
+traits:
+- humanoid
+- kholo
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 12
+  reflex: 10
+  will: 8
+  athletics: 13
+  intimidation: 9
+  stealth: 11
+  survival: 10
+speedFeet: 25
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- kholo-language
+startingItems:
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: scimitar
+  definition:
+    packId: orc-player-core
+    id: scimitar
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: scimitar
+  weapon: scimitar
+  attackModifier: 14
+  damageModifier: 7
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - agile
+- key: composite-shortbow
+  weapon: composite-shortbow
+  attackModifier: 12
+  damageModifier: 4
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: kholo-sergeant-bark-orders
+- kind: feature
+  value: kholo-sergeant-pack-attack
+- kind: feature
+  value: kholo-sergeant-rugged-travel
+presentation:
+  name: Kholo Sergeant
+  slug: kholo-sergeant
+  description: |-
+    **Items** composite shortbow (20 arrows)
+
+    **Ranged** [one-action] composite shortbow +12 (deadly d10, propulsive, range increment 60 feet, reload 0), **Damage** 1d6+4 piercing

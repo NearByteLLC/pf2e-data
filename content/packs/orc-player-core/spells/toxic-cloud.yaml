@@ -1,0 +1,35 @@
+# Player Core p. 363. Carried for spell lists, builds, and its stat-block text: the cast reports `toxic-cloud` to the
+# host, which runs the spell.
+id: toxic-cloud
+rank: 5
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- death
+- manipulate
+- poison
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 20
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: toxic-cloud
+presentation:
+  name: Toxic Cloud
+  slug: toxic-cloud
+  description: |-
+    You conjure a poisonous fog. This functions as *mist*, except the area moves 10 feet away from you each round. A breathing creature that starts its turn in the area takes 6d8 poison damage with a basic Fortitude save. You can Dismiss the spell.
+
+    **Heightened (+1)** The damage increases by 1d8.

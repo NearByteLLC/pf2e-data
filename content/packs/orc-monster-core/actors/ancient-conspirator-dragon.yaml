@@ -1,0 +1,162 @@
+# generated
+# Monster Core p. 112. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-conspirator-dragon
+level: 17
+size: huge
+traits:
+- uncommon
+- dragon
+- occult
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 6
+  intelligence: 6
+  wisdom: 7
+  charisma: 8
+statistics:
+  perception: 30
+  armorClass: 40
+  fortitude: 27
+  reflex: 28
+  will: 32
+  acrobatics: 30
+  athletics: 30
+  deception: 35
+  diplomacy: 33
+  intimidation: 33
+  occultism: 31
+  performance: 35
+  society: 31
+  stealth: 30
+speedFeet: 50
+speeds:
+  climb: 50
+  fly: 200
+maximumHitPoints: 345
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: shadow-language
+- settingSlot: air-elemental-language
+immunities:
+- condition: controlled
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 32
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 17
+  traits:
+  - magical
+- key: claw
+  attackModifier: 32
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 30
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - magical
+- key: mental-blast
+  attackModifier: 31
+  effectTraits:
+  - mental
+  rangeIncrementFeet: 100
+  damage:
+    count: 6
+    sides: 6
+  damageType: mental
+  damageModifier: 6
+grants:
+- kind: action
+  value: ancient-conspirator-dragon-retract-body
+- kind: feature
+  value: ancient-conspirator-dragon-conjure-disguise
+- kind: action
+  value: ancient-conspirator-dragon-detonate-disguise
+- kind: action
+  value: ancient-conspirator-dragon-draconic-frenzy
+- kind: feature
+  value: ancient-conspirator-dragon-draconic-momentum
+- kind: action
+  value: ancient-conspirator-dragon-rushed-transformation
+- kind: action
+  value: ancient-conspirator-dragon-smoke-breath
+- kind: feature
+  value: ancient-conspirator-dragon-sneak-attack
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 41
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 4
+    uses: atWill
+presentation:
+  name: Ancient Conspirator Dragon
+  slug: ancient-conspirator-dragon
+  description: |-
+    **Perception** +32 to Sense Motive
+
+    **Skills** Lore (any one region or settlement) +31
+
+    **Ranged** [one-action] mental blast +31 (mental, range 100 feet), **Damage** 6d6+6 mental

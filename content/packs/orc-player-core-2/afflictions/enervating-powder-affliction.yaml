@@ -1,0 +1,52 @@
+# Player Core 2 p. 292. Enervating Powder: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+id: enervating-powder-affliction
+level: 9
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 28
+onset:
+  kind: minutes
+  amount: 10
+maximumDuration:
+  kind: minutes
+  amount: 6
+stages:
+- effects:
+  - kind: applyCondition
+    condition: fatigued
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 5
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: fatigued
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 6
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: fatigued
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: minutes
+      amount: 1
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Enervating Powder
+  slug: enervating-powder-affliction

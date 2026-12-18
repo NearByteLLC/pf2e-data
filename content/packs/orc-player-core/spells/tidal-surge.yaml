@@ -1,0 +1,28 @@
+# Player Core p. 381. Carried for spell lists, builds, and its stat-block text: the cast reports `tidal-surge` to the
+# host, which runs the spell.
+id: tidal-surge
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: tidal-surge
+presentation:
+  name: Tidal Surge
+  slug: tidal-surge
+  description: |-
+    You call forth a tremendous wave to move the target either in a body of water or on the ground. You move the target up to 10 feet in any direction along the ground or 20 feet through a body of water. An unwilling target can attempt a Fortitude save, and it avoids being moved if it succeeds.

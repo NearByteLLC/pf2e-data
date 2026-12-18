@@ -1,0 +1,17 @@
+# Player Core p. 438. Carried for its stat-block text: the action reports `repeat-a-spell` to the host, which runs it.
+# An exploration activity; the book gives it no length, and the clock cost is the usual 10 minutes of exploration.
+id: repeat-a-spell
+cost:
+  kind: clock
+  minutes: 10
+traits:
+- concentrate
+- exploration
+effects:
+- kind: reportInformation
+  topic: repeat-a-spell
+presentation:
+  name: Repeat a Spell
+  slug: repeat-a-spell
+  description: |-
+    You repeatedly cast the same spell while moving at half speed. Typically, this spell is a cantrip that you want to have in effect in the event a combat breaks out, and it must be one you can cast in 2 actions or fewer. Repeating a spell that requires making complex decisions, such as *figment*, can make you fatigued, as determined by the GM.

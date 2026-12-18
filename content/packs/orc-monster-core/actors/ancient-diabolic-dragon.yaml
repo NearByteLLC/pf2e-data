@@ -1,0 +1,200 @@
+# generated
+# Monster Core p. 114. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-diabolic-dragon
+level: 20
+size: gargantuan
+traits:
+- uncommon
+- divine
+- dragon
+- unholy
+attributes:
+  strength: 10
+  dexterity: 5
+  constitution: 8
+  intelligence: 5
+  wisdom: 7
+  charisma: 8
+statistics:
+  perception: 33
+  armorClass: 44
+  fortitude: 36
+  reflex: 32
+  will: 32
+  acrobatics: 33
+  athletics: 38
+  deception: 34
+  diplomacy: 36
+  intimidation: 34
+  religion: 35
+  society: 33
+  thievery: 33
+  lore:
+  - settingSlot: devil-plane
+    value: 33
+  - subject: Legal
+    value: 35
+speedFeet: 70
+speeds:
+  fly: 180
+maximumHitPoints: 390
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- chthonian
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: undead-language
+- settingSlot: fire-elemental-language
+immunities:
+- fire
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- trait: holy
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 38
+  effectTraits:
+  - fire
+  - unholy
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 18
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+- key: claws
+  attackModifier: 38
+  effectTraits:
+  - fire
+  - unholy
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 18
+  traits:
+  - agile
+  - magical
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - improved-grab
+- key: tail
+  attackModifier: 36
+  effectTraits:
+  - fire
+  - unholy
+  reachFeet: 25
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - magical
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - improved-knockdown
+grants:
+- kind: feature
+  value: ancient-diabolic-dragon-smoke-vision
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 40
+- kind: action
+  value: ancient-diabolic-dragon-hells-sting
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: ancient-diabolic-dragon-diabolic-fire
+- kind: action
+  value: ancient-diabolic-dragon-draconic-frenzy
+- kind: feature
+  value: ancient-diabolic-dragon-draconic-momentum
+- kind: action
+  value: ancient-diabolic-dragon-hellfire-breath
+- kind: feature
+  value: saves-vs-divine-status-2
+- kind: action
+  value: improved-grab
+- kind: action
+  value: improved-knockdown
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 40
+  attack: 32
+  cantripRank: 10
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: falling-stars
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: summon-fiend
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+presentation:
+  name: Ancient Diabolic Dragon
+  slug: ancient-diabolic-dragon
+  description: |-
+    **Perception** smoke vision
+
+    **Frightful Presence** 90 feet, DC 40
+
+    **Divine Innate Spells** *falling stars* (fire only); *summon fiend* (phistophilus only); *interplanar teleport* (self only)

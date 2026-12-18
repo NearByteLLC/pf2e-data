@@ -1,0 +1,33 @@
+# generated
+# Monster Core p. 194. Hell Hound: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: hell-hound-hellfire-breath
+cost:
+  kind: actions
+  amount: 1
+traits:
+- divine
+- fire
+- unholy
+area:
+  kind: cone
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 19
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 4
+      sides: 6
+presentation:
+  name: Hellfire Breath
+  slug: hell-hound-hellfire-breath
+  description: |-
+    The hell hound breathes flames that deal 4d6 fire damage to all creatures in a 15-foot cone (DC 19 basic Reflex save). The hell hound can’t use Hellfire Breath again for 1d4 rounds. If the hell hound would take fire damage or be targeted by a fire effect, their Hellfire Breath recharges.

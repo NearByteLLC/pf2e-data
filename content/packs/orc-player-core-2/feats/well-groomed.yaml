@@ -1,0 +1,31 @@
+# Player Core 2 p. 10. The +2 circumstance bonus to saves against diseases is this feat’s before-save binding; the
+# granted well-groomed-success feature upgrades a success. Not declared: a critical failure becoming a failure when
+# another ability already improves the save.
+id: well-groomed
+level: 5
+traits:
+- catfolk
+prerequisites:
+- kind: trait
+  trait: catfolk
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - disease
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+grants:
+- kind: feature
+  value: well-groomed-success
+category: ancestry
+presentation:
+  name: Well-Groomed
+  slug: well-groomed
+  description: |-
+    You are fastidious about keeping clean. You gain a +2 circumstance bonus to saving throws against diseases. If you roll a success on a saving throw against a disease, you get a critical success instead. If you have a different ability that would improve the save in this way (such as the battle hardened fighter class feature), if you roll a critical failure on the save you get a failure instead.

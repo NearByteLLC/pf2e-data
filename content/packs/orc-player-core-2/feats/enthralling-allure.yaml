@@ -1,0 +1,43 @@
+# Player Core 2 p. 43. Charm as a divine innate spell once a day, at half the level rounded up. Not declared: that its
+# duration and targets do not increase at 4th and 8th rank.
+id: enthralling-allure
+level: 5
+traits:
+- dhampir
+prerequisites:
+- kind: trait
+  trait: dhampir
+innateSpells:
+- spell: charm
+  tradition: divine
+  uses: 1
+  heighten:
+    spellRank:
+      of: level
+      steps:
+      - from: 1
+        value: 1
+      - from: 3
+        value: 2
+      - from: 5
+        value: 3
+      - from: 7
+        value: 4
+      - from: 9
+        value: 5
+      - from: 11
+        value: 6
+      - from: 13
+        value: 7
+      - from: 15
+        value: 8
+      - from: 17
+        value: 9
+      - from: 19
+        value: 10
+      otherwise: 1
+category: ancestry
+presentation:
+  name: Enthralling Allure
+  slug: enthralling-allure
+  description: The powers of domination employed by your progenitors have manifested in you as well. You can cast *charm* as a divine innate spell once per day. Its spell rank is equal to half your level rounded up, but it doesn’t increase its duration or number of targets at 4th and 8th rank.

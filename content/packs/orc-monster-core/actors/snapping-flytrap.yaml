@@ -1,0 +1,85 @@
+# generated
+# Monster Core p. 154. Printed statistics; what no member carries is in the description as the printed line.
+id: snapping-flytrap
+level: 3
+size: large
+traits:
+- mindless
+- plant
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 5
+  intelligence: -5
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 12
+  reflex: 8
+  will: 7
+  athletics: 11
+  stealth: 10
+speedFeet: 15
+maximumHitPoints: 50
+senses:
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+immunities:
+- mental
+- effectTrait: mental
+resistances:
+- type: acid
+  value: 5
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: leaf
+  attackModifier: 11
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 2
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - improved-grab
+grants:
+- kind: action
+  value: snapping-flytrap-quick-capture
+- kind: action
+  value: snapping-flytrap-focused-assault
+- kind: action
+  value: snapping-flytrap-hungry-flurry
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 8
+        flat: 1
+    - damageType: acid
+      damage:
+        count: 1
+        sides: 6
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Snapping Flytrap
+  slug: snapping-flytrap
+  description: |-
+    **Skills** Stealth +10 (+13 in undergrowth)
+
+    **Swallow Whole** [one-action] Medium, 1d8+1 bludgeoning plus 1d6 acid, Rupture 5

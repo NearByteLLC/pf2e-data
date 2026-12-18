@@ -1,0 +1,26 @@
+# Player Core p. 83. A feat of the orc mixed-ancestry heritage. It requires mixed-ancestry-orc, since the heritage's own
+# coined trait is Reserved Material and not carried. Selectable only at 1st level and never retrained.
+id: orc-sight
+level: 1
+traits:
+- orc
+prerequisites:
+- kind: heritage
+  heritage: mixed-ancestry-orc
+- kind: sense
+  minimumLight: lowLight
+limits:
+  firstLevelOnly: true
+  retrainable: false
+grants:
+- kind: sense
+  value: darkvision
+  acuity: precise
+category: ancestry
+presentation:
+  name: Orc Sight
+  slug: orc-sight
+  description: |-
+    Your orc blood grants you the keen vision of your forebears. You gain darkvision, allowing you to see in darkness and dim light just as well as you can in bright light. However, in darkness, you see in black and white only.
+
+    **Special** You can take this feat only at 1st level, and you can’t retrain out of this feat or into this feat.

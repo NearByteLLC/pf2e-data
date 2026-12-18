@@ -1,0 +1,32 @@
+# generated
+# Monster Core p. 146. Air Scamp: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: air-scamp-sirocco-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- air
+- arcane
+area:
+  kind: cone
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 17
+  basic: true
+  damage:
+  - damageType: slashing
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Sirocco Breath
+  slug: air-scamp-sirocco-breath
+  description: |-
+    The air scamp creates cutting winds in a 15-foot cone that deal 2d6 slashing damage to each creature within the area (DC 17 basic Reflex save). A creature that fails its save is also pushed back 10 feet. The air scamp can’t use Sirocco Breath again for 1d4 rounds.

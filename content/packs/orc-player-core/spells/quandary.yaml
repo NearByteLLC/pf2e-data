@@ -1,0 +1,37 @@
+# Player Core p. 351. Carried for spell lists, builds, and its stat-block text: the cast reports `quandary` to the host,
+# which runs the spell.
+id: quandary
+rank: 8
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- extradimensional
+- manipulate
+- teleportation
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: quandary
+presentation:
+  name: Quandary
+  slug: quandary
+  description: |-
+    You transport the target into an extraplanar puzzle room of mysterious origin, locking them there. Once each turn as a single action, the target can attempt an Occultism check, Perception check, or Thievery check against your spell DC to solve the puzzle. Teleportation effects can’t carry the target outside the puzzle room unless they can also traverse the planes, such as *interplanar teleport*. When the spell ends, the target returns to the space it occupied when it was banished, or to the nearest space if the original is now filled.
+
+    **Critical Success** The target solves the puzzle and escapes.
+
+    **Success** The target is on the right path to the solution. If it was already on the right path, it solves the puzzle and escapes.
+
+    **Failure** The target makes no progress toward a solution.
+
+    **Critical Failure** The target makes no progress and, if it was on the right path, it no longer is.

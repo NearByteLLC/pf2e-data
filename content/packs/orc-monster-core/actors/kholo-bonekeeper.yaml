@@ -1,0 +1,132 @@
+# generated
+# Monster Core p. 209. Printed statistics; what no member carries is in the description as the printed line.
+id: kholo-bonekeeper
+level: 3
+traits:
+- humanoid
+- kholo
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 0
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 19
+  fortitude: 8
+  reflex: 6
+  will: 10
+  intimidation: 7
+  medicine: 7
+  religion: 10
+  stealth: 7
+  survival: 8
+speedFeet: 25
+maximumHitPoints: 45
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+- kholo-language
+startingItems:
+- key: falchion
+  definition:
+    packId: orc-player-core
+    id: falchion
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: wooden-religious-symbol
+  definition:
+    packId: orc-player-core
+    id: wooden-religious-symbol
+  placement:
+    kind: stowed
+strikes:
+- key: falchion
+  weapon: falchion
+  attackModifier: 10
+  damageModifier: 3
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: kholo-bonekeeper-pack-attack
+- kind: feature
+  value: kholo-bonekeeper-rugged-travel
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 2
+    count: 4
+  - spell:
+      packId: orc-player-core
+      id: spiritual-armament
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-weapon
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+presentation:
+  name: Kholo Bonekeeper
+  slug: kholo-bonekeeper

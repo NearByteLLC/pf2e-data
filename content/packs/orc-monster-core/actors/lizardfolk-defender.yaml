@@ -1,0 +1,91 @@
+# generated
+# Monster Core p. 226. Printed statistics; what no member carries is in the description as the printed line.
+id: lizardfolk-defender
+level: 1
+traits:
+- humanoid
+- lizardfolk
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 3
+  intelligence: -1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 8
+  reflex: 7
+  will: 5
+  acrobatics: 5
+  athletics: 6
+  survival: 5
+speedFeet: 25
+speeds:
+  swim: 15
+maximumHitPoints: 21
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- iruxi-language
+startingItems:
+- key: flail
+  definition:
+    packId: orc-player-core
+    id: flail
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 1
+strikes:
+- key: flail
+  weapon: flail
+  attackModifier: 8
+  damageModifier: 3
+- key: jaws
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+- key: tail
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+- key: javelin
+  weapon: javelin
+  attackModifier: 7
+  damageModifier: 3
+grants:
+- kind: feature
+  value: lizardfolk-defender-deep-breath
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: feature
+  value: lizardfolk-defender-terrain-advantage
+presentation:
+  name: Lizardfolk Defender
+  slug: lizardfolk-defender
+  description: |-
+    **AC** 18 with shield raised
+
+    **Items** javelin (3), wooden shield (Hardness 3, HP 12, BT 6)

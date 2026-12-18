@@ -1,0 +1,28 @@
+# Player Core p. 218; the basic spellcasting benefits are on p. 215. Adds a 1st-rank slot to the druid archetype's
+# source at 4th level, a 2nd-rank slot at 6th, and a 3rd-rank slot at 8th.
+id: basic-druid-spellcasting
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: druid-dedication
+spellcasting:
+  extend:
+    source: druid-dedication
+    slots:
+    - level: 4
+      rank: 1
+      count: 1
+    - level: 6
+      rank: 2
+      count: 1
+    - level: 8
+      rank: 3
+      count: 1
+category: archetype
+presentation:
+  name: Basic Druid Spellcasting
+  slug: basic-druid-spellcasting
+  description: |-
+    You gain the basic spellcasting benefits.

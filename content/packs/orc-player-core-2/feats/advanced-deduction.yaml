@@ -1,0 +1,26 @@
+# Player Core 2 p. 178. Grants a investigator feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-deduction
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-deduction
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - investigator
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Deduction
+  slug: advanced-deduction
+  description: |-
+    You gain one investigator feat. For the purpose of meeting its prerequisites, your investigator level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another investigator feat.

@@ -1,0 +1,25 @@
+# Player Core 2 p. 73. The instinct’s specialization ability is declared by the Rage action, which reads this feature.
+id: barbarian-weapon-specialization
+level: 7
+traits:
+- barbarian
+effects:
+- kind: modify
+  fact: weaponSpecializationDamage
+  mode: atLeast
+  value:
+    of:
+      rankOf: strike
+    steps:
+    - from: expert
+      value: 2
+    - from: master
+      value: 3
+    - from: legendary
+      value: 4
+    otherwise: 0
+presentation:
+  name: Weapon Specialization
+  slug: barbarian-weapon-specialization
+  description: |-
+    Your rage helps you hit harder. You deal an additional 2 damage with weapons and unarmed attacks in which you have expert proficiency. This damage increases to 3 if you’re a master, and 4 if you’re legendary. You gain your instinct’s specialization ability.

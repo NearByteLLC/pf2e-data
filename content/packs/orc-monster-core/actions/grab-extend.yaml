@@ -1,0 +1,33 @@
+# Monster Core p. 359. The second use of Grab (see `grab`), and the action a monster with Improved Grab still spends:
+# with no check, the grabbed condition the monster applied to one creature lasts to the end of the monster's next turn.
+# Granted beside `grab` and `improved-grab`. The program removes the monster's own hold and applies it again, because
+# applying a turn-anchored condition a second time leaves the first instance's end unchanged. Not declared: that the
+# hold is with an appendage that has Grab, and extending a restrained condition (the target must be grabbed by the
+# monster; the host extends a restraint).
+id: grab-extend
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: creature
+  count: 1
+  where:
+    kind: condition
+    condition: grabbed
+    appliedBy: actor
+effects:
+- kind: removeCondition
+  condition: grabbed
+  appliedBy: actor
+- kind: applyCondition
+  condition: grabbed
+  escapeDc:
+    dcOf: athletics
+  endsWhen: creatorMoves
+  duration:
+    kind: untilEndOfNextTurn
+presentation:
+  name: Grab (extend)
+  slug: grab-extend
+  description: |-
+    The monster can instead use Grab and choose one creature it’s grabbing or restraining with an appendage that has Grab to automatically extend that condition to the end of the monster’s next turn.

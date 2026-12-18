@@ -1,0 +1,15 @@
+# Player Core p. 155. A target standing in difficult terrain is off-guard to the ranger's attacks.
+id: natures-edge
+level: 9
+traits:
+- ranger
+effects:
+- kind: treatAsOffGuard
+  when:
+    kind: targetInDifficultTerrain
+    is: true
+presentation:
+  name: Nature’s Edge
+  slug: natures-edge
+  description: |-
+    You always find the weak points in your foes’ defenses when they’re on unfavorable terrain. Enemies are off-guard to you if they’re in difficult terrain.

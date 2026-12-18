@@ -1,0 +1,67 @@
+# generated
+# Monster Core p. 192. Printed statistics; what no member carries is in the description as the printed line.
+id: halfling-troublemaker
+level: 1
+size: small
+traits:
+- halfling
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 16
+  fortitude: 4
+  reflex: 10
+  will: 7
+  acrobatics: 7
+  athletics: 3
+  deception: 5
+  stealth: 7
+  thievery: 7
+speedFeet: 30
+maximumHitPoints: 18
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: halfling-language
+startingItems:
+- key: filchers-fork
+  definition:
+    packId: orc-player-core
+    id: filchers-fork
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: filchers-fork
+  weapon: filchers-fork
+  attackModifier: 9
+  damageModifier: 1
+- key: filchers-fork-ranged
+  weapon: filchers-fork
+  attackModifier: 9
+  damageModifier: 1
+grants:
+- kind: action
+  value: halfling-troublemaker-graffiti-egg
+- kind: feature
+  value: halfling-troublemaker-keen-eyes
+- kind: feature
+  value: halfling-troublemaker-sneak-attack
+presentation:
+  name: Halfling Troublemaker
+  slug: halfling-troublemaker

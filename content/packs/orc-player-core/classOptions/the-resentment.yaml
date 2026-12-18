@@ -1,0 +1,26 @@
+# Player Core pp. 183-184. Sets the witch's spellcasting tradition to occult, trains the patron skill, and grants the
+# lesson's hex. The description carries the patron's entries; the introductory paragraph, which names setting beings, is
+# left out. Also grants the spell the familiar learns with
+# the initial lesson, which the class's store prepares from without holding it. Not declared: the patron's familiar ability,
+# which the host applies.
+id: the-resentment
+grants:
+- kind: proficiency
+  value: occultism
+- kind: spell
+  value: evil-eye
+- kind: spell
+  value: enfeeble
+class: witch
+choice: patron
+spellcasting:
+  tradition: occult
+presentation:
+  name: The Resentment
+  slug: the-resentment
+  description: |-
+    **Spell List** occult; **Patron Skill** Occultism
+
+    **Lesson of Strength’s Impermanence** Your patron has taught you that power can be taken much more easily that it can be built. You gain the *evil eye* hex cantrip and your familiar learns *enfeeble*.
+
+    **Familiar of Ongoing Misery** Your familiar seems hostile to all creatures other than you, hissing at them if they get too near. When you Cast or Sustain a hex, your familiar can curse a creature within 15 feet of it, prolonging one negative condition of your choice affecting the creature by 1 round. This extension can be applied only once to a given case of a condition. This is a curse effect. This prolongs only conditions with a timed duration (such as “1 round” or “until the end of your next turn”) and doesn’t prevent conditions from being removed by other means.

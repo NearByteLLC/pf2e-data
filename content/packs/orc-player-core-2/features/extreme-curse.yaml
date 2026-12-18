@@ -1,0 +1,17 @@
+# Player Core 2 p. 134. Declares the cursebound condition’s maximum of 4 (the printed text is carried too), so a
+# cursebound ability is refused at cursebound 4.
+id: extreme-curse
+level: 17
+traits:
+- oracle
+effects:
+- kind: modify
+  fact: conditionMaximum
+  key: cursebound
+  mode: atLeast
+  value: 4
+presentation:
+  name: Extreme Curse
+  slug: extreme-curse
+  description: |-
+    You have mastered a precarious balance between the conflicting divine powers of your mystery, allowing you to tolerate a perilous degree of divine curse. The maximum cursebound value you can have increases from cursebound 3 to cursebound 4.

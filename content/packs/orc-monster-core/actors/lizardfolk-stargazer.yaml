@@ -1,0 +1,125 @@
+# generated
+# Monster Core p. 227. Printed statistics; what no member carries is in the description as the printed line.
+id: lizardfolk-stargazer
+level: 2
+traits:
+- humanoid
+- lizardfolk
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 1
+  intelligence: 0
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 7
+  reflex: 6
+  will: 10
+  diplomacy: 4
+  nature: 8
+  stealth: 6
+  survival: 8
+  lore:
+  - subject: Iruxi
+    value: 6
+speedFeet: 25
+speeds:
+  swim: 20
+maximumHitPoints: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- iruxi-language
+startingItems:
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - two-hand: d8
+- key: jaws
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+- key: tail
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: lizardfolk-stargazer-deep-breath
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 18
+  attack: 10
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-body
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: pest-form
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: summon-animal
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+presentation:
+  name: Lizardfolk Stargazer
+  slug: lizardfolk-stargazer

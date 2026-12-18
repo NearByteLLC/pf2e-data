@@ -1,0 +1,81 @@
+# Player Core p. 200. Grants the school's initial focus spell. The curriculum (every cantrip and ranked spell the school lists)
+# is a pair of pools: the extra cantrip and the extra slot at each rank. The store holds one curriculum cantrip and two 1st-rank
+# spells from 1st level, and one spell of each new rank from the level its slots arrive (3rd, 5th, ... 17th), as `stored` rows.
+id: school-of-protean-form
+grants:
+- kind: spell
+  value: scramble-body
+class: wizard
+choice: arcaneSchool
+spellcasting:
+  restrictedPools:
+  - level: 1
+    rank: 0
+    count: 1
+    spells:
+    - gouging-claw
+    - tangle-vine
+    stored:
+    - level: 1
+      rank: 0
+      count: 1
+  - level: 1
+    count: 1
+    everyRank: true
+    spells:
+    - jump
+    - pest-form
+    - spider-sting
+    - enlarge
+    - humanoid-form
+    - feet-to-fins
+    - vampiric-feast
+    - mountain-resilience
+    - vapor-form
+    - elemental-form
+    - toxic-cloud
+    - cursed-metamorphosis
+    - petrify
+    - duplicate-foe
+    - fiery-body
+    - desiccate
+    - monstrosity-form
+    - metamorphosis
+    stored:
+    - level: 1
+      rank: 1
+      count: 2
+    - level: 3
+      rank: 2
+      count: 1
+    - level: 5
+      rank: 3
+      count: 1
+    - level: 7
+      rank: 4
+      count: 1
+    - level: 9
+      rank: 5
+      count: 1
+    - level: 11
+      rank: 6
+      count: 1
+    - level: 13
+      rank: 7
+      count: 1
+    - level: 15
+      rank: 8
+      count: 1
+    - level: 17
+      rank: 9
+      count: 1
+presentation:
+  name: School of Protean Form
+  slug: school-of-protean-form
+  # The printed block names a setting city's academy and a setting nation's institution; the clause is dropped.
+  description: |-
+    The uninitiated often think of wizards as cerebral, focused on their studies more than the body, yet your school of magic taught of the relationship between the two. Your magic focuses on the ways that living matter can be convinced into another shape for a time, allowing you to polymorph a seed into a vine, a human into a beast, or a harmless germ into a deadly toxin.
+
+    **Curriculum** cantrips: *gouging claw*, *tangle vine*; 1st: *jump*, *pest form*, *spider sting*; 2nd: *enlarge*, *humanoid form*; 3rd: *feet to fins*, *vampiric feast*; 4th: *mountain resilience*, *vapor form*; 5th: *elemental form*, *toxic cloud*; 6th: *cursed metamorphosis*, *petrify*; 7th: *duplicate foe*, *fiery body*; 8th: *desiccate*, *monstrosity form*; 9th: *metamorphosis*
+
+    **School Spells** initial: *scramble body*; advanced: *shifting form*

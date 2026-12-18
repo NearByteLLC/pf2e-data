@@ -1,0 +1,30 @@
+# Player Core 2 p. 80. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared: its trigger can now name the Rage activity, but the damage is of the type of the additional damage
+# the Rage chose, which another action cannot read, and its area is a 20-foot emanation of enemies with a basic
+# Fortitude save against the class DC that no declared member ties to that type. The instinct prerequisite is the dragon
+# or spirit instinct, the two that change the damage type of Rage.
+id: scouring-rage
+level: 6
+traits:
+- barbarian
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: barbarian
+  - kind: feat
+    feat: barbarian-dedication
+- kind: any
+  requirements:
+  - kind: classOption
+    classOption: dragon-instinct
+  - kind: classOption
+    classOption: spirit-instinct
+category: class
+presentation:
+  name: Scouring Rage
+  slug: scouring-rage
+  description: |-
+    **Trigger** You Rage.
+
+    You emit a powerful surge of instinctual energy when you unleash your anger. Each enemy within 20 feet takes damage equal to your level (basic Fortitude save against your class DC) of the same type as your additional damage during that Rage.

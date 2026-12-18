@@ -1,0 +1,96 @@
+# generated
+# Monster Core p. 186. Printed statistics; what no member carries is in the description as the printed line.
+id: grindylow
+level: 0
+size: small
+traits:
+- aberration
+- amphibious
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 2
+  intelligence: -1
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 5
+  armorClass: 15
+  fortitude: 6
+  reflex: 7
+  will: 5
+  athletics: 5
+  stealth: 7
+  survival: 5
+speedFeet: 10
+speeds:
+  swim: 25
+maximumHitPoints: 14
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: water-elemental-language
+startingItems:
+- key: spear
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: stowed
+strikes:
+- key: bite
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - finesse
+- key: tentacle
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - trip
+  riders:
+  - grab
+- key: spear
+  attackModifier: 5
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+- key: spear-ranged
+  attackModifier: 7
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - thrown
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: grindylow-clinging-suckers
+- kind: action
+  value: grindylow-jet
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Grindylow
+  slug: grindylow
+  description: |-
+    **Reactive Strike** [reaction] A grindylow gains 1 extra reaction at the start of each of their turns that they can use only to make a Reactive Strike with a tentacle. They can’t use more than one Reactive Strike triggered by the same action or choice.

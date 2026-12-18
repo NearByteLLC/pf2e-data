@@ -1,0 +1,26 @@
+# Player Core p. 183. The proficiency increase is the class's 17th-level row; a successful Will save becomes a critical
+# success.
+id: will-of-the-pupil
+level: 17
+traits:
+- witch
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Will of the Pupil
+  slug: will-of-the-pupil
+  description: |-
+    Communion with your familiar has steeled your mental fortitude. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.

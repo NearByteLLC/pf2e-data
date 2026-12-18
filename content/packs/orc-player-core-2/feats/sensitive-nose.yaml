@@ -1,0 +1,25 @@
+# Player Core 2 p. 18. Imprecise scent with a range of 30 feet; wind is left to the host. Selectable only at 1st level
+# and never retrained.
+id: sensitive-nose
+level: 1
+traits:
+- kholo
+prerequisites:
+- kind: trait
+  trait: kholo
+limits:
+  firstLevelOnly: true
+  retrainable: false
+effects:
+- kind: grantSense
+  sense: scent
+  acuity: imprecise
+  rangeFeet: 30
+category: ancestry
+presentation:
+  name: Sensitive Nose
+  slug: sensitive-nose
+  description: |-
+    Your large black nose isn’t just for show. You can pick up on the faintest scents near you and track them down. You gain imprecise scent with a range of 30 feet.
+
+    **Special** You can take this feat only at 1st level, and you can’t retrain out of this feat or into this feat.

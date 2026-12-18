@@ -1,0 +1,34 @@
+# Player Core 2 p. 248. Carried for spell lists, builds, and its stat-block text: the cast reports `lightning-storm` to
+# the host, which runs the spell.
+id: lightning-storm
+rank: 5
+traditions:
+- primal
+traits:
+- concentrate
+- electricity
+- manipulate
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 20
+duration:
+  kind: sustained
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: lightning-storm
+presentation:
+  name: Lightning Storm
+  slug: lightning-storm
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You create a black, rumbling storm cloud and call down one lightning bolt within the spell’s area. The bolt is a vertical line from the top of the storm cloud to the ground below, dealing 4d12 electricity damage to creatures in the line (basic Reflex save). On subsequent rounds, the first time you Sustain the spell each round, you can call another lightning bolt within the area. If you Cast this Spell outdoors, you can create two nonoverlapping clouds instead of one, though you can still call down only one bolt per turn.
+
+    **Heightened (+2)** The damage of each bolt increases by 1d12.

@@ -1,0 +1,113 @@
+# generated
+# Monster Core p. 244. Printed statistics; what no member carries is in the description as the printed line.
+id: naiad
+level: 1
+traits:
+- amphibious
+- fey
+- nymph
+- water
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 0
+  intelligence: 1
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 6
+  armorClass: 14
+  fortitude: 3
+  reflex: 6
+  will: 8
+  acrobatics: 6
+  athletics: 3
+  diplomacy: 7
+  nature: 6
+  stealth: 6
+  survival: 4
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 20
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: water-elemental-language
+resistances:
+- type: fire
+  value: 3
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: aqueous-fist
+  attackModifier: 8
+  effectTraits:
+  - water
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: water-orb
+  attackModifier: 8
+  rangeIncrementFeet: 60
+  effectTraits:
+  - water
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: naiad-animal-empathy
+- kind: feature
+  value: naiad-water-dependent
+- kind: feature
+  value: naiad-water-healing
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: tidal-surge
+    rank: 1
+    uses: atWill
+presentation:
+  name: Naiad
+  slug: naiad
+  description: |-
+    **Ranged** [one-action] water orb +8 (magical, range 60 feet, water), **Damage** 1d6 bludgeoning

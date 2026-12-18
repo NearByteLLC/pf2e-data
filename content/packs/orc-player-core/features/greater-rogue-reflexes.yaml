@@ -1,0 +1,25 @@
+# Player Core p. 168. The proficiency increase is the class's 13th-level row. Not declared: half damage on a failed Reflex save against a damaging effect.
+id: greater-rogue-reflexes
+level: 13
+traits:
+- rogue
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - reflex
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Greater Rogue Reflexes
+  slug: greater-rogue-reflexes
+  description: |-
+    You elude danger to a degree that few can match. Your proficiency rank for Reflex saves increases to legendary. When you roll a critical failure on a Reflex save, you get a failure instead. When you roll a failure on a Reflex save against a damaging effect, you take half damage.

@@ -1,0 +1,39 @@
+# Player Core p. 381. Cast as a reaction before the initiative roll, as a 10-foot emanation. The caster and each
+# creature the cast is applied to in the emanation roll their own die and use the highest, each with its own
+# statistic. Not declared: that the cast reaches one ally and no more; the caller names the creature in the emanation.
+id: zeal-for-battle
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- emotion
+- focus
+- fortune
+- mental
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: initiative
+    timing: before
+area:
+  kind: emanation
+  sizeFeet: 10
+effects:
+- kind: shareInitiativeDie
+  use: highest
+presentation:
+  name: Zeal for Battle
+  slug: zeal-for-battle
+  description: |-
+    **Range** 10 feet
+
+    **Targets** you and the triggering ally
+
+    **Trigger** You and at least 1 ally are about to roll initiative.
+
+    You stoke the righteous anger within yourself and an ally. You and the target ally each roll a d20 and use the higher result for both your initiative rolls. You each still use your own Perception modifier or other statistic to determine your results.

@@ -1,0 +1,27 @@
+# Player Core 2 p. 117. The failure upgrade of the Reflex save chosen with the third path to perfection (legendary
+# proficiency is the class option's row). Not declared: half damage on a failed Reflex save against an effect that deals
+# damage.
+id: perfection-reflex-resilience
+level: 15
+traits:
+- monk
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - reflex
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Resilience of Reflex
+  slug: perfection-reflex-resilience
+  description: |-
+    When you roll a critical failure on a Reflex save, you get a failure instead. When you roll a failure on a Reflex save against an effect that deals damage, you take half damage.

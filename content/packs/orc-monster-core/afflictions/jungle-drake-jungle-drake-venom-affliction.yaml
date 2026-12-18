@@ -1,0 +1,45 @@
+# generated
+# Monster Core p. 130. Jungle Drake.
+id: jungle-drake-jungle-drake-venom-affliction
+level: 6
+traits:
+- poison
+save: fortitude
+dc: 24
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Jungle Drake Venom
+  slug: jungle-drake-jungle-drake-venom-affliction

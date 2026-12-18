@@ -1,0 +1,42 @@
+# Player Core p. 314. Cast as a reaction when a creature within 60 feet, the caster included, enters an area. Carried
+# for spell lists, builds, and its stat-block text: the cast reports `air-bubble` to the host, which runs the spell. Not
+# declared: that the area is one the creature cannot breathe in.
+id: air-bubble
+rank: 1
+traditions:
+- arcane
+- divine
+- primal
+traits:
+- air
+- concentrate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: enterArea
+    timing: after
+    filter:
+      kind: eventSource
+      is: any
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: air-bubble
+presentation:
+  name: Air Bubble
+  slug: air-bubble
+  description: |-
+    **Range** 60 feet
+
+    **Targets** the triggering creature
+
+    **Trigger** A creature within range enters an environment where it can’t breathe.
+
+    A bubble of pure air appears around the target’s head, allowing it to breathe normally. The effect ends as soon as the target returns to an environment where it can breathe normally.

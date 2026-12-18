@@ -1,0 +1,48 @@
+# Player Core 2 p. 241. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `blinding-fury` to the host, which runs the spell. Not declared: that the triggering creature
+# is the one that damaged the caster: the window before damage names its source, not the caster's choice of target.
+id: blinding-fury
+rank: 6
+traditions:
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- curse
+- emotion
+- incapacitation
+- mental
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: damageTaken
+    timing: before
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: blinding-fury
+presentation:
+  name: Blinding Fury
+  slug: blinding-fury
+  description: |-
+    **Targets** the triggering creature; **Duration** varies
+
+    **Trigger** A creature damages you.
+
+    You curse the target with your outrage at being attacked. The effect is determined by the target’s Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target can’t observe you until the end of its turn, and if you’re currently observed by it, you become hidden to it.
+
+    **Failure** As success, and for 1 minute, every time the target damages you, it can’t observe you until the end of its turn.
+
+    **Critical Failure** As success, and for an unlimited duration, the first time each round the target damages a creature, it can’t observe that creature until the end of its turn. If it damages several creatures at once, the creature it can’t perceive is chosen randomly among those creatures.

@@ -1,0 +1,82 @@
+# generated
+# Monster Core p. 297. Printed statistics; what no member carries is in the description as the printed line.
+id: scarecrow
+level: 4
+traits:
+- construct
+living: false
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 3
+  intelligence: -4
+  wisdom: 3
+  charisma: -2
+statistics:
+  perception: 11
+  armorClass: 19
+  fortitude: 13
+  reflex: 8
+  will: 11
+  athletics: 12
+speedFeet: 20
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: fear
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - slashing
+- type: piercing
+  value: 5
+  except:
+  - slashing
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: claw
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - versatile:
+    - slashing
+  riders:
+  - scarecrow-clawing-fear
+grants:
+- kind: feature
+  value: scarecrow-scarecrows-leer
+- kind: action
+  value: scarecrow-baleful-glow
+- kind: action
+  value: scarecrow-clawing-fear
+- kind: action
+  value: scarecrow-mundane-appearance
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Scarecrow
+  slug: scarecrow

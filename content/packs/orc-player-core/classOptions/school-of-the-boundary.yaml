@@ -1,0 +1,80 @@
+# Player Core p. 199. Grants the school's initial focus spell. The curriculum (every cantrip and ranked spell the school lists)
+# is a pair of pools: the extra cantrip and the extra slot at each rank. The store holds one curriculum cantrip and two 1st-rank
+# spells from 1st level, and one spell of each new rank from the level its slots arrive (3rd, 5th, ... 17th), as `stored` rows.
+id: school-of-the-boundary
+grants:
+- kind: spell
+  value: fortify-summoning
+class: wizard
+choice: arcaneSchool
+spellcasting:
+  restrictedPools:
+  - level: 1
+    rank: 0
+    count: 1
+    spells:
+    - telekinetic-hand
+    - void-warp
+    stored:
+    - level: 1
+      rank: 0
+      count: 1
+  - level: 1
+    count: 1
+    everyRank: true
+    spells:
+    - grim-tendrils
+    - phantasmal-minion
+    - summon-undead
+    - darkness
+    - see-the-unseen
+    - bind-undead
+    - ghostly-weapon
+    - flicker
+    - translocate
+    - banishment
+    - invoke-spirits
+    - teleport
+    - vampiric-exsanguination
+    - eclipse-burst
+    - interplanar-teleport
+    - quandary
+    - unrelenting-observation
+    - massacre
+    stored:
+    - level: 1
+      rank: 1
+      count: 2
+    - level: 3
+      rank: 2
+      count: 1
+    - level: 5
+      rank: 3
+      count: 1
+    - level: 7
+      rank: 4
+      count: 1
+    - level: 9
+      rank: 5
+      count: 1
+    - level: 11
+      rank: 6
+      count: 1
+    - level: 13
+      rank: 7
+      count: 1
+    - level: 15
+      rank: 8
+      count: 1
+    - level: 17
+      rank: 9
+      count: 1
+presentation:
+  name: School of the Boundary
+  slug: school-of-the-boundary
+  description: |-
+    Why use your magic to affect something as pedestrian as the physical world? You’ve turned your magic past the Universe to the forces beyond, summoning spirits and shades, manipulating dimensions and planes, and treading in a place not meant for mortals.
+
+    **Curriculum** cantrips: *telekinetic hand*, *void warp*; 1st: *grim tendrils*, *phantasmal minion*, *summon undead*; 2nd: *darkness*, *see the unseen*; 3rd: *bind undead*, *ghostly weapon*; 4th: *flicker*, *translocate*; 5th: *banishment*, *invoke spirits*; 6th: *teleport*, *vampiric exsanguination*; 7th: *eclipse burst*, *interplanar teleport*; 8th: *quandary*, *unrelenting observation*; 9th: *massacre*
+
+    **School Spells** initial: *fortify summoning*; advanced: *spiral of horrors*

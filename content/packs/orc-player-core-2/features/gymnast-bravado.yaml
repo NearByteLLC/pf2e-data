@@ -1,0 +1,66 @@
+# Player Core 2 p. 160. Stylish Combatant’s circumstance bonus (+1, +2 from 9th level) to the checks of Grapple,
+# Reposition, Shove, Trip.
+id: gymnast-bravado
+level: 1
+traits:
+- swashbuckler
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 9
+      value: 2
+    otherwise: 1
+  when:
+    kind: useCheckTag
+    is: grapple
+- kind: modify
+  fact: check
+  type: circumstance
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 9
+      value: 2
+    otherwise: 1
+  when:
+    kind: useCheckTag
+    is: reposition
+- kind: modify
+  fact: check
+  type: circumstance
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 9
+      value: 2
+    otherwise: 1
+  when:
+    kind: useCheckTag
+    is: shove
+- kind: modify
+  fact: check
+  type: circumstance
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 9
+      value: 2
+    otherwise: 1
+  when:
+    kind: useCheckTag
+    is: trip
+presentation:
+  name: Gymnast Bravado
+  slug: gymnast-bravado

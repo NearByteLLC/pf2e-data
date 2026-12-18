@@ -1,0 +1,33 @@
+# generated
+# Monster Core p. 29. Giylea: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: giylea-fiery-spokes
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- fire
+- holy
+- spirit
+area:
+  kind: emanation
+  sizeFeet: 60
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 37
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 12
+      sides: 6
+  - damageType: spirit
+    damage:
+      count: 5
+      sides: 6
+presentation:
+  name: Fiery Spokes
+  slug: giylea-fiery-spokes
+  description: |-
+    The giylea spins furiously, emitting a rain of divine fire. All creatures in a 60-foot emanation take 12d6 fire damage and 5d6 spirit damage with a DC 37 basic Reflex save. The giylea can’t use Fiery Spokes for 1d4 rounds.

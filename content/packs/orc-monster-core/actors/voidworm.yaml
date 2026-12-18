@@ -1,0 +1,128 @@
+# generated
+# Monster Core p. 270. Printed statistics; what no member carries is in the description as the printed line.
+id: voidworm
+level: 1
+size: tiny
+traits:
+- monitor
+- protean
+attributes:
+  strength: -1
+  dexterity: 4
+  constitution: 0
+  intelligence: -1
+  wisdom: -1
+  charisma: 1
+statistics:
+  perception: 4
+  armorClass: 17
+  fortitude: 5
+  reflex: 9
+  will: 6
+  acrobatics: 7
+  deception: 6
+  religion: 4
+  stealth: 7
+speedFeet: 20
+speeds:
+  fly: 40
+maximumHitPoints: 16
+senses:
+- kind: entropySense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 30
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+- protean
+resistances:
+- category: precision
+  value: 3
+fastHealing: 1
+strikes:
+- key: jaws
+  attackModifier: 9
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - finesse
+  - magical
+- key: tail
+  attackModifier: 9
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - finesse
+  - magical
+  riders:
+  - voidworm-confounding-lash
+grants:
+- kind: feature
+  value: voidworm-entropy-sense
+- kind: feature
+  value: voidworm-protean-anatomy
+- kind: action
+  value: voidworm-change-shape
+- kind: action
+  value: voidworm-confounding-lash
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 16
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: constant
+presentation:
+  name: Voidworm
+  slug: voidworm
+  description: |-
+    **Resistances** protean anatomy 5
+
+    **Speed** unfettered movement
+
+    **Divine Innate Spells** *blur* (self only)

@@ -1,0 +1,45 @@
+# Player Core 2 p. 95. Carried for builds, prerequisites, and its stat-block text. Grants the one of three actions that
+# fits the character's level (expand-aura-action, expand-aura-minute-action, expand-aura-dismissible-action), which widen
+# the champion's aura to 30 feet until the start of the next turn, for 1 minute, or until Dismissed.
+id: expand-aura
+level: 6
+traits:
+- champion
+- concentrate
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+grants:
+- kind: action
+  value: expand-aura-action
+  when:
+    kind: not
+    requirement:
+      kind: level
+      minimum: 10
+- kind: action
+  value: expand-aura-minute-action
+  when:
+    kind: all
+    requirements:
+    - kind: level
+      minimum: 10
+    - kind: not
+      requirement:
+        kind: level
+        minimum: 16
+- kind: action
+  value: expand-aura-dismissible-action
+  when:
+    kind: level
+    minimum: 16
+category: class
+presentation:
+  name: Expand Aura
+  slug: expand-aura
+  description: |-
+    You focus your divine power to extend your influence and protection. Expand the radius of your champion’s aura to 30 feet until the start of your next turn. At 10th level, the expansion lasts for 1 minute, and at 16th level, it lasts until you Dismiss it.

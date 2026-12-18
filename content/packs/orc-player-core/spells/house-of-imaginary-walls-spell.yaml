@@ -1,0 +1,32 @@
+# Player Core p. 370. Carried for spell lists, builds, and its stat-block text: the cast reports `house-of-imaginary-
+# walls-spell` to the host, which runs the spell.
+id: house-of-imaginary-walls-spell
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- cantrip
+- composition
+- illusion
+- manipulate
+- visual
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: house-of-imaginary-walls-spell
+presentation:
+  name: House of Imaginary Walls
+  slug: house-of-imaginary-walls-spell
+  description: |-
+    **Range** touch
+
+    You mime an invisible 10-foot-by-10-foot wall adjacent to you and within your reach. The wall is solid to those creatures that don’t disbelieve it, even incorporeal creatures. You and your allies can voluntarily believe the wall exists to continue to treat it as solid, for instance to climb onto it. A creature that disbelieves the illusion is temporarily immune to your house of imaginary walls for 1 minute. The wall doesn’t block creatures that didn’t see your visual performance, nor does it block objects. The wall has AC 10, Hardness equal to double the spell’s rank, and HP equal to quadruple the spell’s rank.

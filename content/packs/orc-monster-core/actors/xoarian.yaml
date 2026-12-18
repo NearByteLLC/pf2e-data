@@ -1,0 +1,127 @@
+# generated
+# Monster Core p. 105. Printed statistics; what no member carries is in the description as the printed line.
+id: xoarian
+level: 8
+size: small
+traits:
+- uncommon
+- aberration
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 4
+  intelligence: 5
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 14
+  reflex: 16
+  will: 18
+  athletics: 14
+  deception: 20
+  diplomacy: 16
+  occultism: 17
+  society: 17
+  stealth: 18
+speedFeet: 35
+speeds:
+  climb: 20
+maximumHitPoints: 130
+senses:
+- kind: thoughtsense
+  acuity: precise
+  rangeFeet: 60
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+speaks: false
+immunities:
+- condition: blinded
+- condition: controlled
+- effectTrait: emotion
+- effectTrait: possession
+strikes:
+- key: tentacle
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: xoarian-stolen-identity
+- kind: feature
+  value: xoarian-thoughtsense
+- kind: action
+  value: xoarian-body-thief
+- kind: action
+  value: xoarian-exit-body
+- kind: action
+  value: xoarian-ravage
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 27
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispelling-globe
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+presentation:
+  name: Xoarian
+  slug: xoarian
+  description: |-
+    **Occult Innate Spells** *invisibility* (self only)

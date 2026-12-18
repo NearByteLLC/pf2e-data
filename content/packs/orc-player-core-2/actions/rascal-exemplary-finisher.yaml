@@ -1,0 +1,36 @@
+# Player Core 2 p. 162. The rascal’s exemplary finisher: a free action offered when a Strike that is part of a finisher
+# hits, which gives the foe a –10 circumstance penalty to its Speeds until the start of the swashbuckler’s next turn. The
+# trigger reads the Strike by the traits of the activity that made it (a finisher). Declared as an offered free action
+# because a triggered feature cannot put a lasting effect on the struck creature, so the swashbuckler may decline it.
+id: rascal-exemplary-finisher
+cost:
+  kind: free
+traits:
+- swashbuckler
+trigger:
+  event: hit
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      traits:
+      - finisher
+target:
+  kind: enemy
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: untilStartOfTurn
+  effects:
+  - kind: modify
+    fact: speed
+    key: all
+    type: circumstance
+    value: -10
+presentation:
+  name: Rascal Exemplary Finisher
+  slug: rascal-exemplary-finisher

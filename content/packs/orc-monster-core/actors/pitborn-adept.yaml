@@ -1,0 +1,135 @@
+# generated
+# Monster Core p. 267. Printed statistics; what no member carries is in the description as the printed line.
+id: pitborn-adept
+level: 3
+traits:
+- uncommon
+- human
+- humanoid
+- nephilim
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 0
+  intelligence: 4
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 5
+  reflex: 7
+  will: 8
+  acrobatics: 7
+  arcana: 9
+  deception: 9
+  intimidation: 7
+  occultism: 9
+  religion: 6
+  society: 9
+  stealth: 7
+  lore:
+  - settingSlot: demon-plane
+    value: 9
+speedFeet: 25
+maximumHitPoints: 29
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: explorers-clothing
+  definition:
+    packId: orc-player-core
+    id: explorers-clothing
+  placement:
+    kind: worn
+- key: spellbook
+  definition:
+    packId: orc-player-core
+    id: spellbook
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+grants:
+- kind: action
+  value: pitborn-adept-drain-bonded-item
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 21
+  attack: 11
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: floating-flame
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+    uses: 1
+presentation:
+  name: Pitborn Adept
+  slug: pitborn-adept
+  description: |-
+    **Melee** [one-action] staff +6 (two-handed 1d8), **Damage** 1d6 bludgeoning

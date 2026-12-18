@@ -1,0 +1,107 @@
+# Player Core 2 p. 93. The Obedience champion's reaction. Offered when an enemy in the champion's aura (`withinAura` on the
+# champion's aura, so Expand Aura widens it; the aura is the range) damages the character.
+# The reaction targets the character, as Selfish Shield does, because the enemy is addressed as the creature that dealt
+# the damage (`recipient: eventSource`, ADR 0317). Declares the enemy's choice (a `choice` that enemy answers, ADR 0321,
+# whose program keeps the enemy across the pause, ADR 0322): to kneel, which makes it prone, or to refuse, which deals it
+# mental damage by level (1d6, then 2d6 at 5th level, 3d6 at 9th, 4d6 at 12th, 5d6 at 16th, 6d6 at 19th); the relentless
+# benefit (on a refusal, persistent spirit damage equal to the Charisma modifier, a `when` branch on the relentless reaction
+# inside the option; the amount is at least 1, because a damage amount must provably be at least 1, so a Charisma modifier
+# of +0 or less, which would deal none, deals 1); and the extra spirit damage on the character's Strikes against the enemy,
+# whichever option it chose: 1, then 2 at 9th level and 3 at 16th, until the end of the character's next turn (an empty
+# `lasting` block marks the enemy, ADR 0321, and the Obedience cause's `grantStrikeDamage` reads that mark). Not declared:
+# that the enemy drops prone as a free action (the condition is applied as the reaction resolves); the exalted benefit (the
+# same choice for every other enemy in the aura, at minimum damage: a reaction's program has one target, so a benefit for
+# each creature in the aura is not declared); and the Iron Repercussions feat's persistent form of the damage (a feat
+# cannot change a choice the reaction declares).
+id: iron-command
+cost:
+  kind: reaction
+traits:
+- champion
+- divine
+- emotion
+- mental
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: self
+    - kind: eventSource
+      is: enemy
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventSource
+target:
+  kind: self
+  count: 1
+effects:
+- kind: choice
+  choice: ironCommand
+  chooser: eventSource
+  options:
+  - id: kneel
+    effects:
+    - kind: applyCondition
+      condition: prone
+      recipient: eventSource
+  - id: refuse
+    effects:
+    - kind: damage
+      damage:
+        count:
+          of: level
+          steps:
+          - from: 1
+            value: 1
+          - from: 5
+            value: 2
+          - from: 9
+            value: 3
+          - from: 12
+            value: 4
+          - from: 16
+            value: 5
+          - from: 19
+            value: 6
+          otherwise: 1
+        sides: 6
+      damageType: mental
+      recipient: eventSource
+    - kind: when
+      subject: actor
+      when:
+        kind: feat
+        feat: relentless-reaction
+      effects:
+      - kind: persistentDamage
+        damage:
+          flat:
+            of:
+              attribute: charisma
+            minimum: 1
+        damageType: spirit
+        recipient: eventSource
+- kind: lasting
+  recipient: eventSource
+  duration:
+    kind: untilEndOfNextTurn
+  effects: []
+presentation:
+  name: Iron Command
+  slug: iron-command
+  description: |-
+    **Trigger** An enemy in your champion’s aura damages you
+
+    You put an impertinent foe who dared harm you in their proper place. You command your enemy to kneel before you in obedience. If they dare to refuse, they must pay the price in pain and anguish. The enemy must choose one of the following options.
+
+    - **Kneel** The enemy drops prone as a free action.
+    - **Refuse** You deal 1d6 mental damage to the enemy. This damage increases to 2d6 at 5th level, 3d6 at 9th level, 4d6 at 12th level, 5d6 at 16th level, and 6d6 at 19th level.
+
+    Regardless of which option the enemy chose, your Strikes against it deal 1 extra spirit damage until the end of your next turn. This extra damage increases to 2 at 9th level and 3 at 16th level.
+
+    **Relentless Reaction (9th Level)** If the enemy refuses, it takes persistent spirit damage equal to your Charisma modifier.
+
+    **Exalted Reaction (11th Level)** Each enemy in your champion’s aura other than the triggering creature must also either drop prone or take mental damage (each enemy chooses). These creatures take only minimum damage (typically 3 damage at 11th level, 4 at 12th, 5 at 16th, and 6 at 19th), and the effects they take can’t be adjusted by anything that changes your Iron Command. For instance, the Iron Repercussions feat couldn’t turn the damage into persistent mental damage for creatures other than the triggering creature.

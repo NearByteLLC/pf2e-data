@@ -1,0 +1,91 @@
+# generated
+# Monster Core p. 257. Printed statistics; what no member carries is in the description as the printed line.
+id: living-tar
+level: 7
+size: huge
+traits:
+- mindless
+- ooze
+attributes:
+  strength: 7
+  dexterity: -5
+  constitution: 7
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 9
+  armorClass: 14
+  fortitude: 18
+  reflex: 6
+  will: 11
+  athletics: 18
+speedFeet: 20
+speeds:
+  climb: 20
+maximumHitPoints: 165
+senses:
+- kind: motionSense
+  channel: other
+  acuity: precise
+  rangeFeet: 60
+immunities:
+- acid
+- bleed
+- bludgeoning
+- criticalHits
+- mental
+- effectTrait: mental
+- precision
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: pseudopod
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 7
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: living-tar-motion-sense
+- kind: feature
+  value: living-tar-adhesive-mass
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 8
+        flat: 7
+    - damageType: acid
+      damage:
+        count: 1
+        sides: 6
+    dc: 26
+- kind: action
+  value: engulf
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Living Tar
+  slug: living-tar
+  description: |-
+    **Perception** no vision
+
+    **Constrict** [one-action] 1d8+7 bludgeoning plus 1d6 acid, DC 26
+
+    **Engulf** [three-actions] DC 22, 4d6 acid, Escape DC 22, Rupture 15

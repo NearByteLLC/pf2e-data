@@ -1,0 +1,44 @@
+# Player Core p. 371. Carried for spell lists, builds, and its stat-block text: the cast reports `pied-piping-spell` to
+# the host, which runs the spell.
+id: pied-piping-spell
+rank: 10
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- composition
+- concentrate
+- focus
+- incapacitation
+- mental
+- sonic
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 5
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: pied-piping-spell
+presentation:
+  name: Pied Piping
+  slug: pied-piping-spell
+  description: |-
+    Your performance enraptures listeners, compelling them to follow you. Each creature within the emanation must attempt a Will save when you Cast the Spell or the first time they enter the area, after which they become temporarily immune for 1 day. Once per turn, you can Sustain the composition to increase the emanation’s radius by 5 feet. You can Dismiss the spell.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is fascinated with you.
+
+    **Failure** The creature is fascinated by you and uses all its actions to move toward you and compliment your performance. This effect ends if a hostile action is used against the affected creature.
+
+    **Critical Failure** The target gains the minion trait and is controlled by you. This effect ends if a hostile action is used against the affected creature, or if you direct the creature to use any action that causes it harm.

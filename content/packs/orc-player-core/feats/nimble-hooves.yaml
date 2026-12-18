@@ -1,0 +1,24 @@
+# Player Core p. 80. A Speed bonus on every Speed; the ancestry-feat Speed group keeps it from
+# stacking with another ancestry feat's increase (Nimble Elf).
+id: nimble-hooves
+level: 1
+traits:
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: untyped
+  value: 5
+  exclusiveGroup: ancestry-feat-speed
+category: ancestry
+presentation:
+  name: Nimble Hooves
+  slug: nimble-hooves
+  description: |-
+    You possess hooves, ankle wings, or some other feature that hastens your movement. Your Speed increases by 5 feet.
+
+    **Special** The Speed increase from this feat isn’t cumulative with any Speed increase from other ancestry feats.

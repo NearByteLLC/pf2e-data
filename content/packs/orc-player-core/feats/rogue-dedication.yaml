@@ -1,0 +1,49 @@
+# Player Core p. 221. Grants a skill feat, Surprise Attack, training in light armor and the rogue class DC, Stealth or
+# Thievery, and one more skill (another skill when an answer is already trained, by the overlap rule). Refused to a
+# rogue.
+id: rogue-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: rogue
+- kind: attribute
+  attribute: dexterity
+  minimum: 2
+choices:
+- name: rogueDedicationSkill
+  kind: skill
+  applies: training
+  options:
+  - stealth
+  - thievery
+- name: rogueDedicationFreeSkill
+  kind: skill
+  applies: training
+grants:
+- kind: feature
+  value: surprise-attack
+additionalFeats:
+- category: skill
+  maxLevel:
+    of: level
+    minimum: 1
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: rogue
+  rank: trained
+- level: 2
+  armorCategory: light
+  rank: trained
+category: archetype
+presentation:
+  name: Rogue Dedication
+  slug: rogue-dedication
+  description: |-
+    You gain a skill feat and the rogue’s surprise attack class feature. You become trained in light armor. In addition, you become trained in Stealth or Thievery plus one skill of your choice; if you are already trained in both Stealth and Thievery, you become trained in an additional skill of your choice. You become trained in rogue class DC.

@@ -1,0 +1,31 @@
+# Player Core p. 281. The printed flat 1 piercing damage is a d1 die, so a striking rune adds 1 per die. The nonlethal trait is carried as the `nonlethal` weapon flag with the knockout it applies, and kept as a label.
+id: blowgun
+category: weapon
+level: 0
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 1
+  damageType: piercing
+  nonlethal: true
+  knockoutCondition: unconscious
+  group: dart
+  rangeIncrementFeet: 20
+  reload: 1
+  ammunition: blowgunDart
+price:
+  silver: 1
+bulk: 'L'
+traits:
+- agile
+labels:
+- nonlethal
+presentation:
+  name: Blowgun
+  slug: blowgun
+  description: |-
+    This long, narrow tube is used for shooting blowgun darts, using only the power of a forcefully exhaled breath.

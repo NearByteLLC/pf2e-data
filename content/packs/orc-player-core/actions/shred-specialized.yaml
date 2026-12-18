@@ -1,0 +1,23 @@
+# Player Core p. 210, with the errata. Shred as a specialized shark uses it: 3d8 slashing damage to the target. Its
+# `specialized-nimble` and `specialized-savage` entries grant it in place of `shred`. Not declared: the requirement
+# that the shark hit the target with a jaws Strike on its most recent action this turn; the host checks it.
+id: shred-specialized
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: damage
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+presentation:
+  name: Shred
+  slug: shred-specialized
+  description: |-
+    **Requirements** The shark hit with a jaws Strike on its most recent action this turn.
+
+    The shark viciously rips into the recent wound and tears it open. The target of the shark’s Strike takes 2d8 slashing damage (3d8 for a specialized companion).

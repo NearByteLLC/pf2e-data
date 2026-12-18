@@ -1,0 +1,61 @@
+# Player Core p. 388. A critical success reports `unaffected` to the host (see fear). The success's -1 circumstance
+# penalty to attack and damage rolls against the caster, and the failure's ban on hostile actions against the caster,
+# apply only toward the caster, which no modify or condition can scope; each reports a topic to the host.
+# The critical failure applies stunned 1 and reports the same ban.
+id: charming-push
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- focus
+- incapacitation
+- mental
+- wizard
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+duration:
+  kind: untilStartOfTurn
+outcomes:
+  criticalSuccess:
+  - kind: reportInformation
+    topic: unaffected
+  success:
+  - kind: reportInformation
+    topic: charming-push-penalty
+  failure:
+  - kind: reportInformation
+    topic: charming-push-no-hostile-actions
+  criticalFailure:
+  - kind: applyCondition
+    condition: stunned
+    value: 1
+  - kind: reportInformation
+    topic: charming-push-no-hostile-actions
+presentation:
+  name: Charming Push
+  slug: charming-push
+  description: |-
+    **Range** 30 feet; **Targets** 1 creature
+
+    **Defense** Will; **Duration** until the start of your next turn
+
+    You push at the target’s mind to deflect their ire. The target must attempt a Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes a –1 circumstance penalty to attack rolls and damage rolls against you.
+
+    **Failure** The target can’t use hostile actions against you.
+
+    **Critical Failure** The target is stunned 1 and can’t use hostile actions against you.

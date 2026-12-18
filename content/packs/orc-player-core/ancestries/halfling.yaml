@@ -1,0 +1,42 @@
+# Player Core p. 59. Keen Eyes is the granted keen-eyes feature.
+id: halfling
+traits: &id001
+- halfling
+- humanoid
+creatureTraits: *id001
+hitPoints: 6
+size: small
+speedFeet: 25
+boosts:
+- dexterity
+- wisdom
+flaws:
+- strength
+languages:
+- common
+- halfling-language
+choices:
+- name: halflingFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: halflingLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - dwarven
+  - elven
+  - gnomish
+  - goblin-language
+grants:
+- kind: feature
+  value: keen-eyes
+presentation:
+  name: Halfling
+  slug: halfling

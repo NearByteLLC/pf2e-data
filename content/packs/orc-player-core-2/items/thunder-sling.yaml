@@ -1,0 +1,34 @@
+# Player Core 2 p. 275. A martial ranged weapon from the weapons table. Its ancestry, uncommon, and new traits
+# (hampering, modular, razing, tethered) are carried as labels, which the engine does not consume. Not declared: its
+# ammunition (darts, which Player Core carries as thrown weapons and not as ammunition items), so no round is
+# consumed, and the 1d4 damage with blowgun darts.
+id: thunder-sling
+category: weapon
+level: 0
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: sling
+  rangeIncrementFeet: 50
+  reload: 1
+price:
+  gold: 5
+bulk: L
+traits:
+- agile
+- propulsive
+labels:
+- uncommon
+- tengu
+presentation:
+  name: Thunder Sling
+  slug: thunder-sling
+  description: |-
+    Tengu use these specialized slings to fire darts further and with greater force than when thrown by hand. A thunder sling uses darts as ammunition. It can also hurl blowgun darts as ammunition but deals 1d4 piercing damage instead of 1d6 when used this way.

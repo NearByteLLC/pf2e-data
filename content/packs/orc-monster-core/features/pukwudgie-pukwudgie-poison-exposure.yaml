@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 279. Pukwudgie: exposes a creature its Strike damages.
+id: pukwudgie-pukwudgie-poison-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: pukwudgie-pukwudgie-poison
+effects:
+- kind: applyAffliction
+  affliction: pukwudgie-pukwudgie-poison-affliction
+  recipient: target
+presentation:
+  name: Pukwudgie Poison
+  slug: pukwudgie-pukwudgie-poison-exposure

@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 21. Giant Ant: exposes a creature its Strike damages.
+id: giant-ant-giant-ant-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: giant-ant-giant-ant-venom
+effects:
+- kind: applyAffliction
+  affliction: giant-ant-giant-ant-venom-affliction
+  recipient: target
+presentation:
+  name: Giant Ant Venom
+  slug: giant-ant-giant-ant-venom-exposure

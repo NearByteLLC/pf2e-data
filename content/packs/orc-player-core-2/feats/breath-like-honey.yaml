@@ -1,0 +1,23 @@
+# Player Core 2 p. 19. Enthrall once per day as a 3rd-rank occult innate spell. Not declared: the +2 bonus to Make an
+# Impression, the 30-foot range and olfactory trait, and the absence of a bonus for disagreeing.
+id: breath-like-honey
+level: 9
+traits:
+- kholo
+prerequisites:
+- kind: trait
+  trait: kholo
+- kind: heritage
+  heritage: sweetbreath-kholo
+innateSpells:
+- spell: enthrall
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 3
+category: ancestry
+presentation:
+  name: Breath Like Honey
+  slug: breath-like-honey
+  description: |-
+    You smell of honey and savory things. Your circumstance bonus to checks to Make an Impression if the target can smell your breath increases to +2. In addition, you can cast *enthrall* as a 3rd-rank occult innate spell once per day, except the spell has a range of 30 feet and the olfactory trait instead of the auditory trait. Targets don’t gain any circumstance bonus for disagreeing with you.

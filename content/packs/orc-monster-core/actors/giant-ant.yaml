@@ -1,0 +1,66 @@
+# generated
+# Monster Core p. 21. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-ant
+level: 2
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 4
+  intelligence: -5
+  wisdom: 1
+  charisma: -4
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 10
+  reflex: 7
+  will: 5
+  athletics: 8
+  survival: 7
+speedFeet: 40
+speeds:
+  climb: 20
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: mandibles
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 4
+  riders:
+  - grab
+- key: stinger
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  riders:
+  - giant-ant-giant-ant-venom
+grants:
+- kind: action
+  value: giant-ant-giant-ant-venom
+- kind: action
+  value: giant-ant-haul-away
+- kind: action
+  value: grab
+- kind: feature
+  value: giant-ant-giant-ant-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Ant
+  slug: giant-ant

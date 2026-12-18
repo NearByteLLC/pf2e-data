@@ -1,0 +1,34 @@
+# Player Core p. 263. The terrain is a carried choice, distinct per selection; the Survival bonus in that terrain is
+# the host's.
+id: terrain-expertise
+level: 1
+traits:
+- general
+- skill
+prerequisites:
+- kind: training
+  statistic: survival
+  rank: trained
+choices:
+- name: terrainExpertiseTerrain
+  kind: option
+  options:
+  - aquatic
+  - arctic
+  - desert
+  - forest
+  - mountain
+  - plains
+  - sky
+  - swamp
+  - underground
+  distinctAnswers: true
+category: skill
+repeatable: true
+presentation:
+  name: Terrain Expertise
+  slug: terrain-expertise
+  description: |-
+    Your experience in navigating a certain type of terrain makes you supremely confident while doing so. You gain a +1 circumstance bonus to Survival checks in one of the following types of terrain, chosen when you select this feat: aquatic, arctic, desert, forest, mountain, plains, sky, swamp, or underground.
+
+    **Special** You can select this feat more than once, choosing a different type of terrain each time.

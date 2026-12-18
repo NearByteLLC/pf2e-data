@@ -1,0 +1,19 @@
+# Player Core p. 214. Carried for its stat-block text: the action reports `recall-familiar-action` to the host, which
+# runs it. The master’s activity, offered through the recall familiar ability.
+id: recall-familiar-action
+cost:
+  kind: actions
+  amount: 3
+traits:
+- concentrate
+- teleportation
+frequency:
+  period: day
+effects:
+- kind: reportInformation
+  topic: recall-familiar-action
+presentation:
+  name: Recall Familiar
+  slug: recall-familiar-action
+  description: |-
+    Once per day, you can use a 3-action activity, which has the concentrate trait, to teleport your familiar to your space. Your familiar must be within 1 mile or the attempt to summon it fails. This is a teleportation effect.

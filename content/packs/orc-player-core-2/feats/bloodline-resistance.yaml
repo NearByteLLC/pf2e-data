@@ -1,0 +1,40 @@
+# Player Core 2 p. 154. A +1 status bonus to saving throws against spells and magical effects.
+id: bloodline-resistance
+level: 8
+traits:
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+effects:
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+- kind: modify
+  fact: reflex
+  type: status
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+- kind: modify
+  fact: will
+  type: status
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+category: class
+presentation:
+  name: Bloodline Resistance
+  slug: bloodline-resistance
+  description: |-
+    Your magical blood makes you more resistant to magic. You gain a +1 status bonus to saving throws against spells and magical effects.

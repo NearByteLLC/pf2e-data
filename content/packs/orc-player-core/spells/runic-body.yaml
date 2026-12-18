@@ -1,0 +1,32 @@
+# Player Core p. 354. Carried for spell lists, builds, and its stat-block text: the cast reports `runic-body` to the
+# host, which runs the spell.
+id: runic-body
+rank: 1
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: runic-body
+presentation:
+  name: Runic Body
+  slug: runic-body
+  description: |-
+    **Range** touch; **Targets** 1 willing creature
+
+    Glowing runes appear on the target’s body. All its unarmed attacks become *+1 striking* unarmed attacks, gaining a +1 item bonus to attack rolls and increasing the number of damage dice to two.
+
+    **Heightened (6th)** The unarmed attacks are *+2 greater striking*.
+
+    **Heightened (9th)** The unarmed attacks are *+3 major striking*.

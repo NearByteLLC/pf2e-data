@@ -1,0 +1,52 @@
+# Player Core p. 223. Trains Arcana (another skill if already trained, by the overlap rule). Declares the archetype's
+# spellcasting source: arcane prepared spells keyed on Intelligence, trained, with 2 cantrips; the spellcasting feats
+# add its slots. The spellbook holds 4 cantrips, and no ranked spell until the spellcasting feats add them. Refused to a wizard. The school is chosen for membership only, so it meets a school prerequisite and
+# grants nothing. Not declared: the spellbook and its four cantrips, which the host keeps.
+id: wizard-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: wizard
+- kind: attribute
+  attribute: intelligence
+  minimum: 2
+grants:
+- kind: proficiency
+  value: arcana
+choices:
+- name: school
+  kind: classOption
+  count: 1
+  applies: membership
+  classOptionList:
+    class: wizard
+    choice: arcaneSchool
+spellcasting:
+  source:
+    tradition: arcane
+    type: prepared
+    keyAttribute: intelligence
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 2
+    storedCantrips:
+    - level: 2
+      count: 4
+    repertoire:
+    - level: 2
+      count: 0
+category: archetype
+presentation:
+  name: Wizard Dedication
+  slug: wizard-dedication
+  description: |-
+    You cast spells like a wizard, gaining a spellbook with four common arcane cantrips of your choice. You gain the Cast a Spell activity. You can prepare two cantrips each day from your spellbook. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for wizard archetype spells is Intelligence, and they are arcane wizard spells.
+
+    You become trained in Arcana; if you were already trained in Arcana, you instead become trained in a skill of your choice. Select a school; you don’t gain any abilities from your choice of school, but qualify for feats as a member.

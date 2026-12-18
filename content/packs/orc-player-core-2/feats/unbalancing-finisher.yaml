@@ -1,0 +1,23 @@
+# Player Core 2 p. 165. Carried for builds, prerequisites, and its stat-block text. Grants the action `unbalancing-
+# finisher-action`, which declares the whole rule.
+id: unbalancing-finisher
+level: 2
+traits:
+- finisher
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+grants:
+- kind: action
+  value: unbalancing-finisher-action
+category: class
+presentation:
+  name: Unbalancing Finisher
+  slug: unbalancing-finisher
+  description: |-
+    You attack with a flashy assault that leaves your target off balance. Make a melee Strike. If you hit and deal damage, the target is off-guard until the end of your next turn.

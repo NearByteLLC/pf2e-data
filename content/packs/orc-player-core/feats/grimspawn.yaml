@@ -1,0 +1,23 @@
+# Player Core p. 79. A lineage feat: taken only at 1st level, never retrained, and one to a character. Grants Diehard.
+# The printed sentence names a plane, which is Reserved Material; the plane is left out.
+id: grimspawn
+level: 1
+traits:
+- lineage
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+limits:
+  uniqueTrait: lineage
+  firstLevelOnly: true
+  retrainable: false
+grants:
+- kind: feat
+  value: diehard
+category: ancestry
+presentation:
+  name: Grimspawn
+  slug: grimspawn
+  description: |-
+    Your lineage traces back to a daemon, one of the manifestations of horrific forms of death that devour souls. As a result, you cling tenaciously to the last shreds of your own life force. You gain the Diehard general feat.

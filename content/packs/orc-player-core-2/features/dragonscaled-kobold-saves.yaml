@@ -1,0 +1,25 @@
+# Player Core 2 p. 21. Dragonscaled Kobold’s +1 circumstance bonus to a save against an effect with the sleep trait or
+# one that would make the kobold paralyzed.
+id: dragonscaled-kobold-saves
+level: 0
+traits:
+- kobold
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: any
+    requirements:
+    - kind: eventTrait
+      any:
+      - sleep
+    - kind: eventAppliesCondition
+      id: paralyzed
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+presentation:
+  name: Dragonscaled Kobold (Saves)
+  slug: dragonscaled-kobold-saves

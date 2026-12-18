@@ -1,0 +1,64 @@
+# Player Core 2 p. 294. Spider Venom: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: spider-venom-affliction
+level: 5
+traits:
+- injury
+- poison
+save: fortitude
+dc: 22
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 10
+    damageType: poison
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 12
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: sickened
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: sickened
+    value: 3
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Spider Venom
+  slug: spider-venom-affliction

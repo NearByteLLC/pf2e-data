@@ -1,0 +1,66 @@
+# generated
+# Monster Core p. 69. Printed statistics; what no member carries is in the description as the printed line.
+id: crocodile
+level: 2
+size: large
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: -5
+  wisdom: 1
+  charisma: -4
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 9
+  reflex: 7
+  will: 5
+  athletics: 8
+  stealth: 7
+speedFeet: 20
+speeds:
+  swim: 25
+maximumHitPoints: 30
+senses:
+- kind: lowLightVision
+  acuity: precise
+strikes:
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 4
+  riders:
+  - grab
+- key: tail
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: crocodile-deep-breath
+- kind: action
+  value: aquatic-ambush
+- kind: action
+  value: crocodile-death-roll
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Crocodile
+  slug: crocodile
+  description: |-
+    **Skills** Stealth +7 (+11 in water)
+
+    **Aquatic Ambush** [one-action] 35 feet

@@ -1,0 +1,89 @@
+# generated
+# Monster Core p. 70. Printed statistics; what no member carries is in the description as the printed line.
+id: cyclops
+level: 5
+size: large
+traits:
+- uncommon
+- giant
+- humanoid
+attributes:
+  strength: 5
+  dexterity: -1
+  constitution: 2
+  intelligence: 0
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 13
+  reflex: 8
+  will: 12
+  athletics: 14
+  intimidation: 10
+  survival: 12
+  lore:
+  - subject: Fortune-Telling
+    value: 13
+speedFeet: 30
+maximumHitPoints: 80
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- cyclops-language
+- settingSlot: giant-language
+startingItems:
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: heavy-crossbow
+  definition:
+    packId: orc-player-core
+    id: heavy-crossbow
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+strikes:
+- key: greataxe
+  weapon: greataxe
+  attackModifier: 14
+  damageModifier: 9
+- key: heavy-crossbow
+  weapon: heavy-crossbow
+  attackModifier: 8
+  damageModifier: 4
+grants:
+- kind: action
+  value: ferocity
+- kind: action
+  value: cyclops-flash-of-insight
+- kind: action
+  value: cyclops-swipe
+presentation:
+  name: Cyclops
+  slug: cyclops
+  description: |-
+    **Items** heavy crossbow (10 bolts)
+
+    **Ranged** [one-action] heavy crossbow +8 (range increment 120 feet, reload 2), **Damage** 1d10+4 piercing

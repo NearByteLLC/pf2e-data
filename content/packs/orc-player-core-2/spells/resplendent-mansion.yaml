@@ -1,0 +1,30 @@
+# Player Core 2 p. 250. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `resplendent-mansion` to the host, which runs the spell.
+id: resplendent-mansion
+rank: 9
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- structure
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+rangeFeet: 500
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: resplendent-mansion
+presentation:
+  name: Resplendent Mansion
+  slug: resplendent-mansion
+  description: |-
+    You conjure a towering mansion up to four stories tall and up to 300 feet on a side. While Casting the Spell, you hold an image of the mansion and its desired appearance in your mind. The mansion can contain as many or as few rooms as you desire, and it’s decorated as you imagine it. You can imagine a purpose for each room of the mansion, and the proper accouterments appear within. Any furniture or other mundane fixtures function normally for anyone inside the mansion, but they cease to exist if taken beyond its walls. No fixture created with this spell can create magical effects, but magical devices brought into the mansion function normally.
+
+    Your mansion contains the same types and quantities of foodstuffs and servants as created by the *planar palace* spell.
+
+    Each of the mansion’s exterior doorways and windows are protected by *alarm* spells. You choose whether each alarm is audible or mental as you Cast the Spell, and each has a different sound (for an audible alarm) or sensation (for a mental one), allowing you to instantly determine which portal has been used.

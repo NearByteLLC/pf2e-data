@@ -1,0 +1,39 @@
+# Player Core 2 p. 112. Uses Quick Tincture to create a tool: it costs one vial of the pool `versatile-vials`, needs a
+# free hand, and creates one alchemical tool of the investigator’s level or lower, which the host chooses from its
+# formula book, infused, held when a hand is free, and lost at the start of the investigator’s next turn. Not
+# declared: the alchemist’s toolkit and formula Quick Tincture needs, and passing the item to another creature (by
+# throwing it, a ranged attack that always succeeds), which the engine’s handing over of an item and an attack that
+# cannot miss do not express together.
+id: share-tincture-action-tool
+cost:
+  kind: actions
+  amount: 1
+traits:
+- investigator
+requirements:
+- kind: freeHands
+  minimum: 1
+- kind: resource
+  resource: versatile-vials
+  minimum: 1
+effects:
+- kind: modify
+  fact: resource
+  key: versatile-vials
+  type: untyped
+  value: -1
+- kind: createItem
+  labels:
+  - alchemical
+  - tool
+  maximumLevel:
+    of: level
+    minimum: 0
+  expiry: untilStartOfTurn
+  placement: held
+  mark: infused
+presentation:
+  name: Share Tincture (Tool)
+  slug: share-tincture-action-tool
+  description: |-
+    You use Quick Tincture, and the item you create remains potent until the start of your next turn. Then you can Interact to pass the item to another creature. If you pass it by throwing it, your ranged attack automatically succeeds. You must have a versatile vial to use Quick Tincture, as normal.

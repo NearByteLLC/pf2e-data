@@ -1,0 +1,111 @@
+# generated
+# Monster Core p. 245. Printed statistics; what no member carries is in the description as the printed line.
+id: dryad
+level: 3
+traits:
+- fey
+- nymph
+- plant
+- wood
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 1
+  intelligence: 2
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 10
+  armorClass: 17
+  fortitude: 6
+  reflex: 11
+  will: 10
+  acrobatics: 9
+  athletics: 5
+  crafting: 7
+  diplomacy: 9
+  nature: 13
+  stealth: 9
+  survival: 12
+speedFeet: 25
+maximumHitPoints: 55
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: wood-elemental-language
+weaknesses:
+- type: fire
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: branch
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: dryad-nature-empathy
+- kind: feature
+  value: dryad-tree-dependent
+- kind: action
+  value: dryad-tree-meld
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 5
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: one-with-plants
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+    uses: atWill
+presentation:
+  name: Dryad
+  slug: dryad
+  description: |-
+    **Skills** Crafting +7 (+9 woodworking)
+
+    **Primal Innate Spells** *one with plants* (see Tree Meld)

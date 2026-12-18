@@ -1,0 +1,20 @@
+# Player Core p. 211. The wolf companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement: the target is knocked prone. Not declared: the requirement that the wolf’s last action was a successful
+# jaws Strike against the target; the host checks it.
+id: takedown
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: applyCondition
+  condition: prone
+presentation:
+  name: Takedown
+  slug: takedown
+  description: |-
+    **Requirements** The animal companion’s last action was a successful jaws Strike.
+
+    The wolf automatically knocks the target of its jaws Strike prone.

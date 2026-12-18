@@ -1,0 +1,59 @@
+# generated
+# Monster Core p. 316. Printed statistics; what no member carries is in the description as the printed line.
+id: viper
+level: -1
+size: tiny
+traits:
+- animal
+attributes:
+  strength: -3
+  dexterity: 4
+  constitution: 0
+  intelligence: -4
+  wisdom: 1
+  charisma: -2
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 2
+  reflex: 7
+  will: 5
+  acrobatics: 5
+  athletics: 1
+  stealth: 5
+  survival: 3
+speedFeet: 20
+speeds:
+  climb: 20
+  swim: 20
+maximumHitPoints: 8
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: fangs
+  attackModifier: 6
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: -3
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: action
+  value: viper-slink
+- kind: feature
+  value: viper-vipervenom
+presentation:
+  name: Viper
+  slug: viper
+  description: |-
+    **Skills** Athletics +1 (+4 to Climb)
+
+    **Melee** [one-action] fangs +6 (agile, finesse, reach 0 feet), **Damage** 1d8–3 piercing plus viper venom

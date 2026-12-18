@@ -1,0 +1,19 @@
+# Player Core 2 pp. 88-89. Offered when the deity's sanctification is holy or lets the character choose. Not declared:
+# the holy trait the character gains and adds to every Strike, the edict and anathema it brings, and a deity that can be
+# holy but not unholy (the deity's sanctification is a closed set that cannot say so). The game name is dropped from the
+# printed reference to baseline behavior (Player Core 2 p. 89).
+id: holy-sanctification
+prerequisites:
+- kind: any
+  requirements:
+  - kind: sanctification
+    sanctification: holy
+  - kind: sanctification
+    sanctification: choice
+class: champion
+choice: sanctification
+presentation:
+  name: Holy
+  slug: holy-sanctification
+  description: |-
+    You gain the holy trait and add that trait to any Strikes you make. You gain the edict, “Do not knowingly harm innocents or fail to prevent harm to an innocent if your direct intervention could save them” and the anathema “Commit murder.” Even if your game includes behavior outside the baseline (*Player Core* 397), the acts listed there are anathema to you.

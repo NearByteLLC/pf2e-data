@@ -1,0 +1,33 @@
+# Player Core p. 383. Carried for spell lists, builds, and its stat-block text: the cast reports `enlarge-companion` to
+# the host, which runs the spell.
+id: enlarge-companion
+rank: 2
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- polymorph
+- ranger
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: enlarge-companion
+presentation:
+  name: Enlarge Companion
+  slug: enlarge-companion
+  description: |-
+    **Targets** your animal companion
+
+    Your animal companion grows much larger, towering over its foes in battle. Your animal companion becomes Large, gaining the effects of a 2nd-rank *enlarge* spell.
+
+    **Heightened (4th)** Your animal companion instead becomes Huge, gaining the benefits of a 4th-rank *enlarge* spell.

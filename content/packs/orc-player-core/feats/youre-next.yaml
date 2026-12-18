@@ -1,0 +1,26 @@
+# Player Core p. 171. Grants the reaction, and the same action as a free action that needs legendary Intimidation.
+id: youre-next
+level: 1
+traits:
+- emotion
+- fear
+- mental
+- rogue
+- visual
+prerequisites:
+- kind: training
+  statistic: intimidation
+  rank: trained
+grants:
+- kind: action
+  value: youre-next-action
+- kind: action
+  value: youre-next-free-action
+category: class
+presentation:
+  name: You’re Next
+  slug: youre-next
+  description: |-
+    **Trigger** You reduce an enemy to 0 Hit Points.
+
+    After downing a foe, you menace another. Attempt to Demoralize a creature within 60 feet, with a +2 circumstance bonus. If you have legendary proficiency in Intimidation, you can use this as a free action with the same trigger.

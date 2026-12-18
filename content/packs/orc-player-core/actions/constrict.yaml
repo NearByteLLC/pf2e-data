@@ -1,0 +1,18 @@
+# Player Core p. 210. The snake companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement. Carried for its stat-block text: the action reports `constrict` to the host, which runs it, because the
+# basic Fortitude save is against the owner’s class DC and a save request reads only the acting creature’s. A
+# specialized snake’s entries grant `constrict-specialized`, dealing 20, in its place.
+id: constrict
+cost:
+  kind: actions
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: constrict
+presentation:
+  name: Constrict
+  slug: constrict
+  description: |-
+    **Requirements** The snake has a smaller creature grabbed.
+
+    The snake deals 12 bludgeoning damage to the grabbed creature; the creature must attempt a basic Fortitude save against your class DC. If the snake is a specialized animal companion, increase this damage to 20.

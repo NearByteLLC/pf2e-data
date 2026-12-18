@@ -1,0 +1,122 @@
+# generated
+# Monster Core p. 84. Printed statistics; what no member carries is in the description as the printed line.
+id: dero-stalker
+level: 2
+size: small
+traits:
+- dero
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 3
+  intelligence: 0
+  wisdom: -1
+  charisma: 1
+statistics:
+  perception: 5
+  armorClass: 18
+  fortitude: 7
+  reflex: 10
+  will: 3
+  acrobatics: 8
+  medicine: 5
+  stealth: 8
+  thievery: 8
+speedFeet: 20
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- settingSlot: underground-common-language
+startingItems:
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: stowed
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+immunities:
+- condition: confused
+strikes:
+- key: club
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+- key: club-ranged
+  attackModifier: 10
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - thrown
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 10
+  damageModifier: 0
+grants:
+- kind: feature
+  value: dero-stalker-vulnerable-to-sunlight
+- kind: action
+  value: dero-stalker-dero-medicine
+- kind: feature
+  value: dero-stalker-exploit-lethargy
+- kind: feature
+  value: dero-stalker-sneak-attack
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+presentation:
+  name: Dero Stalker
+  slug: dero-stalker
+  description: |-
+    **Items** cytillesh toolkit (see sidebar), hand crossbow (20 bolts), lethargy poison (2 doses), rope (50 feet)
+
+    **Ranged** [one-action] hand crossbow +10 (range increment 60 feet, reload 1), **Damage** 1d6 piercing plus lethargy poison

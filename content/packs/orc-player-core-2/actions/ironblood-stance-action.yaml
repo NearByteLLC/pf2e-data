@@ -1,0 +1,52 @@
+# Player Core 2 p. 123. A lasting stance. It requires, and ends when it stops holding, that the monk is unarmored, and
+# it adds the iron sweep Strike (1d8 bludgeoning, brawling, parry, sweep). The iron sweep is nonlethal, as printed (the Strikes table, p. 118). Not declared: choosing a lethal attack at the
+# printed -2 (the engine has no such choice); the
+# resistance to all damage of 2, rising to 3, 4, and 5 (an effect cannot declare a resistance to every damage type).
+id: ironblood-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+requirements:
+- kind: wornArmor
+  in:
+  - unarmored
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+- kind: wornArmor
+  in:
+  - unarmored
+effects:
+- kind: grantStrikes
+  strikes:
+  - key: iron-sweep
+    damage:
+      count: 1
+      sides: 8
+    damageType: bludgeoning
+    group: brawling
+    weaponCategory: unarmed
+    damageCategory: nonlethal
+    traits:
+    - parry
+    - sweep
+presentation:
+  name: Ironblood Stance
+  slug: ironblood-stance-action
+  description: |-
+    **Requirements** You are unarmored.
+
+    You enter the stance of impenetrable iron, refusing to yield to any blow. You can make iron sweep unarmed attacks. These deal 1d8 bludgeoning damage; are in the brawling group; and have the nonlethal, parry, sweep, and unarmed traits.
+
+    While in Ironblood Stance, you gain resistance 2 to all damage. The resistance increases to 3 at 12th level, to 4 at 16th level, and to 5 at 20th level.

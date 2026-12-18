@@ -1,0 +1,117 @@
+# generated
+# Monster Core p. 336. Printed statistics; what no member carries is in the description as the printed line.
+id: vampire-count
+level: 6
+traits:
+- uncommon
+- undead
+- unholy
+- vampire
+living: false
+voidHealing: true
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 2
+  intelligence: 2
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 17
+  armorClass: 24
+  fortitude: 11
+  reflex: 14
+  will: 17
+  acrobatics: 13
+  athletics: 13
+  deception: 14
+  diplomacy: 14
+  intimidation: 16
+  society: 14
+  stealth: 13
+speedFeet: 25
+speeds:
+  climb: 25
+maximumHitPoints: 65
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: bludgeoning
+  value: 7
+- type: piercing
+  value: 7
+- type: slashing
+  value: 7
+fastHealing: 7
+strikes:
+- key: rapier
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - deadly: d8
+- key: claw
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: vampire-count-childrenofthenight
+- kind: feature
+  value: vampire-count-vampire-vulnerabilities
+- kind: action
+  value: vampire-count-change-shape
+- kind: feature
+  value: vampire-count-createservitor
+- kind: action
+  value: vampire-count-dominate
+- kind: action
+  value: vampire-count-drinkblood
+- kind: action
+  value: vampire-count-turntomist
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Vampire Count
+  slug: vampire-count
+  description: |-
+    **Languages** plus one regional language
+
+    **Items** +1 rapier
+
+    **Resistances** physical 7 (except magical silver)
+
+    **HP** coffin restoration
+
+    **Melee** [one-action] *rapier* +17 (deadly d8, disarm +1), **Damage** 1d6+11 piercing

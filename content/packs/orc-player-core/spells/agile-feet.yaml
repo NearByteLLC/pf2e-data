@@ -1,0 +1,25 @@
+# Player Core p. 379. Carried for spell lists, builds, and its stat-block text: the cast reports `agile-feet` to the
+# host, which runs the spell.
+id: agile-feet
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 1
+effects:
+- kind: reportInformation
+  topic: agile-feet
+presentation:
+  name: Agile Feet
+  slug: agile-feet
+  description: |-
+    **Duration** until the end of the current turn
+
+    The blessings of your god make your feet faster and your movements more fluid. You gain a +5-foot status bonus to your Speed and ignore difficult terrain. As part of casting *agile feet*, you can Step, Stride, or Tumble Through; you can instead Burrow, Climb, Fly, or Swim if you have the appropriate Speed.

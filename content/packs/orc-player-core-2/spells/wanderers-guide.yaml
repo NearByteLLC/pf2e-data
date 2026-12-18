@@ -1,0 +1,24 @@
+# Player Core 2 p. 255. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `wanderers-guide` to the host, which runs the spell.
+id: wanderers-guide
+rank: 3
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: wanderers-guide
+presentation:
+  name: Wanderer’s Guide
+  slug: wanderers-guide
+  description: |-
+    You call upon the beyond to guide your route. When you Cast this Spell, choose a destination; you receive an inspired route to that destination, allowing you and allies who travel overland with you to reduce the movement penalty from difficult terrain by half for the duration, as long as you don’t deviate from the inspired route. This doesn’t have any effect on movement during encounters. If you use this ability again before the duration is over, this effect ends and is replaced by that of the new route.

@@ -1,0 +1,17 @@
+# Player Core 2 p. 152. The undead bloodline's blood magic effect (Stolen Life), granted by its class option, which
+# also grants the free actions that declare it: `blood-magic-undead-hit-points` (temporary Hit Points equal to the
+# spell's rank) and `blood-magic-undead-target` (1 void damage per spell rank to a foe, after a hit or a failed save).
+# Not declared: that the choice is made before the spell resolves (it is offered after the cast), and the target
+# choice against a foe for a gift spell that is carried as text, which makes no attack or save for the engine to read
+# (only the self choice is offered for it); that the temporary Hit Points end at the start of the sorcerer's next turn
+# (an operation that grants them has no duration); that the void damage combines with the spell's own initial void
+# damage before weaknesses and resistances (it is dealt as a separate 1 void damage per rank).
+id: blood-magic-undead
+level: 1
+traits:
+- sorcerer
+presentation:
+  name: Blood Magic—Stolen Life
+  slug: blood-magic-undead
+  description: |-
+    You can channel the necromantic energy in your blood. Either you gain temporary Hit Points equal to the spell’s rank that last until the start of your next turn, or a target takes 1 void damage per spell rank (if the spell already deals initial void damage, combine this with the spell’s initial damage before determining weaknesses and resistances).

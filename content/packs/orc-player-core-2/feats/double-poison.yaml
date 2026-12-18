@@ -1,0 +1,19 @@
+# Player Core 2 p. 68. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# alchemist prerequisite also admits the alchemist dedication, whose class feat slots take alchemist feats.
+id: double-poison
+level: 14
+traits:
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+category: class
+presentation:
+  name: Double Poison
+  slug: double-poison
+  description: |-
+    You can apply two different infused injury poisons to the same weapon, though not to a piece of ammunition. Each poison’s level must be 2 or more levels lower than your level. You have to apply the two poisons individually. Once you’ve applied both, the poisons merge into a double poison that uses the lower of the two poisons’ DCs and number of stages. If the poisons require different types of saving throws (such as Fortitude and Will), choose which of them the double poison uses. This double poison is virulent only if both poisons were virulent. Combine the effects of each stage of the poison on any creature affected by it. For each stage of the poison, use the effects of both poisons and the longer interval for that stage among the two poisons.

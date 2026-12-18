@@ -1,0 +1,33 @@
+# Player Core p. 383. Carried for spell lists, builds, and its stat-block text: the cast reports `heal-companion` to the
+# host, which runs the spell.
+id: heal-companion
+rank: 1
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- focus
+- healing
+- ranger
+- vitality
+cast:
+  variants:
+  - actions: 1
+  - actions: 2
+effects:
+- kind: reportInformation
+  topic: heal-companion
+presentation:
+  name: Heal Companion
+  slug: heal-companion
+  description: |-
+    **Range** touch or 30 feet; **Targets** your animal companion
+
+    You heal your animal companion’s wounds. You restore 1d10 Hit Points to your animal companion. The number of actions you spend Casting this Spell determines range and other parameters.
+
+    [one-action] **(manipulate)** The spell has a range of touch.
+
+    [two-actions] **(concentrate, manipulate)** The spell has a range of 30 feet and restores an additional 8 Hit Points to the target.
+
+    **Heightened (+1)** The amount of healing increases by 1d10, and the additional healing for the 2-action version increases by 8.

@@ -1,0 +1,35 @@
+# Player Core p. 344. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `mirage` to the host, which runs the spell.
+id: mirage
+rank: 4
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- illusion
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+rangeFeet: 500
+area:
+  kind: burst
+  sizeFeet: 50
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: mirage
+presentation:
+  name: Mirage
+  slug: mirage
+  description: |-
+    You create an illusion that causes natural terrain to look, sound, feel, and smell like a different kind of terrain. This doesn’t disguise any structures or creatures in the area.
+
+    Any creature that touches the illusion or uses the Seek action to examine it can attempt to disbelieve your illusion.
+
+    **Heightened (5th)** Your image can also disguise structures or create illusory structures (but still doesn’t disguise creatures).

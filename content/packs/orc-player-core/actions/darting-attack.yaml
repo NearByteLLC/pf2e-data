@@ -1,0 +1,25 @@
+# Player Core p. 209. The dromaeosaur companion’s advanced maneuver, which a nimble or savage companion gains through
+# its advancement. A move of up to 10 feet that opens no reaction window, standing in for the Step of up to 10 feet,
+# and then a melee Strike with either of the raptor’s attacks. Not declared: the other order, a Strike and then the
+# Step; and that the move is a Step, so a rule that limits Steps does not reach it; the host applies them.
+id: darting-attack
+cost:
+  kind: actions
+  amount: 1
+traits:
+- flourish
+subordinateActions:
+  steps:
+  - kind: stride
+    maxFeet: 10
+    triggersReactions: false
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+presentation:
+  name: Darting Attack
+  slug: darting-attack
+  description: |-
+    The raptor Steps up to 10 feet and then Strikes, or Strikes and then Steps up to 10 feet.

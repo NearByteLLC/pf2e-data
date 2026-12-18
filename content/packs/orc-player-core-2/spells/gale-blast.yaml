@@ -1,0 +1,40 @@
+# Player Core 2 p. 246. Carried for spell lists, builds, and its stat-block text: the cast reports `gale-blast` to the
+# host, which runs the spell.
+id: gale-blast
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- air
+- cantrip
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 5
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: gale-blast
+presentation:
+  name: Gale Blast
+  slug: gale-blast
+  description: |-
+    Wind flows from your outstretched hands and whirls around you in a 5-foot emanation. Each creature in the area takes 1d6 bludgeoning damage, with a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and is pushed 5 feet away from you.
+
+    **Critical Failure** The creature takes double damage and is pushed 10 feet away from you.
+
+    **Heightened (+1)** The damage increases by 1d6.

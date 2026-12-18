@@ -1,0 +1,50 @@
+# Player Core p. 320. Carried for spell lists, builds, and its stat-block text: the cast reports `charm` to the host,
+# which runs the spell.
+id: charm
+rank: 1
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- emotion
+- incapacitation
+- manipulate
+- mental
+- subtle
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: hours
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: charm
+presentation:
+  name: Charm
+  slug: charm
+  description: |-
+    To the target, your words are honey and your visage seems bathed in a dreamy haze. It must attempt a Will save, with a +4 circumstance bonus if you or your allies recently threatened it or used hostile actions against it.
+
+    You can Dismiss the spell. If you use hostile actions against the target, the spell ends. When the spell ends, the target doesn’t necessarily realize it was charmed unless its friendship with you or the actions you convinced it to take clash with its expectations, meaning you could potentially convince the target to continue being your friend via mundane means.
+
+    **Critical Success** The target is unaffected and aware you tried to charm it.
+
+    **Success** The target is unaffected but thinks your spell was something harmless instead of *charm*, unless it identifies the spell (see Identifying Spells).
+
+    **Failure** The target’s attitude becomes friendly toward you. If it was friendly, it becomes helpful. It can’t use hostile actions against you.
+
+    **Critical Failure** The target’s attitude becomes helpful toward you, and it can’t use hostile actions against you.
+
+    **Heightened (4th)** The duration lasts until your next daily preparations.
+
+    **Heightened (8th)** The duration lasts until your next daily preparations, and you can target up to 10 creatures.

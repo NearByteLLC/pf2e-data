@@ -1,0 +1,24 @@
+# Player Core 2 p. 165. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared.
+id: charmed-life
+level: 2
+traits:
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+- kind: attribute
+  attribute: charisma
+  minimum: 2
+category: class
+presentation:
+  name: Charmed Life
+  slug: charmed-life
+  description: |-
+    **Trigger** You attempt a saving throw, but you haven’t rolled yet.
+
+    When danger calls, you have a strange knack for coming out on top. You gain a +2 circumstance bonus to the triggering save. If you succeed on the triggering saving throw, you gain panache until the end of your next turn.

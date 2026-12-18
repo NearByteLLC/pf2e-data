@@ -1,0 +1,72 @@
+# generated
+# Monster Core p. 194. Printed statistics; what no member carries is in the description as the printed line.
+id: greater-hell-hound
+level: 9
+size: large
+traits:
+- beast
+- fiend
+- fire
+- unholy
+attributes:
+  strength: 6
+  dexterity: 5
+  constitution: 5
+  intelligence: -2
+  wisdom: 4
+  charisma: -2
+statistics:
+  perception: 19
+  armorClass: 28
+  fortitude: 21
+  reflex: 19
+  will: 16
+  acrobatics: 18
+  athletics: 19
+  stealth: 18
+  survival: 20
+speedFeet: 40
+maximumHitPoints: 150
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- diabolic
+speaks: false
+immunities:
+- fire
+weaknesses:
+- type: cold
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 21
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: action
+  value: greater-hell-hound-hellish-revenge
+- kind: action
+  value: greater-hell-hound-hellfire-breath
+- kind: feature
+  value: greater-hell-hound-pack-attack
+presentation:
+  name: Greater Hell Hound
+  slug: greater-hell-hound
+  description: |-
+    **Skills** Survival +20 (+22 to Track)

@@ -1,0 +1,32 @@
+# Player Core p. 373. Carried for spell lists, builds, and its stat-block text: the cast reports `darkened-sight` to the
+# host, which runs the spell.
+id: darkened-sight
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- darkness
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: darkened-sight
+presentation:
+  name: Darkened Sight
+  slug: darkened-sight
+  description: |-
+    You infuse a creature’s vision with darkness. It receives greater darkvision, allowing it to see even in magical darkness.

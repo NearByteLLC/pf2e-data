@@ -1,0 +1,27 @@
+# Player Core p. 360. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-fey` to the
+# host, which runs the spell.
+id: summon-fey
+rank: 1
+traditions:
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+- summon
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-fey
+presentation:
+  name: Summon Fey
+  slug: summon-fey
+  description: |-
+    **Duration** sustained up to 1 minute You summon a creature that has the fey trait and whose level is –1 to fight for you.
+
+    **Heightened** As listed in the summon trait.

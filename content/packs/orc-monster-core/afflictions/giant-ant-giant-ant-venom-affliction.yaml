@@ -1,0 +1,60 @@
+# generated
+# Monster Core p. 21. Giant Ant.
+id: giant-ant-giant-ant-venom-affliction
+level: 2
+traits:
+- poison
+save: fortitude
+dc: 18
+maximumDuration:
+  kind: rounds
+  amount: 4
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 10
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 12
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 3
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Giant Ant Venom
+  slug: giant-ant-giant-ant-venom-affliction

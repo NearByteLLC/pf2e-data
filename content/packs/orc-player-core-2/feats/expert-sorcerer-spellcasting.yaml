@@ -1,0 +1,95 @@
+# Player Core 2 p. 181; the expert spellcasting benefits are on p. 173. Raises the sorcerer archetype's source to expert
+# and adds a 4th-rank slot at 12th level, a 5th-rank slot at 14th, and a 6th-rank slot at 16th, and one spell to its
+# repertoire with each new rank. The prerequisite reads the skill of the bloodline's tradition.
+id: expert-sorcerer-spellcasting
+level: 12
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-sorcerer-spellcasting
+- kind: any
+  requirements:
+  - kind: all
+    requirements:
+    - kind: any
+      requirements:
+      - kind: classOption
+        classOption: imperial-bloodline
+      - kind: classOption
+        classOption: draconic-bloodline-arcane
+    - kind: training
+      statistic: arcana
+      rank: master
+  - kind: all
+    requirements:
+    - kind: any
+      requirements:
+      - kind: classOption
+        classOption: angelic-bloodline
+      - kind: classOption
+        classOption: demonic-bloodline
+      - kind: classOption
+        classOption: diabolic-bloodline
+      - kind: classOption
+        classOption: undead-bloodline
+      - kind: classOption
+        classOption: draconic-bloodline-divine
+    - kind: training
+      statistic: religion
+      rank: master
+  - kind: all
+    requirements:
+    - kind: any
+      requirements:
+      - kind: classOption
+        classOption: aberrant-bloodline
+      - kind: classOption
+        classOption: hag-bloodline
+      - kind: classOption
+        classOption: draconic-bloodline-occult
+    - kind: training
+      statistic: occultism
+      rank: master
+  - kind: all
+    requirements:
+    - kind: any
+      requirements:
+      - kind: classOption
+        classOption: elemental-bloodline
+      - kind: classOption
+        classOption: fey-bloodline
+      - kind: classOption
+        classOption: draconic-bloodline-primal
+    - kind: training
+      statistic: nature
+      rank: master
+spellcasting:
+  extend:
+    source: sorcerer-dedication
+    slots:
+    - level: 12
+      rank: 4
+      count: 1
+    - level: 14
+      rank: 5
+      count: 1
+    - level: 16
+      rank: 6
+      count: 1
+    repertoire:
+    - level: 12
+      count: 1
+    - level: 14
+      count: 1
+    - level: 16
+      count: 1
+    proficiencyIncreases:
+    - level: 12
+      rank: expert
+category: archetype
+presentation:
+  name: Expert Sorcerer Spellcasting
+  slug: expert-sorcerer-spellcasting
+  description: |-
+    You gain the expert spellcasting benefits.

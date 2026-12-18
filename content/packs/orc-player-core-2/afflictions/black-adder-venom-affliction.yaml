@@ -1,0 +1,43 @@
+# Player Core 2 p. 291. Black Adder Venom: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+id: black-adder-venom-affliction
+level: 2
+traits:
+- injury
+- poison
+save: fortitude
+dc: 18
+maximumDuration:
+  kind: rounds
+  amount: 3
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 4
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 8
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Black Adder Venom
+  slug: black-adder-venom-affliction

@@ -1,0 +1,40 @@
+# Player Core 2 p. 255. Carried for spell lists, builds, and its stat-block text: the cast reports `whispers-of-the-
+# void` to the host, which runs the spell.
+id: whispers-of-the-void
+rank: 4
+traditions:
+- divine
+- occult
+traits:
+- auditory
+- concentrate
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 10
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: whispers-of-the-void
+presentation:
+  name: Whispers of the Void
+  slug: whispers-of-the-void
+  description: |-
+    You whisper baleful secrets that transcend language and carry magically to the ears of your foes. The words take physical form, weakening the life force of the targets, each of which must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes 2d8 persistent void damage.
+
+    **Failure** The creature takes 4d8 persistent void damage and becomes drained 1.
+
+    **Critical Failure** The creature takes 4d8 persistent void damage and becomes drained 2 and doomed 1.
+
+    **Heightened (+2)** The persistent void damage increases by 1d8 on a success, or by 2d8 on a failure or critical failure.

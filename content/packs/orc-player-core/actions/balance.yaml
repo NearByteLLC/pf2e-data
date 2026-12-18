@@ -1,0 +1,29 @@
+# Player Core p. 233. A Stride across a narrow surface or uneven ground; the terrain's surface supplies the DC and
+# the critical-failure program, and the actor is off-guard while on it.
+id: balance
+cost:
+  kind: actions
+  amount: 1
+traits:
+- move
+subordinateActions:
+  steps:
+  - kind: stride
+    check:
+      purpose: balance
+      statistic: acrobatics
+presentation:
+  name: Balance
+  slug: balance
+  description: |-
+    **Requirements** You are in a square that contains a narrow surface, uneven ground, or another similar feature.
+
+    You move across a narrow surface or uneven ground, attempting an Acrobatics check against its Balance DC. You are off-guard while on a narrow surface or uneven ground.
+
+    **Critical Success** You move up to your Speed.
+
+    **Success** You move up to your Speed, treating it as difficult terrain (every 5 feet costs 10 feet of movement).
+
+    **Failure** You must remain stationary to keep your balance (wasting the action) or you fall. If you fall, your turn ends.
+
+    **Critical Failure** You fall and your turn ends.

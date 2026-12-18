@@ -1,0 +1,25 @@
+# Player Core 2 p. 48. Uncommon. A versatile heritage open to any ancestry: the duskwalker trait, which opens the
+# duskwalker feats, and low-light vision, upgraded to darkvision for an ancestry that already has low-light vision. The
+# plane the printed text names is carried as the setting slot `realm-of-the-dead` (eng/setting-terms.yaml). Not
+# declared: that the character can never become undead. Duskwalker feats require the duskwalker trait.
+id: duskwalker
+traits:
+- duskwalker
+creatureTraits:
+- duskwalker
+grants:
+- kind: sense
+  value: lowLightVision
+  acuity: precise
+  upgrade:
+    when:
+      kind: sense
+      minimumLight: lowLight
+    sense: darkvision
+presentation:
+  name: Duskwalker
+  slug: duskwalker
+  slots:
+    realmOfTheDead:
+      id: realm-of-the-dead
+  description: Thanks to an ancient bargain, your soul has been reborn as a duskwalker, a planar scion with a connection to psychopomps and {{slot:realmOfTheDead}}. You gain the duskwalker trait. You also gain low-light vision, or you gain darkvision if your ancestry already has low-light vision. Neither your body nor your spirit can ever become undead. You can select from duskwalker feats and feats from your ancestry whenever you gain an ancestry feat.

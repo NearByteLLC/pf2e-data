@@ -1,0 +1,97 @@
+# Player Core 2 p. 136. Carried as text, with the enfeebled value declared as far as the members express it: while
+# cursebound, a status penalty equal to the cursebound value to Athletics checks and to Strength-based damage rolls. Not
+# declared: that the oracle is enfeebled as a condition, the penalty to the other Strength-based rolls and DCs (a
+# Strength-based attack roll and a Strength-keyed DC), and the status penalty to saves and DCs against forced movement,
+# which no tag singles out; the host applies them.
+id: curse-of-the-skys-call
+level: 1
+traits:
+- curse
+- divine
+- oracle
+effects:
+- kind: modify
+  fact: athletics
+  type: status
+  value: -1
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: damage
+  type: status
+  value: -1
+  when:
+    kind: all
+    requirements:
+    - kind: conditionValue
+      condition: cursebound
+      atLeast: 1
+    - kind: useAttribute
+      is: strength
+- kind: modify
+  fact: athletics
+  type: status
+  value: -2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 2
+- kind: modify
+  fact: damage
+  type: status
+  value: -2
+  when:
+    kind: all
+    requirements:
+    - kind: conditionValue
+      condition: cursebound
+      atLeast: 2
+    - kind: useAttribute
+      is: strength
+- kind: modify
+  fact: athletics
+  type: status
+  value: -3
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: damage
+  type: status
+  value: -3
+  when:
+    kind: all
+    requirements:
+    - kind: conditionValue
+      condition: cursebound
+      atLeast: 3
+    - kind: useAttribute
+      is: strength
+- kind: modify
+  fact: athletics
+  type: status
+  value: -4
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 4
+- kind: modify
+  fact: damage
+  type: status
+  value: -4
+  when:
+    kind: all
+    requirements:
+    - kind: conditionValue
+      condition: cursebound
+      atLeast: 4
+    - kind: useAttribute
+      is: strength
+presentation:
+  name: Curse of the Sky’s Call
+  slug: curse-of-the-skys-call
+  description: |-
+    Your body is drawn toward the heavens, making you lighter and less substantial than you should be. Your eyes glow with starry light, and your hair and clothing float and drift around you. When you have the cursebound condition, you are enfeebled with a value equal to your cursebound value, and you take a status penalty to saves and DCs against all forced movement equal to your cursebound value.

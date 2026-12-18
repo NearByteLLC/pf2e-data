@@ -1,0 +1,24 @@
+# Player Core 2 p. 82. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+id: resounding-blow
+level: 10
+traits:
+- barbarian
+- rage
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: barbarian
+  - kind: feat
+    feat: barbarian-dedication
+grants:
+- kind: action
+  value: resounding-blow-barbarian-action
+category: class
+presentation:
+  name: Resounding Blow
+  slug: resounding-blow
+  description: |-
+    **Requirements** You are wielding a melee weapon that deals bludgeoning damage.
+
+    You strike your enemy in the head with such force that its ears ring. Make a melee Strike. If the Strike hits and deals damage, the target is deafened until the start of your next turn (or for 1 minute on a critical hit).

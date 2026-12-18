@@ -1,0 +1,36 @@
+# Player Core p. 258. Learns two chosen languages, uncommon ones included (the uncommon languages this pack carries
+# are listed so their access does not refuse them), and one more at master and at legendary Society. Each copy of the
+# repeatable feat counts its own extra languages.
+id: multilingual
+level: 1
+traits:
+- general
+- skill
+prerequisites:
+- kind: training
+  statistic: society
+  rank: trained
+choices:
+- name: multilingualLanguages
+  kind: language
+  count:
+    of:
+      rankOf: society
+    steps:
+    - from: master
+      value: 3
+    - from: legendary
+      value: 4
+    otherwise: 2
+  applies: language
+  options:
+  - empyrean
+category: skill
+repeatable: true
+presentation:
+  name: Multilingual
+  slug: multilingual
+  description: |-
+    You easily pick up new languages. You learn two new languages, chosen from common languages, uncommon languages, and any others you have access to. You learn an additional language if you are or become a master in Society and again if you are or become legendary.
+
+    **Special** You can select this feat multiple times. Each time, you learn additional languages.

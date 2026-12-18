@@ -1,0 +1,20 @@
+# Player Core p. 218. Adds a slot to the druid archetype's source at every rank but its two highest.
+id: primal-breadth
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-druid-spellcasting
+spellcasting:
+  extend:
+    source: druid-dedication
+    slots:
+    - ranksBelowHighest: 2
+      count: 1
+category: archetype
+presentation:
+  name: Primal Breadth
+  slug: primal-breadth
+  description: |-
+    Increase the spell slots you gain from druid archetype feats by 1 for each spell rank other than your two highest druid spell slots.

@@ -1,0 +1,50 @@
+# Player Core 2 p. 177. Grants the champion's reaction of the cause chosen with the dedication.
+id: champions-reaction
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: champion-dedication
+grants:
+- kind: action
+  value: selfish-shield
+  when:
+    kind: classOption
+    classOption: desecration-cause
+- kind: action
+  value: flash-of-grandeur
+  when:
+    kind: classOption
+    classOption: grandeur-cause
+- kind: action
+  value: destructive-vengeance
+  when:
+    kind: classOption
+    classOption: iniquity-cause
+- kind: action
+  value: retributive-strike
+  when:
+    kind: classOption
+    classOption: justice-cause
+- kind: action
+  value: liberating-step
+  when:
+    kind: classOption
+    classOption: liberation-cause
+- kind: action
+  value: iron-command
+  when:
+    kind: classOption
+    classOption: obedience-cause
+- kind: action
+  value: glimpse-of-redemption
+  when:
+    kind: classOption
+    classOption: redemption-cause
+category: archetype
+presentation:
+  name: Champion’s Reaction
+  slug: champions-reaction
+  description: |-
+    You can gain and use the champion’s reaction associated with your cause.

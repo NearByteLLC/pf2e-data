@@ -1,0 +1,26 @@
+# Player Core p. 237. A Crafting action (trained). Carried for its stat-block text: the action reports `identify-
+# alchemy` to the host, which runs it.
+id: identify-alchemy
+cost:
+  kind: clock
+  minutes: 10
+traits:
+- concentrate
+- exploration
+- secret
+effects:
+- kind: reportInformation
+  topic: identify-alchemy
+presentation:
+  name: Identify Alchemy
+  slug: identify-alchemy
+  description: |-
+    **Requirements** You are holding or wearing an alchemist’s toolkit.
+
+    You can identify the nature of an alchemical item with 10 minutes of testing using your alchemist’s toolkit. If your attempt is interrupted in any way, you must start over.
+
+    **Success** You identify the item and the means of activating it.
+
+    **Failure** You fail to identify the item but can try again.
+
+    **Critical Failure** You misidentify the item as another item of the GM’s choice.

@@ -1,0 +1,15 @@
+# Helper for the actions that use up a versatile vial of the pool `versatile-vials`: the Throw Versatile Vial actions
+# run it as the second step of their composite, after the Strike has found its target. It is refused when the pool is
+# empty.
+id: spend-versatile-vial
+cost:
+  kind: free
+effects:
+- kind: modify
+  fact: resource
+  key: versatile-vials
+  type: untyped
+  value: -1
+presentation:
+  name: Use Up a Versatile Vial
+  slug: spend-versatile-vial

@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 131. Wyvern: exposes a creature its Strike damages.
+id: wyvern-wyvern-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: wyvern-wyvern-venom
+effects:
+- kind: applyAffliction
+  affliction: wyvern-wyvern-venom-affliction
+  recipient: target
+presentation:
+  name: Wyvern Venom
+  slug: wyvern-wyvern-venom-exposure

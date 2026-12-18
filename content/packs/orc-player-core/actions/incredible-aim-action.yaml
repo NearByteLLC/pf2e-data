@@ -1,0 +1,28 @@
+# Player Core p. 146. A ranged weapon Strike with a +2 circumstance bonus that ignores the target's concealed condition.
+id: incredible-aim-action
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: 1
+traits:
+- concentrate
+- fighter
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: ranged
+    targets:
+      kind: chosen
+    attackModifier: 2
+    ignoreConcealment: true
+presentation:
+  name: Incredible Aim
+  slug: incredible-aim-action
+  description: |-
+    By spending a moment to focus, you can ensure your attack strikes true. Make a ranged weapon Strike. On this Strike, you gain a +2 circumstance bonus to the attack roll and ignore the target’s concealed condition.

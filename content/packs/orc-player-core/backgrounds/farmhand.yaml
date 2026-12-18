@@ -1,0 +1,34 @@
+# Player Core p. 86. Assurance's skill is fixed to Athletics by the grant's answers.
+id: farmhand
+choices:
+- name: farmhandBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - constitution
+  - wisdom
+- name: farmhandFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+grants:
+- kind: feat
+  value: assurance
+  answers:
+    assuranceSkill:
+    - athletics
+boosts: []
+skills:
+- athletics
+lore:
+- Farming
+presentation:
+  name: Farmhand
+  slug: farmhand
+  description: |-
+    With a strong back and an understanding of seasonal cycles, you tilled the land and tended crops. Your farm could have been razed by invaders, you could have lost the family tying you to the land, or you might have simply tired of the drudgery, but at some point, you became an adventurer.
+
+    Choose two attribute boosts. One must be to Constitution or Wisdom, and one is a free attribute boost.
+
+    You’re trained in the Athletics skill and the Farming Lore skill. You gain the Assurance skill feat with Athletics.

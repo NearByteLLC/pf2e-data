@@ -1,0 +1,29 @@
+# Player Core p. 318. Carried for spell lists, builds, and its stat-block text: the cast reports `bless` to the host,
+# which runs the spell.
+id: bless
+rank: 1
+traditions:
+- divine
+- occult
+traits:
+- aura
+- concentrate
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 15
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: bless
+presentation:
+  name: Bless
+  slug: bless
+  description: |-
+    Blessings from beyond help your companions strike true. You and your allies gain a +1 status bonus to attack rolls while within the emanation. Once per round on subsequent turns, you can Sustain the spell to increase the emanation’s radius by 10 feet. *Bless* can counteract *bane*.

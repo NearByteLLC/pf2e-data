@@ -1,0 +1,61 @@
+# generated
+# Monster Core p. 229. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-mantis
+level: 3
+size: large
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 3
+  intelligence: -5
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 10
+  reflex: 12
+  will: 7
+  acrobatics: 8
+  athletics: 10
+  stealth: 12
+speedFeet: 25
+speeds:
+  climb: 25
+  fly: 20
+maximumHitPoints: 40
+senses:
+- kind: darkvision
+  acuity: precise
+strikes:
+- key: leg
+  attackModifier: 12
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - agile
+  riders:
+  - giant-mantis-capturing-grab
+- key: mandibles
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 12
+  damageType: piercing
+  damageModifier: 5
+grants:
+- kind: action
+  value: giant-mantis-capturing-grab
+- kind: action
+  value: giant-mantis-lunging-strike
+- kind: feature
+  value: giant-mantis-sudden-strike
+presentation:
+  name: Giant Mantis
+  slug: giant-mantis

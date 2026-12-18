@@ -1,0 +1,21 @@
+# Player Core p. 71. Grave Orc's +1 circumstance bonus to saves against death and void effects.
+id: grave-orc-saves
+level: 0
+traits:
+- orc
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - death
+    - void
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+presentation:
+  name: Grave Orc Saves
+  slug: grave-orc-saves

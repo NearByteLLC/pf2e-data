@@ -1,0 +1,90 @@
+# generated
+# Monster Core p. 52. Printed statistics; what no member carries is in the description as the printed line.
+id: catfolk-pouncer
+level: 1
+traits:
+- catfolk
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: -1
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 6
+  reflex: 9
+  will: 4
+  acrobatics: 7
+  athletics: 6
+  nature: 4
+  stealth: 7
+  survival: 4
+speedFeet: 30
+maximumHitPoints: 17
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: catfolk-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+strikes:
+- key: greataxe
+  weapon: greataxe
+  attackModifier: 8
+  damageModifier: 3
+- key: dagger
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: dagger-ranged
+  attackModifier: 9
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: catfolk-pouncer-cats-luck
+- kind: action
+  value: catfolk-pouncer-sudden-charge
+presentation:
+  name: Catfolk Pouncer
+  slug: catfolk-pouncer
+  description: |-
+    **Items** dagger (3)

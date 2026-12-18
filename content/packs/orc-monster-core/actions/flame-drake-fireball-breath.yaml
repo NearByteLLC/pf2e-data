@@ -1,0 +1,33 @@
+# generated
+# Monster Core p. 129. Flame Drake: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: flame-drake-fireball-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- fire
+- primal
+area:
+  kind: burst
+  sizeFeet: 20
+rangeFeet: 180
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 6
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 22
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 6
+      sides: 6
+presentation:
+  name: Fireball Breath
+  slug: flame-drake-fireball-breath
+  description: |-
+    The flame drake expels a ball of flame to a range of 180 feet that explodes in a 20-foot burst. Creatures in the burst take 6d6 fire damage (DC 22 basic Reflex save). The flame drake can’t use Fireball Breath again for 1d6 rounds.

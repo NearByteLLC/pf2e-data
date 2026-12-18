@@ -1,0 +1,36 @@
+# Monster Core p. 358. Parameters: `damage` (the listed damage) and `dc` (the listed DC). Declared: one action against
+# every creature the monster itself has grabbed or restrained, with one roll of the damage; a basic Fortitude save against the DC for the listed damage.
+id: constrict
+cost:
+  kind: actions
+  amount: 1
+parameters:
+- name: damage
+  kind: damage
+- name: dc
+  kind: dc
+target:
+  kind: creature
+  count: all
+  where:
+    kind: any
+    requirements:
+    - kind: condition
+      condition: grabbed
+      appliedBy: actor
+    - kind: condition
+      condition: restrained
+      appliedBy: actor
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc:
+    parameter: dc
+  basic: true
+  damage:
+    parameter: damage
+presentation:
+  name: Constrict
+  slug: constrict
+  description: |-
+    The monster deals the listed amount of damage to any number of creatures grabbed or restrained by it. Each of those creatures can attempt a basic Fortitude save with the listed DC.

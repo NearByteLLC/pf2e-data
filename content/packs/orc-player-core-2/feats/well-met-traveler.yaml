@@ -1,0 +1,23 @@
+# Player Core 2 p. 10. Trains Diplomacy (the build asks for a substitute when it is already trained) and grants the
+# Hobnobber skill feat, waiving its prerequisites.
+id: well-met-traveler
+level: 1
+traits:
+- catfolk
+prerequisites:
+- kind: trait
+  trait: catfolk
+grants:
+- kind: proficiency
+  value: diplomacy
+- kind: feat
+  value: hobnobber
+  waivesPrerequisites: true
+category: ancestry
+presentation:
+  name: Well-Met Traveler
+  slug: well-met-traveler
+  description: |-
+    You naturally adopt a pleasant and affable demeanor when meeting others. You are trained in Diplomacy. If you would automatically become trained in Diplomacy (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    In addition, you gain the Hobnobber skill feat.

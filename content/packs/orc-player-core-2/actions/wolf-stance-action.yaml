@@ -1,0 +1,50 @@
+# Player Core 2 p. 119. A lasting stance. It requires, and ends when it stops holding, that the monk is unarmored, and
+# it adds the wolf jaw Strike (1d8 piercing, brawling, agile, backstabber, finesse). The wolf jaw is nonlethal, as printed. Not declared: choosing a lethal attack at the printed -2 (the engine has no such
+# choice); the trip trait while flanking (a trait granted to a Strike cannot depend on the position of the monk).
+id: wolf-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+requirements:
+- kind: wornArmor
+  in:
+  - unarmored
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+- kind: wornArmor
+  in:
+  - unarmored
+effects:
+- kind: grantStrikes
+  strikes:
+  - key: wolf-jaw
+    damage:
+      count: 1
+      sides: 8
+    damageType: piercing
+    group: brawling
+    weaponCategory: unarmed
+    damageCategory: nonlethal
+    traits:
+    - agile
+    - backstabber
+    - finesse
+presentation:
+  name: Wolf Stance
+  slug: wolf-stance-action
+  description: |-
+    **Requirements** You are unarmored.
+
+    You enter the stance of a wolf, low to the ground with your hands held like fangs. You can make wolf jaw unarmed attacks. These deal 1d8 piercing damage; are in the brawling group; and have the agile, backstabber, finesse, nonlethal, and unarmed traits.

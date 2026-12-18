@@ -1,0 +1,31 @@
+# Player Core p. 365. Carried for spell lists, builds, and its stat-block text: the cast reports `vampiric-feast` to the
+# host, which runs the spell.
+id: vampiric-feast
+rank: 3
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- death
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: vampiric-feast
+presentation:
+  name: Vampiric Feast
+  slug: vampiric-feast
+  description: |-
+    **Range** touch; **Targets** 1 living creature
+
+    Your touch leeches the lifeblood out of a target to empower yourself. You deal 6d6 void damage to the target. You gain temporary Hit Points equal to half the void damage the target takes (after applying resistances and the like). You lose any remaining temporary Hit Points after 1 minute.
+
+    **Heightened (+1)** The damage increases by 2d6.

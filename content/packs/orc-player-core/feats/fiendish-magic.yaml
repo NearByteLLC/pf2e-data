@@ -1,0 +1,58 @@
+# Player Core p. 81, with the errata to its prerequisites. Two chosen spells, each a 2nd-rank divine innate spell cast
+# once a day. The prerequisite lists this book’s three fiendish lineages; the printed one also admits a fiendish
+# lineage from another book. The two spells are two choices, as for the celestial feat; the same spell twice is
+# refused. An innate spell takes the tradition its grant states, so the five spells the divine list lacks are cast as
+# divine spells.
+id: fiendish-magic
+level: 9
+traits:
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+- kind: any
+  requirements:
+  - kind: feat
+    feat: grimspawn
+  - kind: feat
+    feat: hellspawn
+  - kind: feat
+    feat: pitborn
+choices:
+- name: fiendishMagicFirstSpell
+  kind: spell
+  options:
+  - disguise-magic
+  - false-vitality
+  - invisibility
+  - paranoia
+  - see-the-unseen
+  - shatter
+- name: fiendishMagicSecondSpell
+  kind: spell
+  options:
+  - disguise-magic
+  - false-vitality
+  - invisibility
+  - paranoia
+  - see-the-unseen
+  - shatter
+innateSpells:
+- choice: fiendishMagicFirstSpell
+  tradition: divine
+  uses: 1
+  heighten:
+    spellRank: 2
+- choice: fiendishMagicSecondSpell
+  tradition: divine
+  uses: 1
+  heighten:
+    spellRank: 2
+category: ancestry
+presentation:
+  name: Fiendish Magic
+  slug: fiendish-magic
+  description: |-
+    You possess fiendish magic. Choose two of the following spells: *disguise magic*, *false vitality*, *invisibility*, *see the unseen*, *shatter*, or *paranoia*. You can use each of the chosen spells once per day as 2nd-rank divine innate spells.
+
+    Grimspawn typically take *false vitality* and *see the unseen*, pitborn typically take *paranoia* and *shatter*, and hellspawn typically take *invisibility* and *disguise magic*.

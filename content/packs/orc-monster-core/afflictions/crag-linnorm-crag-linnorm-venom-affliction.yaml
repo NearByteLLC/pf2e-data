@@ -1,0 +1,40 @@
+# generated
+# Monster Core p. 220. Crag Linnorm.
+id: crag-linnorm-crag-linnorm-venom-affliction
+level: 14
+traits:
+- fire
+- poison
+save: fortitude
+dc: 34
+maximumDuration:
+  kind: rounds
+  amount: 10
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: fire
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 6
+      sides: 6
+    damageType: fire
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Crag Linnorm Venom
+  slug: crag-linnorm-crag-linnorm-venom-affliction

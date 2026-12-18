@@ -1,0 +1,62 @@
+# Player Core p. 169. A follow-up to a Strike that hit an off-guard creature and dealt damage: a Fortitude save against
+# the rogue's class DC, usable on a given creature once a day. Not declared: the rogue's choice on a critical failure of
+# unconsciousness for 2 hours or death in place of paralysis; the host applies it.
+id: master-strike-action
+cost:
+  kind: free
+traits:
+- incapacitation
+- rogue
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventAttack
+      strike: true
+    - kind: eventTargetOffGuard
+      is: true
+target:
+  kind: creature
+  count: 1
+frequency:
+  period: day
+  scope: target
+effects:
+- kind: requestSave
+  defense: fortitude
+  classDc: true
+  success:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: untilEndOfNextTurn
+  failure:
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: rounds
+      amount: 4
+  criticalFailure:
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: rounds
+      amount: 4
+presentation:
+  name: Master Strike
+  slug: master-strike-action
+  description: |-
+    **Trigger** Your Strike hits an off-guard creature and deals damage.
+
+    The target attempts a Fortitude save against your class DC. It then becomes temporarily immune to your Master Strike for 1 day.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is enfeebled 2 until the end of your next turn.
+
+    **Failure** The target is paralyzed for 4 rounds.
+
+    **Critical Failure** The target is paralyzed for 4 rounds, knocked unconscious for 2 hours, or killed (your choice).

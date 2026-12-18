@@ -1,0 +1,64 @@
+# generated
+# Monster Core p. 350. Printed statistics; what no member carries is in the description as the printed line.
+id: dire-wolf
+level: 3
+size: large
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 4
+  intelligence: -4
+  wisdom: 3
+  charisma: -2
+statistics:
+  perception: 10
+  armorClass: 18
+  fortitude: 11
+  reflex: 8
+  will: 8
+  acrobatics: 8
+  athletics: 10
+  stealth: 8
+  survival: 10
+speedFeet: 35
+maximumHitPoints: 50
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 12
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  riders:
+  - grab
+  - knockdown
+grants:
+- kind: action
+  value: buck
+  parameters:
+    dc: 20
+- kind: feature
+  value: dire-wolf-packattack
+- kind: action
+  value: dire-wolf-worry
+- kind: action
+  value: grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+presentation:
+  name: Dire Wolf
+  slug: dire-wolf
+  description: |-
+    **Buck** [reaction] DC 20

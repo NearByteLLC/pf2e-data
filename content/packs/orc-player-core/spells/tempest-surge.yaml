@@ -1,0 +1,35 @@
+# Player Core p. 382. Carried for spell lists, builds, and its stat-block text: the cast reports `tempest-surge` to the
+# host, which runs the spell.
+id: tempest-surge
+rank: 1
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- air
+- concentrate
+- druid
+- electricity
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: tempest-surge
+presentation:
+  name: Tempest Surge
+  slug: tempest-surge
+  description: |-
+    You surround a foe in a swirling storm of violent winds, roiling clouds, and crackling lightning. The storm deals 1d12 electricity damage to the target with a basic Reflex save. On a failure, the target also is clumsy 2 for 1 round.
+
+    **Heightened (+1)** The damage increases by 1d12.

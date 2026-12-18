@@ -1,0 +1,29 @@
+# Player Core p. 360. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-elemental` to
+# the host, which runs the spell.
+id: summon-elemental
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- summon
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-elemental
+presentation:
+  name: Summon Elemental
+  slug: summon-elemental
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You summon a creature that has the elemental trait and whose level is 1 or lower to fight for you.
+
+    **Heightened** As listed in the summon trait.

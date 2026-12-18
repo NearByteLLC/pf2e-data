@@ -1,0 +1,91 @@
+# Player Core 2 pp. 150-151. The draconic bloodline for the arcane exemplar: the exemplar is a tradition, and a class
+# option holds one tradition, so each exemplar is its own option. Sets the sorcerer's spellcasting tradition to arcane,
+# trains Intimidation and Arcana, grants the sorcerous gift spells with the exemplar's 2nd-, 5th-, and 8th-rank spells,
+# the initial bloodline spell as a focus spell, and the blood magic effect. The gift cantrip is a one-answer cantrip
+# choice, because a granted cantrip joins the known spells and cannot be heightened; the source adds the answer to its
+# cantrips and heightens it. Gift spells not on the arcane list (overwhelming presence) are granted as printed; the
+# class source adopts a granted spell and casts it as one of its own tradition's spells. Blood magic (Scaly Hide) is
+# declared as the free actions `blood-magic-draconic-arcane-self` and `blood-magic-draconic-arcane-ally` (a +1 status
+# bonus to Armor Class for 1 round, to the sorcerer or to an ally the spell reached), offered after Casting a Spell that
+# is one of the bloodline's sorcerous gifts cast from a spell slot or one of its bloodline spells cast with a Focus
+# Point. Not declared: that the choice is made before the spell resolves (it is offered after the cast), and the target
+# choice against a foe for a gift spell that is carried as text, which makes no attack or save for the engine to read
+# (only the self choice is offered for it); the damage type of the bloodline spells, which the tradition sets and the
+# caster answers; the optional specific-dragon exemplars, which name published dragon kinds.
+id: draconic-bloodline-arcane
+choices:
+- name: bloodlineCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - shield
+grants:
+- kind: proficiency
+  value: intimidation
+- kind: proficiency
+  value: arcana
+- kind: spell
+  value: fear
+- kind: spell
+  value: blazing-bolt
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: haste
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: fly
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: subconscious-suggestion
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: dragon-form
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: mask-of-terror
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: quandary
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: overwhelming-presence
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: flurry-of-claws
+- kind: feature
+  value: blood-magic-draconic
+- kind: action
+  value: blood-magic-draconic-arcane-self
+- kind: action
+  value: blood-magic-draconic-arcane-ally
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: arcane
+presentation:
+  name: Draconic (Arcane)
+  slug: draconic-bloodline-arcane
+  description: |-
+    **Tradition** arcane; **Bloodline Skills** Intimidation, Arcana
+
+    **Sorcerous Gifts** cantrip: *shield*; 1st: *fear*; 2nd: *blazing bolt*; 3rd: *haste*; 4th: *fly*; 5th: *subconscious suggestion*; 6th: *dragon form* (dragon must match your draconic exemplar); 7th: *mask of terror*; 8th: *quandary*; 9th: *overwhelming presence*
+
+    **Bloodline Spells** initial: *flurry of claws*; advanced: *dragon breath*; greater: *dragon wings*
+
+    **Blood Magic—Scaly Hide** Draconic scales grow briefly on you or one target, granting a +1 status bonus to AC for 1 round.

@@ -1,0 +1,79 @@
+# Player Core 2 p. 154. Grants the greater bloodline spell of the chosen bloodline as a focus spell, each grant reading
+# the build's bloodline. Not declared: the prerequisite bloodline spell, which a sorcerer's bloodline always gives; a
+# character who took the sorcerer archetype receives the spell on the class source.
+id: greater-bloodline
+level: 10
+traits:
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+grants:
+- kind: spell
+  value: unusual-anatomy
+  when:
+    kind: classOption
+    classOption: aberrant-bloodline
+- kind: spell
+  value: celestial-brand
+  when:
+    kind: classOption
+    classOption: angelic-bloodline
+- kind: spell
+  value: chthonian-wrath
+  when:
+    kind: classOption
+    classOption: demonic-bloodline
+- kind: spell
+  value: hellfire-plume
+  when:
+    kind: classOption
+    classOption: diabolic-bloodline
+- kind: spell
+  value: elemental-blast
+  when:
+    kind: classOption
+    classOption: elemental-bloodline
+- kind: spell
+  value: fey-glamour
+  when:
+    kind: classOption
+    classOption: fey-bloodline
+- kind: spell
+  value: youre-mine
+  when:
+    kind: classOption
+    classOption: hag-bloodline
+- kind: spell
+  value: arcane-countermeasure
+  when:
+    kind: classOption
+    classOption: imperial-bloodline
+- kind: spell
+  value: grasping-grave
+  when:
+    kind: classOption
+    classOption: undead-bloodline
+- kind: spell
+  value: dragon-wings
+  when:
+    kind: any
+    requirements:
+    - kind: classOption
+      classOption: draconic-bloodline-arcane
+    - kind: classOption
+      classOption: draconic-bloodline-divine
+    - kind: classOption
+      classOption: draconic-bloodline-occult
+    - kind: classOption
+      classOption: draconic-bloodline-primal
+category: class
+presentation:
+  name: Greater Bloodline
+  slug: greater-bloodline
+  description: |-
+    You uncover the greater secrets of your bloodline. You gain the greater bloodline spell associated with your bloodline.

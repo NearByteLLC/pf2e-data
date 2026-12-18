@@ -1,0 +1,27 @@
+# Player Core p. 384. Carried for spell lists, builds, and its stat-block text: the cast reports `ephemeral-tracking` to
+# the host, which runs the spell.
+id: ephemeral-tracking
+rank: 3
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- ranger
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: ephemeral-tracking
+presentation:
+  name: Ephemeral Tracking
+  slug: ephemeral-tracking
+  description: |-
+    You can look at currents in the air and water and see tracks that you can follow just as you would on land. You can use Survival to Track through both air and water, noticing aerial or aquatic “tracks” of all creatures who passed nearby in the last hour. It’s more difficult to Track in this way: the DC to Track through air or water is always at least 30, or higher after precipitation or wind (in the air) or heavy tides or currents (in the water). It’s possible to Cover Tracks against this spell, but creatures might not realize they need to do so.

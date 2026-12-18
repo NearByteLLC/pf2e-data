@@ -1,0 +1,24 @@
+# Player Core p. 322. Carried for spell lists, builds, and its stat-block text: the cast reports `create-water` to the
+# host, which runs the spell.
+id: create-water
+rank: 1
+traditions:
+- arcane
+- divine
+- primal
+traits:
+- concentrate
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 0
+effects:
+- kind: reportInformation
+  topic: create-water
+presentation:
+  name: Create Water
+  slug: create-water
+  description: |-
+    As you cup your hands, water begins to flow forth from them. You create 2 gallons of water. If no one drinks it, it evaporates after 1 day.

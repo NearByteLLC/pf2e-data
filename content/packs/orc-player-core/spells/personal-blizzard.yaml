@@ -1,0 +1,50 @@
+# Player Core p. 385. Carried for spell lists, builds, and its stat-block text: the cast reports `personal-blizzard` to
+# the host, which runs the spell.
+id: personal-blizzard
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- cold
+- focus
+- hex
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: personal-blizzard
+presentation:
+  name: Personal Blizzard
+  slug: personal-blizzard
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    **Lesson** snow
+
+    Your patron’s breath becomes a blizzard of obscuring, scouring ice that follows your target. The target attempts a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes 1d6 cold damage, and the spell ends.
+
+    **Failure** The target takes 1d6 cold damage and 1d6 persistent cold damage. The persistent damage automatically ends when the spell ends. It is concealed to other creatures, and other creatures are concealed to it.
+
+    **Critical Failure** As failure, but both the cold damage and the persistent cold damage are 2d6.
+
+    **Heightened (+1)** The cold damage and persistent cold damage increase by 1 (2 on a critical failure).

@@ -1,0 +1,74 @@
+# generated
+# Monster Core p. 129. Printed statistics; what no member carries is in the description as the printed line.
+id: river-drake
+level: 3
+traits:
+- amphibious
+- dragon
+- water
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: -1
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 9
+  armorClass: 17
+  fortitude: 11
+  reflex: 9
+  will: 7
+  acrobatics: 11
+  athletics: 10
+  intimidation: 6
+  stealth: 9
+  survival: 7
+speedFeet: 20
+speeds:
+  fly: 50
+  swim: 30
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: draconic
+immunities:
+- condition: paralyzed
+- effectTrait: sleep
+resistances:
+- type: acid
+  value: 10
+strikes:
+- key: fangs
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 3
+- key: tail
+  attackModifier: 12
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+grants:
+- kind: action
+  value: river-drake-tail-lash
+- kind: action
+  value: river-drake-caustic-mucus
+- kind: action
+  value: river-drake-draconic-frenzy
+- kind: action
+  value: river-drake-speed-surge
+presentation:
+  name: River Drake
+  slug: river-drake

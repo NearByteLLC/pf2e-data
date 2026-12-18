@@ -1,0 +1,34 @@
+# Player Core p. 377. Carried for spell lists, builds, and its stat-block text: the cast reports `touch-of-the-moon` to
+# the host, which runs the spell.
+id: touch-of-the-moon
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- light
+- manipulate
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: touch-of-the-moon
+presentation:
+  name: Touch of the Moon
+  slug: touch-of-the-moon
+  description: |-
+    **Range** touch
+
+    When you touch the target, a symbol of the moon appears on its forehead, glowing with soft moonlight. The target glows with dim light in a 20-foot radius. It also gets a benefit based on a phase of the moon, starting with the new moon and changing to the next phase at the end of each of its turns.
+
+    - **New Moon** The target receives no benefit.
+    - **Waxing Moon** The target gains a +1 status bonus to attack rolls and a +4 status bonus to damage rolls.
+    - **Full Moon** The target gains a +1 status bonus to attack rolls, AC, and saves, and a +4 status bonus to damage.
+    - **Waning Moon** The target gains a +1 status bonus to AC and saving throws. After this phase, return to the new moon.

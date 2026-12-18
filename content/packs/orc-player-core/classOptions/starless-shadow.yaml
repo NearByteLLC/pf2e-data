@@ -1,0 +1,26 @@
+# Player Core pp. 183-184. Sets the witch's spellcasting tradition to occult, trains the patron skill, and grants the
+# lesson's hex. The description carries the patron's entries; the introductory paragraph, which names setting beings, is
+# left out. Also grants the spell the familiar learns with
+# the initial lesson, which the class's store prepares from without holding it. Not declared: the patron's familiar ability,
+# which the host applies.
+id: starless-shadow
+grants:
+- kind: proficiency
+  value: occultism
+- kind: spell
+  value: shroud-of-night
+- kind: spell
+  value: fear
+class: witch
+choice: patron
+spellcasting:
+  tradition: occult
+presentation:
+  name: Starless Shadow
+  slug: starless-shadow
+  description: |-
+    **Spell List** occult; **Patron Skill** Occultism
+
+    **Lesson of Night’s Terrors** Your patron taught you that the darkness can hide all manner of things best left unseen. You gain the *shroud of night* hex cantrip, and your familiar learns *fear*.
+
+    **Familiar of Stalking Night** Your familiar is dark of fur or feather, and light seems to disappear into it. When you Cast or Sustain a hex, and your familiar is adjacent to an enemy to which it’s concealed, hidden, or undetected, the enemy becomes frightened 1.

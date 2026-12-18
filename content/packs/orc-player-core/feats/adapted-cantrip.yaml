@@ -1,0 +1,31 @@
+# Player Core p. 63. The prerequisite, a spellcasting class feature, is a slot-casting source of the character’s class.
+# The feat chooses a tradition other than the class’s (`adaptedTradition`) and a cantrip of it, which is added to the
+# class’s source and cast as a spell of the source’s tradition. The cantrip counts within the source’s cantrip
+# allowance, which is the repertoire’s rule (it replaces a cantrip known); for a prepared caster it is an option to
+# prepare, and the count holds on a day it is prepared. Not declared: that a prepared caster may leave it unprepared.
+id: adapted-cantrip
+level: 1
+traits:
+- human
+prerequisites:
+- kind: trait
+  trait: human
+- kind: spellcasting
+  from: class
+choices:
+- name: adaptedTradition
+  kind: tradition
+  excludeClassTradition: true
+- name: adaptedCantrip
+  kind: spell
+  spellList:
+    tradition: adaptedTradition
+    cantripOnly: true
+  applies: cantrip
+  withinAllowance: true
+category: ancestry
+presentation:
+  name: Adapted Cantrip
+  slug: adapted-cantrip
+  description: |-
+    Through study of multiple magical traditions, you’ve altered a spell to suit your spellcasting style. Choose one cantrip from a magical tradition other than your own. If you prepare spells, you can choose this spell when you prepare your cantrips, in addition to your other options. If you have a spell repertoire, replace one of your cantrips known with the chosen spell. You can cast this cantrip as a spell of your class’s tradition.

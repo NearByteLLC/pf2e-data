@@ -1,0 +1,130 @@
+# generated
+# Monster Core p. 35. Printed statistics; what no member carries is in the description as the printed line.
+id: aeolaeka
+level: 12
+size: large
+traits:
+- azata
+- celestial
+- earth
+- holy
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 7
+  intelligence: 2
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 23
+  armorClass: 33
+  fortitude: 25
+  reflex: 20
+  will: 23
+  athletics: 25
+  diplomacy: 22
+  intimidation: 22
+  nature: 23
+speedFeet: 25
+speeds:
+  burrow: 25
+maximumHitPoints: 250
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: earth-elemental-language
+weaknesses:
+- trait: unholy
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: warhammer
+  attackModifier: 25
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - magical
+  - shove
+grants:
+- kind: feature
+  value: aeolaeka-earth-glide
+- kind: action
+  value: aeolaeka-liberate-the-earth
+- kind: action
+  value: aeolaeka-statue
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 32
+  attack: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: petrify
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-footing
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-stone
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: weapon-storm
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-stones
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Aeolaeka
+  slug: aeolaeka
+  description: |-
+    **Languages** *speak with stones*, *truespeech*
+
+    **Items** +1 striking warhammer
+
+    **Speed** earth glide

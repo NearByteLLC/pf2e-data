@@ -1,0 +1,105 @@
+# Player Core p. 334. Deals void damage to a living creature or restores Hit Points to an undead one. Each cast form
+# branches on whether the target is living; only the branch that deals damage asks for the basic Fortitude save. The
+# two-action form adds 8 Hit Points per rank to the healing. Each form declares its own shape: touch for one action, one
+# target within 30 feet for two, and a 30-foot emanation that reaches every creature in it for three. Not declared: that a
+# target of the healing is willing.
+id: harm
+rank: 1
+traditions:
+- divine
+traits:
+- manipulate
+- void
+
+cast:
+  variants:
+  - actions: 1
+    target:
+      kind: creature
+      count: 1
+    effects:
+    - kind: when
+      when:
+        kind: living
+      effects:
+      - kind: damage
+        damage:
+          count:
+            of: castRank
+          sides: 8
+        damageType: void
+      otherwise:
+      - kind: heal
+        dice:
+          count:
+            of: castRank
+          sides: 8
+        energy: void
+  - actions: 2
+    rangeFeet: 30
+    target:
+      kind: creature
+      count: 1
+    effects:
+    - kind: when
+      when:
+        kind: living
+      effects:
+      - kind: damage
+        damage:
+          count:
+            of: castRank
+          sides: 8
+        damageType: void
+      otherwise:
+      - kind: heal
+        dice:
+          count:
+            of: castRank
+          sides: 8
+        energy: void
+      - kind: heal
+        amount:
+          of: castRank
+          times: 8
+        energy: void
+  - actions: 3
+    area:
+      kind: emanation
+      sizeFeet: 30
+    effects:
+    - kind: when
+      when:
+        kind: living
+      effects:
+      - kind: damage
+        damage:
+          count:
+            of: castRank
+          sides: 8
+        damageType: void
+      otherwise:
+      - kind: heal
+        dice:
+          count:
+            of: castRank
+          sides: 8
+        energy: void
+defense:
+  kind: fortitude
+  basic: true
+presentation:
+  name: Harm
+  slug: harm
+  description: |-
+    **Range** varies; **Targets** 1 living creature or 1 willing undead creature
+
+    You channel void energy to harm the living or heal the undead. If the target is a living creature, you deal {{cast.variants.0.effects.0.effects.0.damage|1d8}} void damage to it, and it gets a basic Fortitude save. If the target is a willing undead creature, you restore that amount of Hit Points. The number of actions you spend when Casting this Spell determines its targets, range, area, and other parameters.
+
+    [one-action] The spell has a range of touch.
+
+    [two-actions] **(concentrate)** The spell has a range of 30 feet. If you’re healing an undead creature, increase the Hit Points restored by {{cast.variants.1.effects.0.otherwise.1.amount|8}}.
+
+    [three-actions] **(concentrate)** You disperse void energy in a 30-foot emanation. This targets all living and undead creatures in the area.
+
+    **Heightened (+1)** The amount of healing or damage increases by 1d8, and the extra healing for the 2-action version increases by 8.

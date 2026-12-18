@@ -1,0 +1,28 @@
+# Player Core 2 p. 47. Dragon form as an 8th-rank innate spell once a day. The tradition is chosen; the draconic
+# exemplar is not declared.
+id: form-of-the-dragon
+level: 17
+traits:
+- dragonblood
+prerequisites:
+- kind: trait
+  trait: dragonblood
+choices:
+- name: formOfTheDragonTradition
+  kind: tradition
+  options:
+  - arcane
+  - divine
+  - occult
+  - primal
+innateSpells:
+- spell: dragon-form
+  traditionChoice: formOfTheDragonTradition
+  uses: 1
+  heighten:
+    spellRank: 8
+category: ancestry
+presentation:
+  name: Form of the Dragon
+  slug: form-of-the-dragon
+  description: You can briefly transform into a paragon of your draconic ancestry. You can cast *dragon form* as an 8th-rank innate spell once per day. This spell has the same tradition as your draconic exemplar. When you cast this innate spell, you must transform into your draconic exemplar. However, if you have the Arcane Dragonblood, Divine Dragonblood, Occult Dragonkin, or Primal Dragonblood lineage feat, you can instead choose any dragon of that tradition.

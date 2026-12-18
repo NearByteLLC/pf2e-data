@@ -1,0 +1,21 @@
+# Player Core 2 p. 300. A snare, level 1, price 3 gp. The book prints no usage or Bulk for a snare and says a found
+# snare cannot be collected or sold; the held usage is the schema's required member, not a claim that the snare is
+# carried. Not declared: its trigger, damage, saves, and effects, which are the host's.
+id: spike-snare
+category: gear
+level: 1
+price:
+  gold: 3
+usage:
+  kind: held
+  hands: 1
+labels:
+- consumable
+- mechanical
+- snare
+- trap
+presentation:
+  name: Spike Snare
+  slug: spike-snare
+  description: |-
+    This basic snare consists of hidden spikes that rely on a creature’s momentum to lacerate or potentially impale it as it enters the snare’s square, dealing 2d8 piercing damage. The creature must attempt a DC 17 basic Reflex saving throw.

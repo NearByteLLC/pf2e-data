@@ -1,0 +1,65 @@
+# Player Core p. 370. A +1 status bonus to attacks, damage, and saves against fear for 1 round to the bard and allies in
+# the emanation. Not declared: that only one composition is active at a time; the host ends the earlier one.
+id: courageous-anthem
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- cantrip
+- composition
+- concentrate
+- emotion
+- mental
+cast:
+  variants:
+  - actions: 1
+area:
+  kind: emanation
+  sizeFeet: 60
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: modify
+  fact: attack
+  type: status
+  value: 1
+- kind: modify
+  fact: damage
+  type: status
+  value: 1
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - fear
+- kind: modify
+  fact: reflex
+  type: status
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - fear
+- kind: modify
+  fact: will
+  type: status
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - fear
+presentation:
+  name: Courageous Anthem
+  slug: courageous-anthem
+  description: |-
+    **Area** 60-foot emanation; **Duration** 1 round
+
+    You inspire yourself and your allies with words or tunes of encouragement. You and all allies in the area gain a +1 status bonus to attack rolls, damage rolls, and saves against fear effects.

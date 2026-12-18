@@ -1,0 +1,43 @@
+# Player Core 2 p. 104. Declares the extra precision damage as one die of 1d6 at 1st level and one more at 5th, 9th, 13th,
+# and 17th levels, on a Strike that used the d20 Devise a Stratagem stored and added Intelligence to its attack roll
+# (`strikeStoredRoll` with `substituted: true`, named by the action that stored it), which is what the book prints: "a Strike
+# that adds your Intelligence modifier to your attack roll due to Devising a Stratagem". The substitution's own `where` on
+# Devise a Stratagem already limits Intelligence to the agile, finesse, thrown, and ranged weapons, so no weapon test is
+# repeated here. The engine applies the substitution when Intelligence is at least as high as the usual modifier (ADR 0323),
+# so a tie counts as added, and a Strike that kept a higher Strength or Dexterity gets no dice.
+# Known limit: the book lets the player add Intelligence even when it is lower, to gain the dice; the engine never asks, so a
+# Strike whose usual modifier is higher gets no dice. Takedown Expert's club-group weapons are not named (see that feat).
+id: strategic-strike
+level: 1
+traits:
+- investigator
+effects:
+- kind: grantStrikeDamage
+  dice:
+    count:
+      of: level
+      steps:
+      - from: 1
+        value: 1
+      - from: 5
+        value: 2
+      - from: 9
+        value: 3
+      - from: 13
+        value: 4
+      - from: 17
+        value: 5
+      otherwise: 1
+    sides: 6
+  category: precision
+  where:
+    kind: strikeStoredRoll
+    source: devise-a-stratagem-action
+    substituted: true
+presentation:
+  name: Strategic Strike
+  slug: strategic-strike
+  description: |-
+    When you strike carefully and with forethought, you deal a telling blow. When making a Strike that adds your Intelligence modifier to your attack roll due to Devising a Stratagem, you deal an additional 1d6 precision damage.
+
+    As your investigator level increases, so too does the deadliness of your strategic strike. Increase the number of dice by one at 5th, 9th, 13th, and 17th levels.

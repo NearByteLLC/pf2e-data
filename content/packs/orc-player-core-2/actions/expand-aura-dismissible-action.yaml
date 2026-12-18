@@ -1,0 +1,28 @@
+# Player Core 2 p. 95. Expand Aura as a champion of 16th level and above uses it: the radius of the champion's aura is 30 feet until the champion Dismisses it
+# (an `atLeast` on the `auraRadius` fact keyed by champions-aura). The Expand Aura feat grants the one of the three that
+# fits the champion's level. Not declared: that the champion's aura must not be suppressed to use it.
+id: expand-aura-dismissible-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- champion
+- concentrate
+target:
+  kind: self
+  count: 1
+duration:
+  kind: permanent
+dismissible: true
+exclusiveGroup: expand-aura
+effects:
+- kind: modify
+  fact: auraRadius
+  key: champions-aura
+  mode: atLeast
+  value: 30
+presentation:
+  name: Expand Aura
+  slug: expand-aura-dismissible-action
+  description: |-
+    Expand the radius of your champion’s aura to 30 feet until the start of your next turn. At 10th level, the expansion lasts for 1 minute, and at 16th level, it lasts until you Dismiss it.

@@ -1,0 +1,45 @@
+# Player Core 2 p. 104. Diplomacy against the target's Will DC; the target is then temporarily immune for 1 hour
+# whatever the result, a once-per-hour frequency scoped to the target. Not declared: that the target is not an ally and
+# can be seen; the forced direct answer, the circumstance bonus to the investigator's Perception DC against its Lie, the
+# off-guard to the Strike made using Devise a Stratagem before the end of the turn, and the lower attitude on a critical
+# failure; the host applies them.
+id: pointed-question
+cost:
+  kind: actions
+  amount: 1
+traits:
+- auditory
+- concentrate
+- investigator
+- linguistic
+- mental
+target:
+  kind: creature
+  count: 1
+frequency:
+  period: hour
+  scope: target
+check:
+  context: skill
+  statistic: diplomacy
+  defense: will
+outcomes:
+  criticalSuccess:
+  - kind: reportInformation
+    topic: pointed-question
+  success:
+  - kind: reportInformation
+    topic: pointed-question
+presentation:
+  name: Pointed Question
+  slug: pointed-question
+  description: |-
+    You ask a question that charms or needles someone in just the right way. Ask a question of a non-allied creature that you can see. Attempt a Diplomacy check against the creature’s Will DC. The creature is then temporarily immune for 1 hour.
+
+    **Critical Success** The target must directly answer your question. It doesn’t have to answer truthfully, but you gain a +4 circumstance bonus to your Perception DC if the creature attempts to Lie to you. Whether it answers truthfully or not, you glean something from its body language, and it is off-guard to the Strike you make using Devise a Stratagem against it before the end of your turn.
+
+    **Success** As critical success, but the circumstance bonus to your Perception DC is +2.
+
+    **Failure** The target can refuse to answer you as normal.
+
+    **Critical Failure** The target can refuse to answer you as normal, and its attitude toward you decreases by one step due to your aggravating attention.

@@ -1,0 +1,97 @@
+# generated
+# Monster Core p. 208. Printed statistics; what no member carries is in the description as the printed line.
+id: kholo-hunter
+level: 2
+traits:
+- humanoid
+- kholo
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: -1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 8
+  reflex: 7
+  will: 7
+  acrobatics: 7
+  athletics: 8
+  intimidation: 4
+  stealth: 7
+  survival: 5
+speedFeet: 25
+maximumHitPoints: 29
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- kholo-language
+startingItems:
+- key: battle-axe
+  definition:
+    packId: orc-player-core
+    id: battle-axe
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: battle-axe
+  weapon: battle-axe
+  attackModifier: 10
+  damageModifier: 4
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 10
+  damageModifier: 0
+grants:
+- kind: feature
+  value: kholo-hunter-pack-attack
+- kind: feature
+  value: kholo-hunter-rugged-travel
+presentation:
+  name: Kholo Hunter
+  slug: kholo-hunter
+  description: |-
+    **Items** shortbow (20 arrows)
+
+    **Ranged** [one-action] shortbow +10 (deadly d10, range increment 60 feet), **Damage** 1d6 piercing

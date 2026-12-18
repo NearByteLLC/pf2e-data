@@ -1,0 +1,29 @@
+# Player Core p. 379. Carried for spell lists, builds, and its stat-block text: the cast reports `travelers-transit` to
+# the host, which runs the spell.
+id: travelers-transit
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 5
+effects:
+- kind: reportInformation
+  topic: travelers-transit
+presentation:
+  name: Traveler’s Transit
+  slug: travelers-transit
+  description: |-
+    You add power to your muscles, allowing you to swim or climb walls with ease. When you Cast this Spell, you gain either a climb Speed or a swim Speed. The Speed is equal to your land Speed.
+
+    **Heightened (5th)** You can choose to gain a fly Speed.

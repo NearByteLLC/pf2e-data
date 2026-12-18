@@ -1,0 +1,245 @@
+# generated
+# Monster Core p. 276. Printed statistics; what no member carries is in the description as the printed line.
+id: morrigna
+level: 15
+traits:
+- monitor
+- psychopomp
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 4
+  intelligence: 3
+  wisdom: 6
+  charisma: 4
+statistics:
+  perception: 28
+  armorClass: 38
+  fortitude: 25
+  reflex: 27
+  will: 29
+  athletics: 27
+  diplomacy: 27
+  intimidation: 29
+  religion: 29
+  society: 24
+  stealth: 27
+  lore:
+  - settingSlot: realm-of-the-dead
+    value: 28
+speedFeet: 30
+speeds:
+  climb: 30
+maximumHitPoints: 240
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- chthonian
+- diabolic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: undead-language
+- requian
+immunities:
+- effectTrait: death
+- effectTrait: disease
+resistances:
+- type: poison
+  value: 15
+- type: void
+  value: 15
+regeneration:
+  amount: 20
+  deactivatedBy:
+  - acid
+  - fire
+strikes:
+- key: bo-staff
+  attackModifier: 31
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - magical
+  - parry
+  - trip
+  riders:
+  - morrigna-shepherds-touch
+- key: web-wrappings
+  attackModifier: 29
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - magical
+  riders:
+  - grab
+  - morrigna-shepherds-touch
+grants:
+- kind: action
+  value: morrigna-wrappings-lash
+- kind: action
+  value: morrigna-change-shape
+- kind: action
+  value: morrigna-shepherds-touch
+- kind: action
+  value: morrigna-spider-minions
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 35
+  attack: 30
+  cantripRank: 8
+  slots:
+  - rank: 6
+    count: 4
+  - rank: 5
+    count: 4
+  - rank: 4
+    count: 4
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: field-of-life
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: spirit-blast
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: scouting-eye
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: dispelling-globe
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: blindness
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: crisis-of-faith
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: dream-message
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: silence
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bane
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 37
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Morrigna
+  slug: morrigna
+  description: |-
+    **Languages** *speak with animals*, *truespeech*
+
+    **Items** +2 striking bo staff
+
+    **Melee** [one-action] *bo staff* +31 (magical, parry, reach 10 feet, trip), **Damage** 2d8+14 bludgeoning plus 4d6 shepherd’s touch
+
+    **Melee** [one-action] web wrappings +29 (magical, reach 10 feet), **Damage** 3d12+14 bludgeoning plus Grab and 4d6 shepherd’s touch
+
+    **Rituals** DC 37; *call spirit*
+
+    **Divine Innate Spells** Constant (5th): **(2nd)** *speak with animals

@@ -1,0 +1,33 @@
+# Player Core p. 369. Carried for spell lists, builds, and its stat-block text: the cast reports `water-walk` to the
+# host, which runs the spell.
+id: water-walk
+rank: 2
+traditions:
+- arcane
+- divine
+- primal
+traits:
+- concentrate
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: water-walk
+presentation:
+  name: Water Walk
+  slug: water-walk
+  description: |-
+    **Range** touch
+
+    The target can walk on the surface of water and other liquids without falling through. It can go underwater if it wishes, but in that case it must Swim normally. This spell doesn’t grant the ability to breathe underwater.
+
+    **Heightened (4th)** The spell’s range increases to 30 feet, the duration increases to 1 hour, and you can target up to 10 creatures.

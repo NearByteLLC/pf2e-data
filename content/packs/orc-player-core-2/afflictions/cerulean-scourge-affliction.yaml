@@ -1,0 +1,43 @@
+# Player Core 2 p. 292. Cerulean Scourge: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+id: cerulean-scourge-affliction
+level: 16
+traits:
+- injury
+- poison
+save: fortitude
+dc: 37
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 10
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 12
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 14
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Cerulean Scourge
+  slug: cerulean-scourge-affliction

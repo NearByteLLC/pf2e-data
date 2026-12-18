@@ -1,0 +1,37 @@
+# Player Core p. 216; the master spellcasting benefits are on p. 215. Raises the bard archetype's source to master and
+# adds a 7th-rank slot at 18th level and an 8th-rank slot at 20th, and one spell to its repertoire with each new rank.
+# Not declared: the third signature spell.
+id: master-bard-spellcasting
+level: 18
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: expert-bard-spellcasting
+- kind: training
+  statistic: occultism
+  rank: legendary
+spellcasting:
+  extend:
+    source: bard-dedication
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    repertoire:
+    - level: 18
+      count: 1
+    - level: 20
+      count: 1
+    proficiencyIncreases:
+    - level: 18
+      rank: master
+category: archetype
+presentation:
+  name: Master Bard Spellcasting
+  slug: master-bard-spellcasting
+  description: |-
+    You gain the master spellcasting benefits.

@@ -1,0 +1,23 @@
+# Player Core 2 p. 166. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared: a thrown Strike that ignores the range penalty of the second and third range increments and returns,
+# whose precise strike damage depends on Flying Blade’s thrown extension, which is carried as text.
+id: twirling-throw
+level: 4
+traits:
+- finisher
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+- kind: feat
+  feat: flying-blade
+category: class
+presentation:
+  name: Twirling Throw
+  slug: twirling-throw
+  description: |-
+    Your thrown weapons seem to defy physics as they soar through the air and spin back to you after a strike. Make a thrown weapon attack, ignoring the penalty for making ranged attacks within the second and third range increment. The weapon returns to your hand after the attack unless you critically failed on the attack roll.

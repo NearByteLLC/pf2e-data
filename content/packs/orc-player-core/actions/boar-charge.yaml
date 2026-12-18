@@ -1,0 +1,23 @@
+# Player Core p. 208. The boar companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement. Two Strides and then a tusk Strike, skipped when no enemy is in reach. Not declared: that the Strides
+# run in a straight line, and the +2 circumstance bonus to the attack roll after a move of at least 20 feet; the host
+# applies them.
+id: boar-charge
+cost:
+  kind: actions
+  amount: 2
+subordinateActions:
+  steps:
+  - kind: stride
+  - kind: stride
+  - kind: strike
+    strike: tusk
+    mode: melee
+    targets:
+      kind: chosen
+    optional: true
+presentation:
+  name: Boar Charge
+  slug: boar-charge
+  description: |-
+    The boar Strides twice in a straight line and then makes a tusk Strike. As long as it moved at least 20 feet, it gains a +2 circumstance bonus to its attack roll.

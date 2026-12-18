@@ -1,0 +1,25 @@
+# Player Core 2 p. 160. The mark a finisher puts on the swashbuckler while its Strike is made, so that Precise Strike’s flat
+# damage can tell a finisher’s Strike from any other (a finisher deals its precision dice instead). Each finisher action
+# references it as its first step and ends it in its own closing program, by the source key of its record (a `lasting`
+# block’s record is keyed `<action>#lasting#<position>`, ADR 0186; `activeEffect` with the action’s id reads it). It stands
+# for no printed ability and changes nothing itself: its one stored operation is a modifier of zero that records the block.
+id: finisher-underway
+cost:
+  kind: free
+traits:
+- swashbuckler
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: untilEndOfTurn
+  effects:
+  - kind: modify
+    fact: damage
+    type: untyped
+    value: 0
+presentation:
+  name: Finisher Underway
+  slug: finisher-underway

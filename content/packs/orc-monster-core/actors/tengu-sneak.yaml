@@ -1,0 +1,115 @@
+# generated
+# Monster Core p. 325. Printed statistics; what no member carries is in the description as the printed line.
+id: tengu-sneak
+level: 2
+traits:
+- humanoid
+- tengu
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 0
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 19
+  fortitude: 7
+  reflex: 10
+  will: 4
+  acrobatics: 8
+  athletics: 6
+  deception: 7
+  diplomacy: 5
+  society: 5
+  stealth: 8
+  thievery: 8
+speedFeet: 25
+maximumHitPoints: 27
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- tengu-language
+startingItems:
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-3
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: wakizashi
+  definition:
+    packId: orc-player-core
+    id: wakizashi
+  placement:
+    kind: stowed
+strikes:
+- key: wakizashi
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 2
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  - versatile:
+    - piercing
+- key: beak
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - finesse
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 10
+  damageModifier: 0
+grants:
+- kind: action
+  value: tengu-sneak-eat-fortune
+- kind: feature
+  value: tengu-sneak-sneak-attack
+- kind: feature
+  value: tengu-sneak-surprise-attacker
+- kind: action
+  value: tengu-sneak-feather-fan-dustup
+presentation:
+  name: Tengu Sneak
+  slug: tengu-sneak
+  description: |-
+    **Languages** plus two others
+
+    **Items** shortbow (30 arrows), tengu feather fan (worth 0 gp)
+
+    **Ranged** [one-action] shortbow +10 (deadly d10, range increment 60 feet, reload 0), **Damage** 1d6 piercing

@@ -1,0 +1,43 @@
+# Player Core p. 366. Carried for spell lists, builds, and its stat-block text: the cast reports `vibrant-pattern` to
+# the host, which runs the spell.
+id: vibrant-pattern
+rank: 6
+traditions:
+- arcane
+- occult
+traits:
+- illusion
+- incapacitation
+- manipulate
+- subtle
+- visual
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 10
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: vibrant-pattern
+presentation:
+  name: Vibrant Pattern
+  slug: vibrant-pattern
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You create a pattern of lights that pulses with intensity. Creatures are dazzled while inside the pattern.
+
+    In addition, a creature must attempt a Will saving throw if it’s inside the pattern when you cast it, enters the pattern, ends its turn within the pattern, or uses a Seek or Interact action on the pattern. A creature currently blinded by the pattern doesn’t need to attempt new saving throws.
+
+    **Success** The creature is unaffected.
+
+    **Failure** The creature is blinded by the pattern. If it exits the pattern, it can attempt a new save to recover from the blinded condition at the end of each of its turns, to a maximum duration of 1 minute.
+
+    **Critical Failure** The creature is blinded for 1 minute.

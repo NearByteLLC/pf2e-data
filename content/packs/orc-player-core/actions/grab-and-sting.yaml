@@ -1,0 +1,49 @@
+# Player Core p. 210. The scorpion companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement. A pincer Strike; on a hit the target is grabbed, with the scorpion’s Athletics DC for Escape, until the
+# end of the scorpion’s next turn or until it moves, and a stinger Strike follows against it.
+id: grab-and-sting
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: creature
+  count: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    strike: pincer
+    mode: melee
+    targets:
+      kind: chosen
+    outcomes:
+      criticalSuccess:
+      - kind: applyCondition
+        condition: grabbed
+        escapeDc:
+          dcOf: athletics
+        endsWhen: creatorMoves
+        duration:
+          kind: untilEndOfNextTurn
+      success:
+      - kind: applyCondition
+        condition: grabbed
+        escapeDc:
+          dcOf: athletics
+        endsWhen: creatorMoves
+        duration:
+          kind: untilEndOfNextTurn
+  - kind: strike
+    strike: stinger
+    mode: melee
+    targets:
+      kind: sameAsStep
+      step: 1
+    if:
+      kind: previousStep
+      step: 1
+      atLeast: success
+presentation:
+  name: Grab And Sting
+  slug: grab-and-sting
+  description: |-
+    The scorpion holds its foe in place with its pincers in order to sting it. It makes a pincer Strike. If the Strike hits, the target creature automatically becomes grabbed by the scorpion, which then makes a stinger Strike against it. The grabbed condition lasts until the end of your next turn.

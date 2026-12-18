@@ -1,0 +1,64 @@
+# generated
+# Monster Core p. 142. Printed statistics; what no member carries is in the description as the printed line.
+id: sod-hound
+level: 3
+size: small
+traits:
+- earth
+- elemental
+attributes:
+  strength: 4
+  dexterity: -1
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 9
+  armorClass: 19
+  fortitude: 12
+  reflex: 6
+  will: 7
+  athletics: 11
+  survival: 9
+speedFeet: 30
+speeds:
+  burrow: 20
+maximumHitPoints: 44
+senses:
+- kind: crystalSense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - knockdown
+grants:
+- kind: feature
+  value: sod-hound-crystal-sense
+- kind: feature
+  value: sod-hound-earth-glide
+- kind: action
+  value: knockdown
+presentation:
+  name: Sod Hound
+  slug: sod-hound
+  description: |-
+    **Skills** Survival +9 (+11 to Track)
+
+    **Speed** earth glide

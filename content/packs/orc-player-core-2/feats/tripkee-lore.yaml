@@ -1,0 +1,27 @@
+# Player Core 2 p. 38. Fixed training in two skills; the build asks for a substitute when one is already trained (p.
+# 84). Additional Lore is granted with its subject fixed to Tripkee.
+id: tripkee-lore
+level: 1
+traits:
+- tripkee
+prerequisites:
+- kind: trait
+  trait: tripkee
+grants:
+- kind: proficiency
+  value: nature
+- kind: proficiency
+  value: stealth
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Tripkee
+category: ancestry
+presentation:
+  name: Tripkee Lore
+  slug: tripkee-lore
+  description: |-
+    You are well versed in tripkee culture and tactics. You gain the trained proficiency in Nature and Stealth. If you would automatically become trained in one of those skills, you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Tripkee Lore.

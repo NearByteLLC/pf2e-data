@@ -1,0 +1,91 @@
+# generated
+# Monster Core p. 147. Printed statistics; what no member carries is in the description as the printed line.
+id: fire-scamp
+level: 1
+size: small
+traits:
+- elemental
+- fire
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 0
+  intelligence: -2
+  wisdom: 0
+  charisma: 2
+statistics:
+  perception: 3
+  armorClass: 17
+  fortitude: 3
+  reflex: 9
+  will: 7
+  acrobatics: 7
+  deception: 7
+speedFeet: 20
+speeds:
+  fly: 25
+maximumHitPoints: 16
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: fire-elemental-language
+immunities:
+- bleed
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 3
+strikes:
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 0
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - finesse
+grants:
+- kind: feature
+  value: fire-scamp-smoke-vision
+- kind: action
+  value: fire-scamp-flame-breath
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 15
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Fire Scamp
+  slug: fire-scamp
+  description: |-
+    **Perception** smoke vision
+
+    **HP** fast healing 2 (while touching fire)

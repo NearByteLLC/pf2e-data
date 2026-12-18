@@ -1,0 +1,40 @@
+# generated
+# Monster Core p. 221. Tarn Linnorm.
+id: tarn-linnorm-tarn-linnorm-venom-affliction
+level: 20
+traits:
+- acid
+- poison
+save: fortitude
+dc: 44
+maximumDuration:
+  kind: rounds
+  amount: 10
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 7
+      sides: 6
+    damageType: acid
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 11
+      sides: 6
+    damageType: acid
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Tarn Linnorm Venom
+  slug: tarn-linnorm-tarn-linnorm-venom-affliction

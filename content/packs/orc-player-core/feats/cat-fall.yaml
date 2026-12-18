@@ -1,0 +1,39 @@
+# Player Core p. 253. Falls are 10, 25, or 50 feet shorter by Acrobatics rank, and a legendary acrobat takes no fall
+# damage.
+id: cat-fall
+level: 1
+traits:
+- general
+- skill
+prerequisites:
+- kind: training
+  statistic: acrobatics
+  rank: trained
+effects:
+- kind: modify
+  fact: fallDistance
+  type: untyped
+  value:
+    of:
+      rankOf: acrobatics
+    steps:
+    - from: trained
+      value: -10
+    - from: expert
+      value: -25
+    - from: master
+      value: -50
+    otherwise: 0
+- kind: modify
+  fact: fallDistance
+  mode: replace
+  value: 0
+  when:
+    kind: training
+    statistic: acrobatics
+    rank: legendary
+category: skill
+presentation:
+  name: Cat Fall
+  slug: cat-fall
+  description: Your catlike aerial acrobatics allow you to cushion your falls. Treat falls as 10 feet shorter. If you’re an expert in Acrobatics, treat falls as 25 feet shorter and 50 feet if you’re a master. If you’re legendary in Acrobatics, you always land on your feet and don’t take damage, regardless of the distance of the fall.

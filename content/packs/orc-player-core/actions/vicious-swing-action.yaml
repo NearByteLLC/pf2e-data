@@ -1,0 +1,37 @@
+# Player Core p. 141. One extra weapon damage die, two at 10th level, three at 18th; counts as two attacks.
+id: vicious-swing-action
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: 1
+traits:
+- fighter
+- flourish
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    contribution:
+      kind: fixed
+      amount: 2
+    additionalDamage:
+      dice:
+        of: level
+        steps:
+        - from: 1
+          value: 1
+        - from: 10
+          value: 2
+        - from: 18
+          value: 3
+        otherwise: 0
+presentation:
+  name: Vicious Swing
+  slug: vicious-swing-action
+  description: |-
+    You unleash a particularly powerful attack that clobbers your foe but leaves you a bit unsteady. Make a melee Strike. This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, you deal an extra die of weapon damage. If you’re at least 10th level, increase this to two extra dice, and if you’re at least 18th level, increase it to three extra dice.

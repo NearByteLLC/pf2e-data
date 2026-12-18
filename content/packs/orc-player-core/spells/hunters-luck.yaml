@@ -1,0 +1,29 @@
+# Player Core p. 383. A free cast before the caster's own check: the check is rolled twice and the better result kept.
+# Not declared: that the check is one to Recall Knowledge about a creature; the window opens before any check of the
+# caster's.
+id: hunters-luck
+rank: 2
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- fortune
+- ranger
+cast:
+  cost:
+    kind: free
+  trigger:
+    event: check
+    timing: before
+effects:
+- kind: fortune
+presentation:
+  name: Hunter’s Luck
+  slug: hunters-luck
+  description: |-
+    **Trigger** You attempt a check to Recall Knowledge about a creature, but you haven’t rolled yet.
+
+    You have a preternatural ability to remember details about your foes. Roll the triggering check twice and use the better result.

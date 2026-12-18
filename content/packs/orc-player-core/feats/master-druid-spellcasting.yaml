@@ -1,0 +1,31 @@
+# Player Core p. 218; the master spellcasting benefits are on p. 215. Raises the druid archetype's source to master
+# and adds a 7th-rank slot at 18th level and an 8th-rank slot at 20th.
+id: master-druid-spellcasting
+level: 18
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: expert-druid-spellcasting
+- kind: training
+  statistic: nature
+  rank: legendary
+spellcasting:
+  extend:
+    source: druid-dedication
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    proficiencyIncreases:
+    - level: 18
+      rank: master
+category: archetype
+presentation:
+  name: Master Druid Spellcasting
+  slug: master-druid-spellcasting
+  description: |-
+    You gain the master spellcasting benefits.

@@ -1,0 +1,27 @@
+# Player Core p. 117. The domain choice applies advancedSpell and lists only the deity's domains whose initial spell the
+# character already holds; repeatable as printed, a different domain each time (distinctAnswers). The doubled period at the
+# end of the Special is as printed (the errata does not change it).
+id: advanced-domain
+level: 8
+traits:
+- cleric
+prerequisites:
+- kind: feat
+  feat: domain-initiate
+choices:
+- name: domain
+  kind: domain
+  applies: advancedSpell
+  domainList:
+    from: deity
+    initialSpell: held
+  distinctAnswers: true
+category: class
+repeatable: true
+presentation:
+  name: Advanced Domain
+  slug: advanced-domain
+  description: |-
+    Your prayers have unlocked deeper secrets of your deity’s domain. You gain an advanced domain spell from one of your domains for which you have an initial domain spell.
+
+    **Special** You can select this feat multiple times. Each time, you must select a different advanced domain spell..

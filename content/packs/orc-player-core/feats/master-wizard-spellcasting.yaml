@@ -1,0 +1,38 @@
+# Player Core p. 223; the master spellcasting benefits are on p. 215. Raises the wizard archetype's source to master
+# and adds a 7th-rank slot at 18th level and an 8th-rank slot at 20th.
+# The basic feat's rule that each new rank adds two spells to the spellbook is read as standing, so each new rank here adds two (the
+# repertoire rows).
+id: master-wizard-spellcasting
+level: 18
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: expert-wizard-spellcasting
+- kind: training
+  statistic: arcana
+  rank: legendary
+spellcasting:
+  extend:
+    source: wizard-dedication
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    repertoire:
+    - level: 18
+      count: 2
+    - level: 20
+      count: 2
+    proficiencyIncreases:
+    - level: 18
+      rank: master
+category: archetype
+presentation:
+  name: Master Wizard Spellcasting
+  slug: master-wizard-spellcasting
+  description: |-
+    You gain the master spellcasting benefits.

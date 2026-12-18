@@ -1,0 +1,102 @@
+# generated
+# Monster Core p. 333. Printed statistics; what no member carries is in the description as the printed line.
+id: unicorn
+level: 3
+size: large
+traits:
+- beast
+- fey
+- holy
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 3
+  intelligence: 0
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 13
+  armorClass: 20
+  fortitude: 10
+  reflex: 8
+  will: 11
+  acrobatics: 10
+  diplomacy: 11
+  stealth: 8
+  survival: 9
+speedFeet: 45
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- poison
+- effectTrait: poison
+strikes:
+- key: horn
+  attackModifier: 12
+  effectTraits:
+  - holy
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - magical
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 4
+grants:
+- kind: feature
+  value: unicorn-animalempathy
+- kind: feature
+  value: unicorn-ghosttouch
+- kind: action
+  value: unicorn-powerfulcharge
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 21
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Unicorn
+  slug: unicorn
+  description: |-
+    **Will** +2 vs. mental
+
+    **Melee** [one-action] horn +12 (holy, magical), **Damage** 1d10+4 piercing plus 1d4 spirit and ghost touch
+
+    **Melee** [one-action] hoof +12 (agile, magical), **Damage** 1d8+4 bludgeoning and ghost touch

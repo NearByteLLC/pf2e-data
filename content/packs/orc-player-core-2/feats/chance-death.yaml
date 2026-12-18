@@ -1,0 +1,24 @@
+# Player Core 2 p. 48. Selectable only at 1st level, never retrained. Not declared: its action.
+id: chance-death
+level: 1
+traits:
+- duskwalker
+- fortune
+prerequisites:
+- kind: trait
+  trait: duskwalker
+limits:
+  firstLevelOnly: true
+  retrainable: false
+category: ancestry
+presentation:
+  name: Chance Death
+  slug: chance-death
+  description: |-
+    **Frequency** once per day
+
+    **Trigger** You would die as a result of a failed recovery check or saving throw.
+
+    Your previous life ended due to sheer poor luck, struck by lightning or choking on a fish bone. You can reroll the triggering recovery check or saving throw, but you must use the new result, even if it’s worse.
+
+    **Special** You can select this feat only at 1st level, and you can’t retrain into or out of this feat.

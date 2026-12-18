@@ -1,0 +1,25 @@
+# Player Core 2 p. 60. A bomb declares no attribute modifier to damage, and weapon specialization still applies to it.
+id: alchemist-weapon-specialization
+level: 13
+traits:
+- alchemist
+effects:
+- kind: modify
+  fact: weaponSpecializationDamage
+  mode: atLeast
+  value:
+    of:
+      rankOf: strike
+    steps:
+    - from: expert
+      value: 2
+    - from: master
+      value: 3
+    - from: legendary
+      value: 4
+    otherwise: 0
+presentation:
+  name: Weapon Specialization
+  slug: alchemist-weapon-specialization
+  description: |-
+    You’ve learned how to inflict greater injuries with the weapons you know best. You deal 2 additional damage with weapons and unarmed attacks in which you are an expert. This damage increases to 3 if you’re a master, and to 4 if you’re legendary.

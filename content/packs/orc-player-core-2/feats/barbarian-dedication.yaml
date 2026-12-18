@@ -1,0 +1,57 @@
+# Player Core 2 p. 176. Trains Athletics (another skill if already trained, by the overlap rule) and the barbarian class DC,
+# and grants the Rage action with the –1 penalty to AC while raging. The instinct is chosen for membership only: it meets an
+# instinct prerequisite and applies nothing of the instinct's own abilities (the Rage damage stays the ordinary 2).
+# Refused to a barbarian. Not declared: the instinct's anathema.
+id: barbarian-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: attribute
+  attribute: strength
+  minimum: 2
+- kind: attribute
+  attribute: constitution
+  minimum: 2
+- kind: not
+  requirement:
+    kind: class
+    class: barbarian
+choices:
+- name: instinct
+  kind: classOption
+  count: 1
+  applies: membership
+  classOptionList:
+    class: barbarian
+    choice: instinct
+grants:
+- kind: proficiency
+  value: athletics
+- kind: action
+  value: rage
+effects:
+- kind: modify
+  fact: armorClass
+  type: untyped
+  value: -1
+  when:
+    kind: activeEffect
+    group: rage
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: barbarian
+  rank: trained
+category: archetype
+presentation:
+  name: Barbarian Dedication
+  slug: barbarian-dedication
+  description: |-
+    You become trained in Athletics; if you were already trained in Athletics, you instead become trained in a skill of your choice. You become trained in barbarian class DC.
+
+    You can use the Rage action. While raging, you take a –1 penalty to AC.
+
+    Choose an instinct as you would if you were a barbarian. You have that instinct for all purposes, but you don’t gain any of the other abilities it grants. If that instinct has anathema, you’re bound by them.

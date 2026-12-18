@@ -1,0 +1,68 @@
+# generated
+# Monster Core p. 256. Printed statistics; what no member carries is in the description as the printed line.
+id: string-slime
+level: 3
+size: large
+traits:
+- mindless
+- ooze
+attributes:
+  strength: 4
+  dexterity: -5
+  constitution: 5
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 5
+  armorClass: 10
+  fortitude: 12
+  reflex: 0
+  will: 5
+  athletics: 11
+speedFeet: 20
+maximumHitPoints: 90
+senses:
+- kind: motionSense
+  channel: other
+  acuity: precise
+  rangeFeet: 60
+immunities:
+- acid
+- bleed
+- criticalHits
+- mental
+- effectTrait: mental
+- precision
+- slashing
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: pseudopod
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 4
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 6
+grants:
+- kind: feature
+  value: string-slime-motion-sense
+- kind: feature
+  value: string-slime-split
+- kind: action
+  value: string-slime-tag-team
+- kind: feature
+  value: string-slime-weak-acid
+presentation:
+  name: String Slime
+  slug: string-slime
+  description: |-
+    **Perception** no vision
+
+    **Skills** Athletics +11 (+13 to Shove)

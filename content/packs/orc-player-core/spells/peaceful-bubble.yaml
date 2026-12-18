@@ -1,0 +1,33 @@
+# Player Core p. 348. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `peaceful-bubble` to the host, which runs the spell.
+id: peaceful-bubble
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- uncommon
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+area:
+  kind: burst
+  sizeFeet: 100
+duration:
+  kind: hours
+  amount: 24
+effects:
+- kind: reportInformation
+  topic: peaceful-bubble
+presentation:
+  name: Peaceful Bubble
+  slug: peaceful-bubble
+  description: |-
+    **Range** touch
+
+    An opaque shell of drifting, iridescent runes covers the area, creating a bubble. You can choose to make the burst smaller, in 10-foot increments. The runes don’t block travel, but those inside the bubble can’t perceive those outside it and vice versa. Detection and scrying effects are likewise blocked.
+
+    Creatures sleeping within the bubble are immune to dreams sent by spells. Those sleeping 8 hours reduce their doomed condition by 2 instead of 1.

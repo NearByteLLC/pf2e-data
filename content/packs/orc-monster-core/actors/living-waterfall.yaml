@@ -1,0 +1,72 @@
+# generated
+# Monster Core p. 148. Printed statistics; what no member carries is in the description as the printed line.
+id: living-waterfall
+level: 5
+size: large
+traits:
+- aquatic
+- elemental
+- water
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 3
+  intelligence: -2
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 20
+  fortitude: 14
+  reflex: 12
+  will: 10
+  athletics: 13
+  stealth: 12
+speedFeet: 20
+speeds:
+  swim: 60
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: water-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: fire
+  value: 5
+strikes:
+- key: wave
+  attackModifier: 15
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 7
+  riders:
+  - push
+  - pull
+grants:
+- kind: feature
+  value: living-waterfall-waterbound
+- kind: feature
+  value: living-waterfall-vortex
+- kind: action
+  value: living-waterfall-drench
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+- kind: action
+  value: pull
+  parameters:
+    distance: 5
+presentation:
+  name: Living Waterfall
+  slug: living-waterfall

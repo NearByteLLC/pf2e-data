@@ -1,0 +1,31 @@
+# Player Core p. 72. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# The printed table names four orc holds, which are setting organizations: each is carried as a setting slot
+# (eng/setting-terms.yaml) in a list of each option's hold, skill, and tradition. The example that describes two of
+# their emblems is dropped.
+id: hold-mark
+level: 1
+traits:
+- orc
+prerequisites:
+- kind: trait
+  trait: orc
+category: ancestry
+presentation:
+  name: Hold Mark
+  slug: hold-mark
+  slots:
+    diplomacy:
+      id: orc-hold-diplomacy
+    survival:
+      id: orc-hold-survival
+    religion:
+      id: orc-hold-religion
+    intimidation:
+      id: orc-hold-intimidation
+  description: |-
+    You bear scars or tattoos enhanced by the mark of your community’s prowess. When you select this feat, choose one of the options from the below table. You are trained in the listed skill and gain a +1 status bonus to saves against spells from the listed tradition. You gain a large brand or tattoo in the shape of the chosen emblem or a similar concept.
+
+    - {{slot:diplomacy}}; Diplomacy; arcane
+    - {{slot:survival}}; Survival; primal
+    - {{slot:religion}}; Religion; divine
+    - {{slot:intimidation}}; Intimidation; occult

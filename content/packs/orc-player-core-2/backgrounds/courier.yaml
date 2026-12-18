@@ -1,0 +1,32 @@
+# Player Core 2 p. 50. The Lore subject is the player's (a settlement, which the book leaves to the player).
+id: courier
+choices:
+- name: courierBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - dexterity
+  - intelligence
+- name: courierFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: courierLore
+  kind: lore
+  applies: lore
+grants:
+- kind: feat
+  value: glean-contents
+boosts: []
+skills:
+- society
+presentation:
+  name: Courier
+  slug: courier
+  description: |-
+    In your youth, you earned coin running messages for persons of wealth and influence, darting through crowded city streets. Your dogged commitment to deliver your message was good training for the life of an adventurer.
+
+    Choose two attribute boosts. One must be to Dexterity or Intelligence, and one is a free attribute boost.
+
+    You’re trained in the Society skill and the Lore skill for your city of origin. You gain the Glean Contents skill feat (page 231).

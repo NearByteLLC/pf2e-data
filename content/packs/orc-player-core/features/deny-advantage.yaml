@@ -1,0 +1,20 @@
+# Player Core p. 168. The rogue is flanked, and is off-guard to a hidden, undetected, or surprise-attacking creature,
+# only when that creature's level is above the rogue's.
+id: deny-advantage
+level: 3
+traits:
+- rogue
+ruleExceptions:
+- key: flanking
+  value: higher-level-only
+  scope:
+    kind: everything
+- key: observed-off-guard
+  value: higher-level-only
+  scope:
+    kind: everything
+presentation:
+  name: Deny Advantage
+  slug: deny-advantage
+  description: |-
+    As someone who takes advantage of openings, you are careful not to leave such gaps yourself. You aren’t off-guard to hidden, undetected, or flanking creatures of your level or lower, or creatures of your level or lower using surprise attack. However, they can still help their allies flank.

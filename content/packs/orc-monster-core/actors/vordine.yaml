@@ -1,0 +1,160 @@
+# generated
+# Monster Core p. 87. Printed statistics; what no member carries is in the description as the printed line.
+id: vordine
+level: 5
+traits:
+- devil
+- fiend
+- unholy
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 5
+  intelligence: 2
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 12
+  armorClass: 22
+  fortitude: 14
+  reflex: 13
+  will: 10
+  acrobatics: 13
+  athletics: 15
+  intimidation: 13
+  religion: 12
+  lore:
+  - subject: Warfare
+    value: 13
+speedFeet: 25
+maximumHitPoints: 60
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- diabolic
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+- key: whip
+  definition:
+    packId: orc-player-core
+    id: whip
+  placement:
+    kind: stowed
+- key: trident
+  definition:
+    packId: orc-player-core
+    id: trident
+  placement:
+    kind: stowed
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - silver
+- type: piercing
+  value: 5
+  except:
+  - silver
+- type: slashing
+  value: 5
+  except:
+  - silver
+- type: poison
+  value: 5
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: trident
+  attackModifier: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+- key: hoof
+  attackModifier: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - agile
+  - magical
+- key: whip
+  attackModifier: 15
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - disarm
+  - magical
+  - trip
+- key: trident-ranged
+  attackModifier: 13
+  rangeIncrementFeet: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: vordine-burning-hoofprints
+- kind: action
+  value: vordine-trident-of-dis
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 19
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+presentation:
+  name: Vordine
+  slug: vordine
+  description: |-
+    **Rituals** DC 19; *diabolic pact*

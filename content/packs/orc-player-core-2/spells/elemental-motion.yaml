@@ -1,0 +1,41 @@
+# Player Core 2 p. 264. Carried for spell lists, builds, and its stat-block text: the cast reports `elemental-motion` to
+# the host, which runs the spell.
+id: elemental-motion
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- sorcerer
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: elemental-motion
+presentation:
+  name: Elemental Motion
+  slug: elemental-motion
+  description: |-
+    You call upon your element to propel you, improving your Speed depending on your element. This spell has your element’s trait.
+
+    - **Air** You gain a fly Speed equal to your Speed.
+    - **Earth** You gain a burrow Speed of 10 feet.
+    - **Fire** You gain a fly Speed equal to your Speed.
+    - **Metal** You gain a burrow Speed of 10 feet.
+    - **Water** You gain a swim Speed equal to your Speed and can breathe underwater.
+    - **Wood** You gain a climb Speed equal to your Speed.
+
+    **Heightened (6th)** You also gain a +10-foot status bonus to your Speeds.
+
+    **Heightened (9th)** The status bonus increases to +20 feet.

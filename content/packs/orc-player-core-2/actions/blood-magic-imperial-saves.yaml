@@ -1,0 +1,50 @@
+# Player Core 2 p. 152. Imperious Defense, one choice of the imperial bloodline’s blood magic effect: a +1 status
+# bonus to your saving throws until the start of your next turn. A free action offered to the sorcerer after Casting a
+# Spell that is a sorcerous gift spell cast from a spell slot or a bloodline spell cast with a Focus Point, on the
+# sorcerer. The effect is offered after the cast and not chosen before the spell resolves.
+id: blood-magic-imperial-saves
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [force-barrage, dispel-magic, haste, translocate, scouting-eye, disintegrate, retrocognition, quandary, implosion]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [ancestral-memories, extend-blood-magic, arcane-countermeasure]
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: untilStartOfTurn
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: status
+    value: 1
+  - kind: modify
+    fact: reflex
+    type: status
+    value: 1
+  - kind: modify
+    fact: will
+    type: status
+    value: 1
+presentation:
+  name: Blood Magic—Imperious Defense (Saves)
+  slug: blood-magic-imperial-saves

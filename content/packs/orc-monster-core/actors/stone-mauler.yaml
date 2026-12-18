@@ -1,0 +1,82 @@
+# generated
+# Monster Core p. 143. Printed statistics; what no member carries is in the description as the printed line.
+id: stone-mauler
+level: 9
+size: large
+traits:
+- earth
+- elemental
+attributes:
+  strength: 6
+  dexterity: -1
+  constitution: 7
+  intelligence: -1
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 23
+  reflex: 15
+  will: 19
+  athletics: 21
+  stealth: 12
+speedFeet: 35
+speeds:
+  burrow: 35
+maximumHitPoints: 180
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 80
+languages:
+- settingSlot: earth-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: fist
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  riders:
+  - push
+- key: rock
+  attackModifier: 21
+  rangeIncrementFeet: 80
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - brutal
+grants:
+- kind: feature
+  value: stone-mauler-earthbound
+- kind: feature
+  value: stone-mauler-spike-stones
+- kind: action
+  value: stone-mauler-crumble
+- kind: feature
+  value: stone-mauler-earth-glide
+- kind: action
+  value: push
+  parameters:
+    distance: 10
+presentation:
+  name: Stone Mauler
+  slug: stone-mauler
+  description: |-
+    **Speed** earth glide
+
+    **Ranged** [one-action] rock +21 (brutal, range increment 80 feet), **Damage** 2d12+6 bludgeoning

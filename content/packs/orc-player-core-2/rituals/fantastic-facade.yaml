@@ -1,0 +1,88 @@
+# Player Core 2 p. 267. A rank-9 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the illusions, their programs, and the
+# disguise of creatures.
+id: fantastic-facade
+rank: 9
+traits:
+- rare
+- illusion
+castTimeMinutes: 10080
+cost:
+  kind: material
+  amount: 20000
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: legendary
+  skills:
+  - arcana
+  - occultism
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - deception
+- skills:
+  - society
+  - survival
+- skills:
+  - stealth
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 5280
+target:
+  kind: settlement
+  count: 1
+duration:
+  kind: unlimited
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+heightening:
+- rank: 10
+  cost:
+    kind: material
+    amount: 100000
+    currency: gp
+    consumed: true
+- rank: 10
+  areaFeet: 26400
+presentation:
+  name: Fantastic Facade
+  slug: fantastic-facade
+  description: |-
+    **Cast** 1 week; **Cost** mystical paint, elaborate veils, and powdered minerals worth 20,000 gp total; **Secondary Casters** 3
+
+    **Primary Check** Arcana or Occultism (legendary); **Secondary Checks** Deception; Society or Survival; Stealth
+
+    **Area** up to 1 mile radius circle centered on you
+
+    **Targets** 1 settlement and its residents
+
+    **Duration** unlimited
+
+    You draw a permanent series of complex illusions over the target settlement, choosing the look, sound, feel, and smell of the structures, terrain, and creatures within at the time the ritual is cast. You can alter the appearance of existing structures and creatures, and you can add illusory structures or creatures. For example, you could cause everything and everyone in the target area to appear green, create an illusory forest with a thick canopy that obscures the settlement from outside view, or make empty ruins seem inhabited and pristine. When you create the facade, you determine which illusory elements remain static (limited to basic natural movement, such as flags blowing in the breeze) and which follow a basic program (for example, a daily parade in the town square, complete with marching band). You’re unable to alter the programs after you create the facade.
+
+    You can disguise creatures as you please, with the same effects as a 3rd-rank *illusory disguise*. If a creature affected by the facade leaves the area, any illusions affecting it fade after 1 day. You decide when casting the ritual whether newcomers are disguised by the illusions, and whether the disguise appears immediately or after a set period, up to 1 week.
+
+    A creature that interacts with the target settlement in a way that would suggest or reveal the illusory nature of the facade, such as by trying to paint a building affected by the facade or climbing an illusory structure, can attempt to disbelieve the illusion. The illusions created by the spell are harmless, so an illusory river of lava wouldn’t cause damage, nor could thorns on an illusory rose bush prick someone.
+
+    **Critical Success** You create the facade as described, and you can alter the programs within your facade by spending 1 day to reprogram them.
+
+    **Success** You create the facade as described.
+
+    **Failure** Your illusions fail and the ritual has no effect.
+
+    **Critical Failure** Your ritual produces unexpected and uncontrolled illusions different from what you had planned, such as unexpected and slowly shifting colors across the buildings, unpleasant smells, and creatures appearing as skeletons. These effects fade after 1 month.
+
+    **Heightened (10th)** The cost increases to 100,000 gp and the radius can be up to 5 miles.

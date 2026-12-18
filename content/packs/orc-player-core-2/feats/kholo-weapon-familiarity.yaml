@@ -1,0 +1,25 @@
+# Player Core 2 p. 18. The flail and war flail count as simple. Access to uncommon kholo weapons and the 5th-level
+# critical specialization are not declared. The khopesh, the mambele, and the kholo weapons are not defined in this
+# pack.
+id: kholo-weapon-familiarity
+level: 1
+traits:
+- kholo
+prerequisites:
+- kind: trait
+  trait: kholo
+grants:
+- kind: weaponAsCategory
+  value: flail
+  as: simple
+- kind: weaponAsCategory
+  value: war-flail
+  as: simple
+category: ancestry
+presentation:
+  name: Kholo Weapon Familiarity
+  slug: kholo-weapon-familiarity
+  description: |-
+    You gain access to all uncommon weapons with the kholo trait. You have familiarity with weapons with the kholo trait plus the flail, khopesh, mambele, and war flail—for the purpose of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.
+
+    At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.

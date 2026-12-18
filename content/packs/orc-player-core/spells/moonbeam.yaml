@@ -1,0 +1,40 @@
+# Player Core p. 377. Carried for spell lists, builds, and its stat-block text: the cast reports `moonbeam` to the host,
+# which runs the spell.
+id: moonbeam
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- attack
+- cleric
+- concentrate
+- fire
+- focus
+- light
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: moonbeam
+presentation:
+  name: Moonbeam
+  slug: moonbeam
+  description: |-
+    You shine a ray of moonlight. Make a spell attack roll. The beam of light deals 2d6 fire damage. This is silver damage for the purposes of weaknesses, resistances, and the like.
+
+    **Critical Success** The beam deals double damage, and the target is dazzled for 1 minute.
+
+    **Success** The beam deals full damage, and the target is dazzled for 1 round.
+
+    **Heightened (+1)** The ray’s damage increases by 1d6.

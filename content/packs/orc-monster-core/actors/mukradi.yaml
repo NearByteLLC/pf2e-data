@@ -1,0 +1,130 @@
+# generated
+# Monster Core p. 233. Printed statistics; what no member carries is in the description as the printed line.
+id: mukradi
+level: 15
+size: gargantuan
+traits:
+- beast
+attributes:
+  strength: 9
+  dexterity: 0
+  constitution: 7
+  intelligence: -3
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 24
+  armorClass: 37
+  fortitude: 32
+  reflex: 23
+  will: 26
+  athletics: 32
+speedFeet: 60
+speeds:
+  burrow: 60
+  climb: 60
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+resistances:
+- type: acid
+  value: 20
+- type: electricity
+  value: 20
+- type: fire
+  value: 20
+strikes:
+- key: acid-maw
+  attackModifier: 32
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 17
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - magical
+- key: flame-maw
+  attackModifier: 32
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 17
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - magical
+- key: shock-maw
+  attackModifier: 32
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 17
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - magical
+- key: leg
+  attackModifier: 32
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+- key: tail-lash
+  attackModifier: 32
+  reachFeet: 30
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - knockdown
+grants:
+- kind: action
+  value: mukradi-partitioned-anatomy
+- kind: action
+  value: mukradi-spitting-rage
+- kind: action
+  value: mukradi-breathe-energy
+- kind: action
+  value: mukradi-pull-apart
+- kind: action
+  value: mukradi-thrash
+- kind: action
+  value: trample
+- kind: feature
+  value: all-around-vision
+- kind: action
+  value: knockdown
+presentation:
+  name: Mukradi
+  slug: mukradi
+  description: |-
+    **Trample** [three-actions] Huge or smaller, leg, DC 36

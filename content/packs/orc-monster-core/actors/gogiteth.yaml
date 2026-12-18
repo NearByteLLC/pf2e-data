@@ -1,0 +1,87 @@
+# generated
+# Monster Core p. 177. Printed statistics; what no member carries is in the description as the printed line.
+id: gogiteth
+level: 12
+size: large
+traits:
+- aberration
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: -2
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 21
+  armorClass: 31
+  fortitude: 25
+  reflex: 22
+  will: 20
+  acrobatics: 19
+  athletics: 24
+  stealth: 21
+  survival: 17
+speedFeet: 40
+speeds:
+  climb: 30
+maximumHitPoints: 250
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: underground-common-language
+speaks: false
+resistances:
+- type: poison
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 26
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 12
+  riders:
+  - improved-grab
+- key: leg
+  attackModifier: 26
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - agile
+grants:
+- kind: action
+  value: gogiteth-skittering-reposition
+- kind: feature
+  value: gogiteth-carry-off-prey
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 6
+        flat: 12
+    dc: 32
+- kind: action
+  value: gogiteth-skittering-assault
+- kind: feature
+  value: all-around-vision
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Gogiteth
+  slug: gogiteth
+  description: |-
+    **Skills** Survival +17 (+24 to Track)
+
+    **Constrict** [one-action] 3d6+12 bludgeoning, DC 32

@@ -1,0 +1,66 @@
+# generated
+# Monster Core p. 51. Printed statistics; what no member carries is in the description as the printed line.
+id: smilodon
+level: 6
+size: large
+traits:
+- animal
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 15
+  reflex: 12
+  will: 10
+  acrobatics: 12
+  athletics: 16
+  stealth: 12
+speedFeet: 30
+maximumHitPoints: 110
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: fangs
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - grab
+- key: claw
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - grab
+grants:
+- kind: action
+  value: smilodon-pierce-armor
+- kind: action
+  value: smilodon-pounce
+- kind: feature
+  value: smilodon-sneak-attack
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Smilodon
+  slug: smilodon

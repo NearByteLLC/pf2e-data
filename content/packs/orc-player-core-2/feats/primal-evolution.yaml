@@ -1,0 +1,36 @@
+# Player Core 2 p. 153. An additional spell slot of the highest rank, spent only on summon animal or summon plant or
+# fungus, whether or not the spell is in the repertoire: the pool is spent after the ordinary slots of that rank, and
+# a pool casts a spell the source does not know.
+id: primal-evolution
+level: 4
+traits:
+- primal
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+- kind: any
+  requirements:
+  - kind: classOption
+    classOption: elemental-bloodline
+  - kind: classOption
+    classOption: fey-bloodline
+  - kind: classOption
+    classOption: draconic-bloodline-primal
+spellcasting:
+  restrictedPools:
+  - level: 4
+    count: 1
+    spells:
+    - summon-animal
+    - summon-plant-or-fungus
+category: class
+presentation:
+  name: Primal Evolution
+  slug: primal-evolution
+  description: |-
+    You can call upon the creatures of the wild for aid. You gain an additional spell slot of your highest rank, which you can use only to cast *summon animal* or *summon plant or fungus*. You can cast either of these spells using that spell slot, even if they aren’t in your spell repertoire.

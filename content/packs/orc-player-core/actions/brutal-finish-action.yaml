@@ -1,0 +1,55 @@
+# Player Core p. 148. A melee weapon Strike with one extra weapon die (two at 18th level) that deals one weapon die (two
+# at 18th) on a failure, and ends the fighter's turn.
+id: brutal-finish-action
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: enemy
+  count: 1
+traits:
+- fighter
+- press
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 1
+  hands: 2
+endsTurn: true
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: melee
+    targets:
+      kind: chosen
+    additionalDamage:
+      dice:
+        of: level
+        steps:
+        - from: 1
+          value: 1
+        - from: 18
+          value: 2
+        otherwise: 0
+    failureDamage:
+      kind: weaponDice
+      count:
+        of: level
+        steps:
+        - from: 1
+          value: 1
+        - from: 18
+          value: 2
+        otherwise: 1
+presentation:
+  name: Brutal Finish
+  slug: brutal-finish-action
+  description: |-
+    **Requirements** You are wielding a melee weapon in two hands.
+
+    Your final blow can make an impact even if it rebounds off a foe’s defenses. Make a Strike with a melee weapon you’re wielding in two hands. After the Strike, your turn ends. The Strike deals one additional weapon damage die, or two additional weapon damage dice if you’re at least 18th level. The Strike also gains the following failure effect.
+
+    **Failure** You deal damage equal to one weapon damage die of the required weapon. Increase this to two dice if you’re at least 18th level.

@@ -1,0 +1,35 @@
+# Player Core p. 372. Carried for spell lists, builds, and its stat-block text: the cast reports `pulse-of-civilization`
+# to the host, which runs the spell.
+# The printed example names a city, which is Reserved Material, and is dropped.
+id: pulse-of-civilization
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- manipulate
+- scrying
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: hours
+  amount: 8
+effects:
+- kind: reportInformation
+  topic: pulse-of-civilization
+presentation:
+  name: Pulse of Civilization
+  slug: pulse-of-civilization
+  description: |-
+    **Range** 25 miles
+
+    You tap into the zeitgeist of any settlements in range. You learn the names of the settlements. On all Lore checks to Recall Knowledge about those settlements or to Gather Information in or about those settlements, you gain a +2 status bonus and use your level as your proficiency bonus even if you’re untrained. When you Cast the Spell, you can immediately Recall Knowledge about one of the settlements using its Lore skill, which benefits from the bonus. If you cast *pulse of civilization* again, any previous casting ends.
+
+    **Heightened (5th)** The range is 100 miles.
+
+    **Heightened (7th)** The range is 500 miles and the bonus is +3.

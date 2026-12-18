@@ -1,0 +1,144 @@
+# generated
+# Monster Core p. 220. Printed statistics; what no member carries is in the description as the printed line.
+id: crag-linnorm
+level: 14
+size: gargantuan
+traits:
+- uncommon
+- dragon
+- fire
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: -3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 26
+  armorClass: 37
+  fortitude: 28
+  reflex: 24
+  will: 22
+  acrobatics: 22
+  athletics: 28
+speedFeet: 35
+speeds:
+  fly: 100
+  swim: 60
+maximumHitPoints: 270
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+immunities:
+- effectTrait: curse
+- fire
+- condition: paralyzed
+- effectTrait: sleep
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+regeneration:
+  amount: 10
+  deactivatedBy:
+  - cold-iron
+strikes:
+- key: jaws
+  attackModifier: 30
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+  riders:
+  - crag-linnorm-crag-linnorm-venom
+- key: claw
+  attackModifier: 30
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 14
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 30
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - agile
+  - magical
+  riders:
+  - improved-grab
+grants:
+- kind: feature
+  value: crag-linnorm-curse-of-fire
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 6
+        flat: 14
+    dc: 34
+- kind: action
+  value: crag-linnorm-crag-linnorm-venom
+- kind: action
+  value: crag-linnorm-magma-breath
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-grab
+- kind: feature
+  value: crag-linnorm-crag-linnorm-venom-exposure
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 33
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 6
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: 1
+presentation:
+  name: Crag Linnorm
+  slug: crag-linnorm
+  description: |-
+    **Perception** truesight
+
+    **Speed** unfettered movement
+
+    **Reactive Strike** [reaction] Tail only.
+
+    **Constrict** [one-action] 2d6+14 bludgeoning, DC 34

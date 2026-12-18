@@ -1,0 +1,32 @@
+# generated
+# Monster Core p. 147. Water Scamp: the area, the damage, the basic save, and the recovery are declared.
+id: water-scamp-acid-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- acid
+- arcane
+area:
+  kind: cone
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 17
+  basic: true
+  damage:
+  - damageType: acid
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Acid Breath
+  slug: water-scamp-acid-breath
+  description: |-
+    The water scamp breathes acid in a 15-foot cone that deals 2d6 acid damage to each creature within the area (DC 17 basic Reflex save). The water scamp can’t use Acid Breath again for 1d4 rounds.

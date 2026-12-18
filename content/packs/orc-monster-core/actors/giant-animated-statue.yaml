@@ -1,0 +1,98 @@
+# generated
+# Monster Core p. 19. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-animated-statue
+level: 7
+size: huge
+traits:
+- construct
+- mindless
+living: false
+attributes:
+  strength: 6
+  dexterity: -1
+  constitution: 6
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 13
+  armorClass: 26
+  fortitude: 17
+  reflex: 10
+  will: 9
+  athletics: 17
+  hardness: 10
+speedFeet: 30
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: stone-fist
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - magical
+  riders:
+  - grab
+- key: flaming-coal
+  attackModifier: 12
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 80
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: giant-animated-statue-construct-armor
+- kind: feature
+  value: giant-animated-statue-brazier
+- kind: action
+  value: giant-animated-statue-burn-alive
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Giant Animated Statue
+  slug: giant-animated-statue
+  description: |-
+    **AC** 22 when broken
+
+    **AC** construct armor
+
+    **Ranged** [one-action] flaming coal +12 (fire, magical, range increment 80 feet), **Damage** 2d6+6 bludgeoning and 2d8 fire

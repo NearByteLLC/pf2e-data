@@ -1,0 +1,41 @@
+# Player Core 2 pp. 91-92. An unholy cause. Grants the champion's reaction Destructive Vengeance.
+# Declares the extra spirit damage on the champion's Strikes against the creature Destructive Vengeance was used against (2,
+# then 4 at 9th level and 6 at 16th, until the end of the champion's next turn): the reaction marks that creature, and this
+# reads the mark. Not declared: that the damage gains the holy or unholy trait.
+id: iniquity-cause
+traits:
+- uncommon
+prerequisites:
+- kind: classOption
+  classOption: unholy-sanctification
+grants:
+- kind: action
+  value: destructive-vengeance
+class: champion
+choice: cause
+effects:
+- kind: grantStrikeDamage
+  flat:
+    of: level
+    steps:
+    - from: 1
+      value: 2
+    - from: 9
+      value: 4
+    - from: 16
+      value: 6
+    otherwise: 2
+  damageType: spirit
+  where:
+    kind: targetEffect
+    source: destructive-vengeance
+    creator: self
+presentation:
+  name: Iniquity
+  slug: iniquity-cause
+  description: |-
+    You’re dishonorable, dishonest, and committed to breaking the false hopes of kindness.
+
+    **Edicts** destroy that which offends you or stands in your way, take advantage of others, cheat, steal
+
+    **Anathema** bind yourself with a law other than what your deity requires

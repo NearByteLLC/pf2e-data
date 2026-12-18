@@ -1,0 +1,24 @@
+# Player Core 2 p. 43. Necromantic Physiology's second binding: a success on a save against a disease becomes a critical
+# success.
+id: necromantic-physiology-success
+level: 0
+traits:
+- dhampir
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - disease
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Necromantic Physiology (Success)
+  slug: necromantic-physiology-success

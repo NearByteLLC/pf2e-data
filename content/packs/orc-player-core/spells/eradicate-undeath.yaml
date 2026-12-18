@@ -1,0 +1,33 @@
+# Player Core p. 374. Carried for spell lists, builds, and its stat-block text: the cast reports `eradicate-undeath` to
+# the host, which runs the spell.
+id: eradicate-undeath
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: cone
+  sizeFeet: 30
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: eradicate-undeath
+presentation:
+  name: Eradicate Undeath
+  slug: eradicate-undeath
+  description: |-
+    A massive deluge of life energy causes the undead to fall apart. Each undead creature in the area takes 4d12 vitality damage.
+
+    **Heightened (+1)** The damage increases by 1d12.

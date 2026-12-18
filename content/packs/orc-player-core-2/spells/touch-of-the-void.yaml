@@ -1,0 +1,43 @@
+# Player Core 2 p. 256. Carried for spell lists, builds, and its stat-block text. Declares the healing of a creature
+# with void healing, 6 Hit Points per rank. Not declared: the void damage to a living target with its basic Fortitude
+# save and the –2 status penalty to AC on a failure; the +2 status bonus to damage rolls for 1 round when the caster is
+# the target (no predicate says the target is the caster); that the target is willing.
+id: touch-of-the-void
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- champion
+- focus
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 1
+    target:
+      kind: creature
+      count: 1
+effects:
+- kind: when
+  when:
+    kind: voidHealing
+  effects:
+  - kind: heal
+    amount:
+      of: castRank
+      times: 6
+    energy: void
+presentation:
+  name: Touch of the Void
+  slug: touch-of-the-void
+  description: |-
+    **Range** touch; **Targets** 1 willing undead creature or 1 living creature
+
+    You infuse the target with void energy, healing undead or damaging a living creature.
+
+    - **Willing Undead Creature** The target regains 6 Hit Points. If the target is yourself, you also gain a +2 status bonus to damage rolls for 1 round.
+    - **Living Creature** The target takes 1d6 void damage with a basic Fortitude save; on a failure, the target also takes a –2 status penalty to AC for 1 round.
+
+    **Heightened (+1)** The amount of healing increases by 6, and the damage to a living target increases by 1d6.

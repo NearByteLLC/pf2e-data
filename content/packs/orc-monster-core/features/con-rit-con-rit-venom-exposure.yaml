@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 67. Con Rit: exposes a creature its Strike damages.
+id: con-rit-con-rit-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: con-rit-con-rit-venom
+effects:
+- kind: applyAffliction
+  affliction: con-rit-con-rit-venom-affliction
+  recipient: target
+presentation:
+  name: Con Rit Venom
+  slug: con-rit-con-rit-venom-exposure

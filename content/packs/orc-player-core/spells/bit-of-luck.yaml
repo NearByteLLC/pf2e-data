@@ -1,0 +1,33 @@
+# Player Core p. 376. Carried for spell lists, builds, and its stat-block text: the cast reports `bit-of-luck` to the
+# host, which runs the spell.
+id: bit-of-luck
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- fortune
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: bit-of-luck
+presentation:
+  name: Bit of Luck
+  slug: bit-of-luck
+  description: |-
+    **Targets** 1 willing creature
+
+    You tilt the scales of luck slightly to protect a creature from disaster. When the target would attempt a saving throw, it can roll twice and use the better result. Once it does this, the spell ends.
+
+    If you cast *bit of luck* again, any previous *bit of luck* you cast that’s still in effect ends. After a creature has been targeted with *bit of luck*, it becomes temporarily immune for 24 hours.

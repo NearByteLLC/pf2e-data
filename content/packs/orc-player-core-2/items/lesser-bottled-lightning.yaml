@@ -1,0 +1,47 @@
+# Player Core 2 p. 284. A lesser bottled lightning, an alchemical bomb of level 1; its alchemical, consumable, bomb,
+# splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
+# that adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
+# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. Not
+# declared: the off-guard condition a hit causes.
+id: lesser-bottled-lightning
+category: weapon
+level: 1
+price:
+  gold: 3
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: electricity
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 1
+    damageType: electricity
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+traits:
+- thrown
+labels:
+- alchemical
+- bomb
+- consumable
+- electricity
+- splash
+presentation:
+  name: Lesser Bottled Lightning
+  slug: lesser-bottled-lightning
+  description: |-
+    Bottled lightning is packed with volatile reagents that create a blast of electricity when they’re exposed to air. Bottled lightning deals the listed electricity damage and electricity splash damage. On a hit, the target becomes off-guard until the start of your next turn. Many types grant an item bonus to attack rolls.
+
+    The bomb deals 1d6 electricity damage and 1 electricity splash damage.

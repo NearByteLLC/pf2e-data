@@ -1,0 +1,28 @@
+# Player Core p. 72. A +1 circumstance bonus to the pending save; a spell's save is magical.
+id: orc-superstition-action
+cost:
+  kind: reaction
+traits:
+- concentrate
+- orc
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventMagical
+    is: true
+target:
+  kind: self
+  count: 1
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+presentation:
+  name: Orc Superstition
+  slug: orc-superstition-action
+  description: |-
+    **Trigger** You attempt a saving throw against a spell or magical effect, and have not yet rolled.
+
+    You defend yourself against magic by relying on techniques derived from orc cultural superstitions. You gain a +1 circumstance bonus to your saving throw against the triggering spell or magical effect.

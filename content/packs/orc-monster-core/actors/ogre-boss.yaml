@@ -1,0 +1,77 @@
+# generated
+# Monster Core p. 251. Printed statistics; what no member carries is in the description as the printed line.
+id: ogre-boss
+level: 7
+size: large
+traits:
+- giant
+- humanoid
+attributes:
+  strength: 7
+  dexterity: 0
+  constitution: 4
+  intelligence: 0
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 12
+  armorClass: 25
+  fortitude: 17
+  reflex: 12
+  will: 15
+  athletics: 16
+  stealth: 11
+speedFeet: 25
+maximumHitPoints: 130
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: ogre-hook
+  attackModifier: 19
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - deadly: d10
+  - trip
+- key: javelin
+  weapon: javelin
+  attackModifier: 12
+  damageModifier: 11
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: ogre-boss-bellowing-command
+- kind: action
+  value: ogre-boss-sweeping-hook
+presentation:
+  name: Ogre Boss
+  slug: ogre-boss
+  description: |-
+    **Skills** Intimidate +16
+
+    **Items** javelin (6), +1 ogre hook

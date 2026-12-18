@@ -1,0 +1,26 @@
+# Player Core 2 p. 165. Grants the two features that declare the rule: `finishing-follow-through-dropped` marks a finisher
+# whose Strike left its target at 0 Hit Points, and `finishing-follow-through-panache` records panache once the finisher
+# is over (its closing program ends the panache it spent first, so the new panache stays). Not declared: that the damage
+# is what brought the target to 0 Hit Points.
+id: finishing-follow-through
+level: 2
+traits:
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+grants:
+- kind: feature
+  value: finishing-follow-through-dropped
+- kind: feature
+  value: finishing-follow-through-panache
+category: class
+presentation:
+  name: Finishing Follow-Through
+  slug: finishing-follow-through
+  description: |-
+    Finishing a foe maintains your swagger. You gain panache whenever your finisher brings a target to 0 HP.

@@ -1,0 +1,20 @@
+# Player Core p. 222. Adds a slot to the witch archetype's source at every rank but its two highest.
+id: patrons-breadth
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-witch-spellcasting
+spellcasting:
+  extend:
+    source: witch-dedication
+    slots:
+    - ranksBelowHighest: 2
+      count: 1
+category: archetype
+presentation:
+  name: Patron’s Breadth
+  slug: patrons-breadth
+  description: |-
+    You can cast more spells each day. Increase the spell slots you gain from witch archetype feats by 1 for each spell rank other than your two highest spell ranks.

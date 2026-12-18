@@ -1,0 +1,25 @@
+# Player Core 2 p. 117. Reflex at 15th level: legendary proficiency in the save and the matching feature. Offered only
+# for a save chosen for the path to perfection or the second path to perfection. Not declared: half damage on a failed
+# save against a damaging effect (carried by the feature as text).
+id: third-path-to-perfection-reflex
+class: monk
+choice: thirdPathToPerfection
+prerequisites:
+- kind: any
+  requirements:
+  - kind: classOption
+    classOption: path-to-perfection-reflex
+  - kind: classOption
+    classOption: second-path-to-perfection-reflex
+proficiencyIncreases:
+- level: 15
+  statistic: reflex
+  rank: legendary
+grants:
+- kind: feature
+  value: perfection-reflex-resilience
+presentation:
+  name: Reflex
+  slug: third-path-to-perfection-reflex
+  description: |-
+    Your proficiency rank for the chosen type of save increases to legendary. When you roll a critical failure on the chosen type of save, you get a failure instead. When you roll a failure on the chosen type of save against an effect that deals damage, you take half damage.

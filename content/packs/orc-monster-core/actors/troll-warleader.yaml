@@ -1,0 +1,102 @@
+# generated
+# Monster Core p. 331. Printed statistics; what no member carries is in the description as the printed line.
+id: troll-warleader
+level: 10
+size: large
+traits:
+- giant
+- humanoid
+- troll
+- wood
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 7
+  intelligence: -1
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 19
+  armorClass: 29
+  fortitude: 23
+  reflex: 17
+  will: 15
+  athletics: 21
+  crafting: 15
+  intimidation: 22
+  nature: 17
+  survival: 17
+speedFeet: 30
+maximumHitPoints: 240
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: giant-language
+startingItems:
+- key: half-plate
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+weaknesses:
+- type: electricity
+  value: 10
+- type: fire
+  value: 10
+regeneration:
+  amount: 20
+  deactivatedBy:
+  - electricity
+  - fire
+strikes:
+- key: jaws
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 13
+- key: battle-axe
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - magical
+  - sweep
+- key: claw
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: troll-warleader-easily-misled
+- kind: action
+  value: troll-warleader-furious-roar
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: troll-warleader-primordialroar
+- kind: action
+  value: troll-warleader-shed-armor
+- kind: action
+  value: troll-warleader-sweeping-axes
+presentation:
+  name: Troll Warleader
+  slug: troll-warleader
+  description: |-
+    **AC** 26 plus all-around vision after Shed Armor
+
+    **Items** +1 striking battle axe (2)

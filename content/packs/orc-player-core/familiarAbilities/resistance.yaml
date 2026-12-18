@@ -1,0 +1,26 @@
+id: resistance
+parameter:
+  name: damageType
+  kind: damageType
+  count: 2
+  values:
+  - acid
+  - cold
+  - electricity
+  - fire
+  - poison
+  - sonic
+effects:
+- kind: modify
+  fact: resistance
+  parameter: damageType
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Resistance
+  slug: resistance
+  description: |-
+    Choose two of the following: acid, cold, electricity, fire, poison, or sonic. Your familiar gains resistance equal to half your level (minimum resistance 1) against the chosen damage types.

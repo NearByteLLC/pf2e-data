@@ -1,0 +1,156 @@
+# generated
+# Monster Core p. 239. Printed statistics; what no member carries is in the description as the printed line.
+id: nilith
+level: 10
+traits:
+- aberration
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 4
+  intelligence: 3
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 19
+  armorClass: 32
+  fortitude: 17
+  reflex: 20
+  will: 20
+  acrobatics: 21
+  athletics: 17
+  intimidation: 23
+  occultism: 19
+  stealth: 21
+  survival: 17
+speedFeet: 25
+speeds:
+  climb: 30
+maximumHitPoints: 150
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+resistances:
+- type: mental
+  value: 10
+- type: bludgeoning
+  value: 5
+  except:
+  - silver
+- type: piercing
+  value: 5
+  except:
+  - silver
+- type: slashing
+  value: 5
+  except:
+  - silver
+strikes:
+- key: claw
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - grab
+- key: fangs
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - finesse
+  - magical
+grants:
+- kind: action
+  value: nilith-mind-crush
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 29
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: hallucination
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dream-message
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: flicker
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: nightmare
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Nilith
+  slug: nilith
+  description: |-
+    **Occult Innate Spells** *invisibility* (self only); *wave of despair* (4)

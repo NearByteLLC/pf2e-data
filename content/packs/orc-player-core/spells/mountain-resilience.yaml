@@ -1,0 +1,36 @@
+# Player Core p. 346. Carried for spell lists, builds, and its stat-block text: the cast reports `mountain-resilience`
+# to the host, which runs the spell.
+id: mountain-resilience
+rank: 4
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- earth
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 20
+effects:
+- kind: reportInformation
+  topic: mountain-resilience
+presentation:
+  name: Mountain Resilience
+  slug: mountain-resilience
+  description: |-
+    **Range** touch
+
+    The target’s skin hardens like the stone of a mountain face. It gains resistance 5 to physical damage, except adamantine. Each time the target is hit by a bludgeoning, piercing, or slashing attack, *mountain resilience*’s duration decreases by 1 minute.
+
+    **Heightened (6th)** The resistance increases to 10.
+
+    **Heightened (8th)** The resistance increases to 15.
+
+    **Heightened (10th)** The resistance increases to 20.

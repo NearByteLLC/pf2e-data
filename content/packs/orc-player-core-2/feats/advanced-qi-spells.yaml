@@ -1,0 +1,46 @@
+# Player Core 2 p. 121. Grants the one 3rd-rank qi spell chosen, qi blast or shrink the span, as a focus spell of the qi
+# spells source. Not declared: selecting the feat more than once (a grant of a chosen spell into a named source cannot
+# be written for a repeatable feat) and another qi spell of that rank you have access to, which the host applies.
+id: advanced-qi-spells
+level: 6
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: qi-spells
+choices:
+- name: advancedQiSpell
+  kind: spell
+  count: 1
+  options:
+  - qi-blast
+  - shrink-the-span
+grants:
+- kind: spell
+  value: qi-blast
+  source: qi-spells
+  when:
+    kind: choice
+    name: advancedQiSpell
+    is: qi-blast
+- kind: spell
+  value: shrink-the-span
+  source: qi-spells
+  when:
+    kind: choice
+    name: advancedQiSpell
+    is: shrink-the-span
+category: class
+presentation:
+  name: Advanced Qi Spells
+  slug: advanced-qi-spells
+  description: |-
+    Your talent at controlling your qi has reached new heights. You gain *qi blast*, *shrink the span*, or another 3rd-rank qi spell you have access to.
+
+    **Special** You can select this feat more than once, choosing a different spell each time.

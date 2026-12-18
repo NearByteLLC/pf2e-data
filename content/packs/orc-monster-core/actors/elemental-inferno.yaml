@@ -1,0 +1,92 @@
+# generated
+# Monster Core p. 145. Printed statistics; what no member carries is in the description as the printed line.
+id: elemental-inferno
+level: 11
+size: huge
+traits:
+- elemental
+- fire
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 5
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 20
+  armorClass: 31
+  fortitude: 21
+  reflex: 23
+  will: 19
+  acrobatics: 21
+speedFeet: 70
+maximumHitPoints: 210
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: fire-elemental-language
+immunities:
+- bleed
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 15
+- trait: water
+  value: 10
+strikes:
+- key: tendril
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: fire
+  damageModifier: 12
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 3
+      sides: 8
+    persistent: true
+- key: fire-mote
+  attackModifier: 24
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 10
+  damageType: fire
+  damageModifier: 6
+grants:
+- kind: feature
+  value: elemental-inferno-smoke-vision
+- kind: feature
+  value: elemental-inferno-explosion
+- kind: feature
+  value: aura
+  parameters:
+    radius: 10
+    damage:
+    - damageType: fire
+      damage:
+        count: 7
+        sides: 6
+    dc: 28
+- kind: feature
+  value: elemental-inferno-blue-flames
+- kind: action
+  value: elemental-inferno-inferno-leap
+presentation:
+  name: Elemental Inferno
+  slug: elemental-inferno
+  description: |-
+    **Perception** smoke vision
+
+    **HP** explosion
+
+    **Ranged** [one-action] fire mote +24 (range increment 60 feet), **Damage** 2d10+6 fire

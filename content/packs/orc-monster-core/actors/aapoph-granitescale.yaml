@@ -1,0 +1,96 @@
+# generated
+# Monster Core p. 304. Printed statistics; what no member carries is in the description as the printed line.
+id: aapoph-granitescale
+level: 6
+traits:
+- humanoid
+- mutant
+- serpentfolk
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 4
+  intelligence: -1
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 13
+  armorClass: 24
+  fortitude: 16
+  reflex: 14
+  will: 11
+  acrobatics: 14
+  athletics: 15
+  intimidation: 15
+speedFeet: 25
+maximumHitPoints: 120
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+startingItems:
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+- key: longspear
+  definition:
+    packId: orc-player-core
+    id: longspear
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+resistances:
+- type: poison
+  value: 5
+strikes:
+- key: longspear
+  weapon: longspear
+  attackModifier: 17
+  damageModifier: 11
+- key: fangs
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 11
+  riders:
+  - aapoph-granitescale-serpentfolk-venom
+- key: javelin
+  weapon: javelin
+  attackModifier: 16
+  damageModifier: 11
+grants:
+- kind: action
+  value: aapoph-granitescale-chipping-scales
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: aapoph-granitescale-rattling-spear
+- kind: action
+  value: aapoph-granitescale-serpentfolk-venom
+presentation:
+  name: Aapoph Granitescale
+  slug: aapoph-granitescale
+  description: |-
+    **AC** 22 with shed scales
+
+    **Will** +2 status vs. mental
+
+    **Items** javelin (5)
+
+    **Ranged** [one-action] javelin +16 (range increment 30 feet), **Damage** 1d6+11 piercing

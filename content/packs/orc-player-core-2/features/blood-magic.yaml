@@ -1,0 +1,23 @@
+# Player Core 2 pp. 148-149. Each bloodline's class option grants the free actions that declare its blood magic effect
+# (the `blood-magic-<bloodline>-*` actions, each a trigger after a spell is cast), offered to the sorcerer after
+# Casting a Spell that is one of the bloodline's sorcerous gifts cast from a spell slot or one of its bloodline spells
+# cast with a Focus Point. The offers of one cast are a single window that accepts one, as printed (one blood magic
+# effect at a time). A target effect against a foe is offered only for a target that the spell hit or that failed its
+# saving throw, and an effect on an ally for any ally the spell reached. Not declared: that a choice the effect offers
+# is made before the spell resolves (it is offered after the cast); the designation of one target in the spell's area
+# when the spell is cast (the target is picked from the creatures the cast reached); the target choice against a foe
+# for a gift spell carried as text (the cast makes no attack or save the engine reads, so only the self choice is
+# offered).
+id: blood-magic
+level: 1
+traits:
+- sorcerer
+presentation:
+  name: Blood Magic
+  slug: blood-magic
+  description: |-
+    Casting a sorcerous gift spell granted by your bloodline or a bloodline spell allows you to benefit from a blood magic effect you know. You can typically only benefit from one blood magic effect at a time, though some feats and abilities may change this.
+
+    Whenever you cast a bloodline spell using a Focus Point or a sorcerous gift spell using a spell slot, you choose one blood magic effect you know to benefit from. You begin play with the benefit listed in your bloodline and can gain others through sorcerer feats.
+
+    If the blood magic effect offers a choice, make it before resolving the spell. The blood magic effect occurs after resolving any checks for the spell’s initial effects and, against a foe, applies only if the spell is a successful attack or the foe fails its saving throw. If the spell has an area, you must designate yourself or one target in the area when you cast the spell to be the target of the blood magic effect. All references to spell rank refer to the rank of the spell you cast.

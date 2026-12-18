@@ -1,0 +1,66 @@
+# generated
+# Monster Core p. 288. Printed statistics; what no member carries is in the description as the printed line.
+id: rat-swarm
+level: 1
+size: large
+traits:
+- animal
+- swarm
+attributes:
+  strength: -2
+  dexterity: 3
+  constitution: 1
+  intelligence: -4
+  wisdom: 1
+  charisma: -3
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 2
+  reflex: 7
+  will: 4
+  acrobatics: 8
+  athletics: 4
+  stealth: 6
+speedFeet: 30
+speeds:
+  climb: 10
+maximumHitPoints: 14
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+immunities:
+- condition: grabbed
+- precision
+- condition: prone
+- condition: restrained
+resistances:
+- type: piercing
+  value: 6
+  except:
+  - bludgeoning
+- type: slashing
+  value: 6
+  except:
+  - bludgeoning
+weaknesses:
+- category: area
+  value: 3
+- category: splash
+  value: 3
+strikes: []
+grants:
+- kind: feature
+  value: rat-swarm-putrid-plague
+- kind: action
+  value: rat-swarm-swarming-bites
+- kind: feature
+  value: swarm-mind
+presentation:
+  name: Rat Swarm
+  slug: rat-swarm
+  description: |-
+    **Skills** Athletics +4 (+6 to Climb or Swim)

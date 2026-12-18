@@ -1,0 +1,60 @@
+# generated
+# Monster Core p. 46. Printed statistics; what no member carries is in the description as the printed line.
+id: bogwid
+level: 5
+traits:
+- aberration
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 4
+  intelligence: -4
+  wisdom: -2
+  charisma: 1
+statistics:
+  perception: 12
+  armorClass: 20
+  fortitude: 15
+  reflex: 12
+  will: 8
+  athletics: 13
+  intimidation: 11
+  stealth: 10
+speedFeet: 25
+speeds:
+  climb: 20
+  swim: 20
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+weaknesses:
+- type: cold
+  value: 5
+strikes:
+- key: tentacle
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 8
+  riders:
+  - bogwid-bogwid-fever
+- key: larval-spit
+  attackModifier: 14
+  rangeIncrementFeet: 10
+  riders:
+  - bogwid-ravenous-young
+grants:
+- kind: feature
+  value: bogwid-revolting-aura
+- kind: action
+  value: bogwid-bogwid-fever
+- kind: action
+  value: bogwid-ravenous-young
+presentation:
+  name: Bogwid
+  slug: bogwid
+  description: |-
+    **Ranged** [one-action] larval spit +14 (range increment 10 feet), **Damage** 2d8 persistent bleed plus ravenous young

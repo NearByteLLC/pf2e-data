@@ -1,0 +1,22 @@
+# Player Core p. 48. A Speed bonus reaches every Speed; it shares the ancestry-feat Speed group with Nimble Hooves,
+# which does not stack with another ancestry feat's increase.
+id: nimble-elf
+level: 1
+traits:
+- elf
+prerequisites:
+- kind: trait
+  trait: elf
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: untyped
+  value: 5
+  exclusiveGroup: ancestry-feat-speed
+category: ancestry
+presentation:
+  name: Nimble Elf
+  slug: nimble-elf
+  description: |-
+    Your muscles are tightly honed. Your Speed increases by 5 feet.

@@ -1,0 +1,29 @@
+# Player Core p. 72. Replaces the fist with one that has the shove trait. The engine's default fist is nonlethal and the printed
+# text removes the trait, so the replacement declares no damage category and is lethal.
+id: iron-fists
+level: 1
+traits:
+- orc
+prerequisites:
+- kind: trait
+  trait: orc
+strikes:
+- key: unarmed
+  replace: true
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  - shove
+category: ancestry
+presentation:
+  name: Iron Fists
+  slug: iron-fists
+  description: |-
+    Your fists have been forged by battle, your naturally tough skin and dense bone further hardened by conflict. Your fist unarmed attacks no longer have the nonlethal trait and gain the shove weapon trait.

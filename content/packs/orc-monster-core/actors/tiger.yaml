@@ -1,0 +1,64 @@
+# generated
+# Monster Core p. 51. Printed statistics; what no member carries is in the description as the printed line.
+id: tiger
+level: 4
+size: large
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 13
+  reflex: 11
+  will: 8
+  acrobatics: 11
+  athletics: 13
+  stealth: 13
+speedFeet: 30
+maximumHitPoints: 60
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - grab
+- key: claw
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+grants:
+- kind: action
+  value: tiger-pounce
+- kind: feature
+  value: tiger-sneak-attack
+- kind: action
+  value: tiger-wrestle
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Tiger
+  slug: tiger

@@ -1,0 +1,84 @@
+# generated
+# Monster Core p. 265. Printed statistics; what no member carries is in the description as the printed line.
+id: pipefox
+level: 2
+size: tiny
+traits:
+- beast
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 3
+  intelligence: 4
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 11
+  armorClass: 19
+  fortitude: 8
+  reflex: 11
+  will: 7
+  acrobatics: 8
+  arcana: 9
+  athletics: 7
+  occultism: 9
+  society: 9
+  stealth: 8
+speedFeet: 25
+speeds:
+  climb: 20
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+strikes:
+- key: jaws
+  attackModifier: 12
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - finesse
+grants:
+- kind: feature
+  value: pipefox-master-of-tongues
+- kind: action
+  value: pipefox-rapid-erudition
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 18
+  attack: 8
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translate
+    rank: 2
+    uses: constant
+presentation:
+  name: Pipefox
+  slug: pipefox
+  description: |-
+    **Languages** *translate*
+
+    **Arcane Innate Spells** *invisibility* (self only); *

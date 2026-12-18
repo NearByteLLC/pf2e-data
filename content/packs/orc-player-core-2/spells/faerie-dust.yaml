@@ -1,0 +1,47 @@
+# Player Core 2 p. 264. Carried for spell lists, builds, and its stat-block text: the cast reports `faerie-dust` to the
+# host, which runs the spell.
+id: faerie-dust
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- mental
+- sorcerer
+cast:
+  variants:
+  - actions: 1
+  - actions: 2
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: rounds
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: faerie-dust
+presentation:
+  name: Faerie Dust
+  slug: faerie-dust
+  description: |-
+    **Area** 5-foot burst or more
+
+    You sprinkle magical dust in the spell’s area, making those within easier to trick. Each creature in the area must attempt a Will save. For each additional action you use when Casting the Spell, increase the burst’s radius by 5 feet.
+
+    **Success** The creature is unaffected.
+
+    **Failure** The creature can’t use reactions and takes a –2 status penalty to Perception checks and Will saves.
+
+    **Critical Failure** As failure, and the creature also takes a –1 status penalty to Perception checks and Will saves for 1 minute.
+
+    **Heightened (+3)** The initial radius increases by 5 feet.

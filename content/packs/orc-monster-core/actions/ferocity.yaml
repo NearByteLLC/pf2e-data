@@ -1,0 +1,25 @@
+# Monster Core p. 359. Declared: a reaction when a Strike's damage reduces the monster to 0 Hit Points; it stays at 1 Hit
+# Point, is not knocked out, and its wounded value rises by 1; refused at wounded 3. Not covered: damage that is not a
+# Strike's (a save's damage, persistent damage, a fall) opens no reaction window in the engine.
+id: ferocity
+cost:
+  kind: reaction
+trigger:
+  event: reducedToZero
+  timing: before
+requirements:
+- kind: conditionValue
+  condition: wounded
+  atMost: 2
+effects:
+- kind: surviveAtOne
+- kind: changeConditionValue
+  condition: wounded
+  delta: 1
+presentation:
+  name: Ferocity
+  slug: ferocity
+  description: |-
+    **Trigger** The monster is reduced to 0 HP.
+
+    **Effect** The monster avoids being knocked out and remains at 1 HP, but its wounded value increases by 1. When it is wounded 3, it can no longer use this ability.

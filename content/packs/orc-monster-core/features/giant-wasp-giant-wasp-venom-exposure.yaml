@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 343. Giant Wasp: exposes a creature its Strike damages.
+id: giant-wasp-giant-wasp-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: giant-wasp-giant-wasp-venom
+effects:
+- kind: applyAffliction
+  affliction: giant-wasp-giant-wasp-venom-affliction
+  recipient: target
+presentation:
+  name: Giant Wasp Venom
+  slug: giant-wasp-giant-wasp-venom-exposure

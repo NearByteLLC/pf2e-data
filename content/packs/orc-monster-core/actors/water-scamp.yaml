@@ -1,0 +1,83 @@
+# generated
+# Monster Core p. 147. Printed statistics; what no member carries is in the description as the printed line.
+id: water-scamp
+level: 1
+size: small
+traits:
+- amphibious
+- elemental
+- water
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: -2
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 3
+  armorClass: 16
+  fortitude: 7
+  reflex: 11
+  will: 4
+  athletics: 6
+  stealth: 6
+speedFeet: 20
+speeds:
+  fly: 25
+  swim: 25
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: water-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: acid
+  value: 3
+- type: fire
+  value: 3
+strikes:
+- key: claw
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: action
+  value: water-scamp-acid-breath
+- kind: action
+  value: water-scamp-drench
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 17
+  attack: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: acid-grip
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 1
+    uses: 1
+presentation:
+  name: Water Scamp
+  slug: water-scamp
+  description: |-
+    **HP** fast healing 2 (while underwater)

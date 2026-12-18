@@ -1,0 +1,31 @@
+# Player Core p. 360. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-dragon` to the
+# host, which runs the spell.
+id: summon-dragon
+rank: 5
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+- summon
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-dragon
+presentation:
+  name: Summon Dragon
+  slug: summon-dragon
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You summon a creature that has the dragon trait and whose level is 5 or lower to fight for you. If the dragon has a magical tradition trait (arcane, divine, occult, or primal), you can summon it only if you’re using that tradition to cast *summon dragon*.
+
+    **Heightened** As listed in the summon trait.

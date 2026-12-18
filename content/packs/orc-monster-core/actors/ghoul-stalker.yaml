@@ -1,0 +1,91 @@
+# generated
+# Monster Core p. 163. Printed statistics; what no member carries is in the description as the printed line.
+id: ghoul-stalker
+level: 1
+traits:
+- ghoul
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 4
+  reflex: 9
+  will: 5
+  acrobatics: 7
+  athletics: 8
+  stealth: 7
+  survival: 5
+speedFeet: 25
+speeds:
+  burrow: 5
+maximumHitPoints: 16
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - finesse
+- key: claw
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: stench
+  parameters:
+    radius: 10
+    dc: 14
+- kind: action
+  value: ghoul-stalker-consume-flesh
+- kind: action
+  value: ghoul-stalker-ghoul-whispers
+- kind: feature
+  value: ghoul-stalker-grave-knowledge
+- kind: action
+  value: ghoul-stalker-swift-leap
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Ghoul Stalker
+  slug: ghoul-stalker
+  description: |-
+    **Stench** 10 feet, DC 14

@@ -1,0 +1,37 @@
+# Player Core 2 p. 161. A melee Strike against a creature in reach that critically fails a Strike against the
+# swashbuckler. Not declared: the choice to Disarm the enemy of the weapon it used in place of the Strike.
+id: opportune-riposte
+cost:
+  kind: reaction
+traits:
+- bravado
+- swashbuckler
+trigger:
+  event: attack
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventDegree
+      in:
+      - criticalFailure
+    - kind: eventSource
+      is: enemy
+    - kind: eventAttack
+      strike: true
+    - kind: eventTarget
+      is: self
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: triggerSource
+presentation:
+  name: Opportune Riposte
+  slug: opportune-riposte
+  description: |-
+    **Trigger** An enemy within your reach critically fails on a Strike against you.
+
+    You take advantage of an opening from your enemy’s fumbled attack. You either make a melee Strike against the triggering enemy or attempt to Disarm it of the weapon it used for the Strike.

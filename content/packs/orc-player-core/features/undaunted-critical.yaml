@@ -1,0 +1,23 @@
+# Player Core p. 68. Undaunted's second binding.
+id: undaunted-critical
+level: 0
+traits:
+- leshy
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - emotion
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Undaunted Critical
+  slug: undaunted-critical

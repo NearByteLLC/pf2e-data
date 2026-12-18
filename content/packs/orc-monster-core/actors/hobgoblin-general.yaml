@@ -1,0 +1,86 @@
+# generated
+# Monster Core p. 199. Printed statistics; what no member carries is in the description as the printed line.
+id: hobgoblin-general
+level: 6
+traits:
+- hobgoblin
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 13
+  armorClass: 25
+  fortitude: 12
+  reflex: 15
+  will: 13
+  acrobatics: 12
+  athletics: 15
+  intimidation: 14
+  stealth: 12
+speedFeet: 25
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: stowed
+- key: half-plate
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+strikes:
+- key: glaive
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - deadly: d8
+  - forceful
+- key: composite-shortbow
+  attackModifier: 15
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - brutal
+  - deadly: d10
+  - propulsive
+grants:
+- kind: feature
+  value: hobgoblin-general-generals-cry
+- kind: feature
+  value: hobgoblin-general-formation
+- kind: feature
+  value: hobgoblin-general-polearm-critical-specialization
+presentation:
+  name: Hobgoblin General
+  slug: hobgoblin-general
+  description: |-
+    **Items** composite shortbow (20 arrows), +1 glaive
+
+    **Melee** [one-action] *glaive* +17 (deadly d8, forceful, reach), **Damage** 1d8+10 slashing
+
+    **Ranged** [one-action] composite shortbow +15 (brutal, deadly d10, propulsive, range increment 60 feet, reload 0), **Damage** 1d6+8 piercing

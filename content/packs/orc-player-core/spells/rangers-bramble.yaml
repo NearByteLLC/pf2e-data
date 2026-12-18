@@ -1,0 +1,33 @@
+# Player Core p. 384. Carried for spell lists, builds, and its stat-block text: the cast reports `rangers-bramble` to
+# the host, which runs the spell.
+id: rangers-bramble
+rank: 3
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- plant
+- ranger
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 100
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: rangers-bramble
+presentation:
+  name: Ranger’s Bramble
+  slug: rangers-bramble
+  description: |-
+    **Area** all squares that contain plants in a 5-foot burst
+
+    You cause plants in the area to entangle your foes, with the effects of *entangling flora*. A creature that critically fails the save takes 2d4 persistent bleed damage in addition to being immobilized. Escaping your bramble doesn’t end the bleed damage.
+
+    **Heightened (+1)** The bleed damage on a critical failure increases by 1d4.

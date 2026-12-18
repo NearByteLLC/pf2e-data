@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 221. Ice Linnorm: exposes a creature its Strike damages.
+id: ice-linnorm-ice-linnorm-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: ice-linnorm-ice-linnorm-venom
+effects:
+- kind: applyAffliction
+  affliction: ice-linnorm-ice-linnorm-venom-affliction
+  recipient: target
+presentation:
+  name: Ice Linnorm Venom
+  slug: ice-linnorm-ice-linnorm-venom-exposure

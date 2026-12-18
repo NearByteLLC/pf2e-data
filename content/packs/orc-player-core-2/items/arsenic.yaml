@@ -1,0 +1,25 @@
+# Player Core 2 p. 291. Arsenic, an alchemical poison of level 1; its traits are carried as labels. Its affliction is
+# `arsenic-affliction`, which a host applies when a creature is exposed (the exposure method is the item's trait). Not
+# declared in the affliction: that the sickened condition cannot be reduced while the poison lasts. Not declared:
+# applying the poison.
+id: arsenic
+category: gear
+level: 1
+price:
+  gold: 3
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- alchemical
+- consumable
+- ingested
+- poison
+presentation:
+  name: Arsenic
+  slug: arsenic
+  description: |-
+    This toxin is a compound of arsenic and other substances. You can’t reduce your sickened condition while affected.
+
+    **Saving Throw** DC 18 Fortitude; **Onset** 10 minutes; **Maximum Duration** 5 minutes; **Stage 1** 1d4 poison damage and sickened 1 (1 minute); **Stage 2** 1d6 poison damage and sickened 2 (1 minute); **Stage 3** 1d8 poison damage and sickened 3 (1 minute)

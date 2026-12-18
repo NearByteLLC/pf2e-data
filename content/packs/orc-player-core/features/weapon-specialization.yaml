@@ -1,0 +1,23 @@
+# Player Core pp. 99, 113, 127, 155, 197. The weapon specialization shared by the bard, cleric, druid, ranger, and wizard.
+id: weapon-specialization
+level: 13
+effects:
+- kind: modify
+  fact: weaponSpecializationDamage
+  mode: atLeast
+  value:
+    of:
+      rankOf: strike
+    steps:
+    - from: expert
+      value: 2
+    - from: master
+      value: 3
+    - from: legendary
+      value: 4
+    otherwise: 0
+presentation:
+  name: Weapon Specialization
+  slug: weapon-specialization
+  description: |-
+    You’ve learned how to inflict greater injuries with the weapons you know best. You deal 2 additional damage with weapons and unarmed attacks in which you’re an expert. This damage increases to 3 if you’re a master and 4 if you’re legendary.

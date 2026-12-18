@@ -1,0 +1,27 @@
+# Player Core 2 p. 120. A lasting stance. While it lasts, Flurry of Blows (the one monk action of this pack that needs
+# unarmed attacks) may use shuriken, which the strike kinds read as a dart-group weapon labeled monk (the only one in the
+# packs). Not declared: your other monk feats and abilities that normally require unarmed attacks with shuriken (none of
+# them is declared that way).
+id: shooting-stars-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+presentation:
+  name: Shooting Stars Stance
+  slug: shooting-stars-stance-action
+  description: |-
+    You enter a stance that lets you throw shuriken with lightning speed. While in this stance, you can use your monk feats or monk abilities that normally require unarmed attacks with shuriken instead.

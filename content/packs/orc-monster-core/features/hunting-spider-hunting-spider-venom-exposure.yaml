@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 320. Hunting Spider: exposes a creature its Strike damages.
+id: hunting-spider-hunting-spider-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: hunting-spider-hunting-spider-venom
+effects:
+- kind: applyAffliction
+  affliction: hunting-spider-hunting-spider-venom-affliction
+  recipient: target
+presentation:
+  name: Hunting Spider Venom
+  slug: hunting-spider-hunting-spider-venom-exposure

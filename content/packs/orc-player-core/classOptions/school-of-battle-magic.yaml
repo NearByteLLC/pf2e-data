@@ -1,0 +1,81 @@
+# Player Core p. 199. Grants the school's initial focus spell. The curriculum (every cantrip and ranked spell the school lists)
+# is a pair of pools: the extra cantrip and the extra slot at each rank. The store holds one curriculum cantrip and two 1st-rank
+# spells from 1st level, and one spell of each new rank from the level its slots arrive (3rd, 5th, ... 17th), as `stored` rows.
+id: school-of-battle-magic
+grants:
+- kind: spell
+  value: force-bolt
+class: wizard
+choice: arcaneSchool
+spellcasting:
+  restrictedPools:
+  - level: 1
+    rank: 0
+    count: 1
+    spells:
+    - shield
+    - telekinetic-projectile
+    stored:
+    - level: 1
+      rank: 0
+      count: 1
+  - level: 1
+    count: 1
+    everyRank: true
+    spells:
+    - breathe-fire
+    - force-barrage
+    - mystic-armor
+    - mist
+    - resist-energy
+    - earthbind
+    - fireball
+    - wall-of-fire
+    - weapon-storm
+    - howling-blizzard
+    - impaling-spike
+    - chain-lightning
+    - disintegrate
+    - energy-aegis
+    - true-target
+    - arctic-rift
+    - desiccate
+    - falling-stars
+    stored:
+    - level: 1
+      rank: 1
+      count: 2
+    - level: 3
+      rank: 2
+      count: 1
+    - level: 5
+      rank: 3
+      count: 1
+    - level: 7
+      rank: 4
+      count: 1
+    - level: 9
+      rank: 5
+      count: 1
+    - level: 11
+      rank: 6
+      count: 1
+    - level: 13
+      rank: 7
+      count: 1
+    - level: 15
+      rank: 8
+      count: 1
+    - level: 17
+      rank: 9
+      count: 1
+presentation:
+  name: School of Battle Magic
+  slug: school-of-battle-magic
+  # The printed block's second sentence names setting nations (eng/reserved-terms.txt); it is dropped.
+  description: |-
+    Magic is power, and there are always those who will use power for the art of battle. You summon whirling energies that can lay waste to both soldiers and armies, while being sure not to neglect arcane countermeasures for common tactical complications or the shields and defenses that keep combatants alive on the battlefield.
+
+    **Curriculum** cantrips: *shield*, *telekinetic projectile*; 1st: *breathe fire*, *force barrage*, *mystic armor*; 2nd: *mist*, *resist energy*; 3rd: *earthbind*, *fireball*; 4th: *wall of fire*, *weapon storm*; 5th: *howling blizzard*, *impaling spike*; 6th: *chain lightning*, *disintegrate*; 7th: *energy aegis*, *true target*; 8th: *arctic rift*, *desiccate*; 9th: *falling stars*
+
+    **School Spells** initial: *force bolt*; advanced: *energy absorption*

@@ -1,0 +1,28 @@
+# Player Core p. 351. Carried for spell lists, builds, and its stat-block text: the cast reports `protection` to the
+# host, which runs the spell.
+id: protection
+rank: 1
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: protection
+presentation:
+  name: Protection
+  slug: protection
+  description: |-
+    **Range** touch; **Targets** 1 willing creature
+
+    You ward a creature against harm. The target gains a +1 status bonus to Armor Class and saving throws.
+
+    **Heightened (3rd)** You can choose to have the benefits also affect all your allies in a 10-foot emanation around the target.

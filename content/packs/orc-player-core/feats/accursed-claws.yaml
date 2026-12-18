@@ -1,0 +1,37 @@
+# Player Core p. 77. Replaces the Hag Claws claw with one whose critical hit also deals 1d4 persistent mental damage.
+id: accursed-claws
+level: 9
+traits:
+- changeling
+prerequisites:
+- kind: trait
+  trait: changeling
+- kind: feat
+  feat: hag-claws
+strikes:
+- key: claw
+  replace: true
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  criticalEffects:
+  - kind: persistentDamage
+    damage:
+      count: 1
+      sides: 4
+    damageType: mental
+category: ancestry
+presentation:
+  name: Accursed Claws
+  slug: accursed-claws
+  description: |-
+    **Prerequisites** claw unarmed attack
+
+    Your claws carry your mother’s hag magic. When you critically hit with a claw Strike, the target takes an additional 1d4 persistent mental damage.

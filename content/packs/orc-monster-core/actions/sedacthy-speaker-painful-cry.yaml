@@ -1,0 +1,31 @@
+# generated
+# Monster Core p. 301. Sedacthy Speaker: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: sedacthy-speaker-painful-cry
+cost:
+  kind: actions
+  amount: 2
+traits:
+- mental
+- sonic
+area:
+  kind: cone
+  sizeFeet: 30
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 23
+  basic: true
+  damage:
+  - damageType: sonic
+    damage:
+      count: 3
+      sides: 6
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 6
+presentation:
+  name: Painful Cry
+  slug: sedacthy-speaker-painful-cry
+  description: |-
+    The sedacthy shrieks across a range of painfully high tones, dealing 3d6 sonic damage and 1d6 mental damage to all creatures in a 30-foot cone, with a DC 23 basic Fortitude save. A creature that fails its save is sickened 1.

@@ -1,0 +1,86 @@
+# generated
+# Monster Core p. 307. Printed statistics; what no member carries is in the description as the printed line.
+id: megalodon
+level: 9
+size: gargantuan
+traits:
+- animal
+- aquatic
+attributes:
+  strength: 8
+  dexterity: 2
+  constitution: 5
+  intelligence: -4
+  wisdom: 3
+  charisma: -2
+statistics:
+  perception: 20
+  armorClass: 27
+  fortitude: 21
+  reflex: 16
+  will: 17
+  athletics: 21
+  stealth: 19
+  survival: 16
+speedFeet: 0
+speeds:
+  swim: 80
+maximumHitPoints: 180
+senses:
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 100
+strikes:
+- key: jaws
+  attackModifier: 22
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - improved-grab
+- key: tail
+  attackModifier: 22
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - agile
+  riders:
+  - push
+grants:
+- kind: feature
+  value: megalodon-blood-scent
+- kind: action
+  value: megalodon-breach
+- kind: action
+  value: megalodon-savage
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 5
+- kind: action
+  value: improved-grab
+- kind: action
+  value: push
+  parameters:
+    distance: 15
+- kind: action
+  value: grab-extend
+presentation:
+  name: Megalodon
+  slug: megalodon
+  description: |-
+    **Perception** blood scent
+
+    **Swallow Whole** [one-action] Huge, 2d8+5 bludgeoning, Rupture 20

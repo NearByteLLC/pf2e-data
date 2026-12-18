@@ -1,0 +1,45 @@
+# Player Core 2 p. 53. A fortune effect on a skill check before it is rolled, once per day. The Lore skill is a skill
+# check as well, so the filter lists every skill. The loss of the action on a violated anathema is not declared.
+id: feys-fortune
+cost:
+  kind: free
+traits:
+- concentrate
+- fortune
+trigger:
+  event: check
+  timing: before
+  filter:
+    kind: eventStatistic
+    in:
+    - acrobatics
+    - arcana
+    - athletics
+    - crafting
+    - deception
+    - diplomacy
+    - intimidation
+    - lore
+    - medicine
+    - nature
+    - occultism
+    - performance
+    - religion
+    - society
+    - stealth
+    - survival
+    - thievery
+frequency:
+  period: day
+target:
+  kind: self
+  count: 1
+effects:
+- kind: fortune
+presentation:
+  name: Fey’s Fortune
+  slug: feys-fortune
+  description: |-
+    **Frequency** once per day; **Trigger** You attempt a skill check and haven’t yet rolled.
+
+    Roll the skill check twice and use the better result.

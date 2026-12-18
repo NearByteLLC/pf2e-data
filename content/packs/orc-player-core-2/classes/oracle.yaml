@@ -1,0 +1,287 @@
+# Player Core 2 p. 129. A divine spontaneous caster whose mystery grants spells, revelation spells, and an oracular curse. Proficiency
+# increases are carried through 17th level and spellcasting through 19th. The mystery skill comes from the class option chosen for
+# the mystery. Only the class-feat slots are listed: the engine adds the universal ancestry, general, and skill slots itself.
+# Not declared: the 10th-rank slot (see Oracular Clarity), which the host adds as it does the witch's.
+id: oracle
+traits:
+- oracle
+featTrait: oracle
+choices:
+- name: oracleSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 3
+    minimum: 3
+  applies: training
+hitPoints: 8
+keyAttribute:
+- charisma
+proficiencies:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: expert
+- statistic: religion
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - oracle-spellcasting
+  - mystery
+  - oracular-curse
+  - revelation-spells
+- level: 3
+  features:
+  - oracle-signature-spells
+- level: 7
+  features:
+  - oracle-expert-spellcaster
+  - mysterious-resolve
+- level: 9
+  features:
+  - oracle-magical-fortitude
+- level: 11
+  features:
+  - divine-access
+  - major-curse
+  - oracular-senses
+  - oracle-weapon-expertise
+- level: 13
+  features:
+  - oracle-light-armor-expertise
+  - premonitions-reflexes
+  - oracle-weapon-specialization
+- level: 15
+  features:
+  - oracle-master-spellcaster
+- level: 17
+  features:
+  - extreme-curse
+  - greater-mysterious-resolve
+- level: 19
+  features:
+  - oracle-legendary-spellcaster
+  - oracular-clarity
+proficiencyIncreases:
+- level: 7
+  statistic: will
+  rank: master
+- level: 9
+  statistic: fortitude
+  rank: expert
+- level: 11
+  statistic: perception
+  rank: expert
+- level: 11
+  weaponCategory: simple
+  rank: expert
+- level: 11
+  weaponCategory: unarmed
+  rank: expert
+- level: 13
+  armorCategory: light
+  rank: expert
+- level: 13
+  armorCategory: unarmored
+  rank: expert
+- level: 13
+  statistic: reflex
+  rank: expert
+- level: 17
+  statistic: will
+  rank: legendary
+featSlots:
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: mystery
+  level: 1
+spellcasting:
+  tradition: divine
+  type: spontaneous
+  keyAttribute: charisma
+  proficiency: trained
+  slots:
+  - level: 1
+    rank: 1
+    count: 3
+  - level: 2
+    rank: 1
+    count: 4
+  - level: 3
+    rank: 2
+    count: 3
+  - level: 4
+    rank: 2
+    count: 4
+  - level: 5
+    rank: 3
+    count: 3
+  - level: 6
+    rank: 3
+    count: 4
+  - level: 7
+    rank: 4
+    count: 3
+  - level: 8
+    rank: 4
+    count: 4
+  - level: 9
+    rank: 5
+    count: 3
+  - level: 10
+    rank: 5
+    count: 4
+  - level: 11
+    rank: 6
+    count: 3
+  - level: 12
+    rank: 6
+    count: 4
+  - level: 13
+    rank: 7
+    count: 3
+  - level: 14
+    rank: 7
+    count: 4
+  - level: 15
+    rank: 8
+    count: 3
+  - level: 16
+    rank: 8
+    count: 4
+  - level: 17
+    rank: 9
+    count: 3
+  - level: 18
+    rank: 9
+    count: 4
+  cantrips:
+  - level: 1
+    count: 5
+  repertoire:
+  - level: 1
+    count: 3
+  - level: 2
+    count: 1
+  - level: 3
+    count: 3
+  - level: 4
+    count: 1
+  - level: 5
+    count: 3
+  - level: 6
+    count: 1
+  - level: 7
+    count: 3
+  - level: 8
+    count: 1
+  - level: 9
+    count: 3
+  - level: 10
+    count: 1
+  - level: 11
+    count: 3
+  - level: 12
+    count: 1
+  - level: 13
+    count: 3
+  - level: 14
+    count: 1
+  - level: 15
+    count: 3
+  - level: 16
+    count: 1
+  - level: 17
+    count: 3
+  - level: 18
+    count: 1
+  signatureSpells:
+  - level: 3
+    count: 2
+  - level: 5
+    count: 1
+  - level: 7
+    count: 1
+  - level: 9
+    count: 1
+  - level: 11
+    count: 1
+  - level: 13
+    count: 1
+  - level: 15
+    count: 1
+  - level: 17
+    count: 1
+  - level: 19
+    count: 1
+  proficiencyIncreases:
+  - level: 7
+    rank: expert
+  - level: 15
+    rank: master
+  - level: 19
+    rank: legendary
+presentation:
+  name: Oracle
+  slug: oracle

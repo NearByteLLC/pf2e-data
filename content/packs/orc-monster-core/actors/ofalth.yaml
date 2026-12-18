@@ -1,0 +1,78 @@
+# generated
+# Monster Core p. 249. Printed statistics; what no member carries is in the description as the printed line.
+id: ofalth
+level: 10
+size: large
+traits:
+- aberration
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 6
+  intelligence: -2
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 18
+  armorClass: 31
+  fortitude: 22
+  reflex: 17
+  will: 18
+  athletics: 23
+  stealth: 19
+speedFeet: 30
+maximumHitPoints: 170
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- effectTrait: disease
+- poison
+- effectTrait: poison
+strikes:
+- key: fist
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 13
+  riders:
+  - ofalth-wretched-weeps
+- key: offal
+  attackModifier: 19
+  rangeIncrementFeet: 30
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 9
+  riders:
+  - ofalth-wretched-weeps
+grants:
+- kind: feature
+  value: ofalth-refuse-pile
+- kind: feature
+  value: ofalth-filth-wallow
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 28
+- kind: action
+  value: ofalth-wretched-weeps
+presentation:
+  name: Ofalth
+  slug: ofalth
+  description: |-
+    **Skills** Stealth +19 (+23 in trash)
+
+    **HP** filth wallow
+
+    **Stench** 30 feet, DC 28
+
+    **Ranged** [one-action] offal +19 (range increment 30 feet), **Damage** 2d10+9 bludgeoning plus wretched weeps

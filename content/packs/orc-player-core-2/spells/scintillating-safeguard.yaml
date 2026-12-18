@@ -1,0 +1,173 @@
+# Player Core 2 p. 251. Cast as a reaction in answer to its trigger. Declares the resistance 10 to the caster's choice of one
+# physical or energy damage type against the triggering damage, 1 more for each rank above 6th (a reaction spell's pending
+# resistance and a `choice` the caster answers, reported to the damage window it answers, ADR 0321), offered for the
+# caster's own damage and an ally's within 30 feet when the pending damage includes physical or energy damage
+# (`eventDamageType`). Not declared: that the choice is limited to a type the triggering effect deals (an option cannot read
+# the pending damage, so a type it does not deal gives no resistance), the up to five willing creatures as targets (the
+# window answers one damaged creature), and a willing creature that is not an ally.
+id: scintillating-safeguard
+rank: 6
+traditions:
+- divine
+- occult
+- primal
+traits:
+- manipulate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: damageTaken
+    timing: before
+    filter:
+      kind: all
+      requirements:
+      - kind: any
+        requirements:
+        - kind: eventTarget
+          is: self
+        - kind: eventTarget
+          is: ally
+      - kind: eventDamageType
+        in:
+        - physical
+        - energy
+rangeFeet: 30
+effects:
+- kind: choice
+  choice: scintillatingSafeguardType
+  options:
+  - id: bludgeoning
+    effects:
+    - kind: modify
+      fact: resistance
+      key: bludgeoning
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: piercing
+    effects:
+    - kind: modify
+      fact: resistance
+      key: piercing
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: slashing
+    effects:
+    - kind: modify
+      fact: resistance
+      key: slashing
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: acid
+    effects:
+    - kind: modify
+      fact: resistance
+      key: acid
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: cold
+    effects:
+    - kind: modify
+      fact: resistance
+      key: cold
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: electricity
+    effects:
+    - kind: modify
+      fact: resistance
+      key: electricity
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: fire
+    effects:
+    - kind: modify
+      fact: resistance
+      key: fire
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: force
+    effects:
+    - kind: modify
+      fact: resistance
+      key: force
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: sonic
+    effects:
+    - kind: modify
+      fact: resistance
+      key: sonic
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: vitality
+    effects:
+    - kind: modify
+      fact: resistance
+      key: vitality
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+  - id: void
+    effects:
+    - kind: modify
+      fact: resistance
+      key: void
+      mode: atLeast
+      value:
+        of: castRank
+        above: 6
+        plus: 10
+        minimum: 10
+presentation:
+  name: Scintillating Safeguard
+  slug: scintillating-safeguard
+  description: |-
+    **Range** 30 feet
+
+    **Targets** up to 5 willing creatures who would be harmed by the triggering effect
+
+    **Trigger** An effect would deal physical or energy damage to you or a creature in range.
+
+    A sparkling magical barrier envelops each target, shielding them against the triggering effect. Choose one type of physical or energy damage the triggering effect deals. Each target gains resistance 10 against that damage type for the triggering effect. The resistance applies only against the initial damage, not against any persistent damage or other lingering effects.
+
+    **Heightened (+1)** The resistance increases by 1.

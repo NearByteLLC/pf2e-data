@@ -1,0 +1,389 @@
+# Player Core p. 207. A young animal companion (small), with its mature, nimble, savage, and specialized advancements
+# (p. 211). Its level is its owner’s, and its Hit Points are its type’s plus 6 and its Constitution modifier for each
+# level. Each specialization is its own entry and the first one’s shared benefits are `specialized-nimble` or
+# `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six specializations requires one of
+# those two, and a build holds one specialization for each selection of Specialized Companion. The Support benefit is
+# declared: the struck creature cannot Step until it leaves its square. Not declared: the exception for a creature that
+# can Step through difficult terrain; the text-only benefits of the ambusher, daredevil, tracker, and wrecker. A finesse
+# attack is declared on Dexterity, the higher modifier of every type that has one.
+id: badger-companion
+levelFrom: owner
+minion: true
+size: small
+traits:
+- animal
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 2
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: survival
+  rank: trained
+speedFeet: 25
+speeds:
+  burrow: 10
+  climb: 10
+hitPoints:
+  base: 8
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: jaws
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+- key: claw
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - unarmed
+forms:
+- key: medium
+  battleForm: false
+  size: medium
+- key: large
+  battleForm: false
+  size: large
+advancement:
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: trained
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: trained
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 2
+      sides: 8
+  - kind: damageDice
+    strike: claw
+    damage:
+      count: 2
+      sides: 6
+  form: medium
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: badger-rage
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: badger-rage
+  form: large
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 8
+  - kind: damageDice
+    strike: claw
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 8
+  - kind: damageDice
+    strike: claw
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    mode: land
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: master
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+support:
+  range: reach
+  riders:
+  - kind: effects
+    effects:
+    - kind: modify
+      fact: cannotStep
+    duration:
+      kind: encounter
+    endsWhen: bearerMoves
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+presentation:
+  name: Badger
+  slug: badger-companion
+  description: |-
+    Your companion is a badger, wolverine, or other big mustelid.
+
+    **Size** Small
+
+    **Melee** [one-action] jaws, **Damage** 1d8 piercing
+
+    **Melee** [one-action] claw (agile), **Damage** 1d6 slashing
+
+    **Str** +2, **Dex** +2, **Con** +2, **Int** –4, **Wis** +2, **Cha** +0
+
+    **Hit Points** 8
+
+    **Skill** Survival
+
+    **Senses** low-light vision, scent (imprecise, 30 feet)
+
+    **Speed** 25 feet, burrow 10 feet, climb 10 feet
+
+    **Support Benefit** Your badger digs around your foe’s position, interfering with its footing. Until the start of your next turn, if you hit and deal damage to a creature your badger threatens, the target can’t use a Step action (unless it can Step through difficult terrain) until it moves from its current position.
+
+    **Advanced Maneuver** Badger Rage

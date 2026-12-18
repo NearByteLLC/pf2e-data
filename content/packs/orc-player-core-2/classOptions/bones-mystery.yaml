@@ -1,0 +1,56 @@
+# Player Core 2 p. 135. Trains the mystery skill, grants the cursebound oracle feat, the initial revelation spell, the
+# curse, the granted cantrip, and each granted spell as the oracle reaches the level that casts its rank (rank 1 at
+# 1st, 2 at 3rd, 3 at 5th, 4 at 7th, 5 at 9th, 6 at 11th). The introductory paragraph, which names setting beings and
+# places, is left out. The granted spells grim-tendrils, false-vitality, ghostly-weapon are not on the divine list and
+# are granted as printed: the class source adopts a granted spell and casts it as a divine spell. The granted cantrip
+# is a one-answer cantrip choice, because a granted cantrip joins the source's known spells and not its cantrips; the
+# source adds the answer to its cantrips. Declares the related domains death-domain, undeath-domain, which Domain
+# Acumen and Domain Fluency read. Not carried: decay and vigil, printed with an asterisk and belonging to a book that
+# is not packed (Pathfinder Lost Omens Divine Mysteries); a pack that declares them names this mystery in its domain's
+# classOptions. Paradoxical Mystery and Divine Access stay text.
+id: bones-mystery
+choices:
+- name: mysteryCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - void-warp
+grants:
+- kind: proficiency
+  value: medicine
+- kind: feat
+  value: nudge-the-scales
+- kind: feature
+  value: curse-of-living-death
+- kind: spell
+  value: soul-siphon
+- kind: spell
+  value: grim-tendrils
+- kind: spell
+  value: false-vitality
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: ghostly-weapon
+  when:
+    kind: level
+    minimum: 5
+class: oracle
+choice: mystery
+domains:
+- death-domain
+- undeath-domain
+presentation:
+  name: Bones
+  slug: bones-mystery
+  description: |-
+    **Granted Spells** cantrip: *void warp*; 1st: *grim tendrils*; 2nd: *false vitality*; 3rd: *ghostly weapon*
+
+    **Revelation Spells** initial: *soul siphon*; advanced: *armor of bones*; greater: *claim undead*
+
+    **Related Domains** death, decay*, undeath, vigil*
+
+    **Mystery Skill** Medicine
+
+    **Oracle Feat** Nudge the Scales

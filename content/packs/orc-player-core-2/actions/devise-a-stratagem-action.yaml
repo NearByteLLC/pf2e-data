@@ -1,0 +1,54 @@
+# Player Core 2 p. 103, with the Spring 2026 errata (the fortune trait is removed from the action; the Strike gains it
+# instead, and the Intelligence substitution covers agile or finesse melee weapons, melee unarmed attacks, and thrown
+# weapons, and every ranged weapon and ranged unarmed attack). One action, once per round. Declares the attack
+# stratagem: `storeAttackRoll` rolls the d20 now and holds it against the chosen creature, so the first Strike the
+# investigator makes against it before the start of the next turn uses that die as its natural result (a fortune effect,
+# which a misfortune effect cancels), and the attack roll takes the Intelligence modifier in place of Strength or
+# Dexterity when the Strike is with an agile or finesse melee weapon or unarmed attack, with a thrown weapon that is agile
+# or finesse, or with a ranged weapon or ranged unarmed attack that is not thrown, and Intelligence is the higher
+# modifier (the engine takes Intelligence when it is at least as high, so a tie counts as substituted, ADR 0323; the book's
+# choice of a lower Intelligence is not modelled). Strategic Strike names a Strike that used this die and substituted. Not declared: the choice of the skill stratagem (the +1 circumstance bonus to the next
+# Intelligence-, Wisdom-, or Charisma-based skill check or Perception check involving the target, and the rule that the
+# investigator then does not Strike the target), which the host applies; an investigator who chooses it should not
+# Strike the target, because the die is already held; and the free-action use against a creature tied to an active
+# investigation, because no member names "a creature you are pursuing a lead on".
+id: devise-a-stratagem-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- investigator
+frequency:
+  period: round
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: storeAttackRoll
+  substitute:
+    attribute: intelligence
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: strikeMode
+          is: ranged
+        - kind: strikeThrown
+          is: false
+      - kind: strikeTrait
+        is: agile
+      - kind: strikeTrait
+        is: finesse
+presentation:
+  name: Devise a Stratagem
+  slug: devise-a-stratagem-action
+  description: |-
+    **Frequency** once per round
+
+    You assess a foe’s weaknesses in combat and use them to formulate a plan of attack. Choose a creature you can see. You can Devise a Stratagem as a free action if you’re aware that creature could help answer the question at the heart of one of your active investigations. Roll a d20, then decide on an attack stratagem or skill stratagem.
+
+    **Attack Stratagem** If you Strike the chosen creature before the start of your next turn, your Strike gains the fortune trait and you must use the result of the d20 roll for your Strike’s attack roll instead of rolling. You make this substitution only for the first Strike you make against the creature this round, not any subsequent ones. When you make this substitution, you can add your Intelligence modifier to your attack roll instead of your Strength or Dexterity modifier. If you Strike with a melee weapon, melee unarmed attack, or thrown weapon, it must have the agile or finesse trait to benefit from the substitution.
+
+    **Skill Stratagem** You can’t attempt to Strike the target until the start of your next turn. You gain a +1 circumstance bonus to your next Intelligence-, Wisdom-, or Charisma-based skill check or Perception check involving the target before the start of your next turn. If you would gain your Pursue a Lead investigation bonus to such a check, that bonus increases by 1 instead of you gaining the +1 bonus listed.

@@ -1,0 +1,57 @@
+# Player Core 2 p. 257. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `champions-sacrifice-spell` to the host, which runs the spell. Not declared: that the hit is a
+# Strike and the save is against an effect that does not affect the caster, and the effects the caster takes in the
+# ally's stead.
+id: champions-sacrifice-spell
+rank: 6
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- champion
+- focus
+- manipulate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    anyOf:
+    - event: attack
+      timing: after
+      filter:
+        kind: all
+        requirements:
+        - kind: eventDegree
+          in:
+          - success
+          - criticalSuccess
+        - kind: eventTarget
+          is: ally
+    - event: savingThrow
+      timing: after
+      filter:
+        kind: all
+        requirements:
+        - kind: eventDegree
+          in:
+          - failure
+          - criticalFailure
+        - kind: eventTarget
+          is: ally
+rangeFeet: 30
+target:
+  kind: ally
+  count: 1
+effects:
+- kind: reportInformation
+  topic: champions-sacrifice-spell
+presentation:
+  name: Champion’s Sacrifice
+  slug: champions-sacrifice-spell
+  description: |-
+    **Targets** the triggering ally
+
+    **Trigger** An ally is hit by a Strike or fails a saving throw against an effect that doesn’t affect you.
+
+    You form a link with an ally, allowing you to take harm in their stead. All the effects of the hit or failed save are applied to you instead of the target. For example, if the target critically fails a saving throw against a *fireball*, you would take double damage. These effects ignore any resistances, immunities, or other abilities you have that might mitigate them in any way, although those of the target apply before you take the effect.

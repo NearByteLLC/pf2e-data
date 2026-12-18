@@ -1,0 +1,144 @@
+# generated
+# Monster Core p. 107. Printed statistics; what no member carries is in the description as the printed line.
+id: gosreg
+level: 11
+traits:
+- uncommon
+- aberration
+attributes:
+  strength: 3
+  dexterity: 6
+  constitution: 3
+  intelligence: 6
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 21
+  armorClass: 31
+  fortitude: 18
+  reflex: 23
+  will: 22
+  deception: 24
+  diplomacy: 22
+  occultism: 23
+  society: 19
+  stealth: 23
+speedFeet: 25
+maximumHitPoints: 195
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: thoughtsense
+  acuity: precise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- settingSlot: underground-common-language
+immunities:
+- condition: confused
+resistances:
+- type: mental
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - finesse
+- key: claw
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: gosreg-borrow-languages
+- kind: feature
+  value: gosreg-thoughtsense
+- kind: feature
+  value: gosreg-unsettled-aura
+- kind: action
+  value: gosreg-broadcast-stance
+- kind: action
+  value: gosreg-change-shape
+- kind: action
+  value: gosreg-mind-bolt
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 30
+  attack: 22
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-calamity
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: subconscious-suggestion
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: synaptic-pulse
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: nightmare
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Gosreg
+  slug: gosreg

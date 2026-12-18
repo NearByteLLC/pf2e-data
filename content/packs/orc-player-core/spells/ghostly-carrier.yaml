@@ -1,0 +1,25 @@
+# Player Core p. 333. Carried for spell lists, builds, and its stat-block text: the cast reports `ghostly-carrier` to
+# the host, which runs the spell.
+id: ghostly-carrier
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: ghostly-carrier
+presentation:
+  name: Ghostly Carrier
+  slug: ghostly-carrier
+  description: |-
+    You create a Tiny, semi-corporeal figure with a form you choose. It hovers near you for the duration. When you Cast a Spell that has a range of touch, you can have the carrier move within range, deliver the spell to a creature there, and return to you. If the carrier must attempt a spell attack roll, it uses your normal bonuses. The carrier has your AC and saves, but it is destroyed by any damage.

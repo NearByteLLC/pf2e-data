@@ -1,0 +1,19 @@
+# Player Core p. 138, Bravery's second rule: whenever you gain the frightened condition, reduce its value by 1.
+id: bravery-frightened
+level: 3
+traits:
+- fighter
+trigger:
+  event: conditionApplied
+  timing: after
+  filter:
+    kind: eventCondition
+    id: frightened
+    change: gained
+effects:
+- kind: changeConditionValue
+  condition: frightened
+  delta: -1
+presentation:
+  name: Bravery (frightened)
+  slug: bravery-frightened

@@ -1,0 +1,26 @@
+# Player Core pp. 183-184. Sets the witch's spellcasting tradition to occult, trains the patron skill, and grants the
+# lesson's hex. The description carries the patron's entries; the introductory paragraph, which names setting beings, is
+# left out. Also grants the spell the familiar learns with
+# the initial lesson, which the class's store prepares from without holding it. Not declared: the patron's familiar ability,
+# which the host applies.
+id: spinner-of-threads
+grants:
+- kind: proficiency
+  value: occultism
+- kind: spell
+  value: nudge-fate
+- kind: spell
+  value: sure-strike
+class: witch
+choice: patron
+spellcasting:
+  tradition: occult
+presentation:
+  name: Spinner of Threads
+  slug: spinner-of-threads
+  description: |-
+    **Spell List** occult; **Patron Skill** Occultism
+
+    **Lesson of Fate’s Vicissitudes** Your patron’s harsh lesson is that fate spares no one, rising and falling in turn for all. You gain the *nudge fate* hex cantrip and your familiar learns *sure strike*.
+
+    **Familiar of Balanced Luck** Your familiar has a spot on its body that looks like a good luck charm or a bad omen, depending on the angle. When you Cast or Sustain a hex, one creature within 15 feet of your familiar gets your choice of either a +1 status bonus to its AC or a –1 status penalty to its AC until the start of your next turn.

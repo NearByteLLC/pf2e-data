@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 59. Giant Centipede: exposes a creature its Strike damages.
+id: giant-centipede-giant-centipede-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: giant-centipede-giant-centipede-venom
+effects:
+- kind: applyAffliction
+  affliction: giant-centipede-giant-centipede-venom-affliction
+  recipient: target
+presentation:
+  name: Giant Centipede Venom
+  slug: giant-centipede-giant-centipede-venom-exposure

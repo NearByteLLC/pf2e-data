@@ -1,0 +1,29 @@
+# Player Core p. 340. Carried for spell lists, builds, and its stat-block text: the cast reports `knock` to the host,
+# which runs the spell.
+id: knock
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: knock
+presentation:
+  name: Knock
+  slug: knock
+  description: |-
+    **Targets** 1 door, lock, or container
+
+    You make the target easier to open. *Knock* grants a +4 status bonus to any creature that tries to open the target door, lock, or container with an Athletics or a Thievery check. You can attempt a Thievery check to open the target as part of casting *knock*, and you add your level even if you’re untrained.
+
+    *Knock* counteracts *lock*.

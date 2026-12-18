@@ -1,0 +1,109 @@
+# generated
+# Monster Core p. 274. Printed statistics; what no member carries is in the description as the printed line.
+id: nosoi
+level: 1
+size: tiny
+traits:
+- monitor
+- psychopomp
+attributes:
+  strength: -1
+  dexterity: 3
+  constitution: 1
+  intelligence: 1
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 4
+  reflex: 8
+  will: 6
+  acrobatics: 6
+  performance: 6
+  religion: 6
+  society: 2
+  stealth: 6
+  lore:
+  - settingSlot: realm-of-the-dead
+    value: 8
+  - subject: Library
+    value: 8
+speedFeet: 15
+speeds:
+  fly: 40
+maximumHitPoints: 18
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- chthonian
+- diabolic
+- packId: orc-player-core
+  id: empyrean
+- requian
+immunities:
+- effectTrait: death
+- effectTrait: disease
+resistances:
+- type: poison
+  value: 3
+- type: void
+  value: 3
+strikes:
+- key: beak
+  attackModifier: 6
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: -1
+  traits:
+  - finesse
+  - magical
+  riders:
+  - nosoi-shepherds-touch
+grants:
+- kind: action
+  value: nosoi-change-shape
+- kind: action
+  value: nosoi-haunting-melody
+- kind: action
+  value: nosoi-shepherds-touch
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 16
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 2
+    uses: 1
+presentation:
+  name: Nosoi
+  slug: nosoi
+  description: |-
+    **Melee** [one-action] beak +6 (finesse, magical, reach 0 feet), **Damage** 1d4–1 piercing plus 1d6 shepherd’s touch
+
+    **Divine Innate Spells** *invisibility* (self only)

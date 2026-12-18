@@ -1,0 +1,27 @@
+# Player Core p. 228. A general skill action (Crafting, Lore, or Performance; trained). The engine resolves income as
+# its own downtime step, with the amount supplied by the host; this definition carries the text for a host to show and
+# is display only, so it is never offered beside the engine’s own. The cost is the first day of work.
+id: earn-income
+cost:
+  kind: downtime
+  days: 1
+traits:
+- downtime
+displayOnly: true
+presentation:
+  name: Earn Income
+  slug: earn-income
+  description: |-
+    You use one of your skills to make money during downtime. The GM assigns a task level representing the most lucrative job available. You can search for lower-level tasks, with the GM determining whether you find any. Sometimes you can attempt to find better work than the initial offerings, though this takes time and requires using the Diplomacy skill to Gather Information, doing some research, or socializing.
+
+    When you take on a job, the GM secretly sets the DC of your skill check. After your first day of work, you roll to determine your earnings. You gain an amount of income based on your result, the task’s level, and your proficiency rank.
+
+    You can continue working at the task on subsequent days without needing to roll again. For each day you spend after the first, you earn the same amount as the first day, up until the task’s completion. The GM determines how long you can work at the task. Most tasks last a week or two, though some can take months or even years.
+
+    **Critical Success** You do outstanding work. Gain the amount of currency listed for the task level + 1 and your proficiency rank.
+
+    **Success** You do competent work. Gain the amount of currency listed for the task level and your proficiency rank.
+
+    **Failure** You do shoddy work and get paid the bare minimum for your time. Gain the amount of currency listed in the failure column for the task level. The GM will likely reduce how long you can continue at the task.
+
+    **Critical Failure** You earn nothing for your work and are fired immediately. You can’t continue at the task. Your reputation suffers, potentially making it difficult for you to find rewarding jobs in that community in the future.

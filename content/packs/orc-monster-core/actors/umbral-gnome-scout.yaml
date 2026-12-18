@@ -1,0 +1,95 @@
+# generated
+# Monster Core p. 172. Printed statistics; what no member carries is in the description as the printed line.
+id: umbral-gnome-scout
+level: 1
+size: small
+traits:
+- gnome
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 7
+  reflex: 9
+  will: 5
+  acrobatics: 7
+  nature: 5
+  stealth: 7
+  survival: 5
+speedFeet: 20
+maximumHitPoints: 18
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: gnomish
+- settingSlot: underground-common-language
+startingItems:
+- key: light-pick
+  definition:
+    packId: orc-player-core
+    id: light-pick
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+- key: sling-bullets-2
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: light-pick
+  weapon: light-pick
+  attackModifier: 7
+  damageModifier: 2
+- key: sling
+  weapon: sling
+  attackModifier: 9
+  damageModifier: 1
+grants:
+- kind: feature
+  value: umbral-gnome-scout-hidden-movement
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 14
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: 1
+presentation:
+  name: Umbral Gnome Scout
+  slug: umbral-gnome-scout
+  description: |-
+    **Skills** Stealth +7 (+10 underground)
+
+    **Items** sling (20 bullets)
+
+    **Ranged** [one-action] sling +9 (propulsive, range increment 50 feet, reload 1), **Damage** 1d6+1 bludgeoning

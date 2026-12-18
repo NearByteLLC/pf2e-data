@@ -1,0 +1,109 @@
+# generated
+# Monster Core p. 322. Printed statistics; what no member carries is in the description as the printed line.
+id: sprite
+level: -1
+size: tiny
+traits:
+- fey
+- sprite
+attributes:
+  strength: -3
+  dexterity: 4
+  constitution: 0
+  intelligence: -2
+  wisdom: 0
+  charisma: 2
+statistics:
+  perception: 4
+  armorClass: 15
+  fortitude: 2
+  reflex: 8
+  will: 4
+  acrobatics: 6
+  stealth: 6
+speedFeet: 10
+speeds:
+  fly: 40
+maximumHitPoints: 7
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: rapier
+  attackModifier: 8
+  effectTraits:
+  - fire
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: -3
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  - magical
+- key: luminous-spark
+  attackModifier: 8
+  effectTraits:
+  - fire
+  - light
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 4
+  damageType: fire
+  damageModifier: 0
+grants:
+- kind: feature
+  value: sprite-luminousfire
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 16
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dizzying-colors
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Sprite
+  slug: sprite
+  description: |-
+    **Melee** [one-action] rapier +8 (deadly d8, disarm, finesse, fire, magical, reach 0 feet), **Damage** 1d6–3 piercing plus 1 fire
+
+    **Ranged** [one-action] luminous spark +8 (fire, light, range 20 feet), **Damage** 1d4 fire

@@ -1,0 +1,169 @@
+# generated
+# Monster Core p. 109. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-adamantine-dragon
+level: 18
+size: gargantuan
+traits:
+- uncommon
+- dragon
+- primal
+attributes:
+  strength: 9
+  dexterity: 4
+  constitution: 8
+  intelligence: 4
+  wisdom: 5
+  charisma: 6
+statistics:
+  perception: 30
+  armorClass: 41
+  fortitude: 32
+  reflex: 26
+  will: 29
+  acrobatics: 28
+  athletics: 36
+  intimidation: 32
+  nature: 29
+  survival: 31
+  lore:
+  - subject: Mining
+    value: 30
+speedFeet: 40
+speeds:
+  burrow: 50
+  fly: 180
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+- settingSlot: earth-elemental-language
+- settingSlot: underground-common-language
+immunities:
+- condition: paralyzed
+- condition: petrified
+- effectTrait: sleep
+resistances:
+- type: bludgeoning
+  value: 20
+  except:
+  - adamantine
+- type: piercing
+  value: 20
+  except:
+  - adamantine
+- type: slashing
+  value: 20
+  except:
+  - adamantine
+strikes:
+- key: jaws
+  attackModifier: 36
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 18
+  traits:
+  - magical
+  riders:
+  - improved-grab
+- key: claw
+  attackModifier: 36
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 18
+  traits:
+  - agile
+  - magical
+  riders:
+  - knockdown
+- key: tail
+  attackModifier: 34
+  reachFeet: 25
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - magical
+- key: rock
+  attackModifier: 34
+  rangeIncrementFeet: 150
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - brutal
+grants:
+- kind: feature
+  value: ancient-adamantine-dragon-abandon-armor
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 37
+- kind: action
+  value: ancient-adamantine-dragon-resilient-form
+- kind: feature
+  value: ancient-adamantine-dragon-adamantine-body
+- kind: action
+  value: ancient-adamantine-dragon-avalanche-breath
+- kind: action
+  value: ancient-adamantine-dragon-burrowing-pounce
+- kind: action
+  value: ancient-adamantine-dragon-fast-swallow
+- kind: action
+  value: ancient-adamantine-dragon-draconic-frenzy
+- kind: feature
+  value: ancient-adamantine-dragon-draconic-momentum
+- kind: feature
+  value: ancient-adamantine-dragon-rock-tunneler
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 12
+        flat: 14
+- kind: action
+  value: throw-rock
+- kind: feature
+  value: saves-vs-primal-status-2
+- kind: action
+  value: improved-grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+presentation:
+  name: Ancient Adamantine Dragon
+  slug: ancient-adamantine-dragon
+  description: |-
+    **Frightful Presence** 90 feet, DC 37
+
+    **Swallow Whole** [one-action] Large, 3d12+14 bludgeoning, Rupture 35
+
+    **Ranged** [one-action] rock +34 (brutal, range increment 150 feet), **Damage** 3d8+18 bludgeoning

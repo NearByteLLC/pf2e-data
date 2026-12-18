@@ -1,0 +1,33 @@
+# Player Core p. 357. Carried for spell lists, builds, and its stat-block text: the cast reports `sigil` to the host,
+# which runs the spell.
+id: sigil
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- cantrip
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+effects:
+- kind: reportInformation
+  topic: sigil
+presentation:
+  name: Sigil
+  slug: sigil
+  description: |-
+    **Range** touch; **Targets** 1 creature or object; **Duration** unlimited (see below)
+
+    You harmlessly place your unique magical sigil, which is about 1 square inch in size, on the targeted creature or object. The mark can be visible or invisible, and you can change it from one state to another by using an Interact action to touch the target. The mark can be scrubbed or scraped off with 5 minutes of work. If it’s on a creature, it fades naturally over the course of a week. The time before the mark fades increases depending on your heightened rank.
+
+    **Heightened (3rd)** The sigil instead fades after 1 month.
+
+    **Heightened (5th)** The sigil instead fades after 1 year.
+
+    **Heightened (7th)** The sigil never fades.

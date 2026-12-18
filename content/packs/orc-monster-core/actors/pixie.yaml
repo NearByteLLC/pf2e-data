@@ -1,0 +1,137 @@
+# generated
+# Monster Core p. 323. Printed statistics; what no member carries is in the description as the printed line.
+id: pixie
+level: 4
+size: small
+traits:
+- fey
+- sprite
+attributes:
+  strength: -1
+  dexterity: 5
+  constitution: 1
+  intelligence: 3
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 12
+  armorClass: 23
+  fortitude: 8
+  reflex: 14
+  will: 12
+  acrobatics: 13
+  deception: 11
+  nature: 10
+  stealth: 11
+speedFeet: 15
+speeds:
+  fly: 45
+maximumHitPoints: 40
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: longbow
+  definition:
+    packId: orc-player-core
+    id: longbow
+  placement:
+    kind: stowed
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 13
+  damageModifier: 4
+- key: longbow
+  attackModifier: 13
+  rangeIncrementFeet: 100
+  volleyFeet: 20
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - deadly: d10
+grants:
+- kind: action
+  value: pixie-sprinklepixiedust
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 21
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+    uses: atWill
+presentation:
+  name: Pixie
+  slug: pixie
+  description: |-
+    **Items** longbow (60 arrows)
+
+    **Ranged** [one-action] longbow +13 (deadly d10, range increment 100 feet, reload 0, volley 20 feet), **Damage** 1d8+4 piercing
+
+    **Primal Innate Spells** *invisibility* (self only)

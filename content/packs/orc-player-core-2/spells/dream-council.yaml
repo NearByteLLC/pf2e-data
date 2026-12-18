@@ -1,0 +1,30 @@
+# Player Core 2 p. 244. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `dream-council` to the host, which runs the spell.
+id: dream-council
+rank: 8
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- illusion
+- manipulate
+- mental
+- sleep
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: dream-council
+presentation:
+  name: Dream Council
+  slug: dream-council
+  description: |-
+    **Range** planetary; **Targets** up to 12 creatures you know by name and have met in person
+
+    When you Cast this Spell, any targets—including you—can choose to immediately fall asleep. The spell ends for any creatures that don’t choose to fall asleep. Sleepers join a shared dream, where they can communicate with one another as though they were in the same room. Individual targets leave this shared dream upon awakening, and if all the targets awaken, the spell ends.

@@ -1,0 +1,38 @@
+# Player Core p. 367. Carried for spell lists, builds, and its stat-block text: the cast reports `wails-of-the-damned`
+# to the host, which runs the spell.
+id: wails-of-the-damned
+rank: 9
+traditions:
+- divine
+- occult
+traits:
+- auditory
+- concentrate
+- death
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 40
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: wails-of-the-damned
+presentation:
+  name: Wails of the Damned
+  slug: wails-of-the-damned
+  description: |-
+    You howl a lament of damned souls. Each living enemy in the area takes 8d10 void damage depending on its Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes full damage.
+
+    **Failure** The creature takes full damage and is drained 1d4.
+
+    **Critical Failure** The creature takes double damage and is drained 4.

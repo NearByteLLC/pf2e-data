@@ -1,0 +1,26 @@
+# Player Core 2 p. 176. Grants a barbarian feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-fury
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-fury
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - barbarian
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Fury
+  slug: advanced-fury
+  description: |-
+    You gain one barbarian feat. For the purpose of meeting its prerequisites, your barbarian level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another barbarian feat.

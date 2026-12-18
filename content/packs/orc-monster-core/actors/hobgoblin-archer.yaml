@@ -1,0 +1,101 @@
+# generated
+# Monster Core p. 199. Printed statistics; what no member carries is in the description as the printed line.
+id: hobgoblin-archer
+level: 4
+traits:
+- hobgoblin
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 10
+  armorClass: 23
+  fortitude: 10
+  reflex: 12
+  will: 8
+  acrobatics: 8
+  athletics: 8
+  stealth: 10
+speedFeet: 25
+maximumHitPoints: 50
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: scale-mail
+  definition:
+    packId: orc-player-core
+    id: scale-mail
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  - versatile:
+    - slashing
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 14
+  damageModifier: 2
+  riders:
+  - hobgoblin-archer-crossbow-precision
+grants:
+- kind: feature
+  value: hobgoblin-archer-formation
+- kind: action
+  value: hobgoblin-archer-crossbow-precision
+- kind: feature
+  value: hobgoblin-archer-perfect-aim
+- kind: action
+  value: hobgoblin-archer-running-reload
+presentation:
+  name: Hobgoblin Archer
+  slug: hobgoblin-archer
+  description: |-
+    **Items** crossbow (20 bolts)
+
+    **Ranged** [one-action] crossbow +14 (range increment 120 feet, reload 1), **Damage** 1d8+2 piercing plus crossbow precision

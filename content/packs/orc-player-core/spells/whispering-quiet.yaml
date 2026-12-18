@@ -1,0 +1,31 @@
+# Player Core p. 379. Carried for spell lists, builds, and its stat-block text: the cast reports `whispering-quiet` to
+# the host, which runs the spell.
+id: whispering-quiet
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+- sonic
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 15
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: whispering-quiet
+presentation:
+  name: Whispering Quiet
+  slug: whispering-quiet
+  description: |-
+    You suppress sound in an area, preventing anyone from giving away valuable secrets. This doesn’t prevent those in the area from talking or Casting a Spell, but no creature more than 5 feet away can hear its voice without succeeding at a Perception check against your spell DC, which might interfere with auditory or linguistic effects as well as communication. Other sounds created in the area are muffled to a similar volume unless that sound is created by an effect with the sonic trait.

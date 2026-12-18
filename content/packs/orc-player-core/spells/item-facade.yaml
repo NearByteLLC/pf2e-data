@@ -1,0 +1,32 @@
+# Player Core p. 340. Carried for spell lists, builds, and its stat-block text: the cast reports `item-facade` to the
+# host, which runs the spell.
+id: item-facade
+rank: 1
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- illusion
+- manipulate
+- visual
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: item-facade
+presentation:
+  name: Item Facade
+  slug: item-facade
+  description: |-
+    **Range** touch; **Targets** 1 object no more than 10 feet by 10 feet by 10 feet
+
+    You make the target object look and feel as though it were in much better or worse physical condition. When you Cast this Spell, decide whether you want to make the object look decrepit or perfect. An item made to look decrepit appears broken and shoddy. An intact item made to look better appears as though it’s brand new and highly polished or well maintained. A broken item appears to be intact and functional. Destroyed items can’t be affected by this spell. A creature that Interacts with the item can attempt to disbelieve the illusion.
+
+    **Heightened (2nd)** The duration is 24 hours.
+
+    **Heightened (3rd)** The duration is unlimited.

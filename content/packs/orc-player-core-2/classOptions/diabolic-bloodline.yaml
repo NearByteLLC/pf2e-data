@@ -1,0 +1,96 @@
+# Player Core 2 pp. 149-152. Sets the sorcerer's spellcasting tradition to divine, trains the two bloodline skills,
+# grants the sorcerous gift spells (each at its rank: the cantrip and 1st-rank spell at 1st level, the others at the
+# level the sorcerer first casts that rank), the initial bloodline spell as a focus spell, and the blood magic effect.
+# The introductory paragraph is left out. The gift cantrip is a one-answer cantrip choice, because a granted cantrip
+# joins the known spells and cannot be heightened; the source adds the answer to its cantrips and heightens it. Gift
+# spells not on the bloodline's tradition list (ignition, charm, floating flame, enthrall, suggestion, wave of despair,
+# falling stars) are granted as printed; the class source adopts a granted spell and casts it as one of its own
+# tradition's spells. Blood magic (Tongue of Flame) is declared as free actions the sorcerer is offered after Casting a
+# Spell that is one of the bloodline's sorcerous gifts cast from a spell slot or one of its bloodline spells cast with a
+# Focus Point: `blood-magic-diabolic-target` (1 fire damage per spell rank to a foe, after a hit or a failed save) and
+# `blood-magic-diabolic-self` (a +2 status bonus to Deception checks for 1 round). Not declared: that the choice is made
+# before the spell resolves (it is offered after the cast), and the target choice against a foe for a gift spell that is
+# carried as text, which makes no attack or save for the engine to read (only the self choice is offered for it); that
+# the damage combines with the spell's own initial fire damage before weaknesses and resistances (it is dealt as a
+# separate 1 fire damage per rank). Plane slot `devil-plane` stands for the name the printed Tongue of Flame gives
+# (eng/setting-terms.yaml).
+id: diabolic-bloodline
+choices:
+- name: bloodlineCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - ignition
+grants:
+- kind: proficiency
+  value: deception
+- kind: proficiency
+  value: religion
+- kind: spell
+  value: charm
+- kind: spell
+  value: floating-flame
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: enthrall
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: suggestion
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: wave-of-despair
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: truesight
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: divine-decree
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: divine-inspiration
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: falling-stars
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: diabolic-edict
+- kind: feature
+  value: blood-magic-diabolic
+- kind: action
+  value: blood-magic-diabolic-target
+- kind: action
+  value: blood-magic-diabolic-self
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: divine
+presentation:
+  name: Diabolic
+  slug: diabolic-bloodline
+  slots:
+    devilPlane:
+      id: devil-plane
+  description: |-
+    **Tradition** divine; **Bloodline Skills** Deception, Religion
+
+    **Sorcerous Gifts** cantrip: *ignition*; 1st: *charm*; 2nd: *floating flame*; 3rd: *enthrall*; 4th: *suggestion*; 5th: *wave of despair*; 6th: *truesight*; 7th: *divine decree*; 8th: *divine inspiration*; 9th: *falling stars*
+
+    **Bloodline Spells** initial: *diabolic edict*; advanced: *embrace the pit*; greater: *hellfire plume*
+
+    **Blood Magic—Tongue of Flame** Your tongue becomes laced with the fires of {{slot:devilPlane}}, and you can either lash out at a foe with it or swallow it to make your lies more palatable. Either a target takes 1 fire damage per spell rank (if the spell already deals initial fire damage, combine this with the spell’s initial damage before determining weaknesses and resistances), or you gain a +2 status bonus to Deception checks for 1 round.

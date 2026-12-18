@@ -1,0 +1,26 @@
+# Player Core p. 253. Expert in the chosen save or Perception, master at 17th level.
+id: canny-acumen
+level: 1
+traits:
+- general
+choices:
+- name: cannyAcumenStatistic
+  kind: skill
+  options:
+  - fortitude
+  - reflex
+  - will
+  - perception
+proficiencyIncreases:
+- level: 1
+  choice: cannyAcumenStatistic
+  rank: expert
+- level: 17
+  choice: cannyAcumenStatistic
+  rank: master
+category: general
+presentation:
+  name: Canny Acumen
+  slug: canny-acumen
+  description: |-
+    Your avoidance or observation is beyond the ken of most in your profession. Choose Fortitude saves, Reflex saves, Will saves, or Perception. You become an expert in your choice. At 17th level, you become a master in your choice.

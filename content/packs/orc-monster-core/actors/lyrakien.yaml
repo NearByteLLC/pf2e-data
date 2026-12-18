@@ -1,0 +1,124 @@
+# generated
+# Monster Core p. 32. Printed statistics; what no member carries is in the description as the printed line.
+id: lyrakien
+level: 1
+size: tiny
+traits:
+- azata
+- celestial
+- holy
+attributes:
+  strength: -2
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 4
+  reflex: 7
+  will: 6
+  acrobatics: 9
+  diplomacy: 6
+  performance: 8
+  religion: 6
+  stealth: 7
+speedFeet: 25
+speeds:
+  fly: 50
+maximumHitPoints: 25
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: unholy
+  value: 3
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: fist
+  attackModifier: 7
+  effectTraits:
+  - holy
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: -2
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: starlight-ray
+  attackModifier: 7
+  effectTraits:
+  - holy
+  - light
+  rangeIncrementFeet: 30
+  damage:
+    count: 2
+    sides: 4
+  damageType: spirit
+  damageModifier: 0
+grants:
+- kind: action
+  value: lyrakien-starlight-blast
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: constant
+presentation:
+  name: Lyrakien
+  slug: lyrakien
+  description: |-
+    **Ranged** [one-action] starlight ray +7 (holy, light, range 30 feet), **Damage** 2d4 spirit

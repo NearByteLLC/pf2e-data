@@ -1,0 +1,58 @@
+# generated
+# Monster Core p. 40. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-bat
+level: 2
+size: large
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -4
+  wisdom: 3
+  charisma: -2
+statistics:
+  perception: 11
+  armorClass: 18
+  fortitude: 9
+  reflex: 8
+  will: 7
+  acrobatics: 8
+  athletics: 8
+  stealth: 8
+speedFeet: 15
+speeds:
+  fly: 30
+maximumHitPoints: 30
+senses:
+- kind: echolocation
+  acuity: precise
+  rangeFeet: 40
+- kind: lowLightVision
+  acuity: precise
+strikes:
+- key: fangs
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 4
+- key: wing
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: giant-bat-echolocation
+- kind: action
+  value: giant-bat-wing-thrash
+presentation:
+  name: Giant Bat
+  slug: giant-bat

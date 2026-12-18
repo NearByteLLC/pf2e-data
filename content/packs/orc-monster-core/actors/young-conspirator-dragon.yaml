@@ -1,0 +1,148 @@
+# generated
+# Monster Core p. 110. Printed statistics; what no member carries is in the description as the printed line.
+id: young-conspirator-dragon
+level: 8
+size: large
+traits:
+- dragon
+- occult
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 2
+  intelligence: 2
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 14
+  reflex: 15
+  will: 18
+  acrobatics: 15
+  athletics: 16
+  deception: 18
+  diplomacy: 18
+  intimidation: 16
+  occultism: 16
+  performance: 18
+  society: 16
+  stealth: 16
+speedFeet: 30
+speeds:
+  climb: 30
+  fly: 120
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: shadow-language
+immunities:
+- condition: controlled
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 19
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+- key: claw
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 17
+  reachFeet: 15
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - magical
+- key: mental-blast
+  attackModifier: 18
+  effectTraits:
+  - mental
+  rangeIncrementFeet: 100
+  damage:
+    count: 3
+    sides: 6
+  damageType: mental
+  damageModifier: 3
+grants:
+- kind: action
+  value: young-conspirator-dragon-retract-body
+- kind: feature
+  value: young-conspirator-dragon-conjure-disguise
+- kind: action
+  value: young-conspirator-dragon-detonate-disguise
+- kind: action
+  value: young-conspirator-dragon-draconic-frenzy
+- kind: feature
+  value: young-conspirator-dragon-draconic-momentum
+- kind: action
+  value: young-conspirator-dragon-rushed-transformation
+- kind: action
+  value: young-conspirator-dragon-smoke-breath
+- kind: feature
+  value: young-conspirator-dragon-sneak-attack
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 26
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: atWill
+presentation:
+  name: Young Conspirator Dragon
+  slug: young-conspirator-dragon
+  description: |-
+    **Perception** +18 to Sense Motive
+
+    **Skills** Lore (any one region or settlement) +16
+
+    **Ranged** [one-action] mental blast +18 (mental, range 100 feet), **Damage** 3d6+3 mental

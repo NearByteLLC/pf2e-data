@@ -1,0 +1,33 @@
+# Player Core p. 375. Carried for spell lists, builds, and its stat-block text: the cast reports `healers-blessing` to
+# the host, which runs the spell.
+id: healers-blessing
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: healers-blessing
+presentation:
+  name: Healer’s Blessing
+  slug: healers-blessing
+  description: |-
+    **Targets** 1 willing living creature
+
+    Your words bless a creature with an enhanced connection to vital energy. When the target regains Hit Points from a healing vitality spell, it regains 2 additional Hit Points.
+
+    The target regains additional Hit Points from *healer’s blessing* only the first time it regains HP from a given healing spell, so a spell that heals the creature repeatedly over a duration would restore additional Hit Points only once, when they are first healed.
+
+    **Heightened (+1)** The additional healing increases by 2 HP.

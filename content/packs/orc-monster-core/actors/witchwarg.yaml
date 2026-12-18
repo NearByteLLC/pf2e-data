@@ -1,0 +1,81 @@
+# generated
+# Monster Core p. 341. Printed statistics; what no member carries is in the description as the printed line.
+id: witchwarg
+level: 5
+size: large
+traits:
+- beast
+- cold
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 4
+  intelligence: 2
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 13
+  reflex: 15
+  will: 10
+  acrobatics: 13
+  athletics: 13
+  deception: 11
+  intimidation: 11
+  stealth: 13
+  survival: 12
+speedFeet: 40
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+immunities:
+- cold
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 15
+  effectTraits:
+  - cold
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - knockdown
+grants:
+- kind: action
+  value: buck
+  parameters:
+    dc: 21
+- kind: action
+  value: witchwarg-avengingbite
+- kind: action
+  value: witchwarg-winter-breath
+- kind: feature
+  value: witchwarg-packattack
+- kind: action
+  value: knockdown
+presentation:
+  name: Witchwarg
+  slug: witchwarg
+  description: |-
+    **Skills** Stealth +13 (+16 in snow)
+
+    **Buck** [reaction] DC 21

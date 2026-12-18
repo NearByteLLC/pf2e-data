@@ -1,0 +1,28 @@
+# Player Core p. 419. One action that mounts, or dismounts a rider already mounted. The engine forms and ends the link
+# only through the `mount` and `dismount` operations of a content activity, so the action is carried as two definitions
+# with the one printed text: this one mounts a creature while the actor is not mounted, and `dismount` ends the link
+# while it is. The target is a `dependent`, which the engine requires to be the rider's own minion, so the action is
+# offered only for the rider's own mount; the engine also refuses a mount already linked and a rider that is itself a
+# mount. Not declared: that a willing creature one size larger than the rider, not only an owned minion, may be mounted.
+id: mount
+cost:
+  kind: actions
+  amount: 1
+traits:
+- move
+target:
+  kind: dependent
+  count: 1
+requirements:
+- kind: not
+  requirement:
+    kind: mounted
+effects:
+- kind: mount
+presentation:
+  name: Mount
+  slug: mount
+  description: |-
+    **Requirements** You are adjacent to a creature that is at least one size larger than you and is willing to be your mount.
+
+    You move onto the creature and ride it. If you’re already mounted, you can instead use this action to dismount, moving off the mount into a space adjacent to it.

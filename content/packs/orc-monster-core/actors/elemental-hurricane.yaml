@@ -1,0 +1,80 @@
+# generated
+# Monster Core p. 141. Printed statistics; what no member carries is in the description as the printed line.
+id: elemental-hurricane
+level: 11
+size: huge
+traits:
+- air
+- elemental
+attributes:
+  strength: 6
+  dexterity: 7
+  constitution: 4
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 20
+  armorClass: 32
+  fortitude: 19
+  reflex: 24
+  will: 18
+  acrobatics: 24
+  athletics: 21
+  stealth: 22
+speedFeet: 0
+speeds:
+  fly: 100
+maximumHitPoints: 140
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: air-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: gust
+  attackModifier: 24
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - finesse
+  riders:
+  - push
+- key: lightning-lash
+  attackModifier: 24
+  rangeIncrementFeet: 75
+  damage:
+    count: 2
+    sides: 12
+  damageType: electricity
+  damageModifier: 6
+grants:
+- kind: feature
+  value: elemental-hurricane-high-winds
+- kind: action
+  value: elemental-hurricane-disperse
+- kind: action
+  value: elemental-hurricane-gale-breath
+- kind: feature
+  value: elemental-hurricane-swiftness
+- kind: action
+  value: push
+  parameters:
+    distance: 10
+presentation:
+  name: Elemental Hurricane
+  slug: elemental-hurricane
+  description: |-
+    **Speed** swiftness
+
+    **Ranged** [one-action] lightning lash +24 (range increment 75 feet), **Damage** 2d12+6 electricity

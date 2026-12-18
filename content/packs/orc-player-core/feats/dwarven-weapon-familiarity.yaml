@@ -1,0 +1,30 @@
+# Player Core p. 44. The listed martial weapons count as simple, and the dwarven waraxe as martial. Access to uncommon
+# dwarf weapons and the 5th-level critical specialization are not declared.
+id: dwarven-weapon-familiarity
+level: 1
+traits:
+- dwarf
+prerequisites:
+- kind: trait
+  trait: dwarf
+grants:
+- kind: weaponAsCategory
+  value: battle-axe
+  as: simple
+- kind: weaponAsCategory
+  value: pick
+  as: simple
+- kind: weaponAsCategory
+  value: warhammer
+  as: simple
+- kind: weaponAsCategory
+  value: dwarven-waraxe
+  as: martial
+category: ancestry
+presentation:
+  name: Dwarven Weapon Familiarity
+  slug: dwarven-weapon-familiarity
+  description: |-
+    Your kin have instilled in you an affinity for hard-hitting weapons, and you prefer these to more elegant arms. You gain access to all uncommon weapons with the dwarf trait. You have familiarity with weapons with the dwarf trait plus the battle axe, pick, and warhammer—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.
+
+    At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.

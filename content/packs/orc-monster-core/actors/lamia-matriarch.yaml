@@ -1,0 +1,194 @@
+# generated
+# Monster Core p. 215. Printed statistics; what no member carries is in the description as the printed line.
+id: lamia-matriarch
+level: 8
+size: large
+traits:
+- beast
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 3
+  intelligence: 3
+  wisdom: 3
+  charisma: 6
+statistics:
+  perception: 15
+  armorClass: 27
+  fortitude: 13
+  reflex: 18
+  will: 17
+  athletics: 18
+  deception: 20
+  diplomacy: 20
+  intimidation: 18
+  occultism: 17
+  stealth: 16
+  survival: 13
+  lore:
+  - subject: Cult
+    value: 15
+speedFeet: 30
+speeds:
+  climb: 30
+  swim: 30
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- condition: controlled
+resistances:
+- type: mental
+  value: 10
+strikes:
+- key: scimitar
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - sweep
+grants:
+- kind: action
+  value: lamia-matriarch-change-shape
+- kind: action
+  value: lamia-matriarch-matriarchs-caress
+- kind: action
+  value: lamia-matriarch-scimitar-storm
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 28
+  cantripRank: 3
+  slots:
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: illusory-creature
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 28
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+    uses: atWill
+presentation:
+  name: Lamia Matriarch
+  slug: lamia-matriarch
+  description: |-
+    **Items** +1 striking scimitar
+
+    **Melee** [one-action] *scimitar* +19 (forceful +2, sweep), **Damage** 2d6+10 slashing

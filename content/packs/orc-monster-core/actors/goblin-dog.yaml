@@ -1,0 +1,57 @@
+# generated
+# Monster Core p. 176. Printed statistics; what no member carries is in the description as the printed line.
+id: goblin-dog
+level: 1
+traits:
+- animal
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 2
+  intelligence: -4
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 6
+  armorClass: 15
+  fortitude: 8
+  reflex: 8
+  will: 5
+  athletics: 6
+  stealth: 7
+speedFeet: 40
+maximumHitPoints: 17
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+  riders:
+  - goblin-dog-goblin-pox
+grants:
+- kind: feature
+  value: goblin-dog-irritating-dander
+- kind: action
+  value: buck
+  parameters:
+    dc: 17
+- kind: action
+  value: goblin-dog-juke
+- kind: action
+  value: goblin-dog-goblin-pox
+- kind: action
+  value: goblin-dog-scratch
+presentation:
+  name: Goblin Dog
+  slug: goblin-dog
+  description: |-
+    **Buck** [reaction] DC 17

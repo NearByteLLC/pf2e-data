@@ -1,0 +1,26 @@
+# Player Core p. 331. Carried for spell lists, builds, and its stat-block text: the cast reports `false-vitality` to the
+# host, which runs the spell.
+id: false-vitality
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: hours
+  amount: 8
+effects:
+- kind: reportInformation
+  topic: false-vitality
+presentation:
+  name: False Vitality
+  slug: false-vitality
+  description: |-
+    You augment your flesh with the energies typically used to manipulate the undead. You gain 10 temporary Hit Points.
+
+    **Heightened (+1)** The temporary Hit Points increase by 3.

@@ -1,0 +1,106 @@
+# generated
+# Monster Core p. 206. Printed statistics; what no member carries is in the description as the printed line.
+id: imp
+level: 1
+size: tiny
+traits:
+- fiend
+- unholy
+attributes:
+  strength: -1
+  dexterity: 4
+  constitution: 0
+  intelligence: 1
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 5
+  reflex: 9
+  will: 7
+  acrobatics: 7
+  arcana: 6
+  deception: 7
+  religion: 5
+speedFeet: 20
+speeds:
+  fly: 30
+maximumHitPoints: 15
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+- daemonic
+- diabolic
+resistances:
+- type: poison
+  value: 3
+weaknesses:
+- trait: holy
+  value: 3
+strikes:
+- key: stinger
+  attackModifier: 9
+  reachFeet: 0
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: -1
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - imp-imp-venom
+grants:
+- kind: action
+  value: imp-change-shape
+- kind: action
+  value: imp-fiendish-healing
+- kind: action
+  value: imp-fiendish-temptation
+- kind: action
+  value: imp-imp-venom
+- kind: feature
+  value: imp-imp-venom-exposure
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Imp
+  slug: imp
+  description: |-
+    **Languages** telepathy (touch)
+
+    **Divine Innate Spells** *invisibility* (self only)

@@ -1,0 +1,39 @@
+# Synthetic scaffold actor. Not published content.
+id: test-creature
+level: 3
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+training:
+  - statistic: Attack
+    rank: Trained
+  - statistic: ArmorClass
+    rank: Trained
+  - statistic: Perception
+    rank: Trained
+speedFeet: 25
+maximumHitPoints: 12
+reachFeet: 10
+hands: 2
+strikes:
+  - key: test-strike
+    attackAttribute: Dexterity
+    damageAttribute: Strength
+    damage:
+      count: 1
+      sides: 6
+    damageType: slashing
+startingItems:
+  - key: test-held
+    definition:
+      id: test-item
+    placement:
+      kind: held
+      hands: [0]
+presentation:
+  name: Test Creature
+  slug: test-creature

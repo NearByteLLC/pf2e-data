@@ -1,0 +1,29 @@
+# Player Core p. 61. Irrepressible's second binding: a gutsy halfling's critical failure on a save against an emotion
+# effect becomes a failure.
+id: irrepressible-gutsy
+level: 0
+traits:
+- halfling
+requirements:
+- kind: heritage
+  heritage: gutsy-halfling
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - emotion
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Irrepressible (Gutsy Halfling)
+  slug: irrepressible-gutsy
+  description: |-
+    If your heritage is gutsy halfling, when you roll a critical failure on a saving throw against an emotion effect, you get a failure instead.

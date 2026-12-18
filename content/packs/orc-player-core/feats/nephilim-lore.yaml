@@ -1,0 +1,34 @@
+# Player Core p. 80. Diplomacy or Intimidation is a training choice and Religion fixed training; the build asks for a
+# substitute when either is already trained (p. 84). The Additional Lore subject is the player's: the planes it
+# names are Reserved Material, so the choice is open.
+id: nephilim-lore
+level: 1
+traits:
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+choices:
+- name: nephilimLoreSkill
+  kind: skill
+  applies: training
+  options:
+  - diplomacy
+  - intimidation
+- name: nephilimLoreSubject
+  kind: lore
+grants:
+- kind: proficiency
+  value: religion
+- kind: feat
+  value: additional-lore
+  bind:
+    additionalLoreSubject: nephilimLoreSubject
+category: ancestry
+presentation:
+  name: Nephilim Lore
+  slug: nephilim-lore
+  description: |-
+    You know the secrets of the Multiverse. You gain the trained proficiency rank in either Diplomacy or Intimidation, and Religion. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for a Lore subcategory of a plane to which you trace your lineage.

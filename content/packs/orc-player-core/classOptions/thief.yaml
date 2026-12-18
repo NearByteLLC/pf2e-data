@@ -1,0 +1,27 @@
+# Player Core p. 167. Trains Thievery. A melee Strike with a finesse weapon or finesse unarmed attack adds the higher of
+# the Strength and Dexterity modifiers to damage.
+id: thief
+grants:
+- kind: proficiency
+  value: thievery
+class: rogue
+choice: rogueRacket
+effects:
+- kind: grantStrikeDamageAttribute
+  attribute: dexterity
+  where:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: finesse
+presentation:
+  name: Thief
+  slug: thief
+  description: |-
+    Nothing beats the thrill of taking something that belongs to someone else. You might be a pickpocket working the streets, a cat burglar sneaking through windows, or even a consultant, testing your clients’ vaults for openings.
+
+    When a fight breaks out, you prefer swift, lightweight weapons, and you strike where it hurts. When you make a melee Strike with a finesse weapon or finesse unarmed attack, you can add your Dexterity modifier to the damage roll instead of your Strength modifier.
+
+    You are trained in Thievery.

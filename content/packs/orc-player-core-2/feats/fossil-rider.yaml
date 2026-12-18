@@ -1,0 +1,28 @@
+# Player Core 2 p. 27. Mask of terror as an innate spell once a day. The tradition is a choice that must match Bone
+# Magic's; the build does not check that.
+id: fossil-rider
+level: 17
+traits:
+- lizardfolk
+prerequisites:
+- kind: trait
+  trait: lizardfolk
+- kind: feat
+  feat: bone-magic
+- kind: feat
+  feat: bone-magic
+choices:
+- name: fossilRiderTradition
+  kind: tradition
+  options:
+  - occult
+  - primal
+innateSpells:
+- spell: mask-of-terror
+  traditionChoice: fossilRiderTradition
+  uses: 1
+category: ancestry
+presentation:
+  name: Fossil Rider
+  slug: fossil-rider
+  description: Using your ancestors’ bones, you manifest their spirits around you in a fossilized form. You can cast *mask of terror* on yourself as an innate spell once per day. When you do, you appear as a skeletal lizardfolk ancestor, twisted in a way that inspires the deepest fears of those who observe you.

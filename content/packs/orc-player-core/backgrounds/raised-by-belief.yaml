@@ -1,0 +1,41 @@
+# Player Core p. 88. The boost is one of the attributes the character's deity lists, the trained skill is the deity's
+# divine skill, and the Lore is the deity's subject: each choice is answered from the deity the build selects, which a
+# game pack supplies. Assurance is bound to the trained skill. The printed example of a deity's Lore names a deity,
+# carried as the setting slot `wealth-deity` (eng/setting-terms.yaml) and recast as "Lore about" the deity.
+id: raised-by-belief
+choices:
+- name: raisedByBeliefBoost
+  kind: attribute
+  applies: boost
+  source: deityAttributes
+- name: raisedByBeliefFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: raisedByBeliefSkill
+  kind: skill
+  applies: training
+  source: deitySkill
+- name: raisedByBeliefLore
+  kind: lore
+  applies: lore
+  source: deityLore
+grants:
+- kind: feat
+  value: assurance
+  bind:
+    assuranceSkill: raisedByBeliefSkill
+boosts: []
+skills: []
+presentation:
+  name: Raised by Belief
+  slug: raised-by-belief
+  slots:
+    deity:
+      id: wealth-deity
+  description: |-
+    Whether in a monastery, a religious household, or just as part of your everyday life, your upbringing was steeped in the traditions of a particular deity. You might remain committed or you may have turned from your childhood creed, but your skills are still founded in your devotion.
+
+    Choose two attribute boosts. One must be to an attribute specified in your deity’s Divine Attribute and the other is a free attribute boost.
+
+    You’re trained in the deity’s listed Divine Skill and gain the Assurance feat with that skill. You are also trained in a Lore skill related to your deity (Lore about {{slot:deity}}, for example).

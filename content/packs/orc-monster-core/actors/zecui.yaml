@@ -1,0 +1,101 @@
+# generated
+# Monster Core p. 355. Printed statistics; what no member carries is in the description as the printed line.
+id: zecui
+level: 6
+traits:
+- uncommon
+- aberration
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 14
+  reflex: 17
+  will: 12
+  acrobatics: 17
+  athletics: 15
+  crafting: 12
+  medicine: 14
+  stealth: 17
+speedFeet: 30
+speeds:
+  burrow: 20
+  climb: 20
+maximumHitPoints: 110
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+startingItems:
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: stowed
+strikes:
+- key: mandibles
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+- key: shortsword
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: claws
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  riders:
+  - grab
+- key: spit
+  attackModifier: 17
+  rangeIncrementFeet: 30
+  riders:
+  - zecui-spit-mucus
+grants:
+- kind: action
+  value: zecui-preserve-prey
+- kind: action
+  value: zecui-dual-stab
+- kind: action
+  value: zecui-harden-chitin
+- kind: action
+  value: zecui-spit-mucus
+- kind: feature
+  value: zecui-zecui-larvae
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Zecui
+  slug: zecui
+  description: |-
+    **Items** shortsword (2)
+
+    **Ranged** [one-action] spit +17 (range 30 feet), **Effect** spit mucus

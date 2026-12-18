@@ -1,0 +1,58 @@
+# Player Core p. 80. Two chosen spells, each a 2nd-rank divine innate spell cast once a day. The prerequisite lists
+# this book's three celestial lineages; the printed one also admits a celestial lineage from another book. The two
+# spells are two choices because an innate spell reads a one-answer choice; the same spell twice is refused. An innate
+# spell takes the tradition its grant states, so humanoid form, which the divine list lacks, is cast as a divine spell
+# like the others.
+id: celestial-magic
+level: 9
+traits:
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+- kind: any
+  requirements:
+  - kind: feat
+    feat: angelkin
+  - kind: feat
+    feat: lawbringer
+  - kind: feat
+    feat: musetouched
+choices:
+- name: celestialMagicFirstSpell
+  kind: spell
+  options:
+  - clear-mind
+  - everlight
+  - humanoid-form
+  - revealing-light
+  - share-life
+  - sure-footing
+- name: celestialMagicSecondSpell
+  kind: spell
+  options:
+  - clear-mind
+  - everlight
+  - humanoid-form
+  - revealing-light
+  - share-life
+  - sure-footing
+innateSpells:
+- choice: celestialMagicFirstSpell
+  tradition: divine
+  uses: 1
+  heighten:
+    spellRank: 2
+- choice: celestialMagicSecondSpell
+  tradition: divine
+  uses: 1
+  heighten:
+    spellRank: 2
+category: ancestry
+presentation:
+  name: Celestial Magic
+  slug: celestial-magic
+  description: |-
+    You possess celestial magic. Choose two of the following spells: *clear mind*, *everlight*, *humanoid form*, *revealing light*, *share life*, or *sure footing*. You can use each of the chosen spells once per day as 2nd-rank divine innate spells.
+
+    Angelkin typically take *clear mind* and *humanoid form*, lawbringers typically have *everlight* and *share life*, and musetouched typically have *revealing light* and *sure footing*.

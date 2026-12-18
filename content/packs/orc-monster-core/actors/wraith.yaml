@@ -1,0 +1,86 @@
+# generated
+# Monster Core p. 351. Printed statistics; what no member carries is in the description as the printed line.
+id: wraith
+level: 6
+traits:
+- incorporeal
+- undead
+- unholy
+- wraith
+living: false
+voidHealing: true
+attributes:
+  strength: -5
+  dexterity: 4
+  constitution: 0
+  intelligence: 2
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 8
+  reflex: 14
+  will: 14
+  acrobatics: 12
+  diplomacy: 13
+  intimidation: 15
+  stealth: 16
+speedFeet: 0
+speeds:
+  fly: 40
+maximumHitPoints: 80
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+- condition: unconscious
+resistances:
+- type: all
+  value: 5
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - vitality
+  nonMagicalMultiplier: 2
+strikes:
+- key: wraith-touch
+  attackModifier: 17
+  effectTraits:
+  - divine
+  - void
+  damage:
+    count: 3
+    sides: 8
+  damageType: void
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: wraith-sunlightpowerlessness
+- kind: action
+  value: wraith-grip-of-fear
+- kind: action
+  value: wraith-robes-of-welcome
+- kind: feature
+  value: wraith-voids-embrace
+presentation:
+  name: Wraith
+  slug: wraith

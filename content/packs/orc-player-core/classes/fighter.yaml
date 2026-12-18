@@ -1,0 +1,207 @@
+id: fighter
+traits:
+- fighter
+featTrait: fighter
+choices:
+- name: fighterSkill
+  kind: skill
+  applies: training
+  options:
+  - acrobatics
+  - athletics
+- name: fighterSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 3
+    minimum: 3
+  applies: training
+hitPoints: 10
+keyAttribute:
+- strength
+- dexterity
+proficiencies:
+- statistic: perception
+  rank: expert
+- statistic: fortitude
+  rank: expert
+- statistic: reflex
+  rank: expert
+- statistic: will
+  rank: trained
+- weaponCategory: simple
+  rank: expert
+- weaponCategory: martial
+  rank: expert
+- weaponCategory: advanced
+  rank: trained
+- weaponCategory: unarmed
+  rank: expert
+- armorCategory: light
+  rank: trained
+- armorCategory: medium
+  rank: trained
+- armorCategory: heavy
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - reactive-strike-feature
+  - fighter-shield-block
+- level: 3
+  features:
+  - bravery
+- level: 5
+  features:
+  - fighter-weapon-mastery
+- level: 7
+  features:
+  - battlefield-surveyor
+  - fighter-weapon-specialization
+- level: 9
+  features:
+  - battle-hardened
+  - combat-flexibility
+- level: 11
+  features:
+  - armor-expertise
+  - fighter-expertise
+- level: 13
+  features:
+  - weapon-legend
+- level: 15
+  features:
+  - greater-weapon-specialization
+  - improved-flexibility
+  - tempered-reflexes
+- level: 17
+  features:
+  - armor-mastery
+- level: 19
+  features:
+  - versatile-legend
+proficiencyIncreases:
+- level: 3
+  statistic: will
+  rank: expert
+- level: 7
+  statistic: perception
+  rank: master
+- level: 9
+  statistic: fortitude
+  rank: master
+- level: 11
+  armorCategory: unarmored
+  rank: expert
+- level: 11
+  armorCategory: light
+  rank: expert
+- level: 11
+  armorCategory: medium
+  rank: expert
+- level: 11
+  armorCategory: heavy
+  rank: expert
+- level: 11
+  statistic: classDc
+  rank: expert
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 13
+  weaponCategory: martial
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 13
+  weaponCategory: advanced
+  rank: expert
+- level: 15
+  statistic: reflex
+  rank: master
+- level: 17
+  armorCategory: unarmored
+  rank: master
+- level: 17
+  armorCategory: light
+  rank: master
+- level: 17
+  armorCategory: medium
+  rank: master
+- level: 17
+  armorCategory: heavy
+  rank: master
+- level: 19
+  weaponCategory: simple
+  rank: legendary
+- level: 19
+  weaponCategory: martial
+  rank: legendary
+- level: 19
+  weaponCategory: unarmed
+  rank: legendary
+- level: 19
+  weaponCategory: advanced
+  rank: master
+- level: 19
+  statistic: classDc
+  rank: master
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+presentation:
+  name: Fighter
+  slug: fighter

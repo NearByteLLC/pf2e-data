@@ -1,0 +1,33 @@
+# generated
+# Monster Core p. 14. Cassisian: the area, the damage, the basic save, and the recovery are declared.
+id: cassisian-eye-beams
+cost:
+  kind: actions
+  amount: 2
+traits:
+- concentrate
+- divine
+- holy
+area:
+  kind: line
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 17
+  basic: true
+  damage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Eye Beams
+  slug: cassisian-eye-beams
+  description: |-
+    The cassisian releases beams of heat or cold from their eyes, dealing 2d6 cold or fire damage (DC 17 basic Reflex save) to all creatures in a 15-foot line. They can’t use Eye Beams again for 1d4 rounds.

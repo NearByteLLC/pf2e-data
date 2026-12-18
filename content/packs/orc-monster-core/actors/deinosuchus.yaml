@@ -1,0 +1,77 @@
+# generated
+# Monster Core p. 69. Printed statistics; what no member carries is in the description as the printed line.
+id: deinosuchus
+level: 9
+size: huge
+traits:
+- animal
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 5
+  intelligence: -5
+  wisdom: 2
+  charisma: -4
+statistics:
+  perception: 17
+  armorClass: 26
+  fortitude: 20
+  reflex: 16
+  will: 15
+  athletics: 20
+  stealth: 16
+speedFeet: 30
+speeds:
+  swim: 40
+maximumHitPoints: 175
+senses:
+- kind: lowLightVision
+  acuity: precise
+strikes:
+- key: jaws
+  attackModifier: 22
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  riders:
+  - grab
+- key: tail
+  attackModifier: 20
+  reachFeet: 15
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: deinosuchus-deep-breath
+- kind: action
+  value: aquatic-ambush
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 7
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Deinosuchus
+  slug: deinosuchus
+  description: |-
+    **Skills** Stealth +16 (+20 in water)
+
+    **Aquatic Ambush** [one-action] 50 feet
+
+    **Swallow Whole** [one-action] Large, 2d8+7 bludgeoning, Rupture 18

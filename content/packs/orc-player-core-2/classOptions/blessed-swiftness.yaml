@@ -1,0 +1,17 @@
+# Player Core 2 pp. 89-90. Declares the +5-foot status bonus to Speed. Not declared: that a mounted character's mount
+# gains the bonus instead, and the +2 status bonus to an ally's defenses against a reaction its movement in the
+# champion's aura triggers.
+id: blessed-swiftness
+class: champion
+choice: blessing
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: status
+  value: 5
+presentation:
+  name: Blessed Swiftness
+  slug: blessed-swiftness
+  description: |-
+    You gain a +5-foot status bonus to Speed. If you’re mounted, your mount gains the bonus instead. In addition, when the movement of one of your allies triggers an enemy’s reaction while the ally is in your champion’s aura, the ally gains a +2 status bonus to all defenses against that reaction.

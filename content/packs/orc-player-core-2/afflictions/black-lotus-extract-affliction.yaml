@@ -1,0 +1,56 @@
+# Player Core 2 p. 291. Black Lotus Extract: its saving throw, DC, onset, maximum duration, and stages, with the
+# damage and conditions each stage applies.
+id: black-lotus-extract-affliction
+level: 19
+traits:
+- contact
+- poison
+save: fortitude
+dc: 42
+virulent: true
+onset:
+  kind: minutes
+  amount: 1
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 13
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 15
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 17
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Black Lotus Extract
+  slug: black-lotus-extract-affliction

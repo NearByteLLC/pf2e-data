@@ -1,0 +1,33 @@
+# Player Core 2 p. 98. Carried for builds, prerequisites, and its stat-block text. Refocusing restores every Focus Point
+# of the pool (the amount is the largest pool, 3, and a restore stops at the pool's maximum), declared by a trigger on
+# the Refocus activity.
+id: devoted-focus
+level: 12
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: refocus
+effects:
+- kind: restoreFocus
+  amount: 3
+category: class
+presentation:
+  name: Devoted Focus
+  slug: devoted-focus
+  description: |-
+    Your devotion is strong enough to increase your focus to incredible heights. Whenever you Refocus, completely refill your focus pool.

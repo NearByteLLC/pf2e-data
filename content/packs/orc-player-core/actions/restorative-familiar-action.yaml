@@ -1,0 +1,28 @@
+# Player Core p. 214. The familiar’s two actions, once a day, heal its master one d8 for every 2 levels (at least one).
+# The level read is the acting familiar’s, which is its master’s. Not declared: that the familiar is in its master’s
+# space. Offered through the restorative familiar ability.
+id: restorative-familiar-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- concentrate
+frequency:
+  period: day
+target:
+  kind: master
+  count: 1
+effects:
+- kind: heal
+  dice:
+    count:
+      of: level
+      every: 2
+      times: 1
+      minimum: 1
+    sides: 8
+presentation:
+  name: Restorative Familiar
+  slug: restorative-familiar-action
+  description: |-
+    Once per day, your familiar can use 2 actions with the concentrate trait to give up some of its energy and heal you. It must be in your space to do so. You restore a number of Hit Points equal to 1d8 times half your level (minimum 1d8).

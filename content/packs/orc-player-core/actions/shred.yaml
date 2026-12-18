@@ -1,0 +1,24 @@
+# Player Core p. 210. The shark companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement: 2d8 slashing damage to the target. The text follows the errata; a specialized shark is granted
+# `shred-specialized` in its place. Not declared: the requirement that the shark hit the target with a jaws Strike on
+# its most recent action this turn; the host checks it.
+id: shred
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: damage
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+presentation:
+  name: Shred
+  slug: shred
+  description: |-
+    **Requirements** The shark hit with a jaws Strike on its most recent action this turn.
+
+    The shark viciously rips into the recent wound and tears it open. The target of the shark’s Strike takes 2d8 slashing damage (3d8 for a specialized companion).

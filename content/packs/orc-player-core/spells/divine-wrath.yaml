@@ -1,0 +1,39 @@
+# Player Core p. 326. Carried for spell lists, builds, and its stat-block text: the cast reports `divine-wrath` to the
+# host, which runs the spell.
+id: divine-wrath
+rank: 4
+traditions:
+- divine
+traits:
+- concentrate
+- manipulate
+- sanctified
+- spirit
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 20
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: divine-wrath
+presentation:
+  name: Divine Wrath
+  slug: divine-wrath
+  description: |-
+    You channel the fury of divinity against your foes. You deal 4d10 spirit damage to enemies in the area, depending on their Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and is sickened 1.
+
+    **Critical Failure** The creature takes full damage and is sickened 2; while it’s sickened, it’s also slowed 1.
+
+    **Heightened (+1)** The damage increases by 1d10.

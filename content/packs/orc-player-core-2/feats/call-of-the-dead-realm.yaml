@@ -1,0 +1,23 @@
+# Player Core 2 p. 49. Interplanar teleport as a divine innate spell twice a week. Not declared: that it travels only to
+# and from the realm of the dead, and the missing planar key; the innate use is declared once a day, the nearest the
+# engine counts. Plane slot `realm-of-the-dead` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: call-of-the-dead-realm
+level: 17
+traits:
+- uncommon
+- duskwalker
+prerequisites:
+- kind: trait
+  trait: duskwalker
+innateSpells:
+- spell: interplanar-teleport
+  tradition: divine
+  uses: 1
+category: ancestry
+presentation:
+  name: Call of the Dead Realm
+  slug: call-of-the-dead-realm
+  slots:
+    realmOfTheDead:
+      id: realm-of-the-dead
+  description: You have a powerful connection to {{slot:realmOfTheDead}} and its courts, granting you the ability to travel to and from {{slot:realmOfTheDead}}. You can cast *interplanar teleport* as a divine innate spell twice per week. This can be used only to travel to {{slot:realmOfTheDead}} or from {{slot:realmOfTheDead}} to the Universe. Due to your unique connection to {{slot:realmOfTheDead}}, your body serves as the locus, and you don’t require a planar key.

@@ -1,0 +1,27 @@
+# Player Core 2 p. 84. One melee Strike against every enemy within reach, all at the penalty in force when the activity
+# began; each counts toward the multiple attack penalty once all are made.
+id: whirlwind-strike-barbarian-action
+cost:
+  kind: actions
+  amount: 3
+traits:
+- barbarian
+- flourish
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  increment: deferred
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: everyInReach
+    penalty:
+      kind: snapshot
+presentation:
+  name: Whirlwind Strike
+  slug: whirlwind-strike-barbarian-action
+  description: |-
+    You attack all nearby adversaries. Make a melee Strike against each enemy within your melee reach. Each attack counts toward your multiple attack penalty, but don’t increase your penalty until you have made all your attacks.

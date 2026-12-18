@@ -1,0 +1,23 @@
+# Player Core 2 p. 47. A fly Speed of at least 20 feet.
+id: true-dragons-flight
+level: 9
+traits:
+- dragonblood
+prerequisites:
+- kind: trait
+  trait: dragonblood
+- kind: feat
+  feat: dragons-flight
+- kind: feat
+  feat: dragons-flight
+effects:
+- kind: modify
+  fact: speed
+  key: fly
+  mode: atLeast
+  value: 20
+category: ancestry
+presentation:
+  name: True Dragon’s Flight
+  slug: true-dragons-flight
+  description: Your wings have grown more powerful, capable of keeping you aloft longer. You have a fly Speed of 20 feet at all times.

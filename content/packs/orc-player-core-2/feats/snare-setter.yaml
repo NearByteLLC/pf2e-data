@@ -1,0 +1,26 @@
+# Player Core 2 p. 22. Trains a skill of the player’s choice (the prerequisite already trains Crafting) and grants the
+# Snare Crafting skill feat. Not declared: access to uncommon kobold snares and the choice of their formulas.
+id: snare-setter
+level: 1
+traits:
+- kobold
+prerequisites:
+- kind: trait
+  trait: kobold
+- kind: training
+  statistic: crafting
+  rank: trained
+choices:
+- name: snareSetterSkill
+  kind: skill
+  applies: training
+grants:
+- kind: feat
+  value: snare-crafting
+  waivesPrerequisites: true
+category: ancestry
+presentation:
+  name: Snare Setter
+  slug: snare-setter
+  description: |-
+    You are adept at the time-honored kobold art of making traps. You gain the trained proficiency in Crafting. If you were already trained in Crafting, you instead become trained in a skill of your choice. You gain access to all uncommon kobold snares. You gain the Snare Crafting feat, though when choosing your formulas for that feat, you can also choose from uncommon kobold snares, as well as common snares.

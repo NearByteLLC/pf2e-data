@@ -1,0 +1,57 @@
+# Player Core 2 p. 291. Belladonna: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: belladonna-affliction
+level: 2
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 19
+onset:
+  kind: minutes
+  amount: 10
+maximumDuration:
+  kind: minutes
+  amount: 30
+stages:
+- effects:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: minutes
+      amount: 10
+  duration:
+    kind: minutes
+    amount: 10
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  duration:
+    kind: minutes
+    amount: 10
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: confused
+    duration:
+      kind: minutes
+      amount: 1
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Belladonna
+  slug: belladonna-affliction

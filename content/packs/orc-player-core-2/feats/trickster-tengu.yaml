@@ -1,0 +1,26 @@
+# Player Core 2 p. 35. Aerial form or cursed metamorphosis, chosen, as a 7th-rank primal innate spell once a day. Not
+# declared: that aerial form must take a bird's form.
+id: trickster-tengu
+level: 17
+traits:
+- tengu
+prerequisites:
+- kind: trait
+  trait: tengu
+choices:
+- name: tricksterTenguSpell
+  kind: spell
+  options:
+  - aerial-form
+  - cursed-metamorphosis
+innateSpells:
+- choice: tricksterTenguSpell
+  tradition: primal
+  uses: 1
+  heighten:
+    spellRank: 7
+category: ancestry
+presentation:
+  name: Trickster Tengu
+  slug: trickster-tengu
+  description: You can transform yourself or the bodies of others to express your displeasure. Once per day, you can cast either *aerial form* or *cursed metamorphosis* as a 7th-rank primal innate spell. You must take the form of a bird when casting this *aerial form*.

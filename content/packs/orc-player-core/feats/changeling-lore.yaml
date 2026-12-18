@@ -1,0 +1,27 @@
+# Player Core p. 77. Fixed training in two skills; the build asks for a substitute when one is already trained (p. 84).
+# Additional Lore is granted with its subject fixed to Hag by the grant's answers.
+id: changeling-lore
+level: 1
+traits:
+- changeling
+prerequisites:
+- kind: trait
+  trait: changeling
+grants:
+- kind: proficiency
+  value: deception
+- kind: proficiency
+  value: occultism
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Hag
+category: ancestry
+presentation:
+  name: Changeling Lore
+  slug: changeling-lore
+  description: |-
+    All too aware of your true nature, you’ve studied hags and their powers. You gain the trained proficiency rank in Deception and Occultism. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Hag Lore.

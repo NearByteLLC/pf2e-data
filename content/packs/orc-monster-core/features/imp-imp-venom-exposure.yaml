@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 206. Imp: exposes a creature its Strike damages.
+id: imp-imp-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: imp-imp-venom
+effects:
+- kind: applyAffliction
+  affliction: imp-imp-venom-affliction
+  recipient: target
+presentation:
+  name: Imp Venom
+  slug: imp-imp-venom-exposure

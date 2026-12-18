@@ -1,0 +1,32 @@
+# Player Core p. 81. A fly Speed of at least the land Speed for 10 minutes, once per day.
+id: divine-wings-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- morph
+- nephilim
+frequency:
+  period: day
+target:
+  kind: self
+  count: 1
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: modify
+  fact: speed
+  key: fly
+  mode: atLeast
+  value:
+    fact: speed
+    key: land
+presentation:
+  name: Divine Wings
+  slug: divine-wings-action
+  description: |-
+    **Frequency** once per day
+
+    With effort, you can call forth magical wings from your back, similar in appearance to those of your extraplanar forebear, whether they be elegantly feathered wings or ominous bat wings. These wings remain for 10 minutes. You gain a fly Speed equal to your Speed while you’ve manifested your wings.

@@ -1,0 +1,28 @@
+# Player Core p. 79. A lineage feat: taken only at 1st level, never retrained, and one to a character. Trains Society
+# (another skill if already trained, by the overlap rule), teaches Empyrean, and grants Multilingual. The printed
+# sentence names a plane, which is Reserved Material; the plane is left out.
+id: angelkin
+level: 1
+traits:
+- lineage
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+limits:
+  uniqueTrait: lineage
+  firstLevelOnly: true
+  retrainable: false
+grants:
+- kind: proficiency
+  value: society
+- kind: language
+  value: empyrean
+- kind: feat
+  value: multilingual
+category: ancestry
+presentation:
+  name: Angelkin
+  slug: angelkin
+  description: |-
+    You descend from an angel, a winged messenger from one of the celestial realms. You gain the trained proficiency rank in Society. If you would automatically become trained in Society (from your background or class, for example), you instead become trained in a skill of your choice. You know the Empyrean language, and you gain the Multilingual skill feat.

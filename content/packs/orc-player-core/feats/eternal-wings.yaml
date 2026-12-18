@@ -1,0 +1,26 @@
+# Player Core p. 81. A fly Speed of at least the land Speed at all times.
+id: eternal-wings
+level: 17
+traits:
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+- kind: feat
+  feat: divine-wings
+effects:
+- kind: modify
+  fact: speed
+  key: fly
+  mode: atLeast
+  value:
+    fact: speed
+    key: land
+category: ancestry
+presentation:
+  name: Eternal Wings
+  slug: eternal-wings
+  description: |-
+    **Prerequisites** Divine Wings
+
+    Your wings are now a permanent part of your body. You gain the effects of Divine Wings at all times, rather than just once per day for 10 minutes.

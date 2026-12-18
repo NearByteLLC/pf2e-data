@@ -1,0 +1,40 @@
+# Player Core p. 326. Carried for spell lists, builds, and its stat-block text: the cast reports `dizzying-colors` to
+# the host, which runs the spell.
+id: dizzying-colors
+rank: 1
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- illusion
+- incapacitation
+- manipulate
+- visual
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: cone
+  sizeFeet: 15
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: dizzying-colors
+presentation:
+  name: Dizzying Colors
+  slug: dizzying-colors
+  description: |-
+    **Duration** 1 or more rounds (see below)
+
+    You unleash a swirling multitude of colors that overwhelms creatures based on their Will saves.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is dazzled for 1 round.
+
+    **Failure** The creature is stunned 1, blinded for 1 round, and dazzled for 1 minute.
+
+    **Critical Failure** The creature is stunned for 1 round and blinded for 1 minute.

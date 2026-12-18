@@ -1,0 +1,88 @@
+# generated
+# Monster Core p. 303. Printed statistics; what no member carries is in the description as the printed line.
+id: aapoph-serpentfolk
+level: 3
+traits:
+- humanoid
+- mutant
+- serpentfolk
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -1
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 10
+  reflex: 7
+  will: 6
+  acrobatics: 7
+  athletics: 11
+  intimidation: 6
+speedFeet: 25
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- settingSlot: underground-common-language
+startingItems:
+- key: scimitar
+  definition:
+    packId: orc-player-core
+    id: scimitar
+  placement:
+    kind: held
+    hands:
+    - 0
+resistances:
+- type: poison
+  value: 5
+strikes:
+- key: scimitar
+  weapon: scimitar
+  attackModifier: 11
+  damageModifier: 6
+- key: fangs
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - aapoph-serpentfolk-serpentfolk-venom
+- key: tail
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - knockdown
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: aapoph-serpentfolk-serpentfolk-venom
+- kind: action
+  value: aapoph-serpentfolk-slithering-attack
+- kind: action
+  value: knockdown
+presentation:
+  name: Aapoph Serpentfolk
+  slug: aapoph-serpentfolk
+  description: |-
+    **Will** +2 status vs. mental

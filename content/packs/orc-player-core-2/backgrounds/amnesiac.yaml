@@ -1,0 +1,29 @@
+# Player Core 2 p. 52. A rare background. The three free attribute boosts are declared as one free choice of three: the
+# player answers two and the GM chooses the third.
+# The book trains no skill, and a background must declare a skill source: a training choice with a count of zero asks for
+# no answer and trains nothing.
+id: amnesiac
+traits:
+- rare
+choices:
+- name: amnesiacFreeBoost
+  kind: attribute
+  count: 3
+  applies: boost
+- name: amnesiacSkill
+  kind: skill
+  count:
+    of: level
+    times: 0
+    minimum: 0
+    maximum: 0
+  applies: training
+boosts: []
+skills: []
+presentation:
+  name: Amnesiac
+  slug: amnesiac
+  description: |-
+    Your background is... well... honestly, you can’t remember! You might have inklings deep within your mind, undercurrents of unusual emotions or unexpected responses to certain people or situations, but ultimately you don’t know who you once were. You might be adventuring specifically to help discover yourself. It’s up to you and the GM how to handle the truth of your character’s backstory. You could leave it to the GM so it’s a secret, work together with the GM, or even choose to leave it undecided until later. In any case, you and your GM should determine a few noteworthy details about your character or their belongings to get the first clues to your past.
+
+    You gain three free attribute boosts. You choose two, and the GM chooses the third based on their first inklings of your character’s possible history.

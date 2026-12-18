@@ -1,0 +1,16 @@
+# Player Core p. 206. The engine runs Support itself, as a command that spends one of the companion’s two actions and
+# installs the benefit its template declares; this definition carries the text.
+id: support
+cost:
+  kind: actions
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: support
+presentation:
+  name: Support
+  slug: support
+  description: |-
+    **Requirements** The creature is an animal companion.
+
+    Your animal companion supports you. You gain the benefits listed in the companion type’s Support Benefit entry. If the animal uses the Support action, the only other actions it can use on this turn are basic move actions to get into position to take advantage of the Support benefits; if it has already used any other action this turn, it can’t Support you.

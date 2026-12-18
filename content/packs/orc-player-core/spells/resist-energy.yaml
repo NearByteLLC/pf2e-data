@@ -1,0 +1,59 @@
+# Player Core p. 353. One creature, up to two from 4th rank and up to five from 7th; resistance 5, 10, and 15.
+id: resist-energy
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  minimum: 1
+  maximum:
+    of: castRank
+    steps:
+    - from: 4
+      value: 2
+    - from: 7
+      value: 5
+    otherwise: 1
+duration:
+  kind: minutes
+  amount: 10
+parameters:
+- name: energy
+  kind: energy
+  values:
+  - acid
+  - cold
+  - electricity
+  - fire
+  - sonic
+effects:
+- kind: modify
+  fact: resistance
+  parameter: energy
+  mode: atLeast
+  value:
+    of: castRank
+    steps:
+    - from: 4
+      value: 10
+    - from: 7
+      value: 15
+    otherwise: 5
+presentation:
+  name: Resist Energy
+  slug: resist-energy
+  description: |-
+    A shield of elemental energy protects a creature against one type of energy damage. Choose acid, cold, electricity, fire, or sonic damage. The target and its gear gain resistance {{effects.0.value|5}} against the damage type you chose.
+
+    **Heightened (4th)** The resistance increases to 10, and you can target up to two creatures.
+
+    **Heightened (7th)** The resistance increases to 15, and you can target up to five creatures.

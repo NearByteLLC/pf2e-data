@@ -1,0 +1,30 @@
+# Player Core 2 p. 246. Carried for spell lists, builds, and its stat-block text: the cast reports `holy-cascade` to the
+# host, which runs the spell.
+id: holy-cascade
+rank: 4
+traditions:
+- divine
+traits:
+- concentrate
+- holy
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 500
+area:
+  kind: burst
+  sizeFeet: 20
+effects:
+- kind: reportInformation
+  topic: holy-cascade
+presentation:
+  name: Holy Cascade
+  slug: holy-cascade
+  description: |-
+    **Defense** basic Reflex You call upon sacred energy to amplify a vial of *holy water*, tossing it an incredible distance. It explodes in an enormous burst that deals 3d6 bludgeoning damage to creatures in the area from the cascade of water. The water deals an additional 6d6 spirit damage to creatures with the unholy trait in the area.
+
+    **Cost** one vial of *holy water*
+
+    **Heightened (+1)** The bludgeoning damage increases by 1d6, and the additional spirit damage increases by 2d6.

@@ -1,0 +1,62 @@
+# generated
+# Monster Core p. 150. Printed statistics; what no member carries is in the description as the printed line.
+id: elephant
+level: 7
+size: huge
+traits:
+- animal
+attributes:
+  strength: 7
+  dexterity: 0
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 13
+  armorClass: 23
+  fortitude: 18
+  reflex: 11
+  will: 13
+  athletics: 17
+  survival: 15
+speedFeet: 40
+maximumHitPoints: 130
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: tusk
+  attackModifier: 16
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+- key: trunk
+  attackModifier: 18
+  reachFeet: 15
+  riders:
+  - elephant-grabbing-trunk
+- key: foot
+  attackModifier: 16
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 9
+grants:
+- kind: action
+  value: elephant-grabbing-trunk
+- kind: action
+  value: trample
+presentation:
+  name: Elephant
+  slug: elephant
+  description: |-
+    **Trample** [three-actions] Large or smaller, foot, DC 24

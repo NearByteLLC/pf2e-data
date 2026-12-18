@@ -1,0 +1,33 @@
+# Player Core p. 370. Carried for spell lists, builds, and its stat-block text: the cast reports `hymn-of-healing-spell`
+# to the host, which runs the spell.
+id: hymn-of-healing-spell
+rank: 1
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- composition
+- concentrate
+- focus
+- healing
+- vitality
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: hymn-of-healing-spell
+presentation:
+  name: Hymn of Healing
+  slug: hymn-of-healing-spell
+  description: |-
+    **Targets** you or 1 ally; **Duration** sustained up to 4 rounds
+
+    Your glorious singing mends wounds and provides a temporary respite from harm. The target gains fast healing 2. When you Cast the Spell and the first time each round you Sustain the Spell, the target gains 2 temporary Hit Points, which last for 1 round.
+
+    **Heightened (+1)** The fast healing and temporary Hit Points each increase by 2.

@@ -1,0 +1,62 @@
+# Player Core p. 394. A rank-6 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (p. 389). The outcomes are the GM’s to narrate, so each degree is
+# declared as narrative, and a failure as no effect. The cost is 1 gp for each rank and each level of the target. The
+# target’s level is at most twice the rank, as for the ritual this one works as, and the range of 100 miles is declared
+# by omission. Not declared: the kinds of creature the ritual calls, and the duration, which the text sets.
+id: primal-call
+rank: 6
+traits:
+- uncommon
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 1
+  currency: gp
+  consumed: true
+  scaling:
+  - rank
+  - targetLevel
+primaryCaster:
+  proficiency: master
+  skills:
+  - nature
+secondaryCasters: 4
+secondaryChecks:
+- skills:
+  - crafting
+- skills:
+  - diplomacy
+- skills:
+  - survival
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+targetLevelLimit:
+  of: castRank
+  times: 2
+target:
+  kind: creature
+  count: 1
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Primal Call
+  slug: primal-call
+  description: |-
+    **Cast** 1 day; **Cost** faerie circle ingredients worth a total value of 1 gp × the spell rank × the target’s level; **Secondary Casters** 4
+
+    **Primary Check** Nature (master); **Secondary Checks** Crafting, Diplomacy, Survival
+
+    **Range** 100 miles; **Targets** 1 animal, beast, fey, fungus, or plant
+
+    **Duration** see text
+
+    This functions as *planar servitor* except you craft a faerie circle and call an animal, beast, fey, fungus, or plant from within 100 miles.

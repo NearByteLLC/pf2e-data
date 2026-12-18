@@ -1,0 +1,66 @@
+# generated
+# Monster Core p. 320. Printed statistics; what no member carries is in the description as the printed line.
+id: hunting-spider
+level: 1
+traits:
+- animal
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: -5
+  wisdom: 2
+  charisma: -4
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 6
+  reflex: 9
+  will: 5
+  acrobatics: 7
+  athletics: 5
+  stealth: 7
+speedFeet: 25
+speeds:
+  climb: 25
+maximumHitPoints: 16
+senses:
+- kind: darkvision
+  acuity: precise
+strikes:
+- key: fangs
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - finesse
+  riders:
+  - hunting-spider-hunting-spider-venom
+- key: web
+  attackModifier: 7
+  rangeIncrementFeet: 30
+  riders:
+  - hunting-spider-web-trap
+grants:
+- kind: feature
+  value: hunting-spider-websense
+- kind: action
+  value: hunting-spider-springuponprey
+- kind: action
+  value: hunting-spider-descend-on-a-web
+- kind: action
+  value: hunting-spider-hunting-spider-venom
+- kind: action
+  value: hunting-spider-web-trap
+- kind: feature
+  value: hunting-spider-hunting-spider-venom-exposure
+presentation:
+  name: Hunting Spider
+  slug: hunting-spider
+  description: |-
+    **Perception** web sense
+
+    **Ranged** [one-action] web +7 (range increment 30 feet), **Effect** web trap

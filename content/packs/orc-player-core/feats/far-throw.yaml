@@ -1,0 +1,19 @@
+# Player Core p. 172. A thrown Strike takes a penalty of 1, not 2, for each range increment past the first.
+id: far-throw
+level: 6
+traits:
+- rogue
+effects:
+- kind: modify
+  fact: rangeIncrementPenalty
+  mode: atMost
+  value: 1
+  when:
+    kind: strikeThrown
+    is: true
+category: class
+presentation:
+  name: Far Throw
+  slug: far-throw
+  description: |-
+    When you Strike with a thrown weapon, you take only a –1 penalty for each additional range increment between you and the target, rather than a –2 penalty.

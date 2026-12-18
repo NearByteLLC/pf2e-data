@@ -1,0 +1,57 @@
+# Player Core 2 p. 137. Trains the mystery skill, grants the cursebound oracle feat, the initial revelation spell, the
+# curse, the granted cantrip, and each granted spell as the oracle reaches the level that casts its rank (rank 1 at
+# 1st, 2 at 3rd, 3 at 5th, 4 at 7th, 5 at 9th, 6 at 11th). The introductory paragraph, which names setting beings and
+# places, is left out. The granted spells thunderstrike, hydraulic-torrent, chain-lightning are not on the divine list
+# and are granted as printed: the class source adopts a granted spell and casts it as a divine spell. The granted
+# cantrip is a one-answer cantrip choice, because a granted cantrip joins the source's known spells and not its
+# cantrips; the source adds the answer to its cantrips and casts it as a divine spell although electric-arc lacks the
+# divine tradition. Declares the related domains air-domain, water-domain, which Domain Acumen and Domain Fluency
+# read. Not carried: lightning, printed with an asterisk and belonging to a book that is not packed (Pathfinder Lost
+# Omens Divine Mysteries) and cold, printed without the mark but not a Player Core domain; a pack that declares them
+# names this mystery in its domain's classOptions. Paradoxical Mystery and Divine Access stay text.
+id: tempest-mystery
+choices:
+- name: mysteryCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - electric-arc
+grants:
+- kind: proficiency
+  value: nature
+- kind: feat
+  value: foretell-harm
+- kind: feature
+  value: curse-of-inclement-headwinds
+- kind: spell
+  value: tempest-touch
+- kind: spell
+  value: thunderstrike
+- kind: spell
+  value: hydraulic-torrent
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: chain-lightning
+  when:
+    kind: level
+    minimum: 11
+class: oracle
+choice: mystery
+domains:
+- air-domain
+- water-domain
+presentation:
+  name: Tempest
+  slug: tempest-mystery
+  description: |-
+    **Granted Spells** cantrip: *electric arc*; 1st: *thunderstrike*; 4th: *hydraulic torrent*; 6th: *chain lightning*
+
+    **Revelation Spells** initial: *tempest touch*; advanced: *thunderburst*; greater: *tempest form*
+
+    **Related Domains** air, cold, lightning*, water
+
+    **Mystery Skill** Nature
+
+    **Oracle Feat** Foretell Harm

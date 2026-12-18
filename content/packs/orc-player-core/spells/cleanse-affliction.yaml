@@ -1,0 +1,29 @@
+# Player Core p. 320. Carried for spell lists, builds, and its stat-block text: the cast reports `cleanse-affliction` to
+# the host, which runs the spell.
+id: cleanse-affliction
+rank: 2
+traditions:
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- healing
+- manipulate
+cast:
+  variants:
+  - actions: 2
+effects:
+- kind: reportInformation
+  topic: cleanse-affliction
+presentation:
+  name: Cleanse Affliction
+  slug: cleanse-affliction
+  description: |-
+    **Range** touch; **Targets** 1 willing creature
+
+    Gentle restorative magic pushes back the effects of toxins and more complex maladies. Choose an affliction on the target, such as a curse, disease, or poison. If it has advanced past stage one, reduce the stage by one. This reduction can be applied only once to a given case of an affliction, with the case ending when it’s completely cured. Although the reduction can’t occur again, heightened versions of this spell attempt to counteract with each casting.
+
+    **Heightened (3rd)** Attempt to counteract the affliction if it is a disease or poison.
+
+    **Heightened (4th)** Attempt to counteract the affliction if it is a curse, disease, or poison.

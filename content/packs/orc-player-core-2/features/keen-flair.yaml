@@ -1,0 +1,35 @@
+# Player Core 2 p. 162. When a Strike (a weapon or unarmed attack, which a spell attack is not) in which the swashbuckler
+# is a master rolls a 19 on the die and the roll is a success, the success becomes a critical success. The binding reads
+# the attack once its degree is known: the swashbuckler is the attacker, the Strike's proficiency rank is master or higher
+# (`strikeRank` inside `eventStrike` reads the attacker's rank with that Strike), the natural die is 19, and the degree is
+# a success, which `adjustDegree` raises one step. A failure on a 19 is left alone.
+id: keen-flair
+level: 15
+traits:
+- swashbuckler
+trigger:
+  event: attack
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventStrike
+      where:
+        kind: strikeRank
+        atLeast: master
+    - kind: eventNatural
+      atLeast: 19
+      atMost: 19
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Keen Flair
+  slug: keen-flair
+  description: |-
+    You inflict devastating attacks on even well-defended foes. When you Strike with a weapon or unarmed attack with which you have master proficiency, if you roll a 19 on the die and the roll is a success, you critically succeed instead.

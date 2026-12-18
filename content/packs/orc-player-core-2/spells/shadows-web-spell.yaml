@@ -1,0 +1,43 @@
+# Player Core 2 p. 258. Carried for spell lists, builds, and its stat-block text: the cast reports `shadows-web-spell`
+# to the host, which runs the spell.
+id: shadows-web-spell
+rank: 7
+focus: true
+traditions:
+- divine
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- monk
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 30
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: shadows-web-spell
+presentation:
+  name: Shadow’s Web
+  slug: shadows-web-spell
+  description: |-
+    **Requirements** You are in clinging shadows stance.
+
+    Grasping darkness surges from you, dealing 14d4 void damage. Each creature in the area must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage and is enfeebled 1 for 1 round.
+
+    **Failure** The creature takes full damage and is enfeebled 2 for 1 round.
+
+    **Critical Failure** The creature takes double damage, is stunned 1, and enfeebled 2 for 1 round, and immobilized for 1 round or until it Escapes, whichever comes first.
+
+    **Heightened (+1)** The void damage increases by 2d4.

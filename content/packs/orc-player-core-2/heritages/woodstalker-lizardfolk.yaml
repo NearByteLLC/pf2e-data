@@ -1,0 +1,17 @@
+# Player Core 2 p. 25. Grants the Terrain Stalker skill feat with its terrain fixed to underbrush, whatever the
+# lizardfolk's Stealth training. Not declared: Take Cover without an obstacle in forest or jungle terrain.
+id: woodstalker-lizardfolk
+prerequisites:
+- kind: ancestry
+  ancestry: lizardfolk
+grants:
+- kind: feat
+  value: terrain-stalker
+  waivesPrerequisites: true
+  answers:
+    terrainStalkerTerrain:
+    - underbrush
+presentation:
+  name: Woodstalker Lizardfolk
+  slug: woodstalker-lizardfolk
+  description: You move easily through thick forest and jungle, using every branch or bush. You can always use the Take Cover action when in forest or jungle terrain to gain cover, even if you’re not next to an obstacle you would normally be able to Take Cover behind. You gain the Terrain Stalker feat, even if you’re not trained in Stealth, and you must choose underbrush as your chosen terrain.

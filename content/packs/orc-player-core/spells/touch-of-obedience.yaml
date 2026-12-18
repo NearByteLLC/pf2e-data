@@ -1,0 +1,37 @@
+# Player Core p. 380. Carried for spell lists, builds, and its stat-block text: the cast reports `touch-of-obedience` to
+# the host, which runs the spell.
+id: touch-of-obedience
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: touch-of-obedience
+presentation:
+  name: Touch of Obedience
+  slug: touch-of-obedience
+  description: |-
+    **Range** touch; **Targets** 1 living creature; **Duration** varies
+
+    Your imperious touch erodes the target’s willpower, making it easier to control. The target attempts a Will save. Regardless of the result, it’s then temporarily immune for 1 hour.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is stupefied 1 until the end of your next turn.
+
+    **Failure** The target is stupefied 2 until the end of your next turn.
+
+    **Critical Failure** The target is stupefied 2 for 1 minute and is forced to its knees, becoming prone.

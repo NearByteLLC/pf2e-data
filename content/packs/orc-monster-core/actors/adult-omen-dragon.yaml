@@ -1,0 +1,163 @@
+# generated
+# Monster Core p. 124. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-omen-dragon
+level: 11
+size: large
+traits:
+- dragon
+- occult
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 5
+  intelligence: 7
+  wisdom: 6
+  charisma: 3
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 20
+  reflex: 19
+  will: 23
+  acrobatics: 21
+  athletics: 22
+  diplomacy: 20
+  occultism: 24
+  society: 22
+  lore:
+  - subject: Fortune-Telling
+    value: 26
+speedFeet: 50
+speeds:
+  fly: 130
+maximumHitPoints: 185
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+immunities:
+- condition: confused
+- condition: doomed
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 22
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: claw
+  attackModifier: 22
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 11
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 20
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 11
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: wing
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 11
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: adult-omen-dragon-untethered-to-fate
+- kind: action
+  value: adult-omen-dragon-challenge-fate
+- kind: action
+  value: adult-omen-dragon-destiny-breath
+- kind: action
+  value: adult-omen-dragon-draconic-frenzy
+- kind: feature
+  value: adult-omen-dragon-draconic-momentum
+- kind: feature
+  value: adult-omen-dragon-prophetic-wings
+- kind: action
+  value: adult-omen-dragon-walk-the-timelines
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 30
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: ill-omen
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 5
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+presentation:
+  name: Adult Omen Dragon
+  slug: adult-omen-dragon
+  description: |-
+    **Skills** Lore (any one subcategory) +24

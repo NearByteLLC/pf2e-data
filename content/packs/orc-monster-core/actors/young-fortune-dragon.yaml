@@ -1,0 +1,150 @@
+# generated
+# Monster Core p. 117. Printed statistics; what no member carries is in the description as the printed line.
+id: young-fortune-dragon
+level: 10
+size: large
+traits:
+- arcane
+- dragon
+attributes:
+  strength: 5
+  dexterity: 5
+  constitution: 4
+  intelligence: 6
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 19
+  armorClass: 30
+  fortitude: 18
+  reflex: 21
+  will: 19
+  acrobatics: 21
+  arcana: 22
+  athletics: 21
+  crafting: 22
+  diplomacy: 19
+  thievery: 21
+  lore:
+  - subject: Accounting
+    value: 22
+  - subject: Mercantile
+    value: 22
+speedFeet: 60
+speeds:
+  fly: 100
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- condition: drained
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 19
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: action
+  value: young-fortune-dragon-capture-spell
+- kind: action
+  value: young-fortune-dragon-disruptive-breath
+- kind: action
+  value: young-fortune-dragon-draconic-frenzy
+- kind: feature
+  value: young-fortune-dragon-draconic-momentum
+- kind: action
+  value: young-fortune-dragon-share-the-wealth
+- kind: action
+  value: young-fortune-dragon-treasure-dive
+- kind: feature
+  value: saves-vs-arcane-status-2
+spellcasting:
+- key: arcane-spontaneous
+  tradition: arcane
+  type: spontaneous
+  dc: 30
+  attack: 22
+  cantripRank: 5
+  slots:
+  - rank: 5
+    count: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: slither
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+presentation:
+  name: Young Fortune Dragon
+  slug: young-fortune-dragon

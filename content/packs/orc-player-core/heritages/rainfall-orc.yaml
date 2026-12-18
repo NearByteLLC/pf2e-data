@@ -1,0 +1,26 @@
+# Player Core p. 71. The +1 circumstance bonus to saves against diseases is this heritage's before-save binding; the
+# +2 circumstance bonus to Athletics checks to Climb or Swim is the granted rainfall-orc-climber feature.
+id: rainfall-orc
+prerequisites:
+- kind: ancestry
+  ancestry: orc
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - disease
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: feature
+  value: rainfall-orc-climber
+presentation:
+  name: Rainfall Orc
+  slug: rainfall-orc
+  description: |-
+    You were born in a rain forest with only tangles of trees providing protection from torrential rainstorms and flash floods. You’ve learned to move adeptly through jungle terrain and resist the various ailments common in humid environs. You gain a +2 circumstance bonus to Athletics checks to Climb or Swim and a +1 circumstance bonus to saving throws against diseases.

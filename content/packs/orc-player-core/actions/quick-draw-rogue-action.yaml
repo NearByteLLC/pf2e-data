@@ -1,0 +1,24 @@
+# Player Core p. 171. An Interact that draws a stowed weapon, then a Strike with it. Deviation: the Strike is a melee
+# Strike; a drawn ranged or thrown weapon's ranged Strike is not offered.
+id: quick-draw-rogue-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- rogue
+target:
+  kind: creature
+  count: 1
+subordinateActions:
+  steps:
+  - kind: draw
+  - kind: strike
+    weaponFromStep: 1
+    mode: melee
+    targets:
+      kind: chosen
+presentation:
+  name: Quick Draw
+  slug: quick-draw-rogue-action
+  description: |-
+    You draw your weapon and attack with the same motion. You Interact to draw a weapon, then Strike with that weapon.

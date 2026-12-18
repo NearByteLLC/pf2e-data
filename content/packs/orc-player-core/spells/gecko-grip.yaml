@@ -1,0 +1,31 @@
+# Player Core p. 333. Carried for spell lists, builds, and its stat-block text: the cast reports `gecko-grip` to the
+# host, which runs the spell.
+id: gecko-grip
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: gecko-grip
+presentation:
+  name: Gecko Grip
+  slug: gecko-grip
+  description: |-
+    **Range** touch
+
+    Tiny clinging hairs sprout across the creature’s hands and feet, offering purchase on nearly any surface. The target gains a climb Speed equal to its Speed.
+
+    **Heightened (5th)** The duration increases to 1 hour.

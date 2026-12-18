@@ -1,0 +1,42 @@
+# Player Core p. 382. Carried for spell lists, builds, and its stat-block text: the cast reports `heal-animal` to the
+# host, which runs the spell.
+# Each form declares its range: touch for one action, 30 feet for two.
+id: heal-animal
+rank: 1
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- druid
+- focus
+- healing
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 1
+    target:
+      kind: creature
+      count: 1
+  - actions: 2
+    rangeFeet: 30
+    target:
+      kind: creature
+      count: 1
+effects:
+- kind: reportInformation
+  topic: heal-animal
+presentation:
+  name: Heal Animal
+  slug: heal-animal
+  description: |-
+    **Range** touch or 30 feet (see text); **Targets** 1 willing living animal
+
+    You heal an animal’s wounds, restoring 1d8 Hit Points to the target. The number of actions spent Casting this Spell determines its effect.
+
+    [one-action] The spell has a range of touch.
+
+    [two-actions] **(concentrate)** The spell has a range of 30 feet and restores an additional 8 Hit Points to the target.
+
+    **Heightened (+1)** The amount of healing increases by 1d8, and the additional healing for the 2-action version increases by 8.

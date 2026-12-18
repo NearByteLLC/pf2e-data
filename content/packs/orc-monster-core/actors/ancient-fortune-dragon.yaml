@@ -1,0 +1,175 @@
+# generated
+# Monster Core p. 118. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-fortune-dragon
+level: 19
+size: gargantuan
+traits:
+- uncommon
+- arcane
+- dragon
+attributes:
+  strength: 9
+  dexterity: 9
+  constitution: 8
+  intelligence: 10
+  wisdom: 5
+  charisma: 5
+statistics:
+  perception: 30
+  armorClass: 43
+  fortitude: 31
+  reflex: 34
+  will: 32
+  acrobatics: 36
+  arcana: 37
+  athletics: 34
+  crafting: 37
+  diplomacy: 32
+  thievery: 36
+  lore:
+  - subject: Accounting
+    value: 37
+  - subject: Mercantile
+    value: 37
+speedFeet: 80
+speeds:
+  fly: 180
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: dwarven
+- settingSlot: earth-elemental-language
+immunities:
+- condition: drained
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 34
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 34
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 6
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 32
+  reachFeet: 25
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 15
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: ancient-fortune-dragon-aura-of-disruption
+- kind: action
+  value: ancient-fortune-dragon-capture-spell
+- kind: action
+  value: ancient-fortune-dragon-disruptive-breath
+- kind: action
+  value: ancient-fortune-dragon-draconic-frenzy
+- kind: feature
+  value: ancient-fortune-dragon-draconic-momentum
+- kind: action
+  value: ancient-fortune-dragon-drain-hoard
+- kind: action
+  value: ancient-fortune-dragon-share-the-wealth
+- kind: action
+  value: ancient-fortune-dragon-treasure-dive
+- kind: feature
+  value: saves-vs-arcane-status-2
+spellcasting:
+- key: arcane-spontaneous
+  tradition: arcane
+  type: spontaneous
+  dc: 45
+  attack: 37
+  cantripRank: 10
+  slots:
+  - rank: 10
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 10
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 10
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 10
+  - spell:
+      packId: orc-player-core
+      id: implosion
+    rank: 10
+  - spell:
+      packId: orc-player-core
+      id: quandary
+    rank: 10
+  - spell:
+      packId: orc-player-core
+      id: slither
+    rank: 10
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 10
+  - spell:
+      packId: orc-player-core
+      id: warp-mind
+    rank: 10
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+presentation:
+  name: Ancient Fortune Dragon
+  slug: ancient-fortune-dragon

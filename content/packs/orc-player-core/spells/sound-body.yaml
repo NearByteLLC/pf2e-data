@@ -1,0 +1,34 @@
+# Player Core p. 357. Carried for spell lists, builds, and its stat-block text: the cast reports `sound-body` to the
+# host, which runs the spell.
+id: sound-body
+rank: 2
+traditions:
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- healing
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 2
+effects:
+- kind: reportInformation
+  topic: sound-body
+presentation:
+  name: Sound Body
+  slug: sound-body
+  description: |-
+    **Range** touch; **Targets** 1 willing creature
+
+    You send a surge of healing energy to restore the target’s body. Attempt to counteract an effect of your choice imposing one of these conditions on the target: blinded, dazzled, deafened, enfeebled, or sickened. If you didn’t counteract the effect, but you would have if its counteract rank were 2 lower, instead suppress the effect until the beginning of your next turn. The effect’s duration doesn’t elapse while it’s suppressed.
+
+    This spell can’t counteract or suppress curses, diseases, or conditions that are part of the target’s normal state.
+
+    **Heightened (4th)** Add drained and slowed to the list of conditions.
+
+    **Heightened (6th)** As 4th rank, plus add petrified.
+
+    **Heightened (8th)** As 4th rank, plus add petrified and stunned.

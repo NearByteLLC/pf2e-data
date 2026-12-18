@@ -1,0 +1,43 @@
+# Player Core 2 p. 150. Eerie Veil, one choice of the aberrant bloodline’s blood magic effect: a +2 status bonus to
+# Will saving throws for 1 round. A free action offered to the sorcerer after Casting a Spell that is a sorcerous gift
+# spell cast from a spell slot or a bloodline spell cast with a Focus Point, on the sorcerer. The effect is offered
+# after the cast and not chosen before the spell resolves.
+id: blood-magic-aberrant-self
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [phantom-pain, stupefy, vampiric-feast, confusion, slither, never-mind, warp-mind, uncontrollable-dance, unfathomable-song]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [tentacular-limbs, aberrant-whispers, unusual-anatomy]
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: will
+    type: status
+    value: 2
+presentation:
+  name: Blood Magic—Eerie Veil (You)
+  slug: blood-magic-aberrant-self

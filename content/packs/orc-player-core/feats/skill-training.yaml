@@ -1,0 +1,24 @@
+# Player Core p. 262. Trains the chosen skill; each selection chooses a new one.
+id: skill-training
+level: 1
+traits:
+- general
+- skill
+prerequisites:
+- kind: attribute
+  attribute: intelligence
+  minimum: 1
+choices:
+- name: skillTrainingSkill
+  kind: skill
+  applies: training
+  distinctAnswers: true
+category: skill
+repeatable: true
+presentation:
+  name: Skill Training
+  slug: skill-training
+  description: |-
+    You become trained in the skill of your choice.
+
+    **Special** You can select this feat multiple times, choosing a new skill to become trained in each time.

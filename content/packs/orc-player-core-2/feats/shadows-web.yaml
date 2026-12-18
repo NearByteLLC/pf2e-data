@@ -1,0 +1,25 @@
+# Player Core 2 p. 126. Grants the shadow's web qi spell as a focus spell of the qi spells source, which raises the
+# focus pool.
+id: shadows-web
+level: 14
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: clinging-shadows-initiate
+grants:
+- kind: spell
+  value: shadows-web-spell
+  source: qi-spells
+category: class
+presentation:
+  name: Shadow’s Web
+  slug: shadows-web
+  description: |-
+    You can launch a wave of shadowy qi outward from your body, damaging your opponents and potentially binding them in place. You gain the *shadow’s web* qi spell.

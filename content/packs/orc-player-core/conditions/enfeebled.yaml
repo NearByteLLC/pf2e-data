@@ -1,0 +1,30 @@
+# Player Core p. 443. A status penalty per point to Strength-based checks, DCs, and damage.
+id: enfeebled
+valued: true
+effects:
+- kind: modify
+  fact: check
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: strength
+- kind: modify
+  fact: dc
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: strength
+- kind: modify
+  fact: damage
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: strength
+presentation:
+  name: Enfeebled
+  slug: enfeebled
+  description: |-
+    You’re physically weakened. Enfeebled always includes a value. When you are enfeebled, you take a status penalty equal to the condition value to Strength-based rolls and DCs, including Strength-based melee attack rolls, Strength-based damage rolls, and Athletics checks.

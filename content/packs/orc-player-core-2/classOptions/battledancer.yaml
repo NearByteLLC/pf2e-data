@@ -1,0 +1,28 @@
+# Player Core 2 p. 160. Trains Performance and grants the fascinating performance feat. Its panache features
+# (`battledancer-panache`, `battledancer-panache-brief`) record panache from the swashbuckler’s successful and failed
+# checks for Tumble Through. Not declared: that Perform gains the bravado trait (Perform has no check in this pack, so a
+# Perform gains no panache); the swashbuckler gains panache from Tumble Through alone. From 9th level it grants the
+# style’s exemplary finisher (`battledancer-exemplary-finisher`): a free action offered when a finisher’s Strike hits,
+# which Steps the swashbuckler.
+id: battledancer
+grants:
+- kind: proficiency
+  value: performance
+- kind: feat
+  value: fascinating-performance
+- kind: feature
+  value: battledancer-panache
+- kind: feature
+  value: battledancer-panache-brief
+- kind: action
+  value: battledancer-exemplary-finisher
+  when:
+    kind: level
+    minimum: 9
+class: swashbuckler
+choice: swashbucklerStyle
+presentation:
+  name: Battledancer
+  slug: battledancer
+  description: |-
+    To you, a fight is a kind of performance art, and you command your foes’ attention with mesmerizing motions. You are trained in Performance and gain the Fascinating Performance skill feat. When you Perform, the action gains the bravado trait.

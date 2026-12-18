@@ -1,0 +1,234 @@
+# Player Core pp. 164-169. Dexterity is the class's key attribute; each racket but the thief adds its own to the list.
+id: rogue
+traits:
+- rogue
+featTrait: rogue
+choices:
+- name: rogueSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 7
+    minimum: 7
+  applies: training
+hitPoints: 8
+keyAttribute:
+- dexterity
+proficiencies:
+- statistic: perception
+  rank: expert
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: expert
+- statistic: will
+  rank: expert
+- statistic: stealth
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: martial
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - rogues-racket
+  - sneak-attack
+  - surprise-attack
+- level: 3
+  features:
+  - deny-advantage
+- level: 5
+  features:
+  - weapon-tricks
+- level: 7
+  features:
+  - evasive-reflexes
+  - perception-mastery
+  - rogue-weapon-specialization
+- level: 9
+  features:
+  - debilitating-strike
+  - rogue-resilience
+- level: 11
+  features:
+  - rogue-expertise
+- level: 13
+  features:
+  - greater-rogue-reflexes
+  - perception-legend
+  - light-armor-expertise
+  - master-tricks
+- level: 15
+  features:
+  - double-debilitation
+  - rogue-greater-weapon-specialization
+- level: 17
+  features:
+  - agile-mind
+- level: 19
+  features:
+  - light-armor-mastery
+  - master-strike
+proficiencyIncreases:
+- level: 5
+  weaponCategory: simple
+  rank: expert
+- level: 5
+  weaponCategory: martial
+  rank: expert
+- level: 5
+  weaponCategory: unarmed
+  rank: expert
+- level: 7
+  statistic: reflex
+  rank: master
+- level: 7
+  statistic: perception
+  rank: master
+- level: 9
+  statistic: fortitude
+  rank: expert
+- level: 11
+  statistic: classDc
+  rank: expert
+- level: 13
+  statistic: reflex
+  rank: legendary
+- level: 13
+  statistic: perception
+  rank: legendary
+- level: 13
+  armorCategory: light
+  rank: expert
+- level: 13
+  armorCategory: unarmored
+  rank: expert
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 13
+  weaponCategory: martial
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 17
+  statistic: will
+  rank: master
+- level: 19
+  armorCategory: light
+  rank: master
+- level: 19
+  armorCategory: unarmored
+  rank: master
+- level: 19
+  statistic: classDc
+  rank: master
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+- level: 1
+  category: skill
+  count: 1
+- level: 3
+  category: skill
+  count: 1
+- level: 5
+  category: skill
+  count: 1
+- level: 7
+  category: skill
+  count: 1
+- level: 9
+  category: skill
+  count: 1
+- level: 11
+  category: skill
+  count: 1
+- level: 13
+  category: skill
+  count: 1
+- level: 15
+  category: skill
+  count: 1
+- level: 17
+  category: skill
+  count: 1
+- level: 19
+  category: skill
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18
+- 19
+- 20
+classOptions:
+- name: rogueRacket
+  level: 1
+presentation:
+  name: Rogue
+  slug: rogue
+  description: |-
+    You are skilled and opportunistic. Using your sharp wits and quick reactions, you take advantage of your opponents’ missteps and strike where it hurts most. You play a dangerous game, seeking thrills and testing your skills, and likely don’t care much for any laws that happen to get in your way. While the path of every rogue is unique and riddled with danger, the one thing you all share in common is the breadth and depth of your skills.

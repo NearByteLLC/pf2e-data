@@ -1,0 +1,24 @@
+# Player Core 2 p. 152. Grants the Reach Spell spellshape action, shared with Player Core; the action carries the
+# wizard trait.
+id: reach-spell-sorcerer
+level: 1
+traits:
+- concentrate
+- sorcerer
+- spellshape
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+grants:
+- kind: action
+  value: reach-spell-action
+category: class
+presentation:
+  name: Reach Spell
+  slug: reach-spell-sorcerer
+  description: |-
+    You can extend the range of your spells. If the next action you use is to Cast a Spell that has a range, increase that spell’s range by 30 feet. As is standard for increasing spell ranges, if the spell normally has a range of touch, you extend its range to 30 feet.

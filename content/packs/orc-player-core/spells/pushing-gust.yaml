@@ -1,0 +1,40 @@
+# Player Core p. 372. Carried for spell lists, builds, and its stat-block text: the cast reports `pushing-gust` to the
+# host, which runs the spell.
+id: pushing-gust
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- air
+- cleric
+- concentrate
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 500
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: pushing-gust
+presentation:
+  name: Pushing Gust
+  slug: pushing-gust
+  description: |-
+    Giving the air a push, you buffet the target with a powerful gust of wind; it must attempt a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is pushed 5 feet away from you.
+
+    **Failure** The target is pushed 10 feet away from you.
+
+    **Critical Failure** The target is pushed 10 feet away from you and knocked prone.

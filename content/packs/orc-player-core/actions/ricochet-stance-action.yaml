@@ -1,0 +1,34 @@
+# Player Core p. 145. A stance: a thrown weapon that deals bludgeoning or slashing damage returns to the hand that threw
+# it when the target is in its first range increment. Not declared: a weapon thrown farther falling short of the fighter
+# by one increment; it lands in the target's square as any thrown weapon does, and the host moves it.
+id: ricochet-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- fighter
+- stance
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+effects:
+- kind: grantThrownReturn
+  where:
+    kind: all
+    requirements:
+    - kind: strikeThrown
+      is: true
+    - kind: strikeRangeIncrement
+      atMost: 1
+    - kind: strikeDamageType
+      in:
+      - bludgeoning
+      - slashing
+presentation:
+  name: Ricochet Stance
+  slug: ricochet-stance-action
+  description: |-
+    You adopt a stance to rebound your thrown weapons toward you. While you are in this stance, any thrown weapons you use as part of a ranged Strike to deal bludgeoning or slashing damage immediately return to your hand, enabling you to use them for additional Strikes. You must be within the weapon’s listed range increment and have a hand free to catch the weapon. If you make a ranged Strike with a thrown weapon outside of its listed range increment, it instead flies back toward you a number of feet equal to its listed range increment and then falls to the ground.

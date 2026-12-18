@@ -1,0 +1,36 @@
+# Player Core 2 p. 262. Carried for spell lists, builds, and its stat-block text: the cast reports `unusual-anatomy` to
+# the host, which runs the spell.
+id: unusual-anatomy
+rank: 5
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- manipulate
+- polymorph
+- sorcerer
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: unusual-anatomy
+presentation:
+  name: Unusual Anatomy
+  slug: unusual-anatomy
+  description: |-
+    You transform your flesh and organs into a bizarre amalgam of glistening skin, rough scales, tufts of hair, and tumorous protuberances. This has the following effects.
+
+    - You gain resistance 10 to precision damage and resistance 10 to extra damage from critical hits. If the resistance is greater than the extra damage, it reduces the extra damage to 0 but doesn’t reduce the attack’s normal damage.
+    - You gain darkvision.
+    - Acid oozes from your skin. Any creature that hits you with an unarmed attack or with a non-reach melee weapon takes 2d6 acid damage.
+
+    **Heightened (+2)** The resistances increase by 5, and the acid damage increases by 1d6.

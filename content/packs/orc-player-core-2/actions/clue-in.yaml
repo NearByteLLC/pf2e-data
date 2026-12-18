@@ -1,0 +1,35 @@
+# Player Core 2 p. 103. A reaction before another creature's check: the creature gains a +1 circumstance bonus to that
+# check. The trigger excludes the investigator's own check, because a check names the creature that rolls it as its
+# source. Not declared: that the check could help answer the question at the heart of an active investigation, which the
+# host offers the reaction for; the +2 bonus from 9th level (Investigator Expertise); and the auditory and linguistic
+# traits the GM can add.
+id: clue-in
+cost:
+  kind: reaction
+traits:
+- concentrate
+- investigator
+frequency:
+  period: tenMinutes
+trigger:
+  event: check
+  timing: before
+  filter:
+    kind: not
+    requirement:
+      kind: eventSource
+      is: self
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+presentation:
+  name: Clue In
+  slug: clue-in
+  description: |-
+    **Frequency** once per 10 minutes
+
+    **Trigger** Another creature attempts a check that could help get you closer to answering the question at the heart of one of your active investigations.
+
+    You share information with the triggering creature. They gain a circumstance bonus to their check equal to your investigation bonus from Pursue a Lead. The GM can add any relevant traits to this reaction depending on the situation, such as auditory and linguistic if you’re conveying information verbally.

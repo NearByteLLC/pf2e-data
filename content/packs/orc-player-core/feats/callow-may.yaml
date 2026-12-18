@@ -1,0 +1,23 @@
+# Player Core p. 77. A lineage feat: taken only at 1st level, never retrained, and one to a character. Grants Charming
+# Liar, whose own prerequisite (trained in Deception) the build still enforces. Not declared: foes that have not acted are off-guard to the character when it rolls Deception for initiative.
+id: callow-may
+level: 1
+traits:
+- changeling
+- lineage
+prerequisites:
+- kind: trait
+  trait: changeling
+limits:
+  uniqueTrait: lineage
+  firstLevelOnly: true
+  retrainable: false
+grants:
+- kind: feat
+  value: charming-liar
+category: ancestry
+presentation:
+  name: Callow May
+  slug: callow-may
+  description: |-
+    You are among the most common of changelings—those born to sweet hags—and a vibrant green eye signifies that parentage. Your mother’s manipulative nature and versatile voice gives you an edge when deceiving others. You gain the Charming Liar skill feat. If you roll Deception for initiative, foes in that combat encounter that haven’t acted yet are off-guard against you.

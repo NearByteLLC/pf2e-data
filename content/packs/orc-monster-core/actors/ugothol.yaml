@@ -1,0 +1,101 @@
+# generated
+# Monster Core p. 12. Printed statistics; what no member carries is in the description as the printed line.
+id: ugothol
+level: 4
+traits:
+- aberration
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 9
+  reflex: 9
+  will: 12
+  acrobatics: 12
+  athletics: 12
+  deception: 13
+  stealth: 13
+  thievery: 9
+speedFeet: 25
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- alghollthu-language
+- packId: orc-player-core
+  id: common
+- settingSlot: water-elemental-language
+startingItems:
+- key: longsword
+  definition:
+    packId: orc-player-core
+    id: longsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+resistances:
+- type: bludgeoning
+  value: 5
+strikes:
+- key: longsword
+  weapon: longsword
+  attackModifier: 14
+  damageModifier: 6
+- key: claw
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: ugothol-assume-form
+- kind: action
+  value: ugothol-blood-nourishment
+- kind: feature
+  value: ugothol-compression
+- kind: action
+  value: ugothol-revert-form
+- kind: feature
+  value: ugothol-sneak-attack
+- kind: feature
+  value: saves-vs-auditory-and-visual-status-2
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 19
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Ugothol
+  slug: ugothol
+  description: |-
+    **Languages** *truespeech*

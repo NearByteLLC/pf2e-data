@@ -1,0 +1,31 @@
+# Player Core 2 p. 141. The domain choice applies advancedSpell and lists the related domains of the mystery the build holds
+# whose initial spell it already holds. It is not repeatable: the feat prints no Special. The spell goes to the oracle's
+# class source; taken through the dedication by a character whose class has a source of its own, it goes to that class
+# source (a general routing limit).
+# The oracle prerequisite is the class or the oracle dedication, so the archetype's feats reach it.
+id: domain-fluency
+level: 12
+traits:
+- oracle
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+- kind: feat
+  feat: domain-acumen
+choices:
+- name: domain
+  kind: domain
+  applies: advancedSpell
+  domainList:
+    from: classOption
+    initialSpell: held
+category: class
+presentation:
+  name: Domain Fluency
+  slug: domain-fluency
+  description: |-
+    You command a deep understanding of the domains related to your mystery. Choose one of the domains associated with your mystery for which you have an initial domain spell. You gain an advanced domain spell from that domain, which you cast as a revelation spell.

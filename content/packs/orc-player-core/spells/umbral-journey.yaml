@@ -1,0 +1,34 @@
+# Player Core p. 364. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `umbral-journey` to the host, which runs the spell.
+# The printed plane name is carried as the setting slot `shadow-plane` (eng/setting-terms.yaml).
+id: umbral-journey
+rank: 5
+traditions:
+- arcane
+- occult
+traits:
+- uncommon
+- concentrate
+- manipulate
+- shadow
+- teleportation
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+duration:
+  kind: hours
+  amount: 8
+effects:
+- kind: reportInformation
+  topic: umbral-journey
+presentation:
+  name: Umbral Journey
+  slug: umbral-journey
+  slots:
+    plane:
+      id: shadow-plane
+  description: |-
+    **Range** touch; **Targets** you and up to 10 willing creatures touched
+
+    You move partially into {{slot:plane}}, using its warped nature to speed your travels. Each hour, you cover roughly as much ground as you normally would in 3 days. The landmarks are vague and symbolic rather than concrete, leaving you within a mile of your intended destination when you Dismiss the spell or its duration ends.

@@ -1,0 +1,32 @@
+# generated
+# Monster Core p. 126. Dragon Turtle: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: dragon-turtle-tsunami
+cost:
+  kind: actions
+  amount: 2
+traits:
+- primal
+- water
+area:
+  kind: cone
+  sizeFeet: 60
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 27
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 7
+      sides: 6
+presentation:
+  name: Tsunami
+  slug: dragon-turtle-tsunami
+  description: |-
+    The dragon turtle unleashes their destructive prowess by creating a massive growing wave that deals 7d6 bludgeoning damage in a 60-foot cone (DC 27 basic Reflex save). The wave’s damage increases by 10 for creatures who are more than 30 feet away. A creature that fails its save is knocked prone. The dragon turtle can’t use Tsunami again for 1d4 rounds.

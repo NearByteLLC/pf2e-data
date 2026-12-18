@@ -1,0 +1,23 @@
+# Player Core 2 p. 156. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the blood magic effect, which answers the first spell damage the sorcerer takes before the next turn with
+# a spell attack against the caster that returns the damage, and no free action offered after a cast can wait for
+# damage taken later and repeat its amount.
+id: reflect-harm
+level: 14
+traits:
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+category: class
+presentation:
+  name: Reflect Harm
+  slug: reflect-harm
+  description: |-
+    You can wrap your magic around you like a cloak that causes those who dare to target you with spells to suffer a similar fate. You know the following blood magic effect.
+
+    **Blood Magic—Reflect Harm** Your blood ensures that those who harm you with magic are harmed in return. The first time you take damage from a spell before the beginning of your next turn, attempt spell attack roll against the creature who cast the triggering spell. On a hit, the creature takes the same amount and type of damage that you just took. If you critically hit, the creature takes twice the damage.

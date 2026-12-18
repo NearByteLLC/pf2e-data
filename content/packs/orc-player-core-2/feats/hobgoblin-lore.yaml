@@ -1,0 +1,28 @@
+# Player Core 2 p. 14. Trains Athletics and Crafting. Fixed training in two skills; the build asks for a substitute when
+# one is already trained (p. 84 of Player Core). Additional Lore is granted with its subject fixed by the grant’s
+# answers.
+id: hobgoblin-lore
+level: 1
+traits:
+- hobgoblin
+prerequisites:
+- kind: trait
+  trait: hobgoblin
+grants:
+- kind: proficiency
+  value: athletics
+- kind: proficiency
+  value: crafting
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Hobgoblin
+category: ancestry
+presentation:
+  name: Hobgoblin Lore
+  slug: hobgoblin-lore
+  description: |-
+    You’ve studied traditional hobgoblin exercises and fieldcraft, all of which have a militaristic bent. You gain the trained proficiency rank in Athletics and Crafting. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You gain the Additional Lore general feat for Hobgoblin Lore.

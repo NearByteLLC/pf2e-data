@@ -1,0 +1,104 @@
+# generated
+# Monster Core p. 54. Printed statistics; what no member carries is in the description as the printed line.
+id: cave-worm
+level: 13
+size: gargantuan
+traits:
+- animal
+attributes:
+  strength: 9
+  dexterity: -1
+  constitution: 7
+  intelligence: -5
+  wisdom: -1
+  charisma: -1
+statistics:
+  perception: 20
+  armorClass: 32
+  fortitude: 28
+  reflex: 21
+  will: 21
+  athletics: 30
+speedFeet: 40
+speeds:
+  burrow: 40
+  swim: 20
+maximumHitPoints: 270
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 100
+strikes:
+- key: jaws
+  attackModifier: 28
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 15
+  riders:
+  - improved-grab
+- key: stinger
+  attackModifier: 28
+  effectTraits:
+  - poison
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - agile
+  riders:
+  - cave-worm-cave-worm-venom
+- key: body
+  attackModifier: 26
+  reachFeet: 15
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 13
+grants:
+- kind: feature
+  value: cave-worm-inexorable
+- kind: action
+  value: cave-worm-slough-skin
+- kind: action
+  value: cave-worm-cave-worm-venom
+- kind: action
+  value: cave-worm-fast-swallow
+- kind: feature
+  value: cave-worm-regurgitate
+- kind: feature
+  value: cave-worm-rock-tunneler
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 6
+        flat: 9
+- kind: action
+  value: cave-worm-thrash
+- kind: action
+  value: improved-grab
+- kind: feature
+  value: cave-worm-cave-worm-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Cave Worm
+  slug: cave-worm
+  description: |-
+    **Swallow Whole** [one-action] Huge, 3d6+9 bludgeoning, Rupture 24
+
+    **Melee** [one-action] jaws +28 (deadly 2d10, reach 15 feet), **Damage** 3d10+15 piercing plus Improved Grab
+
+    **Ranged** [one-action] regurgitate +26 (brutal, range increment 60 feet), **Damage** varies (see ability)

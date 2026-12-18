@@ -1,0 +1,29 @@
+# Player Core 2 p. 98. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Declares
+# the additional reaction each turn for the champion's reactions only.
+id: divine-reflexes
+level: 14
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+effects:
+- kind: grantReaction
+  uses:
+  - selfish-shield
+  - flash-of-grandeur
+  - destructive-vengeance
+  - retributive-strike
+  - liberating-step
+  - iron-command
+  - glimpse-of-redemption
+category: class
+presentation:
+  name: Divine Reflexes
+  slug: divine-reflexes
+  description: |-
+    At the start of each of your turns, you gain an additional reaction that you can use only for your champion’s reaction.

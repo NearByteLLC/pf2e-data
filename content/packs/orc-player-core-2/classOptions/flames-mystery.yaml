@@ -1,0 +1,57 @@
+# Player Core 2 pp. 136–137. Trains the mystery skill, grants the cursebound oracle feat, the initial revelation
+# spell, the curse, the granted cantrip, and each granted spell as the oracle reaches the level that casts its rank
+# (rank 1 at 1st, 2 at 3rd, 3 at 5th, 4 at 7th, 5 at 9th, 6 at 11th). The introductory paragraph, which names setting
+# beings and places, is left out. The granted spells breathe-fire, blazing-bolt, fireball are not on the divine list
+# and are granted as printed: the class source adopts a granted spell and casts it as a divine spell. The granted
+# cantrip is a one-answer cantrip choice, because a granted cantrip joins the source's known spells and not its
+# cantrips; the source adds the answer to its cantrips and casts it as a divine spell although ignition lacks the
+# divine tradition. Declares the related domains fire-domain, sun-domain, which Domain Acumen and Domain Fluency read.
+# Not carried: dust and star, printed with an asterisk and belonging to a book that is not packed (Pathfinder Lost
+# Omens Divine Mysteries); a pack that declares them names this mystery in its domain's classOptions. Paradoxical
+# Mystery and Divine Access stay text.
+id: flames-mystery
+choices:
+- name: mysteryCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - ignition
+grants:
+- kind: proficiency
+  value: acrobatics
+- kind: feat
+  value: foretell-harm
+- kind: feature
+  value: curse-of-engulfing-flames
+- kind: spell
+  value: incendiary-aura
+- kind: spell
+  value: breathe-fire
+- kind: spell
+  value: blazing-bolt
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: fireball
+  when:
+    kind: level
+    minimum: 5
+class: oracle
+choice: mystery
+domains:
+- fire-domain
+- sun-domain
+presentation:
+  name: Flames
+  slug: flames-mystery
+  description: |-
+    **Granted Spells** cantrip: *ignition*; 1st: *breathe fire*; 2nd: *blazing bolt*; 3rd: *fireball*
+
+    **Revelation Spells** initial: *incendiary aura*; advanced: *whirling flames*; greater: *flaming fusillade*
+
+    **Related Domains** dust*, fire, star*, sun
+
+    **Mystery Skill** Acrobatics
+
+    **Oracle Feat** Foretell Harm

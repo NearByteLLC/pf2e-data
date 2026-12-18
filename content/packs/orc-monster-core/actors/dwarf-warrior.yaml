@@ -1,0 +1,80 @@
+# generated
+# Monster Core p. 135. Printed statistics; what no member carries is in the description as the printed line.
+id: dwarf-warrior
+level: 1
+traits:
+- dwarf
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: 1
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 8
+  reflex: 3
+  will: 5
+  athletics: 7
+  crafting: 5
+  diplomacy: 3
+  lore:
+  - subject: Dwarven
+    value: 5
+speedFeet: 20
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: dwarven
+startingItems:
+- key: half-plate
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+- key: warhammer
+  definition:
+    packId: orc-player-core
+    id: warhammer
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: warhammer
+  weapon: warhammer
+  attackModifier: 8
+  damageModifier: 2
+- key: clan-dagger
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - parry
+  - versatile:
+    - bludgeoning
+grants:
+- kind: feature
+  value: shield-block
+- kind: feature
+  value: dwarf-warrior-dwarven-doughtiness
+- kind: action
+  value: dwarf-warrior-shielded-charge
+presentation:
+  name: Dwarf Warrior
+  slug: dwarf-warrior
+  description: |-
+    **Items** steel shield (Hardness 5, HP 20, BT 10)

@@ -1,0 +1,24 @@
+# Player Core p. 43. Death Warden Dwarf's second binding: a success on a save against an effect an undead creature
+# created becomes a critical success. An effect that is also void is upgraded once either way.
+id: death-warden-undead
+level: 0
+traits:
+- dwarf
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventCreatorTrait
+      any:
+      - undead
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Death Warden (Undead)
+  slug: death-warden-undead

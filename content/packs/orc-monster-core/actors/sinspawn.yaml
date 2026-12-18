@@ -1,0 +1,74 @@
+# generated
+# Monster Core p. 311. Printed statistics; what no member carries is in the description as the printed line.
+id: sinspawn
+level: 2
+traits:
+- aberration
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 4
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 10
+  armorClass: 16
+  fortitude: 10
+  reflex: 9
+  will: 6
+  acrobatics: 9
+  athletics: 8
+  stealth: 9
+  survival: 6
+speedFeet: 30
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: sinScent
+  channel: other
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+immunities:
+- condition: controlled
+resistances:
+- type: mental
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  riders:
+  - sinspawn-sinful-bite
+- key: claw
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+grants:
+- kind: feature
+  value: sinspawn-sin
+- kind: feature
+  value: sinspawn-sin-scent
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: sinspawn-sinful-bite
+presentation:
+  name: Sinspawn
+  slug: sinspawn
+  description: |-
+    **Saves** +1 status to saves vs. magic, +4 status to saves vs. mental
+
+    **Items** one weapon determined by its sin

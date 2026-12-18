@@ -1,0 +1,27 @@
+# Player Core 2 p. 138. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared.
+# The oracle prerequisite is the class or the oracle dedication, so the archetype's feats reach it.
+id: oracular-warning
+level: 1
+traits:
+- auditory
+- cursebound
+- divine
+- emotion
+- mental
+- oracle
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+category: class
+presentation:
+  name: Oracular Warning
+  slug: oracular-warning
+  description: |-
+    **Trigger** You are about to roll initiative.
+
+    You have a premonition about impending danger that you use to warn your allies. Each ally within 20 feet gains a +2 status bonus to their initiative roll and gains temporary Hit Points equal to half your level, which last for 1 minute. If you are cursebound 2 when you use Oracular Warning, the bonus increases to +3, and if you are cursebound 3, the bonus increases to +4.

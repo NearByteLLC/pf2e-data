@@ -1,0 +1,54 @@
+# Player Core 2 p. 165. Records panache when a finisher has finished and its Strike left a target at 0 Hit Points. The
+# trigger reads the finisher once it is over (the activity's own `activityUse` after its closing program has ended the
+# panache it spent), and the mark that `finishing-follow-through-dropped` left at the Strike says the target was at 0 Hit
+# Points. The panache lasts until the encounter ends, is held in the exclusive group `panache`, and carries the status
+# bonus to Speed of Stylish Combatant and Vivacious Speed. Not declared: that the damage is what brought the target to 0.
+id: finishing-follow-through-panache
+level: 2
+traits:
+- swashbuckler
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      traits:
+      - finisher
+requirements:
+- kind: activeEffect
+  group: finishing-follow-through-dropped
+- kind: not
+  requirement:
+    kind: activeEffect
+    group: panache
+duration:
+  kind: encounter
+exclusiveGroup: panache
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: status
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 5
+    - from: 3
+      value: 10
+    - from: 7
+      value: 15
+    - from: 11
+      value: 20
+    - from: 15
+      value: 25
+    - from: 19
+      value: 30
+    otherwise: 5
+presentation:
+  name: Finishing Follow-Through Panache
+  slug: finishing-follow-through-panache

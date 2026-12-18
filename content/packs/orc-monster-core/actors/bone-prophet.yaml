@@ -1,0 +1,228 @@
+# generated
+# Monster Core p. 305. Printed statistics; what no member carries is in the description as the printed line.
+id: bone-prophet
+level: 8
+traits:
+- uncommon
+- humanoid
+- serpentfolk
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 2
+  intelligence: 5
+  wisdom: 5
+  charisma: 6
+statistics:
+  perception: 15
+  armorClass: 27
+  fortitude: 14
+  reflex: 15
+  will: 19
+  arcana: 15
+  deception: 18
+  intimidation: 16
+  occultism: 17
+  religion: 19
+  society: 15
+  stealth: 13
+speedFeet: 25
+maximumHitPoints: 115
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+- settingSlot: underground-common-language
+resistances:
+- type: poison
+  value: 10
+strikes:
+- key: staff
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - magical
+  - two-hand: d8
+- key: fangs
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - finesse
+  riders:
+  - bone-prophet-serpentfolk-venom
+grants:
+- kind: feature
+  value: bone-prophet-thin-of-blood
+- kind: action
+  value: bone-prophet-raise-serpent
+- kind: action
+  value: bone-prophet-serpentfolk-venom
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 28
+  attack: 20
+  cantripRank: 4
+  slots:
+  - rank: 4
+    count: 3
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: bind-undead
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: blindness
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: chilling-darkness
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: vampiric-feast
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: blood-vendetta
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: resist-energy
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bane
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 28
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+    uses: atWill
+presentation:
+  name: Bone Prophet
+  slug: bone-prophet
+  slots:
+    serpentfolkDeity:
+      id: serpentfolk-deity
+  description: |-
+    **Will** +4 status vs. mental
+
+    **Items** invisibility potion, religious symbol of {{slot:serpentfolkDeity}}, +1 striking staff
+
+    **Rituals** DC 28; *create undead*
+
+    **Occult Innate Spells** *blur* (self only)

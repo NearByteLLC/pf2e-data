@@ -1,0 +1,66 @@
+# Monster Core p. 359. A Strike names this ability in its `riders`. Declared: a free action offered to the monster after
+# a hit with a Strike that names Improved Grab, which makes Grab's Grapple check (Athletics against Fortitude DC, grapple
+# tag) against the creature hit, with no multiple attack penalty taken or added. Extending a hold still costs an action:
+# grant `grab-extend` beside it. Not declared: Grapple's size limit, and the target's choice on a critical failure,
+# reported to the host as `grapple-critical-failure`.
+id: improved-grab
+cost:
+  kind: free
+trigger:
+  event: hit
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventStrike
+      where:
+        kind: strikeRider
+        action: improved-grab
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: athletics
+  defense: fortitude
+  tag: grapple
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: restrained
+    escapeDc:
+      dcOf: athletics
+    endsWhen: creatorMoves
+    duration:
+      kind: untilEndOfNextTurn
+  success:
+  - kind: applyCondition
+    condition: grabbed
+    escapeDc:
+      dcOf: athletics
+    endsWhen: creatorMoves
+    duration:
+      kind: untilEndOfNextTurn
+  failure:
+  - kind: removeCondition
+    condition: grabbed
+    appliedBy: actor
+  - kind: removeCondition
+    condition: restrained
+    appliedBy: actor
+  criticalFailure:
+  - kind: removeCondition
+    condition: grabbed
+    appliedBy: actor
+  - kind: removeCondition
+    condition: restrained
+    appliedBy: actor
+  - kind: reportInformation
+    topic: grapple-critical-failure
+presentation:
+  name: Improved Grab
+  slug: improved-grab
+  description: |-
+    The monster can use Grab as a free action triggered by a hit with its initial attack. A monster with Improved Grab still needs to spend an action to extend the duration for creatures it already has grabbed.

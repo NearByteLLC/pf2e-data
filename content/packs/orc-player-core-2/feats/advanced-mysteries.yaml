@@ -1,0 +1,26 @@
+# Player Core 2 p. 180. Grants a oracle feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-mysteries
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-mysteries
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - oracle
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Mysteries
+  slug: advanced-mysteries
+  description: |-
+    You gain one oracle feat. For meeting its prerequisites, your oracle level is equal to half your level.
+
+    **Special** You can select this feat more than once. Each time, you gain another oracle feat.

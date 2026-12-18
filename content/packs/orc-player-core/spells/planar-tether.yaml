@@ -1,0 +1,39 @@
+# Player Core p. 350. Carried for spell lists, builds, and its stat-block text: the cast reports `planar-tether` to the
+# host, which runs the spell.
+id: planar-tether
+rank: 4
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: planar-tether
+presentation:
+  name: Planar Tether
+  slug: planar-tether
+  description: |-
+    **Duration** varies
+
+    You stitch the target to its current plane. While the target is affected by *planar tether,* the spell attempts to counteract any teleportation effect that would move the target, or any effect that would transport it to a different plane. *Planar tether*’s duration is determined by the target’s Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The duration is 1 minute.
+
+    **Failure** The duration is 10 minutes.
+
+    **Critical Failure** The duration is 1 hour.

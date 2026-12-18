@@ -1,0 +1,81 @@
+# Player Core p. 200. Grants the school's initial focus spell. The curriculum (every cantrip and ranked spell the school lists)
+# is a pair of pools: the extra cantrip and the extra slot at each rank. The store holds one curriculum cantrip and two 1st-rank
+# spells from 1st level, and one spell of each new rank from the level its slots arrive (3rd, 5th, ... 17th), as `stored` rows.
+id: school-of-mentalism
+grants:
+- kind: spell
+  value: charming-push
+class: wizard
+choice: arcaneSchool
+spellcasting:
+  restrictedPools:
+  - level: 1
+    rank: 0
+    count: 1
+    spells:
+    - daze
+    - figment
+    stored:
+    - level: 1
+      rank: 0
+      count: 1
+  - level: 1
+    count: 1
+    everyRank: true
+    spells:
+    - dizzying-colors
+    - sleep
+    - sure-strike
+    - illusory-creature
+    - stupefy
+    - dream-message
+    - mind-reading
+    - nightmare
+    - vision-of-death
+    - hallucination
+    - illusory-scene
+    - never-mind
+    - phantasmal-calamity
+    - project-image
+    - warp-mind
+    - disappearance
+    - uncontrollable-dance
+    - phantasmagoria
+    stored:
+    - level: 1
+      rank: 1
+      count: 2
+    - level: 3
+      rank: 2
+      count: 1
+    - level: 5
+      rank: 3
+      count: 1
+    - level: 7
+      rank: 4
+      count: 1
+    - level: 9
+      rank: 5
+      count: 1
+    - level: 11
+      rank: 6
+      count: 1
+    - level: 13
+      rank: 7
+      count: 1
+    - level: 15
+      rank: 8
+      count: 1
+    - level: 17
+      rank: 9
+      count: 1
+presentation:
+  name: School of Mentalism
+  slug: school-of-mentalism
+  # The printed block names two setting institutions as examples; the clause is dropped.
+  description: |-
+    As a scholar, you know all too well the importance of a sound mind. Thus, you attended a school that taught the arts of befuddling lesser minds with figments and illusions or implanted sensations and memories.
+
+    **Curriculum** cantrips: *daze*, *figment*; 1st: *dizzying colors*, *sleep*, *sure strike*; 2nd: *illusory creature*, *stupefy*; 3rd: *dream message*, *mind reading*; 4th: *nightmare*, *vision of death*; 5th: *hallucination*, *illusory scene*; 6th: *never mind*, *phantasmal calamity*; 7th: *project image*, *warp mind*; 8th: *disappearance*, *uncontrollable dance*; 9th: *phantasmagoria*
+
+    **School Spells** initial: *charming push*; advanced: *invisibility cloak*

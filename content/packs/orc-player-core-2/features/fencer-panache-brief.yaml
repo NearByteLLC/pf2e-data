@@ -1,0 +1,55 @@
+# Player Core 2 p. 163. Records panache until the end of the swashbuckler’s next turn when a swashbuckler’s check for
+# Tumble Through or Feint fails (a critical failure gives none). A swashbuckler who already has panache keeps it, so a
+# failure never shortens it. Only the swashbuckler’s own checks count (the event’s source is the swashbuckler), and a
+# check is read by its tag (tumbleThrough, feint).
+id: fencer-panache-brief
+level: 1
+traits:
+- swashbuckler
+trigger:
+  event: check
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventCheckTag
+      any:
+      - tumbleThrough
+      - feint
+    - kind: eventDegree
+      in:
+      - failure
+requirements:
+- kind: not
+  requirement:
+    kind: activeEffect
+    group: panache
+duration:
+  kind: untilEndOfNextTurn
+exclusiveGroup: panache
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: status
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 5
+    - from: 3
+      value: 10
+    - from: 7
+      value: 15
+    - from: 11
+      value: 20
+    - from: 15
+      value: 25
+    - from: 19
+      value: 30
+    otherwise: 5
+presentation:
+  name: Fencer Panache (Until Next Turn)
+  slug: fencer-panache-brief

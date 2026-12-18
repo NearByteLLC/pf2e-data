@@ -1,0 +1,108 @@
+# generated
+# Monster Core p. 164. Printed statistics; what no member carries is in the description as the printed line.
+id: marsh-giant
+level: 8
+size: large
+traits:
+- amphibious
+- giant
+- humanoid
+- water
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 0
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 18
+  reflex: 13
+  will: 17
+  athletics: 18
+  intimidation: 15
+  nature: 15
+  religion: 17
+speedFeet: 35
+speeds:
+  swim: 20
+maximumHitPoints: 150
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+- settingSlot: water-elemental-language
+strikes:
+- key: gaff
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - magical
+  - trip
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - agile
+- key: spit
+  attackModifier: 20
+  effectTraits:
+  - primal
+  - water
+  rangeIncrementFeet: 60
+  damage:
+    count: 5
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+grants:
+- kind: action
+  value: marsh-giant-drowning-hook
+- kind: action
+  value: marsh-giant-twist-the-hook
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 23
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mariners-curse
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: 1
+presentation:
+  name: Marsh Giant
+  slug: marsh-giant
+  description: |-
+    **Items** +1 striking gaff
+
+    **Ranged** [one-action] spit +20 (primal, range 60 feet, water), **Damage** 5d6 bludgeoning

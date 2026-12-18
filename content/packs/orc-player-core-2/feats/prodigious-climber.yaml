@@ -1,0 +1,26 @@
+# Player Core 2 p. 38. A climb Speed of at least 10 feet, or 20 feet for a stickytoe tripkee (the second is the granted
+# prodigious-climber-stickytoe feature).
+id: prodigious-climber
+level: 5
+traits:
+- tripkee
+prerequisites:
+- kind: trait
+  trait: tripkee
+effects:
+- kind: modify
+  fact: speed
+  key: climb
+  mode: atLeast
+  value: 10
+grants:
+- kind: feature
+  value: prodigious-climber-stickytoe
+category: ancestry
+presentation:
+  name: Prodigious Climber
+  slug: prodigious-climber
+  description: |-
+    Your natural climbing ability and technique has made you a potent climber. You gain a climb Speed of 10 feet.
+
+    **Special** If you have the stickytoe tripkee heritage, you instead gain a climb Speed of 20 feet.

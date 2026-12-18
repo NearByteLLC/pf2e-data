@@ -1,0 +1,26 @@
+# Player Core 2 p. 163. Carried for builds, prerequisites, and its stat-block text. Grants the panache features for its
+# Disarm check (tag `disarm`) and Stylish Combatant’s bonus to it; the host applies the rest.
+id: disarming-flair
+level: 1
+traits:
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+grants:
+- kind: feature
+  value: disarming-flair-panache
+- kind: feature
+  value: disarming-flair-panache-brief
+- kind: feature
+  value: disarming-flair-bravado
+category: class
+presentation:
+  name: Disarming Flair
+  slug: disarming-flair
+  description: |-
+    You knock weapons from the hands of your foes with style. When you Disarm, the action gains the bravado trait.

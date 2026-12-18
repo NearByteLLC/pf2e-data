@@ -1,0 +1,119 @@
+# Player Core 2 p. 118. A lasting stance. It requires, and ends when it stops holding, that the monk is unarmored. It
+# grants the falling stone Strike (1d8 bludgeoning, brawling, forceful), allows no other Strike, and gives a +4 item bonus
+# to AC with a Dexterity cap of +0 (raised to +1 by Mountain Stronghold and to +2 by Mountain Quake), a +2 circumstance
+# bonus to the DC against Reposition, Shove, and Trip, and a 5-foot penalty to every Speed. Not declared: the requirement
+# that you touch the ground and that the stance ends when it stops holding (the engine cannot read ground contact); the
+# choice of a lethal falling stone at the printed -2 (the engine has no such choice; the Strike is nonlethal as printed); the bonus against other forced movement effects; that the item bonus is cumulative with armor potency
+# runes on explorer's clothing, mystic armor, and bands of force.
+id: mountain-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+requirements:
+- kind: wornArmor
+  in:
+  - unarmored
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+- kind: wornArmor
+  in:
+  - unarmored
+effects:
+- kind: grantStrikes
+  strikes:
+  - key: falling-stone
+    damage:
+      count: 1
+      sides: 8
+    damageType: bludgeoning
+    group: brawling
+    weaponCategory: unarmed
+    damageCategory: nonlethal
+    traits:
+    - forceful
+- kind: restrictStrikes
+  only:
+    kind: strikeKey
+    is: falling-stone
+- kind: when
+  when:
+    kind: not
+    requirement:
+      kind: feat
+      feat: mountain-stronghold
+  effects:
+  - kind: grantArmor
+    category: unarmored
+    armorClassBonus: 4
+    dexterityCap: 0
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: mountain-stronghold
+    - kind: not
+      requirement:
+        kind: feat
+        feat: mountain-quake
+  effects:
+  - kind: grantArmor
+    category: unarmored
+    armorClassBonus: 4
+    dexterityCap: 1
+- kind: when
+  when:
+    kind: feat
+    feat: mountain-quake
+  effects:
+  - kind: grantArmor
+    category: unarmored
+    armorClassBonus: 4
+    dexterityCap: 2
+- kind: modify
+  fact: speed
+  key: all
+  type: untyped
+  value: -5
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: reposition
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: shove
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: trip
+presentation:
+  name: Mountain Stance
+  slug: mountain-stance-action
+  description: |-
+    **Requirements** You are unarmored and touching the ground.
+
+    You enter the stance of an implacable mountain—a technique created by dwarven monks—allowing you to strike with the weight of an avalanche and block blows with your garments. The only Strikes you can make are falling stone unarmed attacks. These deal 1d8 bludgeoning damage; are in the brawling group; and have the forceful, nonlethal, and unarmed traits.
+
+    While in Mountain Stance, you gain a +4 item bonus to AC and a +2 circumstance bonus to any defenses against Reposition, Shove, Trip, and other forced movement effects. You have a Dexterity modifier cap to your AC of +0, meaning you don’t add your Dexterity to your AC, and your Speeds are all reduced by 5 feet. The item bonus to AC from Mountain Stance is cumulative with armor potency runes on your explorer’s clothing, *mystic armor*, and *bands of force*.

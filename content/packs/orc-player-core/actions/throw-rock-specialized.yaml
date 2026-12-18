@@ -1,0 +1,15 @@
+# Player Core p. 207, with the errata. Throw Rock as a specialized arboreal sapling uses it, dealing 3d6. Its
+# `specialized-nimble` and `specialized-savage` entries grant it in place of `throw-rock`. Carried for its stat-block
+# text: the action reports `throw-rock-specialized` to the host, which runs it, for the reason `throw-rock` gives.
+id: throw-rock-specialized
+cost:
+  kind: actions
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: throw-rock-specialized
+presentation:
+  name: Throw Rock
+  slug: throw-rock-specialized
+  description: |-
+    The arboreal sapling Interacts to pick up a rock within reach or retrieve a stowed rock, then throws it with a ranged rock Strike that deals 2d6 bludgeoning (3d6 for a specialized companion) damage with a range increment of 30 feet.

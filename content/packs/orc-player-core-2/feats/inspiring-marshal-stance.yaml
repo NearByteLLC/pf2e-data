@@ -1,0 +1,25 @@
+# Player Core 2 p. 204. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared: the status bonus the marshal's aura gives holds only while the marshal is in the stance, and
+# the effects an aura gives its creatures cannot be gated on a stance the bearer is in.
+id: inspiring-marshal-stance
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: marshal-dedication
+- kind: training
+  statistic: diplomacy
+  rank: trained
+category: archetype
+presentation:
+  name: Inspiring Marshal Stance
+  slug: inspiring-marshal-stance
+  description: |-
+    You become a brilliant example of dedication and poise in battle, encouraging your allies to follow suit. When you spend this action, attempt a Diplomacy check. The DC is usually an easy DC of your level, but the GM can assign a different DC based on the circumstances. The effect depends on the result of your check.
+
+    **Success** Your marshal’s aura grants you and allies a +1 status bonus to attack rolls and saves against mental effects.
+
+    **Failure** You fail to enter the stance.
+
+    **Critical Failure** You fail to enter the stance and can’t take this action again for 1 minute.

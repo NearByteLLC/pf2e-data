@@ -1,0 +1,55 @@
+# Player Core 2 p. 175. Trains Crafting (another skill if already trained, by the overlap rule), the alchemist class
+# DC, and alchemical bombs (the bomb group’s martial weapons), and grants Quick Alchemy (its two options, as the
+# alchemist’s) and the Throw Versatile Vial actions. Refused to an alchemist. The four versatile vials are the maximum
+# of the pool `versatile-vials`, built full and refilled at daily preparations; the pool does not refill during the
+# day, and with several sources of vials the highest number is the maximum. Not declared: the four more formulas,
+# which the host keeps.
+id: alchemist-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: attribute
+  attribute: intelligence
+  minimum: 2
+- kind: not
+  requirement:
+    kind: class
+    class: alchemist
+grants:
+- kind: proficiency
+  value: crafting
+- kind: feature
+  value: alchemical-bomb-training
+  answers:
+    alchemistBombGroup:
+    - bomb
+- kind: action
+  value: quick-alchemy-create-consumable
+- kind: action
+  value: quick-alchemy-create-consumable-powerful
+- kind: action
+  value: quick-alchemy-quick-vial
+- kind: feature
+  value: versatile-vial-throws
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: alchemist
+  rank: trained
+effects:
+- kind: modify
+  fact: resourceMaximum
+  key: versatile-vials
+  type: item
+  value: 4
+category: archetype
+presentation:
+  name: Alchemist Dedication
+  slug: alchemist-dedication
+  description: |-
+    You put your alchemical interest into practice. You become trained in alchemical bombs, the alchemist class DC, and Crafting; if you were already trained in Crafting, you instead become trained in a skill of your choice.
+
+    You gain the Quick Alchemy benefits, creating up to 4 versatile vials during your daily preparations. Add the formulas for four additional common alchemical items to your formula book, in addition to those you gain from Alchemical Crafting.

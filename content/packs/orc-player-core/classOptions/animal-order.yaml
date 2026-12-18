@@ -1,0 +1,28 @@
+# Player Core p. 125. Trains Athletics (another skill if already trained, by the overlap rule), and grants Animal
+# Companion, whose companion the feat’s own choice names, the order spell heal animal, and Shield Block (every druid
+# gains it at 1st level; it rides here because a class takes no grants). Not declared: the order's anathema.
+id: animal-order
+grants:
+- kind: proficiency
+  value: athletics
+- kind: feat
+  value: animal-companion
+- kind: spell
+  value: heal-animal
+- kind: feat
+  value: shield-block
+class: druid
+choice: druidicOrder
+presentation:
+  name: Animal
+  slug: animal-order
+  description: |-
+    You have a strong connection to beasts, always feeling like you understood them (and they you) better than your own people. You stand for the animals of nature, a powerful animal companion at your side.
+
+    **Order Skill** Athletics
+
+    **Druid Feat** Animal Companion
+
+    **Order Spell** *heal animal*
+
+    **Anathema** Commit wanton cruelty to animals or kill animals unnecessarily. (This doesn’t prevent you from defending yourself against animals or killing them cleanly for food).

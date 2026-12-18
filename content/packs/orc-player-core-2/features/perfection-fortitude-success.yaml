@@ -1,0 +1,26 @@
+# Player Core 2 pp. 117. The success upgrade of the Fortitude save chosen with the path to perfection or the second path
+# to perfection (master proficiency is the class option's row).
+id: perfection-fortitude-success
+level: 7
+traits:
+- monk
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - fortitude
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Perfection of Fortitude
+  slug: perfection-fortitude-success
+  description: |-
+    When you roll a success on a Fortitude save, you get a critical success instead.

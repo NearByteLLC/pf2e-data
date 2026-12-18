@@ -1,0 +1,36 @@
+# Player Core 2 p. 180; the basic spellcasting benefits are on p. 173. Adds a 1st-rank slot to the oracle archetype's
+# source at 4th level, a 2nd-rank slot at 6th, and a 3rd-rank slot at 8th, and one spell to its repertoire with each new
+# rank. Not declared: the signature spell.
+id: basic-oracle-spellcasting
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: oracle-dedication
+spellcasting:
+  extend:
+    source: oracle-dedication
+    slots:
+    - level: 4
+      rank: 1
+      count: 1
+    - level: 6
+      rank: 2
+      count: 1
+    - level: 8
+      rank: 3
+      count: 1
+    repertoire:
+    - level: 4
+      count: 1
+    - level: 6
+      count: 1
+    - level: 8
+      count: 1
+category: archetype
+presentation:
+  name: Basic Oracle Spellcasting
+  slug: basic-oracle-spellcasting
+  description: |-
+    You gain the basic spellcasting benefits. When you gain a spell slot of a new rank from the oracle archetype, add a common divine spell or another divine spell you have learned or discovered (including the granted spells associated with your mystery) to your repertoire, of that spell rank.

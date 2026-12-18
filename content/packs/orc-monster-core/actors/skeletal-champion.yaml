@@ -1,0 +1,105 @@
+# generated
+# Monster Core p. 312. Printed statistics; what no member carries is in the description as the printed line.
+id: skeletal-champion
+level: 2
+traits:
+- skeleton
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 1
+  intelligence: -1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 19
+  fortitude: 5
+  reflex: 10
+  will: 6
+  acrobatics: 8
+  athletics: 8
+  intimidation: 7
+speedFeet: 25
+maximumHitPoints: 25
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: chain-mail
+  definition:
+    packId: orc-player-core
+    id: chain-mail
+  placement:
+    kind: worn
+- key: lance
+  definition:
+    packId: orc-player-core
+    id: lance
+  placement:
+    kind: stowed
+- key: longsword
+  definition:
+    packId: orc-player-core
+    id: longsword
+  placement:
+    kind: held
+    hands:
+    - 0
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 5
+- type: electricity
+  value: 5
+- type: fire
+  value: 5
+- type: piercing
+  value: 5
+- type: slashing
+  value: 5
+strikes:
+- key: longsword
+  weapon: longsword
+  attackModifier: 10
+  damageModifier: 4
+- key: claw
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+- key: lance
+  weapon: lance
+  attackModifier: 10
+  damageModifier: 4
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+presentation:
+  name: Skeletal Champion
+  slug: skeletal-champion
+  description: |-
+    **AC** 21 with shield raised
+
+    **Items** steel shield (Hardness 5, HP 20, BT 10)

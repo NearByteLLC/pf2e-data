@@ -1,0 +1,45 @@
+# generated
+# Monster Core p. 96. Compsognathus.
+id: compsognathus-compsognathus-venom-affliction
+level: 0
+traits:
+- poison
+save: fortitude
+dc: 16
+maximumDuration:
+  kind: rounds
+  amount: 4
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Compsognathus Venom
+  slug: compsognathus-compsognathus-venom-affliction

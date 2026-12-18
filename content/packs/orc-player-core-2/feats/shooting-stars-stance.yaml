@@ -1,0 +1,24 @@
+# Player Core 2 p. 120. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants
+# its stance action, shooting-stars-stance-action, which carries the stance rule as far as the engine expresses it.
+id: shooting-stars-stance
+level: 2
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: monastic-weaponry
+grants:
+- kind: action
+  value: shooting-stars-stance-action
+category: class
+presentation:
+  name: Shooting Stars Stance
+  slug: shooting-stars-stance
+  description: |-
+    You enter a stance that lets you throw shuriken with lightning speed. While in this stance, you can use your monk feats or monk abilities that normally require unarmed attacks with shuriken instead.

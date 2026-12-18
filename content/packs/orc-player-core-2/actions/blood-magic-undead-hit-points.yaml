@@ -1,0 +1,38 @@
+# Player Core 2 p. 152. Stolen Life, one choice of the undead bloodline’s blood magic effect: temporary Hit Points
+# equal to the spell’s rank. A free action offered to the sorcerer after Casting a Spell that is a sorcerous gift
+# spell cast from a spell slot or a bloodline spell cast with a Focus Point, on the sorcerer. The effect is offered
+# after the cast and not chosen before the spell resolves.
+id: blood-magic-undead-hit-points
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [harm, see-the-unseen, bind-undead, talking-corpse, invoke-spirits, vampiric-exsanguination, execute, canticle-of-everlasting-grief, wails-of-the-damned]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [undeaths-blessing, drain-life, grasping-grave]
+target:
+  kind: self
+  count: 1
+effects:
+- kind: temporaryHitPoints
+  amount:
+    of: eventRank
+    minimum: 1
+presentation:
+  name: Blood Magic—Stolen Life (Temporary Hit Points)
+  slug: blood-magic-undead-hit-points

@@ -1,0 +1,46 @@
+# Player Core 2 p. 262. Carried for spell lists, builds, and its stat-block text: the cast reports `aberrant-whispers`
+# to the host, which runs the spell.
+id: aberrant-whispers
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- auditory
+- concentrate
+- focus
+- mental
+- sorcerer
+cast:
+  variants:
+  - actions: 1
+  - actions: 2
+  - actions: 3
+duration:
+  kind: rounds
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: aberrant-whispers
+presentation:
+  name: Aberrant Whispers
+  slug: aberrant-whispers
+  description: |-
+    **Targets** each foe in the area; **Area** 5-foot emanation or more
+
+    You utter phrases in an unknown tongue, assaulting the minds of those nearby. Each target must attempt a Will save. Regardless of the result of its save, each target is then temporarily immune for 1 minute. For each additional action you use when Casting the Spell, increase the emanation’s radius by 5 feet.
+
+    **Success** The target is unaffected.
+
+    **Failure** The target is stupefied 2.
+
+    **Critical Failure** The target is confused.
+
+    **Heightened (+3)** The initial radius increases by 5 feet.

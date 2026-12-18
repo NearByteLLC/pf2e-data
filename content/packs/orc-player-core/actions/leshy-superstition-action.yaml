@@ -1,0 +1,27 @@
+# Player Core p. 68. A +1 circumstance bonus to the pending save; a spell's save is magical.
+id: leshy-superstition-action
+cost:
+  kind: reaction
+traits:
+- leshy
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventMagical
+    is: true
+target:
+  kind: self
+  count: 1
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+presentation:
+  name: Leshy Superstition
+  slug: leshy-superstition-action
+  description: |-
+    **Trigger** You attempt a saving throw against a spell or magical effect, but haven’t rolled yet.
+
+    You notice spirits that inhabit objects, learning which bring good fortune and which are unlucky. You focus on the power of a lucky object, granting you a +1 circumstance bonus to your saving throw against the triggering effect.

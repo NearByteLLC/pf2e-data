@@ -1,0 +1,54 @@
+# Player Core 2 p. 284. A moderate crystal shards, an alchemical bomb of level 4; its alchemical, consumable, bomb,
+# splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
+# that adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
+# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. The bleed
+# the crystals cause is a bleed component, which the engine gains as persistent damage. Not declared: the Speed
+# penalty while the bleeding lasts and the Interact action that removes the crystals. Its +1 item bonus to attack
+# rolls is the weapon’s `attackItemBonus`.
+id: moderate-crystal-shards
+category: weapon
+level: 4
+price:
+  gold: 16
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 1
+    damageType: bleed
+  - damage:
+      count: 4
+      sides: 1
+    damageType: piercing
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 1
+traits:
+- thrown
+labels:
+- alchemical
+- bomb
+- consumable
+- earth
+- splash
+presentation:
+  name: Moderate Crystal Shards
+  slug: moderate-crystal-shards
+  description: |-
+    This flask holds a pressurized red-brown gas flecked with bits of sublimated crystal. You gain the listed item bonus to attack rolls. When the bomb explodes, it deals the listed piercing damage and piercing splash damage as the mixture suddenly turns into solid crystals flying at high speeds. On a hit, the target takes 1 persistent bleed damage from the crystals embedded in its flesh. As long as the bleed damage persists, the target also takes a –5-foot penalty to its speed. The target can spend an Interact action to remove the crystals, reducing the DC to stop the bleeding.
+
+    The item bonus is +1. The bomb deals 2d4 piercing damage and 4 piercing splash damage.

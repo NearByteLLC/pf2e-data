@@ -1,0 +1,36 @@
+# Player Core 2 p. 264. Carried for spell lists, builds, and its stat-block text: the cast reports `elemental-toss` to
+# the host, which runs the spell.
+id: elemental-toss
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- attack
+- focus
+- manipulate
+- sorcerer
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: elemental-toss
+presentation:
+  name: Elemental Toss
+  slug: elemental-toss
+  description: |-
+    With a flick of your wrist, you fling a chunk of your elemental matter at your foe. Make a ranged spell attack roll, dealing 1d8 damage on a success and double damage on a critical success. This spell deals damage according to your elemental influence (for instance, slashing for air or fire for fire) and has your element’s trait.
+
+    **Heightened (+1)** The damage increases by 1d8.

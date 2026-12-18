@@ -1,0 +1,47 @@
+# Monster Core p. 359. A Strike names this ability in its `riders`. Declared: a free action offered to the monster after
+# a hit with a Strike that names Improved Knockdown, which makes Knockdown's Trip check (Athletics against Reflex DC, trip
+# tag) against the creature hit, with no multiple attack penalty taken or added. Not declared: Trip's size limit.
+id: improved-knockdown
+cost:
+  kind: free
+trigger:
+  event: hit
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventStrike
+      where:
+        kind: strikeRider
+        action: improved-knockdown
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: athletics
+  defense: reflex
+  tag: trip
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: prone
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: bludgeoning
+  success:
+  - kind: applyCondition
+    condition: prone
+  criticalFailure:
+  - kind: applyCondition
+    condition: prone
+    recipient: actor
+presentation:
+  name: Improved Knockdown
+  slug: improved-knockdown
+  description: |-
+    The monster can use Knockdown as a free action triggered by a hit with its initial attack.

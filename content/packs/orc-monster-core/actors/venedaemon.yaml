@@ -1,0 +1,172 @@
+# generated
+# Monster Core p. 73. Printed statistics; what no member carries is in the description as the printed line.
+id: venedaemon
+level: 5
+traits:
+- daemon
+- fiend
+- unholy
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 5
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 9
+  reflex: 11
+  will: 14
+  acrobatics: 13
+  arcana: 16
+  deception: 12
+  occultism: 14
+  religion: 13
+  lore:
+  - subject: Scribing
+    value: 14
+speedFeet: 25
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: smellMagic
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- chthonian
+- daemonic
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- requian
+immunities:
+- effectTrait: death
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: tentacle
+  attackModifier: 13
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: venedaemon-smell-magic
+- kind: action
+  value: venedaemon-residual-force
+- kind: feature
+  value: venedaemon-soul-spell
+- kind: action
+  value: venedaemon-twisted-whispers
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: arcane-spontaneous
+  tradition: arcane
+  type: spontaneous
+  dc: 22
+  cantripRank: 3
+  slots:
+  - rank: 3
+    count: 3
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: levitate
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: blazing-bolt
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 22
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+presentation:
+  name: Venedaemon
+  slug: venedaemon

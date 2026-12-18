@@ -1,0 +1,16 @@
+# Player Core p. 171. A frightened creature is off-guard to the rogue's attacks.
+id: dread-striker
+level: 4
+traits:
+- rogue
+effects:
+- kind: treatAsOffGuard
+  when:
+    kind: targetCondition
+    condition: frightened
+category: class
+presentation:
+  name: Dread Striker
+  slug: dread-striker
+  description: |-
+    You capitalize on your enemies’ fear to slip past their defenses. Any creature that has the frightened condition is also off-guard against your attacks.

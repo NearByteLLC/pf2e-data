@@ -1,0 +1,23 @@
+# Player Core 2 p. 79. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared.
+id: dragons-rage-breath
+level: 6
+traits:
+- barbarian
+- concentrate
+- rage
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: barbarian
+  - kind: feat
+    feat: barbarian-dedication
+- kind: classOption
+  classOption: dragon-instinct
+category: class
+presentation:
+  name: Dragon’s Rage Breath
+  slug: dragons-rage-breath
+  description: |-
+    **Frequency** once per 10 minutes You breathe deeply and exhale powerful energy in a 30-foot cone, dealing 1d6 damage per level to each creature in the area with a basic Reflex save against your class DC. The damage type matches your instinct’s dragon breath, and this action gains the trait of your dragon instinct’s tradition.

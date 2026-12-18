@@ -1,0 +1,88 @@
+# generated
+# Monster Core p. 262. Printed statistics; what no member carries is in the description as the printed line.
+id: phantom-knight
+level: 4
+traits:
+- uncommon
+- ethereal
+- incorporeal
+- phantom
+- spirit
+attributes:
+  strength: -5
+  dexterity: 4
+  constitution: 0
+  intelligence: 0
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 13
+  armorClass: 21
+  fortitude: 8
+  reflex: 12
+  will: 13
+  intimidation: 12
+speedFeet: 0
+speeds:
+  fly: 25
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- bleed
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+resistances:
+- type: all
+  value: 3
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  nonMagicalMultiplier: 2
+strikes:
+- key: phantom-sword
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - finesse
+  - magical
+  - versatile:
+    - piercing
+- key: phantom-bow
+  attackModifier: 14
+  rangeIncrementFeet: 120
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - deadly: d10
+  - magical
+grants:
+- kind: action
+  value: phantom-knight-walk-the-ethereal-line
+- kind: feature
+  value: phantom-knight-susceptible-to-death
+- kind: feature
+  value: phantom-knight-phantom-touch
+presentation:
+  name: Phantom Knight
+  slug: phantom-knight
+  description: |-
+    **Saves** –1 status penalty to all saves vs. death effects
+
+    **Ranged** [one-action] phantom bow +14 (deadly d10, magical, range increment 120 feet, volley 30 feet), **Damage** 1d8+5 piercing

@@ -1,0 +1,33 @@
+# Player Core 2 p. 262. Carried for spell lists, builds, and its stat-block text: the cast reports `angelic-wings` to
+# the host, which runs the spell.
+id: angelic-wings
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- light
+- manipulate
+- sorcerer
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: rounds
+  amount: 3
+effects:
+- kind: reportInformation
+  topic: angelic-wings
+presentation:
+  name: Angelic Wings
+  slug: angelic-wings
+  description: |-
+    Wings of pure light spread out from your back, granting you a fly Speed equal to your Speed. Your wings cast bright light in a 30-foot radius. When this spell’s duration would end, if you’re still flying, you float to the ground, as *gentle landing*.
+
+    **Heightened (5th)** The duration increases to 1 minute.

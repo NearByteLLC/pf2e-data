@@ -1,0 +1,39 @@
+# Player Core p. 362. The engine reports the casting to the host, which runs the effect. The heightened Bulk limits are the host's.
+id: telekinetic-hand
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- occult
+traits:
+- cantrip
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet:
+  of: castRank
+  steps:
+  - from: 5
+    value: 60
+  otherwise: 30
+target:
+  kind: object
+  count: 1
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: telekinetic-hand
+presentation:
+  name: Telekinetic Hand
+  slug: telekinetic-hand
+  description: |-
+    You create a floating, magical hand, either invisible or ghostlike, that grasps the target object and levitates it slowly up to 20 feet in any direction. When you Sustain the spell, you can move the object an additional 20 feet. If the object is in the air when the spell ends, the object falls.
+
+    **Heightened (3rd)** You can target an unattended object with a Bulk of 1 or less.
+
+    **Heightened (5th)** The range increases to 60 feet, and you can target an unattended object with a Bulk of 1 or less.
+
+    **Heightened (7th)** The range increases to 60 feet, and you can target an unattended object with a Bulk of 2 or less.

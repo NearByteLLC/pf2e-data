@@ -1,0 +1,43 @@
+# Player Core 2 p. 52. A rare background. Low-light vision, or darkvision for a character who already has low-light
+# vision (the same upgrade the changeling heritage declares), and imprecise scent within 30 feet.
+id: feral-child
+traits:
+- rare
+choices:
+- name: feralChildBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - strength
+  - dexterity
+  - constitution
+grants:
+- kind: sense
+  value: lowLightVision
+  acuity: precise
+  upgrade:
+    when:
+      kind: sense
+      minimumLight: lowLight
+    sense: darkvision
+- kind: feat
+  value: forager
+effects:
+- kind: grantSense
+  sense: scent
+  acuity: imprecise
+  rangeFeet: 30
+boosts: []
+skills:
+- nature
+- survival
+presentation:
+  name: Feral Child
+  slug: feral-child
+  description: |-
+    You spent your youth in the wilderness, living close to or perhaps raised by animals. You have a close, mystical connection with these animals and gained certain abilities from them, though this limited your well-roundedness in mental pursuits.
+
+    Choose one attribute boost. It must be to Strength, Dexterity, or Constitution.
+
+    You are trained in Nature and Survival. You gain low-light vision (or darkvision if you already had low-light vision), imprecise scent with a range of 30 feet, and the Forager skill feat.

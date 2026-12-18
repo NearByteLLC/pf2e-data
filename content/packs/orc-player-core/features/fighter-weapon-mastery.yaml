@@ -1,0 +1,32 @@
+# Player Core p. 139.
+id: fighter-weapon-mastery
+level: 5
+traits:
+- fighter
+choices:
+- name: fighterWeaponMasteryGroup
+  kind: weaponGroup
+proficiencyIncreases:
+- level: 5
+  weaponGroup:
+    choice: fighterWeaponMasteryGroup
+    categories:
+    - simple
+    - martial
+    - unarmed
+  rank: master
+- level: 5
+  weaponGroup:
+    choice: fighterWeaponMasteryGroup
+    categories:
+    - advanced
+  rank: expert
+grants:
+- kind: criticalSpecialization
+  value: fighter-weapon-mastery
+  minimumRank: master
+presentation:
+  name: Fighter Weapon Mastery
+  slug: fighter-weapon-mastery
+  description: |-
+    Hours spent training with your preferred weapons, learning and developing new combat techniques, have made you particularly effective with your weapons of choice. Choose one weapon group. Your proficiency rank increases to master with the simple weapons, martial weapons, and unarmed attacks in that group, and to expert with the advanced weapons in that group. You gain access to the critical specialization effects (page 283) of all weapons and unarmed attacks for which you have master proficiency.

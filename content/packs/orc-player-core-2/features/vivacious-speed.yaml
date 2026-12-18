@@ -1,0 +1,28 @@
+# Player Core 2 p. 161. Half the status bonus to Speed, rounded down to 5 feet, without panache (5 feet at 3rd level, 10
+# at 11th, 15 at 19th), is declared here. The full bonus while the swashbuckler has panache (10 feet at 3rd level, then
+# 15, 20, 25, and 30 at 7th, 11th, 15th, and 19th) is part of the effect each style’s panache features record; both are
+# status bonuses, so the higher applies.
+id: vivacious-speed
+level: 3
+traits:
+- swashbuckler
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: status
+  value:
+    of: level
+    steps:
+    - from: 3
+      value: 5
+    - from: 11
+      value: 10
+    - from: 19
+      value: 15
+    otherwise: 0
+presentation:
+  name: Vivacious Speed
+  slug: vivacious-speed
+  description: |-
+    When you’ve made an impression, you move even faster than normal, darting about the battlefield with incredible speed. Increase the status bonus to your Speeds from stylish combatant to a +10-foot status bonus; this bonus increases by 5 feet at 7th, 11th, 15th, and 19th levels. When you don’t have panache, you still get half this status bonus to your Speed, rounded down to the nearest 5-foot increment.

@@ -1,0 +1,25 @@
+# Player Core 2 p. 123. Grants the clinging shadows stance qi spell as a focus spell of the qi spells source, which
+# raises the focus pool.
+id: clinging-shadows-initiate
+level: 8
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: qi-spells
+grants:
+- kind: spell
+  value: clinging-shadows-stance
+  source: qi-spells
+category: class
+presentation:
+  name: Clinging Shadows Initiate
+  slug: clinging-shadows-initiate
+  description: |-
+    You learn a mystical stance that transforms your qi into sticky smoke that shrouds your limbs. You gain the *clinging shadows* *stance* qi spell. While entering the stance is a qi spell, the shadow grasp attacks it grants are not, so you can use them as often as you like while in the stance.

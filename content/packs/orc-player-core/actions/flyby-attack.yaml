@@ -1,0 +1,22 @@
+# Player Core p. 208. The bird companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement. A Fly and then a talon Strike, skipped when no enemy is in reach. Not declared: a Strike at another
+# point along the flight, which would split one Fly in two; the host applies it.
+id: flyby-attack
+cost:
+  kind: actions
+  amount: 2
+subordinateActions:
+  steps:
+  - kind: specialMovement
+    mode: fly
+  - kind: strike
+    strike: talon
+    mode: melee
+    targets:
+      kind: chosen
+    optional: true
+presentation:
+  name: Flyby Attack
+  slug: flyby-attack
+  description: |-
+    The bird Flies and makes a talon Strike at any point along the way.

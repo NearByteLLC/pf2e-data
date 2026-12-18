@@ -1,0 +1,43 @@
+# Player Core p. 69. Replaces the seedpod Strike with one whose critical rider also deals 1d4 persistent piercing damage.
+id: thorned-seedpod
+level: 9
+traits:
+- leshy
+prerequisites:
+- kind: trait
+  trait: leshy
+- kind: feat
+  feat: seedpod
+strikes:
+- key: seedpod
+  replace: true
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  rangeIncrementFeet: 30
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+  criticalEffects:
+  - kind: modify
+    fact: speed
+    key: all
+    type: circumstance
+    value: -10
+  - kind: persistentDamage
+    damage:
+      count: 1
+      sides: 4
+    damageType: piercing
+  criticalEffectsDuration:
+    kind: untilStartOfTurn
+  criticalSpecialization: false
+category: ancestry
+presentation:
+  name: Thorned Seedpod
+  slug: thorned-seedpod
+  description: |-
+    **Prerequisites** Seedpod
+
+    When your seedpods strike a felling blow, they burst into viciously thorny vines. When you critically succeed at a seedpod Strike, vines twist and stab your foe, dealing 1d4 persistent piercing damage.

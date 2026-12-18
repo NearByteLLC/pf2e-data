@@ -1,0 +1,21 @@
+# Player Core p. 44. Frightened drops by 1 more at the end of the turn.
+id: dwarven-doughtiness
+level: 1
+traits:
+- dwarf
+prerequisites:
+- kind: trait
+  trait: dwarf
+trigger:
+  event: turnEnd
+  timing: after
+effects:
+- kind: changeConditionValue
+  condition: frightened
+  delta: -1
+category: ancestry
+presentation:
+  name: Dwarven Doughtiness
+  slug: dwarven-doughtiness
+  description: |-
+    You are naturally calm and collected in the face of imminent danger. At the end of your turn, reduce your frightened condition by 2 instead of 1.

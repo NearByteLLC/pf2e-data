@@ -1,0 +1,84 @@
+# Player Core 2 p. 165. A melee Strike with an agile or finesse weapon or unarmed attack; if it hits and deals damage the
+# target is off-guard until the end of the swashbuckler’s next turn. The action is usable only while the swashbuckler has
+# panache, and as a finisher it ends panache (every panache effect, by its exclusive group) and withholds every action
+# with the attack trait until the end of the turn. Its Strike deals the finisher’s precision dice (2d6, and 3d6, 4d6, 5d6,
+# and 6d6 at 5th, 9th, 13th, and 17th level) in the weapon’s damage type, doubled on a critical hit, in place of Precise
+# Strike’s flat damage, which the referenced `finisher-underway` keeps off the Strike.
+id: unbalancing-finisher-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- finisher
+- swashbuckler
+target:
+  kind: enemy
+  count: 1
+requirements:
+- kind: activeEffect
+  group: panache
+duration:
+  kind: untilEndOfTurn
+withholds:
+  traits:
+  - attack
+afterSteps:
+- kind: removeEffect
+  group: panache
+- kind: removeEffect
+  source: finisher-underway#lasting#0
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: finisher-underway
+  - kind: strike
+    select:
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: any
+          requirements:
+          - kind: strikeTrait
+            is: agile
+          - kind: strikeTrait
+            is: finesse
+    mode: melee
+    targets:
+      kind: chosen
+    additionalDamage:
+      dice:
+        of: level
+        steps:
+        - from: 1
+          value: 2
+        - from: 5
+          value: 3
+        - from: 9
+          value: 4
+        - from: 13
+          value: 5
+        - from: 17
+          value: 6
+        otherwise: 2
+      sides: 6
+      category: precision
+    outcomesRequire: damageDealt
+    outcomes:
+      criticalSuccess:
+      - kind: applyCondition
+        condition: off-guard
+        duration:
+          kind: untilEndOfNextTurn
+      success:
+      - kind: applyCondition
+        condition: off-guard
+        duration:
+          kind: untilEndOfNextTurn
+presentation:
+  name: Unbalancing Finisher
+  slug: unbalancing-finisher-action
+  description: |-
+    You attack with a flashy assault that leaves your target off balance. Make a melee Strike. If you hit and deal damage, the target is off-guard until the end of your next turn.

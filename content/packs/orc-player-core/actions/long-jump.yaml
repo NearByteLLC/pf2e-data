@@ -1,0 +1,39 @@
+# Player Core p. 235. An Athletics action (untrained): a Stride, then a Leap that a DC 15 Athletics check precedes,
+# failed without a roll when the Stride moved less than 10 feet. A success or critical success Leaps as many feet as the
+# check's result, rounded down to 5 feet and capped at the land Speed (`maxFeet: result`); a failure is the ordinary
+# Leap, and a critical failure the ordinary Leap and then prone.
+id: long-jump
+cost:
+  kind: actions
+  amount: 2
+traits:
+- move
+subordinateActions:
+  steps:
+  - kind: stride
+  - kind: leap
+    check:
+      purpose: jump
+      statistic: athletics
+      dc: 15
+      afterStrideFeet: 10
+      reach:
+        criticalSuccess:
+          maxFeet: result
+        success:
+          maxFeet: result
+      outcomes:
+        criticalFailure:
+        - kind: applyCondition
+          condition: prone
+presentation:
+  name: Long Jump
+  slug: long-jump
+  description: |-
+    You Stride, then attempt a DC 15 Athletics check to make a long jump in the direction you were Striding. If you didn’t Stride at least 10 feet, you automatically fail your check. The GM might increase or decrease this DC depending on the situation.
+
+    **Success** You Leap up to a distance equal to your check result rounded down to the nearest 5 feet. You can’t jump farther than your land Speed.
+
+    **Failure** You make a normal horizontal Leap.
+
+    **Critical Failure** You make a normal horizontal Leap, then fall and land prone.

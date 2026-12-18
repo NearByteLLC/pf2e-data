@@ -1,0 +1,97 @@
+# generated
+# Monster Core p. 347. Printed statistics; what no member carries is in the description as the printed line.
+id: weretiger
+level: 4
+size: large
+traits:
+- beast
+- human
+- humanoid
+- werecreature
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 3
+  intelligence: 0
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 11
+  armorClass: 21
+  fortitude: 11
+  reflex: 13
+  will: 9
+  acrobatics: 11
+  athletics: 12
+  deception: 7
+  society: 10
+  stealth: 11
+speedFeet: 25
+maximumHitPoints: 75
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+materialWeaknesses:
+- material: silver
+  amount: 5
+strikes:
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - weretiger-curse-of-the-weretiger
+  - grab
+- key: claw
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  riders:
+  - rend
+grants:
+- kind: feature
+  value: weretiger-tiger-empathy
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: weretiger-change-shape
+- kind: action
+  value: weretiger-curse-of-the-weretiger
+- kind: feature
+  value: weretiger-moon-frenzy
+- kind: action
+  value: weretiger-pounce
+- kind: action
+  value: rend
+  parameters:
+    damage:
+    - damageType: slashing
+      damage:
+        count: 2
+        sides: 4
+        flat: 7
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Weretiger
+  slug: weretiger
+  description: |-
+    **Languages** tiger empathy
+
+    **Rend** [one-action] claw

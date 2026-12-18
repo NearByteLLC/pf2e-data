@@ -1,0 +1,26 @@
+# Player Core p. 253. Breath Control's second binding: a successful save against an inhaled effect becomes a critical
+# success.
+id: breath-control-success
+level: 1
+traits:
+- general
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - inhaled
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Breath Control (Success)
+  slug: breath-control-success
+  description: |-
+    If you roll a success on a saving throw against an inhaled threat, you get a critical success instead.

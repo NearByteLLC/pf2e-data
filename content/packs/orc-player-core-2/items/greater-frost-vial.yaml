@@ -1,0 +1,49 @@
+# Player Core 2 p. 285. A greater frost vial, an alchemical bomb of level 11; its alchemical, consumable, bomb,
+# splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
+# that adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
+# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. Not
+# declared: the status penalty to Speeds a hit causes. Its +2 item bonus to attack rolls is the weapon’s
+# `attackItemBonus`.
+id: greater-frost-vial
+category: weapon
+level: 11
+price:
+  gold: 250
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 3
+    sides: 6
+  damageType: cold
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 3
+      sides: 1
+    damageType: cold
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 2
+traits:
+- thrown
+labels:
+- alchemical
+- bomb
+- cold
+- consumable
+- splash
+presentation:
+  name: Greater Frost Vial
+  slug: greater-frost-vial
+  description: |-
+    The bright blue liquid reagents in this vial rapidly absorb heat when exposed to air. A frost vial deals the listed cold damage and cold splash damage. On a hit, the target takes a status penalty to its Speeds until the end of its next turn. Many types of frost vial also grant an item bonus to attack rolls.
+
+    You gain a +2 item bonus to attack rolls. The bomb deals 3d6 cold damage and 3 cold splash damage, and the target takes a –10-foot penalty.

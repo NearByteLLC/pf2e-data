@@ -1,0 +1,43 @@
+# Player Core 2 p. 278. A specific magic armor: full plate, with the base item’s profile.  Not declared: its
+# fundamental runes (+2 greater resilient), because the pack carries no rune definitions (they are GM Core's), so the
+# item bonus to attack or AC, its extra damage dice or saving throw bonus, and any property rune are missing from the
+# profile, which is the base item's; the dragonhide it is made of, whose grade the entry does not print; and the
+# Dragon Breath activation (a cone whose damage and save follow the dragon’s tradition).
+id: dragonplate
+category: armor
+level: 16
+price:
+  gold: 10000
+bulk: '4'
+usage:
+  kind: worn
+armor:
+  category: heavy
+  armorClassBonus: 6
+  dexterityCap: 0
+  checkPenalty: 3
+  strengthThreshold: 4
+  speedPenaltyFeet: 10
+  group: plate
+traits:
+- bulwark: 3
+labels:
+- uncommon
+- invested
+- magical
+presentation:
+  name: Dragonplate
+  slug: dragonplate
+  description: |-
+    This suit of *+2 greater resilient dragonhide full plate* makes you look like a fearsome dragon. The armor comes in many different varieties depending on the type of dragon from which it’s made, though they usually conform to the four magical traditions.
+
+    **Activate—Dragon Breath** (two actions; manipulate) **Frequency** once per day; **Effect** You unleash a 15-foot cone of energy with a damage type and saving throw corresponding to the tradition of the dragon used to make the armor (shown on the table below). The cone deals 14d6 damage; each creature in the area must attempt a DC 36 basic saving throw.
+
+    **Craft Requirements** The initial raw materials must include 1,250 gp of dragonhide.
+
+    | Dragon Tradition | Damage |
+    | --- | --- |
+    | Arcane | Force (Reflex) |
+    | Divine | Spirit (Reflex) |
+    | Occult | Mental (Will) |
+    | Primal | Poison (Fortitude) |

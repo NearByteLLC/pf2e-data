@@ -1,0 +1,163 @@
+# generated
+# Monster Core p. 118. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-fortune-dragon
+level: 14
+size: huge
+traits:
+- arcane
+- dragon
+attributes:
+  strength: 7
+  dexterity: 7
+  constitution: 6
+  intelligence: 8
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 24
+  armorClass: 36
+  fortitude: 24
+  reflex: 27
+  will: 24
+  acrobatics: 27
+  arcana: 28
+  athletics: 27
+  crafting: 28
+  diplomacy: 24
+  thievery: 27
+  lore:
+  - subject: Accounting
+    value: 28
+  - subject: Mercantile
+    value: 28
+speedFeet: 70
+speeds:
+  fly: 140
+maximumHitPoints: 230
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: dwarven
+immunities:
+- condition: drained
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 27
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 13
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 25
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 13
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: adult-fortune-dragon-aura-of-disruption
+- kind: action
+  value: adult-fortune-dragon-capture-spell
+- kind: action
+  value: adult-fortune-dragon-disruptive-breath
+- kind: action
+  value: adult-fortune-dragon-draconic-frenzy
+- kind: feature
+  value: adult-fortune-dragon-draconic-momentum
+- kind: action
+  value: adult-fortune-dragon-share-the-wealth
+- kind: action
+  value: adult-fortune-dragon-treasure-dive
+- kind: feature
+  value: saves-vs-arcane-status-2
+spellcasting:
+- key: arcane-spontaneous
+  tradition: arcane
+  type: spontaneous
+  dc: 36
+  attack: 28
+  cantripRank: 7
+  slots:
+  - rank: 7
+    count: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: slither
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: warp-mind
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+presentation:
+  name: Adult Fortune Dragon
+  slug: adult-fortune-dragon

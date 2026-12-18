@@ -1,0 +1,51 @@
+# Player Core 2 p. 9. Uncommon. The language of catfolk and the language of giants on the printed list are excluded:
+# each is a setting language with a slot (eng/setting-terms.yaml), and a language choice takes language definitions.
+# Land on Your Feet halves falling damage; that the catfolk does not land prone is left to the host.
+id: catfolk
+traits: &id001
+- catfolk
+- humanoid
+creatureTraits: *id001
+hitPoints: 8
+size: medium
+speedFeet: 25
+boosts:
+- dexterity
+- charisma
+flaws:
+- wisdom
+languages:
+- common
+choices:
+- name: catfolkFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: catfolkLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - elven
+  - fey
+  - gnomish
+  - goblin-language
+  - halfling-language
+  - iruxi-language
+senses:
+- kind: lowLightVision
+  acuity: precise
+effects:
+- kind: modify
+  fact: fallDistance
+  mode: scale
+  value: half
+presentation:
+  name: Catfolk
+  slug: catfolk

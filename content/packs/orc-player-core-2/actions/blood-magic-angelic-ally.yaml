@@ -1,0 +1,51 @@
+# Player Core 2 p. 150. Divine Aura, one choice of the angelic bloodline’s blood magic effect: a +1 status bonus to a
+# target’s saving throws for 1 round. A free action offered to the sorcerer after Casting a Spell that is a sorcerous
+# gift spell cast from a spell slot or a bloodline spell cast with a Focus Point, for each ally the spell reached. The
+# effect is offered after the cast and not chosen before the spell resolves.
+id: blood-magic-angelic-ally
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [heal, spiritual-armament, holy-light, divine-wrath, divine-immolation, blessed-boundary, divine-decree, moment-of-renewal, foresight]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [angelic-halo, angelic-wings, celestial-brand]
+target:
+  kind: ally
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: status
+    value: 1
+  - kind: modify
+    fact: reflex
+    type: status
+    value: 1
+  - kind: modify
+    fact: will
+    type: status
+    value: 1
+presentation:
+  name: Blood Magic—Divine Aura (Ally)
+  slug: blood-magic-angelic-ally

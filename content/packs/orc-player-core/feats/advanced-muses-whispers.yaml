@@ -1,0 +1,30 @@
+# Player Core p. 216. Grants a bard feat of at most half the level at which this feat is taken, and the feat's level
+# prerequisites read that halved level; each selection grants another.
+id: advanced-muses-whispers
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-muses-whispers
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  prerequisiteLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - bard
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Muse’s Whispers
+  slug: advanced-muses-whispers
+  description: |-
+    You gain one bard feat. For the purpose of meeting its prerequisites, your bard level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another bard feat.

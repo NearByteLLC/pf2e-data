@@ -1,0 +1,34 @@
+# Player Core 2 p. 240. Carried for spell lists, builds, and its stat-block text: the cast reports `animated-assault` to
+# the host, which runs the spell.
+id: animated-assault
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 10
+duration:
+  kind: sustained
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: animated-assault
+presentation:
+  name: Animated Assault
+  slug: animated-assault
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You use your mind to manipulate unattended objects in the area, temporarily animating them to attack. The objects hover in the air, then hurl themselves at nearby creatures in a chaotic flurry of debris. This assault deals 2d10 bludgeoning damage (basic Reflex save) to each creature in the area. On subsequent rounds, the first time each round you Sustain this spell, it deals 1d10 bludgeoning damage (basic Reflex save) to each creature in the area.
+
+    **Heightened (+2)** The initial damage increases by 2d10, and the subsequent damage increases by 1d10.

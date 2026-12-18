@@ -1,0 +1,74 @@
+# generated
+# Monster Core p. 126. Printed statistics; what no member carries is in the description as the printed line.
+id: dragon-turtle
+level: 9
+size: huge
+traits:
+- amphibious
+- dragon
+attributes:
+  strength: 6
+  dexterity: 0
+  constitution: 4
+  intelligence: 2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 18
+  armorClass: 29
+  fortitude: 19
+  reflex: 15
+  will: 17
+  athletics: 21
+  diplomacy: 18
+  intimidation: 18
+  stealth: 13
+  survival: 17
+speedFeet: 20
+speeds:
+  swim: 30
+maximumHitPoints: 140
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: water-elemental-language
+immunities:
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 9
+- key: claw
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+grants:
+- kind: action
+  value: dragon-turtle-shell-block
+- kind: action
+  value: dragon-turtle-capsize
+- kind: action
+  value: dragon-turtle-conjure-storm
+- kind: action
+  value: dragon-turtle-draconic-frenzy
+- kind: action
+  value: dragon-turtle-tsunami
+presentation:
+  name: Dragon Turtle
+  slug: dragon-turtle

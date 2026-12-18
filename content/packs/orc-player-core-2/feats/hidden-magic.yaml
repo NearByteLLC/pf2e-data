@@ -1,0 +1,29 @@
+# Player Core 2 p. 219. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+id: hidden-magic
+level: 4
+traits:
+- archetype
+- skill
+prerequisites:
+- kind: feat
+  feat: vigilante-dedication
+- kind: any
+  requirements:
+  - kind: training
+    statistic: arcana
+    rank: expert
+  - kind: training
+    statistic: nature
+    rank: expert
+  - kind: training
+    statistic: occultism
+    rank: expert
+  - kind: training
+    statistic: religion
+    rank: expert
+category: archetype
+presentation:
+  name: Hidden Magic
+  slug: hidden-magic
+  description: |-
+    You’ve learned to hide the magical auras of your gear. During your daily preparations, you carefully tweak any or all of your magic items to appear non-magical. Objects adjusted in this way remain so until your next preparations. A spellcaster using *detect magic* or *read aura* must succeed at a Perception check against your Deception DC to see through your obfuscations.

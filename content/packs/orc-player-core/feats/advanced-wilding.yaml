@@ -1,0 +1,30 @@
+# Player Core p. 218. Grants a druid feat of at most half the level at which this feat is taken, and the feat's level
+# prerequisites read that halved level; each selection grants another.
+id: advanced-wilding
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-wilding
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  prerequisiteLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - druid
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Wilding
+  slug: advanced-wilding
+  description: |-
+    You gain one druid feat. For the purpose of meeting its prerequisites, your druid level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another druid feat.

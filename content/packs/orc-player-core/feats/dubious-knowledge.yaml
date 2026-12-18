@@ -1,0 +1,39 @@
+# Player Core p. 254. The prerequisite is training in any skill with Recall Knowledge (Arcana, Crafting, Lore,
+# Medicine, Nature, Occultism, Religion, Society). The engine runs none of it; the host applies the rule.
+id: dubious-knowledge
+level: 1
+traits:
+- general
+- skill
+prerequisites:
+- kind: any
+  requirements:
+  - kind: training
+    statistic: arcana
+    rank: trained
+  - kind: training
+    statistic: crafting
+    rank: trained
+  - kind: training
+    statistic: lore
+    rank: trained
+  - kind: training
+    statistic: medicine
+    rank: trained
+  - kind: training
+    statistic: nature
+    rank: trained
+  - kind: training
+    statistic: occultism
+    rank: trained
+  - kind: training
+    statistic: religion
+    rank: trained
+  - kind: training
+    statistic: society
+    rank: trained
+category: skill
+presentation:
+  name: Dubious Knowledge
+  slug: dubious-knowledge
+  description: You’re a treasure trove of information, but not all of it comes from reputable sources. When you fail (but don’t critically fail) a Recall Knowledge check using any skill, you learn the correct answer and an erroneous answer, but you don’t have any way to differentiate which is which. This can occur as knowing something is significant, but not whether it’s good or bad.

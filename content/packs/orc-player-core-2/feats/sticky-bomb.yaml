@@ -1,0 +1,20 @@
+# Player Core 2 p. 67. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# alchemist prerequisite also admits the alchemist dedication, whose class feat slots take alchemist feats.
+id: sticky-bomb
+level: 8
+traits:
+- additive
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+category: class
+presentation:
+  name: Sticky Bomb
+  slug: sticky-bomb
+  description: |-
+    You can mix in a sticky additive to an alchemical bomb to make its contents adhere and continue to deal damage. A creature hit by a sticky bomb also takes persistent damage equal to and of the same type as the bomb’s splash damage. Use the splash damage amount listed in the bomb’s stat block, even if you used an ability to change the splash damage dealt. If the bomb already deals persistent damage, combine the two amounts.

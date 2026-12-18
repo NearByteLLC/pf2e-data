@@ -1,0 +1,51 @@
+# Player Core p. 59. The jinxed halfling's curse: once a day, a Will save against the class DC for clumsy 1 or 2 for 1
+# minute. Not declared: the spell DC when it is higher than the class DC, that the halfling must see the target, and the
+# 24-hour immunity after a successful save.
+id: jinx
+cost:
+  kind: actions
+  amount: 2
+traits:
+- curse
+- occult
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+frequency:
+  period: day
+effects:
+- kind: requestSave
+  defense: will
+  classDc: true
+  criticalSuccess:
+    noEffect: true
+  success:
+    noEffect: true
+  failure:
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: minutes
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: minutes
+      amount: 1
+presentation:
+  name: Jinx
+  slug: jinx
+  description: |-
+    **Frequency** once per day
+
+    You can curse another creature with clumsiness. This curse has a range of 30 feet, and you must be able to see your target. The target gets a Will saving throw against your class DC or spell DC, whichever is higher.
+
+    **Success** The target is unaffected and temporarily immune for 24 hours.
+
+    **Failure** The target is clumsy 1 for 1 minute.
+
+    **Critical Failure** The target is clumsy 2 for 1 minute.

@@ -1,0 +1,22 @@
+# Player Core p. 139. The Perception mastery is the class's 7th-level proficiency row.
+id: battlefield-surveyor
+level: 7
+traits:
+- fighter
+trigger:
+  event: initiative
+  timing: before
+  filter:
+    kind: eventStatistic
+    in:
+    - perception
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+presentation:
+  name: Battlefield Surveyor
+  slug: battlefield-surveyor
+  description: |-
+    Whether taking stock of an enemy army or simply standing guard, you excel at observing your foes. Your proficiency rank for Perception increases to master. In addition, you gain a +2 circumstance bonus to Perception checks for initiative, making you faster to react during combat.

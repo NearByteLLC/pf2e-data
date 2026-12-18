@@ -1,0 +1,36 @@
+# Monster Core p. 360. The listed Strike names this action in its `riders` (the entry "Rend claw" puts `rend` on the claw
+# Strike), which is how the requirement finds "a Strike of the listed type". Parameter `damage`: that Strike's damage, as
+# its entry prints it. Declared: usable only when the monster's previous Strike this turn hit and was the listed Strike;
+# the Strike's damage again, with no roll to hit, to that Strike's target. Left to the host: that the Strike before it was
+# also the listed Strike, hit, and was against the same enemy (the engine records one previous Strike), and what the
+# listed Strike's damage adds beyond its printed components (a bonus from an effect on the monster).
+id: rend
+cost:
+  kind: actions
+  amount: 1
+parameters:
+- name: damage
+  kind: damage
+requirements:
+- kind: previousStrike
+  minimumDegree: success
+  where:
+    kind: strikeRider
+    action: rend
+target:
+  kind: creature
+  count: 1
+  from: previousStrike
+effects:
+- kind: damage
+  damage:
+    parameter: damage
+presentation:
+  name: Rend
+  slug: rend
+  description: |-
+    A Rend entry lists a Strike the monster has.
+
+    **Requirements** The monster hit the same enemy with two consecutive Strikes of the listed type in the same round.
+
+    **Effect** The monster automatically deals that Strike’s damage again to the enemy.

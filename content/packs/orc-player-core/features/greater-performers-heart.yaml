@@ -1,0 +1,26 @@
+# Player Core p. 100. The proficiency increase is the class's 17th-level row. Not declared: half damage on a failed Will save
+# against a damaging effect; the host applies it.
+id: greater-performers-heart
+level: 17
+traits:
+- bard
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Greater Performer’s Heart
+  slug: greater-performers-heart
+  description: |-
+    Your performances warp the mind and cause emotions to flower, and understanding how to do this also forges an incomparable understanding of your own mind. Your proficiency rank for Will saves increases to legendary. When you roll a critical failure on a Will save, you get a failure instead. When you fail a Will save against an effect that deals damage, you take half damage.

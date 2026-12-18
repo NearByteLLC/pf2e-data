@@ -1,0 +1,30 @@
+# Player Core 2 p. 243. Carried for spell lists, builds, and its stat-block text: the cast reports `countless-eyes` to
+# the host, which runs the spell.
+id: countless-eyes
+rank: 4
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: countless-eyes
+presentation:
+  name: Countless Eyes
+  slug: countless-eyes
+  description: |-
+    **Range** touch
+
+    Eyes form across the touched creature’s body, allowing it to see in all directions at once. The subject can’t be flanked for the spell’s duration. In addition, when the subject succeeds when Seeking, it critically succeeds instead.

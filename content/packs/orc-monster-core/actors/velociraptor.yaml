@@ -1,0 +1,62 @@
+# generated
+# Monster Core p. 96. Printed statistics; what no member carries is in the description as the printed line.
+id: velociraptor
+level: 1
+size: small
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 2
+  intelligence: -4
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 5
+  reflex: 7
+  will: 4
+  acrobatics: 8
+  athletics: 5
+  stealth: 6
+speedFeet: 40
+maximumHitPoints: 20
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - finesse
+- key: talon
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: action
+  value: velociraptor-leaping-charge
+- kind: feature
+  value: velociraptor-pack-attack
+presentation:
+  name: Velociraptor
+  slug: velociraptor
+  description: |-
+    **Skills** Athletics +5 (+8 jumping)

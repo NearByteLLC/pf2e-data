@@ -1,0 +1,176 @@
+# generated
+# Monster Core p. 112. Printed statistics; what no member carries is in the description as the printed line.
+id: young-diabolic-dragon
+level: 11
+size: large
+traits:
+- divine
+- dragon
+- unholy
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 6
+  intelligence: 2
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 23
+  reflex: 20
+  will: 21
+  acrobatics: 20
+  athletics: 24
+  deception: 20
+  diplomacy: 22
+  intimidation: 20
+  religion: 21
+  society: 19
+  thievery: 20
+  lore:
+  - settingSlot: devil-plane
+    value: 19
+  - subject: Legal
+    value: 21
+speedFeet: 50
+speeds:
+  fly: 120
+maximumHitPoints: 215
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- settingSlot: fire-elemental-language
+immunities:
+- fire
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 24
+  effectTraits:
+  - fire
+  - unholy
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+- key: claws
+  attackModifier: 24
+  effectTraits:
+  - fire
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - grab
+- key: tail
+  attackModifier: 22
+  effectTraits:
+  - fire
+  - unholy
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - magical
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - knockdown
+grants:
+- kind: feature
+  value: young-diabolic-dragon-smoke-vision
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 28
+- kind: action
+  value: young-diabolic-dragon-hells-sting
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: young-diabolic-dragon-diabolic-fire
+- kind: action
+  value: young-diabolic-dragon-draconic-frenzy
+- kind: feature
+  value: young-diabolic-dragon-draconic-momentum
+- kind: action
+  value: young-diabolic-dragon-hellfire-breath
+- kind: feature
+  value: saves-vs-divine-status-2
+- kind: action
+  value: grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 28
+  attack: 20
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+presentation:
+  name: Young Diabolic Dragon
+  slug: young-diabolic-dragon
+  description: |-
+    **Perception** smoke vision
+
+    **Frightful Presence** 90 feet, DC 28

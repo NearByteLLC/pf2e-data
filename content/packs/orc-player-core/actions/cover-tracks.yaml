@@ -1,0 +1,21 @@
+# Player Core p. 246. A Survival action (trained). Carried for its stat-block text: the action reports `cover-tracks` to
+# the host, which runs it. The clock cost is nominal: the activity lasts as long as the travel it is part of. Not
+# declared: the single action it is in an encounter.
+id: cover-tracks
+cost:
+  kind: clock
+  minutes: 10
+traits:
+- concentrate
+- exploration
+- move
+effects:
+- kind: reportInformation
+  topic: cover-tracks
+presentation:
+  name: Cover Tracks
+  slug: cover-tracks
+  description: |-
+    You cover your tracks, moving up to half your travel Speed. You don’t need to attempt a Survival check to cover your tracks, but anyone tracking you must succeed at a Survival check against your Survival DC if it is higher than the normal DC to Track.
+
+    In some cases, you might Cover Tracks in an encounter. In this case, Cover Tracks is a single action and doesn’t have the exploration trait.

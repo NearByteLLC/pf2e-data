@@ -1,0 +1,29 @@
+# generated
+# Monster Core p. 28. Aesra: the area, the damage, the basic save are declared.
+id: aesra-flaming-slash
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- fire
+- holy
+- manipulate
+area:
+  kind: cone
+  sizeFeet: 15
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 23
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 5
+      sides: 6
+presentation:
+  name: Flaming Slash
+  slug: aesra-flaming-slash
+  description: |-
+    The aesra sweeps their sword, creating a 15-foot cone of sacred flame that deals 5d6 fire damage with a DC 23 basic Reflex save.

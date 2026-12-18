@@ -1,0 +1,24 @@
+# Player Core 2 p. 125. A free action when initiative is rolled that uses one stance action the monk has.
+id: reflexive-stance-action
+cost:
+  kind: free
+traits:
+- monk
+trigger:
+  event: initiative
+  timing: after
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    select:
+      trait: stance
+presentation:
+  name: Reflexive Stance
+  slug: reflexive-stance-action
+  description: |-
+    **Trigger** You roll initiative.
+
+    You enter a stance without a thought. Use an action that has the stance trait.

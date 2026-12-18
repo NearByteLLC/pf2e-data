@@ -1,0 +1,37 @@
+# Player Core 2 p. 75. The giant instinct’s element, chosen when the barbarian gains raging resistance; each element is
+# a marker feature that the Rage action reads.
+id: giant-raging-resistance
+level: 9
+traits:
+- barbarian
+choices:
+- name: giantResistanceElement
+  kind: option
+  options:
+  - cold
+  - electricity
+  - fire
+grants:
+- kind: feature
+  value: giant-resistance-cold
+  when:
+    kind: choice
+    name: giantResistanceElement
+    is: cold
+- kind: feature
+  value: giant-resistance-electricity
+  when:
+    kind: choice
+    name: giantResistanceElement
+    is: electricity
+- kind: feature
+  value: giant-resistance-fire
+  when:
+    kind: choice
+    name: giantResistanceElement
+    is: fire
+presentation:
+  name: Giant Raging Resistance
+  slug: giant-raging-resistance
+  description: |-
+    You resist bludgeoning damage and your choice of cold, electricity, or fire, chosen when you gain raging resistance.

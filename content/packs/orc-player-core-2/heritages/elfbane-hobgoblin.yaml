@@ -1,0 +1,17 @@
+# Player Core 2 p. 13. Grants the Resist Elf Magic reaction as two actions, one for a magical effect (+1) and one for an
+# arcane effect (+2), because a before-save reaction cannot read the tradition in its bonus. Both are the one reaction a
+# creature has each round.
+id: elfbane-hobgoblin
+prerequisites:
+- kind: ancestry
+  ancestry: hobgoblin
+grants:
+- kind: action
+  value: resist-elf-magic-action
+- kind: action
+  value: resist-elf-magic-arcane-action
+presentation:
+  name: Elfbane Hobgoblin
+  slug: elfbane-hobgoblin
+  description: |-
+    Hobgoblins were engineered long ago from the unreliable and fecund goblins to be used as an army against the elves. Although the elves ultimately freed the hobgoblins from their bondage, some hobgoblins retain ancestral resistance to magic, which they refer to as “elf magic.” You gain the Resist Elf Magic reaction.

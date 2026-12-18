@@ -1,0 +1,32 @@
+# Player Core 2 p. 97. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared: it answers an attack that triggers both Shield Block and the champion's reaction at once, and
+# declaring it needs a reaction that runs both, which no program does.
+id: shield-of-reckoning
+level: 10
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+- kind: classOption
+  classOption: blessed-shield
+- kind: feat
+  feat: champions-reaction
+- kind: feat
+  feat: shield-warden-champion
+category: class
+presentation:
+  name: Shield of Reckoning
+  slug: shield-of-reckoning
+  description: |-
+    **Frequency** once per round
+
+    **Trigger** An enemy’s attack against an ally matches the trigger for both your Shield Block reaction and your champion’s reaction.
+
+    When you shield your ally against an attack, you call upon your power to protect your ally further. You use the Shield Block reaction to prevent damage to an ally and also use your champion’s reaction against the enemy that attacked your ally.
+
+    **Special** If you have an ability that gives you an additional reaction you can use to Shield Block or use your champion’s reaction, you can use it for Shield of Reckoning.

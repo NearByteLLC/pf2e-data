@@ -1,0 +1,22 @@
+# Player Core 2 p. 178. Grants the Devise a Stratagem action in its own form (`devise-a-stratagem-archetype-action`), whose
+# stored d20 replaces the attack roll of the first Strike against the creature and declares no Intelligence substitution,
+# as printed. Not declared: that the Intelligence modifier cannot replace Strength on the rolls of abilities that expand
+# Devise a Stratagem (Athletic Strategist is not declared).
+id: investigators-stratagem
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: investigator-dedication
+grants:
+- kind: action
+  value: devise-a-stratagem-archetype-action
+category: archetype
+presentation:
+  name: Investigator’s Stratagem
+  slug: investigators-stratagem
+  description: |-
+    You play out battles in your head, allowing you to strike when the time is right. You gain the Devise a Stratagem action; however, when you substitute its result for your attack roll, you can’t use your Intelligence modifier in place of your Strength or Dexterity modifier.
+
+    You also can’t use your Intelligence modifier on other rolls from abilities that expand Devise a Stratagem, such as the Athletic Strategist feat.

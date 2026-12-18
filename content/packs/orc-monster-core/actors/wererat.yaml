@@ -1,0 +1,130 @@
+# generated
+# Monster Core p. 345. Printed statistics; what no member carries is in the description as the printed line.
+id: wererat
+level: 2
+traits:
+- beast
+- human
+- humanoid
+- werecreature
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 19
+  fortitude: 6
+  reflex: 10
+  will: 8
+  deception: 5
+  society: 4
+  stealth: 8
+speedFeet: 25
+maximumHitPoints: 45
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+materialWeaknesses:
+- material: silver
+  amount: 5
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 10
+  damageModifier: 4
+- key: claw
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - finesse
+  riders:
+  - wererat-curse-of-the-wererat
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 10
+  damageModifier: 0
+grants:
+- kind: feature
+  value: wererat-rat-empathy
+- kind: action
+  value: wererat-nimble-dodge
+- kind: action
+  value: wererat-change-shape
+- kind: action
+  value: wererat-curse-of-the-wererat
+- kind: feature
+  value: wererat-moonfrenzy
+- kind: feature
+  value: wererat-sneak-attack
+presentation:
+  name: Wererat
+  slug: wererat
+  description: |-
+    **Languages** rat empathy
+
+    **Skills** Acrobatics +8 Athletics +6 (+8 to Climb or Swim)
+
+    **Skills** Acrobatics +8 Athletics +6 (+8 to Climb or Swim)
+
+    **Items** hand crossbow (20 bolts)
+
+    **Ranged** [one-action] hand crossbow +10 (range increment 60 feet, reload 1), **Damage** 1d6 piercing

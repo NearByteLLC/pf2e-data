@@ -1,0 +1,40 @@
+# Player Core p. 325. Carried for spell lists, builds, and its stat-block text: the cast reports `divine-decree` to the
+# host, which runs the spell.
+id: divine-decree
+rank: 7
+traditions:
+- divine
+traits:
+- concentrate
+- manipulate
+- sanctified
+- spirit
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 40
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: divine-decree
+presentation:
+  name: Divine Decree
+  slug: divine-decree
+  description: |-
+    **Duration** varies
+
+    You utter a potent litany from your faith, a mandate that harms those who oppose your ideals. You deal 7d10 spirit damage to your enemies in the area; each enemy must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and is enfeebled 2 for 1 minute.
+
+    **Critical Failure** The creature takes double damage and is enfeebled 2 for 1 minute. If you’re on your home plane and the creature is not, the creature is sent back to its home plane. A creature of 10th level or lower must also succeed at a Will save or be paralyzed for 1 minute; if it critically fails, it dies (this is a death effect).
+
+    **Heightened (+1)** The damage increases by 1d10, and the level of creatures that must attempt a second save on a critical failure increases by 2.

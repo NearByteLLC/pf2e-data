@@ -1,0 +1,65 @@
+# Player Core 2 p. 177, with the Fall 2024 erratum: the dedication gives the champion's aura and sanctification. Trains
+# Religion (another skill if already trained, by the overlap rule), the champion class DC, and light and medium armor,
+# gives the champion's aura (the champions-aura feature), and records the cause and the sanctification as class-option
+# memberships (the options a champion chooses from, so the feats that name them are met). Refused to a champion. Not
+# declared: the deity and its divine skill, the edicts and anathema, the spell attack modifier and spell DC trained on
+# gaining a devotion spell, and the heavy armor training and rank follow-ups that depend on the armor the character is
+# already trained in.
+id: champion-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: attribute
+  attribute: strength
+  minimum: 2
+- kind: attribute
+  attribute: charisma
+  minimum: 2
+- kind: not
+  requirement:
+    kind: class
+    class: champion
+choices:
+- name: championDedicationSanctification
+  kind: classOption
+  applies: membership
+  classOptionList:
+    class: champion
+    choice: sanctification
+- name: championDedicationCause
+  kind: classOption
+  applies: membership
+  classOptionList:
+    class: champion
+    choice: cause
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: champion
+  rank: trained
+- level: 2
+  armorCategory: light
+  rank: trained
+- level: 2
+  armorCategory: medium
+  rank: trained
+grants:
+- kind: proficiency
+  value: religion
+- kind: feature
+  value: champions-aura
+category: archetype
+presentation:
+  name: Champion Dedication
+  slug: champion-dedication
+  description: |-
+    Choose a deity. You are bound by your deity’s anathema and gain the champion’s aura and sanctification as described in the champion class. Choose a cause as you would if you were a champion, with the same options a champion must abide by. You gain its edicts and anathema but don’t gain the other abilities.
+
+    You become trained in Religion and your deity’s associated skill; for each of these skills in which you were already trained, you instead become trained in a skill of your choice. You become trained in champion class DC. If you later gain a devotion spell, you become trained in spell attack modifier and spell DC.
+
+    You become trained in light armor and medium armor.
+
+    If you already were trained in light armor and medium armor, you gain training in heavy armor as well. Whenever you gain a class feature that grants you expert or greater proficiency in any type of armor (but not unarmored defense), you also gain that proficiency in the armor types granted to you by this feat. If you have a class feature that grants you expert proficiency in unarmored defense and you’re 13th level or higher, you also become an expert in the armor types granted to you by this feat.

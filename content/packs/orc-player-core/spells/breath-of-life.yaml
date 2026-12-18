@@ -1,0 +1,42 @@
+# Player Core p. 319. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `breath-of-life` to the host, which runs the spell. Not declared: that the creature is living,
+# and the death effects the spell cannot answer.
+id: breath-of-life
+rank: 5
+traditions:
+- divine
+traits:
+- concentrate
+- healing
+- vitality
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: death
+    timing: before
+    filter:
+      kind: any
+      requirements:
+      - kind: eventTarget
+        is: ally
+      - kind: eventTarget
+        is: enemy
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: breath-of-life
+presentation:
+  name: Breath of Life
+  slug: breath-of-life
+  description: |-
+    **Targets** the triggering creature
+
+    **Trigger** A living creature within range would die.
+
+    Your blessing revives a creature at the moment of its death. You prevent the target from dying and restore 5d8 Hit Points to the target. You can’t use *breath of life* if the triggering effect was a death effect or an effect that leaves no remains, such as *disintegrate*.
+
+    **Heightened (+2)** The healing increases by 1d8.

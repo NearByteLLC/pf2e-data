@@ -1,0 +1,101 @@
+# generated
+# Monster Core p. 104. Printed statistics; what no member carries is in the description as the printed line.
+id: rhu-chalik
+level: 6
+size: small
+traits:
+- uncommon
+- aberration
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 4
+  intelligence: 2
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 17
+  armorClass: 23
+  fortitude: 14
+  reflex: 11
+  will: 17
+  athletics: 13
+  deception: 13
+  diplomacy: 13
+  intimidation: 13
+  stealth: 15
+speedFeet: 5
+speeds:
+  fly: 35
+maximumHitPoints: 95
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: thoughtsense
+  acuity: precise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+strikes:
+- key: tendril
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - rhu-chalik-excruciating-enzyme
+grants:
+- kind: feature
+  value: rhu-chalik-thoughtsense
+- kind: feature
+  value: rhu-chalik-no-breath
+- kind: action
+  value: rhu-chalik-excruciating-enzyme
+- kind: action
+  value: rhu-chalik-label-memories
+- kind: action
+  value: rhu-chalik-transmit-memories
+- kind: feature
+  value: all-around-vision
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+presentation:
+  name: Rhu-chalik
+  slug: rhu-chalik
+  description: |-
+    **Occult Innate Spells** *invisibility* (self only)

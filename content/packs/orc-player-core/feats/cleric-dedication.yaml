@@ -1,0 +1,38 @@
+# Player Core p. 217. Trains Religion (another skill if already trained, by the overlap rule). Declares the
+# archetype's spellcasting source: divine prepared spells keyed on Wisdom, trained, with 2 cantrips; the spellcasting
+# feats add its slots. Refused to a cleric. Not declared: the deity, its skill, anathema, and sanctification (deities
+# are an excluded category).
+id: cleric-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: cleric
+- kind: attribute
+  attribute: wisdom
+  minimum: 2
+grants:
+- kind: proficiency
+  value: religion
+spellcasting:
+  source:
+    tradition: divine
+    type: prepared
+    keyAttribute: wisdom
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 2
+category: archetype
+presentation:
+  name: Cleric Dedication
+  slug: cleric-dedication
+  description: |-
+    You cast spells like a cleric. You gain the Cast a Spell activity. You can prepare two common cantrips each day from the divine spell list or any other divine cantrips you have access to. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for cleric archetype spells is Wisdom, and they are divine cleric spells.
+
+    Choose a deity as you would if you were a cleric. You become bound by that deity’s anathema and can receive that deity’s divine sanctification. You become trained in Religion and your deity’s associated skill; for each of these skills in which you were already trained, you instead become trained in a skill of your choice. You don’t gain any other abilities from your choice of deity.

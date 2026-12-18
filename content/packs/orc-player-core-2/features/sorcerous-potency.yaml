@@ -1,0 +1,31 @@
+# Player Core 2 p. 147. A status bonus to a spell the sorcerer casts from a spell slot, equal to the rank the spell is cast
+# at: to its initial damage and to the Hit Points it restores, each applied once to each creature per cast, as printed
+# (the errata of p. 262 adds that a second status bonus to the same healing, such as angelic halo's, leaves the higher one,
+# which the typed stacking does). The bonus is read at each cast from the rank it resolves at. A cantrip or a focus spell is
+# not a cast from a slot, so it gets nothing.
+id: sorcerous-potency
+level: 1
+traits:
+- sorcerer
+effects:
+- kind: modify
+  fact: spellDamage
+  type: status
+  value:
+    of: castRank
+  when:
+    kind: useSpellSource
+    is: slot
+- kind: modify
+  fact: spellHealing
+  type: status
+  value:
+    of: castRank
+  when:
+    kind: useSpellSource
+    is: slot
+presentation:
+  name: Sorcerous Potency
+  slug: sorcerous-potency
+  description: |-
+    Because of the magical power inherent in your blood, your spells that hurt or cure are stronger than those of other spellcasters. When you Cast a Spell from your spell slots that either deals damage or restores Hit Points, you gain a status bonus to that spell’s damage or healing equal to the spell’s rank. This applies only to the initial damage or healing the spell deals when cast. An individual creature takes this damage or benefits from this healing only once per spell, even if the spell would damage or heal that creature multiple times.

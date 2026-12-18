@@ -1,0 +1,37 @@
+# Player Core 2 p. 263. Carried for spell lists, builds, and its stat-block text: the cast reports `dragon-breath` to
+# the host, which runs the spell.
+id: dragon-breath
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- sorcerer
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: cone
+  sizeFeet: 30
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: dragon-breath
+presentation:
+  name: Dragon Breath
+  slug: dragon-breath
+  description: |-
+    You spew energy from your mouth, dealing 5d6 damage with a basic Reflex save. The damage type depends on the magical tradition related to the dragon that influenced your bloodline:
+
+    **arcane** force, **divine** spirit, **occult** mental, or **primal** fire.
+
+    **Heightened (+1)** The damage increases by 2d6.

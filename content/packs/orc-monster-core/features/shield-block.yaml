@@ -1,0 +1,15 @@
+# Monster Core p. 360. Declared: the kernel's shield-block flag, so the engine offers its own Shield Block reaction
+# while the monster has a shield raised and takes physical damage from an attack, with the shield's Hardness and Hit
+# Points. The monster needs its shield as a wielded item of the template; a creature whose entry gives the shield
+# statistics of its own keeps them in its text. A feature and not an action, because the kernel owns the reaction.
+id: shield-block
+effects:
+- kind: modify
+  fact: shieldBlock
+presentation:
+  name: Shield Block
+  slug: shield-block
+  description: |-
+    **Trigger** The monster has its shield raised and takes damage from a physical attack.
+
+    **Effect** The monster snaps its shield into place to deflect a blow. The shield prevents the monster from taking an amount of damage up to the shield’s Hardness. The monster and the shield each take any remaining damage, possibly breaking or destroying the shield.

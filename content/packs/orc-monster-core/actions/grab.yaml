@@ -1,0 +1,67 @@
+# Monster Core p. 359. A Strike names this ability in its `riders`. Declared: usable only when the monster's previous
+# Strike this turn hit and names Grab; the Grapple check (Athletics against Fortitude DC, under the kernel's grapple tag)
+# against that Strike's target, with Grapple's four outcomes. The action carries no attack trait, so the check neither
+# takes nor adds to the multiple attack penalty, and it needs no free hand. The second use, extending a hold without a
+# check, is the companion action `grab-extend`, granted with this one. Not declared: Grapple's size limit, and the target's
+# choice on a critical failure, reported to the host as `grapple-critical-failure`.
+id: grab
+cost:
+  kind: actions
+  amount: 1
+requirements:
+- kind: previousStrike
+  minimumDegree: success
+  where:
+    kind: strikeRider
+    action: grab
+target:
+  kind: creature
+  count: 1
+  from: previousStrike
+check:
+  context: skill
+  statistic: athletics
+  defense: fortitude
+  tag: grapple
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: restrained
+    escapeDc:
+      dcOf: athletics
+    endsWhen: creatorMoves
+    duration:
+      kind: untilEndOfNextTurn
+  success:
+  - kind: applyCondition
+    condition: grabbed
+    escapeDc:
+      dcOf: athletics
+    endsWhen: creatorMoves
+    duration:
+      kind: untilEndOfNextTurn
+  failure:
+  - kind: removeCondition
+    condition: grabbed
+    appliedBy: actor
+  - kind: removeCondition
+    condition: restrained
+    appliedBy: actor
+  criticalFailure:
+  - kind: removeCondition
+    condition: grabbed
+    appliedBy: actor
+  - kind: removeCondition
+    condition: restrained
+    appliedBy: actor
+  - kind: reportInformation
+    topic: grapple-critical-failure
+presentation:
+  name: Grab
+  slug: grab
+  description: |-
+    **Requirements** The monster’s last action was a successful Strike that lists Grab in its damage entry, or the monster has a creature grabbed or restrained.
+
+    **Effect** If used after a Strike, the monster attempts to Grapple the creature using the body part it attacked with. This attempt neither applies nor counts toward the creature’s multiple attack penalty.
+
+    The monster can instead use Grab and choose one creature it’s grabbing or restraining with an appendage that has Grab to automatically extend that condition to the end of the monster’s next turn.

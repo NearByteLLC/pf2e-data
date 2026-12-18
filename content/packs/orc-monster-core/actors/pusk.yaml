@@ -1,0 +1,95 @@
+# generated
+# Monster Core p. 76. Printed statistics; what no member carries is in the description as the printed line.
+id: pusk
+level: 2
+size: small
+traits:
+- demon
+- fiend
+- unholy
+attributes:
+  strength: 4
+  dexterity: 0
+  constitution: 4
+  intelligence: -3
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 10
+  reflex: 4
+  will: 8
+  acrobatics: 6
+  athletics: 8
+  deception: 6
+  stealth: 6
+speedFeet: 20
+maximumHitPoints: 36
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- chthonian
+weaknesses:
+- trait: holy
+  value: 3
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: jaws
+  attackModifier: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - magical
+- key: claw
+  attackModifier: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: pusk-sloth
+- kind: action
+  value: pusk-cower
+- kind: action
+  value: pusk-frenzied-slashes
+- kind: feature
+  value: pusk-vicious-criticals
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 16
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+    uses: 1
+presentation:
+  name: Pusk
+  slug: pusk
+  description: |-
+    **Rituals** DC 16; *demonic pact*

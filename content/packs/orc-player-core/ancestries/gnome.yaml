@@ -1,0 +1,44 @@
+# Player Core p. 51. The coined language on the printed list is excluded (eng/reserved-terms.txt).
+id: gnome
+traits: &id001
+- gnome
+- humanoid
+creatureTraits: *id001
+hitPoints: 8
+size: small
+speedFeet: 25
+boosts:
+- constitution
+- charisma
+flaws:
+- strength
+languages:
+- common
+- fey
+- gnomish
+choices:
+- name: gnomeFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: gnomeLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - dwarven
+  - elven
+  - goblin-language
+  - orcish
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Gnome
+  slug: gnome

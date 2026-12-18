@@ -1,0 +1,26 @@
+# Player Core 2 p. 179. Grants a monk feat of at most half the level at which this feat is taken; each selection grants
+# another.
+id: advanced-kata
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-kata
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - monk
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Kata
+  slug: advanced-kata
+  description: |-
+    You gain one monk feat. For the purpose of meeting its prerequisites, your monk level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another monk feat.

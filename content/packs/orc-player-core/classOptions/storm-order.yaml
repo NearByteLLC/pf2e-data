@@ -1,0 +1,28 @@
+# Player Core p. 126. Trains Acrobatics (another skill if already trained, by the overlap rule), and grants Storm Born,
+# the order spell tempest surge, and Shield Block (every druid gains it at 1st level; it rides here because a class
+# takes no grants). Not declared: the order's anathema.
+id: storm-order
+grants:
+- kind: proficiency
+  value: acrobatics
+- kind: feat
+  value: storm-born
+- kind: spell
+  value: tempest-surge
+- kind: feat
+  value: shield-block
+class: druid
+choice: druidicOrder
+presentation:
+  name: Storm
+  slug: storm-order
+  description: |-
+    Whether you were born under a tempest or survived a bolt of lightning from a clear blue sky, you now carry the fury of the storm in your heart, channeling thunder to terrifying destructive effect and riding the winds through the air.
+
+    **Order Skill** Acrobatics
+
+    **Druid Feat** Storm Born
+
+    **Order Spell** *tempest surge*
+
+    **Anathema** Pollute the air, allow those who cause major air pollution or climate shifts to go unpunished.

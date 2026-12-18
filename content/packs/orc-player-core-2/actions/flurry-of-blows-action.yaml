@@ -1,0 +1,81 @@
+# Player Core 2 p. 116. Two unarmed Strikes, each at its ordinary multiple attack penalty; if both hit the same creature
+# their damage is combined for resistances and weaknesses. Flourish: once per turn. Each Strike may also be made with a
+# melee monk weapon (for a monk with Monastic Weaponry) or a shuriken (while in Shooting Stars Stance). Not declared: the
+# bows of Monastic Archer Stance, which the strike kinds cannot name.
+id: flurry-of-blows-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- flourish
+- monk
+target:
+  kind: enemy
+  count: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: any
+        requirements:
+        - kind: strikeSource
+          is: unarmed
+        - kind: all
+          requirements:
+          - kind: feat
+            feat: monastic-weaponry
+          - kind: strikeSource
+            is: weapon
+          - kind: strikeWeaponKind
+            is: melee
+          - kind: strikeLabel
+            is: monk
+        - kind: all
+          requirements:
+          - kind: activeEffect
+            source: shooting-stars-stance-action
+          - kind: strikeGroup
+            in:
+            - dart
+          - kind: strikeLabel
+            is: monk
+    mode: any
+    targets:
+      kind: chosen
+    combineDamage: flurry-of-blows
+  - kind: strike
+    select:
+      where:
+        kind: any
+        requirements:
+        - kind: strikeSource
+          is: unarmed
+        - kind: all
+          requirements:
+          - kind: feat
+            feat: monastic-weaponry
+          - kind: strikeSource
+            is: weapon
+          - kind: strikeWeaponKind
+            is: melee
+          - kind: strikeLabel
+            is: monk
+        - kind: all
+          requirements:
+          - kind: activeEffect
+            source: shooting-stars-stance-action
+          - kind: strikeGroup
+            in:
+            - dart
+          - kind: strikeLabel
+            is: monk
+    mode: any
+    targets:
+      kind: chosen
+    combineDamage: flurry-of-blows
+presentation:
+  name: Flurry of Blows
+  slug: flurry-of-blows-action
+  description: |-
+    Make two unarmed Strikes. If both hit the same creature, combine their damage for the purpose of resistances and weaknesses. Apply your multiple attack penalty to the Strikes normally. As a flourish ability, you can use Flurry of Blows only once per turn.

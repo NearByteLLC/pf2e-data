@@ -1,0 +1,61 @@
+# Player Core 2 p. 142. Grants the greater revelation spell of the mystery chosen, as a focus spell of the class source:
+# each grant reads the build's mystery. Its prerequisite (the initial revelation spell) is every oracle's, and the
+# oracle prerequisite stands for it.
+id: greater-revelation
+level: 12
+traits:
+- oracle
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+grants:
+- kind: spell
+  value: ancestral-form
+  when:
+    kind: classOption
+    classOption: ancestors-mystery
+- kind: spell
+  value: revel-in-retribution
+  when:
+    kind: classOption
+    classOption: battle-mystery
+- kind: spell
+  value: claim-undead
+  when:
+    kind: classOption
+    classOption: bones-mystery
+- kind: spell
+  value: moonlight-bridge
+  when:
+    kind: classOption
+    classOption: cosmos-mystery
+- kind: spell
+  value: flaming-fusillade
+  when:
+    kind: classOption
+    classOption: flames-mystery
+- kind: spell
+  value: life-giving-form
+  when:
+    kind: classOption
+    classOption: life-mystery
+- kind: spell
+  value: dread-secret
+  when:
+    kind: classOption
+    classOption: lore-mystery
+- kind: spell
+  value: tempest-form
+  when:
+    kind: classOption
+    classOption: tempest-mystery
+category: class
+presentation:
+  name: Greater Revelation
+  slug: greater-revelation
+  description: |-
+    You unlock deeper revelations hidden within your mystery. You gain your mystery’s greater revelation spell.

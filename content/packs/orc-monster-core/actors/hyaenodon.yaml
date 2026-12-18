@@ -1,0 +1,54 @@
+# generated
+# Monster Core p. 205. Printed statistics; what no member carries is in the description as the printed line.
+id: hyaenodon
+level: 3
+size: large
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 10
+  reflex: 8
+  will: 7
+  acrobatics: 8
+  athletics: 12
+  stealth: 8
+speedFeet: 40
+maximumHitPoints: 45
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  riders:
+  - knockdown
+  - hyaenodon-bonecrunching-bite
+grants:
+- kind: action
+  value: hyaenodon-bonecrunching-bite
+- kind: action
+  value: hyaenodon-drag
+- kind: feature
+  value: hyaenodon-pack-attack
+- kind: action
+  value: knockdown
+presentation:
+  name: Hyaenodon
+  slug: hyaenodon

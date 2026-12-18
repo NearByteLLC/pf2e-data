@@ -1,0 +1,48 @@
+# Player Core 2 p. 10. Acrobatics against the adjacent target’s Reflex DC. A success gives a –2 circumstance penalty to
+# its Reflex saves until the start of the catfolk’s next turn; a critical success adds off-guard until then. Not
+# declared: that the target is adjacent.
+id: catfolk-dance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- catfolk
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: acrobatics
+  defense: reflex
+outcomes:
+  criticalSuccess:
+  - kind: lasting
+    duration:
+      kind: untilStartOfTurn
+    effects:
+    - kind: modify
+      fact: reflex
+      type: circumstance
+      value: -2
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: untilStartOfTurn
+  success:
+  - kind: lasting
+    duration:
+      kind: untilStartOfTurn
+    effects:
+    - kind: modify
+      fact: reflex
+      type: circumstance
+      value: -2
+presentation:
+  name: Catfolk Dance
+  slug: catfolk-dance-action
+  description: |-
+    You have a habit of always being in the way when other creatures attempt to move. Attempt an Acrobatics check against an adjacent creature’s Reflex DC.
+
+    **Critical Success** The target creature gains a –2 circumstance penalty to Reflex saves and is off-guard until the start of your next turn.
+
+    **Success** The target creature gains a –2 circumstance penalty to Reflex saves until the start of your next turn.

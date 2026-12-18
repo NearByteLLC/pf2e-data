@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 225. Giant Monitor Lizard: exposes a creature its Strike damages.
+id: giant-monitor-lizard-monitor-lizard-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: giant-monitor-lizard-monitor-lizard-venom
+effects:
+- kind: applyAffliction
+  affliction: giant-monitor-lizard-monitor-lizard-venom-affliction
+  recipient: target
+presentation:
+  name: Monitor Lizard Venom
+  slug: giant-monitor-lizard-monitor-lizard-venom-exposure

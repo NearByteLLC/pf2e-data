@@ -1,0 +1,22 @@
+# Player Core 2 p. 21. One arcane cantrip as an at-will innate spell, heightened like any cantrip; an innate source is
+# already Charisma-based and trained in spell attack and spell DC. The choice does not test that the cantrip is common.
+# The Spring 2026 errata (“spellcasting attribute”) is applied.
+id: spellhorn-kobold
+prerequisites:
+- kind: ancestry
+  ancestry: kobold
+choices:
+- name: spellhornKoboldCantrip
+  kind: spell
+  spellList:
+    tradition: arcane
+    cantripOnly: true
+innateSpells:
+- choice: spellhornKoboldCantrip
+  tradition: arcane
+  uses: atWill
+presentation:
+  name: Spellhorn Kobold
+  slug: spellhorn-kobold
+  description: |-
+    Since hatching in the vicinity of a powerful source of magic, a trace of it flows through your veins. Choose one common cantrip from the arcane spell list (238, *Player Core* 304–307). You can Cast this Spell as an arcane innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up. You are trained in the spell attack modifier and spell DC statistics, and your spellcasting attribute is Charisma.

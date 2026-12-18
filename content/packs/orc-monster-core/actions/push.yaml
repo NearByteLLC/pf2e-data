@@ -1,0 +1,73 @@
+# Monster Core p. 359. A Strike names this ability in its `riders`. Parameter `distance`: the feet the Strike's entry
+# lists ("Push 10 feet"), 5 when it lists none. Declared: usable only when the monster's previous Strike this turn hit and
+# names Push; the Shove check (Athletics against Fortitude DC, under the kernel's shove tag) against that Strike's target;
+# a success pushes the listed distance, and a critical success pushes Shove's 10 feet or the listed distance when that is
+# greater. The action carries no attack trait, so the check neither takes nor adds to the multiple attack penalty, and it
+# needs no free hand. Not declared: Shove's size limit, and the Stride after the target, which the host offers.
+id: push
+cost:
+  kind: actions
+  amount: 1
+parameters:
+- name: distance
+  kind: integer
+requirements:
+- kind: previousStrike
+  minimumDegree: success
+  where:
+    kind: strikeRider
+    action: push
+target:
+  kind: creature
+  count: 1
+  from: previousStrike
+check:
+  context: skill
+  statistic: athletics
+  defense: fortitude
+  tag: shove
+outcomes:
+  criticalSuccess:
+  - kind: forcedMove
+    movement: push
+    distanceFeet:
+      of:
+        parameter: distance
+      steps:
+      - from: 15
+        value: 15
+      - from: 20
+        value: 20
+      - from: 25
+        value: 25
+      - from: 30
+        value: 30
+      - from: 35
+        value: 35
+      - from: 40
+        value: 40
+      - from: 45
+        value: 45
+      - from: 50
+        value: 50
+      - from: 55
+        value: 55
+      - from: 60
+        value: 60
+      otherwise: 10
+  success:
+  - kind: forcedMove
+    movement: push
+    distanceFeet:
+      parameter: distance
+  criticalFailure:
+  - kind: applyCondition
+    condition: prone
+    recipient: actor
+presentation:
+  name: Push
+  slug: push
+  description: |-
+    **Requirements** The monster’s last action was a successful Strike that lists Push in its damage entry.
+
+    **Effect** The monster attempts to Shove the creature. This attempt neither applies nor counts toward the monster’s multiple attack penalty. If Push lists a distance, change the distance the creature is pushed on a success to that distance.

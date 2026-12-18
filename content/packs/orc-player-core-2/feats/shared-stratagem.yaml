@@ -1,0 +1,21 @@
+# Player Core 2 p. 107. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the off-guard condition to one designated ally's next attack on a hit with a Strike that used a stratagem;
+# a trigger filter cannot read that a Strike used a stored die (`strikeStoredRoll` is answered only where a Strike's
+# damage is built), and off-guard cannot be scoped to a designated ally.
+id: shared-stratagem
+level: 2
+traits:
+- investigator
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: investigator
+  - kind: feat
+    feat: investigator-dedication
+category: class
+presentation:
+  name: Shared Stratagem
+  slug: shared-stratagem
+  description: |-
+    The plans you make include your allies as well as yourself. When you hit a creature with an attack on which you substituted your attack roll due to Devising a Stratagem, designate one ally. The creature you hit is off-guard to that ally on the next attack that ally makes against that creature before the start of your next turn.

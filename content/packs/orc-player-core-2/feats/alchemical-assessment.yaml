@@ -1,0 +1,22 @@
+# Player Core 2 p. 63. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# alchemist prerequisite also admits the alchemist dedication, whose class feat slots take alchemist feats.
+id: alchemical-assessment
+level: 1
+traits:
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+- kind: training
+  statistic: crafting
+  rank: trained
+category: class
+presentation:
+  name: Alchemical Assessment
+  slug: alchemical-assessment
+  description: |-
+    You can identify alchemical items quickly. When using the Crafting skill to Identify Alchemy on an alchemical item you hold, you can do so as a single action, rather than spending 10 minutes.

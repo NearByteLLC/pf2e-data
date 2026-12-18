@@ -1,0 +1,70 @@
+# generated
+# Monster Core p. 356. Printed statistics; what no member carries is in the description as the printed line.
+id: plague-zombie
+level: 1
+traits:
+- mindless
+- undead
+- unholy
+- zombie
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: -2
+  constitution: 3
+  intelligence: -5
+  wisdom: 0
+  charisma: -2
+statistics:
+  perception: 3
+  armorClass: 13
+  fortitude: 6
+  reflex: 3
+  will: 4
+  athletics: 9
+speedFeet: 25
+maximumHitPoints: 50
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+weaknesses:
+- type: slashing
+  value: 10
+- type: vitality
+  value: 10
+strikes:
+- key: fist
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 4
+  riders:
+  - grab
+  - plague-zombie-zombie-rot
+grants:
+- kind: feature
+  value: plague-zombie-slow
+- kind: action
+  value: plague-zombie-zombie-bite
+- kind: action
+  value: plague-zombie-zombie-rot
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Plague Zombie
+  slug: plague-zombie

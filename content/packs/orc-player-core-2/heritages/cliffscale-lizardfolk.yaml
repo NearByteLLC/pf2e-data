@@ -1,0 +1,31 @@
+# Player Core 2 p. 25. Grants the Combat Climber general feat; a success on an Athletics check to Climb becomes a
+# critical success. Not declared: climbing with the feet while barefoot, which leaves the hands free.
+id: cliffscale-lizardfolk
+prerequisites:
+- kind: ancestry
+  ancestry: lizardfolk
+trigger:
+  event: check
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - athletics
+    - kind: eventCheckTag
+      any:
+      - climb
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+grants:
+- kind: feat
+  value: combat-climber
+presentation:
+  name: Cliffscale Lizardfolk
+  slug: cliffscale-lizardfolk
+  description: Your toes are adapted for gripping and climbing. You gain the Combat Climber feat as a bonus feat, and as long as you aren’t wearing footwear, you can use the sticky pads on your feet to climb, leaving your hands free. Additionally, if you roll a success on an Athletics check to climb, you get a critical success instead.

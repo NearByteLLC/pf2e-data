@@ -1,0 +1,30 @@
+# Player Core p. 181. Grants a familiar, replaced at the next daily preparations if it dies, and one extra familiar
+# ability, with another at 6th, 12th, and 18th level; the patron's own familiar ability is the second bonus ability,
+# carried as text on the patron. Not declared: the familiar as the store of the witch's known spells. The description
+# carries the feature's first paragraph only.
+id: witch-familiar
+level: 1
+traits:
+- witch
+grants:
+- kind: companion
+  value: familiar-template
+  role: familiar
+  replacement: dailyPreparation
+additionalFamiliarAbilities:
+  of: level
+  steps:
+  - from: 1
+    value: 1
+  - from: 6
+    value: 2
+  - from: 12
+    value: 3
+  - from: 18
+    value: 4
+  otherwise: 0
+presentation:
+  name: Familiar
+  slug: witch-familiar
+  description: |-
+    Your patron has sent you a familiar, a mystical creature that teaches you magic and facilitates your spells. As it’s a direct conduit between you and your patron, it’s more powerful than typical familiars. Your familiar gains two additional familiar abilities: one of these is a unique ability based on your patron and is always selected, and the other is an additional familiar ability that can be selected daily as normal. Your familiar gains another extra ability at 6th, 12th, and 18th levels.

@@ -1,0 +1,27 @@
+# Player Core p. 343. Carried for spell lists, builds, and its stat-block text: the cast reports `metamorphosis` to the
+# host, which runs the spell.
+id: metamorphosis
+rank: 9
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- polymorph
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: metamorphosis
+presentation:
+  name: Metamorphosis
+  slug: metamorphosis
+  description: |-
+    Harnessing your mastery of transformative magic, you hide forms within forms. You transform yourself into any form you could choose with a polymorph spell in your spell repertoire or that you could prepare of 8th-rank or lower (including any 8th-rank or lower heightened versions of spells you know). You gain 40 temporary Hit Points rather than the amount normally granted by the form.
+
+    You can Sustain the spell to enter a new form you haven’t used during this *metamorphosis*. This replenishes your temporary Hit Points from this spell.

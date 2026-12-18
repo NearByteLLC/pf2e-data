@@ -1,0 +1,32 @@
+# Player Core 2 p. 51. The Lore subject is the player's (a settlement, which the book leaves to the player).
+id: tax-collector
+choices:
+- name: taxCollectorBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - strength
+  - charisma
+- name: taxCollectorFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: taxCollectorLore
+  kind: lore
+  applies: lore
+grants:
+- kind: feat
+  value: quick-coercion
+boosts: []
+skills:
+- intimidation
+presentation:
+  name: Tax Collector
+  slug: tax-collector
+  description: |-
+    Reviled but required, you were sent when taxes were due. Performing your job might have required travel and persuasion, or perhaps you were responsible for collecting taxes on trade. Either way, it sometimes meant dirty hands, and adventuring seemed the next logical step to you.
+
+    Choose two attribute boosts. One must be to Strength or Charisma, and one is a free attribute boost.
+
+    You’re trained in the Intimidation skill and the Lore skill for the settlement that employed you. You gain the Quick Coercion skill feat.

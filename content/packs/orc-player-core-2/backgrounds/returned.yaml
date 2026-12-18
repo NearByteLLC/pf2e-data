@@ -1,0 +1,51 @@
+# Player Core 2 p. 53. A rare background. The Additional Lore subject names a place of the publisher's setting, so the
+# subject is the player's (a choice bound to the granted feat's own) and the description carries the setting slot
+# `realm-of-the-dead` (eng/setting-terms.yaml).
+# The book trains no skill, and a background must declare a skill source: a training choice with a count of zero asks for
+# no answer and trains nothing.
+id: returned
+traits:
+- rare
+choices:
+- name: returnedBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - constitution
+  - wisdom
+- name: returnedFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: returnedLore
+  kind: lore
+- name: returnedSkill
+  kind: skill
+  count:
+    of: level
+    times: 0
+    minimum: 0
+    maximum: 0
+  applies: training
+grants:
+- kind: feat
+  value: diehard
+- kind: feat
+  value: additional-lore
+  bind:
+    additionalLoreSubject: returnedLore
+boosts: []
+skills: []
+presentation:
+  name: Returned
+  slug: returned
+  slots:
+    realm:
+      id: realm-of-the-dead
+  description: |-
+    You died and miraculously returned with knowledge of the realms beyond death and a stronger link to life. Some dead and undead souls might feel a strange, instinctual kinship with you.
+
+    Choose two attribute boosts. One must be to Constitution or Wisdom, and one is a free attribute boost.
+
+    You gain the Diehard feat and the Additional Lore feat for Lore about {{slot:realm}}.

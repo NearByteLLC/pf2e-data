@@ -1,0 +1,27 @@
+# Player Core 2 p. 37. Ancestry Hit Points of 8 instead of 6 are declared as 2 more maximum Hit Points. A +1
+# circumstance bonus to saves against diseases and poisons is the binding below; the Hit Point bonus is the granted
+# thickskin-tripkee-hit-points feature.
+id: thickskin-tripkee
+prerequisites:
+- kind: ancestry
+  ancestry: tripkee
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - disease
+    - poison
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: feature
+  value: thickskin-tripkee-hit-points
+presentation:
+  name: Thickskin Tripkee
+  slug: thickskin-tripkee
+  description: Your thick leathery skin resembles that of a toad. You gain 8 Hit Points from your ancestry instead of 6. You gain a +1 circumstance bonus to saves against diseases and poisons.

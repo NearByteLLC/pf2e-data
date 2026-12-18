@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 106. Jah-tohl: exposes a creature its Strike damages.
+id: jah-tohl-mind-snatcher-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: jah-tohl-mind-snatcher-venom
+effects:
+- kind: applyAffliction
+  affliction: jah-tohl-mind-snatcher-venom-affliction
+  recipient: target
+presentation:
+  name: Mind Snatcher Venom
+  slug: jah-tohl-mind-snatcher-venom-exposure

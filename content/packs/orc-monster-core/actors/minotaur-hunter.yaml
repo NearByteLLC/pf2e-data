@@ -1,0 +1,69 @@
+# generated
+# Monster Core p. 232. Printed statistics; what no member carries is in the description as the printed line.
+id: minotaur-hunter
+level: 4
+size: large
+traits:
+- beast
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 0
+  constitution: 3
+  intelligence: -2
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 12
+  armorClass: 20
+  fortitude: 13
+  reflex: 8
+  will: 10
+  athletics: 14
+  intimidation: 9
+  survival: 12
+speedFeet: 25
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+startingItems:
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+strikes:
+- key: greataxe
+  weapon: greataxe
+  attackModifier: 14
+  damageModifier: 8
+- key: horn
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+grants:
+- kind: feature
+  value: minotaur-hunter-perfect-orienteering
+- kind: action
+  value: minotaur-hunter-axe-swipe
+- kind: action
+  value: minotaur-hunter-hunted-fear
+- kind: action
+  value: minotaur-hunter-powerful-charge
+presentation:
+  name: Minotaur Hunter
+  slug: minotaur-hunter
+  description: |-
+    **Skills** Survival +12 (perfect orienteering)

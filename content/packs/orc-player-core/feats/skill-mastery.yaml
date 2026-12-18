@@ -1,0 +1,42 @@
+# Player Core p. 221. Raises one chosen skill from expert to master and another from trained to expert, grants a skill
+# feat, and may be taken five times. Each row raises its skill only from the rank printed, which is also the feat's
+# prerequisite of a trained and an expert skill. Not declared: that the skill feat belongs to one of the two skills.
+id: skill-mastery
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: rogue-dedication
+repeatable: true
+limits:
+  maxSelections: 5
+choices:
+- name: skillMasteryMaster
+  kind: skill
+  count: 1
+- name: skillMasteryExpert
+  kind: skill
+  count: 1
+additionalFeats:
+- category: skill
+  maxLevel:
+    of: level
+    minimum: 1
+proficiencyIncreases:
+- level: 8
+  choice: skillMasteryMaster
+  rank: master
+  from: expert
+- level: 8
+  choice: skillMasteryExpert
+  rank: expert
+  from: trained
+category: archetype
+presentation:
+  name: Skill Mastery
+  slug: skill-mastery
+  description: |-
+    Increase your proficiency rank in one of your skills from expert to master and in another of your skills from trained to expert. You gain a skill feat associated with one of the skills you chose; you must meet all its prerequisites.
+
+    **Special** You can select this feat up to five times.

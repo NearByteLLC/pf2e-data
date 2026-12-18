@@ -1,0 +1,25 @@
+# Player Core p. 154. Designates one creature as the ranger's hunted prey; a new designation replaces the old one, and
+# the designation ends at the ranger's next daily preparations. Not declared: that the ranger can see or hear the prey or
+# is tracking it; the host checks it.
+id: hunt-prey-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- ranger
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: designate
+  mark: hunted-prey
+presentation:
+  name: Hunt Prey
+  slug: hunt-prey-action
+  description: |-
+    You designate a single creature as your prey and focus your attacks against that creature. You must be able to see or hear the prey, or you must be tracking the prey during exploration.
+
+    You gain a +2 circumstance bonus to Perception checks when you Seek your prey and a +2 circumstance bonus to Survival checks when you Track your prey. You also ignore the penalty for making ranged attacks within your second range increment against the prey you’re hunting.
+
+    You can have only one creature designated as your prey at a time. If you use Hunt Prey against a creature when you already have a creature designated, the prior creature loses the designation and the new prey gains the designation. Your designation lasts until your next daily preparations.

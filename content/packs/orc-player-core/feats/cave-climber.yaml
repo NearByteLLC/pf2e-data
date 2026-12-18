@@ -1,0 +1,20 @@
+# Player Core p. 57. A climb Speed of at least 10 feet.
+id: cave-climber
+level: 9
+traits:
+- goblin
+prerequisites:
+- kind: trait
+  trait: goblin
+effects:
+- kind: modify
+  fact: speed
+  key: climb
+  mode: atLeast
+  value: 10
+category: ancestry
+presentation:
+  name: Cave Climber
+  slug: cave-climber
+  description: |-
+    After years of clambering through caverns, you can climb easily anywhere you go. You gain a climb Speed of 10 feet.

@@ -1,0 +1,2350 @@
+# Player Core 2 p. 72. The barbarian's Rage: one action, a minute-long effect that lasts until the barbarian falls
+# unconscious and cannot be stopped voluntarily. It is refused while fatigued or raging, grants temporary Hit Points equal
+# to level plus Constitution modifier (at least 1), and while it lasts every action with the concentrate trait is withheld
+# except Seek and the rage-trait concentrate actions this pack declares.
+# The additional damage is declared by instinct and by the specialization class features the barbarian holds (2 on a
+# melee Strike, halved and rounded down for an agile weapon; the instinct ability and its specialization and greater
+# specialization replace it: fury and superstition 3, 7, 13; animal 2, 5, 12; dragon with draconic rage 4, 8, 16; spirit
+# with spirit rage 3, 7, 13), the dragon and spirit instincts asking, each time the barbarian Rages, whether the ordinary
+# amount or the instinct's amount is used. Draconic rage and spirit rage deal their amount as a separate component of the
+# dragon breath's damage type (adamantine bludgeoning, conspirator and horned poison, diabolic fire, empyreal spirit,
+# fortune force, mirage and omen mental) and of spirit damage, which meets the target's resistance and weakness for that
+# type apart from the weapon's damage. The animal instinct's bestial rage grants the animal's natural attacks, one grant
+# for each animal and one more with the die a step larger, and allows no Strike made with a weapon (the ape's fist takes
+# the place of the fist). The +10-foot status bonus to Speed from Furious Footfalls is declared here. Not declared: the
+# minute before the temporary Hit Points can come back (recovery would refuse the whole action), the end at the end of
+# the encounter (a duration has one kind), the concentrate exception for an action with the rage trait that another pack
+# declares and the turn on which Moment of Clarity lifts the ban, the traits an instinct adds to the Rage action (draconic
+# and spirit rage, and the morph and primal traits of bestial rage), the ghost touch effect of spirit rage, a giant
+# instinct larger weapon, and the 4, 8 or 16 damage against a creature seen Casting a Spell (superstition). The senses of
+# Acute Vision and Acute Scent are granted here while raging.
+id: rage
+cost:
+  kind: actions
+  amount: 1
+traits:
+- barbarian
+- concentrate
+- emotion
+- mental
+requirements:
+- kind: not
+  requirement:
+    kind: condition
+    condition: fatigued
+- kind: not
+  requirement:
+    kind: activeEffect
+    group: rage
+target:
+  kind: self
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+exclusiveGroup: rage
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+withholds:
+  traits:
+  - concentrate
+  except:
+  - seek
+effects:
+- kind: temporaryHitPoints
+  amount:
+    sum:
+    - level
+    - attribute: constitution
+    minimum: 1
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: not
+      requirement:
+        kind: any
+        requirements:
+        - kind: feat
+          feat: animal-instinct
+        - kind: feat
+          feat: fury-instinct
+        - kind: feat
+          feat: superstition-instinct
+        - kind: feat
+          feat: dragon-instinct
+        - kind: feat
+          feat: spirit-instinct
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 1
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: not
+      requirement:
+        kind: any
+        requirements:
+        - kind: feat
+          feat: animal-instinct
+        - kind: feat
+          feat: fury-instinct
+        - kind: feat
+          feat: superstition-instinct
+        - kind: feat
+          feat: dragon-instinct
+        - kind: feat
+          feat: spirit-instinct
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: feat
+      feat: animal-instinct
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 1
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: feat
+      feat: animal-instinct
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 5
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: feat
+      feat: animal-instinct
+    - kind: all
+      requirements:
+      - kind: feat
+        feat: barbarian-weapon-specialization
+      - kind: not
+        requirement:
+          kind: feat
+          feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: feat
+      feat: animal-instinct
+    - kind: all
+      requirements:
+      - kind: feat
+        feat: barbarian-weapon-specialization
+      - kind: not
+        requirement:
+          kind: feat
+          feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 12
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: feat
+      feat: animal-instinct
+    - kind: feat
+      feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 6
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: feat
+      feat: animal-instinct
+    - kind: feat
+      feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 3
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: feat
+      feat: fury-instinct
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 1
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: feat
+      feat: fury-instinct
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 7
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: feat
+      feat: fury-instinct
+    - kind: all
+      requirements:
+      - kind: feat
+        feat: barbarian-weapon-specialization
+      - kind: not
+        requirement:
+          kind: feat
+          feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 3
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: feat
+      feat: fury-instinct
+    - kind: all
+      requirements:
+      - kind: feat
+        feat: barbarian-weapon-specialization
+      - kind: not
+        requirement:
+          kind: feat
+          feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 13
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: feat
+      feat: fury-instinct
+    - kind: feat
+      feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 6
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: feat
+      feat: fury-instinct
+    - kind: feat
+      feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 3
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: feat
+      feat: superstition-instinct
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 1
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: feat
+      feat: superstition-instinct
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 7
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: feat
+      feat: superstition-instinct
+    - kind: all
+      requirements:
+      - kind: feat
+        feat: barbarian-weapon-specialization
+      - kind: not
+        requirement:
+          kind: feat
+          feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 3
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: feat
+      feat: superstition-instinct
+    - kind: all
+      requirements:
+      - kind: feat
+        feat: barbarian-weapon-specialization
+      - kind: not
+        requirement:
+          kind: feat
+          feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 13
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: strikeTrait
+        is: agile
+    - kind: feat
+      feat: superstition-instinct
+    - kind: feat
+      feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 6
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: strikeTrait
+      is: agile
+    - kind: feat
+      feat: superstition-instinct
+    - kind: feat
+      feat: barbarian-greater-weapon-specialization
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-ape
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: unarmed
+      damage:
+        count: 1
+        sides: 10
+      damageType: bludgeoning
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-ape
+    - kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: unarmed
+      damage:
+        count: 1
+        sides: 12
+      damageType: bludgeoning
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-bear
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 10
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+    - key: claw
+      damage:
+        count: 1
+        sides: 6
+      damageType: slashing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - agile
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-bear
+    - kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 12
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+    - key: claw
+      damage:
+        count: 1
+        sides: 8
+      damageType: slashing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - agile
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-bull
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: horn
+      damage:
+        count: 1
+        sides: 10
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - shove
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-bull
+    - kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: horn
+      damage:
+        count: 1
+        sides: 12
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - shove
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-cat
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 10
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+    - key: claw
+      damage:
+        count: 1
+        sides: 6
+      damageType: slashing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - agile
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-cat
+    - kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 12
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+    - key: claw
+      damage:
+        count: 1
+        sides: 8
+      damageType: slashing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - agile
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-deer
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: antler
+      damage:
+        count: 1
+        sides: 10
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-deer
+    - kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: antler
+      damage:
+        count: 1
+        sides: 12
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-frog
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 10
+      damageType: bludgeoning
+      group: brawling
+      weaponCategory: unarmed
+    - key: tongue
+      damage:
+        count: 1
+        sides: 6
+      damageType: bludgeoning
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - agile
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-frog
+    - kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 12
+      damageType: bludgeoning
+      group: brawling
+      weaponCategory: unarmed
+    - key: tongue
+      damage:
+        count: 1
+        sides: 8
+      damageType: bludgeoning
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - agile
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-shark
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 10
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-shark
+    - kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 12
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-snake
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: fangs
+      damage:
+        count: 1
+        sides: 10
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-snake
+    - kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: fangs
+      damage:
+        count: 1
+        sides: 12
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-wolf
+    - kind: not
+      requirement:
+        kind: feat
+        feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 10
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - trip
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: bestial-rage-wolf
+    - kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: jaws
+      damage:
+        count: 1
+        sides: 12
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - trip
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: choice
+  choice: dragonRage
+  options:
+  - id: ordinary-dragon
+    when:
+      kind: feat
+      feat: dragon-instinct
+    effects:
+    - kind: modify
+      fact: damage
+      type: untyped
+      value: 2
+      when:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+    - kind: modify
+      fact: damage
+      type: untyped
+      value: 1
+      when:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+  - id: draconic
+    when:
+      kind: feat
+      feat: dragon-instinct
+    effects:
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: bludgeoning
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-adamantine
+    - kind: grantStrikeDamage
+      flat: 2
+      damageType: bludgeoning
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-adamantine
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: bludgeoning
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-adamantine
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: bludgeoning
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-adamantine
+    - kind: grantStrikeDamage
+      flat: 16
+      damageType: bludgeoning
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-adamantine
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: bludgeoning
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-adamantine
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: poison
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-conspirator
+          - kind: feat
+            feat: dragon-instinct-horned
+    - kind: grantStrikeDamage
+      flat: 2
+      damageType: poison
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-conspirator
+          - kind: feat
+            feat: dragon-instinct-horned
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: poison
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-conspirator
+          - kind: feat
+            feat: dragon-instinct-horned
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: poison
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-conspirator
+          - kind: feat
+            feat: dragon-instinct-horned
+    - kind: grantStrikeDamage
+      flat: 16
+      damageType: poison
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-conspirator
+          - kind: feat
+            feat: dragon-instinct-horned
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: poison
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-conspirator
+          - kind: feat
+            feat: dragon-instinct-horned
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: fire
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-diabolic
+    - kind: grantStrikeDamage
+      flat: 2
+      damageType: fire
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-diabolic
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: fire
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-diabolic
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: fire
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-diabolic
+    - kind: grantStrikeDamage
+      flat: 16
+      damageType: fire
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-diabolic
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: fire
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-diabolic
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-empyreal
+    - kind: grantStrikeDamage
+      flat: 2
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-empyreal
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-empyreal
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-empyreal
+    - kind: grantStrikeDamage
+      flat: 16
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-empyreal
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-empyreal
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: force
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-fortune
+    - kind: grantStrikeDamage
+      flat: 2
+      damageType: force
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-fortune
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: force
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-fortune
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: force
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-fortune
+    - kind: grantStrikeDamage
+      flat: 16
+      damageType: force
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-fortune
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: force
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: feat
+          feat: dragon-instinct-fortune
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: mental
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-mirage
+          - kind: feat
+            feat: dragon-instinct-omen
+    - kind: grantStrikeDamage
+      flat: 2
+      damageType: mental
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-mirage
+          - kind: feat
+            feat: dragon-instinct-omen
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: mental
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-mirage
+          - kind: feat
+            feat: dragon-instinct-omen
+    - kind: grantStrikeDamage
+      flat: 4
+      damageType: mental
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-mirage
+          - kind: feat
+            feat: dragon-instinct-omen
+    - kind: grantStrikeDamage
+      flat: 16
+      damageType: mental
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-mirage
+          - kind: feat
+            feat: dragon-instinct-omen
+    - kind: grantStrikeDamage
+      flat: 8
+      damageType: mental
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+        - kind: any
+          requirements:
+          - kind: feat
+            feat: dragon-instinct-mirage
+          - kind: feat
+            feat: dragon-instinct-omen
+  - id: spirit
+    when:
+      kind: feat
+      feat: spirit-instinct
+    effects:
+    - kind: grantStrikeDamage
+      flat: 3
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+    - kind: grantStrikeDamage
+      flat: 1
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-weapon-specialization
+    - kind: grantStrikeDamage
+      flat: 7
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+    - kind: grantStrikeDamage
+      flat: 3
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-weapon-specialization
+        - kind: not
+          requirement:
+            kind: feat
+            feat: barbarian-greater-weapon-specialization
+    - kind: grantStrikeDamage
+      flat: 13
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: not
+          requirement:
+            kind: strikeTrait
+            is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+    - kind: grantStrikeDamage
+      flat: 6
+      damageType: spirit
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeTrait
+          is: agile
+        - kind: feat
+          feat: barbarian-greater-weapon-specialization
+- kind: modify
+  fact: resistance
+  key: piercing
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: animal-instinct
+- kind: modify
+  fact: resistance
+  key: piercing
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: animal-instinct
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: slashing
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: animal-instinct
+- kind: modify
+  fact: resistance
+  key: slashing
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: animal-instinct
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: piercing
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct
+- kind: modify
+  fact: resistance
+  key: piercing
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: bludgeoning
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-adamantine
+- kind: modify
+  fact: resistance
+  key: bludgeoning
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-adamantine
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: poison
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-conspirator
+- kind: modify
+  fact: resistance
+  key: poison
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-conspirator
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-diabolic
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-diabolic
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: spirit
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-empyreal
+- kind: modify
+  fact: resistance
+  key: spirit
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-empyreal
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: force
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-fortune
+- kind: modify
+  fact: resistance
+  key: force
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-fortune
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: poison
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-horned
+- kind: modify
+  fact: resistance
+  key: poison
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-horned
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: mental
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-mirage
+- kind: modify
+  fact: resistance
+  key: mental
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-mirage
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: mental
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-omen
+- kind: modify
+  fact: resistance
+  key: mental
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: dragon-instinct-omen
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: bludgeoning
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: giant-instinct
+- kind: modify
+  fact: resistance
+  key: bludgeoning
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: giant-instinct
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: giant-resistance-cold
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: giant-resistance-cold
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: giant-resistance-electricity
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: giant-resistance-electricity
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: giant-resistance-fire
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: giant-resistance-fire
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: modify
+  fact: resistance
+  key: void
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 3
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: spirit-instinct
+- kind: modify
+  fact: resistance
+  key: void
+  mode: atLeast
+  value:
+    of:
+      attribute: constitution
+    plus: 8
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: raging-resistance
+    - kind: feat
+      feat: spirit-instinct
+    - kind: feat
+      feat: unstoppable-juggernaut
+- kind: when
+  when:
+    kind: feat
+    feat: acute-vision
+  effects:
+  - kind: grantSense
+    sense: darkvision
+    acuity: precise
+- kind: when
+  when:
+    kind: feat
+    feat: acute-scent
+  effects:
+  - kind: grantSense
+    sense: scent
+    acuity: imprecise
+    rangeFeet: 30
+- kind: modify
+  fact: speed
+  type: status
+  value: 10
+  when:
+    kind: feat
+    feat: furious-footfalls
+presentation:
+  name: Rage
+  slug: rage
+  description: |-
+    **Requirements** You aren’t fatigued or raging.
+
+    You tap into your inner fury and begin raging. You gain a number of temporary Hit Points equal to your level plus your Constitution modifier. While you are raging:
+
+    - You deal 2 additional damage on melee Strikes. This additional damage is halved if your weapon or unarmed attack is agile.
+    - You can’t use actions with the concentrate trait unless they also have the rage trait. You can Seek while raging.
+
+    Rage lasts for 1 minute, until you fall unconscious, or until the encounter ends, whichever comes first. You can’t voluntarily stop raging. When you stop raging, you lose any remaining temporary Hit Points from Rage, and can’t gain temporary Hit Points from using the Rage action again for 1 minute.

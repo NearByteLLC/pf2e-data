@@ -1,0 +1,86 @@
+# Player Core 2 pp. 91-92. The Iniquity champion's reaction. Declares the spirit damage to the enemy that damaged the
+# character, by level (the engine's `recipient: eventSource`, ADR 0317), offered for an enemy in the champion's aura
+# (`withinAura` on the champion's aura, so Expand Aura widens it); the relentless benefit (persistent spirit damage equal
+# to the Charisma modifier on that enemy, a `when` branch on the relentless reaction that names the creature that dealt
+# the damage, ADR 0321; the amount is at least 1, because a damage amount must provably be at least 1, so a Charisma
+# modifier of +0 or less, which would deal none, deals 1); and the extra spirit damage on the character's Strikes against
+# the enemy until the end of the character's next turn, 2, then 4 at 9th level and 6 at 16th (an empty `lasting` block
+# marks the enemy, and the Iniquity cause's `grantStrikeDamage` reads that mark). Not declared: that the character takes
+# that much extra damage too (a number of dice added to the damage taken, which a pending modifier cannot express: it adds
+# a number, not dice); that the relentless damage gains the holy or unholy trait; and the exalted benefit (half the damage
+# to every other enemy in the aura: a reaction's program has one target, so a benefit for each creature in the aura is not
+# declared).
+id: destructive-vengeance
+cost:
+  kind: reaction
+traits:
+- champion
+- divine
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: enemy
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventSource
+target:
+  kind: self
+  count: 1
+effects:
+- kind: damage
+  damage:
+    count:
+      of: level
+      steps:
+      - from: 1
+        value: 1
+      - from: 5
+        value: 2
+      - from: 9
+        value: 3
+      - from: 12
+        value: 4
+      - from: 16
+        value: 5
+      - from: 19
+        value: 6
+      otherwise: 1
+    sides: 6
+  damageType: spirit
+  recipient: eventSource
+- kind: when
+  subject: actor
+  when:
+    kind: feat
+    feat: relentless-reaction
+  effects:
+  - kind: persistentDamage
+    damage:
+      flat:
+        of:
+          attribute: charisma
+        minimum: 1
+    damageType: spirit
+    recipient: eventSource
+- kind: lasting
+  recipient: eventSource
+  duration:
+    kind: untilEndOfNextTurn
+  effects: []
+presentation:
+  name: Destructive Vengeance
+  slug: destructive-vengeance
+  description: |-
+    **Trigger** An enemy in your champion’s aura damages you
+
+    Bloodshed begets bloodshed as you drag your enemy toward oblivion. You increase the amount of damage you take by 1d6, and you deal 1d6 spirit damage to the triggering enemy. The damage you take and deal when you use this reaction increases to 2d6 at 5th level, 3d6 at 9th level, 4d6 at 12th level, 5d6 at 16th level, and 6d6 at 19th level.
+
+    In addition, until the end of your next turn, your Strikes against the triggering creature deal 2 extra spirit damage. This extra damage increases to 4 at 9th level and 6 at 16th level.
+
+    **Relentless Reaction (9th Level)** An enemy damaged by the initial reaction’s damage also takes persistent spirit damage equal to your Charisma modifier. (This applies only to the damage the reaction itself deals, not the damage you deal with subsequent Strikes.)
+
+    **Exalted Reaction (11th Level)** Each enemy in your champion’s aura other than the triggering creature takes half the damage you deal to the triggering enemy.

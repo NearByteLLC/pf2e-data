@@ -1,0 +1,107 @@
+# generated
+# Monster Core p. 14. Printed statistics; what no member carries is in the description as the printed line.
+id: cassisian
+level: 1
+size: tiny
+traits:
+- angel
+- celestial
+- holy
+attributes:
+  strength: -1
+  dexterity: 1
+  constitution: 2
+  intelligence: -1
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 7
+  reflex: 6
+  will: 4
+  acrobatics: 6
+  diplomacy: 6
+  religion: 6
+  stealth: 6
+speedFeet: 0
+speeds:
+  fly: 40
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+resistances:
+- type: cold
+  value: 3
+- type: fire
+  value: 3
+weaknesses:
+- trait: unholy
+  value: 3
+strikes:
+- key: headbutt
+  attackModifier: 6
+  effectTraits:
+  - holy
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: -1
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: cassisian-repository-of-lore
+- kind: feature
+  value: cassisian-transfer-protection
+- kind: action
+  value: cassisian-change-shape
+- kind: action
+  value: cassisian-eye-beams
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 16
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Cassisian
+  slug: cassisian
+  description: |-
+    **AC** +1 status vs. unholy creatures
+
+    **Saves** +1 status to all saves vs. unholy creatures

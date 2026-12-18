@@ -1,0 +1,22 @@
+# Player Core 2 p. 117. Fortitude at 11th level: master proficiency in the save and the matching feature. Refused when
+# the same save was chosen for the path to perfection.
+id: second-path-to-perfection-fortitude
+class: monk
+choice: secondPathToPerfection
+prerequisites:
+- kind: not
+  requirement:
+    kind: classOption
+    classOption: path-to-perfection-fortitude
+proficiencyIncreases:
+- level: 11
+  statistic: fortitude
+  rank: master
+grants:
+- kind: feature
+  value: perfection-fortitude-success
+presentation:
+  name: Fortitude
+  slug: second-path-to-perfection-fortitude
+  description: |-
+    Your proficiency rank for the chosen saving throw increases to master. If you roll a success with the chosen saving throw, you instead critically succeed.

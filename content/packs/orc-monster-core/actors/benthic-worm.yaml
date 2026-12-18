@@ -1,0 +1,104 @@
+# generated
+# Monster Core p. 56. Printed statistics; what no member carries is in the description as the printed line.
+id: benthic-worm
+level: 15
+size: gargantuan
+traits:
+- amphibious
+- animal
+attributes:
+  strength: 10
+  dexterity: -1
+  constitution: 8
+  intelligence: -5
+  wisdom: -1
+  charisma: -1
+statistics:
+  perception: 22
+  armorClass: 35
+  fortitude: 32
+  reflex: 20
+  will: 23
+  athletics: 33
+  stealth: 20
+speedFeet: 40
+speeds:
+  burrow: 40
+  swim: 60
+maximumHitPoints: 320
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 100
+strikes:
+- key: jaws
+  attackModifier: 31
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 16
+  riders:
+  - improved-grab
+- key: stinger
+  attackModifier: 31
+  effectTraits:
+  - poison
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 6
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - agile
+  riders:
+  - benthic-worm-benthic-worm-venom
+- key: body
+  attackModifier: 29
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 14
+grants:
+- kind: feature
+  value: benthic-worm-inexorable
+- kind: action
+  value: benthic-worm-slough-skin
+- kind: action
+  value: benthic-worm-benthic-worm-venom
+- kind: action
+  value: benthic-worm-breach
+- kind: action
+  value: benthic-worm-fast-swallow
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 8
+        flat: 10
+- kind: action
+  value: benthic-worm-thrash
+- kind: action
+  value: improved-grab
+- kind: feature
+  value: benthic-worm-benthic-worm-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Benthic Worm
+  slug: benthic-worm
+  description: |-
+    **Skills** Stealth +20 (+25 in water)
+
+    **Swallow Whole** [one-action] Huge, 3d8+10 bludgeoning, Rupture 27
+
+    **Melee** [one-action] jaws +31 (deadly 2d10, reach 15 feet), **Damage** 3d12+16 piercing plus Improved Grab

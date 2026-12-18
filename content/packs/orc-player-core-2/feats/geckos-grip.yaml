@@ -1,0 +1,41 @@
+# Player Core 2 p. 26. Grants the Combat Climber skill feat; a success on an Athletics check to Climb becomes a critical
+# success. The climb Speed of 15 feet a cliffscale lizardfolk gains instead is the granted geckos-grip-cliffscale
+# feature.
+id: geckos-grip
+level: 5
+traits:
+- lizardfolk
+prerequisites:
+- kind: trait
+  trait: lizardfolk
+trigger:
+  event: check
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - athletics
+    - kind: eventCheckTag
+      any:
+      - climb
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+grants:
+- kind: feat
+  value: combat-climber
+- kind: feature
+  value: geckos-grip-cliffscale
+category: ancestry
+presentation:
+  name: Gecko’s Grip
+  slug: geckos-grip
+  description: |-
+    You cling to walls with a preternatural grip. You gain the Combat Climber feat as a bonus feat, and if you roll a success on an Athletics check to climb, you get a critical success instead.
+
+    **Special** If you have the cliffscale lizardfolk heritage, you instead gain a climb Speed of 15 feet.

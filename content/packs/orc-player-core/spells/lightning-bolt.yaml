@@ -1,0 +1,30 @@
+# Player Core p. 341. Carried for spell lists, builds, and its stat-block text: the cast reports `lightning-bolt` to the
+# host, which runs the spell.
+id: lightning-bolt
+rank: 3
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- electricity
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: line
+  sizeFeet: 120
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: lightning-bolt
+presentation:
+  name: Lightning Bolt
+  slug: lightning-bolt
+  description: |-
+    A bolt of lightning strikes outward from your hand, dealing 4d12 electricity damage with a basic Reflex save.
+
+    **Heightened (+1)** The damage increases by 1d12.

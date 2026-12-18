@@ -1,0 +1,47 @@
+# Player Core p. 386. Carried for spell lists, builds, and its stat-block text: the cast reports `veil-of-dreams` to the
+# host, which runs the spell.
+id: veil-of-dreams
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- hex
+- manipulate
+- mental
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: veil-of-dreams
+presentation:
+  name: Veil of Dreams
+  slug: veil-of-dreams
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    **Lesson** dreams
+
+    Your patron draws the target into a drowsy state, causing daydreams and sluggishness. The target must attempt a Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes a –1 status penalty to Perception, attack rolls, and Will saves. This penalty increases to –2 for Will saves against sleep effects.
+
+    **Failure** As success, and any time the target uses a concentrate action, it must succeed at a DC 5 flat check or the action is disrupted.

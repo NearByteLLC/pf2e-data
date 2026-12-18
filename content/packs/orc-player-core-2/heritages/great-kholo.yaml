@@ -1,0 +1,37 @@
+# Player Core 2 p. 17. Ancestry Hit Points of 10 instead of 8 are declared as 2 more maximum Hit Points. The +1
+# circumstance bonus applies to checks that carry the reposition, shove, or trip tag, which are the Athletics actions.
+id: great-kholo
+prerequisites:
+- kind: ancestry
+  ancestry: kholo
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value: 2
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+  when:
+    kind: useCheckTag
+    is: reposition
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+  when:
+    kind: useCheckTag
+    is: shove
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+  when:
+    kind: useCheckTag
+    is: trip
+presentation:
+  name: Great Kholo
+  slug: great-kholo
+  description: |-
+    You’re an imposing, powerful kholo, with tawny fur and brown spots on your hide. You gain 10 Hit Points from your ancestry instead of 8 and gain a +1 circumstance bonus to Athletics checks to Reposition, Shove, or Trip.

@@ -1,0 +1,40 @@
+# Player Core p. 386. Carried for spell lists, builds, and its stat-block text: the cast reports `evil-eye` to the host,
+# which runs the spell.
+id: evil-eye
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- cantrip
+- curse
+- hex
+- manipulate
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: evil-eye
+presentation:
+  name: Evil Eye
+  slug: evil-eye
+  description: |-
+    **Duration** sustained up to 1 minute Your patron’s resentment manifests in a baleful, envious gaze. The target becomes sickened 1 if it fails a Will save (or sickened 2 on a critical failure). This condition value can’t be reduced below 1 while the spell is active and you can see the target.
+
+    **Patron** The Resentment

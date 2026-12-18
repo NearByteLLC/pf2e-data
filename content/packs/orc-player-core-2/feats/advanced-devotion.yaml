@@ -1,0 +1,26 @@
+# Player Core 2 p. 177. Grants a champion feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-devotion
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-devotion
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - champion
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Devotion
+  slug: advanced-devotion
+  description: |-
+    You gain one champion feat. For the purpose of meeting its prerequisites, your champion level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another champion feat.

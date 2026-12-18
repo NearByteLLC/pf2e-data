@@ -1,0 +1,101 @@
+# generated
+# Monster Core p. 353. Printed statistics; what no member carries is in the description as the printed line.
+id: xulgath-skulker
+level: 2
+traits:
+- humanoid
+- xulgath
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: -1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 8
+  reflex: 10
+  will: 5
+  acrobatics: 8
+  stealth: 8
+  thievery: 8
+speedFeet: 25
+maximumHitPoints: 28
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: draconic
+- settingSlot: underground-common-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+- key: claw
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+- key: dagger-ranged
+  attackModifier: 10
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 16
+- kind: feature
+  value: xulgath-skulker-hidden-movement
+- kind: action
+  value: xulgath-skulker-mask-stench
+- kind: feature
+  value: xulgath-skulker-sneak-attack
+presentation:
+  name: Xulgath Skulker
+  slug: xulgath-skulker
+  description: |-
+    **Items** dagger (4)
+
+    **Stench** 30 feet, DC 16

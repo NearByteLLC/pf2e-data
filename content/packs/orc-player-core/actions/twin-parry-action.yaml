@@ -1,0 +1,39 @@
+# Player Core p. 144. A +1 circumstance bonus to AC until the start of the fighter's next turn, with two wielded weapons,
+# or +2 when either has the parry trait (read when the action is used); the effect keeps the requirement, so the bonus
+# ends when it lapses.
+id: twin-parry-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- fighter
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 2
+upkeep:
+- kind: wieldedWeaponCount
+  minimum: 2
+target:
+  kind: self
+  count: 1
+duration:
+  kind: untilStartOfTurn
+effects:
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 1
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 2
+  when:
+    kind: wieldedWeaponTrait
+    trait: parry
+presentation:
+  name: Twin Parry
+  slug: twin-parry-action
+  description: |-
+    **Requirements** You are wielding two melee weapons, one in each hand.
+
+    You use your two weapons to parry attacks. You gain a +1 circumstance bonus to AC until the start of your next turn, or a +2 circumstance bonus if either weapon has the parry trait. You lose this circumstance bonus if you no longer meet this feat’s requirement.

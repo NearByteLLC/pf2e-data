@@ -1,0 +1,64 @@
+# Player Core p. 239. Deception against the target's Perception DC. The off-guard applies only
+# against the actor's melee attacks: the next one before the end of the turn on a success, all of them until the end of
+# the actor's next turn on a critical success; a critical failure makes the actor off-guard to the target's melee
+# attacks. A scoundrel uses the Scoundrel's Feint variant in its place. Not declared: that the actor is within melee
+# reach of the target, and the trained-only limit; the host checks them.
+id: feint
+cost:
+  kind: actions
+  amount: 1
+traits:
+- mental
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: deception
+  defense: perception
+  tag: feint
+requirements:
+- kind: not
+  requirement:
+    kind: feat
+    feat: scoundrel
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: off-guard
+    offGuardTo:
+      against: source
+      attacks: melee
+    duration:
+      kind: untilEndOfNextTurn
+  success:
+  - kind: applyCondition
+    condition: off-guard
+    offGuardTo:
+      against: source
+      attacks: melee
+      uses: next
+    duration:
+      kind: untilEndOfTurn
+  criticalFailure:
+  - kind: applyCondition
+    condition: off-guard
+    recipient: actor
+    offGuardTo:
+      against: target
+      attacks: melee
+    duration:
+      kind: untilEndOfNextTurn
+presentation:
+  name: Feint
+  slug: feint
+  description: |-
+    **Requirements** You are within melee reach of the target you attempt to Feint.
+
+    With a misleading flourish, you leave an opponent unprepared for your real attack. Attempt a Deception check against your target’s Perception DC.
+
+    **Critical Success** You throw your enemy’s defenses against you entirely off. The target is off-guard against melee attacks that you attempt against it until the end of your next turn.
+
+    **Success** Your foe is fooled, but only momentarily. The target is off-guard against the next melee attack that you attempt against it before the end of your current turn.
+
+    **Critical Failure** Your feint backfires. You are off-guard against melee attacks the target attempts against you until the end of your next turn.

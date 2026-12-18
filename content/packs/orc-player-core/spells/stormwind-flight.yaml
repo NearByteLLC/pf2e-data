@@ -1,0 +1,30 @@
+# Player Core p. 382. Carried for spell lists, builds, and its stat-block text: the cast reports `stormwind-flight` to
+# the host, which runs the spell.
+id: stormwind-flight
+rank: 4
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- air
+- concentrate
+- druid
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: stormwind-flight
+presentation:
+  name: Stormwind Flight
+  slug: stormwind-flight
+  description: |-
+    Powerful winds carry you through the air, giving you a fly Speed equal to your Speed. When this spell’s duration would end, if you’re still flying, you float to the ground, as *gentle landing*.
+
+    **Heightened (6th)** When you fly using *stormwind flight*, you ignore difficult terrain from wind.

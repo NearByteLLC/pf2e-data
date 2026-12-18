@@ -1,0 +1,30 @@
+# Player Core 2 p. 260. Carried for spell lists, builds, and its stat-block text: the cast reports `flaming-fusillade`
+# to the host, which runs the spell.
+id: flaming-fusillade
+rank: 6
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- concentrate
+- fire
+- focus
+- manipulate
+- oracle
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: flaming-fusillade
+presentation:
+  name: Flaming Fusillade
+  slug: flaming-fusillade
+  description: |-
+    You call upon an endless barrage of flames, a series of explosions bursting around you like miniature suns. You cast *ignition* as part of casting *flaming fusillade*. For the duration of *flaming fusillade*, *ignition*’s casting time is reduced from 2 actions to 1.
+
+    **Heightened (9th)** For the duration, you also gain a status bonus to damage dealt by *ignition* equal to *flaming fusillade*’s spell rank.

@@ -1,0 +1,39 @@
+# Player Core p. 387. Carried for spell lists, builds, and its stat-block text: the cast reports `nudge-fate` to the
+# host, which runs the spell.
+id: nudge-fate
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- cantrip
+- concentrate
+- hex
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: nudge-fate
+presentation:
+  name: Nudge Fate
+  slug: nudge-fate
+  description: |-
+    **Patron** Spinner of Threads
+
+    The barest spin of your patron’s spool is enough to alter fate. When the target fails an attack roll, skill check, or saving throw and a +1 status bonus would turn a critical failure into a failure, or failure into a success, you grant the target a +1 status bonus to the check retroactively, changing the outcome appropriately. The spell then ends.
+
+    If you cast *nudge fate* while a previous casting of this hex is still in effect, the previous effect ends.

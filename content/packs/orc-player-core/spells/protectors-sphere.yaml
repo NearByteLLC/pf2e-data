@@ -1,0 +1,34 @@
+# Player Core p. 379. Carried for spell lists, builds, and its stat-block text: the cast reports `protectors-sphere` to
+# the host, which runs the spell.
+id: protectors-sphere
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- aura
+- cleric
+- concentrate
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 15
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: protectors-sphere
+presentation:
+  name: Protector’s Sphere
+  slug: protectors-sphere
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    A protective aura emanates out from you, safeguarding you and your allies. You gain resistance 3 to all damage. Your allies also gain this resistance while in the aura.
+
+    **Heightened (+1)** The resistance increases by 1.

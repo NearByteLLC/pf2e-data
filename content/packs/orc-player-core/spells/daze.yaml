@@ -1,0 +1,52 @@
+# Player Core p. 322. Nonlethal mental damage (the spell has the nonlethal trait; a creature it reduces to 0 is knocked
+# unconscious) with a basic Will save; a critical failure also stuns the target for 1.
+id: daze
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- cantrip
+- concentrate
+- manipulate
+- mental
+- nonlethal
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: rounds
+  amount: 1
+defense:
+  kind: will
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      above: 1
+      every: 2
+      plus: 1
+    sides: 6
+  damageType: mental
+  category: nonlethal
+  knockoutCondition: unconscious
+outcomes:
+  criticalFailure:
+  - kind: applyCondition
+    condition: stunned
+    value: 1
+presentation:
+  name: Daze
+  slug: daze
+  description: |-
+    You push into the target’s mind and daze it with a mental jolt. The jolt deals {{effects.0.damage|1d6}} mental damage, with a basic Will save. If the target critically fails the save, it is also stunned 1.
+
+    **Heightened (+2)** The damage increases by 1d6.

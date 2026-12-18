@@ -1,0 +1,91 @@
+# generated
+# Monster Core p. 172. Printed statistics; what no member carries is in the description as the printed line.
+id: gnome-bard
+level: 1
+size: small
+traits:
+- gnome
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: 1
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 5
+  reflex: 7
+  will: 9
+  acrobatics: 5
+  deception: 7
+  diplomacy: 5
+  intimidation: 7
+  performance: 7
+  stealth: 5
+speedFeet: 25
+maximumHitPoints: 16
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- packId: orc-player-core
+  id: gnomish
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+- key: sling-bullets-2
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 8
+  damageModifier: 2
+- key: sling
+  weapon: sling
+  attackModifier: 8
+  damageModifier: 1
+grants:
+- kind: action
+  value: gnome-bard-gnomish-shift
+- kind: action
+  value: gnome-bard-do-a-jig
+presentation:
+  name: Gnome Bard
+  slug: gnome-bard
+  description: |-
+    **Items** musical instrument (handheld), sling (20 bullets)
+
+    **Ranged** [one-action] sling +8 (propulsive, range increment 50 feet, reload 1), **Damage** 1d6+1 bludgeoning
+
+    **Occult Spontaneous Spells** DC 19, attack +11; **1st** (4 slots*) charm, command*; **Cantrips (1st)** *courageous anthem*, *daze, figment, message,* *prestidigitation*, *summon instrument*

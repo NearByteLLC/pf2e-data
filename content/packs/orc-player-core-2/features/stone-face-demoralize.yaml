@@ -1,0 +1,18 @@
+# Player Core 2 p. 14. Stone Face’s second binding: +2 circumstance to the Will DC against Demoralize.
+id: stone-face-demoralize
+level: 0
+traits:
+- hobgoblin
+effects:
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: demoralize
+presentation:
+  name: Stone Face (Demoralize)
+  slug: stone-face-demoralize
+  description: |-
+    You gain a +2 circumstance bonus to your Will DC against Intimidation skill actions, such as Demoralize.

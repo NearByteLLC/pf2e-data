@@ -1,0 +1,33 @@
+# Player Core p. 332. Carried for spell lists, builds, and its stat-block text: the cast reports `fly` to the host,
+# which runs the spell.
+id: fly
+rank: 4
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 5
+effects:
+- kind: reportInformation
+  topic: fly
+presentation:
+  name: Fly
+  slug: fly
+  description: |-
+    **Range** touch
+
+    The target can soar through the air, gaining a fly Speed equal to its Speed or 20 feet, whichever is greater.
+
+    **Heightened (7th)** The duration increases to 1 hour.

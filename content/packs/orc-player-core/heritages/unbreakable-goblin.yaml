@@ -1,0 +1,20 @@
+# Player Core p. 55. Ancestry Hit Points of 10 instead of 6 are declared as 4 more maximum Hit Points, which is the
+# same at every level. Falling damage is priced as though from half the distance.
+id: unbreakable-goblin
+prerequisites:
+- kind: ancestry
+  ancestry: goblin
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value: 4
+- kind: modify
+  fact: fallDistance
+  mode: scale
+  value: half
+presentation:
+  name: Unbreakable Goblin
+  slug: unbreakable-goblin
+  description: |-
+    You’re able to bounce back from injuries easily due to an exceptionally thick skull, cartilaginous bones, or some other mixed blessing. You gain 10 Hit Points from your ancestry instead of 6. When you fall, reduce the falling damage you take as though you had fallen half the distance.

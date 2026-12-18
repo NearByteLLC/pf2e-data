@@ -1,0 +1,24 @@
+# Player Core 2 p. 79. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared.
+id: mage-hunter
+level: 6
+traits:
+- barbarian
+- rage
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: barbarian
+  - kind: feat
+    feat: barbarian-dedication
+- kind: classOption
+  classOption: superstition-instinct
+category: class
+presentation:
+  name: Mage Hunter
+  slug: mage-hunter
+  description: |-
+    **Requirements** You’ve seen the target Cast a Spell.
+
+    You use your hatred of magic to lash out at a known spellcaster. Make a melee Strike against the required creature. If you hit and deal damage, the target is stupefied 1, or stupefied 2 on a critical hit, until the beginning of your next turn.

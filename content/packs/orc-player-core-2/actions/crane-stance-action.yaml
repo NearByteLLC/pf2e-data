@@ -1,0 +1,58 @@
+# Player Core 2 p. 118. A lasting stance. It requires, and ends when it stops holding, that the monk is unarmored. It
+# grants the crane wing Strike (1d6 bludgeoning, brawling, agile, finesse), allows no other Strike, and gives a +1
+# circumstance bonus to AC. The crane wing is nonlethal, as printed (the Strikes table, p. 118), and knocks out. Not declared: choosing a lethal attack
+# at the printed -2 (the engine has no such choice); the High Jump and Long Jump DC reduction and the longer Leap, which are text.
+id: crane-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+requirements:
+- kind: wornArmor
+  in:
+  - unarmored
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+- kind: wornArmor
+  in:
+  - unarmored
+effects:
+- kind: grantStrikes
+  strikes:
+  - key: crane-wing
+    damage:
+      count: 1
+      sides: 6
+    damageType: bludgeoning
+    group: brawling
+    weaponCategory: unarmed
+    damageCategory: nonlethal
+    traits:
+    - agile
+    - finesse
+- kind: restrictStrikes
+  only:
+    kind: strikeKey
+    is: crane-wing
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 1
+presentation:
+  name: Crane Stance
+  slug: crane-stance-action
+  description: |-
+    **Requirements** You are unarmored.
+
+    Your arms flutter like a crane’s wings. You gain a +1 circumstance bonus to AC, but the only Strikes you can make are crane wing attacks. These deal 1d6 bludgeoning damage; are in the brawling group; and have the agile, finesse, nonlethal, and unarmed traits. While in Crane Stance, reduce the DC for High Jump and Long Jump by 5, and when you Leap, you can move an additional 5 feet horizontally or 2 feet vertically.

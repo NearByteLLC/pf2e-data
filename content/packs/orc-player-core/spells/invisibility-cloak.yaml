@@ -1,0 +1,31 @@
+# Player Core p. 388. Carried for spell lists, builds, and its stat-block text: the cast reports `invisibility-cloak` to
+# the host, which runs the spell.
+id: invisibility-cloak
+rank: 4
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- focus
+- illusion
+- manipulate
+- wizard
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: invisibility-cloak
+presentation:
+  name: Invisibility Cloak
+  slug: invisibility-cloak
+  description: |-
+    You become invisible, with the same restrictions as the 2nd‑rank *invisibility* spell.
+
+    **Heightened (6th)** The duration increases to 10 minutes.
+
+    **Heightened (8th)** The duration increases to 1 hour.

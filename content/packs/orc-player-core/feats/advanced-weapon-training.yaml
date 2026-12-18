@@ -1,0 +1,34 @@
+# Player Core p. 144. The chosen group's advanced weapons follow the fighter's martial weapon ranks: expert, master at 5th, legendary at
+# 13th.
+id: advanced-weapon-training
+level: 6
+traits:
+- fighter
+choices:
+- name: advancedWeaponTrainingGroup
+  kind: weaponGroup
+proficiencyIncreases:
+- level: 1
+  rank: expert
+  weaponGroup:
+    choice: advancedWeaponTrainingGroup
+    categories:
+    - advanced
+- level: 5
+  rank: master
+  weaponGroup:
+    choice: advancedWeaponTrainingGroup
+    categories:
+    - advanced
+- level: 13
+  rank: legendary
+  weaponGroup:
+    choice: advancedWeaponTrainingGroup
+    categories:
+    - advanced
+category: class
+presentation:
+  name: Advanced Weapon Training
+  slug: advanced-weapon-training
+  description: |-
+    You’ve studied the art of wielding an advanced weapon. Choose a weapon group. You gain proficiency with all advanced weapons in that group as if they were martial weapons of their weapon group.

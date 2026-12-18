@@ -1,0 +1,171 @@
+# generated
+# Monster Core p. 121. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-horned-dragon
+level: 17
+size: gargantuan
+traits:
+- uncommon
+- amphibious
+- dragon
+- primal
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 5
+  intelligence: 6
+  wisdom: 5
+  charisma: 6
+statistics:
+  perception: 30
+  armorClass: 41
+  fortitude: 30
+  reflex: 29
+  will: 32
+  acrobatics: 25
+  arcana: 32
+  athletics: 30
+  deception: 27
+  diplomacy: 31
+  intimidation: 31
+  nature: 28
+  occultism: 34
+  society: 31
+  stealth: 29
+  lore:
+  - subject: Forest
+    value: 31
+speedFeet: 50
+speeds:
+  fly: 200
+  swim: 50
+maximumHitPoints: 315
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+immunities:
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 33
+  effectTraits:
+  - poison
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 4
+      sides: 4
+  traits:
+  - magical
+- key: claw
+  attackModifier: 33
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 31
+  reachFeet: 25
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - magical
+- key: horn
+  attackModifier: 31
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: ancient-horned-dragon-camouflage
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 37
+- kind: feature
+  value: ancient-horned-dragon-miasma
+- kind: action
+  value: ancient-horned-dragon-twisting-tail
+- kind: action
+  value: ancient-horned-dragon-draconicfrenzy
+- kind: feature
+  value: ancient-horned-dragon-draconic-momentum
+- kind: feature
+  value: ancient-horned-dragon-forest-passage
+- kind: action
+  value: ancient-horned-dragon-impaling-charge
+- kind: feature
+  value: ancient-horned-dragon-trackless-journey
+- kind: action
+  value: ancient-horned-dragon-poison-breath
+- kind: feature
+  value: saves-vs-primal-status-1
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 39
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+    uses: atWill
+presentation:
+  name: Ancient Horned Dragon
+  slug: ancient-horned-dragon
+  description: |-
+    **Speed** forest passage, trackless journey
+
+    **Frightful Presence** 90 feet, DC 37

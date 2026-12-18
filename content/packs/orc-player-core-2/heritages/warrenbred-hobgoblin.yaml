@@ -1,0 +1,27 @@
+# Player Core 2 p. 13. A success on a Squeeze check becomes a critical success, by the kernel’s squeeze check tag. Not
+# declared: the flat-check DCs of 3 and 9 for a concealed or hidden target while you are underground, because no
+# predicate reads being underground.
+id: warrenbred-hobgoblin
+prerequisites:
+- kind: ancestry
+  ancestry: hobgoblin
+trigger:
+  event: check
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventCheckTag
+      any:
+      - squeeze
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Warrenbred Hobgoblin
+  slug: warrenbred-hobgoblin
+  description: |-
+    Your ancestors lived underground. Your ears are larger than those of other hobgoblins and sensitive to echoes. While you’re underground, when you target an opponent that is concealed from you or hidden from you, reduce the DC of the flat check to 3 for a concealed target or 9 for a hidden one. In addition, if you roll a success on an Acrobatics check to Squeeze, you get a critical success instead.

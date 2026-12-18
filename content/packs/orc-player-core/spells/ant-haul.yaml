@@ -1,0 +1,29 @@
+# Player Core p. 315. Carried for spell lists, builds, and its stat-block text: the cast reports `ant-haul` to the host,
+# which runs the spell.
+id: ant-haul
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: hours
+  amount: 8
+effects:
+- kind: reportInformation
+  topic: ant-haul
+presentation:
+  name: Ant Haul
+  slug: ant-haul
+  description: |-
+    **Range** touch
+
+    You reinforce the target’s musculoskeletal system to bear more weight. The target can carry 3 more Bulk than normal before becoming encumbered and up to a maximum of 6 more Bulk.

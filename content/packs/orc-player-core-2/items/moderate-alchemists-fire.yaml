@@ -1,0 +1,53 @@
+# Player Core 2 p. 283. A moderate alchemist’s fire, an alchemical bomb of level 3; its alchemical, consumable, bomb,
+# splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
+# that adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
+# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. Not
+# declared:. Its +1 item bonus to attack rolls is the weapon’s `attackItemBonus`.
+id: moderate-alchemists-fire
+category: weapon
+level: 3
+price:
+  gold: 10
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 2
+    sides: 8
+  damageType: fire
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 2
+      sides: 1
+    damageType: fire
+    persistent: true
+  - damage:
+      count: 2
+      sides: 1
+    damageType: fire
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 1
+traits:
+- thrown
+labels:
+- alchemical
+- bomb
+- consumable
+- fire
+- splash
+presentation:
+  name: Moderate Alchemist’s Fire
+  slug: moderate-alchemists-fire
+  description: |-
+    Alchemist’s fire is a combination of volatile liquids that ignite when exposed to air. Alchemist’s fire deals the listed fire damage, persistent fire damage, and splash damage. Many types grant an item bonus to attack rolls.
+
+    You gain a +1 item bonus to attack rolls. The bomb deals 2d8 fire damage, 2 persistent fire damage, and 2 fire splash damage.

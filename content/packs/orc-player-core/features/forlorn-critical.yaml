@@ -1,0 +1,24 @@
+# Player Core p. 48. Forlorn's second binding: a success on a save against an emotion effect becomes a critical
+# success.
+id: forlorn-critical
+level: 0
+traits:
+- elf
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - emotion
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Forlorn Critical
+  slug: forlorn-critical

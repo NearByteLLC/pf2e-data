@@ -1,0 +1,36 @@
+# Player Core p. 374. Carried for spell lists, builds, and its stat-block text: the cast reports `soothing-words` to the
+# host, which runs the spell.
+id: soothing-words
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- emotion
+- focus
+- mental
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: ally
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: soothing-words
+presentation:
+  name: Soothing Words
+  slug: soothing-words
+  description: |-
+    You attempt to calm the target by uttering soothing words in a calm and even tone. The target gains a +1 status bonus to Will saving throws. This bonus increases to +2 against emotion effects.
+
+    In addition, when you Cast this Spell, you can attempt to counteract one emotion effect on the target.
+
+    **Heightened (5th)** The bonus to saves increases to +2, or +3 against emotion effects.

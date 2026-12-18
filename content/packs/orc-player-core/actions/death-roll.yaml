@@ -1,0 +1,44 @@
+# Player Core p. 209. The crocodile companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement. A jaws Strike against a grabbed creature with a +2 bonus to the attack roll; a hit knocks it prone and a
+# miss ends the crocodile’s own hold on it. Not declared: that the creature is grabbed by the crocodile rather than by
+# anyone, and the bonus’s circumstance type, which the step’s flat modifier does not carry; the host checks them.
+id: death-roll
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: creature
+  count: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    strike: jaws
+    mode: melee
+    attackModifier: 2
+    targets:
+      kind: chosen
+      where:
+        kind: condition
+        condition: grabbed
+    outcomes:
+      criticalSuccess:
+      - kind: applyCondition
+        condition: prone
+      success:
+      - kind: applyCondition
+        condition: prone
+      failure:
+      - kind: removeCondition
+        condition: grabbed
+        appliedBy: actor
+      criticalFailure:
+      - kind: removeCondition
+        condition: grabbed
+        appliedBy: actor
+presentation:
+  name: Death Roll
+  slug: death-roll
+  description: |-
+    **Requirements** The crocodile has a creature grabbed.
+
+    The crocodile tucks its legs and rolls rapidly, twisting its victim. It makes a jaws Strike with a +2 circumstance bonus to the attack roll against the grabbed creature. If it hits, it also knocks the creature prone. If it misses, it releases the creature.

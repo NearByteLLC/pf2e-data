@@ -1,0 +1,33 @@
+# Player Core 2 p. 43. The fangs attack deals 1d4 persistent bleed damage on a critical hit.
+id: bloodletting-fangs
+level: 9
+traits:
+- dhampir
+prerequisites:
+- kind: trait
+  trait: dhampir
+- kind: feat
+  feat: fangs
+strikes:
+- key: fangs
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - grapple
+  - unarmed
+  replace: true
+  criticalEffects:
+  - kind: persistentDamage
+    damage:
+      count: 1
+      sides: 4
+    damageType: bleed
+category: ancestry
+presentation:
+  name: Bloodletting Fangs
+  slug: bloodletting-fangs
+  description: You emulate your vampiric parent’s techniques for drawing blood from a victim. Your fangs Strikes deal an additional 1d4 persistent bleed damage on a critical hit.

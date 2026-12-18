@@ -1,0 +1,32 @@
+# generated
+# Monster Core p. 146. Earth Scamp: the area, the damage, the basic save, and the recovery are declared.
+id: earth-scamp-scree-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- arcane
+- earth
+area:
+  kind: cone
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 17
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Scree Breath
+  slug: earth-scamp-scree-breath
+  description: |-
+    The earth scamp breathes rocks in a 15-foot cone that deals 2d6 bludgeoning damage to each creature within the area (DC 17 basic Reflex save). The earth scamp can’t use Scree Breath again for 1d4 rounds.

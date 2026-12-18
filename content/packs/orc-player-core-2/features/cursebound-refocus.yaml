@@ -1,0 +1,28 @@
+# Player Core 2 p. 132. Refocusing reduces the cursebound value by 1 in addition to restoring a Focus Point. The trigger
+# names the Refocus activity (an activity use by the oracle, read by the definition id) and runs only while the oracle is
+# cursebound. Granted by the oracular curse, so it also reaches the oracle dedication.
+id: cursebound-refocus
+level: 1
+traits:
+- oracle
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: refocus
+requirements:
+- kind: conditionValue
+  condition: cursebound
+  atLeast: 1
+effects:
+- kind: changeConditionValue
+  condition: cursebound
+  delta: -1
+presentation:
+  name: Refocus Reduces Cursebound
+  slug: cursebound-refocus

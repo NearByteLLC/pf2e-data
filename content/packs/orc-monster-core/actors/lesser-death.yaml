@@ -1,0 +1,116 @@
+# generated
+# Monster Core p. 185. Printed statistics; what no member carries is in the description as the printed line.
+id: lesser-death
+level: 16
+traits:
+- rare
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 6
+  dexterity: 9
+  constitution: 6
+  intelligence: 4
+  wisdom: 6
+  charisma: 6
+statistics:
+  perception: 32
+  armorClass: 39
+  fortitude: 30
+  reflex: 33
+  will: 32
+  acrobatics: 33
+  athletics: 28
+  deception: 30
+  intimidation: 32
+  religion: 30
+  society: 26
+  stealth: 35
+speedFeet: 50
+speeds:
+  fly: 40
+maximumHitPoints: 255
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: scythe
+  definition:
+    packId: orc-player-core
+    id: scythe
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: keen-scythe
+  attackModifier: 32
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 14
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 12
+  traits:
+  - agile
+  - magical
+  - trip
+grants:
+- kind: feature
+  value: lesser-death-status-sight
+- kind: feature
+  value: lesser-death-auraof-misfortune
+- kind: feature
+  value: lesser-death-deaths-grace
+- kind: feature
+  value: void-healing
+- kind: action
+  value: lesser-death-lurking-death
+- kind: feature
+  value: lesser-death-infuse-weapon
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+    uses: 1
+presentation:
+  name: Lesser Death
+  slug: lesser-death
+  description: |-
+    **Perception** see the unseen, status sight, truesight
+
+    **HP** death’s grace
+
+    **Void Healing** A lesser death can choose whether or not it takes vitality damage.
+
+    **Melee** [one-action] *keen scythe* +32 (agile, deadly 2d10, magical, reach 10 feet, trip), **Damage** 3d10+14 slashing plus 1d12 void

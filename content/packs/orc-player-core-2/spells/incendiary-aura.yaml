@@ -1,0 +1,34 @@
+# Player Core 2 p. 260. Carried for spell lists, builds, and its stat-block text: the cast reports `incendiary-aura` to
+# the host, which runs the spell.
+id: incendiary-aura
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- concentrate
+- fire
+- focus
+- manipulate
+- oracle
+- aura
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 10
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: incendiary-aura
+presentation:
+  name: Incendiary Aura
+  slug: incendiary-aura
+  description: |-
+    You surround yourself with a combustible aura. Each time a creature within the emanation takes fire damage, it catches on fire, taking 2d4 persistent fire damage.
+
+    **Heightened (+2)** The persistent damage increases by 1d4 and the radius of the emanation increases by 5 feet.

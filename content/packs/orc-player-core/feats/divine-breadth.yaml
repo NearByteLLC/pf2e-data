@@ -1,0 +1,20 @@
+# Player Core p. 217. Adds a slot to the cleric archetype's source at every rank but its two highest.
+id: divine-breadth
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-cleric-spellcasting
+spellcasting:
+  extend:
+    source: cleric-dedication
+    slots:
+    - ranksBelowHighest: 2
+      count: 1
+category: archetype
+presentation:
+  name: Divine Breadth
+  slug: divine-breadth
+  description: |-
+    As your understanding increases, your god grants you more divine spells each day. Increase the spell slots you gain from cleric archetype feats by 1 for each spell rank other than your two highest cleric spell slots.

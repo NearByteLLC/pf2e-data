@@ -1,0 +1,19 @@
+# Player Core 2 p. 116. Every unarmed attack the monk has gains the magical trait: the fist, a stance's Strike, and the
+# Strikes of a form. Not declared: the item bonus and weapon damage dice that handwraps of mighty blows would add (a rune
+# is the item's).
+id: mystic-strikes
+level: 3
+traits:
+- monk
+effects:
+- kind: grantStrikeTraits
+  where:
+    kind: strikeSource
+    is: unarmed
+  traits:
+  - magical
+presentation:
+  name: Mystic Strikes
+  slug: mystic-strikes
+  description: |-
+    Focusing your will into your physical attacks imbues them with mystical energy. Your unarmed attacks become magical, allowing them to get past resistances to non-magical attacks. However, you still need an item such as *handwraps of mighty blows* to gain an item bonus to attack rolls or increase your attacks’ weapon damage dice.

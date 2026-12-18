@@ -1,0 +1,48 @@
+# Player Core p. 236. Athletics against Reflex DC under the kernel's trip tag. A critical failure knocks the actor
+# prone. Not declared: the size limit of one size larger; the host checks it.
+id: trip
+cost:
+  kind: actions
+  amount: 1
+traits:
+- attack
+requirements:
+- kind: freeHands
+  minimum: 1
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: athletics
+  defense: reflex
+  tag: trip
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: prone
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: bludgeoning
+  success:
+  - kind: applyCondition
+    condition: prone
+  criticalFailure:
+  - kind: applyCondition
+    condition: prone
+    recipient: actor
+presentation:
+  name: Trip
+  slug: trip
+  description: |-
+    **Requirements** You have at least one hand free. Your target can’t be more than one size larger than you.
+
+    You try to knock a creature to the ground. Attempt an Athletics check against the target’s Reflex DC.
+
+    **Critical Success** The target falls, lands prone, and takes 1d6 bludgeoning damage.
+
+    **Success** The target falls and lands prone.
+
+    **Critical Failure** You lose your balance, fall, and land prone.

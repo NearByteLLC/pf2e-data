@@ -1,0 +1,78 @@
+# generated
+# Monster Core p. 168. Printed statistics; what no member carries is in the description as the printed line.
+id: shadow-giant
+level: 13
+size: large
+traits:
+- giant
+- humanoid
+- shadow
+attributes:
+  strength: 8
+  dexterity: 2
+  constitution: 5
+  intelligence: 0
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 20
+  armorClass: 33
+  fortitude: 25
+  reflex: 20
+  will: 23
+  athletics: 27
+  intimidation: 24
+  stealth: 21
+speedFeet: 35
+maximumHitPoints: 275
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+- settingSlot: shadow-language
+strikes:
+- key: spiked-chain
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 18
+  traits:
+  - disarm
+  - trip
+  riders:
+  - shadow-giant-pall-of-shadow
+- key: fist
+  attackModifier: 26
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - agile
+  riders:
+  - shadow-giant-pall-of-shadow
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: shadow-giant-pall-of-shadow
+- kind: action
+  value: shadow-giant-shadow-chain
+- kind: action
+  value: shadow-giant-shadowcloak
+presentation:
+  name: Shadow Giant
+  slug: shadow-giant
+  description: |-
+    **Skills** Stealth +21 (+23 to Hide in dim light)
+
+    **Items** +1 resilient breastplate, +1 striking spiked chain

@@ -1,0 +1,140 @@
+# generated
+# Monster Core p. 88. Printed statistics; what no member carries is in the description as the printed line.
+id: coarti
+level: 7
+traits:
+- devil
+- fiend
+- unholy
+attributes:
+  strength: 4
+  dexterity: 6
+  constitution: 2
+  intelligence: 3
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 17
+  armorClass: 24
+  fortitude: 13
+  reflex: 17
+  will: 15
+  acrobatics: 15
+  athletics: 15
+  deception: 17
+  religion: 17
+  lore:
+  - subject: Legal
+    value: 14
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 110
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - silver
+- type: piercing
+  value: 5
+  except:
+  - silver
+- type: slashing
+  value: 5
+  except:
+  - silver
+- type: poison
+  value: 5
+strikes:
+- key: morningstar
+  attackModifier: 18
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: wing
+  attackModifier: 17
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - versatile:
+    - piercing
+grants:
+- kind: feature
+  value: coarti-blood-contract
+- kind: action
+  value: coarti-despairing-shriek
+- kind: action
+  value: coarti-wing-snap
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 25
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Coarti
+  slug: coarti
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** +1 morningstar
+
+    **Weaknesses** holy 5 (see blood contract)
+
+    **Rituals** DC 25; *diabolic pact*

@@ -1,0 +1,64 @@
+# generated
+# Monster Core p. 321. Printed statistics; what no member carries is in the description as the printed line.
+id: goliath-spider
+level: 11
+size: gargantuan
+traits:
+- animal
+attributes:
+  strength: 8
+  dexterity: 5
+  constitution: 7
+  intelligence: -5
+  wisdom: 3
+  charisma: -4
+statistics:
+  perception: 22
+  armorClass: 30
+  fortitude: 25
+  reflex: 21
+  will: 17
+  acrobatics: 18
+  athletics: 23
+  stealth: 22
+speedFeet: 45
+speeds:
+  climb: 30
+maximumHitPoints: 220
+senses:
+- kind: darkvision
+  acuity: precise
+strikes:
+- key: fangs
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 12
+  riders:
+  - goliath-spider-goliath-spider-venom
+- key: web
+  attackModifier: 22
+  rangeIncrementFeet: 60
+  riders:
+  - goliath-spider-web-tether
+grants:
+- kind: feature
+  value: goliath-spider-web-sense
+- kind: action
+  value: goliath-spider-spring-upon-prey
+- kind: action
+  value: goliath-spider-descend-on-a-web
+- kind: action
+  value: goliath-spider-goliath-spider-venom
+- kind: action
+  value: goliath-spider-web-tether
+presentation:
+  name: Goliath Spider
+  slug: goliath-spider
+  description: |-
+    **Perception** web sense
+
+    **Ranged** [one-action] web +22 (range increment 60 feet), **Effect** web tether

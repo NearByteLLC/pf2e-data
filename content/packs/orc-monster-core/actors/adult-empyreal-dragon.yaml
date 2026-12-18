@@ -1,0 +1,177 @@
+# generated
+# Monster Core p. 115. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-empyreal-dragon
+level: 14
+size: huge
+traits:
+- divine
+- dragon
+- holy
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: 4
+  wisdom: 7
+  charisma: 5
+statistics:
+  perception: 27
+  armorClass: 36
+  fortitude: 24
+  reflex: 24
+  will: 26
+  acrobatics: 26
+  athletics: 28
+  diplomacy: 25
+  intimidation: 25
+  medicine: 28
+  religion: 28
+  society: 24
+  lore:
+  - settingSlot: archon-plane
+    value: 26
+speedFeet: 70
+speeds:
+  fly: 180
+maximumHitPoints: 250
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: imprecise
+  rangeFeet: 30
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- effectTrait: fear
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- trait: unholy
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 28
+  effectTraits:
+  - holy
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+- key: claws
+  attackModifier: 28
+  effectTraits:
+  - holy
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 11
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+- key: tail
+  attackModifier: 26
+  effectTraits:
+  - holy
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+- key: wing
+  attackModifier: 26
+  effectTraits:
+  - holy
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 11
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: adult-empyreal-dragon-inspiring-presence
+- kind: action
+  value: adult-empyreal-dragon-divine-deflection
+- kind: action
+  value: adult-empyreal-dragon-direct-halo
+- kind: action
+  value: adult-empyreal-dragon-draconic-frenzy
+- kind: feature
+  value: adult-empyreal-dragon-draconic-momentum
+- kind: action
+  value: adult-empyreal-dragon-halo-pulse
+- kind: action
+  value: adult-empyreal-dragon-spirit-breath
+- kind: feature
+  value: saves-vs-divine-status-2
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 34
+  attack: 26
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Adult Empyreal Dragon
+  slug: adult-empyreal-dragon
+  description: |-
+    **Languages** *truespeech*
+
+    **Divine Innate Spells** *interplanar teleport* (self only)

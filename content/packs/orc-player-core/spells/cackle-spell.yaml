@@ -1,0 +1,27 @@
+# Player Core p. 384. Cast as a free action. Carried for spell lists, builds, and its stat-block text: the cast reports
+# `cackle-spell` to the host, which runs the spell.
+id: cackle-spell
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- hex
+- witch
+cast:
+  cost:
+    kind: free
+effects:
+- kind: reportInformation
+  topic: cackle-spell
+presentation:
+  name: Cackle
+  slug: cackle-spell
+  description: |-
+    With a quick burst of laughter, you prolong a magical effect you created. You Sustain a spell.

@@ -1,0 +1,138 @@
+# generated
+# Monster Core p. 346. Printed statistics; what no member carries is in the description as the printed line.
+id: werebear
+level: 4
+size: large
+traits:
+- uncommon
+- beast
+- human
+- humanoid
+- werecreature
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: 1
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 11
+  armorClass: 23
+  fortitude: 12
+  reflex: 10
+  will: 10
+  athletics: 12
+  medicine: 9
+  nature: 11
+  stealth: 11
+  survival: 11
+speedFeet: 25
+maximumHitPoints: 75
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: chain-shirt
+  definition:
+    packId: orc-player-core
+    id: chain-shirt
+  placement:
+    kind: worn
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: hatchet
+  definition:
+    packId: orc-player-core
+    id: hatchet
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: silver
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 13
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  riders:
+  - grab
+- key: greataxe
+  weapon: greataxe
+  attackModifier: 13
+  damageModifier: 7
+- key: hatchet
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - sweep
+- key: jaws
+  attackModifier: 13
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 12
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - werebear-curse-of-the-werebear
+- key: hatchet-ranged
+  attackModifier: 10
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - sweep
+  - thrown
+grants:
+- kind: feature
+  value: werebear-bearempathy
+- kind: action
+  value: werebear-change-shape
+- kind: action
+  value: werebear-curse-of-the-werebear
+- kind: action
+  value: werebear-huntprey
+- kind: feature
+  value: werebear-mauler
+- kind: feature
+  value: werebear-moonfrenzy
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Werebear
+  slug: werebear
+  description: |-
+    **Languages** bear empathy
+
+    **Items** hatchet (8)

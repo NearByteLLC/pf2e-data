@@ -1,0 +1,28 @@
+# Player Core 2 p. 47. Humanoid form as a 5th-rank innate spell once a day. Not declared: the 1-hour duration and the
+# tradition matching the draconic exemplar, so the tradition is chosen.
+id: draconic-veil
+level: 13
+traits:
+- dragonblood
+prerequisites:
+- kind: trait
+  trait: dragonblood
+choices:
+- name: draconicVeilTradition
+  kind: tradition
+  options:
+  - arcane
+  - divine
+  - occult
+  - primal
+innateSpells:
+- spell: humanoid-form
+  traditionChoice: draconicVeilTradition
+  uses: 1
+  heighten:
+    spellRank: 5
+category: ancestry
+presentation:
+  name: Draconic Veil
+  slug: draconic-veil
+  description: Like some dragons, your forebear had the supernatural ability to change their shape to walk among humanoids. You have learned how to mimic this ability. You can cast *humanoid form* as a 5th-rank innate spell once per day, except that the duration is increased to 1 hour. The spell’s tradition matches your draconic exemplar’s.

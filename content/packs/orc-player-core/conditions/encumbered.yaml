@@ -1,0 +1,18 @@
+# Player Core p. 443 (also p. 427). Encumbered is clumsy 1 and a 10-foot penalty to all Speeds. The condition grants clumsy,
+# which a granted condition takes at value 1, so the Dexterity penalties come from clumsy and are not restated here; the
+# 5-foot minimum Speed is the kernel's.
+id: encumbered
+valued: false
+grants:
+- clumsy
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: untyped
+  value: -10
+presentation:
+  name: Encumbered
+  slug: encumbered
+  description: |-
+    You are carrying more weight than you can manage. While you’re encumbered, you’re clumsy 1 and take a 10-foot penalty to all your Speeds. As with all penalties to your Speed, this can’t reduce your Speed below 5 feet.

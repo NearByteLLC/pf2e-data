@@ -1,0 +1,27 @@
+# Player Core p. 365. Carried for spell lists, builds, and its stat-block text: the cast reports `unfettered-movement`
+# to the host, which runs the spell.
+id: unfettered-movement
+rank: 4
+traditions:
+- arcane
+- divine
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: unfettered-movement
+presentation:
+  name: Unfettered Movement
+  slug: unfettered-movement
+  description: |-
+    **Range** touch; **Targets** 1 creature touched
+
+    You repel hindrances that would affect a creature. While under this spell’s effect, the target ignores effects that would give them a circumstance penalty to Speed. When they attempt to Escape an effect that has them immobilized, grabbed, or restrained, they automatically succeed unless the effect is magical and of a higher rank than the *unfettered movement* spell.

@@ -1,0 +1,82 @@
+# generated
+# Monster Core p. 252. Printed statistics; what no member carries is in the description as the printed line.
+id: mountain-oni
+level: 8
+size: large
+traits:
+- giant
+- humanoid
+- oni
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 0
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 17
+  armorClass: 26
+  fortitude: 18
+  reflex: 15
+  will: 14
+  athletics: 16
+  deception: 18
+  intimidation: 18
+  survival: 17
+speedFeet: 30
+maximumHitPoints: 165
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: tetsubo
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - magical
+  - shove
+  - sweep
+- key: jaws
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: mountain-oni-bean-panic
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: mountain-oni-change-shape
+- kind: action
+  value: mountain-oni-thundering-iron
+presentation:
+  name: Mountain Oni
+  slug: mountain-oni
+  description: |-
+    **Items** +1 striking tetsubo (see sidebar)
+
+    **HP** Weaknesses bean panic, spirit 10
+
+    **Melee** [one-action] *tetsubo* +21 (magical, razing, reach 10 feet, shove, sweep) **Damage** 2d10+9 bludgeoning
+
+    **Primal Innate Spells** DC 25; *invisibility* (at will, self only)

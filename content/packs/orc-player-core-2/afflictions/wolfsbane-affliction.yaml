@@ -1,0 +1,46 @@
+# Player Core 2 p. 294. Wolfsbane: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies. Not declared: the cure of a werecreature’s curse on surviving stage 3.
+id: wolfsbane-affliction
+level: 10
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 30
+onset:
+  kind: minutes
+  amount: 10
+maximumDuration:
+  kind: minutes
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 10
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 10
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 5
+      sides: 10
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Wolfsbane
+  slug: wolfsbane-affliction

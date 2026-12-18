@@ -1,0 +1,158 @@
+# generated
+# Monster Core p. 124. Printed statistics; what no member carries is in the description as the printed line.
+id: young-omen-dragon
+level: 7
+size: large
+traits:
+- dragon
+- occult
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 4
+  intelligence: 6
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 15
+  reflex: 14
+  will: 17
+  acrobatics: 14
+  athletics: 16
+  diplomacy: 13
+  occultism: 17
+  society: 17
+  lore:
+  - subject: Fortune-Telling
+    value: 19
+speedFeet: 40
+speeds:
+  fly: 100
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- condition: confused
+- condition: doomed
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 16
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 5
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: claw
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 5
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 14
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 5
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: wing
+  attackModifier: 14
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 5
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: young-omen-dragon-untethered-to-fate
+- kind: action
+  value: young-omen-dragon-challenge-fate
+- kind: action
+  value: young-omen-dragon-destiny-breath
+- kind: action
+  value: young-omen-dragon-draconic-frenzy
+- kind: feature
+  value: young-omen-dragon-draconic-momentum
+- kind: feature
+  value: young-omen-dragon-prophetic-wings
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 25
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: ill-omen
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+presentation:
+  name: Young Omen Dragon
+  slug: young-omen-dragon
+  description: |-
+    **Skills** Lore (any one subcategory) +17

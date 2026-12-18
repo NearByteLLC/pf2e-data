@@ -1,0 +1,44 @@
+# Player Core 2 p. 103. Quick Tincture creating an elixir: it costs one vial of the pool `versatile-vials` and creates
+# one alchemical elixir of the investigator’s level or lower, which the host chooses from its formula book, infused,
+# held when a hand is free, and lost at the end of the turn. Quick Tincture is two actions, one for an elixir and one
+# for a tool, because a creation names labels that must all be carried and no item is both. A tool is an alchemical
+# item with none of the bomb, elixir, mutagen, or poison traits; the pack labels each `tool`. Not declared: the
+# alchemist’s toolkit, which must be held or worn, and the formula, which the host keeps.
+id: quick-tincture
+cost:
+  kind: actions
+  amount: 1
+traits:
+- investigator
+- manipulate
+requirements:
+- kind: freeHands
+  minimum: 1
+- kind: resource
+  resource: versatile-vials
+  minimum: 1
+effects:
+- kind: modify
+  fact: resource
+  key: versatile-vials
+  type: untyped
+  value: -1
+- kind: createItem
+  labels:
+  - alchemical
+  - elixir
+  maximumLevel:
+    of: level
+    minimum: 0
+  expiry: untilEndOfTurn
+  placement: held
+  mark: infused
+presentation:
+  name: Quick Tincture
+  slug: quick-tincture
+  description: |-
+    **Cost** 1 versatile vial
+
+    **Requirements** You know the formula for the alchemical item you’re creating, you are holding or wearing an alchemist’s toolkit, and you have a free hand.
+
+    You quickly brew up a short-lived tincture. You create a single alchemical elixir or tool of your level or lower that’s in your formula book without having to spend the normal monetary cost in alchemical raw materials or needing to attempt a Crafting check. This item has the infused trait, but it remains potent only until the end of the current turn.

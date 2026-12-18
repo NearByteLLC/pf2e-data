@@ -1,0 +1,28 @@
+# Player Core 2 p. 112. Carried for builds, prerequisites, and its stat-block text. Grants its actions (one for an
+# elixir and one for a tool), which spend a vial of the pool `versatile-vials` as Quick Tincture does and create the
+# item as a real item that lasts until the start of the investigator’s next turn. Not declared: passing the item to
+# another creature, by throwing it with a ranged attack that always succeeds.
+id: share-tincture
+level: 12
+traits:
+- investigator
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: investigator
+  - kind: feat
+    feat: investigator-dedication
+- kind: classOption
+  classOption: alchemical-sciences
+grants:
+- kind: action
+  value: share-tincture-action
+- kind: action
+  value: share-tincture-action-tool
+category: class
+presentation:
+  name: Share Tincture
+  slug: share-tincture
+  description: |-
+    You use Quick Tincture, and the item you create remains potent until the start of your next turn. Then you can Interact to pass the item to another creature. If you pass it by throwing it, your ranged attack automatically succeeds. You must have a versatile vial to use Quick Tincture, as normal.

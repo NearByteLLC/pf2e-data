@@ -1,0 +1,43 @@
+# Player Core 2 p. 151. Scaly Hide, one choice of the draconic divine bloodline’s blood magic effect: a +1 status
+# bonus to a target’s Armor Class for 1 round. A free action offered to the sorcerer after Casting a Spell that is a
+# sorcerous gift spell cast from a spell slot or a bloodline spell cast with a Focus Point, for each ally the spell
+# reached. The effect is offered after the cast and not chosen before the spell resolves.
+id: blood-magic-draconic-divine-ally
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [fear, augury, haste, fly, divine-immolation, dragon-form, mask-of-terror, divine-inspiration, overwhelming-presence]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [flurry-of-claws, dragon-breath, dragon-wings]
+target:
+  kind: ally
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: armorClass
+    type: status
+    value: 1
+presentation:
+  name: Blood Magic—Scaly Hide (Ally)
+  slug: blood-magic-draconic-divine-ally

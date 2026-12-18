@@ -1,0 +1,41 @@
+# Player Core p. 150. A stance that holds Twin Parry's bonus to AC (+1 circumstance, +2 when either weapon has the parry
+# trait, read when the stance is entered) while two weapons are wielded. Twin Riposte reads this stance as it reads Twin
+# Parry.
+id: twinned-defense-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- fighter
+- stance
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 2
+upkeep:
+- kind: wieldedWeaponCount
+  minimum: 2
+effects:
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 1
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 2
+  when:
+    kind: wieldedWeaponTrait
+    trait: parry
+presentation:
+  name: Twinned Defense
+  slug: twinned-defense-action
+  description: |-
+    **Requirements** You are wielding two melee weapons, one in each hand.
+
+    You’re always ready to use your off-hand weapon to interfere with attacks against you. While you are in this stance, you constantly gain the benefits of the Twin Parry action.

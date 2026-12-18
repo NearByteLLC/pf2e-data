@@ -1,0 +1,32 @@
+# Player Core 2 p. 246. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `ghostly-tragedy` to the host, which runs the spell.
+id: ghostly-tragedy
+rank: 4
+traditions:
+- divine
+- occult
+traits:
+- uncommon
+- concentrate
+- manipulate
+- spirit
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+area:
+  kind: emanation
+  sizeFeet: 60
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: ghostly-tragedy
+presentation:
+  name: Ghostly Tragedy
+  slug: ghostly-tragedy
+  description: |-
+    This spell compels local spirits to reenact a violent event of the recent past that you’re aware of and name as you Cast the Spell. You take the role of the primary victim. The reenactment plays out the final 9 minutes leading up to the death or injury of the victim and the minute after. The spirits don’t change form, so this doesn’t help determine perpetrators by their looks. Spiritual forms of missing creatures necessary for the event manifest as needed, and missing items appear as shadowy outlines.
+
+    Once the scene ends, you take 2d6 void damage for each ghostly apparition that participated in the scene (typically equal to the number of creatures involved other than the victim). Any creature that observed the ghostly recreation, including you, can attempt checks to investigate the event to discover new clues and information.

@@ -1,0 +1,152 @@
+# generated
+# Monster Core p. 15. Printed statistics; what no member carries is in the description as the printed line.
+id: choral
+level: 6
+size: small
+traits:
+- angel
+- celestial
+- holy
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 10
+  reflex: 14
+  will: 16
+  acrobatics: 12
+  diplomacy: 15
+  performance: 17
+  religion: 14
+speedFeet: 30
+speeds:
+  fly: 40
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+resistances:
+- type: sonic
+  value: 5
+weaknesses:
+- trait: unholy
+  value: 5
+strikes:
+- key: fist
+  attackModifier: 14
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: piercing-hymn
+  attackModifier: 17
+  effectTraits:
+  - holy
+  - sonic
+  rangeIncrementFeet: 90
+  damage:
+    count: 4
+    sides: 6
+  damageType: sonic
+  damageModifier: 0
+  traits:
+  - magical
+  riders:
+  - choral-deafening-aria
+grants:
+- kind: feature
+  value: choral-harmonizing-aura
+- kind: action
+  value: choral-deafening-aria
+- kind: action
+  value: choral-harmonize
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 23
+  attack: 15
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: counter-performance
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: courageous-anthem
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: uplifting-overture-spell
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Choral
+  slug: choral
+  description: |-
+    **Languages** *truespeech*
+
+    **Ranged** [one-action] piercing hymn +17 (holy, magical, range 90 feet, sonic), **Damage** 4d6 sonic damage plus deafening aria
+
+    **Rituals** DC 23; *angelic messenger*
+
+    **Divine Innate Spells** *invisibility* (self only)

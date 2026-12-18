@@ -1,0 +1,30 @@
+# Player Core p. 365. Carried for spell lists, builds, and its stat-block text: the cast reports `unfettered-pack` to
+# the host, which runs the spell.
+id: unfettered-pack
+rank: 7
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  minimum: 1
+  maximum: 10
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: unfettered-pack
+presentation:
+  name: Unfettered Pack
+  slug: unfettered-pack
+  description: |-
+    You free those who travel alongside you from environmental hindrances. Targets don’t take circumstance penalties to Speed from vegetation, rubble, winds, or other properties of the environment, and they ignore difficult terrain from such environmental properties.
+
+    **Heightened (9th)** The targets also ignore greater difficult terrain from environmental properties.

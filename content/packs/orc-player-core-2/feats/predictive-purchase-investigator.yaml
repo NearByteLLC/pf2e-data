@@ -1,0 +1,24 @@
+# Player Core 2 p. 109. Grants Prescient Planner and Prescient Consumable. Not declared: drawing the item as a 2-action
+# activity with Prescient Planner instead of taking 1 minute; the host applies it.
+id: predictive-purchase-investigator
+level: 6
+traits:
+- investigator
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: investigator
+  - kind: feat
+    feat: investigator-dedication
+grants:
+- kind: feat
+  value: prescient-planner
+- kind: feat
+  value: prescient-consumable
+category: class
+presentation:
+  name: Predictive Purchase
+  slug: predictive-purchase-investigator
+  description: |-
+    You have just the thing for the situation. You gain the Prescient Planner and Prescient Consumable feats. When using Prescient Planner, you can pull out the item as a 2-action activity to remove your backpack (or a similar container) and draw the item, rather than taking 1 minute.

@@ -1,0 +1,69 @@
+# generated
+# Monster Core p. 194. Printed statistics; what no member carries is in the description as the printed line.
+id: hell-hound
+level: 3
+traits:
+- beast
+- fiend
+- fire
+- unholy
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: -2
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 9
+  armorClass: 17
+  fortitude: 9
+  reflex: 10
+  will: 7
+  acrobatics: 8
+  athletics: 9
+  stealth: 8
+  survival: 9
+speedFeet: 40
+maximumHitPoints: 40
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- diabolic
+speaks: false
+immunities:
+- fire
+weaknesses:
+- type: cold
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 13
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: action
+  value: hell-hound-hellfire-breath
+- kind: feature
+  value: hell-hound-pack-attack
+presentation:
+  name: Hell Hound
+  slug: hell-hound
+  description: |-
+    **Skills** Survival +9 (+11 to Track)

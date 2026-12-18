@@ -1,0 +1,37 @@
+# Player Core p. 320. Carried for spell lists, builds, and its stat-block text: the cast reports `chilling-darkness` to
+# the host, which runs the spell.
+id: chilling-darkness
+rank: 3
+traditions:
+- divine
+traits:
+- attack
+- cold
+- concentrate
+- darkness
+- manipulate
+- unholy
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: chilling-darkness
+presentation:
+  name: Chilling Darkness
+  slug: chilling-darkness
+  description: |-
+    You shoot an utterly cold ray of darkness tinged with unholy energy. Make a ranged spell attack. The ray deals 5d6 cold damage. If the target has the holy trait, you deal an extra 5d6 spirit damage.
+
+    **Critical Success** The target takes double damage.
+
+    **Success** The target takes full damage. If the ray passes through an area of magical light or targets a creature affected by magical light, *chilling darkness* attempts to counteract the light. If you need to determine whether the ray passes through an area of light, draw a line between yourself and the spell’s target.
+
+    **Heightened (+1)** The cold damage increases by 2d6, and the spirit damage against holy creatures increases by 2d6.

@@ -1,0 +1,20 @@
+# Player Core 2 p. 169. The swashbuckler’s own temporary Hit Points from Revitalizing Finisher: half the swashbuckler’s level,
+# gained when the Strike hit and when it failed (not on a critical failure), which the finisher’s gate on its Strike’s degree decides.
+# A free step of the finisher with no cost of its own.
+id: revitalizing-vigor
+cost:
+  kind: free
+traits:
+- swashbuckler
+target:
+  kind: self
+  count: 1
+effects:
+- kind: temporaryHitPoints
+  amount:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Revitalizing Vigor
+  slug: revitalizing-vigor

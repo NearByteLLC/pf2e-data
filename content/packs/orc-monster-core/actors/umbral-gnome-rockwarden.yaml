@@ -1,0 +1,154 @@
+# generated
+# Monster Core p. 173. Printed statistics; what no member carries is in the description as the printed line.
+id: umbral-gnome-rockwarden
+level: 5
+size: small
+traits:
+- gnome
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: 3
+  intelligence: 0
+  wisdom: 5
+  charisma: 2
+statistics:
+  perception: 14
+  armorClass: 22
+  fortitude: 12
+  reflex: 9
+  will: 14
+  crafting: 9
+  diplomacy: 11
+  nature: 14
+  stealth: 9
+speedFeet: 15
+maximumHitPoints: 63
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: gnomish
+- settingSlot: earth-elemental-language
+- settingSlot: underground-common-language
+startingItems:
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: pick
+  definition:
+    packId: orc-player-core
+    id: pick
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: primal-symbol
+  definition:
+    packId: orc-player-core
+    id: primal-symbol
+  placement:
+    kind: stowed
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+strikes:
+- key: pick
+  weapon: pick
+  attackModifier: 10
+  damageModifier: 0
+- key: sling
+  attackModifier: 11
+  rangeIncrementFeet: 50
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - propulsive
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 24
+  attack: 14
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blindness
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: one-with-stone
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: acid-grip
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: deafness
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: gecko-grip
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: ant-haul
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: thunderstrike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 21
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: 1
+presentation:
+  name: Umbral Gnome Rockwarden
+  slug: umbral-gnome-rockwarden
+  description: |-
+    **Items** scroll of veil of privacy, sling (10 bullets)
+
+    **Ranged** [one-action] sling +11 (propulsive, range increment 50 feet), **Damage** 1d6 bludgeoning

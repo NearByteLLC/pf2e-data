@@ -1,0 +1,171 @@
+# generated
+# Monster Core p. 114. Printed statistics; what no member carries is in the description as the printed line.
+id: young-empyreal-dragon
+level: 10
+size: large
+traits:
+- divine
+- dragon
+- holy
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 3
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 18
+  reflex: 19
+  will: 21
+  acrobatics: 19
+  athletics: 22
+  diplomacy: 20
+  intimidation: 20
+  medicine: 21
+  religion: 21
+  society: 19
+  lore:
+  - settingSlot: archon-plane
+    value: 21
+speedFeet: 60
+speeds:
+  fly: 150
+maximumHitPoints: 170
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: imprecise
+  rangeFeet: 30
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- effectTrait: fear
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- trait: unholy
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 22
+  effectTraits:
+  - holy
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: claws
+  attackModifier: 22
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 20
+  effectTraits:
+  - holy
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: wing
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: young-empyreal-dragon-inspiring-presence
+- kind: action
+  value: young-empyreal-dragon-divine-deflection
+- kind: action
+  value: young-empyreal-dragon-direct-halo
+- kind: action
+  value: young-empyreal-dragon-draconic-frenzy
+- kind: feature
+  value: young-empyreal-dragon-draconic-momentum
+- kind: action
+  value: young-empyreal-dragon-halo-pulse
+- kind: action
+  value: young-empyreal-dragon-spirit-breath
+- kind: feature
+  value: saves-vs-divine-status-2
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  attack: 21
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Young Empyreal Dragon
+  slug: young-empyreal-dragon
+  description: |-
+    **Languages** *truespeech*

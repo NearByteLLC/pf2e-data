@@ -1,0 +1,165 @@
+# generated
+# Monster Core p. 158. Printed statistics; what no member carries is in the description as the printed line.
+id: faydhaan
+level: 9
+size: large
+traits:
+- elemental
+- genie
+- water
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 2
+  intelligence: 1
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 16
+  armorClass: 28
+  fortitude: 17
+  reflex: 18
+  will: 18
+  athletics: 19
+  crafting: 16
+  deception: 18
+  diplomacy: 20
+  nature: 18
+  performance: 20
+  society: 16
+  stealth: 18
+speedFeet: 25
+speeds:
+  swim: 40
+maximumHitPoints: 145
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: wood-elemental-language
+- settingSlot: earth-elemental-language
+- settingSlot: fire-elemental-language
+- settingSlot: air-elemental-language
+- settingSlot: metal-elemental-language
+- settingSlot: water-elemental-language
+resistances:
+- type: fire
+  value: 10
+strikes:
+- key: trident
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+- key: fist
+  attackModifier: 20
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+- key: trident-ranged
+  attackModifier: 21
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: faydhaan-turbulent-seas
+- kind: action
+  value: faydhaan-change-shape
+- kind: action
+  value: faydhaan-gift-of-hospitality
+- kind: action
+  value: faydhaan-skewer
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 24
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-torrent
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: water-breathing
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Faydhaan
+  slug: faydhaan
+  description: |-
+    **Languages** *truespeech*
+
+    **Perception** +18 to Sense Motive
+
+    **Skills** Athletics +19 (+23 to Swim)
+
+    **Items** +1 striking trident
+
+    **Arcane Innate Spells** *interplanar teleport* (to Astral Plane, Elemental Planes, or the Universe only)

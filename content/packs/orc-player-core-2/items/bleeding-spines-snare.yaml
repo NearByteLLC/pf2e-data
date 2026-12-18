@@ -1,0 +1,21 @@
+# Player Core 2 p. 297. A snare, level 12, price 320 gp. The book prints no usage or Bulk for a snare and says a found
+# snare cannot be collected or sold; the held usage is the schema's required member, not a claim that the snare is
+# carried. Not declared: its trigger, damage, saves, and effects, which are the host's.
+id: bleeding-spines-snare
+category: gear
+level: 12
+price:
+  gold: 320
+usage:
+  kind: held
+  hands: 1
+labels:
+- consumable
+- mechanical
+- snare
+- trap
+presentation:
+  name: Bleeding Spines Snare
+  slug: bleeding-spines-snare
+  description: |-
+    When a creature enters the square, thorny spines protrude out to stab it, dealing 8d8 piercing damage and 2d8 persistent bleed damage. The creature must attempt a DC 31 basic Reflex saving throw. After the initial trigger, the spines retract and protrude again repeatedly for 1 minute, forcing any creature that enters the space or ends its turn in the space to take damage from the spines (attempting the same basic Reflex save).

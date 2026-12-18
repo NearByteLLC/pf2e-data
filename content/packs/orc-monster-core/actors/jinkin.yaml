@@ -1,0 +1,73 @@
+# generated
+# Monster Core p. 181. Printed statistics; what no member carries is in the description as the printed line.
+id: jinkin
+level: 1
+size: tiny
+traits:
+- fey
+- gremlin
+attributes:
+  strength: -2
+  dexterity: 4
+  constitution: 0
+  intelligence: 2
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 7
+  armorClass: 15
+  fortitude: 6
+  reflex: 10
+  will: 7
+  acrobatics: 7
+  crafting: 5
+  deception: 5
+  nature: 5
+  stealth: 7
+  thievery: 7
+speedFeet: 30
+maximumHitPoints: 19
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: underground-common-language
+startingItems:
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 9
+  damageModifier: -2
+grants:
+- kind: feature
+  value: jinkin-sneak-attack
+- kind: feature
+  value: jinkin-tinker
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Jinkin
+  slug: jinkin
+  description: |-
+    **Skills** Crafting +5 (+7 traps)

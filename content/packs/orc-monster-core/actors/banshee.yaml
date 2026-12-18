@@ -1,0 +1,91 @@
+# generated
+# Monster Core p. 37. Printed statistics; what no member carries is in the description as the printed line.
+id: banshee
+level: 17
+traits:
+- uncommon
+- incorporeal
+- spirit
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: -5
+  dexterity: 6
+  constitution: 2
+  intelligence: 0
+  wisdom: 7
+  charisma: 7
+statistics:
+  perception: 32
+  armorClass: 39
+  fortitude: 25
+  reflex: 29
+  will: 32
+  acrobatics: 31
+  intimidation: 32
+  occultism: 25
+speedFeet: 0
+speeds:
+  fly: 60
+maximumHitPoints: 250
+senses:
+- kind: hearsHeartbeats
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+- condition: unconscious
+resistances:
+- type: all
+  value: 12
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - vitality
+  nonMagicalMultiplier: 2
+strikes:
+- key: hand
+  attackModifier: 32
+  damage:
+    count: 4
+    sides: 10
+  damageType: void
+  damageModifier: 14
+  traits:
+  - finesse
+  - magical
+  riders:
+  - banshee-terrifying-touch
+grants:
+- kind: feature
+  value: banshee-hears-heartbeats
+- kind: feature
+  value: banshee-sunlight-powerlessness
+- kind: action
+  value: banshee-vengeful-spite
+- kind: feature
+  value: banshee-spectral-ripple
+- kind: action
+  value: banshee-terrifying-touch
+- kind: action
+  value: banshee-wail
+presentation:
+  name: Banshee
+  slug: banshee

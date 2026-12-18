@@ -1,0 +1,96 @@
+# generated
+# Monster Core p. 238. Printed statistics; what no member carries is in the description as the printed line.
+id: greater-nightmare
+level: 11
+size: huge
+traits:
+- beast
+- fiend
+- unholy
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 5
+  intelligence: 2
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 22
+  armorClass: 31
+  fortitude: 25
+  reflex: 24
+  will: 21
+  acrobatics: 23
+  athletics: 24
+  intimidation: 22
+  survival: 20
+speedFeet: 60
+speeds:
+  fly: 120
+maximumHitPoints: 200
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+- daemonic
+- diabolic
+resistances:
+- type: fire
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 24
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - magical
+- key: hoof
+  attackModifier: 24
+  effectTraits:
+  - fire
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: greater-nightmare-smoke
+- kind: action
+  value: greater-nightmare-flaming-gallop
+- kind: action
+  value: trample
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 30
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+presentation:
+  name: Greater Nightmare
+  slug: greater-nightmare
+  description: |-
+    **Trample** [three-actions] Large or smaller, hoof, DC 30
+
+    **Divine Innate Spells** *interplanar teleport* (self and rider only)

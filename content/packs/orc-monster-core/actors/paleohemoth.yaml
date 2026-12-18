@@ -1,0 +1,92 @@
+# generated
+# Monster Core p. 260. Printed statistics; what no member carries is in the description as the printed line.
+id: paleohemoth
+level: 12
+size: huge
+traits:
+- rare
+- construct
+- mindless
+living: false
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 6
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 20
+  armorClass: 33
+  fortitude: 26
+  reflex: 20
+  will: 18
+  athletics: 20
+speedFeet: 25
+maximumHitPoints: 195
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+  - bludgeoning
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+  - bludgeoning
+weaknesses:
+- type: cold
+  value: 10
+- trait: earth
+  value: 10
+- trait: water
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 26
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - magical
+  riders:
+  - paleohemoth-fossilization
+grants:
+- kind: action
+  value: paleohemoth-fossilization
+- kind: action
+  value: paleohemoth-reassemble
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Paleohemoth
+  slug: paleohemoth
+  description: |-
+    **Resistances** spells 10 (except cold, earth, or water)
+
+    **Melee** [one-action] jaws +26 (deadly 2d10, magical, reach 15 feet), **Damage** 3d10+13 piercing plus fossilization

@@ -1,0 +1,44 @@
+# Player Core p. 47. The coined language on the printed list is excluded (eng/reserved-terms.txt).
+id: elf
+traits: &id001
+- elf
+- humanoid
+creatureTraits: *id001
+hitPoints: 6
+size: medium
+speedFeet: 30
+boosts:
+- dexterity
+- intelligence
+flaws:
+- constitution
+languages:
+- common
+- elven
+choices:
+- name: elfFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: elfLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - empyrean
+  - fey
+  - gnomish
+  - goblin-language
+  - orcish
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Elf
+  slug: elf

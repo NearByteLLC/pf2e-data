@@ -1,0 +1,53 @@
+# Player Core p. 143. A melee weapon Strike with a one-handed weapon as though it were held in two hands: the damage die
+# is one step larger, or, for a weapon with the two-hand trait, that trait's die with a circumstance bonus to damage
+# equal to the weapon's number of damage dice.
+id: dual-handed-assault-action
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: enemy
+  count: 1
+traits:
+- fighter
+- flourish
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 1
+  maximum: 1
+  hands: 1
+- kind: freeHands
+  minimum: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: melee
+    targets:
+      kind: chosen
+    damageDieSteps:
+      steps: 1
+      when:
+        kind: not
+        requirement:
+          kind: strikeTrait
+          is: two-hand
+    grip: twoHands
+    damageModifiers:
+    - value:
+        of: strikeDice
+        times: 1
+      type: circumstance
+      when:
+        kind: strikeTrait
+        is: two-hand
+presentation:
+  name: Dual-Handed Assault
+  slug: dual-handed-assault-action
+  description: |-
+    **Requirements** You are wielding a one-handed melee weapon and have a free hand.
+
+    You snap your free hand over to grip your weapon just long enough to add momentum and deliver a more powerful blow to your opponent. Make a Strike with the required weapon. You quickly switch your grip during the Strike in order to make the attack with two hands. If the weapon doesn’t normally have the two-hand trait, increase its weapon damage die by one step for this attack. (Rules on increasing die size appear on page 276.) If the weapon has the two-hand trait, you gain the benefit of that trait and a circumstance bonus to damage equal to the weapon’s number of damage dice. When the Strike is complete, you resume gripping the weapon with only one hand. This action doesn’t end any stance or fighter feat effect that requires you to have one hand free.

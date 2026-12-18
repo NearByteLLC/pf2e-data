@@ -1,0 +1,67 @@
+# generated
+# Monster Core p. 261. Printed statistics; what no member carries is in the description as the printed line.
+id: pegasus
+level: 3
+size: large
+traits:
+- beast
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 12
+  armorClass: 18
+  fortitude: 9
+  reflex: 11
+  will: 7
+  acrobatics: 11
+  athletics: 10
+speedFeet: 40
+speeds:
+  fly: 80
+maximumHitPoints: 55
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+strikes:
+- key: hoof
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 5
+- key: wing
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+grants:
+- kind: action
+  value: buck
+  parameters:
+    dc: 19
+- kind: action
+  value: pegasus-assisted-mount
+- kind: action
+  value: pegasus-gallop
+presentation:
+  name: Pegasus
+  slug: pegasus
+  description: |-
+    **Buck** [reaction] DC 19

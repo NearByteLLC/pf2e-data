@@ -1,0 +1,39 @@
+# Player Core 2 p. 265. Carried for spell lists, builds, and its stat-block text: the cast reports `drain-life` to the
+# host, which runs the spell.
+id: drain-life
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- manipulate
+- sorcerer
+- void
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+    sides: 4
+  damageType: void
+presentation:
+  name: Drain Life
+  slug: drain-life
+  description: |-
+    **Targets** 1 living creature
+
+    You close your hand and pull life energy from another creature into yourself. This deals {{effects.0.damage|3d4}} void damage; the target must attempt a basic Fortitude save. You gain temporary Hit Points equal to the damage the target takes, after resolving its save and applying a blood magic effect if applicable. If the target’s Hit Points were lower than the damage you dealt, you gain temporary Hit Points equal to their remaining Hit Points instead. The temporary Hit Points last for 1 minute.
+
+    **Heightened (+1)** The damage increases by 1d4.

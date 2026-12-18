@@ -1,0 +1,34 @@
+# Player Core p. 135. Unlocks the companion’s six specializations and the two entries that carry the first
+# specialization’s shared benefits, `specialized-nimble` and `specialized-savage`. The feat may be taken three times, and
+# each selection admits one more of the six, which share one exclusive group.
+id: specialized-companion
+level: 14
+traits:
+- druid
+prerequisites:
+- kind: any
+  requirements:
+  - kind: feat
+    feat: incredible-companion
+  - kind: feat
+    feat: incredible-companion-ranger
+unlocksAdvancements:
+- specialized-nimble
+- specialized-savage
+- ambusher
+- bully
+- daredevil
+- racer
+- tracker
+- wrecker
+category: class
+repeatable: true
+limits:
+  maxSelections: 3
+presentation:
+  name: Specialized Companion
+  slug: specialized-companion
+  description: |-
+    Your animal companion continues to grow in power and ability. It gains one specialization of your choice.
+
+    **Special** You can select this feat up to three times. Each time, add a different specialization to your companion.

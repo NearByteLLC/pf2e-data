@@ -1,0 +1,81 @@
+# generated
+# Monster Core p. 298. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-scorpion
+level: 3
+size: large
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -5
+  wisdom: 2
+  charisma: -4
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 12
+  reflex: 9
+  will: 7
+  athletics: 11
+  stealth: 7
+speedFeet: 40
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: pincer
+  attackModifier: 11
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - grab
+- key: stinger
+  attackModifier: 11
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - giant-scorpion-giant-scorpion-venom
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 6
+        flat: 4
+    dc: 20
+- kind: action
+  value: giant-scorpion-giant-scorpion-venom
+- kind: action
+  value: grab
+- kind: feature
+  value: giant-scorpion-giant-scorpion-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Scorpion
+  slug: giant-scorpion
+  description: |-
+    **Reactive Strike** [reaction] Stinger only.
+
+    **Constrict** [one-action] 1d6+4 bludgeoning, DC 20

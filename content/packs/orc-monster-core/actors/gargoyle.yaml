@@ -1,0 +1,74 @@
+# generated
+# Monster Core p. 155. Printed statistics; what no member carries is in the description as the printed line.
+id: gargoyle
+level: 4
+traits:
+- beast
+- earth
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 3
+  intelligence: -2
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 13
+  reflex: 10
+  will: 10
+  acrobatics: 10
+  athletics: 9
+  stealth: 12
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 40
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: earth-elemental-language
+immunities:
+- bleed
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - adamantine
+- type: piercing
+  value: 5
+  except:
+  - adamantine
+- type: slashing
+  value: 5
+  except:
+  - adamantine
+strikes:
+- key: jaws
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 3
+- key: claw
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 3
+  traits:
+  - agile
+grants:
+- kind: action
+  value: gargoyle-clawed-feet
+- kind: action
+  value: gargoyle-statue
+presentation:
+  name: Gargoyle
+  slug: gargoyle

@@ -1,0 +1,165 @@
+# generated
+# Monster Core p. 109. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-adamantine-dragon
+level: 13
+size: huge
+traits:
+- dragon
+- primal
+attributes:
+  strength: 8
+  dexterity: 3
+  constitution: 6
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 23
+  armorClass: 33
+  fortitude: 25
+  reflex: 20
+  will: 23
+  acrobatics: 22
+  athletics: 27
+  intimidation: 24
+  nature: 23
+  survival: 25
+  lore:
+  - subject: Mining
+    value: 24
+speedFeet: 30
+speeds:
+  burrow: 40
+  fly: 150
+maximumHitPoints: 220
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 90
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+- settingSlot: earth-elemental-language
+- settingSlot: underground-common-language
+immunities:
+- condition: paralyzed
+- condition: petrified
+- effectTrait: sleep
+resistances:
+- type: bludgeoning
+  value: 15
+  except:
+  - adamantine
+- type: piercing
+  value: 15
+  except:
+  - adamantine
+- type: slashing
+  value: 15
+  except:
+  - adamantine
+strikes:
+- key: jaws
+  attackModifier: 27
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+  riders:
+  - improved-grab
+- key: claw
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 14
+  traits:
+  - agile
+  - magical
+  riders:
+  - knockdown
+- key: tail
+  attackModifier: 25
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - magical
+- key: rock
+  attackModifier: 25
+  rangeIncrementFeet: 120
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - brutal
+grants:
+- kind: feature
+  value: adult-adamantine-dragon-abandon-armor
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 30
+- kind: action
+  value: adult-adamantine-dragon-resilient-form
+- kind: feature
+  value: adult-adamantine-dragon-adamantine-body
+- kind: action
+  value: adult-adamantine-dragon-avalanche-breath
+- kind: action
+  value: adult-adamantine-dragon-burrowing-pounce
+- kind: action
+  value: adult-adamantine-dragon-draconic-frenzy
+- kind: feature
+  value: adult-adamantine-dragon-draconic-momentum
+- kind: feature
+  value: adult-adamantine-dragon-rock-tunneler
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 12
+        flat: 7
+- kind: action
+  value: throw-rock
+- kind: feature
+  value: saves-vs-primal-status-2
+- kind: action
+  value: improved-grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+presentation:
+  name: Adult Adamantine Dragon
+  slug: adult-adamantine-dragon
+  description: |-
+    **Frightful Presence** 90 feet, DC 30
+
+    **Swallow Whole** [one-action] Large, 3d12+7 bludgeoning, Rupture 29
+
+    **Ranged** [one-action] rock +25 (brutal, range increment 120 feet), **Damage** 3d8+14 bludgeoning

@@ -1,0 +1,24 @@
+# Player Core 2 p. 96. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared. Grants the Reactive Strike reaction through the feature that grants it.
+id: reactive-strike-champion
+level: 6
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+grants:
+- kind: feature
+  value: reactive-strike-feature
+category: class
+presentation:
+  name: Reactive Strike
+  slug: reactive-strike-champion
+  description: |-
+    **Trigger** A creature within your reach uses a manipulate action or a move action, makes a ranged attack, or leaves a square during a move action it’s using.
+
+    You lash out at a foe that leaves an opening. Make a melee Strike against the triggering creature. If your attack is a critical hit and the trigger was a manipulate action, you disrupt that action. This Strike doesn’t count toward your multiple attack penalty, and your multiple attack penalty doesn’t apply to this Strike.

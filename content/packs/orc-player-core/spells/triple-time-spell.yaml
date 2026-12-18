@@ -1,0 +1,33 @@
+# Player Core p. 372. Carried for spell lists, builds, and its stat-block text: the cast reports `triple-time-spell` to
+# the host, which runs the spell.
+id: triple-time-spell
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- cantrip
+- composition
+- emotion
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 1
+area:
+  kind: emanation
+  sizeFeet: 60
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: triple-time-spell
+presentation:
+  name: Triple Time
+  slug: triple-time-spell
+  description: |-
+    Your music sets a fast pace. You and all allies in the area gain a +10-foot status bonus to all Speeds for 1 round.

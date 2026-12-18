@@ -1,0 +1,43 @@
+# Player Core 2 p. 265. Carried for spell lists, builds, and its stat-block text: the cast reports `undeaths-blessing`
+# to the host, which runs the spell.
+id: undeaths-blessing
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- manipulate
+- sorcerer
+- void
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: undeaths-blessing
+presentation:
+  name: Undeath’s Blessing
+  slug: undeaths-blessing
+  description: |-
+    **Range** touch; **Targets** 1 living creature
+
+    You instill within a creature the touch of the grave. For the duration, *harm* and *heal* spells treat the creature as undead. In addition, *harm* spells gain a +2 status bonus to the Hit Points restored to the target. An unwilling target can attempt a Will save to reduce the effects.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target heals half as much from *heal* and takes half as much damage from *harm* for 1 round.
+
+    **Failure** Effects as described above.
+
+    **Heightened (+1)** The status bonus to the Hit Points restored increases by 2.

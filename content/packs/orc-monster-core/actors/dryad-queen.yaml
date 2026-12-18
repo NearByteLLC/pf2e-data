@@ -1,0 +1,241 @@
+# generated
+# Monster Core p. 247. Printed statistics; what no member carries is in the description as the printed line.
+id: dryad-queen
+level: 13
+traits:
+- uncommon
+- fey
+- nymph
+- plant
+- wood
+attributes:
+  strength: 2
+  dexterity: 6
+  constitution: 6
+  intelligence: 4
+  wisdom: 4
+  charisma: 8
+statistics:
+  perception: 25
+  armorClass: 35
+  fortitude: 24
+  reflex: 26
+  will: 24
+  acrobatics: 25
+  athletics: 19
+  crafting: 23
+  deception: 30
+  diplomacy: 30
+  intimidation: 27
+  nature: 24
+  performance: 28
+  stealth: 25
+  survival: 24
+speedFeet: 30
+maximumHitPoints: 220
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: wood-elemental-language
+weaknesses:
+- type: fire
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: branch
+  attackModifier: 27
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - finesse
+  - magical
+- key: leaves
+  attackModifier: 27
+  effectTraits:
+  - plant
+  - primal
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+grants:
+- kind: feature
+  value: dryad-queen-nature-empathy
+- kind: feature
+  value: dryad-queen-tied-to-the-land
+- kind: feature
+  value: dryad-queen-nymphs-beauty
+- kind: action
+  value: change-shape
+- kind: action
+  value: dryad-queen-focus-beauty
+- kind: action
+  value: dryad-queen-inspiration
+- kind: action
+  value: dryad-queen-tree-meld
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 35
+  attack: 25
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: regenerate
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: summon-plant-or-fungus
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: cursed-metamorphosis
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: tangling-creepers
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: banishment
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: mountain-resilience
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: resist-energy
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: wall-of-thorns
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: pest-form
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 35
+  attack: 25
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: impaling-briars-spell
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: one-with-plants
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+    uses: atWill
+presentation:
+  name: Dryad Queen
+  slug: dryad-queen
+  description: |-
+    **Skills** Crafting +23 (+25 woodworking)
+
+    **Ranged** [one-action] leaves +27 (plant, primal, range increment 60 feet), **Damage** 3d8+6 slashing
+
+    **Primal Prepared Spells** *remove fear* (2)
+
+    **Primal Innate Spells** *shape wood* (at will), *suggestion* (at will)

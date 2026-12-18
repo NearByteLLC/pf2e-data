@@ -1,0 +1,25 @@
+# Player Core 2 p. 73. The proficiency increase is the class’s 15th-level row.
+id: indomitable-will
+level: 15
+traits:
+- barbarian
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Indomitable Will
+  slug: indomitable-will
+  description: |-
+    Your rage makes it difficult to control you. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.

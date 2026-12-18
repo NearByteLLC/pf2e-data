@@ -1,0 +1,35 @@
+# generated
+# Monster Core p. 67. Con Rit: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: con-rit-spit-venom
+cost:
+  kind: actions
+  amount: 2
+traits:
+- poison
+area:
+  kind: line
+  sizeFeet: 30
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 25
+  basic: true
+  damage:
+  - damageType: poison
+    damage:
+      count: 2
+      sides: 10
+  - damageType: bludgeoning
+    damage:
+      count: 2
+      sides: 10
+presentation:
+  name: Spit Venom
+  slug: con-rit-spit-venom
+  description: |-
+    The con rit spits a propulsive blast of venom that deals 2d10 poison and 2d10 bludgeoning damage in a 30-foot line (DC 25 basic Fortitude save). Creatures who fail their save are also pushed 10 feet. The con rit cannot use Spit Venom again for 1d4 rounds.

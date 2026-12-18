@@ -1,0 +1,164 @@
+# generated
+# Monster Core p. 296. Printed statistics; what no member carries is in the description as the printed line.
+id: satyr
+level: 4
+traits:
+- fey
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 10
+  armorClass: 19
+  fortitude: 9
+  reflex: 11
+  will: 12
+  athletics: 8
+  deception: 13
+  diplomacy: 13
+  intimidation: 11
+  nature: 9
+  performance: 13
+  stealth: 11
+  survival: 8
+speedFeet: 35
+maximumHitPoints: 80
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: dagger
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 14
+  damageModifier: 3
+- key: dagger-ranged
+  attackModifier: 14
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: satyr-sylvan-wine
+- kind: feature
+  value: satyr-fleet-performer
+- kind: action
+  value: satyr-play-the-pipes
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 21
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: courageous-anthem
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: triple-time-spell
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: uplifting-overture-spell
+    rank: 0
+    uses: atWill
+presentation:
+  name: Satyr
+  slug: satyr
+  description: |-
+    **Items** panpipes, shortbow (20 arrows), wineskin
+
+    **Ranged** [one-action] shortbow +14 (deadly d10, range increment 60 feet, reload 0), **Damage** 1d6 +3 piercing

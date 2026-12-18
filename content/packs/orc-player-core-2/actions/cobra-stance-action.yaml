@@ -1,0 +1,66 @@
+# Player Core 2 p. 121. A lasting stance: the cobra fang (1d4 piercing, brawling, agile, deadly d10, finesse) is granted
+# and is the only Strike, a +1 circumstance bonus to Fortitude saves and the Fortitude DC (+2 with Cobra Envenom), and
+# poison resistance of half the monk's level. Not declared: the venomous trait and its 1 persistent poison damage on a hit
+# (a granted Strike cannot declare extra damage), so the cobra fang deals no persistent poison.
+id: cobra-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+effects:
+- kind: grantStrikes
+  strikes:
+  - key: cobra-fang
+    damage:
+      count: 1
+      sides: 4
+    damageType: piercing
+    group: brawling
+    weaponCategory: unarmed
+    traits:
+    - agile
+    - deadly: d10
+    - finesse
+- kind: restrictStrikes
+  only:
+    kind: strikeKey
+    is: cobra-fang
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 1
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 2
+  when:
+    kind: feat
+    feat: cobra-envenom
+- kind: modify
+  fact: resistance
+  key: poison
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Cobra Stance
+  slug: cobra-stance-action
+  description: |-
+    You enter a tightly coiled stance, with your hands poised as venomous fangs. While in this stance, the only Strikes you can make are cobra fang unarmed attacks. These deal 1d4 piercing damage; are in the brawling group; and have the agile, deadly d10, finesse, unarmed, and venomous traits.
+
+    While in Cobra Stance, you gain a +1 circumstance bonus to Fortitude saves and your Fortitude DC, and you gain poison resistance equal to half your level.

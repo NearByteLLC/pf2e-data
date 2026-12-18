@@ -1,0 +1,52 @@
+# Player Core p. 351. Bludgeoning damage in a 15-foot cone, declared as a basic Reflex save, which matches the printed
+# degrees, with a push of 5 feet on a failure and 10 feet on a critical failure.
+id: pummeling-rubble
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- earth
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: cone
+  sizeFeet: 15
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+    sides: 4
+  damageType: bludgeoning
+outcomes:
+  failure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 5
+  criticalFailure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 10
+presentation:
+  name: Pummeling Rubble
+  slug: pummeling-rubble
+  description: |-
+    A spray of heavy rocks flies through the air in front of you. The rubble deals {{effects.0.damage|2d4}} bludgeoning damage to each creature in the area. Each creature must attempt a Reflex save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and is pushed 5 feet away from you.
+
+    **Critical Failure** The creature takes double damage and is pushed 10 feet away from you.
+
+    **Heightened (+1)** The damage increases by 2d4.

@@ -1,0 +1,165 @@
+# Player Core 2 pp. 115-118. Strength or Dexterity key attribute; trained in unarmed attacks and simple weapons, expert in
+# unarmored defense, untrained in all armor. The three saving throw masteries are class options chosen at 7th, 11th, and
+# 15th (path to perfection), so they are not class rows. Spell attack and spell DC proficiency belong to the qi spells
+# source (see the Qi Spells feat), not to a class row. Incredible movement is one feature that scales by level.
+id: monk
+traits:
+- monk
+featTrait: monk
+choices:
+- name: monkSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 4
+    minimum: 4
+  applies: training
+hitPoints: 10
+keyAttribute:
+- strength
+- dexterity
+proficiencies:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: expert
+- statistic: reflex
+  rank: expert
+- statistic: will
+  rank: expert
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: unarmored
+  rank: expert
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - flurry-of-blows
+  - powerful-fist
+- level: 3
+  features:
+  - incredible-movement
+  - mystic-strikes
+- level: 5
+  features:
+  - expert-strikes
+  - monk-perception-expertise
+- level: 7
+  features:
+  - path-to-perfection
+  - monk-weapon-specialization
+- level: 9
+  features:
+  - metal-strikes
+  - monk-expertise
+- level: 11
+  features:
+  - second-path-to-perfection
+- level: 13
+  features:
+  - graceful-mastery
+  - master-strikes
+- level: 15
+  features:
+  - monk-greater-weapon-specialization
+  - third-path-to-perfection
+- level: 17
+  features:
+  - adamantine-strikes
+  - graceful-legend
+- level: 19
+  features:
+  - perfected-form
+proficiencyIncreases:
+- level: 5
+  weaponCategory: unarmed
+  rank: expert
+- level: 5
+  weaponCategory: simple
+  rank: expert
+- level: 5
+  statistic: perception
+  rank: expert
+- level: 9
+  statistic: classDc
+  rank: expert
+- level: 13
+  armorCategory: unarmored
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 17
+  armorCategory: unarmored
+  rank: legendary
+- level: 17
+  statistic: classDc
+  rank: master
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: pathToPerfection
+  level: 7
+- name: secondPathToPerfection
+  level: 11
+- name: thirdPathToPerfection
+  level: 15
+presentation:
+  name: Monk
+  slug: monk

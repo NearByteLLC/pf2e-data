@@ -1,0 +1,32 @@
+# Player Core p. 332. Carried for spell lists, builds, and its stat-block text: the cast reports `floating-flame` to the
+# host, which runs the spell.
+id: floating-flame
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- fire
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: sustained
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: floating-flame
+presentation:
+  name: Floating Flame
+  slug: floating-flame
+  description: |-
+    **Targets** 1 5-foot square; **Duration** sustained up to 1 minute
+
+    You create a fire that burns without fuel and moves to your commands. The flame deals 3d6 fire damage to each creature in the square in which it appears, with a basic Reflex save. When you Sustain this spell, you can levitate the flame up to 10 feet. It then deals damage to each creature whose space it shared at any point during its flight. This uses the same damage and save, and you roll the damage once each time you Sustain. A given creature can take damage from *floating flame* only once per round.
+
+    **Heightened (+1)** The damage increases by 1d6.

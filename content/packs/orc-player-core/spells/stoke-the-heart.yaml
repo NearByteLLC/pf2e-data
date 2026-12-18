@@ -1,0 +1,41 @@
+# Player Core p. 387. Carried for spell lists, builds, and its stat-block text: the cast reports `stoke-the-heart` to
+# the host, which runs the spell.
+id: stoke-the-heart
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- cantrip
+- concentrate
+- emotion
+- hex
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: stoke-the-heart
+presentation:
+  name: Stoke the Heart
+  slug: stoke-the-heart
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    **Patron** Faith’s Flamekeeper
+
+    Your patron fills a creature with fervor, empowering their blows. The target gains a +2 status bonus to damage rolls.
+
+    **Heightened (+2)** The status bonus to damage increases by 1.

@@ -1,0 +1,24 @@
+# Player Core 2 p. 169. Carried for builds, prerequisites, and its stat-block text. Grants the action `perfect-finisher-
+# action`, which declares the whole rule.
+id: perfect-finisher
+level: 14
+traits:
+- finisher
+- fortune
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+grants:
+- kind: action
+  value: perfect-finisher-action
+category: class
+presentation:
+  name: Perfect Finisher
+  slug: perfect-finisher
+  description: |-
+    You focus your panache into an impeccable assault. Make a Strike, rolling the attack roll twice and using the better result.

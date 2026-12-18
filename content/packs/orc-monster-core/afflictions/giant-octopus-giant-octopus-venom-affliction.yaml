@@ -1,0 +1,69 @@
+# generated
+# Monster Core p. 248. Giant Octopus.
+id: giant-octopus-giant-octopus-venom-affliction
+level: 8
+traits:
+- poison
+save: fortitude
+dc: 26
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Giant Octopus Venom
+  slug: giant-octopus-giant-octopus-venom-affliction

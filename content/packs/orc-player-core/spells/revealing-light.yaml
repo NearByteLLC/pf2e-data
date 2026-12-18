@@ -1,0 +1,41 @@
+# Player Core p. 353. Carried for spell lists, builds, and its stat-block text: the cast reports `revealing-light` to
+# the host, which runs the spell.
+id: revealing-light
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- light
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 10
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: revealing-light
+presentation:
+  name: Revealing Light
+  slug: revealing-light
+  description: |-
+    **Duration** varies
+
+    A wave of magical light washes over the area. You choose the appearance of the light, such as colorful, heatless flames or sparkling motes. A creature affected by *revealing light* is dazzled. If the creature was invisible, it becomes concealed instead. If the creature was already concealed for any other reason, it is no longer concealed.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The light affects the creature for 2 rounds.
+
+    **Failure** The light affects the creature for 1 minute.
+
+    **Critical Failure** The light affects the creature for 10 minutes.

@@ -1,0 +1,33 @@
+# Player Core 2 p. 26. One cantrip from the occult or the primal list, as an at-will innate spell, heightened like any
+# cantrip. Not declared: that the choice of tradition applies to the later innate spells of feats with Bone Magic as a
+# prerequisite.
+id: bone-magic
+level: 1
+traits:
+- lizardfolk
+prerequisites:
+- kind: trait
+  trait: lizardfolk
+choices:
+- name: boneMagicTradition
+  kind: tradition
+  options:
+  - occult
+  - primal
+- name: boneMagicCantrip
+  kind: spell
+  spellList:
+    tradition: boneMagicTradition
+    cantripOnly: true
+innateSpells:
+- choice: boneMagicCantrip
+  traditionChoice: boneMagicTradition
+  uses: atWill
+category: ancestry
+presentation:
+  name: Bone Magic
+  slug: bone-magic
+  description: |-
+    Your connection to your iruxi ancestors manifests as a simple primal spell that you cast using a fragment of an ancestor’s bones. Choose one cantrip from either the occult spell list or the primal spell list. You can cast this cantrip as an innate spell at will, and it’s heightened to a spell rank equal to half your level rounded up.
+
+    **Special** Choose when you gain this feat whether your innate spells are primal or occult; this choice applies to all innate spells you gain from lizardfolk ancestry feats that have Bone Magic as a prerequisite.

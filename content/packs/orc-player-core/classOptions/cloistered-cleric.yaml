@@ -1,0 +1,36 @@
+# Player Core p. 112. The granted feature carries the doctrine's proficiency rows, and the First Doctrine grants the Domain
+# Initiate feat. The domain it grants is this option's own choice, bound to the granted copy's choice, so that a second
+# Domain Initiate the cleric selects (as the feat's Special allows) answers its own domain. Not declared: the favored
+# weapon's expert rank and critical specialization; the spellcasting rows are the class source's.
+id: cloistered-cleric
+choices:
+- name: cloisteredDomain
+  kind: domain
+  domainList:
+    from: deity
+grants:
+- kind: feature
+  value: cloistered-cleric-doctrine
+- kind: feat
+  value: domain-initiate
+  bind:
+    domain: cloisteredDomain
+class: cleric
+choice: doctrine
+presentation:
+  name: Cloistered Cleric
+  slug: cloistered-cleric
+  description: |-
+    You are a cleric of the cloth, focusing on divine magic and your connection to your deity’s domains.
+
+    **First Doctrine (1st)** You gain the Domain Initiate cleric feat.
+
+    **Second Doctrine (3rd)** Your proficiency rank for Fortitude saves increases to expert.
+
+    **Third Doctrine (7th)** Your proficiency ranks for the spell attack modifier and spell DC statistics increase to expert.
+
+    **Fourth Doctrine (11th)** You gain expert proficiency with your deity’s favored weapon, simple weapons, and unarmed attacks. When you critically succeed at an attack roll using your deity’s favored weapon, you apply the weapon’s critical specialization effect; you can use your spell DC in place of your class DC.
+
+    **Fifth Doctrine (15th)** Your proficiency ranks for the spell attack modifier and spell DC statistics increase to master.
+
+    **Final Doctrine (19th)** Your proficiency ranks for the spell attack modifier and spell DC statistics increase to legendary.

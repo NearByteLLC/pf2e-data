@@ -1,0 +1,47 @@
+# Player Core p. 318. Carried for spell lists, builds, and its stat-block text: the cast reports `blazing-bolt` to the
+# host, which runs the spell.
+# Each form declares its targets: one creature per action, within 60 feet.
+id: blazing-bolt
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- concentrate
+- fire
+- manipulate
+cast:
+  variants:
+  - actions: 1
+    rangeFeet: 60
+    target:
+      kind: creature
+      count: 1
+  - actions: 2
+    rangeFeet: 60
+    target:
+      kind: creature
+      count: 2
+  - actions: 3
+    rangeFeet: 60
+    target:
+      kind: creature
+      count: 3
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: blazing-bolt
+presentation:
+  name: Blazing Bolt
+  slug: blazing-bolt
+  description: |-
+    **Targets** 1 or more creatures
+
+    You fire a ray of heat and flame. Make a spell attack roll against a single creature. On a hit, the target takes 2d6 fire damage, and on a critical hit, the target takes double damage.
+
+    For each additional action you use when Casting the Spell, you can fire an additional ray at a different target, to a maximum of three rays targeting three different targets for 3 actions. These attacks each increase your multiple attack penalty, but you don’t increase your multiple attack penalty until after you make all the spell attack rolls for *blazing bolt*. If you spend 2 or more actions Casting the Spell, the damage increases to 4d6 fire damage on a hit, and it still deals double damage on a critical hit.
+
+    **Heightened (+1)** The damage to each target increases by 1d6 for the 1-action version, or by 2d6 for the 2- and 3-action versions.

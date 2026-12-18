@@ -1,0 +1,81 @@
+# generated
+# Monster Core p. 174. Printed statistics; what no member carries is in the description as the printed line.
+id: goblin-warrior
+level: -1
+size: small
+traits:
+- goblin
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: -1
+  charisma: 1
+statistics:
+  perception: 2
+  armorClass: 16
+  fortitude: 5
+  reflex: 7
+  will: 3
+  acrobatics: 5
+  athletics: 2
+  nature: 1
+  stealth: 5
+speedFeet: 25
+maximumHitPoints: 6
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: dogslicer
+  definition:
+    packId: orc-player-core
+    id: dogslicer
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: dogslicer
+  weapon: dogslicer
+  attackModifier: 7
+  damageModifier: 0
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 7
+  damageModifier: 0
+grants:
+- kind: action
+  value: goblin-warrior-goblin-scuttle
+presentation:
+  name: Goblin Warrior
+  slug: goblin-warrior
+  description: |-
+    **Items** shortbow (10 arrows)
+
+    **Ranged** [one-action] shortbow +7 (deadly d10, range increment 60 feet, reload 0), **Damage** 1d6 piercing

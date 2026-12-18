@@ -1,0 +1,43 @@
+# Player Core 2 p. 151. Elemental Fury, one choice of the elemental water bloodline’s blood magic effect: a +2 status
+# bonus to your Intimidation checks for 1 round. A free action offered to the sorcerer after Casting a Spell that is a
+# sorcerous gift spell cast from a spell slot or a bloodline spell cast with a Focus Point, on the sorcerer. The
+# effect is offered after the cast and not chosen before the spell resolves.
+id: blood-magic-elemental-water-self
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [hydraulic-push, resist-energy, aqueous-orb, unfettered-movement, elemental-form, scintillating-safeguard, energy-aegis, earthquake, wrathful-storm]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [elemental-toss, elemental-motion, elemental-blast]
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: intimidation
+    type: status
+    value: 2
+presentation:
+  name: Blood Magic—Elemental Fury (You)
+  slug: blood-magic-elemental-water-self

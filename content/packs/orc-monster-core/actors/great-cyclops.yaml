@@ -1,0 +1,105 @@
+# generated
+# Monster Core p. 71. Printed statistics; what no member carries is in the description as the printed line.
+id: great-cyclops
+level: 12
+size: huge
+traits:
+- uncommon
+- giant
+- humanoid
+- mutant
+attributes:
+  strength: 7
+  dexterity: 1
+  constitution: 6
+  intelligence: -2
+  wisdom: 4
+  charisma: -1
+statistics:
+  perception: 22
+  armorClass: 32
+  fortitude: 25
+  reflex: 19
+  will: 22
+  athletics: 25
+  survival: 22
+  lore:
+  - subject: any one
+    value: 18
+speedFeet: 40
+maximumHitPoints: 235
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- cyclops-language
+- settingSlot: giant-language
+startingItems:
+- key: greatclub
+  definition:
+    packId: orc-player-core
+    id: greatclub
+  placement:
+    kind: stowed
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+strikes:
+- key: greatclub
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - backswing
+  - shove
+- key: horn
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+- key: fist
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+- key: rock
+  attackModifier: 23
+  rangeIncrementFeet: 120
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - brutal
+grants:
+- kind: action
+  value: ferocity
+- kind: action
+  value: great-cyclops-flash-of-brutality
+- kind: action
+  value: great-cyclops-powerful-charge
+- kind: action
+  value: throw-rock
+presentation:
+  name: Great Cyclops
+  slug: great-cyclops
+  description: |-
+    **Ranged** [one-action] rock +23 (brutal, range increment 120 feet), **Damage** 4d6+7 bludgeoning

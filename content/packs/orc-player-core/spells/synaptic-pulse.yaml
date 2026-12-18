@@ -1,0 +1,39 @@
+# Player Core p. 362. Carried for spell lists, builds, and its stat-block text: the cast reports `synaptic-pulse` to the
+# host, which runs the spell.
+id: synaptic-pulse
+rank: 5
+traditions:
+- occult
+traits:
+- concentrate
+- incapacitation
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 30
+duration:
+  kind: rounds
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: synaptic-pulse
+presentation:
+  name: Synaptic Pulse
+  slug: synaptic-pulse
+  description: |-
+    You emit a pulsating mental blast that penetrates the minds of all enemies in the area. Each enemy in the area must attempt a Will save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is stunned 1.
+
+    **Failure** The creature is stunned 2.
+
+    **Critical Failure** The creature is stunned for 1 round.

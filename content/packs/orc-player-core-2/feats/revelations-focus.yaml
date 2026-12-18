@@ -1,0 +1,34 @@
+# Player Core 2 p. 143. Carried for builds, prerequisites, and its stat-block text. Refocusing restores every Focus
+# Point of the pool (the amount is the largest pool, 3, and a restore stops at the pool's maximum), declared by a
+# trigger on the Refocus activity. The oracle prerequisite is the class or the oracle dedication, so the archetype's
+# feats reach it.
+id: revelations-focus
+level: 14
+traits:
+- oracle
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: refocus
+effects:
+- kind: restoreFocus
+  amount: 3
+category: class
+presentation:
+  name: Revelation’s Focus
+  slug: revelations-focus
+  description: |-
+    The further extents of your mystery provide an endless wellspring of magic. When you Refocus, you regain all your Focus Points instead of 1.

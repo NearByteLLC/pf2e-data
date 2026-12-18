@@ -1,0 +1,22 @@
+# Player Core 2 p. 98. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared. Not declared: the prerequisite champion’s reaction that grants extra damage with your Strikes
+# (including the desecration; the prerequisite iniquity, and obedience causes).
+id: gruesome-strike
+level: 12
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+category: class
+presentation:
+  name: Gruesome Strike
+  slug: gruesome-strike
+  description: |-
+    **Requirements** Your Strikes currently deal extra damage from your champion’s reaction.
+
+    Make a Strike against the creature that triggered your champion’s reaction. If you hit, double the extra damage the target takes from your reaction, and the target must succeed at a Fortitude save against your class DC or be drained 1. Regardless of the result, the creature is temporarily immune to your Gruesome Strike for 24 hours.

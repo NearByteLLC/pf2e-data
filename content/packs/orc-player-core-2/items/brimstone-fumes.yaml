@@ -1,0 +1,27 @@
+# Player Core 2 p. 292. Brimstone Fumes, an alchemical poison of level 16; its traits are carried as labels. Its
+# affliction is `brimstone-fumes-affliction`, which a host applies when a creature is exposed (the exposure method is
+# the item's trait). Not declared: applying the poison.
+id: brimstone-fumes
+category: gear
+level: 16
+price:
+  gold: 1500
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- alchemical
+- consumable
+- inhaled
+- poison
+presentation:
+  name: Brimstone Fumes
+  slug: brimstone-fumes
+  slots:
+    devilPlane:
+      id: devil-plane
+  description: |-
+    Fumes from the forges of {{slot:devilPlane}} drain health and strength alike.
+
+    **Saving Throw** DC 36 Fortitude; **Onset** 1 round; **Maximum Duration** 6 rounds; **Stage 1** 7d8 poison damage and enfeebled 1 (1 round); **Stage 2** 8d8 poison damage and enfeebled 2 (1 round); **Stage 3** 10d8 poison damage and enfeebled 3 (1 round)

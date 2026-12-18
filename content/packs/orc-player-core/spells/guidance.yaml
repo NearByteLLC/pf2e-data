@@ -1,0 +1,29 @@
+# Player Core p. 334. Carried for spell lists, builds, and its stat-block text: the cast reports `guidance` to the host,
+# which runs the spell.
+id: guidance
+rank: 1
+cantrip: true
+traditions:
+- divine
+- occult
+- primal
+traits:
+- cantrip
+- concentrate
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: untilStartOfTurn
+effects:
+- kind: reportInformation
+  topic: guidance
+presentation:
+  name: Guidance
+  slug: guidance
+  description: |-
+    You ask for the guidance of supernatural entities, granting the target a +1 status bonus to one attack roll, Perception check, saving throw, or skill check the target attempts before the duration ends. The target chooses which roll to use the bonus on before rolling. If the target uses the bonus, the spell ends. Either way, the target is then temporarily immune for 1 hour.

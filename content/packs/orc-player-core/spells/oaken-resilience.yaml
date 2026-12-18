@@ -1,0 +1,30 @@
+# Player Core p. 347. Carried for spell lists, builds, and its stat-block text: the cast reports `oaken-resilience` to
+# the host, which runs the spell.
+id: oaken-resilience
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- plant
+- wood
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: oaken-resilience
+presentation:
+  name: Oaken Resilience
+  slug: oaken-resilience
+  description: |-
+    **Range** touch; **Targets** 1 willing creature
+
+    The target’s skin becomes tough, with a consistency like bark or wood. The target gains resistance 2 to bludgeoning and piercing damage and weakness 3 to fire. After the target takes fire damage, it can Dismiss the spell as a free action triggered by taking the damage; doing so doesn’t reduce the fire damage the target was dealt.
+
+    **Heightened (+2)** The resistances increase by 2, and the weakness increases by 3.

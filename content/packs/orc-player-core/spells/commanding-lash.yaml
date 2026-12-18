@@ -1,0 +1,34 @@
+# Player Core p. 380. Carried for spell lists, builds, and its stat-block text: the cast reports `commanding-lash` to
+# the host, which runs the spell.
+id: commanding-lash
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- linguistic
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 100
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: commanding-lash
+presentation:
+  name: Commanding Lash
+  slug: commanding-lash
+  description: |-
+    **Targets** a creature you dealt damage to on your most recent action; **Duration** until the end of the target’s next turn
+
+    **Requirements** Your most recent action dealt damage to a target.
+
+    With the threat of more pain, you compel a creature you’ve recently harmed. You issue a command to the target, with the effects of the spell *command*. If the target is frightened, stupefied, or taking persistent damage, it takes a –2 circumstance penalty to the save. Regardless of the result, the target is then temporarily immune for 1 hour.

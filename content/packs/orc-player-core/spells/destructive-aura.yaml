@@ -1,0 +1,33 @@
+# Player Core p. 374. Carried for spell lists, builds, and its stat-block text: the cast reports `destructive-aura` to
+# the host, which runs the spell.
+id: destructive-aura
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- aura
+- cleric
+- concentrate
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 15
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: destructive-aura
+presentation:
+  name: Destructive Aura
+  slug: destructive-aura
+  description: |-
+    Swirling sands of divine devastation surround you, weakening the defenses of all they touch. Reduce the resistances of yourself and creatures in the area by 2.
+
+    **Heightened (+2)** Reduce the resistances by an additional 2.

@@ -1,0 +1,23 @@
+# Player Core p. 358. Carried for spell lists, builds, and its stat-block text: the cast reports `speak-with-animals` to
+# the host, which runs the spell.
+id: speak-with-animals
+rank: 2
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: speak-with-animals
+presentation:
+  name: Speak with Animals
+  slug: speak-with-animals
+  description: |-
+    You can ask questions of, receive answers from, and use the Diplomacy skill with animals. The spell doesn’t make them more friendly than normal. Cunning animals are likely to be terse and evasive, while less intelligent ones often make inane comments.

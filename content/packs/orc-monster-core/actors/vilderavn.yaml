@@ -1,0 +1,145 @@
+# generated
+# Monster Core p. 340. Printed statistics; what no member carries is in the description as the printed line.
+id: vilderavn
+level: 16
+traits:
+- rare
+- fey
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 5
+  intelligence: 4
+  wisdom: 4
+  charisma: 7
+statistics:
+  perception: 28
+  armorClass: 40
+  fortitude: 25
+  reflex: 30
+  will: 28
+  acrobatics: 30
+  athletics: 32
+  deception: 29
+  society: 24
+  stealth: 32
+  lore:
+  - subject: Heraldry
+    value: 26
+  - subject: Warfare
+    value: 26
+speedFeet: 40
+speeds:
+  fly: 120
+maximumHitPoints: 300
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: fey
+immunities:
+- effectTrait: curse
+- effectTrait: death
+- condition: drained
+- effectTrait: fear
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: greatsword
+  attackModifier: 34
+  damage:
+    count: 3
+    sides: 12
+  damageType: slashing
+  damageModifier: 16
+  traits:
+  - magical
+  - versatile:
+    - piercing
+  riders:
+  - vilderavn-bloodbird
+- key: jaws
+  attackModifier: 32
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - magical
+  riders:
+  - vilderavn-bloodbird
+- key: talon
+  attackModifier: 32
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+  riders:
+  - vilderavn-bloodbird
+grants:
+- kind: feature
+  value: vilderavn-aura-of-disquietude
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: vilderavn-bloodbird
+- kind: action
+  value: vilderavn-change-shape
+- kind: feature
+  value: vilderavn-souleater
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 37
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 6
+    uses: constant
+presentation:
+  name: Vilderavn
+  slug: vilderavn
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*
+
+    **Occult Innate Spells** 5th: *outcast’s curse* (at will) *rewrite memory*

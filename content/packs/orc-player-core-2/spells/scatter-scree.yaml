@@ -1,0 +1,37 @@
+# Player Core 2 p. 250. Carried for spell lists, builds, and its stat-block text: the cast reports `scatter-scree` to
+# the host, which runs the spell.
+id: scatter-scree
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- cantrip
+- concentrate
+- earth
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: scatter-scree
+presentation:
+  name: Scatter Scree
+  slug: scatter-scree
+  description: |-
+    **Area** two contiguous 5-foot cubes
+
+    A jumble of rocks cascades into the area. The scattering rocks deal 2d4 bludgeoning damage (basic Reflex save). The ground in the area becomes difficult terrain for the duration of the spell. A creature can Interact to clear a square of this scree.
+
+    If you cast this spell again, any previous *scatter scree* you’ve cast ends.
+
+    **Heightened (+1)** The damage increases by 1d4.

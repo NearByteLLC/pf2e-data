@@ -1,0 +1,102 @@
+# generated
+# Monster Core p. 258. Printed statistics; what no member carries is in the description as the printed line.
+id: orc-veteran
+level: 1
+traits:
+- humanoid
+- orc
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 18
+  fortitude: 8
+  reflex: 7
+  will: 4
+  athletics: 7
+  intimidation: 4
+  survival: 4
+speedFeet: 25
+maximumHitPoints: 23
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: orcish
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: orc-necksplitter
+  definition:
+    packId: orc-player-core
+    id: orc-necksplitter
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: stowed
+strikes:
+- key: orc-necksplitter
+  weapon: orc-necksplitter
+  attackModifier: 7
+  damageModifier: 4
+- key: shortsword
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+- key: javelin
+  weapon: javelin
+  attackModifier: 5
+  damageModifier: 4
+grants:
+- kind: action
+  value: ferocity
+- kind: action
+  value: reactive-strike
+presentation:
+  name: Orc Veteran
+  slug: orc-veteran
+  description: |-
+    **Items** javelin (4), shortsword (2)

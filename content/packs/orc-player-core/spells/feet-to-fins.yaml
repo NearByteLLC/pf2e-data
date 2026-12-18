@@ -1,0 +1,29 @@
+# Player Core p. 331. Carried for spell lists, builds, and its stat-block text: the cast reports `feet-to-fins` to the
+# host, which runs the spell.
+id: feet-to-fins
+rank: 3
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- morph
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: feet-to-fins
+presentation:
+  name: Feet to Fins
+  slug: feet-to-fins
+  description: |-
+    **Range** touch; **Targets** 1 willing creature
+
+    The target’s feet transform into fins, improving mobility in the water but reducing it on land. The target gains a swim Speed equal to its normal land Speed, but its land Speed becomes 5 feet.
+
+    **Heightened (6th)** The spell lasts until your next daily preparations.

@@ -1,0 +1,123 @@
+# generated
+# Monster Core p. 236. Printed statistics; what no member carries is in the description as the printed line.
+id: smaranava
+level: 7
+size: large
+traits:
+- uncommon
+- beast
+attributes:
+  strength: 2
+  dexterity: 6
+  constitution: 4
+  intelligence: 3
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 15
+  armorClass: 27
+  fortitude: 15
+  reflex: 17
+  will: 15
+  acrobatics: 17
+  arcana: 16
+  athletics: 13
+  deception: 16
+  intimidation: 16
+  stealth: 19
+speedFeet: 30
+speeds:
+  swim: 30
+maximumHitPoints: 115
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+strikes:
+- key: fangs
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - finesse
+  - magical
+  riders:
+  - smaranava-smaranava-venom
+- key: tail
+  attackModifier: 20
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - smaranava-coils-of-knowledge
+grants:
+- kind: action
+  value: smaranava-coils-of-knowledge
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 5
+    dc: 25
+- kind: action
+  value: smaranava-smaranava-venom
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 25
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Smaranava
+  slug: smaranava
+  description: |-
+    **Constrict** [one-action] 2d8+5 bludgeoning, DC 25

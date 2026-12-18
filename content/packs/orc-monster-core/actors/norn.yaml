@@ -1,0 +1,185 @@
+# generated
+# Monster Core p. 241. Printed statistics; what no member carries is in the description as the printed line.
+id: norn
+level: 20
+size: large
+traits:
+- rare
+- fey
+attributes:
+  strength: 7
+  dexterity: 6
+  constitution: 6
+  intelligence: 6
+  wisdom: 10
+  charisma: 7
+statistics:
+  perception: 41
+  armorClass: 46
+  fortitude: 34
+  reflex: 30
+  will: 38
+  crafting: 36
+  deception: 35
+  intimidation: 37
+  medicine: 38
+  occultism: 34
+  performance: 31
+  religion: 34
+speedFeet: 35
+speeds:
+  fly: 35
+maximumHitPoints: 375
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 120
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+immunities:
+- condition: off-guard
+- void
+materialWeaknesses:
+- material: cold-iron
+  amount: 20
+regeneration:
+  amount: 20
+  deactivatedBy:
+  - cold-iron
+strikes:
+- key: shears
+  attackModifier: 38
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 4
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - magical
+  - versatile:
+    - piercing
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 6
+      sides: 6
+  riders:
+  - norn-sever-fate
+- key: hand-of-fate
+  attackModifier: 38
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 10
+  damageType: void
+  damageModifier: 15
+  traits:
+  - agile
+  - magical
+  riders:
+  - norn-sever-fate
+grants:
+- kind: feature
+  value: norn-sense-fate
+- kind: feature
+  value: norn-triumvirate
+- kind: feature
+  value: norn-fated
+- kind: action
+  value: norn-sever-fate
+- kind: action
+  value: norn-shift-fate
+- kind: action
+  value: norn-snip-thread
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 42
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: freeze-time
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmagoria
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: retrocognition
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: migration
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: quandary
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: spellwrack
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: hidden-mind
+    rank: 10
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 10
+    uses: constant
+presentation:
+  name: Norn
+  slug: norn
+  description: |-
+    **Perception** detect magic, truesight
+
+    **Languages** *truespeech*
+
+    **Skills** Lore (all) +28
+
+    **Items** shears (see favored weapon)
+
+    **Melee** [one-action] shears +38 (deadly 2d8, magical, reach 10 feet, versatile P), **Damage** 4d4+15 slashing plus 6d6 void and sever fate
+
+    **Rituals** DC 42; *collective memories*, *geas*
+
+    **Occult Innate Spells** *detect magic* (Constant, 10)

@@ -1,0 +1,43 @@
+# Player Core 2 p. 294. Wyvern Poison: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: wyvern-poison-affliction
+level: 8
+traits:
+- injury
+- poison
+save: fortitude
+dc: 26
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 8
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 10
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Wyvern Poison
+  slug: wyvern-poison-affliction

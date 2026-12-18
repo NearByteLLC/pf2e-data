@@ -1,0 +1,29 @@
+# Player Core p. 217; the basic spellcasting benefits are on p. 215. Adds a 1st-rank slot to the cleric archetype's
+# source at 4th level, a 2nd-rank slot at 6th, and a 3rd-rank slot at 8th. Not declared: the deity's spells (deities
+# are an excluded category).
+id: basic-cleric-spellcasting
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: cleric-dedication
+spellcasting:
+  extend:
+    source: cleric-dedication
+    slots:
+    - level: 4
+      rank: 1
+      count: 1
+    - level: 6
+      rank: 2
+      count: 1
+    - level: 8
+      rank: 3
+      count: 1
+category: archetype
+presentation:
+  name: Basic Cleric Spellcasting
+  slug: basic-cleric-spellcasting
+  description: |-
+    You gain the basic spellcasting benefits. You can prepare your deity’s spells in your spell slots of the appropriate rank from the cleric archetype.

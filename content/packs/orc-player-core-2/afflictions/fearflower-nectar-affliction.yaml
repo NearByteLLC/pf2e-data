@@ -1,0 +1,52 @@
+# Player Core 2 p. 292. Fearflower Nectar: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+id: fearflower-nectar-affliction
+level: 4
+traits:
+- injury
+- poison
+save: fortitude
+dc: 21
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: frightened
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: frightened
+    value: 3
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Fearflower Nectar
+  slug: fearflower-nectar-affliction

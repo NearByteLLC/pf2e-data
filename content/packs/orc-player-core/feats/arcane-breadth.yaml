@@ -1,0 +1,20 @@
+# Player Core p. 223. Adds a slot to the wizard archetype's source at every rank but its two highest.
+id: arcane-breadth
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-wizard-spellcasting
+spellcasting:
+  extend:
+    source: wizard-dedication
+    slots:
+    - ranksBelowHighest: 2
+      count: 1
+category: archetype
+presentation:
+  name: Arcane Breadth
+  slug: arcane-breadth
+  description: |-
+    Your thorough studies allow you to cast more arcane spells each day. Increase the spell slots you gain from wizard archetype feats by 1 for each spell rank other than your two highest wizard spell slots.

@@ -1,0 +1,24 @@
+# Player Core 2 p. 143. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared.
+# The oracle prerequisite is the class or the oracle dedication, so the archetype's feats reach it.
+id: portentous-spell
+level: 16
+traits:
+- manipulate
+- mental
+- oracle
+- spellshape
+- visual
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+category: class
+presentation:
+  name: Portentous Spell
+  slug: portentous-spell
+  description: |-
+    Your spellcasting is rife with strange lights, mild fumes, and other captivating effects that befuddle your foes. If the next action you use is to Cast a Spell, any creature that attempts to use a reaction triggered by your Cast a Spell activity takes a –2 circumstance penalty to attack rolls and skill checks rolled as part of the reaction. In addition, if the spell includes a spell attack or requires a saving throw, creatures you hit or that fail their saves are fascinated with you until the start of your next turn.

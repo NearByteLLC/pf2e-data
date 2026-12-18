@@ -1,0 +1,175 @@
+# generated
+# Monster Core p. 80. Printed statistics; what no member carries is in the description as the printed line.
+id: seraptis
+level: 15
+traits:
+- demon
+- fiend
+- unholy
+attributes:
+  strength: 8
+  dexterity: 7
+  constitution: 6
+  intelligence: 3
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 25
+  armorClass: 37
+  fortitude: 27
+  reflex: 28
+  will: 25
+  acrobatics: 30
+  athletics: 31
+  deception: 29
+  religion: 27
+  stealth: 28
+speedFeet: 40
+speeds:
+  fly: 40
+maximumHitPoints: 340
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- chthonian
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: holy
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: wounding-scimitar
+  attackModifier: 32
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 16
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 2
+      sides: 6
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - forceful
+  - magical
+  - sweep
+- key: claw
+  attackModifier: 31
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - grab
+- key: caustic-blood
+  attackModifier: 30
+  effectTraits:
+  - acid
+  - unholy
+  damage:
+    count: 7
+    sides: 6
+  damageType: acid
+  damageModifier: 0
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: seraptis-blood-healing
+- kind: feature
+  value: seraptis-recovery-vulnerability
+- kind: action
+  value: seraptis-bloody-dance
+- kind: action
+  value: seraptis-gnawing-arms
+- kind: action
+  value: seraptis-isolating-words
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 35
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-calamity
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 8
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 8
+    uses: constant
+presentation:
+  name: Seraptis
+  slug: seraptis
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*
+
+    **Items** +1 striking wounding scimitar (2)
+
+    **Rituals** DC 36; *demonic pact*

@@ -1,0 +1,97 @@
+# generated
+# Monster Core p. 342. Printed statistics; what no member carries is in the description as the printed line.
+id: warsworn
+level: 16
+size: gargantuan
+traits:
+- uncommon
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 7
+  intelligence: -1
+  wisdom: 5
+  charisma: 5
+statistics:
+  perception: 27
+  armorClass: 37
+  fortitude: 29
+  reflex: 25
+  will: 27
+  athletics: 33
+speedFeet: 30
+maximumHitPoints: 350
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: corpse-wave
+  attackModifier: 32
+  damage:
+    count: 4
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - magical
+- key: scrap-ball
+  attackModifier: 28
+  rangeIncrementFeet: 100
+  damage:
+    count: 4
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - magical
+  riders:
+  - warsworn-plummet
+grants:
+- kind: feature
+  value: warsworn-animatedweapons
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 100
+    dc: 35
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: warsworn-absorb
+- kind: feature
+  value: warsworn-energydrain
+- kind: action
+  value: warsworn-plummet
+- kind: action
+  value: trample
+- kind: feature
+  value: saves-vs-vitality-status-1
+presentation:
+  name: Warsworn
+  slug: warsworn
+  description: |-
+    **Frightful Presence** 100 feet, DC 35.
+
+    **Trample** [three-actions] Huge or smaller, corpse wave, DC 37
+
+    **Melee** [one-action] corpse wave +32 (magical), **Damage** 4d12+9 bludgeoning plus energy drain
+
+    **Melee** [one-action] animated weapon +30 (agile, magical, reach 100 feet), **Damage** see animated weapons
+
+    **Ranged** [one-action] scrap ball +28 (magical, range increment 100 feet), **Damage** 4d12+9 bludgeoning plus plummet

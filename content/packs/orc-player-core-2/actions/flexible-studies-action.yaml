@@ -1,0 +1,104 @@
+# Player Core 2 p. 106. A free action the investigator is offered at each daily preparation, once the preparation has
+# run: it asks which skill to cram and trains the investigator in it until the next daily preparation. The grant raises
+# the rank at play (checks, DCs, and requirements tested then) and never counts for a build choice, as the book
+# requires. Not declared: a Lore skill as the chosen skill, which the training grant does not accept.
+id: flexible-studies-action
+cost:
+  kind: free
+trigger:
+  event: dailyPreparation
+  timing: after
+target:
+  kind: self
+  count: 1
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: choice
+  choice: flexibleStudiesSkill
+  options:
+    - id: acrobatics
+      effects:
+      - kind: grantTraining
+        statistic: acrobatics
+        rank: trained
+    - id: arcana
+      effects:
+      - kind: grantTraining
+        statistic: arcana
+        rank: trained
+    - id: athletics
+      effects:
+      - kind: grantTraining
+        statistic: athletics
+        rank: trained
+    - id: crafting
+      effects:
+      - kind: grantTraining
+        statistic: crafting
+        rank: trained
+    - id: deception
+      effects:
+      - kind: grantTraining
+        statistic: deception
+        rank: trained
+    - id: diplomacy
+      effects:
+      - kind: grantTraining
+        statistic: diplomacy
+        rank: trained
+    - id: intimidation
+      effects:
+      - kind: grantTraining
+        statistic: intimidation
+        rank: trained
+    - id: medicine
+      effects:
+      - kind: grantTraining
+        statistic: medicine
+        rank: trained
+    - id: nature
+      effects:
+      - kind: grantTraining
+        statistic: nature
+        rank: trained
+    - id: occultism
+      effects:
+      - kind: grantTraining
+        statistic: occultism
+        rank: trained
+    - id: performance
+      effects:
+      - kind: grantTraining
+        statistic: performance
+        rank: trained
+    - id: religion
+      effects:
+      - kind: grantTraining
+        statistic: religion
+        rank: trained
+    - id: society
+      effects:
+      - kind: grantTraining
+        statistic: society
+        rank: trained
+    - id: stealth
+      effects:
+      - kind: grantTraining
+        statistic: stealth
+        rank: trained
+    - id: survival
+      effects:
+      - kind: grantTraining
+        statistic: survival
+        rank: trained
+    - id: thievery
+      effects:
+      - kind: grantTraining
+        statistic: thievery
+        rank: trained
+presentation:
+  name: Flexible Studies
+  slug: flexible-studies-action
+  description: |-
+    During your daily preparations, you can cram on a certain subject to become temporarily trained in one skill of your choice. This proficiency lasts until you prepare again.

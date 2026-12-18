@@ -1,0 +1,110 @@
+# generated
+# Monster Core p. 254. Printed statistics; what no member carries is in the description as the printed line.
+id: caldera-oni
+level: 14
+size: large
+traits:
+- fire
+- giant
+- humanoid
+- oni
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 6
+  intelligence: 0
+  wisdom: 6
+  charisma: 8
+statistics:
+  perception: 26
+  armorClass: 35
+  fortitude: 28
+  reflex: 25
+  will: 23
+  acrobatics: 23
+  athletics: 27
+  crafting: 25
+  deception: 27
+  intimidation: 27
+speedFeet: 40
+speeds:
+  fly: 40
+maximumHitPoints: 315
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- fire
+weaknesses:
+- type: spirit
+  value: 15
+strikes:
+- key: katana
+  attackModifier: 30
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 14
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - deadly: d8
+  - magical
+  - two-hand: d10
+  - versatile:
+    - piercing
+- key: jaws
+  attackModifier: 28
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 14
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: caldera-oni-bean-panic
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: caldera-oni-stoke-the-volcano
+- kind: action
+  value: caldera-oni-change-shape
+- kind: action
+  value: caldera-oni-ash-form
+- kind: action
+  value: caldera-oni-dance-of-burning-war
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 34
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+presentation:
+  name: Caldera Oni
+  slug: caldera-oni
+  description: |-
+    **Items** +2 striking katana, +1 resilient breastplate
+
+    **Weaknesses** bean panic
+
+    **Primal Innate Spells** *invisibility* (self only)

@@ -1,0 +1,81 @@
+# Player Core 2 p. 167. A melee Strike with an agile or finesse weapon or unarmed attack; if it hits, the target is pushed
+# 5 feet away from the swashbuckler, or 10 feet on a critical hit. The action is usable only while the swashbuckler has
+# panache, and as a finisher it ends panache (every panache effect, by its exclusive group) and withholds every action
+# with the attack trait until the end of the turn. Its Strike deals the finisher’s precision dice (2d6, and 3d6, 4d6, 5d6,
+# and 6d6 at 5th, 9th, 13th, and 17th level) in the weapon’s damage type, doubled on a critical hit, in place of Precise
+# Strike’s flat damage, which the referenced `finisher-underway` keeps off the Strike.
+id: stumbling-finisher-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- finisher
+- swashbuckler
+target:
+  kind: enemy
+  count: 1
+requirements:
+- kind: activeEffect
+  group: panache
+duration:
+  kind: untilEndOfTurn
+withholds:
+  traits:
+  - attack
+afterSteps:
+- kind: removeEffect
+  group: panache
+- kind: removeEffect
+  source: finisher-underway#lasting#0
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: finisher-underway
+  - kind: strike
+    select:
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: any
+          requirements:
+          - kind: strikeTrait
+            is: agile
+          - kind: strikeTrait
+            is: finesse
+    mode: melee
+    targets:
+      kind: chosen
+    additionalDamage:
+      dice:
+        of: level
+        steps:
+        - from: 1
+          value: 2
+        - from: 5
+          value: 3
+        - from: 9
+          value: 4
+        - from: 13
+          value: 5
+        - from: 17
+          value: 6
+        otherwise: 2
+      sides: 6
+      category: precision
+    outcomes:
+      criticalSuccess:
+      - kind: forcedMove
+        movement: push
+        distanceFeet: 10
+      success:
+      - kind: forcedMove
+        movement: push
+        distanceFeet: 5
+presentation:
+  name: Stumbling Finisher
+  slug: stumbling-finisher-action
+  description: |-
+    Your excellent display of fighting prowess leaves your opponent stumbling back. Make a Strike. If you hit, the target is pushed 5 feet back (or 10 feet on a critical hit).

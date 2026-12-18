@@ -1,0 +1,23 @@
+# Player Core 2 p. 169. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared: a Step, then a single one-action finisher whose Strike gains the bravado trait and, if panache returns,
+# a second finisher that ignores the withholding of attack actions; no composite step runs a finisher, which is itself a
+# composite with its own withholding, and a Strike cannot gain a trait.
+id: illimitable-finisher
+level: 20
+traits:
+- finisher
+- swashbuckler
+- flourish
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+category: class
+presentation:
+  name: Illimitable Finisher
+  slug: illimitable-finisher
+  description: |-
+    Your strikes flow endlessly. Step and attempt a single one-action finisher. This Strike gains the bravado trait, possibly replenishing your panache; if you regain panache, you can immediately attempt another finisher as part of this action, ignoring the restriction of using actions with the attack trait after a finisher.

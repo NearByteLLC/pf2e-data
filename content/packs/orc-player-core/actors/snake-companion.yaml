@@ -1,0 +1,366 @@
+# Player Core p. 210. A young animal companion (small), with its mature, nimble, savage, and specialized advancements
+# (p. 211). Its level is its owner’s, and its Hit Points are its type’s plus 6 and its Constitution modifier for each
+# level. Each specialization is its own entry and the first one’s shared benefits are `specialized-nimble` or
+# `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six specializations requires one of
+# those two, and a build holds one specialization for each selection of Specialized Companion. Both shared
+# specialization entries grant `constrict-specialized`, dealing 20, in place of `constrict`. The Support benefit is
+# declared: a creature the snake threatens is offered no reaction at a window the owner’s action raises, unless its
+# level is higher than the owner’s. Not declared: the text-only benefits of the ambusher, daredevil, tracker, and
+# wrecker. A finesse attack is declared on Dexterity, the higher modifier of every type that has one.
+id: snake-companion
+levelFrom: owner
+minion: true
+size: small
+traits:
+- animal
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 1
+  intelligence: -4
+  wisdom: 1
+  charisma: 0
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: stealth
+  rank: trained
+speedFeet: 20
+speeds:
+  climb: 20
+  swim: 20
+hitPoints:
+  base: 6
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: jaws
+  attackAttribute: dexterity
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+forms:
+- key: medium
+  battleForm: false
+  size: medium
+- key: large
+  battleForm: false
+  size: large
+advancement:
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: trained
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: proficiencyRank
+    statistic: survival
+    rank: trained
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 2
+      sides: 8
+  form: medium
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: constrict
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: constrict
+  form: large
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 8
+  - kind: additionalDamage
+    set: 4
+  - kind: maneuver
+    action: constrict-specialized
+    replaces: constrict
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 8
+  - kind: additionalDamage
+    set: 6
+  - kind: maneuver
+    action: constrict-specialized
+    replaces: constrict
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    modes:
+    - land
+    - swim
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+support:
+  range: reach
+  riders:
+  - kind: denyReactions
+    levelAtMost: owner
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+presentation:
+  name: Snake
+  slug: snake-companion
+  description: |-
+    Your companion is a constrictor snake, such as a boa or python.
+
+    **Size** Small
+
+    **Melee** [one-action] jaws (finesse), **Damage** 1d8 piercing
+
+    **Str** +3, **Dex** +3, **Con** +1, **Int** –4, **Wis** +1, **Cha** +0
+
+    **Hit Points** 6
+
+    **Skill** Stealth
+
+    **Senses** low-light vision, scent (imprecise, 30 feet)
+
+    **Speed** 20 feet, climb 20 feet, swim 20 feet
+
+    **Support Benefit** Your snake holds your enemies with its coils, interfering with reactions. Until the start of your next turn, any creature your snake threatens can’t use reactions triggered by your actions unless its level is higher than yours.
+
+    **Advanced Maneuver** Constrict

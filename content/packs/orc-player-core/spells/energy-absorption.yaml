@@ -1,0 +1,93 @@
+# Player Core p. 387. Cast as a reaction in answer to its trigger. Declares the resistance 15 to the caster's choice of acid,
+# cold, electricity, or fire damage against the triggering damage, 5 more for each rank above 4th (a reaction spell's
+# pending resistance and a `choice` the caster answers, reported to the damage window it answers, ADR 0321), offered for
+# damage to the caster itself when the pending damage includes one of those four types (`eventDamageType`).
+id: energy-absorption
+rank: 4
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- focus
+- wizard
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: damageTaken
+    timing: before
+    filter:
+      kind: all
+      requirements:
+      - kind: eventTarget
+        is: self
+      - kind: eventDamageType
+        in:
+        - acid
+        - cold
+        - electricity
+        - fire
+target:
+  kind: self
+effects:
+- kind: choice
+  choice: energyAbsorptionType
+  options:
+  - id: acid
+    effects:
+    - kind: modify
+      fact: resistance
+      key: acid
+      mode: atLeast
+      value:
+        of: castRank
+        above: 4
+        times: 5
+        plus: 15
+        minimum: 15
+  - id: cold
+    effects:
+    - kind: modify
+      fact: resistance
+      key: cold
+      mode: atLeast
+      value:
+        of: castRank
+        above: 4
+        times: 5
+        plus: 15
+        minimum: 15
+  - id: electricity
+    effects:
+    - kind: modify
+      fact: resistance
+      key: electricity
+      mode: atLeast
+      value:
+        of: castRank
+        above: 4
+        times: 5
+        plus: 15
+        minimum: 15
+  - id: fire
+    effects:
+    - kind: modify
+      fact: resistance
+      key: fire
+      mode: atLeast
+      value:
+        of: castRank
+        above: 4
+        times: 5
+        plus: 15
+        minimum: 15
+presentation:
+  name: Energy Absorption
+  slug: energy-absorption
+  description: |-
+    **Trigger** An effect would deal acid, cold, electricity, or fire damage to you.
+
+    You’re used to mitigating the damage done by bombs, siege engines, and magical artillery. You gain resistance 15 to your choice of acid, cold, electricity, or fire damage from the triggering effect. The resistance applies only to the triggering effect’s initial damage.
+
+    **Heightened (+1)** The resistance increases by 5.

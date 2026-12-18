@@ -1,0 +1,34 @@
+# Player Core p. 370. Carried for spell lists, builds, and its stat-block text: the cast reports `dirge-of-doom-spell`
+# to the host, which runs the spell.
+id: dirge-of-doom-spell
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- cantrip
+- composition
+- concentrate
+- emotion
+- fear
+- mental
+cast:
+  variants:
+  - actions: 1
+area:
+  kind: emanation
+  sizeFeet: 30
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: dirge-of-doom-spell
+presentation:
+  name: Dirge of Doom
+  slug: dirge-of-doom-spell
+  description: |-
+    Enemies within the area are frightened 1. They can’t reduce their frightened value below 1 while they remain in the area.

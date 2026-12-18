@@ -1,0 +1,28 @@
+# Player Core 2 p. 139. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared.
+# The oracle prerequisite is the class or the oracle dedication, so the archetype's feats reach it.
+id: knowledge-of-shapes
+level: 4
+traits:
+- cursebound
+- oracle
+- spellshape
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+- kind: any
+  requirements:
+  - kind: feat
+    feat: reach-spell-oracle
+  - kind: feat
+    feat: widen-spell-oracle
+category: class
+presentation:
+  name: Knowledge of Shapes
+  slug: knowledge-of-shapes
+  description: |-
+    Inspiration lets you surpass your preconceptions of your spells’ limits. You use Reach Spell or Widen Spell as a free action.

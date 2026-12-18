@@ -1,0 +1,42 @@
+# Player Core p. 363. The −1 to the save for a target in metal armor or made of metal, and its clumsy 1
+# when damaged, are not declared; the host applies them.
+id: thunderstrike
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- electricity
+- manipulate
+- sonic
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+    sides: 12
+  damageType: electricity
+- kind: damage
+  damage:
+    count:
+      of: castRank
+    sides: 4
+  damageType: sonic
+presentation:
+  name: Thunderstrike
+  slug: thunderstrike
+  description: |-
+    You call down a tendril of lightning that cracks with thunder, dealing {{effects.0.damage|1d12}} electricity damage and {{effects.1.damage|1d4}} sonic damage to the target with a basic Reflex save. A target wearing metal armor or made of metal takes a –1 circumstance bonus to its save, and if damaged by the spell is clumsy 1 for 1 round.
+
+    **Heightened (+1)** The damage increases by 1d12 electricity and 1d4 sonic.

@@ -1,0 +1,96 @@
+# generated
+# Monster Core p. 175. Printed statistics; what no member carries is in the description as the printed line.
+id: goblin-pyro
+level: 1
+size: small
+traits:
+- goblin
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: -1
+  charisma: 3
+statistics:
+  perception: 4
+  armorClass: 17
+  fortitude: 5
+  reflex: 9
+  will: 4
+  acrobatics: 7
+  stealth: 7
+  lore:
+  - subject: Fire
+    value: 7
+speedFeet: 25
+maximumHitPoints: 15
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: torch
+  definition:
+    packId: orc-player-core
+    id: torch
+  placement:
+    kind: stowed
+strikes:
+- key: torch
+  attackModifier: 7
+  effectTraits:
+  - fire
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+grants:
+- kind: action
+  value: goblin-pyro-goblin-scuttle
+spellcasting:
+- key: arcane-spontaneous
+  tradition: arcane
+  type: spontaneous
+  dc: 16
+  attack: 6
+  cantripRank: 1
+  slots:
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: breathe-fire
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+presentation:
+  name: Goblin Pyro
+  slug: goblin-pyro
+  description: |-
+    **Melee** [one-action] torch +7 (fire), **Damage** 1d4 bludgeoning plus 1 fire

@@ -1,0 +1,28 @@
+# Player Core 2 p. 126. A lasting stance. Not declared: the thrown 10 feet trait on your finesse melee monk weapons, the
+# additional Strikes from the target's space after a thrown Strike, and the weapon flying back to you at the end of your
+# turn.
+id: whirling-blade-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+presentation:
+  name: Whirling Blade Stance
+  slug: whirling-blade-stance-action
+  description: |-
+    You enter a mindful stance that creates a deep connection between you and your monk weapons, allowing you to manipulate them with your qi, even at a distance. All melee monk weapons you wield with the finesse trait gain the thrown 10 feet trait (unless they already have the thrown trait with a greater range).
+
+    Once you’ve made a thrown Strike with such a weapon, you can use the precision of your throw to make additional strikes with it, even from a distance. Start from the space of the previous Strike’s target to determine the range increment and whether the new target has cover. At the end of your turn, the thrown weapon flies directly back to you in a straight line. If a solid barrier blocks its path, it falls to the ground after hitting the barrier.

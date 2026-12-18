@@ -1,0 +1,76 @@
+# generated
+# Monster Core p. 171. Printed statistics; what no member carries is in the description as the printed line.
+id: globster
+level: 5
+size: large
+traits:
+- aquatic
+- ooze
+attributes:
+  strength: 6
+  dexterity: -5
+  constitution: 5
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 9
+  armorClass: 12
+  fortitude: 16
+  reflex: 6
+  will: 9
+  athletics: 15
+speedFeet: 15
+speeds:
+  swim: 30
+maximumHitPoints: 170
+immunities:
+- criticalHits
+- mental
+- effectTrait: mental
+- condition: unconscious
+weaknesses:
+- type: electricity
+  value: 10
+strikes:
+- key: tendril
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 6
+  riders:
+  - grab
+  - globster-nauseating-slap
+grants:
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 19
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 8
+        flat: 6
+    dc: 22
+- kind: action
+  value: globster-nauseating-slap
+- kind: feature
+  value: globster-saturated
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Globster
+  slug: globster
+  description: |-
+    **Stench** 30 feet, DC 19.
+
+    **Constrict** [one-action] 1d8+6, DC 22

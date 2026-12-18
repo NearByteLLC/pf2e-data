@@ -1,0 +1,193 @@
+# generated
+# Monster Core p. 337. Printed statistics; what no member carries is in the description as the printed line.
+id: vampire-mastermind
+level: 9
+traits:
+- rare
+- undead
+- unholy
+- vampire
+living: false
+voidHealing: true
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: 6
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 20
+  armorClass: 27
+  fortitude: 15
+  reflex: 18
+  will: 20
+  acrobatics: 17
+  arcana: 21
+  athletics: 18
+  deception: 20
+  diplomacy: 20
+  intimidation: 22
+  society: 19
+  stealth: 19
+speedFeet: 25
+speeds:
+  climb: 25
+maximumHitPoints: 115
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: bludgeoning
+  value: 10
+- type: piercing
+  value: 10
+- type: slashing
+  value: 10
+fastHealing: 10
+strikes:
+- key: claw
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: vampire-mastermind-children-of-the-night
+- kind: feature
+  value: vampire-mastermind-vampire-vulnerabilities
+- kind: action
+  value: vampire-mastermind-change-shape
+- kind: feature
+  value: vampire-mastermind-createservitor
+- kind: action
+  value: vampire-mastermind-dominate
+- kind: action
+  value: vampire-mastermind-drainbondeditem
+- kind: action
+  value: vampire-mastermind-drinkblood
+- kind: feature
+  value: vampire-mastermind-steadyspellcasting
+- kind: action
+  value: vampire-mastermind-turntomist
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 29
+  attack: 19
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fire-shield
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: floating-flame
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: stupefy
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: dizzying-colors
+    rank: 1
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+presentation:
+  name: Vampire Mastermind
+  slug: vampire-mastermind
+  description: |-
+    **Languages** plus one regional language
+
+    **Items** signet ring
+
+    **Resistances** physical 10 (except magical silver)
+
+    **HP** coffin restoration

@@ -1,0 +1,36 @@
+# Player Core 2 p. 85. A melee Strike, usable while raging, that drains a target it damages.
+id: vicious-evisceration-barbarian-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- barbarian
+- rage
+requirements:
+- kind: activeEffect
+  group: rage
+target:
+  kind: enemy
+  count: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    outcomesRequire: damageDealt
+    outcomes:
+      criticalSuccess:
+      - kind: applyCondition
+        condition: drained
+        value: 2
+      success:
+      - kind: applyCondition
+        condition: drained
+        value: 1
+presentation:
+  name: Vicious Evisceration
+  slug: vicious-evisceration-barbarian-action
+  description: |-
+    You make a vicious attack that maims your enemy. Make a melee Strike. If the Strike hits and deals damage, the target is drained 1, or drained 2 on a critical success.

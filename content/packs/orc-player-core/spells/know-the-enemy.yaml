@@ -1,0 +1,48 @@
+# Player Core p. 376. Cast as a reaction in answer to its trigger: the initiative roll, the caster's own successful
+# attack roll, or an enemy's failed save. Carried for spell lists, builds, and its stat-block text: the cast reports
+# `know-the-enemy` to the host, which runs the spell. Not declared: that the caster can see a creature at initiative,
+# and that the failed save is against one of the caster's spells.
+id: know-the-enemy
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- fortune
+- manipulate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    anyOf:
+    - event: initiative
+      timing: after
+    - event: hit
+      timing: after
+      filter:
+        kind: eventSource
+        is: self
+    - event: savingThrow
+      timing: after
+      filter:
+        kind: all
+        requirements:
+        - kind: eventTarget
+          is: enemy
+        - kind: eventDegree
+          in:
+          - failure
+          - criticalFailure
+effects:
+- kind: reportInformation
+  topic: know-the-enemy
+presentation:
+  name: Know the Enemy
+  slug: know-the-enemy
+  description: |-
+    **Trigger** You roll initiative and can see a creature, you succeed at an attack roll against a creature, or a creature fails a saving throw against one of your spells.
+
+    You quickly remind yourself of useful information. Use a Recall Knowledge action, rolling the appropriate skill check to identify the triggering creature’s abilities. You can roll your check twice and use the better result.

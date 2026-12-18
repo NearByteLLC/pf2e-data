@@ -1,0 +1,39 @@
+# Player Core 2 p. 293. King’s Sleep: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies. Not declared: that the drained condition is cumulative with each failed save and
+# cannot be removed while the poison lasts.
+id: kings-sleep-affliction
+level: 18
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 41
+virulent: true
+onset:
+  kind: days
+  amount: 1
+stages:
+- effects:
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: days
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: days
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  duration:
+    kind: days
+    amount: 1
+presentation:
+  name: King’s Sleep
+  slug: kings-sleep-affliction

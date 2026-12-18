@@ -1,0 +1,155 @@
+# generated
+# Monster Core p. 91. Printed statistics; what no member carries is in the description as the printed line.
+id: gylou
+level: 14
+traits:
+- devil
+- fiend
+- unholy
+attributes:
+  strength: 4
+  dexterity: 8
+  constitution: 4
+  intelligence: 5
+  wisdom: 6
+  charisma: 8
+statistics:
+  perception: 28
+  armorClass: 36
+  fortitude: 22
+  reflex: 25
+  will: 28
+  acrobatics: 28
+  athletics: 28
+  arcana: 25
+  deception: 30
+  diplomacy: 28
+  religion: 26
+  stealth: 28
+speedFeet: 35
+speeds:
+  climb: 35
+maximumHitPoints: 240
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - silver
+- type: piercing
+  value: 10
+  except:
+  - silver
+- type: slashing
+  value: 10
+  except:
+  - silver
+- type: poison
+  value: 10
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: tentacle
+  attackModifier: 30
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - finesse
+  - magical
+  riders:
+  - grab
+grants:
+- kind: action
+  value: gylou-reflexive-grab
+- kind: action
+  value: gylou-change-shape
+- kind: action
+  value: gylou-encage-in-tentacles
+- kind: action
+  value: gylou-indispensable-savvy
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 36
+  attack: 28
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: slither
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 7
+    uses: constant
+presentation:
+  name: Gylou
+  slug: gylou
+  description: |-
+    **Perception** truesight
+
+    **Melee** [one-action] claw +30 (agile, finesse, magical, unholy), **Damage** 3d8+12 slashing **Rituals** DC 36; *diabolic pact*

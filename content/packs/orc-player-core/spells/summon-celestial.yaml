@@ -1,0 +1,34 @@
+# Player Core p. 360. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-celestial` to
+# the host, which runs the spell.
+# The printed example names a deity, carried as the setting slot `revenge-deity` (eng/setting-terms.yaml); the
+# pronoun the example gives the deity is left out, since a game binds its own.
+id: summon-celestial
+rank: 5
+traditions:
+- divine
+traits:
+- concentrate
+- holy
+- manipulate
+- summon
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-celestial
+presentation:
+  name: Summon Celestial
+  slug: summon-celestial
+  slots:
+    deity:
+      id: revenge-deity
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You summon a creature that has the celestial trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of celestials you can summon in certain cases. For instance, {{slot:deity}} doesn’t typically allow followers to summon aeons.
+
+    **Heightened** As listed in the summon trait.

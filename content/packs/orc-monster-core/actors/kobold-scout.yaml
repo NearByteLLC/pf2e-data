@@ -1,0 +1,93 @@
+# generated
+# Monster Core p. 211. Printed statistics; what no member carries is in the description as the printed line.
+id: kobold-scout
+level: 1
+size: small
+traits:
+- humanoid
+- kobold
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 16
+  fortitude: 5
+  reflex: 9
+  will: 6
+  acrobatics: 7
+  crafting: 3
+  nature: 6
+  stealth: 7
+  survival: 6
+speedFeet: 25
+maximumHitPoints: 16
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 9
+  damageModifier: 0
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 9
+  damageModifier: 0
+grants:
+- kind: action
+  value: kobold-scout-construct-trap
+- kind: action
+  value: kobold-scout-scamper
+- kind: feature
+  value: kobold-scout-sneak-attack
+presentation:
+  name: Kobold Scout
+  slug: kobold-scout
+  description: |-
+    **Saves** +1 circumstance to all defenses vs. traps
+
+    **Items** crossbow (20 bolts)
+
+    **Ranged** [one-action] crossbow +9 (range increment 120 feet, reload 1), **Damage** 1d8 piercing

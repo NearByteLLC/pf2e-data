@@ -1,0 +1,293 @@
+# Player Core pp. 178-183. A prepared caster whose tradition is the chosen patron's: the class source reads it from the
+# patron class option. Additional trained skills are 3 plus Intelligence; the patron trains its own skill. The familiar's
+# store (p. 181) is declared as rows: 10 cantrips, and 5 spells of rank 1 or higher at 1st level plus 2 at each later
+# level, so the class prepares only from what the familiar knows. The patron's initial lesson spell is a grant of the
+# patron option, and a spell a lesson feat teaches the familiar is held beyond the rows (a store may exceed them).
+# Not declared: Patron's Gift's 10th-rank slot.
+id: witch
+traits:
+- witch
+featTrait: witch
+choices:
+- name: witchSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 3
+    minimum: 3
+  applies: training
+hitPoints: 6
+keyAttribute:
+- intelligence
+proficiencies:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: expert
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - witch-patron
+  - witch-familiar
+  - witch-spellcasting
+  - witch-hexes
+- level: 5
+  features:
+  - witch-magical-fortitude
+- level: 7
+  features:
+  - witch-expert-spellcaster
+- level: 9
+  features:
+  - witch-reflex-expertise
+- level: 11
+  features:
+  - witch-perception-expertise
+  - witch-weapon-expertise
+- level: 13
+  features:
+  - witch-defensive-robes
+  - weapon-specialization
+- level: 15
+  features:
+  - witch-master-spellcaster
+- level: 17
+  features:
+  - will-of-the-pupil
+- level: 19
+  features:
+  - witch-legendary-spellcaster
+  - patrons-gift
+proficiencyIncreases:
+- level: 5
+  statistic: fortitude
+  rank: expert
+- level: 9
+  statistic: reflex
+  rank: expert
+- level: 11
+  statistic: perception
+  rank: expert
+- level: 11
+  weaponCategory: simple
+  rank: expert
+- level: 11
+  weaponCategory: unarmed
+  rank: expert
+- level: 13
+  armorCategory: unarmored
+  rank: expert
+- level: 17
+  statistic: will
+  rank: master
+featSlots:
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+- level: 2
+  category: skill
+  count: 1
+- level: 4
+  category: skill
+  count: 1
+- level: 6
+  category: skill
+  count: 1
+- level: 8
+  category: skill
+  count: 1
+- level: 10
+  category: skill
+  count: 1
+- level: 12
+  category: skill
+  count: 1
+- level: 14
+  category: skill
+  count: 1
+- level: 16
+  category: skill
+  count: 1
+- level: 18
+  category: skill
+  count: 1
+- level: 20
+  category: skill
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: patron
+  level: 1
+spellcasting:
+  tradition:
+    classOption: patron
+  type: prepared
+  keyAttribute: intelligence
+  proficiency: trained
+  slots:
+  - level: 1
+    rank: 1
+    count: 2
+  - level: 2
+    rank: 1
+    count: 3
+  - level: 3
+    rank: 2
+    count: 2
+  - level: 4
+    rank: 2
+    count: 3
+  - level: 5
+    rank: 3
+    count: 2
+  - level: 6
+    rank: 3
+    count: 3
+  - level: 7
+    rank: 4
+    count: 2
+  - level: 8
+    rank: 4
+    count: 3
+  - level: 9
+    rank: 5
+    count: 2
+  - level: 10
+    rank: 5
+    count: 3
+  - level: 11
+    rank: 6
+    count: 2
+  - level: 12
+    rank: 6
+    count: 3
+  - level: 13
+    rank: 7
+    count: 2
+  - level: 14
+    rank: 7
+    count: 3
+  - level: 15
+    rank: 8
+    count: 2
+  - level: 16
+    rank: 8
+    count: 3
+  - level: 17
+    rank: 9
+    count: 2
+  - level: 18
+    rank: 9
+    count: 3
+  cantrips:
+  - level: 1
+    count: 5
+  repertoire:
+  - level: 1
+    count: 5
+  - level: 2
+    count: 2
+  - level: 3
+    count: 2
+  - level: 4
+    count: 2
+  - level: 5
+    count: 2
+  - level: 6
+    count: 2
+  - level: 7
+    count: 2
+  - level: 8
+    count: 2
+  - level: 9
+    count: 2
+  - level: 10
+    count: 2
+  - level: 11
+    count: 2
+  - level: 12
+    count: 2
+  - level: 13
+    count: 2
+  - level: 14
+    count: 2
+  - level: 15
+    count: 2
+  - level: 16
+    count: 2
+  - level: 17
+    count: 2
+  - level: 18
+    count: 2
+  - level: 19
+    count: 2
+  - level: 20
+    count: 2
+  storedCantrips:
+  - level: 1
+    count: 10
+  proficiencyIncreases:
+  - level: 7
+    rank: expert
+  - level: 15
+    rank: master
+  - level: 19
+    rank: legendary
+presentation:
+  name: Witch
+  slug: witch

@@ -1,0 +1,27 @@
+# Player Core 2 p. 29. A +1 circumstance bonus to saves against diseases and poisons; the granted sewer-rat-success
+# feature upgrades a success. Not declared: the immunity to the one named disease, and the rule for a second source of
+# the upgrade.
+id: sewer-rat
+prerequisites:
+- kind: ancestry
+  ancestry: ratfolk
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - disease
+    - poison
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: feature
+  value: sewer-rat-success
+presentation:
+  name: Sewer Rat
+  slug: sewer-rat
+  description: You come from a long line of ratfolk with a community based in the sewers beneath a large settlement. You are immune to the disease putrid plague. You gain a +1 circumstance bonus to saving throws against diseases and poisons. If you roll a success on a saving throw against a disease or poison, you get a critical success instead. If you have a different ability that would improve the save in this way (such as the battle hardened fighter class feature), if you roll a critical failure on the save you get a failure instead.

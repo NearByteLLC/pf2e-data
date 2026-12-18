@@ -1,0 +1,41 @@
+# Player Core p. 373. Carried for spell lists, builds, and its stat-block text: the cast reports `creative-splash` to
+# the host, which runs the spell.
+# The printed table of colors is carried as a list.
+id: creative-splash
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- illusion
+- manipulate
+- visual
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+area:
+  kind: burst
+  sizeFeet: 5
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: creative-splash
+presentation:
+  name: Creative Splash
+  slug: creative-splash
+  description: |-
+    **Duration** varies
+
+    A deluge of paint or colorful illusions descend on the area, reflecting your personal creative specialty. Roll 1d4 to determine the color of the illusion. Each creature in the area must succeed at a Will save or take the effect listed on the table for the color.
+
+    - **1 White** Failure: dazzled 1 round. Critical Failure: dazzled 1 minute.
+    - **2 Red** Failure: enfeebled 1 for 1 round. Critical Failure: enfeebled 2 for 1 round.
+    - **3 Yellow** Failure: frightened 1. Critical Failure: frightened 2.
+    - **4 Blue** Failure: clumsy 1 for 1 round. Critical Failure: clumsy 2 for 1 round.

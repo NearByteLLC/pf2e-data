@@ -1,0 +1,127 @@
+# generated
+# Monster Core p. 253. Printed statistics; what no member carries is in the description as the printed line.
+id: snow-oni
+level: 13
+size: large
+traits:
+- cold
+- giant
+- humanoid
+- oni
+attributes:
+  strength: 8
+  dexterity: 5
+  constitution: 5
+  intelligence: 0
+  wisdom: 5
+  charisma: 8
+statistics:
+  perception: 26
+  armorClass: 33
+  fortitude: 23
+  reflex: 25
+  will: 21
+  acrobatics: 24
+  athletics: 25
+  deception: 27
+speedFeet: 40
+speeds:
+  fly: 40
+maximumHitPoints: 290
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- cold
+weaknesses:
+- type: spirit
+  value: 15
+strikes:
+- key: fist
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - magical
+- key: jaws
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 16
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: ice-dart
+  attackModifier: 25
+  effectTraits:
+  - cold
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 10
+  damageType: cold
+  damageModifier: 4
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: snow-oni-snow-vision
+- kind: feature
+  value: snow-oni-bean-panic
+- kind: action
+  value: snow-oni-icy-deflection
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: snow-oni-change-shape
+- kind: action
+  value: snow-oni-chilling-combo
+- kind: action
+  value: snow-oni-falling-frozen-lightning
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 31
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+presentation:
+  name: Snow Oni
+  slug: snow-oni
+  description: |-
+    **Perception** snow vision
+
+    **Weaknesses** bean panic
+
+    **Ranged** [one-action] ice dart +25 (cold, magical, range increment 60 feet), **Damage** 3d10+4 cold plus 1d6 spirit
+
+    **Primal Innate Spells** *invisibility* (self only)

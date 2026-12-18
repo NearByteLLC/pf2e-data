@@ -1,0 +1,24 @@
+# Player Core 2 p. 127. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared.
+id: impossible-technique
+level: 20
+traits:
+- fortune
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+category: class
+presentation:
+  name: Impossible Technique
+  slug: impossible-technique
+  description: |-
+    **Trigger** An enemy’s attack hits you or you fail a saving throw against an enemy’s ability.
+
+    **Requirements** You are not armored or fatigued.
+
+    You execute a maneuver that defies possibility. If the triggering effect was an enemy’s attack hitting you, the enemy rerolls the attack roll and uses the lower result. If the triggering effect was you failing a saving throw, you reroll the saving throw and use the higher result.

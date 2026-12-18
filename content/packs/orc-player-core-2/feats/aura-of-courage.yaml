@@ -1,0 +1,23 @@
+# Player Core 2 p. 94. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: that the champion's frightened value is one lower whenever the champion becomes frightened, and that each
+# ally in the champion's aura lowers its frightened value by 1 at the end of the champion's turn (an aura's timed program
+# runs at the turn boundaries of the creature inside it, not of its bearer).
+id: aura-of-courage
+level: 4
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+- kind: classOption
+  classOption: holy-sanctification
+category: class
+presentation:
+  name: Aura of Courage
+  slug: aura-of-courage
+  description: |-
+    You stand strong in the face of danger and inspire your allies to do the same. Whenever you become frightened, reduce the condition value by 1 (to a minimum of 0). At the end of your turn, each ally in your champion’s aura reduces its frightened value by 1.

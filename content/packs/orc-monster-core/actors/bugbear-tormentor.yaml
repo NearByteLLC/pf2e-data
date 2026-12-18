@@ -1,0 +1,102 @@
+# generated
+# Monster Core p. 47. Printed statistics; what no member carries is in the description as the printed line.
+id: bugbear-tormentor
+level: 3
+traits:
+- bugbear
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: -1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 20
+  fortitude: 9
+  reflex: 10
+  will: 6
+  acrobatics: 8
+  athletics: 9
+  intimidation: 7
+  stealth: 8
+  thievery: 8
+speedFeet: 25
+maximumHitPoints: 44
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: chain-shirt
+  definition:
+    packId: orc-player-core
+    id: chain-shirt
+  placement:
+    kind: worn
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: sickle
+  definition:
+    packId: orc-player-core
+    id: sickle
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - agile
+  - versatile:
+    - slashing
+- key: sickle
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - trip
+- key: dagger-ranged
+  attackModifier: 10
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: bugbear-tormentor-sneak-attack
+- kind: action
+  value: bugbear-tormentor-twin-feint
+presentation:
+  name: Bugbear Tormentor
+  slug: bugbear-tormentor
+  description: |-
+    **Items** sickle (2)

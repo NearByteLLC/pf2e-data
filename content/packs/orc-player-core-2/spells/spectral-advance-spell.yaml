@@ -1,0 +1,26 @@
+# Player Core 2 p. 257. Carried for spell lists, builds, and its stat-block text: the cast reports `spectral-advance-
+# spell` to the host, which runs the spell.
+id: spectral-advance-spell
+rank: 5
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- champion
+- concentrate
+- focus
+- polymorph
+- spirit
+cast:
+  variants:
+  - actions: 1
+  - actions: 2
+effects:
+- kind: reportInformation
+  topic: spectral-advance-spell
+presentation:
+  name: Spectral Advance
+  slug: spectral-advance-spell
+  description: |-
+    Taking on a spiritual form, you flash across the battlefield to engage an enemy. You Stride to a space adjacent to an enemy. If you cast the spell using 2 actions, you can Stride twice instead of once. If you have a fly Speed, you can Fly instead of Striding. If you’re mounted, you can have your mount move instead of you. Movement from *spectral advance* doesn’t trigger reactions and ignores difficult terrain and greater difficult terrain. During the movement, you (or your mount) have resistance equal to your level to all damage.

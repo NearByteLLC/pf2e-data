@@ -1,0 +1,29 @@
+# Player Core 2 p. 229. Carried for builds, prerequisites, and its stat-block text. Grants the action, which carries the
+# content tag `dirty-trick` on its check so that a swashbuckler’s style can gain panache from it. Not declared: that the
+# target is within melee reach.
+id: dirty-trick
+level: 1
+traits:
+- attack
+- general
+- manipulate
+- skill
+prerequisites:
+- kind: training
+  statistic: thievery
+  rank: trained
+grants:
+- kind: action
+  value: dirty-trick-action
+category: skill
+presentation:
+  name: Dirty Trick
+  slug: dirty-trick
+  description: |-
+    **Requirements** You have a hand free and are within melee reach of an opponent.
+
+    You hook a foe’s bootlaces together, pull their hat over their eyes, loosen their belt, or otherwise confound their mobility through an underhanded tactic. Attempt a Thievery check against the target’s Reflex DC.
+
+    **Critical Success** The target is clumsy 1 until they use an Interact action to end the impediment **Success** As critical success, but the condition ends automatically after 1 round.
+
+    **Critical Failure** You fall prone as your attempt backfires.

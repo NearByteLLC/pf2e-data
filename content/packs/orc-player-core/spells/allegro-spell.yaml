@@ -1,0 +1,34 @@
+# Player Core p. 370. Carried for spell lists, builds, and its stat-block text: the cast reports `allegro-spell` to the
+# host, which runs the spell.
+id: allegro-spell
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- cantrip
+- composition
+- concentrate
+- emotion
+- mental
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: ally
+  count: 1
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: allegro-spell
+presentation:
+  name: Allegro
+  slug: allegro-spell
+  description: |-
+    You perform rapidly, speeding up your ally. The ally becomes quickened and can use the additional action to Strike, Stride, or Step.

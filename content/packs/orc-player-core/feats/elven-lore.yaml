@@ -1,0 +1,27 @@
+# Player Core p. 48. Fixed training in two skills; the build asks for a substitute when one is already trained (p. 84).
+# Additional Lore is granted with its subject fixed to Elf by the grant's answers.
+id: elven-lore
+level: 1
+traits:
+- elf
+prerequisites:
+- kind: trait
+  trait: elf
+grants:
+- kind: proficiency
+  value: arcana
+- kind: proficiency
+  value: nature
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Elf
+category: ancestry
+presentation:
+  name: Elven Lore
+  slug: elven-lore
+  description: |-
+    You’ve studied traditional elven arts, learning about arcane magic and the world around you. You gain the trained proficiency rank in Arcana and Nature. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Elf Lore.

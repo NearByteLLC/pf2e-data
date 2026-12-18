@@ -1,0 +1,42 @@
+# Player Core 2 p. 244. Carried for spell lists, builds, and its stat-block text: the cast reports `dull-ambition` to
+# the host, which runs the spell.
+id: dull-ambition
+rank: 4
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- curse
+- manipulate
+- mental
+- misfortune
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: dull-ambition
+presentation:
+  name: Dull Ambition
+  slug: dull-ambition
+  description: |-
+    **Duration** varies
+
+    You curse the target to fail in all avenues of its life that require drive and ambition, as it inadvertently undermines its own goals at every turn. The effect is based on the target’s Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** For 1 hour, the target rolls twice and uses the lower result on initiative rolls.
+
+    **Failure** For 1 day, the target rolls twice and uses the lower result on initiative rolls and any check to determine the success of a downtime activity.
+
+    **Critical Failure** As failure, but the duration is unlimited.

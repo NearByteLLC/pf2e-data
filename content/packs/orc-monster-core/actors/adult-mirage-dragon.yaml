@@ -1,0 +1,165 @@
+# generated
+# Monster Core p. 122. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-mirage-dragon
+level: 13
+size: huge
+traits:
+- arcane
+- dragon
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 5
+  intelligence: 5
+  wisdom: 6
+  charisma: 8
+statistics:
+  perception: 25
+  armorClass: 33
+  fortitude: 22
+  reflex: 23
+  will: 25
+  acrobatics: 25
+  arcana: 24
+  athletics: 25
+  crafting: 24
+  deception: 29
+  diplomacy: 27
+  performance: 27
+  stealth: 27
+  thievery: 25
+  lore:
+  - subject: Illusion
+    value: 26
+speedFeet: 50
+speeds:
+  climb: 30
+  fly: 150
+maximumHitPoints: 235
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+immunities:
+- condition: fascinated
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - magical
+- key: claws
+  attackModifier: 25
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 23
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: adult-mirage-dragon-camouflage
+- kind: feature
+  value: adult-mirage-dragon-illusion-sense
+- kind: action
+  value: adult-mirage-dragon-scintillating-defense
+- kind: action
+  value: adult-mirage-dragon-captivating-display
+- kind: action
+  value: adult-mirage-dragon-draconic-frenzy
+- kind: feature
+  value: adult-mirage-dragon-draconic-momentum
+- kind: action
+  value: adult-mirage-dragon-hallucinatory-breath
+- kind: action
+  value: adult-mirage-dragon-lunging-bite
+- kind: feature
+  value: adult-mirage-dragon-sneak-attack
+- kind: feature
+  value: saves-vs-arcane-status-2
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 35
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-creature
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vibrant-pattern
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+presentation:
+  name: Adult Mirage Dragon
+  slug: adult-mirage-dragon
+  description: |-
+    **Perception** illusion sense

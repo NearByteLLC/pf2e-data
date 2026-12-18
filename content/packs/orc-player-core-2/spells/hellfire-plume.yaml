@@ -1,0 +1,51 @@
+# Player Core 2 p. 263. Fire and spirit damage, each a basic Reflex save. Not declared: the 10-foot-radius, 60-foot-tall
+# cylinder, which no area kind names.
+id: hellfire-plume
+rank: 5
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- fire
+- focus
+- manipulate
+- sorcerer
+- spirit
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: -1
+      minimum: 1
+    sides: 6
+  damageType: fire
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: -1
+      minimum: 1
+    sides: 6
+  damageType: spirit
+presentation:
+  name: Hellfire Plume
+  slug: hellfire-plume
+  description: |-
+    **Area** 10-foot radius, 60-foot-tall cylinder
+
+    You call forth a plume of hellfire that erupts from below, dealing {{effects.0.damage|4d6}} fire damage and {{effects.1.damage|4d6}} spirit damage.
+
+    **Heightened (+1)** The fire and spirit damage each increase by 1d6.

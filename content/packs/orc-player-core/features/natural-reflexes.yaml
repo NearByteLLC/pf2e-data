@@ -1,0 +1,25 @@
+# Player Core p. 155. The proficiency increase is the class's 7th-level row.
+id: natural-reflexes
+level: 7
+traits:
+- ranger
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - reflex
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Natural Reflexes
+  slug: natural-reflexes
+  description: |-
+    You’ve honed your reflexes dodging falling trees and pounding hail. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.

@@ -1,0 +1,28 @@
+# Player Core p. 361. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-plant-or-
+# fungus` to the host, which runs the spell.
+id: summon-plant-or-fungus
+rank: 1
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+- summon
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-plant-or-fungus
+presentation:
+  name: Summon Plant or Fungus
+  slug: summon-plant-or-fungus
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You summon a creature that has the plant or fungus trait and whose level is –1 to fight for you.
+
+    **Heightened** As listed in the summon trait.

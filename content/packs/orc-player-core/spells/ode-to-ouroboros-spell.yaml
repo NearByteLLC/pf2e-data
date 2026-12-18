@@ -1,0 +1,43 @@
+# Player Core p. 371. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `ode-to-ouroboros-spell` to the host, which runs the spell. Not declared: that the death comes
+# from the dying value.
+id: ode-to-ouroboros-spell
+rank: 5
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- composition
+- concentrate
+- focus
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: death
+    timing: before
+    filter:
+      kind: any
+      requirements:
+      - kind: eventTarget
+        is: ally
+      - kind: eventTarget
+        is: enemy
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: ode-to-ouroboros-spell
+presentation:
+  name: Ode to Ouroboros
+  slug: ode-to-ouroboros-spell
+  description: |-
+    **Targets** the triggering creature
+
+    **Trigger** A creature’s dying condition would reach the value at which they would die.
+
+    Your ode staves off death. The target’s dying condition remains 1 below the value at which it dies. This doesn’t help prevent death from effects that kill the target without increasing its dying condition, such as *disintegrate* and death effects.

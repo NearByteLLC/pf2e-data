@@ -1,0 +1,65 @@
+# Player Core 2 p. 26. A natural unarmed attack chosen at the build: claws replace the claw with a 1d6 slashing one that
+# has versatile P, or fangs or a tail are added. Selectable more than once with a different option each time. Not
+# declared: the critical specialization effect at 5th level, which a repeatable choice cannot gate.
+id: iruxi-armaments
+level: 1
+traits:
+- lizardfolk
+prerequisites:
+- kind: trait
+  trait: lizardfolk
+choices:
+- name: iruxiArmamentsAttack
+  kind: strike
+  applies: strike
+  count: 1
+  distinctAnswers: true
+strikes:
+- key: claw
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  - versatile:
+    - piercing
+  replace: true
+- key: fangs
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+- key: tail
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - sweep
+  - unarmed
+category: ancestry
+repeatable: true
+presentation:
+  name: Iruxi Armaments
+  slug: iruxi-armaments
+  description: |-
+    Your weapons are those you were born with. Choose one of the following options:
+
+    - **Claws** Your claw attack deals 1d6 slashing damage instead of 1d4 and gains the versatile P trait.
+    - **Fangs** You gain a fangs unarmed attack that deals 1d8 piercing damage and is in the brawling group.
+    - **Tail** You gain a tail unarmed attack that deals 1d6 bludgeoning damage, is in the brawling group, and has the sweep trait.
+
+    At 5th level, whenever you get a critical hit with one of the unarmed attacks you have gained or improved with this feat, you get its critical specialization effect.
+
+    **Special** You can take this feat multiple times, choosing a different unarmed attack option each time.

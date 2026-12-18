@@ -1,0 +1,133 @@
+# generated
+# Monster Core p. 60. Printed statistics; what no member carries is in the description as the printed line.
+id: changeling-exile
+level: 3
+traits:
+- uncommon
+- changeling
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 0
+  intelligence: 0
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 11
+  armorClass: 19
+  fortitude: 7
+  reflex: 8
+  will: 11
+  deception: 9
+  medicine: 9
+  nature: 11
+  stealth: 8
+  survival: 9
+speedFeet: 25
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: druid-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: sickle
+  definition:
+    packId: orc-player-core
+    id: sickle
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: claws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+- key: staff
+  weapon: staff
+  attackModifier: 11
+  damageModifier: 4
+- key: sickle
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - trip
+grants:
+- kind: feature
+  value: changeling-exile-druid-order-spells
+- kind: feature
+  value: saves-vs-dream-and-sleep-circumstance-2
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 21
+  attack: 11
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: humanoid-form
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: breathe-fire
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: spider-sting
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: Changeling Exile
+  slug: changeling-exile

@@ -1,0 +1,71 @@
+# generated
+# Monster Core p. 257. Printed statistics; what no member carries is in the description as the printed line.
+id: tomb-jelly
+level: 5
+size: large
+traits:
+- mindless
+- ooze
+attributes:
+  strength: 6
+  dexterity: -5
+  constitution: 6
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 7
+  armorClass: 12
+  fortitude: 15
+  reflex: 4
+  will: 7
+  athletics: 13
+speedFeet: 15
+speeds:
+  climb: 10
+maximumHitPoints: 150
+senses:
+- kind: motionSense
+  channel: other
+  acuity: precise
+  rangeFeet: 60
+immunities:
+- acid
+- bleed
+- criticalHits
+- mental
+- effectTrait: mental
+- precision
+- slashing
+- condition: unconscious
+- effectTrait: visual
+- void
+strikes:
+- key: pseudopod
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 6
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - tomb-jelly-tomb-curse
+grants:
+- kind: feature
+  value: tomb-jelly-motion-sense
+- kind: action
+  value: tomb-jelly-bound-in-death
+- kind: feature
+  value: tomb-jelly-flesh-dissolving-acid
+- kind: action
+  value: tomb-jelly-tomb-curse
+presentation:
+  name: Tomb Jelly
+  slug: tomb-jelly
+  description: |-
+    **Perception** no vision

@@ -1,0 +1,34 @@
+# Player Core p. 375. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `unity` to the host, which runs the spell. Not declared: that an ally is targeted with the
+# caster, and the allies as targets.
+id: unity
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- fortune
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: savingThrow
+    timing: before
+effects:
+- kind: reportInformation
+  topic: unity
+presentation:
+  name: Unity
+  slug: unity
+  description: |-
+    **Range** 30 feet
+
+    **Targets** each ally targeted by the triggering spell
+
+    **Trigger** You and 1 or more allies within range are targeted by a spell or ability that allows a saving throw.
+
+    You put up a united defense. Each ally can use your saving throw modifier instead of its own against the triggering spell. Each ally decides individually which modifier to use.

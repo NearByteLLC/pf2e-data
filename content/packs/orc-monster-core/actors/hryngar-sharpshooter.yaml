@@ -1,0 +1,90 @@
+# generated
+# Monster Core p. 202. Printed statistics; what no member carries is in the description as the printed line.
+id: hryngar-sharpshooter
+level: 0
+traits:
+- dwarf
+- hryngar
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 4
+  armorClass: 15
+  fortitude: 7
+  reflex: 7
+  will: 4
+  athletics: 3
+  stealth: 5
+speedFeet: 20
+maximumHitPoints: 18
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: dwarven
+- settingSlot: underground-common-language
+startingItems:
+- key: chain-shirt
+  definition:
+    packId: orc-player-core
+    id: chain-shirt
+  placement:
+    kind: worn
+- key: light-mace
+  definition:
+    packId: orc-player-core
+    id: light-mace
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: light-mace
+  weapon: light-mace
+  attackModifier: 5
+  damageModifier: 1
+grants:
+- kind: feature
+  value: light-blindness
+- kind: feature
+  value: hryngar-sharpshooter-bola-bolt
+- kind: feature
+  value: saves-vs-magic-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 12
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blood-vendetta
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+    uses: atWill
+presentation:
+  name: Hryngar Sharpshooter
+  slug: hryngar-sharpshooter
+  description: |-
+    **Items** crossbow (3 bola bolts and 10 bolts)
+
+    **Ranged** [one-action] crossbow +7 (range increment 120 feet, reload 1), **Damage** 1d8 piercing or bola bolt

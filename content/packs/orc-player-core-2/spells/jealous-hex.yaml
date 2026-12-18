@@ -1,0 +1,43 @@
+# Player Core 2 p. 264. Carried for spell lists, builds, and its stat-block text: the cast reports `jealous-hex` to the
+# host, which runs the spell.
+id: jealous-hex
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- curse
+- focus
+- sorcerer
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: jealous-hex
+presentation:
+  name: Jealous Hex
+  slug: jealous-hex
+  description: |-
+    You draw forth a hag’s innate jealousy to deny a target its greatest attribute. The target is cursed with an adverse condition depending on its highest attribute modifier: Strength (enfeebled); Dexterity (clumsy); Constitution (drained); or Intelligence, Wisdom, or Charisma (stupefied). On a tie, the creature decides which of the conditions associated with the tied attributes to take. The target must attempt a Will save. At the start of each of your turns, the target can attempt another Will save, ending the effect on a success.
+
+    **Success** The target is unaffected.
+
+    **Failure** The condition’s value is 1.
+
+    **Critical Failure** The condition’s value is 2.

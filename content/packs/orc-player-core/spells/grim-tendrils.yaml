@@ -1,0 +1,58 @@
+# Player Core p. 334. Void damage in a 30-foot line. Declared as a basic Fortitude save on the void damage with the
+# bleed as riders on a failure and a critical failure (doubled there), which matches the printed degrees: a success
+# takes half the void damage and no bleed. Not declared: that only living creatures are affected.
+id: grim-tendrils
+rank: 1
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: line
+  sizeFeet: 30
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+    sides: 4
+  damageType: void
+outcomes:
+  failure:
+  - kind: persistentDamage
+    damage:
+      flat:
+        of: castRank
+    damageType: bleed
+  criticalFailure:
+  - kind: persistentDamage
+    damage:
+      flat:
+        of: castRank
+        times: 2
+    damageType: bleed
+presentation:
+  name: Grim Tendrils
+  slug: grim-tendrils
+  description: |-
+    Tendrils of darkness curl out from your fingertips and race through the air. You deal {{effects.0.damage|2d4}} void damage and {{outcomes.failure.0.damage|1}} persistent bleed damage to living creatures in the line. Each living creature in the line must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half the void damage and no persistent bleed damage.
+
+    **Failure** The creature takes full damage.
+
+    **Critical Failure** The creature takes double void damage and double persistent bleed damage.
+
+    **Heightened (+1)** The void damage increases by 2d4, and the persistent bleed damage increases by 1.

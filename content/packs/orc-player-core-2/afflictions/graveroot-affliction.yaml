@@ -1,0 +1,55 @@
+# Player Core 2 p. 293. Graveroot: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: graveroot-affliction
+level: 3
+traits:
+- injury
+- poison
+save: fortitude
+dc: 19
+maximumDuration:
+  kind: rounds
+  amount: 4
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 8
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 10
+    damageType: poison
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: stupefied
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Graveroot
+  slug: graveroot-affliction

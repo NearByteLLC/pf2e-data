@@ -1,0 +1,19 @@
+# Player Core p. 171. A Stride of up to half the rogue's land Speed that opens no reaction window. Not declared: the
+# same when Climbing, Flying, or Swimming.
+id: mobility-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- move
+- rogue
+subordinateActions:
+  steps:
+  - kind: stride
+    maxDistance: halfSpeed
+    triggersReactions: false
+presentation:
+  name: Mobility
+  slug: mobility-action
+  description: |-
+    You move without leaving an opening. When you Stride and move half your Speed or less, that movement does not trigger reactions. You can use Mobility when Climbing, Flying, or Swimming instead of Striding if you have the corresponding movement type.

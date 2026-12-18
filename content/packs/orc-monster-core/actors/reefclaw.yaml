@@ -1,0 +1,74 @@
+# generated
+# Monster Core p. 291. Printed statistics; what no member carries is in the description as the printed line.
+id: reefclaw
+level: 1
+size: small
+traits:
+- aberration
+- aquatic
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: -3
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 20
+  fortitude: 7
+  reflex: 9
+  will: 4
+  acrobatics: 7
+  athletics: 4
+speedFeet: 5
+speeds:
+  swim: 30
+maximumHitPoints: 17
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+strikes:
+- key: claw
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - finesse
+  riders:
+  - reefclaw-reefclaw-venom
+  - grab
+grants:
+- kind: action
+  value: reefclaw-death-frenzy
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 6
+    dc: 17
+- kind: action
+  value: reefclaw-reefclaw-venom
+- kind: action
+  value: grab
+- kind: feature
+  value: reefclaw-reefclaw-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Reefclaw
+  slug: reefclaw
+  description: |-
+    **Skills** Athletics +4 (+8 to Swim)
+
+    **Constrict** [one-action] 1d6 bludgeoning, DC 17

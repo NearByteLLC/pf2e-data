@@ -1,0 +1,25 @@
+# Player Core p. 356. Carried for spell lists, builds, and its stat-block text: the cast reports `sending` to the host,
+# which runs the spell.
+id: sending
+rank: 5
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 3
+effects:
+- kind: reportInformation
+  topic: sending
+presentation:
+  name: Sending
+  slug: sending
+  description: |-
+    **Range** planetary; **Targets** 1 creature you know well
+
+    You send the creature a mental message of 25 words or fewer, and it can respond immediately with its own message of 25 words or fewer.

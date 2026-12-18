@@ -1,0 +1,120 @@
+# generated
+# Monster Core p. 203. Printed statistics; what no member carries is in the description as the printed line.
+id: hryngar-taskmaster
+level: 2
+traits:
+- dwarf
+- hryngar
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 0
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 8
+  reflex: 4
+  will: 8
+  athletics: 7
+  deception: 7
+  intimidation: 7
+  occultism: 5
+  religion: 6
+  survival: 6
+speedFeet: 20
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: dwarven
+- settingSlot: underground-common-language
+startingItems:
+- key: chain-mail
+  definition:
+    packId: orc-player-core
+    id: chain-mail
+  placement:
+    kind: worn
+- key: pick
+  definition:
+    packId: orc-player-core
+    id: pick
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: pick
+  weapon: pick
+  attackModifier: 8
+  damageModifier: 6
+grants:
+- kind: feature
+  value: hryngar-taskmaster-iron-mind
+- kind: feature
+  value: light-blindness
+- kind: action
+  value: hryngar-taskmaster-take-them-down
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 18
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-weapon
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 18
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blood-vendetta
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+    uses: atWill
+presentation:
+  name: Hryngar Taskmaster
+  slug: hryngar-taskmaster
+  description: |-
+    **Saves** +2 status to all saves vs. magic, iron mind
+
+    **Items** religious symbol

@@ -1,0 +1,74 @@
+# generated
+# Monster Core p. 19. Printed statistics; what no member carries is in the description as the printed line.
+id: animated-statue
+level: 3
+traits:
+- construct
+- mindless
+living: false
+attributes:
+  strength: 4
+  dexterity: -2
+  constitution: 5
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 9
+  armorClass: 19
+  fortitude: 12
+  reflex: 5
+  will: 5
+  athletics: 11
+  hardness: 6
+speedFeet: 20
+maximumHitPoints: 35
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: fist
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - magical
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: animated-statue-construct-armor
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Animated Statue
+  slug: animated-statue
+  description: |-
+    **AC** 15 when broken
+
+    **AC** construct armor

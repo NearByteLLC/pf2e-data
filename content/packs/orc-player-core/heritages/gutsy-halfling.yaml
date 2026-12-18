@@ -1,0 +1,25 @@
+# Player Core p. 59.
+id: gutsy-halfling
+prerequisites:
+- kind: ancestry
+  ancestry: halfling
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - emotion
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Gutsy Halfling
+  slug: gutsy-halfling
+  description: |-
+    Your family line is known for keeping a level head and staving off fear when the chips were down. When you roll a success on a saving throw against an emotion effect, you get a critical success instead.

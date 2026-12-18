@@ -1,0 +1,219 @@
+# generated
+# Monster Core p. 277. Printed statistics; what no member carries is in the description as the printed line.
+id: yamaraj
+level: 20
+size: huge
+traits:
+- uncommon
+- monitor
+- psychopomp
+attributes:
+  strength: 10
+  dexterity: 7
+  constitution: 7
+  intelligence: 10
+  wisdom: 7
+  charisma: 6
+statistics:
+  perception: 37
+  armorClass: 45
+  fortitude: 33
+  reflex: 31
+  will: 35
+  acrobatics: 33
+  athletics: 38
+  deception: 34
+  diplomacy: 34
+  intimidation: 36
+  occultism: 38
+  religion: 38
+  society: 38
+  lore:
+  - settingSlot: realm-of-the-dead
+    value: 40
+  - subject: Legal
+    value: 40
+speedFeet: 35
+speeds:
+  fly: 50
+  swim: 30
+maximumHitPoints: 375
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 240
+telepathy:
+  rangeFeet: 120
+languages:
+- chthonian
+- diabolic
+- packId: orc-player-core
+  id: empyrean
+- requian
+immunities:
+- effectTrait: death
+- effectTrait: disease
+resistances:
+- type: poison
+  value: 20
+- type: void
+  value: 20
+fastHealing: 20
+strikes:
+- key: jaws
+  attackModifier: 38
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 18
+  traits:
+  - magical
+  riders:
+  - improved-grab
+  - yamaraj-yamaraj-venom
+  - yamaraj-shepherds-touch
+- key: claw
+  attackModifier: 38
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 4
+  damageType: slashing
+  damageModifier: 18
+  traits:
+  - agile
+  - magical
+  riders:
+  - yamaraj-shepherds-touch
+- key: tail
+  attackModifier: 38
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - magical
+  riders:
+  - yamaraj-shepherds-touch
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 60
+    dc: 39
+- kind: feature
+  value: yamaraj-lightning-drinker
+- kind: action
+  value: yamaraj-beetle-breath
+- kind: feature
+  value: yamaraj-final-judgment
+- kind: action
+  value: yamaraj-shepherds-touch
+- kind: action
+  value: yamaraj-yamaraj-venom
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 44
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: manifestation
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: revival
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: seize-soul
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: spirit-blast
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wails-of-the-damned
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: wall-of-force
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+presentation:
+  name: Yamaraj
+  slug: yamaraj
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*
+
+    **Immunities** electricity (see lightning drinker)
+
+    **HP** lightning drinker
+
+    **Frightful Presence** 60 feet, DC 39
+
+    **Melee** [one-action] jaws +38 (magical, reach 15 feet), **Damage** 4d8+18 piercing plus Improved Grab and yamaraj venom and 3d6 shepherd’s touch
+
+    **Melee** [one-action] claw +38 (agile, magical, reach 15 feet), **Damage** 4d4+18 slashing plus 3d6 shepherd’s touch
+
+    **Melee** [one-action] tail +38 (magical, reach 20 feet), **Damage** 4d10+18 bludgeoning plus 3d6 shepherd’s touch
+
+    **Rituals** DC 44; *call spirit*, *resurrect*
+
+    **Divine Innate Spells** *manifestation* (see final judgment)

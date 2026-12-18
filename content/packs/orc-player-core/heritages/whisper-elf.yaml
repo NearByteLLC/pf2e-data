@@ -1,0 +1,34 @@
+# Player Core p. 47. +2 circumstance to Seek within 30 feet, and flat-check DCs of 3 (concealed) and 9 (hidden). The
+# Seek bonus also applies against a creature already observed, and the exception for a deafened elf or a target that
+# cannot make sound is left to the host.
+id: whisper-elf
+prerequisites:
+- kind: ancestry
+  ancestry: elf
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: useCheckTag
+      is: seek
+    - kind: useWithinFeet
+      feet: 30
+- kind: modify
+  fact: flatCheckDc
+  key: concealed
+  mode: atMost
+  value: 3
+- kind: modify
+  fact: flatCheckDc
+  key: hidden
+  mode: atMost
+  value: 9
+presentation:
+  name: Whisper Elf
+  slug: whisper-elf
+  description: |-
+    Your ears are finely tuned, able to detect even the slightest whispers of sound. You gain a +2 circumstance bonus when using the Seek action to find hidden or undetected creatures within 30 feet of you. When you target an opponent that is concealed from you or hidden from you, reduce the DC of the flat check to 3 for a concealed target or 9 for a hidden one. This benefit doesn’t apply if you can’t hear or if the creature is incapable of making sound (for example, if it’s affected by a *silence* spell).

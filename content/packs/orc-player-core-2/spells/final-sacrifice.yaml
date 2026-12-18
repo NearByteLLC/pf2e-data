@@ -1,0 +1,34 @@
+# Player Core 2 p. 245. Carried for spell lists, builds, and its stat-block text: the cast reports `final-sacrifice` to
+# the host, which runs the spell.
+id: final-sacrifice
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- fire
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: final-sacrifice
+presentation:
+  name: Final Sacrifice
+  slug: final-sacrifice
+  description: |-
+    **Targets** 1 creature with the minion trait that you summoned or permanently control
+
+    You channel disruptive energies through the bond between you and your minion, causing it to violently explode. The target is immediately slain, and the explosion deals 6d6 fire damage to creatures within 20 feet of it with a basic Reflex save.
+
+    If the target has the cold or water trait, the spell deals cold damage and has the cold trait instead of the fire trait. Attempting to cast this spell targeting a creature that you temporarily seized control of, such as an undead commanded by *bind undead*, automatically fails and breaks the controlling effect.
+
+    **Heightened (+1)** The damage increases by 2d6.

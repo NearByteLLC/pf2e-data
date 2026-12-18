@@ -1,0 +1,23 @@
+# Player Core 2 p. 35. A fly Speed of at least 20 feet.
+id: soaring-form
+level: 9
+traits:
+- tengu
+prerequisites:
+- kind: trait
+  trait: tengu
+- kind: feat
+  feat: soaring-flight
+- kind: feat
+  feat: soaring-flight
+effects:
+- kind: modify
+  fact: speed
+  key: fly
+  mode: atLeast
+  value: 20
+category: ancestry
+presentation:
+  name: Soaring Form
+  slug: soaring-form
+  description: You have a fly Speed of 20 feet at all times.

@@ -1,0 +1,161 @@
+# generated
+# Monster Core p. 108. Printed statistics; what no member carries is in the description as the printed line.
+id: young-adamantine-dragon
+level: 9
+size: large
+traits:
+- dragon
+- primal
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 4
+  intelligence: 1
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 17
+  armorClass: 27
+  fortitude: 21
+  reflex: 15
+  will: 17
+  acrobatics: 17
+  athletics: 21
+  intimidation: 18
+  nature: 17
+  survival: 19
+  lore:
+  - subject: Mining
+    value: 16
+speedFeet: 25
+speeds:
+  burrow: 30
+  fly: 90
+maximumHitPoints: 140
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: earth-elemental-language
+immunities:
+- condition: paralyzed
+- condition: petrified
+- effectTrait: sleep
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - adamantine
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+strikes:
+- key: jaws
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - magical
+  riders:
+  - grab
+- key: claw
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  - magical
+  riders:
+  - knockdown
+- key: tail
+  attackModifier: 19
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - magical
+- key: rock
+  attackModifier: 19
+  rangeIncrementFeet: 90
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - brutal
+grants:
+- kind: feature
+  value: young-adamantine-dragon-abandon-armor
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 26
+- kind: action
+  value: young-adamantine-dragon-resilient-form
+- kind: feature
+  value: young-adamantine-dragon-adamantine-body
+- kind: action
+  value: young-adamantine-dragon-avalanche-breath
+- kind: action
+  value: young-adamantine-dragon-burrowing-pounce
+- kind: action
+  value: young-adamantine-dragon-draconic-frenzy
+- kind: feature
+  value: young-adamantine-dragon-draconic-momentum
+- kind: feature
+  value: young-adamantine-dragon-rock-tunneler
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 12
+        flat: 4
+- kind: action
+  value: throw-rock
+- kind: feature
+  value: saves-vs-primal-status-2
+- kind: action
+  value: grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+presentation:
+  name: Young Adamantine Dragon
+  slug: young-adamantine-dragon
+  description: |-
+    **Frightful Presence** 90 feet, DC 26
+
+    **Swallow Whole** [one-action] Medium, 2d12+4 bludgeoning, Rupture 22
+
+    **Ranged** [one-action] rock +19 (brutal, range increment 90 feet), **Damage** 2d8+9 bludgeoning

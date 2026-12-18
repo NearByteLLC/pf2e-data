@@ -1,0 +1,81 @@
+# Player Core 2 pp. 149-152. Sets the sorcerer's spellcasting tradition to occult, trains the two bloodline skills,
+# grants the sorcerous gift spells (each at its rank: the cantrip and 1st-rank spell at 1st level, the others at the
+# level the sorcerer first casts that rank), the initial bloodline spell as a focus spell, and the blood magic effect.
+# The introductory paragraph is left out. The gift cantrip is a one-answer cantrip choice, because a granted cantrip
+# joins the known spells and cannot be heightened; the source adds the answer to its cantrips and heightens it. Not
+# declared: the blood magic effect (Retributive Spite): it deals damage to the first creature that damages the sorcerer
+# before the end of the next turn, and gives temporary Hit Points at the start of that turn when none did, and nothing
+# the content grammar names reads damage taken over a span of turns and then chooses between two outcomes.
+id: hag-bloodline
+choices:
+- name: bloodlineCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - daze
+grants:
+- kind: proficiency
+  value: deception
+- kind: proficiency
+  value: occultism
+- kind: spell
+  value: illusory-disguise
+- kind: spell
+  value: stupefy
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: blindness
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: outcasts-curse
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: mariners-curse
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: cursed-metamorphosis
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: warp-mind
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: quandary
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: phantasmagoria
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: jealous-hex
+- kind: feature
+  value: blood-magic-hag
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: occult
+presentation:
+  name: Hag
+  slug: hag-bloodline
+  description: |-
+    **Tradition** occult; **Bloodline Skills** Deception, Occultism
+
+    **Sorcerous Gifts** cantrip: *daze*; 1st: *illusory disguise*; 2nd: *stupefy*; 3rd: *blindness*; 4th: *outcast’s curse*; 5th: *mariner’s curse*; 6th: *cursed metamorphosis*; 7th: *warp mind*; 8th: *quandary*; 9th: *phantasmagoria*
+
+    **Bloodline Spells** initial: *jealous hex*; advanced: *horrific visage*; greater: *you’re mine*
+
+    **Blood Magic—Retributive Spite** Malice and acrimony take physical form around you. You deal 4 mental damage per spell rank (basic Will save) to the first creature that deals damage to you before the end of your next turn; if no creature damages you in that time, you consume that spite to gain temporary Hit Points at the beginning of your next turn equal to the spell’s rank. These temporary Hit Points last until the beginning of your following turn.

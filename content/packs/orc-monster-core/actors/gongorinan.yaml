@@ -1,0 +1,161 @@
+# generated
+# Monster Core p. 281. Printed statistics; what no member carries is in the description as the printed line.
+id: gongorinan
+level: 11
+traits:
+- uncommon
+- fiend
+- qlippoth
+- unholy
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 7
+  intelligence: 1
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 20
+  armorClass: 31
+  fortitude: 24
+  reflex: 21
+  will: 20
+  acrobatics: 23
+  athletics: 23
+  intimidation: 21
+  stealth: 21
+speedFeet: 40
+speeds:
+  climb: 40
+  fly: 40
+maximumHitPoints: 205
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- chthonian
+immunities:
+- condition: controlled
+- effectTrait: fear
+resistances:
+- type: mental
+  value: 10
+- type: bludgeoning
+  value: 10
+  except:
+  - cold-iron
+- type: piercing
+  value: 10
+  except:
+  - cold-iron
+- type: slashing
+  value: 10
+  except:
+  - cold-iron
+strikes:
+- key: club
+  attackModifier: 24
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  riders:
+  - gongorinan-reject-tools
+- key: pincer
+  attackModifier: 23
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - magical
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - grab
+- key: tentacle
+  attackModifier: 23
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - magical
+- key: stinger
+  attackModifier: 23
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - magical
+  riders:
+  - gongorinan-gongorinan-venom
+grants:
+- kind: action
+  value: gongorinan-disquieting-display
+- kind: action
+  value: gongorinan-gongorinan-venom
+- kind: action
+  value: gongorinan-painful-limbs
+- kind: action
+  value: gongorinan-reject-tools
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 30
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cursed-metamorphosis
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: petrify
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: one-with-stone
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: constant
+presentation:
+  name: Gongorinan
+  slug: gongorinan
+  description: |-
+    **Items** +1 striking club
+
+    **Speed** unfettered movement

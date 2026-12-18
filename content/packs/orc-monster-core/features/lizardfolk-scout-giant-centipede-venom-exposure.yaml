@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 227. Lizardfolk Scout: exposes a creature its Strike damages.
+id: lizardfolk-scout-giant-centipede-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: lizardfolk-scout-giant-centipede-venom
+effects:
+- kind: applyAffliction
+  affliction: lizardfolk-scout-giant-centipede-venom-affliction
+  recipient: target
+presentation:
+  name: Giant Centipede Venom
+  slug: lizardfolk-scout-giant-centipede-venom-exposure

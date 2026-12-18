@@ -1,0 +1,26 @@
+# Player Core p. 79. Lawbringer's second part: a success on a save against an emotion effect becomes a critical
+# success.
+id: lawbringer-success
+level: 0
+traits:
+- nephilim
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - emotion
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Lawbringer (Success)
+  slug: lawbringer-success
+  description: |-
+    If you roll a success on a save against an emotion effect, you get a critical success instead.

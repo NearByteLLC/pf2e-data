@@ -1,0 +1,34 @@
+# Player Core 2 p. 205. Steel Yourself!: one ally in the marshal's aura gains a +2 circumstance bonus to Fortitude saves
+# until the start of the marshal's next turn. The target is chosen among the creatures the marshal's aura holds. Not
+# declared: the temporary Hit Points equal to the Charisma modifier (a temporary Hit Points amount must be provably
+# positive, and a Charisma modifier of 0 or less grants none), and that both benefits end at the start of the next turn
+# for the temporary Hit Points.
+id: steel-yourself-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- auditory
+- emotion
+- mental
+target:
+  kind: ally
+  count: 1
+  where:
+    kind: withinAura
+    aura: marshals-aura
+    creature: candidate
+effects:
+- kind: lasting
+  duration:
+    kind: untilStartOfTurn
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: circumstance
+    value: 2
+presentation:
+  name: Steel Yourself!
+  slug: steel-yourself-action
+  description: |-
+    Choose one ally in your marshal’s aura. The ally gains temporary Hit Points equal to your Charisma modifier and a +2 circumstance bonus to Fortitude saves. Both benefits last until the start of your next turn.

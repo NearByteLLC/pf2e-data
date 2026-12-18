@@ -1,0 +1,42 @@
+# Player Core p. 348. Carried for spell lists, builds, and its stat-block text: the cast reports `paralyze` to the host,
+# which runs the spell.
+id: paralyze
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- incapacitation
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: paralyze
+presentation:
+  name: Paralyze
+  slug: paralyze
+  description: |-
+    **Duration** varies
+
+    You block the target’s motor impulses before they can leave its mind, freezing the target in place. The target must attempt a Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is stunned 1.
+
+    **Failure** The target is paralyzed for 1 round.
+
+    **Critical Failure** The target is paralyzed for 4 rounds. At the end of each of its turns, it can attempt a new Will save to reduce the remaining duration by 1 round, or end it entirely on a critical success.
+
+    **Heightened (7th)** You can target up to 10 creatures.

@@ -1,0 +1,55 @@
+# Player Core 2 p. 291. Arsenic: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies. Not declared: that the sickened condition cannot be reduced while the poison lasts.
+id: arsenic-affliction
+level: 1
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 18
+onset:
+  kind: minutes
+  amount: 10
+maximumDuration:
+  kind: minutes
+  amount: 5
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 4
+    damageType: poison
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: sickened
+    value: 2
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: sickened
+    value: 3
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Arsenic
+  slug: arsenic-affliction

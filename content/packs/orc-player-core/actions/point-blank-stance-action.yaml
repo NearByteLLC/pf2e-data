@@ -1,0 +1,47 @@
+# Player Core p. 140. A stance: no volley penalty, and +2 circumstance damage with a ranged weapon that has no volley
+# range against a target in its first range increment. Wielding a ranged weapon gates entry only and is not upkeep, so
+# a thrown ranged weapon leaving the hand does not end the stance.
+id: point-blank-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- fighter
+- stance
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 1
+  type: ranged
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+effects:
+- kind: modify
+  fact: volleyPenalty
+  mode: atMost
+  value: 0
+- kind: modify
+  fact: damage
+  type: circumstance
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: ranged
+    - kind: strikeSource
+      is: weapon
+    - kind: strikeVolley
+      is: false
+    - kind: strikeRangeIncrement
+      atMost: 1
+presentation:
+  name: Point Blank Stance
+  slug: point-blank-stance-action
+  description: |-
+    **Requirements** You are wielding a ranged weapon.
+
+    You take aim to pick off nearby enemies quickly. When using a ranged volley weapon while you are in this stance, you don’t take the penalty to your attack rolls from the volley trait. When using a ranged weapon that doesn’t have the volley trait, you gain a +2 circumstance bonus to damage rolls on attacks against targets within the weapon’s first range increment.

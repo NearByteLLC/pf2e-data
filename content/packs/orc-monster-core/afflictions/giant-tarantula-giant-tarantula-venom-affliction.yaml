@@ -1,0 +1,78 @@
+# generated
+# Monster Core p. 321. Giant Tarantula.
+id: giant-tarantula-giant-tarantula-venom-affliction
+level: 6
+traits:
+- poison
+save: fortitude
+dc: 23
+maximumDuration:
+  kind: rounds
+  amount: 8
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 10
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 12
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Giant Tarantula Venom
+  slug: giant-tarantula-giant-tarantula-venom-affliction

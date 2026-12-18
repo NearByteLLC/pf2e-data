@@ -1,0 +1,28 @@
+# Player Core p. 360. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-entity` to the
+# host, which runs the spell.
+id: summon-entity
+rank: 5
+traditions:
+- occult
+traits:
+- concentrate
+- manipulate
+- summon
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-entity
+presentation:
+  name: Summon Entity
+  slug: summon-entity
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You summon a creature that has the aberration trait and whose level is 5 or lower to fight for you.
+
+    **Heightened** As listed in the summon trait.

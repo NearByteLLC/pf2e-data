@@ -1,0 +1,46 @@
+# Player Core 2 p. 127. Grants the one 9th-rank qi spell chosen, embrace nothingness or qi form, as a focus spell of the
+# qi spells source. Not declared: selecting the feat more than once (a grant of a chosen spell into a named source
+# cannot be written for a repeatable feat) and another qi spell of that rank you have access to, which the host applies.
+id: grandmaster-qi-spells
+level: 18
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: qi-spells
+choices:
+- name: grandmasterQiSpell
+  kind: spell
+  count: 1
+  options:
+  - embrace-nothingness
+  - qi-form
+grants:
+- kind: spell
+  value: embrace-nothingness
+  source: qi-spells
+  when:
+    kind: choice
+    name: grandmasterQiSpell
+    is: embrace-nothingness
+- kind: spell
+  value: qi-form
+  source: qi-spells
+  when:
+    kind: choice
+    name: grandmasterQiSpell
+    is: qi-form
+category: class
+presentation:
+  name: Grandmaster Qi Spells
+  slug: grandmaster-qi-spells
+  description: |-
+    You have unlocked a qi technique achievable only by those who attain complete mastery of both their body and their spirit. You gain *embrace nothingness, qi form*, or another 9th-rank qi spell you have access to.
+
+    **Special** You can select this feat more than once, choosing a different spell each time.

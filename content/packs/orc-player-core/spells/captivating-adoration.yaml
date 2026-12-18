@@ -1,0 +1,47 @@
+# Player Core p. 378. Carried for spell lists, builds, and its stat-block text: the cast reports `captivating-adoration`
+# to the host, which runs the spell.
+id: captivating-adoration
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- aura
+- cleric
+- concentrate
+- emotion
+- focus
+- manipulate
+- mental
+- visual
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 15
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: captivating-adoration
+presentation:
+  name: Captivating Adoration
+  slug: captivating-adoration
+  description: |-
+    You become intensely entrancing, and creatures are distracted by you as long as they remain within the area. You can exclude any creatures you choose from the effects. If a creature is in the aura when you Cast the Spell or when it enters the aura for the first time, it must attempt a Will saving throw. If a creature leaves and reenters, it uses the results of its original save.
+
+    **Critical Success** The creature is unaffected and temporarily immune for 1 hour.
+
+    **Success** The creature is fascinated with you for its next action, then is temporarily immune for 1 hour.
+
+    **Failure** The creature is fascinated with you.
+
+    **Critical Failure** The creature is fascinated with you, and its attitude toward you improves by one step.
+
+    **Heightened (+1)** Increase the size of the emanation by 15 feet.

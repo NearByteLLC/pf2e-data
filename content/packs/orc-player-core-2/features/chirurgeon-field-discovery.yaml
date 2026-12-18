@@ -1,0 +1,39 @@
+# Player Core 2 p. 61. When a creature uses an elixir with the healing trait that the chirurgeon created (an item
+# activated whose labels include elixir and healing and whose recorded creator is the chirurgeon, who need not be the
+# one drinking), that creature gains temporary Hit Points equal to the chirurgeon’s Intelligence modifier for 1
+# minute. The engine refuses a grant that could be 0, so the amount is at least 1, which differs from the printed
+# minimum of 0 only for an Intelligence modifier of 0 or less. Not declared: that the creature drinks it (any
+# activation counts) and that the item is infused (a created item is, by its mark).
+id: chirurgeon-field-discovery
+level: 5
+traits:
+- alchemist
+trigger:
+  event: itemActivated
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventItemLabel
+      any:
+      - elixir
+    - kind: eventItemLabel
+      any:
+      - healing
+    - kind: eventItemCreator
+      is: self
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: temporaryHitPoints
+  recipient: target
+  amount:
+    of:
+      attribute: intelligence
+    minimum: 1
+presentation:
+  name: Chirurgeon Field Discovery
+  slug: chirurgeon-field-discovery
+  description: |-
+    Your medicinal elixirs are quite fortifying. When a creature drinks an infused elixir with the healing trait that you have created, that creature gains a number of temporary Hit Points equal to your Intelligence modifier (minimum 0); these temporary Hit Points last for 1 minute.

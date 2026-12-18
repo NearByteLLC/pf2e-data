@@ -1,0 +1,112 @@
+# generated
+# Monster Core p. 36. Printed statistics; what no member carries is in the description as the printed line.
+id: bandersnatch
+level: 17
+size: gargantuan
+traits:
+- rare
+- beast
+- tane
+attributes:
+  strength: 9
+  dexterity: 6
+  constitution: 6
+  intelligence: -4
+  wisdom: 6
+  charisma: 6
+statistics:
+  perception: 30
+  armorClass: 41
+  fortitude: 32
+  reflex: 30
+  will: 27
+  acrobatics: 30
+  athletics: 33
+  intimidation: 32
+  stealth: 32
+  survival: 28
+speedFeet: 50
+speeds:
+  climb: 20
+maximumHitPoints: 335
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: precise
+  rangeFeet: 120
+immunities:
+- condition: confused
+strikes:
+- key: jaws
+  attackModifier: 34
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 19
+  traits:
+  - magical
+- key: claw
+  attackModifier: 34
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 19
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 34
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 4
+  damageType: piercing
+  damageModifier: 19
+  traits:
+  - fatal: d8
+  - magical
+  riders:
+  - bandersnatch-pain
+- key: quill
+  attackModifier: 30
+  rangeIncrementFeet: 100
+  damage:
+    count: 3
+    sides: 4
+  damageType: piercing
+  damageModifier: 19
+  riders:
+  - bandersnatch-pain
+grants:
+- kind: feature
+  value: bandersnatch-planar-acclimation
+- kind: feature
+  value: bandersnatch-confusing-gaze
+- kind: feature
+  value: bandersnatch-quick-recovery
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: bandersnatch-focus-gaze
+- kind: action
+  value: bandersnatch-frumious-charge
+- kind: action
+  value: bandersnatch-pain
+- kind: feature
+  value: bandersnatch-relentless-tracker
+- kind: feature
+  value: saves-vs-magic-status-1
+presentation:
+  name: Bandersnatch
+  slug: bandersnatch
+  description: |-
+    **HP** fast healing 15
+
+    **Reactive Strike** [reaction] tail only.
+
+    **Ranged** [one-action] quill +30 (range increment 100 feet), **Damage** 3d4+19 piercing plus Pain

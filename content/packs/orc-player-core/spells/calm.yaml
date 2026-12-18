@@ -1,0 +1,43 @@
+# Player Core p. 319. Carried for spell lists, builds, and its stat-block text: the cast reports `calm` to the host,
+# which runs the spell.
+id: calm
+rank: 2
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- emotion
+- incapacitation
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 10
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: calm
+presentation:
+  name: Calm
+  slug: calm
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You forcibly calm creatures in the area, soothing them into a nonviolent state; each creature must attempt a Will save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** Calming urges impose a –1 status penalty to the creature’s attack rolls.
+
+    **Failure** Any emotion effects that would affect the creature are suppressed and the creature can’t use hostile actions. If the target is subject to hostility from any other creature, it ceases to be affected by *calm*.
+
+    **Critical Failure** As failure, but hostility doesn’t end the effect.

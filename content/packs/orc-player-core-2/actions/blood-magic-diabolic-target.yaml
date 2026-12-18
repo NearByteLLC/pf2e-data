@@ -1,0 +1,44 @@
+# Player Core 2 p. 150. Tongue of Flame, one choice of the diabolic bloodline’s blood magic effect: 1 fire damage per
+# spell rank to a target. A free action offered to the sorcerer after Casting a Spell that is a sorcerous gift spell
+# cast from a spell slot or a bloodline spell cast with a Focus Point, for each target the spell hit or that failed
+# its saving throw. The effect is offered after the cast and not chosen before the spell resolves.
+id: blood-magic-diabolic-target
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSpell
+      where:
+        kind: any
+        requirements:
+        - kind: all
+          requirements:
+          - kind: spellCastFrom
+            is: slot
+          - kind: spellIn
+            spells: [charm, floating-flame, enthrall, suggestion, wave-of-despair, truesight, divine-decree, divine-inspiration, falling-stars]
+        - kind: all
+          requirements:
+          - kind: spellCastFrom
+            is: focus
+          - kind: spellIn
+            spells: [diabolic-edict, embrace-the-pit, hellfire-plume]
+    - kind: eventSpellOutcome
+      in: [hit, failedSave]
+target:
+  kind: enemy
+  count: 1
+effects:
+- kind: damage
+  damage:
+    flat:
+      of: eventRank
+      minimum: 1
+  damageType: fire
+presentation:
+  name: Blood Magic—Tongue of Flame (Target)
+  slug: blood-magic-diabolic-target

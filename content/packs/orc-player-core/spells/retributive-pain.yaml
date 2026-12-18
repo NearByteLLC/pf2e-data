@@ -1,0 +1,39 @@
+# Player Core p. 378. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `retributive-pain` to the host, which runs the spell.
+id: retributive-pain
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+- mental
+- nonlethal
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: damageTaken
+    timing: before
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: retributive-pain
+presentation:
+  name: Retributive Pain
+  slug: retributive-pain
+  description: |-
+    **Targets** the triggering creature
+
+    **Trigger** A creature in range damages you.
+
+    You vengefully reflect your pain upon your tormentor. The target takes mental damage equal to half the triggering damage.

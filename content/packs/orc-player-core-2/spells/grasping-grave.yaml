@@ -1,0 +1,43 @@
+# Player Core 2 p. 265. Carried for spell lists, builds, and its stat-block text: the cast reports `grasping-grave` to
+# the host, which runs the spell.
+id: grasping-grave
+rank: 5
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- sorcerer
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: grasping-grave
+presentation:
+  name: Grasping Grave
+  slug: grasping-grave
+  description: |-
+    **Area** 20-foot radius on the ground
+
+    Hundreds of skeletal arms erupt from the ground in the area, clawing at creatures within and attempting to hold them in place. The skeletal arms deal 6d6 slashing damage. Each creature in the area must attempt a Reflex save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and a –10-foot circumstance penalty to its Speeds for 1 round.
+
+    **Critical Failure** The creature takes double damage and is immobilized for 1 round or until it Escapes.
+
+    **Heightened (+1)** The damage increases by 2d6.

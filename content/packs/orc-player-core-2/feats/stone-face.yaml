@@ -1,0 +1,31 @@
+# Player Core 2 p. 14. The +1 circumstance bonus to saves against fear effects is this feat’s before-save binding; the
+# granted stone-face-demoralize feature adds +2 to the Will DC under the demoralize tag. Not declared: the bonus against
+# Intimidation skill actions other than Demoralize, which declare no check tag.
+id: stone-face
+level: 1
+traits:
+- hobgoblin
+prerequisites:
+- kind: trait
+  trait: hobgoblin
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - fear
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: feature
+  value: stone-face-demoralize
+category: ancestry
+presentation:
+  name: Stone Face
+  slug: stone-face
+  description: |-
+    You’ve mastered the art of composure, even in the face of fear. You gain a +1 circumstance bonus to saves against effects with the fear trait and a +2 circumstance bonus to your Will DC against Intimidation skill actions, such as Demoralize.

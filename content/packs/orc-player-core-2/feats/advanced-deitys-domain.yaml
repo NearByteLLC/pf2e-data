@@ -1,0 +1,30 @@
+# Player Core 2 p. 96. The domain choice applies advancedSpell and lists only the domain answered on Deity's Domain
+# (domainList answerOf), so it is the advanced spell of the domain chosen there. The spell goes to the champion class
+# source (a devotion spell); the routing limit through the dedication is the same as Deity's Domain.
+id: advanced-deitys-domain
+level: 8
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+- kind: feat
+  feat: deitys-domain
+choices:
+- name: domain
+  kind: domain
+  applies: advancedSpell
+  domainList:
+    answerOf:
+      option: deitys-domain
+      choice: domain
+category: class
+presentation:
+  name: Advanced Deity’s Domain
+  slug: advanced-deitys-domain
+  description: |-
+    Through your conviction, you have glimpsed the deeper secrets of your deity’s domain. You gain an advanced domain spell from the domain you chose with Deity’s Domain as a devotion spell.

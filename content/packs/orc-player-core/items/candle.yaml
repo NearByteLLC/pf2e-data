@@ -1,0 +1,24 @@
+# Player Core p. 291. The Price is for ten candles. A lit candle sheds dim light only; the 8-hour burn time is the host's.
+id: candle
+category: gear
+level: 0
+price:
+  copper: 1
+bulk: '-'
+usage:
+  kind: held
+  hands: 1
+light:
+  dimRadiusFeet: 10
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  toggleLight: true
+presentation:
+  name: Candle (10)
+  slug: candle
+  description: |-
+    A lit candle sheds dim light in a 10-foot radius for 8 hours.

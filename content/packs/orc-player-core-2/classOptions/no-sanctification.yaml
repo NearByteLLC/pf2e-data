@@ -1,0 +1,16 @@
+# Player Core 2 p. 88. Neither holy nor unholy: for a deity whose sanctification is none (or lets the character choose);
+# the character then chooses only options that need neither trait. The book prints no entry of its own for it, so no
+# stat-block text is carried.
+id: no-sanctification
+prerequisites:
+- kind: any
+  requirements:
+  - kind: sanctification
+    sanctification: none
+  - kind: sanctification
+    sanctification: choice
+class: champion
+choice: sanctification
+presentation:
+  name: Neither Holy nor Unholy
+  slug: no-sanctification

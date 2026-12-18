@@ -1,0 +1,62 @@
+# Player Core 2 p. 110. Declares the precision damage on a Strike that did not use a stored Devise a Stratagem die
+# (`not` of `strikeStoredRoll`), as a flat amount equal to the number of strategic strike dice (3 at 10th level, 4 at 13th,
+# 5 at 17th), when the weapon or unarmed attack is one Devise a Stratagem lets take Intelligence. A Strike that used the
+# stored die and added Intelligence gets Strategic Strike's dice instead, so the two never apply together. The condition stays
+# "no stored Devise a Stratagem die" because the book prints "any Strike for which you didn't Devise a Stratagem": a Strike
+# that did use the die but kept a higher Strength or Dexterity did Devise a Stratagem, so it gets neither feature. Not declared: the prerequisite
+# strategic strike, which is a class feature and not a feat (the prerequisite keeps the investigator class or its
+# dedication, as before). Its rule is a Strike with no Devise a Stratagem, so it does not depend on whether a stratagem's
+# Intelligence substitution applied (see strategic-strike).
+id: ongoing-strategy
+level: 10
+traits:
+- investigator
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: investigator
+  - kind: feat
+    feat: investigator-dedication
+effects:
+- kind: grantStrikeDamage
+  flat:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 5
+      value: 2
+    - from: 9
+      value: 3
+    - from: 13
+      value: 4
+    - from: 17
+      value: 5
+    otherwise: 1
+  category: precision
+  where:
+    kind: all
+    requirements:
+    - kind: not
+      requirement:
+        kind: strikeStoredRoll
+        source: devise-a-stratagem-action
+    - kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: strikeMode
+          is: ranged
+        - kind: strikeThrown
+          is: false
+      - kind: strikeTrait
+        is: agile
+      - kind: strikeTrait
+        is: finesse
+category: class
+presentation:
+  name: Ongoing Strategy
+  slug: ongoing-strategy
+  description: |-
+    You’re constantly studying small aspects of everyone’s movements, even if you don’t have a stratagem in place ahead of time. On any Strike for which you didn’t Devise a Stratagem, you still deal precision damage equal to your number of strategic strike damage dice so long as the weapon or unarmed attack you used is one that would have let you use your Intelligence modifier had you Devised a Stratagem.

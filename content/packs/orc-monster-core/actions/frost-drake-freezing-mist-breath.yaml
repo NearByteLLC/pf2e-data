@@ -1,0 +1,33 @@
+# generated
+# Monster Core p. 132. Frost Drake: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: frost-drake-freezing-mist-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- cold
+- primal
+area:
+  kind: burst
+  sizeFeet: 20
+rangeFeet: 60
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 6
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 25
+  basic: true
+  damage:
+  - damageType: cold
+    damage:
+      count: 8
+      sides: 6
+presentation:
+  name: Freezing Mist Breath
+  slug: frost-drake-freezing-mist-breath
+  description: |-
+    The frost drake spits a ball of liquid up to 60 feet that explodes into a 20-foot-burst cloud of freezing mist. Those in the burst take 8d6 cold damage (DC 25 basic Reflex save). The frost drake can’t use Freezing Mist Breath again for 1d6 rounds, during which the mist cakes all surfaces in the area with a sheet of slippery ice that turns the area into difficult terrain.

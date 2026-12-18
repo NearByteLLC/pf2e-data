@@ -1,0 +1,22 @@
+# Player Core 2 p. 19. Grants the Battle Cry skill feat, waiving its prerequisites. Not declared: dropping the penalty
+# to Demoralize a creature that does not understand your language, which this pack’s Demoralize leaves to the host.
+id: laughing-kholo
+level: 9
+traits:
+- kholo
+prerequisites:
+- kind: trait
+  trait: kholo
+- kind: training
+  statistic: intimidation
+  rank: master
+grants:
+- kind: feat
+  value: battle-cry
+  waivesPrerequisites: true
+category: ancestry
+presentation:
+  name: Laughing Kholo
+  slug: laughing-kholo
+  description: |-
+    Your sinister giggle is a sound of warning and threat. You gain the Battle Cry skill feat. You don’t take a penalty when you attempt to Demoralize a creature that doesn’t understand your language.

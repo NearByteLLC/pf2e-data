@@ -1,0 +1,22 @@
+# Player Core p. 156. Hunt Prey as a free action when it is the first action of the ranger's turn: the turn-start window
+# runs the Hunt Prey action and asks for its target.
+id: swift-prey-action
+cost:
+  kind: free
+traits:
+- ranger
+trigger:
+  event: turnStart
+  timing: after
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: hunt-prey-action
+    targets:
+    - kind: chosen
+presentation:
+  name: Swift Prey
+  slug: swift-prey-action
+  description: |-
+    You size up your prey with a glance. You can use Hunt Prey as a free action if it’s your first action of your turn.

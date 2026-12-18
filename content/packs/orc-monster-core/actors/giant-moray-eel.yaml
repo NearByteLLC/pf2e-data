@@ -1,0 +1,73 @@
+# generated
+# Monster Core p. 138. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-moray-eel
+level: 5
+size: large
+traits:
+- animal
+- aquatic
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 11
+  armorClass: 21
+  fortitude: 14
+  reflex: 13
+  will: 9
+  acrobatics: 9
+  athletics: 13
+  stealth: 13
+speedFeet: 10
+speeds:
+  swim: 40
+maximumHitPoints: 65
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+resistances:
+- type: bludgeoning
+  value: 5
+- type: piercing
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 15
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  riders:
+  - grab
+grants:
+- kind: action
+  value: giant-moray-eel-ambush
+- kind: action
+  value: giant-moray-eel-pharyngeal-jaws
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 6
+        flat: 6
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Moray Eel
+  slug: giant-moray-eel
+  description: |-
+    **Swallow Whole** [one-action] Small, 1d6+6 bludgeoning, Rupture 12

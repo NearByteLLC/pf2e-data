@@ -1,0 +1,74 @@
+# generated
+# Monster Core p. 149. Printed statistics; what no member carries is in the description as the printed line.
+id: elemental-tsunami
+level: 11
+size: huge
+traits:
+- aquatic
+- elemental
+- water
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 6
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 22
+  armorClass: 31
+  fortitude: 21
+  reflex: 22
+  will: 19
+  athletics: 23
+  stealth: 23
+speedFeet: 35
+speeds:
+  swim: 100
+maximumHitPoints: 195
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: water-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: fire
+  value: 10
+strikes:
+- key: wave
+  attackModifier: 24
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 12
+  riders:
+  - push
+  - pull
+grants:
+- kind: feature
+  value: elemental-tsunami-waterbound
+- kind: feature
+  value: elemental-tsunami-vortex
+- kind: action
+  value: elemental-tsunami-drench
+- kind: action
+  value: elemental-tsunami-surge
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+- kind: action
+  value: pull
+  parameters:
+    distance: 10
+presentation:
+  name: Elemental Tsunami
+  slug: elemental-tsunami

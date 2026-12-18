@@ -1,0 +1,34 @@
+# Player Core p. 87. Terrain Expertise's terrain is fixed to underground by the grant's answers.
+id: miner
+choices:
+- name: minerBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - strength
+  - wisdom
+- name: minerFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+grants:
+- kind: feat
+  value: terrain-expertise
+  answers:
+    terrainExpertiseTerrain:
+    - underground
+boosts: []
+skills:
+- survival
+lore:
+- Mining
+presentation:
+  name: Miner
+  slug: miner
+  description: |-
+    You earned a living wrenching precious minerals from the lightless depths of the earth. Adventuring might have seemed lucrative or glamorous compared to this backbreaking labor—and if you have to head back underground, this time you plan to do so armed with a real weapon instead of a miner’s pick.
+
+    Choose two attribute boosts. One must be to Strength or Wisdom, and one is a free attribute boost.
+
+    You’re trained in the Survival skill and the Mining Lore skill. You gain the Terrain Expertise skill feat with underground terrain.

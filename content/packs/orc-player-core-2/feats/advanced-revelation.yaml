@@ -1,0 +1,61 @@
+# Player Core 2 p. 140. Grants the advanced revelation spell of the mystery chosen, as a focus spell of the class
+# source: each grant reads the build's mystery. Its prerequisite (the initial revelation spell) is every oracle's, and
+# the oracle prerequisite stands for it.
+id: advanced-revelation
+level: 6
+traits:
+- oracle
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+grants:
+- kind: spell
+  value: ancestral-defense
+  when:
+    kind: classOption
+    classOption: ancestors-mystery
+- kind: spell
+  value: battlefield-persistence
+  when:
+    kind: classOption
+    classOption: battle-mystery
+- kind: spell
+  value: armor-of-bones
+  when:
+    kind: classOption
+    classOption: bones-mystery
+- kind: spell
+  value: interstellar-void
+  when:
+    kind: classOption
+    classOption: cosmos-mystery
+- kind: spell
+  value: whirling-flames
+  when:
+    kind: classOption
+    classOption: flames-mystery
+- kind: spell
+  value: delay-affliction
+  when:
+    kind: classOption
+    classOption: life-mystery
+- kind: spell
+  value: access-lore
+  when:
+    kind: classOption
+    classOption: lore-mystery
+- kind: spell
+  value: thunderburst
+  when:
+    kind: classOption
+    classOption: tempest-mystery
+category: class
+presentation:
+  name: Advanced Revelation
+  slug: advanced-revelation
+  description: |-
+    Divine power reveals greater mysteries to you. You learn the advanced revelation spell associated with your mystery.

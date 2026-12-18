@@ -1,0 +1,73 @@
+# generated
+# Monster Core p. 139. Printed statistics; what no member carries is in the description as the printed line.
+id: elananx
+level: 6
+traits:
+- fey
+- fire
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 2
+  intelligence: -3
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 12
+  reflex: 16
+  will: 12
+  acrobatics: 14
+  athletics: 14
+  survival: 14
+speedFeet: 30
+maximumHitPoints: 95
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+speaks: false
+immunities:
+- fire
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: jaws
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+grants:
+- kind: action
+  value: elananx-cinder-dispersal
+- kind: feature
+  value: elananx-pack-attack
+- kind: action
+  value: elananx-pounce
+presentation:
+  name: Elananx
+  slug: elananx
+  description: |-
+    **Skills** Survival +14 (+17 to Track)

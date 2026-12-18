@@ -1,0 +1,17 @@
+# Player Core 2 p. 26. Gecko's Grip's passive half: a cliffscale lizardfolk has a climb Speed of at least 15 feet.
+id: geckos-grip-cliffscale
+level: 0
+traits:
+- lizardfolk
+effects:
+- kind: modify
+  fact: speed
+  key: climb
+  mode: atLeast
+  value: 15
+  when:
+    kind: heritage
+    heritage: cliffscale-lizardfolk
+presentation:
+  name: Gecko's Grip (Cliffscale)
+  slug: geckos-grip-cliffscale

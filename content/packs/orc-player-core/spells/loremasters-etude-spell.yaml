@@ -1,0 +1,37 @@
+# Player Core p. 371. A free cast before a check of the caster's or of an ally within 30 feet: the check is rolled twice
+# and the higher result kept. Not declared: that the check is a skill check to Recall Knowledge.
+id: loremasters-etude-spell
+rank: 1
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- composition
+- focus
+- fortune
+- manipulate
+cast:
+  cost:
+    kind: free
+  trigger:
+    event: check
+    timing: before
+    filter:
+      kind: eventSource
+      is: ally
+rangeFeet: 30
+effects:
+- kind: fortune
+presentation:
+  name: Loremaster’s Etude
+  slug: loremasters-etude-spell
+  description: |-
+    **Targets** you or the triggering ally
+
+    **Muse** enigma
+
+    **Trigger** You or an ally within range attempts a skill check to Recall Knowledge
+
+    You call upon your muse’s deep mysteries, granting the target a greater ability to think and recall information. Roll the triggering Recall Knowledge skill check twice and use the higher result.

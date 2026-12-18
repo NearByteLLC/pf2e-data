@@ -1,0 +1,68 @@
+# generated
+# Monster Core p. 332. Printed statistics; what no member carries is in the description as the printed line.
+id: sprigjack
+level: -1
+size: tiny
+traits:
+- fey
+- plant
+- wood
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 2
+  intelligence: -1
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 5
+  armorClass: 15
+  fortitude: 5
+  reflex: 7
+  will: 3
+  acrobatics: 5
+  nature: 3
+  stealth: 5
+speedFeet: 25
+maximumHitPoints: 10
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+weaknesses:
+- group: axe
+  value: 2
+- type: fire
+  value: 2
+strikes:
+- key: claw
+  attackModifier: 7
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+- key: splinter
+  attackModifier: 7
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+grants:
+- kind: action
+  value: sprigjack-bramble-jump
+presentation:
+  name: Sprigjack
+  slug: sprigjack
+  description: |-
+    **Ranged** [one-action] splinter +7 (range increment 30 feet), **Damage** 1d4 piercing

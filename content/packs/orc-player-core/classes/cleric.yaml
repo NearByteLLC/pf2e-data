@@ -1,0 +1,199 @@
+# Player Core p. 109. A divine prepared caster whose deity choice is answered by a game pack's pantheon; this pack carries none, so a build
+# made from it alone reports the unmet deity choice. Not declared: the deity's skill, favored weapon, and spells, and the
+# divine font's slots.
+id: cleric
+traits:
+- cleric
+featTrait: cleric
+choices:
+- name: deity
+  kind: deity
+- name: clericSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 2
+    minimum: 2
+  applies: training
+hitPoints: 8
+keyAttribute:
+- wisdom
+proficiencies:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: expert
+- statistic: religion
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - cleric-spellcasting
+  - divine-font
+- level: 5
+  features:
+  - perception-expertise
+- level: 9
+  features:
+  - resolute-faith
+- level: 11
+  features:
+  - reflex-expertise
+- level: 13
+  features:
+  - divine-defense
+  - weapon-specialization
+- level: 19
+  features:
+  - miraculous-spell
+proficiencyIncreases:
+- level: 5
+  statistic: perception
+  rank: expert
+- level: 9
+  statistic: will
+  rank: master
+- level: 11
+  statistic: reflex
+  rank: expert
+- level: 13
+  armorCategory: unarmored
+  rank: expert
+featSlots:
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: doctrine
+  level: 1
+spellcasting:
+  tradition: divine
+  type: prepared
+  keyAttribute: wisdom
+  proficiency: trained
+  slots:
+  - level: 1
+    rank: 1
+    count: 2
+  - level: 2
+    rank: 1
+    count: 3
+  - level: 3
+    rank: 2
+    count: 2
+  - level: 4
+    rank: 2
+    count: 3
+  - level: 5
+    rank: 3
+    count: 2
+  - level: 6
+    rank: 3
+    count: 3
+  - level: 7
+    rank: 4
+    count: 2
+  - level: 8
+    rank: 4
+    count: 3
+  - level: 9
+    rank: 5
+    count: 2
+  - level: 10
+    rank: 5
+    count: 3
+  - level: 11
+    rank: 6
+    count: 2
+  - level: 12
+    rank: 6
+    count: 3
+  - level: 13
+    rank: 7
+    count: 2
+  - level: 14
+    rank: 7
+    count: 3
+  - level: 15
+    rank: 8
+    count: 2
+  - level: 16
+    rank: 8
+    count: 3
+  - level: 17
+    rank: 9
+    count: 2
+  - level: 18
+    rank: 9
+    count: 3
+  cantrips:
+  - level: 1
+    count: 5
+  proficiencyIncreases:
+  - level: 7
+    rank: expert
+  - level: 15
+    rank: master
+  - level: 19
+    rank: legendary
+presentation:
+  name: Cleric
+  slug: cleric
+  description: |-
+    Deities work their will upon the world in infinite ways, and you serve as one of their most stalwart mortal servants. Blessed with divine magic, you live the ideals of your faith, adorn yourself with the symbols of your church, and train diligently to wield your deity’s favored weapon.

@@ -1,0 +1,18 @@
+id: darkness-area
+kind: terrain
+area:
+  kind: burst
+  sizeFeet: 20
+darkness:
+  darkvision:
+    of: castRank
+    steps:
+    - from: 4
+      value: concealed
+    otherwise: unaffected
+duration:
+  kind: minutes
+  amount: 1
+presentation:
+  name: Darkness Area
+  slug: darkness-area

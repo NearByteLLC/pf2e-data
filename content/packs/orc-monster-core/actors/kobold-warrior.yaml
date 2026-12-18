@@ -1,0 +1,93 @@
+# generated
+# Monster Core p. 210. Printed statistics; what no member carries is in the description as the printed line.
+id: kobold-warrior
+level: -1
+size: small
+traits:
+- humanoid
+- kobold
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: -1
+  intelligence: 0
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 3
+  armorClass: 16
+  fortitude: 3
+  reflex: 7
+  will: 3
+  acrobatics: 5
+  crafting: 2
+  stealth: 5
+speedFeet: 25
+maximumHitPoints: 7
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+- key: spear
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: stowed
+strikes:
+- key: spear
+  attackModifier: 3
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+- key: sling
+  attackModifier: 5
+  rangeIncrementFeet: 50
+  reload: 1
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - propulsive
+- key: spear-ranged
+  attackModifier: 5
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - thrown
+grants:
+- kind: action
+  value: kobold-warrior-scamper
+- kind: feature
+  value: kobold-warrior-sneak-attack
+presentation:
+  name: Kobold Warrior
+  slug: kobold-warrior
+  description: |-
+    **Items** sling (20 bullets)
+
+    **Ranged** [one-action] sling +5 (propulsive, range increment 50 feet, reload 1), **Damage** 1d4 bludgeoning

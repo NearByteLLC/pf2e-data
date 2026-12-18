@@ -1,0 +1,86 @@
+# generated
+# Monster Core p. 213. Printed statistics; what no member carries is in the description as the printed line.
+id: krooth
+level: 8
+size: large
+traits:
+- amphibious
+- animal
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 6
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 20
+  reflex: 17
+  will: 14
+  athletics: 18
+  stealth: 18
+  survival: 17
+speedFeet: 40
+speeds:
+  swim: 30
+maximumHitPoints: 150
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: jaws
+  attackModifier: 20
+  effectTraits:
+  - poison
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - deadly: d10
+  riders:
+  - krooth-poison-tooth
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+- key: tail
+  attackModifier: 20
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+grants:
+- kind: feature
+  value: krooth-pain-frenzy
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: aquatic-ambush
+- kind: action
+  value: krooth-poison-tooth
+- kind: feature
+  value: saves-vs-fear-status-4
+presentation:
+  name: Krooth
+  slug: krooth
+  description: |-
+    **Skills** Stealth +18 (+20 in water)
+
+    **Skills** Survival +17 (+20 to Track a bleeding creature)
+
+    **Reactive Strike** [reaction] Tail only.

@@ -1,0 +1,27 @@
+# Player Core 2 p. 18. Affliction Resistance’s second binding: a success on a save against a disease or poison becomes a
+# critical success.
+id: affliction-resistance-success
+level: 0
+traits:
+- kholo
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - disease
+      - poison
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Affliction Resistance (Success)
+  slug: affliction-resistance-success
+  description: |-
+    If you roll a success on a saving throw against a disease or poison, you get a critical success instead.

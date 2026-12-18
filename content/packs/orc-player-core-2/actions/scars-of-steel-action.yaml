@@ -1,0 +1,57 @@
+# Player Core 2 p. 78. The reaction of the Scars of Steel feat, once per day, usable while raging. Declares the resistance to
+# all damage against the triggering damage, the Constitution modifier plus half the level (at least 1: a resistance must
+# provably be at least 1, so a Constitution modifier of +0 or less, which would give less, gives at least 1), offered when an enemy
+# critically hits the character with an attack whose pending damage includes physical damage (`eventDegree` and
+# `eventDamageType` read the attack roll and the damage's types at the window before the damage, ADR 0321). Not declared:
+# that the resistance reaches only the attack's own damage and not its persistent damage (it applies to the pending damage
+# only, as every pending resistance does).
+id: scars-of-steel-action
+cost:
+  kind: reaction
+traits:
+- barbarian
+- rage
+frequency:
+  period: day
+requirements:
+- kind: activeEffect
+  group: rage
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: self
+    - kind: eventSource
+      is: enemy
+    - kind: eventDegree
+      in:
+      - criticalSuccess
+    - kind: eventDamageType
+      in:
+      - physical
+target:
+  kind: self
+  count: 1
+effects:
+- kind: modify
+  fact: resistance
+  key: all
+  mode: atLeast
+  value:
+    sum:
+    - of: level
+      every: 2
+    - attribute: constitution
+    minimum: 1
+presentation:
+  name: Scars of Steel
+  slug: scars-of-steel-action
+  description: |-
+    **Frequency** once per day
+
+    **Trigger** An opponent critically hits you with an attack that deals physical damage.
+
+    When you are struck with the mightiest of blows, you can flex your muscles to turn aside some of the damage. You gain resistance to the triggering attack equal to your Constitution modifier plus half your level.

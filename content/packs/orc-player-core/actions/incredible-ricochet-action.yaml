@@ -1,0 +1,30 @@
+# Player Core p. 149. A ranged weapon Strike against a creature the fighter attacked earlier this turn that ignores the
+# target's concealment and cover.
+id: incredible-ricochet-action
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: enemy
+  count: 1
+traits:
+- concentrate
+- fighter
+- press
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: ranged
+    targets:
+      kind: attackedThisTurn
+    ignoreConcealment: true
+    ignoreCover: true
+presentation:
+  name: Incredible Ricochet
+  slug: incredible-ricochet-action
+  description: |-
+    After your first shot singles out your opponent’s position, you direct another that ricochets around obstacles and strikes unerringly. Make a ranged weapon Strike against a creature you previously attacked this turn. You ignore the target’s concealed condition and all cover.

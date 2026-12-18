@@ -1,0 +1,50 @@
+# Monster Core p. 360. Parameters: `radius` (the listed feet) and `dc` (the listed DC). Declared: an aura of that radius
+# that asks a creature entering it or starting its turn in it for a Fortitude save; sickened 1 on a failure, and on a
+# critical failure also slowed 1 that ends when that sickened condition does. An aura's immunity is unconditional, so
+# the creature is immune to this monster's aura for 1 minute from the save, whatever its result. Left to the host: the
+# book's immunity, which starts only at a successful save or at recovery from the sickness and covers every stench aura,
+# not this monster's alone (a second monster's stench still asks for its own save).
+id: stench
+traits:
+- aura
+- olfactory
+parameters:
+- name: radius
+  kind: integer
+- name: dc
+  kind: dc
+aura:
+  radiusFeet:
+    parameter: radius
+  traits:
+  - olfactory
+  applies:
+  - enter
+  - startTurn
+  immunity:
+    kind: minutes
+    amount: 1
+  program:
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      dc:
+        parameter: dc
+      failure:
+      - kind: applyCondition
+        condition: sickened
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: sickened
+        value: 1
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        endsWhen:
+          conditionEnds: sickened
+presentation:
+  name: Stench
+  slug: stench
+  description: |-
+    A creature entering the aura or starting its turn in the area must succeed at a Fortitude save or become sickened 1 (plus slowed 1 as long as it’s sickened on a critical failure). A creature that succeeds at its save or recovers from being sickened is temporarily immune to all stench auras for 1 minute.

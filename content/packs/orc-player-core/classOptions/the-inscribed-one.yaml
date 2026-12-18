@@ -1,0 +1,26 @@
+# Player Core pp. 183-184. Sets the witch's spellcasting tradition to arcane, trains the patron skill, and grants the
+# lesson's hex. The description carries the patron's entries; the introductory paragraph, which names setting beings, is
+# left out. Also grants the spell the familiar learns with
+# the initial lesson, which the class's store prepares from without holding it. Not declared: the patron's familiar ability,
+# which the host applies.
+id: the-inscribed-one
+grants:
+- kind: proficiency
+  value: arcana
+- kind: spell
+  value: discern-secrets
+- kind: spell
+  value: runic-weapon
+class: witch
+choice: patron
+spellcasting:
+  tradition: arcane
+presentation:
+  name: The Inscribed One
+  slug: the-inscribed-one
+  description: |-
+    **Spell List** arcane; **Patron Skill** Arcana
+
+    **Lesson of Glyph’s Supremacy** Your patron teaches that the written word can accomplish so much more than it seems. You gain the *discern secrets* hex and your familiar learns *runic weapon*.
+
+    **Familiar of Flowing Script** Your familiar is covered in a pattern that looks similar to letters in an unknown language, one that seems to draw attention even as it eludes understanding. When you Cast or Sustain a hex, the letters begin to rapidly change, causing a distraction. Until the start of your next turn, your familiar can provide flanking for you and your allies as though it were able to attack and had a reach of 5 feet; this is a visual effect.

@@ -1,0 +1,90 @@
+# generated
+# Monster Core p. 248. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-octopus
+level: 8
+size: huge
+traits:
+- animal
+- aquatic
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: -4
+  wisdom: 3
+  charisma: -2
+statistics:
+  perception: 15
+  armorClass: 27
+  fortitude: 16
+  reflex: 17
+  will: 15
+  acrobatics: 17
+  athletics: 20
+  stealth: 17
+speedFeet: 15
+speeds:
+  swim: 40
+maximumHitPoints: 135
+senses:
+- kind: lowLightVision
+  acuity: precise
+resistances:
+- type: cold
+  value: 10
+strikes:
+- key: arm
+  attackModifier: 20
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  riders:
+  - grab
+- key: beak
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  riders:
+  - giant-octopus-giant-octopus-venom
+grants:
+- kind: feature
+  value: giant-octopus-compression
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 8
+        flat: 9
+    dc: 26
+- kind: action
+  value: giant-octopus-giant-octopus-venom
+- kind: action
+  value: giant-octopus-ink-cloud
+- kind: action
+  value: giant-octopus-jet
+- kind: action
+  value: giant-octopus-writhing-arms
+- kind: action
+  value: grab
+- kind: feature
+  value: giant-octopus-giant-octopus-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Octopus
+  slug: giant-octopus
+  description: |-
+    **Speed** compression
+
+    **Constrict** [one-action] 1d8+9 bludgeoning, DC 26

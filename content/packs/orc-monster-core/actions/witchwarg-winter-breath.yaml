@@ -1,0 +1,32 @@
+# generated
+# Monster Core p. 341. Witchwarg: the area, the damage, the basic save, and the recovery are declared.
+id: witchwarg-winter-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- cold
+- primal
+area:
+  kind: cone
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 23
+  basic: true
+  damage:
+  - damageType: cold
+    damage:
+      count: 5
+      sides: 8
+presentation:
+  name: Winter Breath
+  slug: witchwarg-winter-breath
+  description: |-
+    The witchwarg breathes a cloud of frost in a 15-foot cone that deals 5d8 cold damage (DC 23 basic Reflex save). The witchwarg can’t use Winter Breath again for 1d4 rounds.

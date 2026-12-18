@@ -1,0 +1,37 @@
+# Player Core p. 370. Carried for spell lists, builds, and its stat-block text: the cast reports `fatal-aria-spell` to
+# the host, which runs the spell.
+id: fatal-aria-spell
+rank: 10
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- composition
+- concentrate
+- death
+- emotion
+- focus
+- mental
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: fatal-aria-spell
+presentation:
+  name: Fatal Aria
+  slug: fatal-aria-spell
+  description: |-
+    You perform music so perfect that the target may die of joy or sorrow. Once targeted, the creature becomes temporarily immune for 1 minute. The effect of the spell depends on the target’s level and current Hit Points.
+
+    **16th or Lower** The target dies instantly.
+
+    **17th** If the target has 50 Hit Points or fewer, it dies instantly; otherwise, it drops to 0 Hit Points and becomes dying 1.
+
+    **18th or Higher** The target takes 50 damage. If this brings it to 0 Hit Points, it dies instantly.

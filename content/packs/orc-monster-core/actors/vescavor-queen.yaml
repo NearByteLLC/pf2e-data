@@ -1,0 +1,125 @@
+# generated
+# Monster Core p. 339. Printed statistics; what no member carries is in the description as the printed line.
+id: vescavor-queen
+level: 9
+size: large
+traits:
+- fiend
+- unholy
+attributes:
+  strength: 6
+  dexterity: 5
+  constitution: 5
+  intelligence: 1
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 11
+  armorClass: 28
+  fortitude: 17
+  reflex: 19
+  will: 15
+  acrobatics: 20
+  athletics: 18
+  religion: 16
+  stealth: 20
+  survival: 16
+speedFeet: 20
+speeds:
+  fly: 50
+maximumHitPoints: 150
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+resistances:
+- type: acid
+  value: 10
+weaknesses:
+- trait: holy
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: jaws
+  attackModifier: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - magical
+- key: claw
+  attackModifier: 20
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  - magical
+  riders:
+  - grab
+- key: stinger
+  attackModifier: 20
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 2
+      sides: 10
+  traits:
+  - magical
+- key: spit
+  attackModifier: 19
+  effectTraits:
+  - acid
+  rangeIncrementFeet: 30
+  damage:
+    count: 2
+    sides: 8
+  damageType: acid
+  damageModifier: 0
+  traits:
+  - magical
+  riders:
+  - vescavor-queen-rage-pheromones
+grants:
+- kind: action
+  value: vescavor-queen-chaotic-spawning
+- kind: action
+  value: vescavor-queen-feeding-time
+- kind: action
+  value: vescavor-queen-opportune-snack
+- kind: action
+  value: vescavor-queen-rage-pheromones
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Vescavor Queen
+  slug: vescavor-queen
+  description: |-
+    **Ranged** [one-action] spit +19 (acid, magical, range increment 30 feet), **Damage** 2d8 acid plus rage pheromones

@@ -1,0 +1,39 @@
+# Player Core 2 p. 15. A climb or swim Speed of at least 20 feet, by the chosen answer.
+id: war-conditioning
+level: 13
+traits:
+- hobgoblin
+prerequisites:
+- kind: trait
+  trait: hobgoblin
+choices:
+- name: warConditioningSpeed
+  kind: option
+  options:
+  - climb
+  - swim
+effects:
+- kind: modify
+  fact: speed
+  key: climb
+  mode: atLeast
+  value: 20
+  when:
+    kind: choice
+    name: warConditioningSpeed
+    is: climb
+- kind: modify
+  fact: speed
+  key: swim
+  mode: atLeast
+  value: 20
+  when:
+    kind: choice
+    name: warConditioningSpeed
+    is: swim
+category: ancestry
+presentation:
+  name: War Conditioning
+  slug: war-conditioning
+  description: |-
+    You have extensive training in remote environments, allowing you to move through these areas easily. When you gain this feat, you can choose to gain either a climb Speed of 20 feet or a swim Speed of 20 feet.

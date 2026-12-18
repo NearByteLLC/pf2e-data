@@ -1,0 +1,148 @@
+# generated
+# Monster Core p. 267. Printed statistics; what no member carries is in the description as the printed line.
+id: lawbringer-warpriest
+level: 5
+traits:
+- uncommon
+- human
+- humanoid
+- nephilim
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: 0
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 11
+  armorClass: 23
+  fortitude: 12
+  reflex: 8
+  will: 12
+  athletics: 11
+  diplomacy: 11
+  medicine: 10
+  religion: 12
+  society: 7
+speedFeet: 20
+maximumHitPoints: 64
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: greatsword
+  definition:
+    packId: orc-player-core
+    id: greatsword
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: half-plate
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+strikes:
+- key: greatsword
+  weapon: greatsword
+  attackModifier: 13
+  damageModifier: 7
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 11
+  damageModifier: 3
+grants:
+- kind: action
+  value: lawbringer-warpriest-responsive-recovery
+- kind: action
+  value: lawbringer-warpriest-channel-smite
+- kind: feature
+  value: lawbringer-warpriest-domain-spells
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 20
+  attack: 12
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blindness
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: enlarge
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: forbidding-ward
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+presentation:
+  name: Lawbringer Warpriest
+  slug: lawbringer-warpriest
+  description: |-
+    **Items** crossbow (10 bolts)
+
+    **Ranged** [one-action] crossbow +11 (range increment 120 feet, reload 1), **Damage** 1d8+3 piercing

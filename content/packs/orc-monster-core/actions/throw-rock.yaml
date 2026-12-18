@@ -1,0 +1,20 @@
+# Monster Core p. 360. Declared: one action that makes a ranged Strike with the strike the template keys `rock`, with
+# the ordinary multiple attack penalty. Every Monster Core creature that lists Throw Rock prints a ranged rock Strike. Not
+# declared: the Interact that picks the rock up or retrieves it, and that a rock is within reach or stowed; the host
+# decides whether one is to hand.
+id: throw-rock
+cost:
+  kind: actions
+  amount: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    strike: rock
+    mode: ranged
+    targets:
+      kind: chosen
+presentation:
+  name: Throw Rock
+  slug: throw-rock
+  description: |-
+    The monster interacts to pick up a rock within reach or retrieve a stowed rock and throws it, making a ranged Strike.

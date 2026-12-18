@@ -1,0 +1,86 @@
+# generated
+# Monster Core p. 165. Printed statistics; what no member carries is in the description as the printed line.
+id: stone-giant
+level: 8
+size: large
+traits:
+- earth
+- giant
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 4
+  intelligence: 0
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 18
+  reflex: 14
+  will: 14
+  acrobatics: 14
+  athletics: 20
+  intimidation: 14
+  nature: 18
+  stealth: 14
+speedFeet: 35
+maximumHitPoints: 150
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+- settingSlot: earth-elemental-language
+strikes:
+- key: greatclub
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - backswing
+  - magical
+  - shove
+- key: fist
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - agile
+- key: rock
+  attackModifier: 18
+  rangeIncrementFeet: 120
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - brutal
+grants:
+- kind: action
+  value: stone-giant-swat-projectile
+- kind: action
+  value: stone-giant-big-swing
+- kind: action
+  value: stone-giant-create-boulder
+presentation:
+  name: Stone Giant
+  slug: stone-giant
+  description: |-
+    **Skills** Stealth +14 (+18 in rocky terrain)
+
+    **Items** +1 striking greatclub
+
+    **Ranged** [one-action] rock +18 (brutal, range increment 120 feet), **Damage** 2d6+12 bludgeoning

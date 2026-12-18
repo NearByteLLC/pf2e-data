@@ -1,0 +1,40 @@
+# Player Core 2 p. 91. An unholy cause. Grants the champion's reaction Selfish Shield. The printed entry lists edicts
+# and no anathema.
+# Declares the extra spirit damage on the champion's Strikes against the creature Selfish Shield was used against (1, then 2
+# at 9th level and 3 at 16th, until the end of the champion's next turn): the reaction marks that creature, and this reads
+# the mark. Not declared: that the damage gains the holy or unholy trait.
+id: desecration-cause
+traits:
+- uncommon
+prerequisites:
+- kind: classOption
+  classOption: unholy-sanctification
+grants:
+- kind: action
+  value: selfish-shield
+class: champion
+choice: cause
+effects:
+- kind: grantStrikeDamage
+  flat:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 9
+      value: 2
+    - from: 16
+      value: 3
+    otherwise: 1
+  damageType: spirit
+  where:
+    kind: targetEffect
+    source: selfish-shield
+    creator: self
+presentation:
+  name: Desecration
+  slug: desecration-cause
+  description: |-
+    You always take what pleases you, no matter who it hurts, and you spread a malign influence across all you touch.
+
+    **Edicts** subvert or corrupt everything in your path that is pure or holy, sow doubt among those holding ideals of purity or holiness

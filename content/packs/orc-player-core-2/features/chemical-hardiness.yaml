@@ -1,0 +1,25 @@
+# Player Core 2 p. 60. The Fortitude rank is the class’s 11th-level row.
+id: chemical-hardiness
+level: 11
+traits:
+- alchemist
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - fortitude
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Chemical Hardiness
+  slug: chemical-hardiness
+  description: |-
+    Imbibing alchemical compounds has strengthened your organs. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.

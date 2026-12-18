@@ -1,0 +1,139 @@
+# generated
+# Monster Core p. 214. Printed statistics; what no member carries is in the description as the printed line.
+id: lamia
+level: 6
+size: large
+traits:
+- beast
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 2
+  intelligence: 1
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 13
+  armorClass: 24
+  fortitude: 12
+  reflex: 15
+  will: 15
+  athletics: 16
+  deception: 15
+  diplomacy: 11
+  intimidation: 13
+  stealth: 15
+  survival: 11
+  lore:
+  - subject: Cult
+    value: 11
+speedFeet: 40
+maximumHitPoints: 95
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: spear
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+- key: tail
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  riders:
+  - grab
+- key: spear-ranged
+  attackModifier: 14
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - thrown
+- key: javelin
+  weapon: javelin
+  attackModifier: 13
+  damageModifier: 10
+grants:
+- kind: action
+  value: lamia-lamias-caress
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 25
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: humanoid-form
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+    uses: atWill
+presentation:
+  name: Lamia
+  slug: lamia
+  description: |-
+    **Items** javelin (2), +1 spear

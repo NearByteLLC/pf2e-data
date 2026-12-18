@@ -1,0 +1,51 @@
+# Player Core 2 p. 283. A lesser blight bomb, an alchemical bomb of level 1; its alchemical, consumable, bomb, splash,
+# and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet that
+# adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
+# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die.
+id: lesser-blight-bomb
+category: weapon
+level: 1
+price:
+  gold: 3
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: poison
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 4
+    damageType: poison
+    persistent: true
+  - damage:
+      count: 1
+      sides: 1
+    damageType: poison
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+traits:
+- thrown
+labels:
+- alchemical
+- bomb
+- consumable
+- poison
+- splash
+presentation:
+  name: Lesser Blight Bomb
+  slug: lesser-blight-bomb
+  description: |-
+    Blight bombs contain volatile toxic chemicals that rot flesh. A blight bomb deals the listed poison damage, persistent poison damage, and splash damage. Many types grant an item bonus to attack rolls.
+
+    The bomb deals 1d4 poison damage, 1d4 persistent poison damage, and 1 poison splash damage.

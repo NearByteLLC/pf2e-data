@@ -1,0 +1,29 @@
+# Player Core p. 361. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-fiend` to the
+# host, which runs the spell.
+id: summon-fiend
+rank: 5
+traditions:
+- divine
+traits:
+- concentrate
+- manipulate
+- summon
+- unholy
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-fiend
+presentation:
+  name: Summon Fiend
+  slug: summon-fiend
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You summon a creature that has the fiend trait and whose level is 5 or lower to fight for you. The GM might determine your deity restricts the specific types of fiends you can summon in certain cases. For instance, archdevils typically allow their followers to summon devils, but not other fiends.
+
+    **Heightened** As listed in the summon trait.

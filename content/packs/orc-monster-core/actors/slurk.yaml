@@ -1,0 +1,58 @@
+# generated
+# Monster Core p. 315. Printed statistics; what no member carries is in the description as the printed line.
+id: slurk
+level: 2
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 4
+  intelligence: -4
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 10
+  reflex: 6
+  will: 4
+  acrobatics: 6
+  athletics: 8
+  stealth: 5
+speedFeet: 30
+speeds:
+  climb: 30
+maximumHitPoints: 35
+senses:
+- kind: darkvision
+  acuity: precise
+strikes:
+- key: tusks
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - deadly: d10
+- key: slime-squirt
+  attackModifier: 9
+  rangeIncrementFeet: 30
+  riders:
+  - slurk-entangling-slime
+grants:
+- kind: action
+  value: slurk-belly-grease
+- kind: action
+  value: slurk-entangling-slime
+presentation:
+  name: Slurk
+  slug: slurk
+  description: |-
+    **Skills** Acrobatics +6 (+8 to Escape)
+
+    **Fort** +12 vs. Grapple, Reposition, or Shove
+
+    **Ranged** [one-action] slime squirt +9 (range increment 30 feet), **Effect** entangling slime

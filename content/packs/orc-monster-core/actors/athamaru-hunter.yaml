@@ -1,0 +1,89 @@
+# generated
+# Monster Core p. 30. Printed statistics; what no member carries is in the description as the printed line.
+id: athamaru-hunter
+level: 3
+traits:
+- amphibious
+- athamaru
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 0
+  intelligence: 1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 20
+  fortitude: 7
+  reflex: 10
+  will: 9
+  athletics: 11
+  diplomacy: 5
+  nature: 7
+  stealth: 8
+  survival: 7
+speedFeet: 10
+speeds:
+  swim: 40
+maximumHitPoints: 38
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: water-elemental-language
+startingItems:
+- key: longspear
+  definition:
+    packId: orc-player-core
+    id: longspear
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: scale-mail
+  definition:
+    packId: orc-player-core
+    id: scale-mail
+  placement:
+    kind: worn
+strikes:
+- key: longspear
+  weapon: longspear
+  attackModifier: 11
+  damageModifier: 4
+- key: crossbow
+  attackModifier: 10
+  rangeIncrementFeet: 120
+  reload: 1
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 0
+  riders:
+  - athamaru-hunter-fan-bolt
+grants:
+- kind: feature
+  value: athamaru-hunter-cooperative-hunting
+- kind: action
+  value: athamaru-hunter-fan-bolt
+- kind: action
+  value: athamaru-hunter-hunt-prey
+- kind: feature
+  value: athamaru-hunter-pack-attack
+- kind: feature
+  value: athamaru-hunter-smooth-swimmer
+presentation:
+  name: Athamaru Hunter
+  slug: athamaru-hunter
+  description: |-
+    **Items** crossbow (12 fan bolts)
+
+    **Speed** smooth swimmer
+
+    **Melee** [one-action] crossbow +10 (range increment 120 feet, reload 1), **Damage** 1d8 piercing plus fan bolt

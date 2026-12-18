@@ -1,0 +1,43 @@
+# Player Core p. 150. Two Strikes, the second with the weapon in the other hand; each counts toward the multiple attack penalty.
+id: two-weapon-flurry-action
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: enemy
+  count: 1
+traits:
+- fighter
+- flourish
+- press
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 2
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: melee
+    targets:
+      kind: chosen
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: melee
+    targets:
+      kind: chosen
+    hands:
+      kind: differentFromStep
+      step: 1
+presentation:
+  name: Two-Weapon Flurry
+  slug: two-weapon-flurry-action
+  description: |-
+    **Requirements** You are wielding two weapons, each in a different hand.
+
+    Using the momentum of your prior attack, you lash out with both your weapons in a sudden frenzy. Strike twice, once with each weapon.

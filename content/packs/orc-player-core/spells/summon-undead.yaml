@@ -1,0 +1,30 @@
+# Player Core p. 361. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-undead` to the
+# host, which runs the spell.
+id: summon-undead
+rank: 1
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+- summon
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-undead
+presentation:
+  name: Summon Undead
+  slug: summon-undead
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You summon a creature that has the undead trait and whose level is –1 to fight for you.
+
+    **Heightened** As listed in the summon trait.

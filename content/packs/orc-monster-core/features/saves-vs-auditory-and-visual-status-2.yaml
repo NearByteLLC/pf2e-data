@@ -1,0 +1,26 @@
+# generated
+# A save note many blocks print, as one shared feature. Player Core p. 404 (saving throws) for the reading.
+id: saves-vs-auditory-and-visual-status-2
+effects:
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 2
+  when: &id001
+    kind: useTrait
+    any:
+    - auditory
+    - visual
+- kind: modify
+  fact: reflex
+  type: status
+  value: 2
+  when: *id001
+- kind: modify
+  fact: will
+  type: status
+  value: 2
+  when: *id001
+presentation:
+  name: +2 Status to All Saves vs. Auditory and Visual
+  slug: saves-vs-auditory-and-visual-status-2

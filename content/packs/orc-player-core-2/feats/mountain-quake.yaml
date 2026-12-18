@@ -1,0 +1,26 @@
+# Player Core 2 p. 126. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared. The Dexterity cap increase of its Special is declared on Mountain Stance's action for a holder
+# of this feat.
+id: mountain-quake
+level: 14
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: mountain-stronghold
+category: class
+presentation:
+  name: Mountain Quake
+  slug: mountain-quake
+  description: |-
+    **Requirements** You are in Mountain Stance.
+
+    You stomp, shaking the earth beneath you. Creatures on the ground within a 20-foot emanation take damage equal to your Strength modifier (minimum 0), with a basic Fortitude save against your class DC. On a failure, they also fall prone. After you use this action, you can’t use it again for 1d4 rounds.
+
+    **Special** If you have this feat, the Dexterity modifier cap to your AC while using Mountain Stance increases from +1 to +2.

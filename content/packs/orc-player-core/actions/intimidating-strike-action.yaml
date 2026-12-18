@@ -1,0 +1,35 @@
+# Player Core p. 141. A melee Strike that frightens when it hits and deals damage.
+id: intimidating-strike-action
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: 1
+traits:
+- emotion
+- fear
+- fighter
+- mental
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    outcomesRequire: damageDealt
+    outcomes:
+      criticalSuccess:
+      - kind: applyCondition
+        condition: frightened
+        value: 2
+      success:
+      - kind: applyCondition
+        condition: frightened
+        value: 1
+presentation:
+  name: Intimidating Strike
+  slug: intimidating-strike-action
+  description: |-
+    Your blow not only wounds creatures but also shatters their confidence. Make a melee Strike. If you hit and deal damage, the target is frightened 1, or frightened 2 on a critical hit.

@@ -1,0 +1,43 @@
+# Player Core p. 349. Carried for spell lists, builds, and its stat-block text: the cast reports `phantom-pain` to the
+# host, which runs the spell.
+id: phantom-pain
+rank: 1
+traditions:
+- occult
+traits:
+- concentrate
+- illusion
+- manipulate
+- mental
+- nonlethal
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: phantom-pain
+presentation:
+  name: Phantom Pain
+  slug: phantom-pain
+  description: |-
+    Illusory pain wracks the target, dealing 2d4 mental damage and 1d4 persistent mental damage with a Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes full initial damage but no persistent damage, and the spell ends immediately.
+
+    **Failure** The target takes full initial and persistent damage, and the target is sickened 1. If the target recovers from being sickened, the persistent damage ends and the spell ends.
+
+    **Critical Failure** As failure, but the target is sickened 2.
+
+    **Heightened (+1)** The damage increases by 2d4 and the persistent damage by 1d4.

@@ -1,0 +1,34 @@
+# Player Core p. 325. Carried for spell lists, builds, and its stat-block text: the cast reports `divine-lance` to the
+# host, which runs the spell.
+id: divine-lance
+rank: 1
+cantrip: true
+traditions:
+- divine
+traits:
+- attack
+- cantrip
+- concentrate
+- manipulate
+- sanctified
+- spirit
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: divine-lance
+presentation:
+  name: Divine Lance
+  slug: divine-lance
+  description: |-
+    You unleash a beam of divine energy. Make a ranged spell attack against the target’s AC. On a hit, the target takes 2d4 spirit damage (double damage on a critical hit).
+
+    **Heightened (+1)** The damage increases by 1d4.

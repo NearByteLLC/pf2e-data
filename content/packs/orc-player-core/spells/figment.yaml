@@ -1,0 +1,29 @@
+# Player Core p. 331. The engine reports the casting to the host, which runs the effect. The illusion is placed in range; the target is declared as the caster because the spell targets no creature.
+id: figment
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- occult
+traits:
+- cantrip
+- concentrate
+- illusion
+- manipulate
+- subtle
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: self
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: figment
+presentation:
+  name: Figment
+  slug: figment
+  description: |-
+    You create a simple illusory sound or vision. A sound adds the auditory trait to the spell and the sound can’t include intelligible words or elaborate music. A vision adds the visual trait, can be no larger than a 5-foot cube, and is clearly crude and undetailed if viewed from within 15 feet. When you Cast or Sustain the Spell, you can attempt to Create a Diversion with the illusion, gaining a +2 circumstance bonus to your Deception check. If the attempt fails against a creature, that creature disbelieves the figment.

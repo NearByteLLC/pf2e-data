@@ -1,0 +1,27 @@
+# Player Core 2 p. 97. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the holy or unholy trait on the Strikes of each willing ally in the champion's aura (an aura gives its
+# creatures a granted Strike trait, but holy and unholy are not weapon traits the engine defines, so a Strike cannot be
+# granted either).
+id: aura-of-faith
+level: 12
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+- kind: any
+  requirements:
+  - kind: classOption
+    classOption: holy-sanctification
+  - kind: classOption
+    classOption: unholy-sanctification
+category: class
+presentation:
+  name: Aura of Faith
+  slug: aura-of-faith
+  description: |-
+    You radiate an aura of belief that imbues your attacks and those of nearby allies with divine power. Each willing ally in your champion’s aura adds the holy trait to their Strikes if you’re holy or adds the unholy trait to their Strikes if you’re unholy.

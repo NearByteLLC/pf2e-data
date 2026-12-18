@@ -1,0 +1,56 @@
+# Player Core p. 446. A status penalty per point to Intelligence-, Wisdom-, and Charisma-based checks and DCs, and a flat check of
+# DC 5 plus the value before any spell is cast; a failed check disrupts the spell.
+id: stupefied
+valued: true
+effects:
+- kind: modify
+  fact: check
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: intelligence
+- kind: modify
+  fact: check
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: wisdom
+- kind: modify
+  fact: check
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: charisma
+- kind: modify
+  fact: dc
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: intelligence
+- kind: modify
+  fact: dc
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: wisdom
+- kind: modify
+  fact: dc
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: charisma
+conditionalFlatCheck:
+  baseDc: 5
+  perPoint: 1
+  spell: true
+presentation:
+  name: Stupefied
+  slug: stupefied
+  description: |-
+    Your thoughts and instincts are clouded. Stupefied always includes a value. You take a status penalty equal to this value on Intelligence-, Wisdom-, and Charisma-based rolls and DCs, including Will saving throws, spell attack modifiers, spell DCs, and skill checks that use these attribute modifiers. Any time you attempt to Cast a Spell while stupefied, the spell is disrupted unless you succeed at a flat check with a DC equal to 5 + your stupefied value.

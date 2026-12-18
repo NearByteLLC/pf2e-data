@@ -1,0 +1,88 @@
+# generated
+# Monster Core p. 306. Printed statistics; what no member carries is in the description as the printed line.
+id: greater-shadow
+level: 7
+traits:
+- incorporeal
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: -5
+  dexterity: 5
+  constitution: 0
+  intelligence: 0
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 11
+  reflex: 18
+  will: 15
+  acrobatics: 16
+  stealth: 20
+speedFeet: 0
+speeds:
+  fly: 30
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+- condition: unconscious
+resistances:
+- type: all
+  value: 10
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - vitality
+  nonMagicalMultiplier: 2
+strikes:
+- key: shadow-hand
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 10
+  damageType: void
+  damageModifier: 6
+  traits:
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: greater-shadow-light-vulnerability
+- kind: feature
+  value: greater-shadow-shadow-spawn
+- kind: feature
+  value: greater-shadow-slink-in-shadows
+- kind: action
+  value: greater-shadow-steal-shadow
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 25
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+    uses: atWill
+presentation:
+  name: Greater Shadow
+  slug: greater-shadow
+  description: |-
+    **Weaknesses** light vulnerability

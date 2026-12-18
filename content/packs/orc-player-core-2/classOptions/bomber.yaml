@@ -1,0 +1,33 @@
+# Player Core 2 p. 61. Two common 1st-level alchemical bombs join the formula book, which the host keeps. Not declared:
+# splashing only the primary target, and the cold, electricity, or fire damage of a field vial, which the host applies.
+# Grants the field’s discoveries at 5th, 11th, and 13th level.
+id: bomber
+grants:
+- kind: feature
+  value: bomber-field-discovery
+  when:
+    kind: level
+    minimum: 5
+- kind: feature
+  value: bomber-advanced-vials
+  when:
+    kind: level
+    minimum: 11
+- kind: feature
+  value: bomber-greater-field-discovery
+  when:
+    kind: level
+    minimum: 13
+class: alchemist
+choice: researchField
+presentation:
+  name: Bomber
+  slug: bomber
+  description: |-
+    You specialize in explosions and other violent reactions.
+
+    **Formulas** Two common 1st-level alchemical bombs.
+
+    **Field Benefit** When throwing an alchemical bomb with the splash trait, you can choose to deal splash damage to only your primary target instead of the usual splash area.
+
+    **Field Vials** When you Strike with a versatile vial, you can choose to have it deal cold, electricity, or fire damage instead of acid damage.

@@ -1,0 +1,29 @@
+# Player Core p. 246. A Survival action (trained). Carried for its stat-block text: the action reports `track` to the
+# host, which runs it. The clock cost is nominal: the activity lasts as long as the travel it is part of. Not declared:
+# the single action it is in an encounter.
+id: track
+cost:
+  kind: clock
+  minutes: 10
+traits:
+- concentrate
+- exploration
+- move
+effects:
+- kind: reportInformation
+  topic: track
+presentation:
+  name: Track
+  slug: track
+  description: |-
+    You follow tracks, moving at up to half your travel Speed. After a successful check to Track, you can continue following the tracks at half your Speed without attempting additional checks for up to 1 hour.
+
+    In some cases, you might Track in an encounter. In this case, Track is a single action and doesn’t have the exploration trait, but you might need to roll more often because you’re in a tense situation. The GM determines how often you must attempt this check.
+
+    You attempt your Survival check when you start Tracking, once every hour you continue tracking, and any time something significant changes in the trail. The GM determines the DCs for such checks, depending on the freshness of the trail, the weather, and the type of ground.
+
+    **Success** You find the trail or continue to follow the one you’re already following.
+
+    **Failure** You lose the trail but can try again after a 1-hour delay.
+
+    **Critical Failure** You lose the trail and can’t try again for 24 hours.

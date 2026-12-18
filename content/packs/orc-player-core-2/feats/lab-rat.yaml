@@ -1,0 +1,30 @@
+# Player Core 2 p. 30. A +1 circumstance bonus to saves against poisons and diseases; the granted lab-rat-success
+# feature upgrades a success.
+id: lab-rat
+level: 5
+traits:
+- ratfolk
+prerequisites:
+- kind: trait
+  trait: ratfolk
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - disease
+    - poison
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: feature
+  value: lab-rat-success
+category: ancestry
+presentation:
+  name: Lab Rat
+  slug: lab-rat
+  description: You’ve spent more than your share of time in an alchemy lab. You have been exposed to a wide variety of alchemical poisons and harmful substances, leaving you with an increased tolerance of their effects. You have a +1 circumstance bonus to saves against poisons and diseases. If you roll a success on your saving throw against a poison or disease, you get a critical success instead.

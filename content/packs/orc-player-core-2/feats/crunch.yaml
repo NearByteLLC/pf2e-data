@@ -1,0 +1,26 @@
+# Player Core 2 p. 18. Replaces the jaws with a 1d8 attack that has the grapple trait.
+id: crunch
+level: 1
+traits:
+- kholo
+prerequisites:
+- kind: trait
+  trait: kholo
+strikes:
+- key: jaws
+  replace: true
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - grapple
+  - unarmed
+category: ancestry
+presentation:
+  name: Crunch
+  slug: crunch
+  description: |-
+    Your jaws can crush bone and bite through armor. Your jaws unarmed attack deals 1d8 piercing damage instead of 1d6 and gains the grapple trait.

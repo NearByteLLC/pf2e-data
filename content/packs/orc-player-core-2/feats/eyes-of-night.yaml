@@ -1,0 +1,23 @@
+# Player Core 2 p. 43. Darkvision. Selectable only at 1st level, and never retrained.
+id: eyes-of-night
+level: 1
+traits:
+- dhampir
+prerequisites:
+- kind: trait
+  trait: dhampir
+limits:
+  firstLevelOnly: true
+  retrainable: false
+grants:
+- kind: sense
+  value: darkvision
+  acuity: precise
+category: ancestry
+presentation:
+  name: Eyes of Night
+  slug: eyes-of-night
+  description: |-
+    You can see in the darkness as easily as a true vampire. You gain darkvision.
+
+    **Special** You can select this feat only at 1st level, and you can’t retrain into or out of this feat.

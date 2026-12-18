@@ -1,0 +1,40 @@
+# Player Core p. 218. Grants the initial order spell of the order chosen at Druid Dedication as a focus spell of the
+# druid archetype's source, with the focus pool that goes with it: each grant reads the build's order membership.
+id: order-spell
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: druid-dedication
+grants:
+- kind: spell
+  value: heal-animal
+  source: druid-dedication
+  when:
+    kind: classOption
+    classOption: animal-order
+- kind: spell
+  value: cornucopia
+  source: druid-dedication
+  when:
+    kind: classOption
+    classOption: leaf-order
+- kind: spell
+  value: tempest-surge
+  source: druid-dedication
+  when:
+    kind: classOption
+    classOption: storm-order
+- kind: spell
+  value: untamed-shift
+  source: druid-dedication
+  when:
+    kind: classOption
+    classOption: untamed-order
+category: archetype
+presentation:
+  name: Order Spell
+  slug: order-spell
+  description: |-
+    You gain the initial order spell from your order. This is a focus spell, granting you a focus pool or expanding that pool. You can Refocus by being one with nature. (For more on focus spells, see page 298.)

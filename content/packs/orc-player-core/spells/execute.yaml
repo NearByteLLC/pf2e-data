@@ -1,0 +1,32 @@
+# Player Core p. 329. Carried for spell lists, builds, and its stat-block text: the cast reports `execute` to the host,
+# which runs the spell.
+id: execute
+rank: 7
+traditions:
+- divine
+- primal
+traits:
+- concentrate
+- death
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: execute
+presentation:
+  name: Execute
+  slug: execute
+  description: |-
+    You point at a creature and invoke the demise of all things. The target takes 70 void damage with a basic Fortitude save. If the target is undead or otherwise has void healing, the spell loses the death and void traits and gains the vitality trait, and the target takes 70 vitality damage with a basic Fortitude save.
+
+    **Heightened (+1)** The damage increases by 10.

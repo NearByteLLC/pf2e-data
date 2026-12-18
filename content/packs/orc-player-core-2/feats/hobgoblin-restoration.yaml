@@ -1,0 +1,25 @@
+# Player Core 2 p. 15. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared.
+# Printed name: its adjective is the setting slot `hobgoblin-life-energy` (eng/setting-terms.yaml); the id is generic.
+id: hobgoblin-restoration
+level: 17
+traits:
+- healing
+- hobgoblin
+- vitality
+prerequisites:
+- kind: trait
+  trait: hobgoblin
+category: ancestry
+presentation:
+  name: '{{slot:lifeEnergy.adjective}} Restoration'
+  slug: hobgoblin-restoration
+  slots:
+    lifeEnergy:
+      id: hobgoblin-life-energy
+  description: |-
+    **Frequency** once per day
+
+    **Trigger** A living creature within 60 feet would die.
+
+    The energy that flows in your blood can save a life in the direst of times. You prevent the creature from dying and restore 6d8 + your Constitution modifier Hit Points to it. You can’t use {{slot:lifeEnergy.adjective}} Restoration if the triggering effect was a death effect or an effect that leaves no remains, such as *disintegrate*.

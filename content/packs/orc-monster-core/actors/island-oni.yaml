@@ -1,0 +1,135 @@
+# generated
+# Monster Core p. 255. Printed statistics; what no member carries is in the description as the printed line.
+id: island-oni
+level: 17
+size: huge
+traits:
+- giant
+- humanoid
+- oni
+- water
+attributes:
+  strength: 9
+  dexterity: 6
+  constitution: 6
+  intelligence: 2
+  wisdom: 9
+  charisma: 6
+statistics:
+  perception: 32
+  armorClass: 38
+  fortitude: 26
+  reflex: 28
+  will: 34
+  acrobatics: 30
+  athletics: 33
+  deception: 32
+  intimidation: 32
+  nature: 29
+speedFeet: 40
+speeds:
+  fly: 40
+  swim: 50
+maximumHitPoints: 390
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- electricity
+weaknesses:
+- type: spirit
+  value: 20
+strikes:
+- key: longspear
+  attackModifier: 35
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+- key: jaws
+  attackModifier: 33
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+  riders:
+  - improved-grab
+- key: thunderbolt
+  attackModifier: 30
+  effectTraits:
+  - electricity
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 12
+  damageType: electricity
+  damageModifier: 12
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: island-oni-mist-vision
+- kind: feature
+  value: island-oni-bean-panic
+- kind: feature
+  value: island-oni-lost-oni-island
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: island-oni-change-shape
+- kind: action
+  value: island-oni-conductive-downpour
+- kind: action
+  value: island-oni-electrifying-pierce
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 8
+        flat: 10
+- kind: action
+  value: island-oni-tripping-tide
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Island Oni
+  slug: island-oni
+  description: |-
+    **Perception** mist vision
+
+    **Saves** +1 status on all saves vs. water
+
+    **Items** +2 greater striking longspear
+
+    **Weaknesses** bean panic
+
+    **Speed** water walk
+
+    **Swallow Whole** [one-action] medium, 3d8+10 bludgeoning, Rupture 30
+
+    **Melee** [one-action] jaws +33 (magical, reach 15 feet), **Damage** 3d6+10 piercing plus 2d6 persistent electricity and Improved Grab
+
+    **Ranged** [one-action] thunderbolt +30 (electricity, magical, range increment 60 feet), **Damage** 3d12+12 electricity plus off-guard for 1 round
+
+    **Primal Innate Spells** DC 37 **2nd** *invisibility* (at will, self only); **Constant (9th)** *water walk*

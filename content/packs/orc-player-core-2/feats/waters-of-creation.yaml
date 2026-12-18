@@ -1,0 +1,25 @@
+# Player Core 2 p. 141. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared. Not declared: the prerequisite life or tempest mystery.
+# The oracle prerequisite is the class or the oracle dedication, so the archetype's feats reach it.
+id: waters-of-creation
+level: 10
+traits:
+- cursebound
+- divine
+- healing
+- oracle
+- vitality
+- water
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+category: class
+presentation:
+  name: Waters of Creation
+  slug: waters-of-creation
+  description: |-
+    Water is the source of life, and you draw upon this primordial force to heal your allies’ wounds. A gentle ring ripples out from you in a 15-foot emanation, restoring 5d6 Hit Points to creatures in the area. At 12th level and every two levels thereafter, the amount restored increases by 1d6. If you are cursebound 3 when you use Waters of Creation, the amount healed increases to d8s.

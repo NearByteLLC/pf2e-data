@@ -1,0 +1,33 @@
+# Player Core p. 363. Carried for spell lists, builds, and its stat-block text: the cast reports `translate` to the
+# host, which runs the spell.
+id: translate
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: translate
+presentation:
+  name: Translate
+  slug: translate
+  description: |-
+    The target can understand the meaning of a single language it is hearing or reading when you Cast the Spell. This doesn’t let it understand codes, language couched in metaphor, and the like (subject to GM discretion). If the target can hear multiple languages and knows that, it can choose which language to understand; otherwise, choose one of the languages randomly.
+
+    **Heightened (3rd)** The target can also speak the language.
+
+    **Heightened (4th)** You can target up to 10 creatures, and targets can also speak the language.

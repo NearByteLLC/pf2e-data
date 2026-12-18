@@ -1,0 +1,39 @@
+# Player Core p. 318. Carried for spell lists, builds, and its stat-block text: the cast reports `blindness` to the
+# host, which runs the spell.
+id: blindness
+rank: 3
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- incapacitation
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: blindness
+presentation:
+  name: Blindness
+  slug: blindness
+  description: |-
+    You blind the target. The effect is determined by the target’s Fortitude save. The target then becomes temporarily immune for 1 minute.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is blinded until its next turn begins.
+
+    **Failure** The target is blinded for 1 minute.
+
+    **Critical Failure** The target is blinded permanently.

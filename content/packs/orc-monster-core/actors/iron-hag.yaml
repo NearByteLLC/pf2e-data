@@ -1,0 +1,99 @@
+# generated
+# Monster Core p. 190. Printed statistics; what no member carries is in the description as the printed line.
+id: iron-hag
+level: 6
+size: large
+traits:
+- hag
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 4
+  intelligence: 1
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 16
+  reflex: 12
+  will: 14
+  acrobatics: 12
+  athletics: 14
+  deception: 13
+  diplomacy: 11
+  intimidation: 13
+  stealth: 16
+speedFeet: 40
+maximumHitPoints: 80
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+resistances:
+- type: bludgeoning
+  value: 3
+  except:
+  - adamantine
+- type: piercing
+  value: 3
+  except:
+  - adamantine
+- type: slashing
+  value: 3
+  except:
+  - adamantine
+strikes:
+- key: claw
+  attackModifier: 16
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - magical
+  riders:
+  - grab
+- key: jaws
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: coven
+- kind: action
+  value: iron-hag-bonds-of-iron
+- kind: action
+  value: iron-hag-change-shape
+- kind: action
+  value: iron-hag-embrace-of-iron
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Iron Hag
+  slug: iron-hag
+  description: |-
+    **Skills** Athletics +14 (+16 to Grapple)
+
+    **Coven** An iron hag adds *earthbind*, *impaling spike*, and *spellwrack* to their coven’s spells. Their spell DC when leading a coven is 24.
+
+    **Melee** [one-action] claw +16 (agile, cold iron, magical, reach 10 feet), **Damage** 2d8+6 slashing plus Grab
+
+    **Melee** [one-action] jaws +16 (cold iron, magical), **Damage** 2d6+6 piercing

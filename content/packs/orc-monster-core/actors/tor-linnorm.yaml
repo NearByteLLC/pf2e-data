@@ -1,0 +1,150 @@
+# generated
+# Monster Core p. 222. Printed statistics; what no member carries is in the description as the printed line.
+id: tor-linnorm
+level: 21
+size: gargantuan
+traits:
+- uncommon
+- dragon
+- fire
+attributes:
+  strength: 11
+  dexterity: 8
+  constitution: 9
+  intelligence: -1
+  wisdom: 8
+  charisma: 9
+statistics:
+  perception: 37
+  armorClass: 47
+  fortitude: 38
+  reflex: 35
+  will: 33
+  acrobatics: 35
+  athletics: 40
+  stealth: 37
+speedFeet: 35
+speeds:
+  climb: 35
+  fly: 100
+  swim: 60
+maximumHitPoints: 440
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+immunities:
+- effectTrait: curse
+- fire
+- condition: paralyzed
+- effectTrait: sleep
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+regeneration:
+  amount: 20
+  deactivatedBy:
+  - cold-iron
+strikes:
+- key: jaws
+  attackModifier: 40
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 19
+  traits:
+  - magical
+  riders:
+  - tor-linnorm-tor-linnorm-venom
+- key: claw
+  attackModifier: 40
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 8
+  damageType: slashing
+  damageModifier: 19
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 40
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 19
+  traits:
+  - agile
+  - magical
+  riders:
+  - improved-grab
+grants:
+- kind: feature
+  value: tor-linnorm-curse-of-boiling-blood
+- kind: feature
+  value: tor-linnorm-lava-affinity
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 6
+        flat: 21
+    dc: 46
+- kind: action
+  value: tor-linnorm-pyroclastic-breath
+- kind: action
+  value: tor-linnorm-slashing-claws
+- kind: action
+  value: tor-linnorm-tor-linnorm-venom
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-grab
+- kind: feature
+  value: tor-linnorm-tor-linnorm-venom-exposure
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 44
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 8
+    uses: 1
+presentation:
+  name: Tor Linnorm
+  slug: tor-linnorm
+  description: |-
+    **Perception** truesight
+
+    **Speed** unfettered movement
+
+    **Reactive Strike** [reaction] Tail only.
+
+    **Constrict** [one-action] 3d6+21 bludgeoning, DC 46

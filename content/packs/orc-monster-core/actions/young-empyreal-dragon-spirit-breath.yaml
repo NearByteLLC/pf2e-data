@@ -1,0 +1,33 @@
+# generated
+# Monster Core p. 114. Young Empyreal Dragon: the area, the damage, the basic save, and the recovery are declared.
+id: young-empyreal-dragon-spirit-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- holy
+- spirit
+area:
+  kind: cone
+  sizeFeet: 40
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 29
+  basic: true
+  damage:
+  - damageType: spirit
+    damage:
+      count: 9
+      sides: 8
+presentation:
+  name: Spirit Breath
+  slug: young-empyreal-dragon-spirit-breath
+  description: |-
+    The dragon unleashes a blast of holy fire that deals 9d8 spirit damage in a 40-foot cone (DC 29 basic Reflex save). The dragon can’t use Spirit Breath again for 1d4 rounds.

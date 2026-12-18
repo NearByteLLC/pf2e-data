@@ -1,0 +1,108 @@
+# Player Core p. 390. A rank-6 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (p. 389). The outcomes are the GM’s to narrate, so each degree is
+# declared as narrative, and a failure as no effect. The cost is a fifth of the Creature Creation Rituals table’s value
+# for the target’s level (p. 390), and the same table limits the target’s level to twice the cast rank less 3; a level
+# below 1 counts as 1, so the table’s first row is not reached.
+id: awaken-animal
+rank: 6
+traits:
+- uncommon
+- mental
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount:
+    of: targetLevel
+    steps:
+    - from: 1
+      value: 12
+    - from: 2
+      value: 21
+    - from: 3
+      value: 36
+    - from: 4
+      value: 60
+    - from: 5
+      value: 96
+    - from: 6
+      value: 150
+    - from: 7
+      value: 216
+    - from: 8
+      value: 300
+    - from: 9
+      value: 420
+    - from: 10
+      value: 600
+    - from: 11
+      value: 840
+    - from: 12
+      value: 1200
+    - from: 13
+      value: 1800
+    - from: 14
+      value: 2700
+    - from: 15
+      value: 3900
+    - from: 16
+      value: 6000
+    - from: 17
+      value: 9000
+    otherwise: 3
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: master
+  skills:
+  - nature
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - lore
+- skills:
+  - society
+- skills:
+  - survival
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 10
+targetLevelLimit:
+  of: castRank
+  times: 2
+  plus: -3
+target:
+  kind: creature
+  count: 1
+targetRequirements:
+- kind: creatureType
+  creatureType: animal
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Awaken Animal
+  slug: awaken-animal
+  description: |-
+    **Cast** 1 day; **Cost** herbs, 1/5 the value on Creature Creation Rituals; **Secondary Casters** 3
+
+    **Primary Check** Nature (master); **Secondary Checks** Lore (any), Society, Survival
+
+    **Range** 10 feet; **Target** 1 animal of up to the level on the table
+
+    You grant intelligence to the target, transforming it into a beast. If it was previously an animal companion or minion, it can no longer serve as one.
+
+    **Critical Success** The target’s Intelligence, Wisdom, and Charisma modifiers each increase to +2 if they were lower, and it becomes helpful to you for awakening it.
+
+    **Success** The target’s Intelligence, Wisdom, and Charisma modifiers increase to +0 if they were lower and it becomes friendly to you for awakening it.
+
+    **Failure** You fail to awaken the target.
+
+    **Critical Failure** You accidentally awaken the target with a pure bestial hatred toward you. The target’s Intelligence, Wisdom, and Charisma modifiers increase to –2 if they were lower. It becomes hostile to you, attempting to destroy you.

@@ -1,0 +1,156 @@
+# generated
+# Monster Core p. 271. Printed statistics; what no member carries is in the description as the printed line.
+id: azuretzi
+level: 5
+size: small
+traits:
+- monitor
+- protean
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 4
+  intelligence: 4
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 11
+  armorClass: 22
+  fortitude: 11
+  reflex: 15
+  will: 11
+  acrobatics: 11
+  arcana: 11
+  athletics: 13
+  deception: 13
+  performance: 13
+  stealth: 13
+  survival: 11
+  thievery: 13
+speedFeet: 25
+speeds:
+  fly: 25
+  swim: 25
+maximumHitPoints: 65
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: entropySense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- chthonian
+- packId: orc-player-core
+  id: empyrean
+- protean
+resistances:
+- category: precision
+  value: 5
+fastHealing: 2
+strikes:
+- key: jaws
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - finesse
+  - magical
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: tail
+  attackModifier: 13
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - magical
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: azuretzi-entropy-sense
+- kind: feature
+  value: azuretzi-protean-anatomy
+- kind: action
+  value: azuretzi-spell-pilfer
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 12
+        flat: 5
+    dc: 21
+- kind: action
+  value: azuretzi-mimic-form
+- kind: action
+  value: azuretzi-mocking-touch
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 22
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: crisis-of-faith
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: constant
+presentation:
+  name: Azuretzi
+  slug: azuretzi
+  description: |-
+    **Resistances** protean anatomy 8
+
+    **Speed** unfettered movement
+
+    **Constrict** [one-action] 1d12+5 bludgeoning, DC 21

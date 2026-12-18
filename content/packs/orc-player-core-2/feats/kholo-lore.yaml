@@ -1,0 +1,28 @@
+# Player Core 2 p. 18. Trains Stealth and Survival. Fixed training in two skills; the build asks for a substitute when
+# one is already trained (p. 84 of Player Core). Additional Lore is granted with its subject fixed by the grant’s
+# answers.
+id: kholo-lore
+level: 1
+traits:
+- kholo
+prerequisites:
+- kind: trait
+  trait: kholo
+grants:
+- kind: proficiency
+  value: stealth
+- kind: proficiency
+  value: survival
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Kholo
+category: ancestry
+presentation:
+  name: Kholo Lore
+  slug: kholo-lore
+  description: |-
+    You paid close attention to the senior hunters in your clan to learn their tricks. You gain the trained proficiency rank in Stealth and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Kholo Lore.

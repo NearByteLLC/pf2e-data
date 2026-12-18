@@ -1,0 +1,25 @@
+# Player Core 2 p. 294. Wolfsbane, an alchemical poison of level 10; its traits are carried as labels. Its affliction
+# is `wolfsbane-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
+# trait). Not declared in the affliction: the cure of a werecreature’s curse on surviving stage 3. Not declared:
+# applying the poison.
+id: wolfsbane
+category: gear
+level: 10
+price:
+  gold: 155
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- alchemical
+- consumable
+- ingested
+- poison
+presentation:
+  name: Wolfsbane
+  slug: wolfsbane
+  description: |-
+    Wolfsbane appears in folklore for its link to werecreatures. If you are afflicted with the curse of a werecreature and survive stage 3 of wolfsbane, you’re immediately cured of the curse.
+
+    **Saving Throw** DC 30 Fortitude; **Onset** 10 minutes; **Maximum Duration** 6 minutes; **Stage 1** 3d10 poison damage (1 minute); **Stage 2** 4d10 poison damage (1 minute); **Stage 3** 5d10 poison damage (1 minute)

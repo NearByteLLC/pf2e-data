@@ -1,0 +1,138 @@
+# generated
+# Monster Core p. 275. Printed statistics; what no member carries is in the description as the printed line.
+id: vanth
+level: 7
+traits:
+- monitor
+- psychopomp
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 2
+  intelligence: 2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 15
+  armorClass: 27
+  fortitude: 15
+  reflex: 13
+  will: 17
+  acrobatics: 17
+  athletics: 17
+  intimidation: 15
+  occultism: 13
+  religion: 13
+  stealth: 17
+  lore:
+  - settingSlot: realm-of-the-dead
+    value: 15
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 105
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- chthonian
+- diabolic
+- packId: orc-player-core
+  id: empyrean
+- requian
+immunities:
+- effectTrait: death
+- effectTrait: disease
+resistances:
+- type: poison
+  value: 10
+- type: void
+  value: 10
+strikes:
+- key: scythe
+  attackModifier: 18
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - deadly: d10
+  - magical
+  - trip
+  riders:
+  - vanth-shepherds-touch
+- key: jaws
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  riders:
+  - vanth-shepherds-touch
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 20
+    dc: 22
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: vanth-infuse-weapon
+- kind: action
+  value: vanth-shepherds-touch
+- kind: action
+  value: vanth-vanths-curse
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 22
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+presentation:
+  name: Vanth
+  slug: vanth
+  description: |-
+    **Items** +1 scythe
+
+    **Frightful Presence** 20 feet, DC 22
+
+    **Melee** [one-action] *scythe* +18 (deadly d10, magical, trip), **Damage** 1d10+8 slashing plus 2d6 shepherd’s touch
+
+    **Melee** [one-action] jaws +17 (agile), **Damage** 1d6+8 slashing plus 2d6 shepherd’s touch
+
+    **Divine Innate Spells** *invisibility* (self only)

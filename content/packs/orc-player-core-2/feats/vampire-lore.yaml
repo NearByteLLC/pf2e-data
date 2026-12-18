@@ -1,0 +1,27 @@
+# Player Core 2 p. 43. Fixed training in two skills; the build asks for a substitute when one is already trained (p.
+# 84). Additional Lore is granted with its subject fixed to Vampire.
+id: vampire-lore
+level: 1
+traits:
+- dhampir
+prerequisites:
+- kind: trait
+  trait: dhampir
+grants:
+- kind: proficiency
+  value: religion
+- kind: proficiency
+  value: society
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Vampire
+category: ancestry
+presentation:
+  name: Vampire Lore
+  slug: vampire-lore
+  description: |-
+    You were raised by your vampiric parent, or you’ve invested substantial time and energy researching the secrets of your undead progenitors. You’re trained in Religion and Society. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Vampire Lore.

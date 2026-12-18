@@ -1,0 +1,97 @@
+# Player Core 2 p. 74. The animal is chosen with the instinct and each animal is a marker feature that the Rage action
+# reads: bestial rage is the form of that animal’s unarmed attacks (replacing the Strikes while raging, which is how a
+# weapon becomes unusable), with the die a step larger and the Rage damage 5, then 12, once the barbarian has weapon
+# specialization and greater weapon specialization. The resistance to piercing and slashing damage is declared by the
+# Rage action. Not declared: the morph and primal traits Rage gains.
+id: animal-instinct
+choices:
+- name: animalInstinctAnimal
+  kind: option
+  options:
+  - ape
+  - bear
+  - bull
+  - cat
+  - deer
+  - frog
+  - shark
+  - snake
+  - wolf
+grants:
+- kind: feature
+  value: bestial-rage-ape
+  when:
+    kind: choice
+    name: animalInstinctAnimal
+    is: ape
+- kind: feature
+  value: bestial-rage-bear
+  when:
+    kind: choice
+    name: animalInstinctAnimal
+    is: bear
+- kind: feature
+  value: bestial-rage-bull
+  when:
+    kind: choice
+    name: animalInstinctAnimal
+    is: bull
+- kind: feature
+  value: bestial-rage-cat
+  when:
+    kind: choice
+    name: animalInstinctAnimal
+    is: cat
+- kind: feature
+  value: bestial-rage-deer
+  when:
+    kind: choice
+    name: animalInstinctAnimal
+    is: deer
+- kind: feature
+  value: bestial-rage-frog
+  when:
+    kind: choice
+    name: animalInstinctAnimal
+    is: frog
+- kind: feature
+  value: bestial-rage-shark
+  when:
+    kind: choice
+    name: animalInstinctAnimal
+    is: shark
+- kind: feature
+  value: bestial-rage-snake
+  when:
+    kind: choice
+    name: animalInstinctAnimal
+    is: snake
+- kind: feature
+  value: bestial-rage-wolf
+  when:
+    kind: choice
+    name: animalInstinctAnimal
+    is: wolf
+class: barbarian
+choice: instinct
+presentation:
+  name: Animal Instinct
+  slug: animal-instinct
+  description: |-
+    **Instinct Ability—Bestial Rage** While raging, you gain your chosen animal’s unarmed attack (or attacks), but you’re unable to use weapons. The specific attack gained, the damage it deals, and its traits are listed in the Animal Instincts table. These attacks are in the brawling group. Your Rage action gains the morph and primal traits.
+
+    **Specialization Ability (7th)** Increase the damage die size for the unarmed attacks granted by your chosen animal by one step, and increase the additional damage from Rage from 2 to 5 for your chosen animal’s unarmed attacks. If you have greater weapon specialization, increase the damage from Rage from 5 to 12 for your chosen animal’s unarmed attacks.
+
+    **Raging Resistance (9th)** You resist piercing and slashing damage.
+
+    **Animal Instincts**
+
+    - Ape: Fist 1d10 B, grapple, unarmed
+    - Bear: Jaws 1d10 P, unarmed; Claw 1d6 S, agile, unarmed
+    - Bull: Horn 1d10 P, shove, unarmed
+    - Cat: Jaws 1d10 P, unarmed; Claw 1d6 S, agile, unarmed
+    - Deer: Antler 1d10 P, grapple, unarmed
+    - Frog: Jaws 1d10 B, unarmed; Tongue 1d6 B, agile, unarmed
+    - Shark: Jaws 1d10 P, grapple, unarmed
+    - Snake: Fangs 1d10 P, grapple, unarmed
+    - Wolf: Jaws 1d10 P, trip, unarmed

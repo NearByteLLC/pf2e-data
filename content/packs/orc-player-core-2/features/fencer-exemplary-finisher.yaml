@@ -1,0 +1,27 @@
+# Player Core 2 p. 162. The fencer’s exemplary finisher: a Strike that is part of a finisher and hits leaves the foe
+# off-guard until the start of the swashbuckler’s next turn. The trigger reads the Strike by the traits of the activity
+# that made it (a finisher), so a Strike from any other action adds nothing.
+id: fencer-exemplary-finisher
+level: 9
+traits:
+- swashbuckler
+trigger:
+  event: hit
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      traits:
+      - finisher
+effects:
+- kind: applyCondition
+  condition: off-guard
+  recipient: target
+  duration:
+    kind: untilStartOfTurn
+presentation:
+  name: Fencer Exemplary Finisher
+  slug: fencer-exemplary-finisher

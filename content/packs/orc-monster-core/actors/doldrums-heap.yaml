@@ -1,0 +1,79 @@
+# generated
+# Monster Core p. 295. Printed statistics; what no member carries is in the description as the printed line.
+id: doldrums-heap
+level: 9
+size: huge
+traits:
+- amphibious
+- plant
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 5
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 15
+  armorClass: 16
+  fortitude: 21
+  reflex: 18
+  will: 15
+  athletics: 21
+  stealth: 18
+speedFeet: 20
+speeds:
+  climb: 20
+  swim: 40
+maximumHitPoints: 300
+senses:
+- kind: wavesense
+  acuity: precise
+  rangeFeet: 120
+immunities:
+- criticalHits
+- mental
+- effectTrait: mental
+- precision
+- condition: unconscious
+resistances:
+- type: cold
+  value: 10
+weaknesses:
+- type: slashing
+  value: 10
+strikes:
+- key: tendril
+  attackModifier: 21
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 10
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: doldrums-heap-mirage-spores
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 12
+        flat: 10
+    dc: 28
+- kind: action
+  value: doldrums-heap-draw-in
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Doldrums Heap
+  slug: doldrums-heap
+  description: |-
+    **Constrict** [one-action] 1d12+10 bludgeoning, DC 28

@@ -1,0 +1,31 @@
+# generated
+# Monster Core p. 108. Young Adamantine Dragon: the area, the damage, the basic save, and the recovery are declared.
+id: young-adamantine-dragon-avalanche-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- primal
+area:
+  kind: cone
+  sizeFeet: 30
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 28
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 8
+      sides: 8
+presentation:
+  name: Avalanche Breath
+  slug: young-adamantine-dragon-avalanche-breath
+  description: |-
+    The dragon belches a mass of boulders that deals 8d8 bludgeoning damage in a 30-foot cone (DC 28 basic Reflex save). They can’t use Avalanche Breath again for 1d4 rounds.

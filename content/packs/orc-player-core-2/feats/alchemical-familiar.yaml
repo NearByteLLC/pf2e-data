@@ -1,0 +1,26 @@
+# Player Core 2 p. 63. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants the
+# familiar. Not declared: the construct familiar ability, which is fixed and does not count against the familiar’s
+# abilities, and the familiar’s use of the Intelligence modifier for Perception, Acrobatics, and Stealth. Its alchemist
+# prerequisite also admits the alchemist dedication, whose class feat slots take alchemist feats.
+id: alchemical-familiar
+level: 1
+traits:
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+grants:
+- kind: companion
+  value: familiar-template
+  role: familiar
+  replacement: downtime
+category: class
+presentation:
+  name: Alchemical Familiar
+  slug: alchemical-familiar
+  description: |-
+    You have used alchemy to create life, a simple creature formed from alchemical materials, reagents, and a bit of your own blood. You gain a familiar, which has the construct familiar ability; this is permanent, doesn’t require the familiar to have the tough familiar ability, and doesn’t count against your usual limit of familiar abilities (typically 2). The familiar uses your Intelligence modifier to determine its Perception, Acrobatics, and Stealth modifiers.

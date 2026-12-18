@@ -1,0 +1,76 @@
+# Player Core 2 p. 165. A melee Strike with an agile or finesse weapon or unarmed attack. The action is usable only while
+# the swashbuckler has panache, and as a finisher it ends panache (every panache effect, by its exclusive group) and
+# withholds every action with the attack trait until the end of the turn. Its Strike deals the finisher’s precision dice
+# (2d6, and 3d6, 4d6, 5d6, and 6d6 at 5th, 9th, 13th, and 17th level) in the weapon’s damage type, doubled on a critical
+# hit, in place of Precise Strike’s flat damage, which the referenced `finisher-underway` keeps off the Strike. Not
+# declared: the free Step on a failure (a step of a composite is not optional and the gate on an earlier step’s degree
+# reads “at least”, so a Step that the swashbuckler may take on a failure, or choose on a success, but not on a critical
+# failure, cannot be written).
+id: retreating-finisher-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- finisher
+- swashbuckler
+target:
+  kind: enemy
+  count: 1
+requirements:
+- kind: activeEffect
+  group: panache
+duration:
+  kind: untilEndOfTurn
+withholds:
+  traits:
+  - attack
+afterSteps:
+- kind: removeEffect
+  group: panache
+- kind: removeEffect
+  source: finisher-underway#lasting#0
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: finisher-underway
+  - kind: strike
+    select:
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: any
+          requirements:
+          - kind: strikeTrait
+            is: agile
+          - kind: strikeTrait
+            is: finesse
+    mode: melee
+    targets:
+      kind: chosen
+    additionalDamage:
+      dice:
+        of: level
+        steps:
+        - from: 1
+          value: 2
+        - from: 5
+          value: 3
+        - from: 9
+          value: 4
+        - from: 13
+          value: 5
+        - from: 17
+          value: 6
+        otherwise: 2
+      sides: 6
+      category: precision
+presentation:
+  name: Retreating Finisher
+  slug: retreating-finisher-action
+  description: |-
+    You make a calculated attack without letting down your guard. Make a melee Strike with the following failure effect.
+
+    **Failure** You Step as a free action.

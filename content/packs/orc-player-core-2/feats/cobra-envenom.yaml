@@ -1,0 +1,30 @@
+# Player Core 2 p. 124. Carried for builds, its stat-block text, and its Special: Cobra Stance's action raises its
+# Fortitude bonus to +2 for a holder of this feat. Not declared: the action itself (a Strike with extended reach and a
+# persistent poison die per weapon damage die, once per minute) and the prerequisite expert in unarmed attacks (the
+# engine's training requirement reads statistics, not weapon categories).
+id: cobra-envenom
+level: 10
+traits:
+- monk
+- poison
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: cobra-stance
+category: class
+presentation:
+  name: Cobra Envenom
+  slug: cobra-envenom
+  description: |-
+    **Frequency** once per minute
+
+    **Requirements** You are in Cobra Stance.
+
+    You slightly dislocate your joints to lash out with devious intent and the power to envenom your foe. Make a cobra fang Strike. Your reach with this Strike is 5 feet greater than normal. If this Strike hits, the persistent poison damage from your venomous trait increases to 1d4 persistent poison damage per weapon damage die.
+
+    **Special** If you have this feat, the circumstance bonus to Fortitude saves and Fortitude DC granted by Cobra Stance increases from +1 to +2.

@@ -1,0 +1,142 @@
+# Player Core 2 p. 269. A rank-3 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: that the target is a dead creature, and how
+# long it may have been dead at each rank; the new ancestry and body. Deity slot `death-deity` stands for a name the
+# printed text gives (eng/setting-terms.yaml).
+id: reincarnate
+rank: 3
+traits:
+- uncommon
+castTimeMinutes: 240
+cost:
+  kind: material
+  amount: 25
+  currency: gp
+  consumed: true
+  scaling:
+  - targetLevel
+primaryCaster:
+  proficiency: expert
+  skills:
+  - nature
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - occultism
+- skills:
+  - religion
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 10
+targetLevelLimit: 8
+target:
+  kind: creature
+  count: 1
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+heightening:
+- rank: 4
+  targetLevelLimit: 10
+- rank: 4
+  cost:
+    kind: material
+    amount: 40
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 5
+  targetLevelLimit: 12
+- rank: 5
+  cost:
+    kind: material
+    amount: 75
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 6
+  targetLevelLimit: 14
+- rank: 6
+  cost:
+    kind: material
+    amount: 125
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 7
+  targetLevelLimit: 16
+- rank: 7
+  cost:
+    kind: material
+    amount: 200
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 8
+  targetLevelLimit: 18
+- rank: 8
+  cost:
+    kind: material
+    amount: 300
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 9
+  targetLevelLimit: 20
+- rank: 9
+  cost:
+    kind: material
+    amount: 600
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+presentation:
+  name: Reincarnate
+  slug: reincarnate
+  slots:
+    deathDeity:
+      id: death-deity
+  description: |-
+    **Cast** 4 hours; **Cost** rare herbs worth a total value of the target’s level (minimum 1) × 25 gp; **Secondary Casters** 2
+
+    **Primary Check** Nature (expert); **Secondary Checks** Occultism, Religion
+
+    **Range** 10 feet; **Targets** 1 dead creature of up to 8th level
+
+    You call forth the target’s soul and attempt to incarnate it into a brand-new body. As the soul won’t be returning to the original body, only a small portion of the creature’s remains are required. These remains must have been part of the original body at the time of death, and the target must have died within the past week. If {{slot:deathDeity}} has decided that the target’s time has come or the target’s soul is trapped or doesn’t wish to return, this ritual automatically fails, but you discover this after you succeed at the Religion check and can end the ritual without paying the cost.
+
+    If the ritual is successful, the target’s new body has a random ancestry. Roll 1d20. On a result of 1 through 14, the new body is one of a common ancestry, while on a 15 through 20 they become a member of an uncommon or rare ancestry. The GM chooses possible ancestries based on those found in the region and randomly determines the ancestry. For instance, the GM could roll 1d8 to choose a common ancestry from *Player Core.* The target replaces their ancestry Hit Points, size, Speeds, attribute boosts and flaws, traits, and special abilities with those of their new ancestry. The target loses their heritage and ancestry feats, selecting replacements from their new ancestry. The target’s background, class features, and languages remain unaltered.
+
+    **Critical Success** You reincarnate the target into a new adult body. This new body has full HP and has the same spells prepared as the original did when it died.
+
+    **Success** As critical success, except the new body has 1 HP and no spells prepared. The soul takes some time to adjust to their new body, leaving them clumsy 2, drained 2, and enfeebled 2 for 1 week; these conditions can’t be removed or reduced by any means until the week has passed.
+
+    **Failure** You fail to reincarnate the target.
+
+    **Critical Failure** The target’s soul becomes trapped in an unintelligent animal creature of the GM’s choosing, with a level no greater than half the target’s level. While trapped, the target has an Intelligence modifier of –5 and can’t use any of their own abilities.
+
+    **Heightened (4th)** The maximum level of the target increases to 10. The cost is the target’s level (minimum 1) × 40 gp.
+
+    **Heightened (5th)** The maximum level of the target increases to 12. The cost is the target’s level (minimum 1) × 75 gp.
+
+    **Heightened (6th)** The maximum level of the target increases to 14. The cost is the target’s level (minimum 1) × 125 gp. The target must have died within the past month.
+
+    **Heightened (7th)** The maximum level of the target increases to 16. The cost is the target’s level (minimum 1) × 200 gp. The target must have died within the past month.
+
+    **Heightened (8th)** The maximum level of the target increases to 18. The cost is the target’s level (minimum 1) × 300 gp. The target must have died within the past year.
+
+    **Heightened (9th)** The maximum level of the target increases to 20. The cost is the target’s level (minimum 1) × 600 gp. The target must have died within the past decade.

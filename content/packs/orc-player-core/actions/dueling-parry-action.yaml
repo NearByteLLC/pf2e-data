@@ -1,0 +1,39 @@
+# Player Core p. 141. A +2 circumstance bonus to AC until the start of the fighter's next turn, with exactly one
+# one-handed weapon wielded and the other hand free; the requirements are also upkeep, so the bonus ends when they lapse.
+id: dueling-parry-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- fighter
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 1
+  maximum: 1
+  hands: 1
+- kind: freeHands
+  minimum: 1
+upkeep:
+- kind: wieldedWeaponCount
+  minimum: 1
+  maximum: 1
+  hands: 1
+- kind: freeHands
+  minimum: 1
+target:
+  kind: self
+  count: 1
+duration:
+  kind: untilStartOfTurn
+effects:
+- kind: modify
+  fact: armorClass
+  type: circumstance
+  value: 2
+presentation:
+  name: Dueling Parry
+  slug: dueling-parry-action
+  description: |-
+    **Requirements** You are wielding a single one-handed melee weapon and hold nothing else in your hands.
+
+    You can parry attacks against you with your one-handed weapon. You gain a +2 circumstance bonus to AC until the start of your next turn as long as you continue to meet the requirements.

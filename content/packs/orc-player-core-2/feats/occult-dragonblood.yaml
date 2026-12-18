@@ -1,0 +1,25 @@
+# Player Core 2 p. 45. A lineage feat: selectable only at 1st level, never retrained, and only one lineage. Fixed
+# training in Occultism; the build asks for a substitute when it is already trained. Grants the Oddity Identification
+# skill feat. Not declared: the restriction on a draconic exemplar.
+id: occult-dragonblood
+level: 1
+traits:
+- dragonblood
+- lineage
+prerequisites:
+- kind: trait
+  trait: dragonblood
+limits:
+  firstLevelOnly: true
+  retrainable: false
+grants:
+- kind: proficiency
+  value: occultism
+- kind: feat
+  value: oddity-identification
+  waivesPrerequisites: true
+category: ancestry
+presentation:
+  name: Occult Dragonblood
+  slug: occult-dragonblood
+  description: Your blood contains a tiny fragment of unusual or inexplicable power from a mysterious dragon, such as a conspirator dragon or omen dragon. You are drawn to the stranger parts of the world and can generally spot them with a glance. You gain the trained proficiency rank in Occultism. If you would automatically become trained in Occultism (from your background or class, for example), you instead become trained in a skill of your choice. You gain the Oddity Identification skill feat. If you choose a draconic exemplar, you must choose an occult dragon.

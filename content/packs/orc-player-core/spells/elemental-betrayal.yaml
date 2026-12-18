@@ -1,0 +1,39 @@
+# Player Core p. 385. Carried for spell lists, builds, and its stat-block text: the cast reports `elemental-betrayal` to
+# the host, which runs the spell.
+id: elemental-betrayal
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- hex
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: elemental-betrayal
+presentation:
+  name: Elemental Betrayal
+  slug: elemental-betrayal
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    **Lesson** elements
+
+    Your patron uses its superior command of the elements, empowering them to undermine your foe. When you Cast this Spell, choose air, earth, metal, fire, water, or wood. The target gains weakness 2 to that trait.
+
+    **Heightened (+2)** Increase the weakness by 1.

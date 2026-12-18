@@ -1,0 +1,100 @@
+# generated
+# Monster Core p. 173. Printed statistics; what no member carries is in the description as the printed line.
+id: umbral-gnome-warrior
+level: 2
+size: small
+traits:
+- gnome
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 0
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 9
+  reflex: 8
+  will: 5
+  athletics: 8
+  intimidation: 5
+  stealth: 5
+speedFeet: 20
+maximumHitPoints: 34
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: gnomish
+- settingSlot: underground-common-language
+startingItems:
+- key: heavy-crossbow
+  definition:
+    packId: orc-player-core
+    id: heavy-crossbow
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: spear
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: spear
+  weapon: spear
+  attackModifier: 10
+  damageModifier: 4
+- key: heavy-crossbow
+  weapon: heavy-crossbow
+  attackModifier: 8
+  damageModifier: 0
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 15
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: 1
+presentation:
+  name: Umbral Gnome Warrior
+  slug: umbral-gnome-warrior
+  description: |-
+    **AC** 20 with shield raised
+
+    **Items** heavy crossbow (20 bolts), steel shield (Hardness 5, HP 20, BT 10)
+
+    **Ranged** [one-action] heavy crossbow +8 (range increment 120 feet, reload 2), **Damage** 1d10 piercing

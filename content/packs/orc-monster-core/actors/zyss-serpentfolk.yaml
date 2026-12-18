@@ -1,0 +1,147 @@
+# generated
+# Monster Core p. 303. Printed statistics; what no member carries is in the description as the printed line.
+id: zyss-serpentfolk
+level: 2
+traits:
+- uncommon
+- humanoid
+- serpentfolk
+attributes:
+  strength: -1
+  dexterity: 4
+  constitution: -2
+  intelligence: 4
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 4
+  reflex: 8
+  will: 8
+  acrobatics: 8
+  arcana: 8
+  deception: 9
+  occultism: 8
+  society: 8
+speedFeet: 25
+maximumHitPoints: 25
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-3
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+resistances:
+- type: poison
+  value: 5
+strikes:
+- key: fangs
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - finesse
+  riders:
+  - zyss-serpentfolk-serpentfolk-venom
+- key: dagger
+  weapon: dagger
+  attackModifier: 10
+  damageModifier: 1
+  riders:
+  - zyss-serpentfolk-serpentfolk-venom
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 10
+  damageModifier: 2
+  riders:
+  - zyss-serpentfolk-serpentfolk-venom
+grants:
+- kind: feature
+  value: zyss-serpentfolk-thin-of-blood
+- kind: action
+  value: zyss-serpentfolk-serpentfolk-venom
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: feature
+  value: zyss-serpentfolk-serpentfolk-venom-exposure
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 18
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+    uses: atWill
+presentation:
+  name: Zyss Serpentfolk
+  slug: zyss-serpentfolk
+  description: |-
+    **Will** +4 status vs. mental
+
+    **Items** shortbow (30 arrows)
+
+    **Ranged** [one-action] shortbow +10 (deadly d10, range increment 60 feet), **Damage** 1d6+2 piercing plus serpentfolk venom
+
+    **Occult Innate Spells** *blur* (self only)

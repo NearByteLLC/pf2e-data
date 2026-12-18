@@ -1,0 +1,81 @@
+# Player Core p. 222; the expert spellcasting benefits are on p. 215. Raises the witch archetype's source to expert
+# and adds a 4th-rank slot at 12th level, a 5th-rank slot at 14th, and a 6th-rank slot at 16th. The prerequisite reads
+# the skill of the chosen patron's tradition.
+# The basic feat's rule that each new rank adds two spells to the familiar is read as standing, so each new rank here adds two (the
+# repertoire rows).
+id: expert-witch-spellcasting
+level: 12
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-witch-spellcasting
+- kind: any
+  requirements:
+  - kind: all
+    requirements:
+    - kind: classOption
+      classOption: the-inscribed-one
+    - kind: training
+      statistic: arcana
+      rank: master
+  - kind: all
+    requirements:
+    - kind: any
+      requirements:
+      - kind: classOption
+        classOption: silence-in-snow
+      - kind: classOption
+        classOption: wilding-steward
+    - kind: training
+      statistic: nature
+      rank: master
+  - kind: all
+    requirements:
+    - kind: any
+      requirements:
+      - kind: classOption
+        classOption: spinner-of-threads
+      - kind: classOption
+        classOption: starless-shadow
+      - kind: classOption
+        classOption: the-resentment
+    - kind: training
+      statistic: occultism
+      rank: master
+  - kind: all
+    requirements:
+    - kind: classOption
+      classOption: faiths-flamekeeper
+    - kind: training
+      statistic: religion
+      rank: master
+spellcasting:
+  extend:
+    source: witch-dedication
+    slots:
+    - level: 12
+      rank: 4
+      count: 1
+    - level: 14
+      rank: 5
+      count: 1
+    - level: 16
+      rank: 6
+      count: 1
+    repertoire:
+    - level: 12
+      count: 2
+    - level: 14
+      count: 2
+    - level: 16
+      count: 2
+    proficiencyIncreases:
+    - level: 12
+      rank: expert
+category: archetype
+presentation:
+  name: Expert Witch Spellcasting
+  slug: expert-witch-spellcasting
+  description: |-
+    You gain the expert spellcasting benefits.

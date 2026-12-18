@@ -1,0 +1,17 @@
+# Player Core 2 p. 117. Every unarmed attack the monk has counts as adamantine, a stance's Strike included.
+id: adamantine-strikes
+level: 17
+traits:
+- monk
+effects:
+- kind: grantStrikeTraits
+  where:
+    kind: strikeSource
+    is: unarmed
+  materials:
+  - adamantine
+presentation:
+  name: Adamantine Strikes
+  slug: adamantine-strikes
+  description: |-
+    When you focus your will into your limbs, your blows are as unyielding as the hardest of metals. Your unarmed attacks are treated as adamantine.

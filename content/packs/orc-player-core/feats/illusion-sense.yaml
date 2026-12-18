@@ -1,0 +1,45 @@
+# Player Core p. 52. The secret check to disbelieve within 10 feet is left to the host.
+id: illusion-sense
+level: 1
+traits:
+- gnome
+prerequisites:
+- kind: trait
+  trait: gnome
+trigger:
+  anyOf:
+  - event: check
+    timing: before
+    filter:
+      kind: all
+      requirements:
+      - kind: eventStatistic
+        in:
+        - perception
+      - kind: eventTrait
+        any:
+        - illusion
+  - event: savingThrow
+    timing: before
+    filter:
+      kind: all
+      requirements:
+      - kind: eventStatistic
+        in:
+        - will
+      - kind: eventTrait
+        any:
+        - illusion
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+category: ancestry
+presentation:
+  name: Illusion Sense
+  slug: illusion-sense
+  description: |-
+    Your ancestors spent their days cloaked and cradled in illusions, and as a result, sensing illusion magic is second nature to you. You gain a +1 circumstance bonus to both Perception checks and Will saves against illusions.
+
+    When you come within 10 feet of an illusion that can be disbelieved, the GM rolls a secret check for you to disbelieve it, even if you didn’t spend an action to Interact with the illusion.

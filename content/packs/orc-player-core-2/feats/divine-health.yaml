@@ -1,0 +1,84 @@
+# Player Core 2 p. 94. Carried for builds, prerequisites, and its stat-block text. Declares the +2 status bonus to saving
+# throws against diseases and poisons, and the +1 status bonus each ally inside the champion's aura holds while there
+# (`auraEffects` on the champion's aura). Not declared: the same bonus to flat checks to recover from persistent poison
+# damage, and the better degree of success on a save against a disease or poison (the character's own, and one degree
+# more with the sacred body class feature).
+id: divine-health
+level: 2
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+effects:
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - disease
+    - poison
+- kind: modify
+  fact: reflex
+  type: status
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - disease
+    - poison
+- kind: modify
+  fact: will
+  type: status
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - disease
+    - poison
+auraEffects:
+- aura: champions-aura
+  affects:
+  - ally
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: status
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - disease
+      - poison
+  - kind: modify
+    fact: reflex
+    type: status
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - disease
+      - poison
+  - kind: modify
+    fact: will
+    type: status
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - disease
+      - poison
+category: class
+presentation:
+  name: Divine Health
+  slug: divine-health
+  description: |-
+    Your faith makes you resistant to disease, protecting you as you offer succor to the ill. You gain a +2 status bonus to saves against diseases and poisons and to flat checks to recover from persistent poison damage. Allies in your champion’s aura get this benefit, but their bonus is +1.
+
+    In addition, if you roll a success on a save against a disease or poison, you get a critical success instead. (Your allies don’t share this benefit.) If you have the sacred body class feature, when you roll a critical failure on a save against a disease or poison, you get a failure instead.

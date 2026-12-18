@@ -1,0 +1,44 @@
+# Player Core 2 p. 61. The mutagenist’s field benefit: when the alchemist uses a mutagen (an activated item that
+# carries the label `mutagen`, whoever created it), the alchemist gains temporary Hit Points equal to half the level
+# plus the Intelligence modifier for 1 minute, and the feature does not fire again while the 1-minute effect lasts.
+# The engine refuses a grant that could be 0, so the amount is at least 1, which differs from the printed minimum of 0
+# for the Intelligence modifier only where the sum would be 0 (an Intelligence modifier of 0 or less at 1st level).
+# Not declared: the end of the temporary Hit Points with the mutagen’s own duration, when that is shorter than 1
+# minute, and the clause counting only a mutagen that is drunk (any activation of a mutagen counts).
+id: mutagenist-field-benefit
+level: 1
+traits:
+- alchemist
+trigger:
+  event: itemActivated
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventItemLabel
+      any:
+      - mutagen
+requirements:
+- kind: not
+  requirement:
+    kind: activeEffect
+    group: mutagenist-field-benefit
+duration:
+  kind: minutes
+  amount: 1
+exclusiveGroup: mutagenist-field-benefit
+effects:
+- kind: temporaryHitPoints
+  amount:
+    sum:
+    - of: level
+      every: 2
+    - attribute: intelligence
+    minimum: 1
+presentation:
+  name: Mutagenist Field Benefit
+  slug: mutagenist-field-benefit
+  description: |-
+    When you use a mutagen, you gain a number of temporary Hit Points equal to your Intelligence modifier (minimum 0) plus half your level. These temporary Hit Points last for 1 minute or until the mutagen’s duration expires, whichever comes first. You can’t gain temporary HP from drinking a mutagen again for 1 minute.

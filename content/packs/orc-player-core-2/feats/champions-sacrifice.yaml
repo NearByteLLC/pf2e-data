@@ -1,0 +1,22 @@
+# Player Core 2 p. 98. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+id: champions-sacrifice
+level: 12
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+- kind: not
+  requirement:
+    kind: classOption
+    classOption: unholy-sanctification
+category: class
+presentation:
+  name: Champion’s Sacrifice
+  slug: champions-sacrifice
+  description: |-
+    You can suffer so that others might live. You can cast the *champion’s sacrifice* devotion spell.

@@ -1,0 +1,71 @@
+# generated
+# Monster Core p. 188. Printed statistics; what no member carries is in the description as the printed line.
+id: sea-hag
+level: 3
+traits:
+- amphibious
+- hag
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 4
+  intelligence: 1
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 19
+  fortitude: 11
+  reflex: 8
+  will: 10
+  acrobatics: 8
+  athletics: 11
+  deception: 10
+  occultism: 8
+  stealth: 8
+speedFeet: 25
+speeds:
+  swim: 35
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+- settingSlot: water-elemental-language
+immunities:
+- effectTrait: polymorph
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: claw
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: coven
+- kind: action
+  value: sea-hag-dread-gaze
+- kind: feature
+  value: sea-hag-sea-hags-bargain
+- kind: feature
+  value: saves-vs-magic-status-1
+presentation:
+  name: Sea Hag
+  slug: sea-hag
+  description: |-
+    **Coven** A sea hag adds *humanoid form*, *mariner’s curse*, and *water walk* to their coven’s spells. Their spell DC when leading a coven is 20.

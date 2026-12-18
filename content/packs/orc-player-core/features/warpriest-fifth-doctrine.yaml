@@ -1,0 +1,28 @@
+# Player Core p. 112. From 15th level, a success on a Fortitude save becomes a critical success.
+id: warpriest-fifth-doctrine
+level: 1
+traits:
+- cleric
+requirements:
+- kind: level
+  minimum: 15
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - fortitude
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Warpriest Fifth Doctrine
+  slug: warpriest-fifth-doctrine
+  description: |-
+    When you roll a success at a Fortitude save, you get a critical success instead.

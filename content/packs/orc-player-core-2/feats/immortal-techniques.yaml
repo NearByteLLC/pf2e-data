@@ -1,0 +1,26 @@
+# Player Core 2 p. 127. Grants the feature that declares the rule: `immortal-techniques-temporary-hit-points`, which gives
+# 20 temporary Hit Points the first time each round the monk uses an action with the monk and stance traits. Not declared:
+# that the temporary Hit Points end at the start of the monk’s next turn (an effect’s temporary Hit Points are not held
+# for a duration of their own, so they stay until spent).
+id: immortal-techniques
+level: 20
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+- kind: feat
+  feat: master-of-many-styles-monk
+grants:
+- kind: feature
+  value: immortal-techniques-temporary-hit-points
+category: class
+presentation:
+  name: Immortal Techniques
+  slug: immortal-techniques
+  description: |-
+    You flow from technique to technique, renewing yourself as you embrace each style you have mastered. The first time each round that you use an action that has both the monk and stance traits, you gain 20 temporary Hit Points that last until the start of your next turn.

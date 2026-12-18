@@ -1,0 +1,41 @@
+# Player Core 2 p. 241. Carried for spell lists, builds, and its stat-block text: the cast reports `blistering-
+# invective` to the host, which runs the spell.
+id: blistering-invective
+rank: 2
+traditions:
+- occult
+traits:
+- auditory
+- concentrate
+- emotion
+- fear
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: blistering-invective
+presentation:
+  name: Blistering Invective
+  slug: blistering-invective
+  description: |-
+    A heap of insults and invectives spew from your mouth—words so devastating your foes burn from the intensity of your diatribe. Your words deal 2d6 persistent fire damage, and the target must attempt a Will save. If the target doesn’t understand the language or you’re not speaking a language, it gains a +4 circumstance bonus to its save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half the persistent fire damage.
+
+    **Failure** The target becomes frightened 1 and takes the full persistent fire damage.
+
+    **Critical Failure** The target becomes frightened 2 and takes double the persistent fire damage.
+
+    **Heightened (+2)** You can target two additional creatures, and the persistent damage increases by 2d6.

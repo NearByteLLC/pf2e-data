@@ -1,0 +1,40 @@
+# Player Core p. 325. Carried for spell lists, builds, and its stat-block text: the cast reports `divine-immolation` to
+# the host, which runs the spell.
+id: divine-immolation
+rank: 5
+traditions:
+- divine
+traits:
+- concentrate
+- fire
+- manipulate
+- sanctified
+- spirit
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 20
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: divine-immolation
+presentation:
+  name: Divine Immolation
+  slug: divine-immolation
+  description: |-
+    Divine flames scour creatures within the area. Creatures take 6d6 fire damage and 2d6 persistent fire damage. The divine power within the flames scorches the spirit as well; a creature takes spirit damage instead of fire damage from *divine immolation* if that would be more detrimental to the creature (as determined by the GM).
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage and no persistent damage.
+
+    **Failure** The creature takes full damage and persistent damage.
+
+    **Critical Failure** The creature takes double damage and double persistent damage.
+
+    **Heightened (+1)** The damage increases by 1d6 and persistent damage increases by 1d6.

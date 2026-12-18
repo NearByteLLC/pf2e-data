@@ -1,0 +1,146 @@
+# generated
+# Monster Core p. 89. Printed statistics; what no member carries is in the description as the printed line.
+id: sarglagon
+level: 8
+size: large
+traits:
+- amphibious
+- devil
+- fiend
+- unholy
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 2
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 18
+  armorClass: 27
+  fortitude: 18
+  reflex: 13
+  will: 16
+  arcana: 14
+  athletics: 18
+  deception: 15
+  diplomacy: 15
+  intimidation: 17
+  stealth: 15
+speedFeet: 25
+speeds:
+  fly: 25
+  swim: 30
+maximumHitPoints: 120
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- diabolic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - silver
+- type: piercing
+  value: 5
+  except:
+  - silver
+- type: slashing
+  value: 5
+  except:
+  - silver
+- type: poison
+  value: 10
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: fangs
+  attackModifier: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - magical
+- key: tentacle-arm
+  attackModifier: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - magical
+  riders:
+  - sarglagon-sarglagon-venom
+grants:
+- kind: feature
+  value: sarglagon-heavy-aura
+- kind: action
+  value: sarglagon-stygian-guardian
+- kind: action
+  value: sarglagon-drown
+- kind: action
+  value: sarglagon-sarglagon-venom
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: feature
+  value: sarglagon-sarglagon-venom-exposure
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 23
+  attack: 18
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-torrent
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+    uses: constant
+presentation:
+  name: Sarglagon
+  slug: sarglagon
+  description: |-
+    **Perception** see the unseen
+
+    **Rituals** DC 23; *diabolic pact*

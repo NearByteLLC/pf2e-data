@@ -1,0 +1,185 @@
+# generated
+# Monster Core p. 116. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-empyreal-dragon
+level: 19
+size: gargantuan
+traits:
+- uncommon
+- divine
+- dragon
+- holy
+attributes:
+  strength: 10
+  dexterity: 6
+  constitution: 8
+  intelligence: 5
+  wisdom: 8
+  charisma: 6
+statistics:
+  perception: 35
+  armorClass: 43
+  fortitude: 31
+  reflex: 31
+  will: 35
+  acrobatics: 31
+  athletics: 35
+  diplomacy: 31
+  intimidation: 31
+  medicine: 35
+  religion: 32
+  society: 30
+  lore:
+  - settingSlot: archon-plane
+    value: 32
+speedFeet: 80
+speeds:
+  fly: 200
+maximumHitPoints: 350
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: imprecise
+  rangeFeet: 30
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+- settingSlot: undead-language
+immunities:
+- effectTrait: fear
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- trait: unholy
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 35
+  effectTraits:
+  - holy
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 16
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: claws
+  attackModifier: 35
+  effectTraits:
+  - holy
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 8
+  damageType: slashing
+  damageModifier: 16
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 33
+  effectTraits:
+  - holy
+  reachFeet: 25
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 16
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: wing
+  attackModifier: 33
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 16
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: ancient-empyreal-dragon-inspiring-presence
+- kind: action
+  value: ancient-empyreal-dragon-divine-deflection
+- kind: action
+  value: ancient-empyreal-dragon-direct-halo
+- kind: action
+  value: ancient-empyreal-dragon-draconic-frenzy
+- kind: feature
+  value: ancient-empyreal-dragon-draconic-momentum
+- kind: action
+  value: ancient-empyreal-dragon-halo-pulse
+- kind: action
+  value: ancient-empyreal-dragon-spirit-breath
+- kind: feature
+  value: saves-vs-divine-status-2
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 41
+  attack: 33
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Ancient Empyreal Dragon
+  slug: ancient-empyreal-dragon
+  description: |-
+    **Languages** *truespeech*
+
+    **Divine Innate Spells** *interplanar teleport* (self only)

@@ -1,0 +1,141 @@
+# generated
+# Monster Core p. 169. Printed statistics; what no member carries is in the description as the printed line.
+id: rune-giant
+level: 16
+size: gargantuan
+traits:
+- uncommon
+- giant
+- humanoid
+- unholy
+attributes:
+  strength: 9
+  dexterity: 2
+  constitution: 7
+  intelligence: 2
+  wisdom: 6
+  charisma: 4
+statistics:
+  perception: 28
+  armorClass: 38
+  fortitude: 33
+  reflex: 26
+  will: 28
+  arcana: 28
+  athletics: 32
+  crafting: 28
+  intimidation: 28
+  society: 27
+speedFeet: 45
+maximumHitPoints: 330
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+- settingSlot: earth-elemental-language
+immunities:
+- fire
+strikes:
+- key: greatsword
+  attackModifier: 33
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: longspear
+  attackModifier: 32
+  reachFeet: 25
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 17
+  traits:
+  - magical
+- key: fist
+  attackModifier: 31
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - agile
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: rune-giant-command-giants
+- kind: action
+  value: rune-giant-demand
+- kind: action
+  value: rune-giant-flashing-runes
+- kind: action
+  value: rune-giant-invoke-rune
+- kind: action
+  value: rune-giant-wide-swing
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 35
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 7
+    uses: constant
+presentation:
+  name: Rune Giant
+  slug: rune-giant
+  description: |-
+    **Items** +2 greater striking greatsword, +1 striking longspear, +1 splint mail
+
+    **Speed** fly 45 feet
+
+    **Reactive Strike** [reaction] See page 359. The rune giant gains an additional reaction at the beginning of each of their turns that they can use only for a Reactive Strike.

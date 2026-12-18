@@ -1,0 +1,38 @@
+# Player Core p. 336. Carried for spell lists, builds, and its stat-block text: the cast reports `ill-omen` to the host,
+# which runs the spell.
+id: ill-omen
+rank: 1
+traditions:
+- occult
+traits:
+- concentrate
+- curse
+- manipulate
+- misfortune
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: rounds
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: ill-omen
+presentation:
+  name: Ill Omen
+  slug: ill-omen
+  description: |-
+    The target is struck with misfortune, which throws it off balance. The target must attempt a Will save.
+
+    **Success** The target is unaffected.
+
+    **Failure** The first time during the duration that the target attempts an attack roll or skill check, it must roll twice and use the worse result.
+
+    **Critical Failure** Every time during the duration that the target attempts an attack roll or skill check, it must roll twice and use the worse result.

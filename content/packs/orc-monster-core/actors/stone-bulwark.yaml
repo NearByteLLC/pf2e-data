@@ -1,0 +1,96 @@
+# generated
+# Monster Core p. 324. Printed statistics; what no member carries is in the description as the printed line.
+id: stone-bulwark
+level: 11
+size: large
+traits:
+- uncommon
+- construct
+- mindless
+living: false
+attributes:
+  strength: 7
+  dexterity: -1
+  constitution: 4
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 17
+  armorClass: 30
+  fortitude: 24
+  reflex: 18
+  will: 19
+  athletics: 26
+speedFeet: 20
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - adamantine
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+strikes:
+- key: fist
+  attackModifier: 24
+  reachFeet: 10
+  traits:
+  - magical
+  riders:
+  - stone-bulwark-binding-stone
+- key: rock
+  attackModifier: 22
+  rangeIncrementFeet: 120
+  traits:
+  - brutal
+  - magical
+  riders:
+  - stone-bulwark-binding-stone
+grants:
+- kind: feature
+  value: stone-bulwark-statuary-aura
+- kind: action
+  value: stone-bulwark-binding-stone
+- kind: action
+  value: stone-bulwark-inexorable-march
+- kind: action
+  value: throw-rock
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Stone Bulwark
+  slug: stone-bulwark
+  description: |-
+    **Resistances** spells 10 (except cold, earth, or water)
+
+    **Melee** [one-action] fist +24 (magical, reach 10 feet), **Damage** 2d10+13 bludgeoning and binding stone
+
+    **Ranged** [one-action] rock +22 (brutal, magical, range increment 120 feet), **Damage** 2d6+11 bludgeoning and binding stone

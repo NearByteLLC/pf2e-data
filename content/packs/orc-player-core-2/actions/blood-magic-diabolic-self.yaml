@@ -1,0 +1,43 @@
+# Player Core 2 p. 150. Tongue of Flame, one choice of the diabolic bloodline’s blood magic effect: a +2 status bonus
+# to your Deception checks for 1 round. A free action offered to the sorcerer after Casting a Spell that is a
+# sorcerous gift spell cast from a spell slot or a bloodline spell cast with a Focus Point, on the sorcerer. The
+# effect is offered after the cast and not chosen before the spell resolves.
+id: blood-magic-diabolic-self
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells: [charm, floating-flame, enthrall, suggestion, wave-of-despair, truesight, divine-decree, divine-inspiration, falling-stars]
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells: [diabolic-edict, embrace-the-pit, hellfire-plume]
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: deception
+    type: status
+    value: 2
+presentation:
+  name: Blood Magic—Tongue of Flame (You)
+  slug: blood-magic-diabolic-self

@@ -1,0 +1,24 @@
+# Player Core p. 150. A free action at the start of the fighter's turn that uses one single-action stance the fighter has.
+id: master-of-many-styles-action
+cost:
+  kind: free
+traits:
+- fighter
+trigger:
+  event: turnStart
+  timing: after
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    select:
+      trait: stance
+presentation:
+  name: Master of Many Styles
+  slug: master-of-many-styles-action
+  description: |-
+    **Trigger** Your turn begins.
+
+    You move fluidly between stances, using your mastery of combat to always adopt the best tactics. You use an action with the stance trait.

@@ -1,0 +1,33 @@
+# Player Core p. 281. Level 1, as the errata confirms. The description's deity example is carried as the setting slot `hunt-deity`
+# (eng/setting-terms.yaml), recast so the name is not possessive.
+id: composite-longbow
+category: weapon
+level: 1
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 100
+  reload: 0
+  ammunition: arrow
+  volleyFeet: 30
+price:
+  gold: 20
+bulk: '2'
+traits:
+- deadly: d10
+- propulsive
+presentation:
+  name: Composite Longbow
+  slug: composite-longbow
+  slots:
+    deity:
+      id: hunt-deity
+  description: |-
+    This projectile weapon is made from horn, wood, and sinew laminated together to increase the power of its pull and the force of its projectile. Like all longbows, its great size also increases the bow’s range and power. You must use two hands to fire it, and it cannot be used while mounted. Any time an ability is specifically restricted to a longbow, such as the favored weapon of {{slot:deity}}, it also applies to composite longbows unless otherwise stated.

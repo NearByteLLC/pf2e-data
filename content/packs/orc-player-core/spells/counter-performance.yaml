@@ -1,0 +1,50 @@
+# Player Core p. 370. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `counter-performance` to the host, which runs the spell. Offered at the caster's own save and
+# an ally's against an auditory or visual effect, and resolved on the creatures in its 60-foot emanation.
+id: counter-performance
+rank: 1
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- composition
+- concentrate
+- focus
+- fortune
+- mental
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: savingThrow
+    timing: before
+    filter:
+      kind: all
+      requirements:
+      - kind: eventTrait
+        any:
+        - auditory
+        - visual
+      - kind: any
+        requirements:
+        - kind: eventTarget
+          is: self
+        - kind: eventTarget
+          is: ally
+area:
+  kind: emanation
+  sizeFeet: 60
+effects:
+- kind: reportInformation
+  topic: counter-performance
+presentation:
+  name: Counter Performance
+  slug: counter-performance
+  description: |-
+    **Area** 60-foot emanation
+
+    **Trigger** You or an ally within 60 feet rolls a saving throw against an auditory or visual effect.
+
+    Your performance protects you and your allies. Roll a Performance check for a type you know—it must be an auditory performance if the trigger was auditory or a visual one for a visual trigger, and this action gains the traits for the type of performance. You and allies in the area can use the better result between your Performance check and the saving throw.

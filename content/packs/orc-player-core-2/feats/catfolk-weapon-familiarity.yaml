@@ -1,0 +1,27 @@
+# Player Core 2 p. 10. The kama, kukri, and scimitar count as simple (the sickle already is). Access to uncommon catfolk
+# weapons and the 5th-level critical specialization are not declared. The catfolk weapons are not defined in this pack.
+id: catfolk-weapon-familiarity
+level: 1
+traits:
+- catfolk
+prerequisites:
+- kind: trait
+  trait: catfolk
+grants:
+- kind: weaponAsCategory
+  value: kama
+  as: simple
+- kind: weaponAsCategory
+  value: kukri
+  as: simple
+- kind: weaponAsCategory
+  value: scimitar
+  as: simple
+category: ancestry
+presentation:
+  name: Catfolk Weapon Familiarity
+  slug: catfolk-weapon-familiarity
+  description: |-
+    You gain access to all uncommon weapons with the catfolk trait. You have familiarity with weapons with the catfolk trait plus the kama, kukri, scimitar, and sickle—for the purpose of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.
+
+    At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.

@@ -1,0 +1,34 @@
+# Player Core 2 p. 252. Carried for spell lists, builds, and its stat-block text: the cast reports `spout` to the host,
+# which runs the spell.
+id: spout
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- cantrip
+- concentrate
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: spout
+presentation:
+  name: Spout
+  slug: spout
+  description: |-
+    **Area** a 5-foot cube
+
+    Water blasts upward, coming out of the ground, rising from a pool, or even manifesting from thin air. Any creatures in the area take 2d4 bludgeoning damage, with a basic Reflex saving throw. A creature that critically fails its save is disoriented by the explosion of water, becoming off-guard until the end of your next turn.
+
+    You can change this spell’s area to a 5-foot burst, provided you center the burst in a body of water. This body of water can be as small as a pond or creek, but not as small as a puddle or bathtub.
+
+    **Heightened (+1)** The damage increases by 1d4.

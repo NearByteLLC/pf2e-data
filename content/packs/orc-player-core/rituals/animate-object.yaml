@@ -1,0 +1,101 @@
+# Player Core p. 390. A rank-2 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (p. 389). The outcomes are the GM’s to narrate, so each degree is
+# declared as narrative, and a failure as no effect. The level of the creature made is the host’s to supply
+# (`subjectLevel: host`); the Creature Creation Rituals table (p. 390) prices the ritual by it and limits it to twice
+# the cast rank less 3.
+id: animate-object
+rank: 2
+traits:
+- uncommon
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount:
+    of: targetLevel
+    steps:
+    - from: 1
+      value: 60
+    - from: 2
+      value: 105
+    - from: 3
+      value: 180
+    - from: 4
+      value: 300
+    - from: 5
+      value: 480
+    - from: 6
+      value: 750
+    - from: 7
+      value: 1080
+    - from: 8
+      value: 1500
+    - from: 9
+      value: 2100
+    - from: 10
+      value: 3000
+    - from: 11
+      value: 4200
+    - from: 12
+      value: 6000
+    - from: 13
+      value: 9000
+    - from: 14
+      value: 13500
+    - from: 15
+      value: 19500
+    - from: 16
+      value: 30000
+    - from: 17
+      value: 45000
+    otherwise: 15
+  currency: gp
+  consumed: true
+subjectLevel: host
+targetLevelLimit:
+  of: castRank
+  times: 2
+  plus: -3
+primaryCaster:
+  proficiency: expert
+  skills:
+  - arcana
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - crafting
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 10
+target:
+  kind: object
+  count: 1
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Animate Object
+  slug: animate-object
+  description: |-
+    **Cast** 1 day; **Cost** rare oils, see Creature Creation Rituals; **Secondary Casters** 1
+
+    **Primary Check** Arcana (expert); **Secondary Checks** Crafting
+
+    **Range** 10 feet; **Target** 1 object
+
+    You transform the target into an animated object with a level up to that allowed by the Creature Creation Rituals table and of a type corresponding to the object (so a broom would become an animated broom).
+
+    **Critical Success** The target becomes an animated object of the appropriate type. If it’s at least 4 levels lower than you, you can make it a minion. This gives it the minion trait, meaning it can use 2 actions when you command it, and commanding it is a single action that has the auditory and concentrate traits. You can have a maximum of four minions under your control. If it doesn’t become a minion, you can give it one simple command. It pursues that goal single-mindedly, ignoring any of your subsequent commands.
+
+    **Success** As critical success, except an animated object that doesn’t become your minion stays in place and attacks anyone that attacks it or tries to steal or move it, rather than following your command.
+
+    **Failure** You fail to create the animated object.
+
+    **Critical Failure** You create the animated object, but it goes berserk and attempts to destroy you.

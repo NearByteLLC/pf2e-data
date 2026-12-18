@@ -1,0 +1,33 @@
+# Player Core p. 375. Carried for spell lists, builds, and its stat-block text: the cast reports `word-of-freedom` to
+# the host, which runs the spell.
+id: word-of-freedom
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- mental
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: word-of-freedom
+presentation:
+  name: Word of Freedom
+  slug: word-of-freedom
+  description: |-
+    You utter a liberating word of power that frees a creature. You suppress one of the following conditions of your choice: confused, frightened, grabbed, paralyzed, or restrained. The target isn’t affected by the chosen condition, and if you suppress the grabbed or restrained condition, the target automatically breaks free from the grab or restraint when you Cast the Spell.
+
+    If you don’t remove the effect that provided the condition, the condition returns after the spell ends. For example, if a spell was making the target confused for 1 minute, *word of freedom* would let the target act normally for a round, but the confused condition would return afterward.

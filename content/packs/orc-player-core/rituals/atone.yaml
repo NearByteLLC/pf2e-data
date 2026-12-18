@@ -1,0 +1,116 @@
+# Player Core p. 390. A rank-4 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (p. 389). The outcomes are the GM’s to narrate, so each degree is
+# declared as narrative, and a failure as no effect. The cost is 20 gp for each level of the target, and each rank above
+# the 4th adds 20 gp to that base. The target is of 8th level at most, 2 higher for each rank (twice the cast rank), and
+# the secondary check uses the primary check’s skill. Not declared: that the secondary caster is the target, and that
+# the target shares the caster’s deity or philosophy.
+id: atone
+rank: 4
+traits:
+- uncommon
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 20
+  currency: gp
+  consumed: true
+  scaling:
+  - targetLevel
+primaryCaster:
+  proficiency: expert
+  skills:
+  - nature
+  - religion
+secondaryCasters: 1
+secondaryChecks:
+- follows: primary
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 10
+targetLevelLimit:
+  of: castRank
+  times: 2
+target:
+  kind: creature
+  count: 1
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+heightening:
+- rank: 5
+  cost:
+    kind: material
+    amount: 40
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 6
+  cost:
+    kind: material
+    amount: 60
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 7
+  cost:
+    kind: material
+    amount: 80
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 8
+  cost:
+    kind: material
+    amount: 100
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 9
+  cost:
+    kind: material
+    amount: 120
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+- rank: 10
+  cost:
+    kind: material
+    amount: 140
+    currency: gp
+    consumed: true
+    scaling:
+    - targetLevel
+presentation:
+  name: Atone
+  slug: atone
+  description: |-
+    **Cast** 1 day; **Cost** rare incense and offerings worth a total value of 20 gp × the target’s level; **Secondary Casters** 1, must be the ritual’s target
+
+    **Primary Check** Nature or Religion (expert); **Secondary Checks** Nature or Religion (whichever is used for the primary check)
+
+    **Range** 10 feet; **Targets** another creature of up to 8th level who is a worshipper of the same deity or philosophy as you
+
+    You attempt to help a truly penitent creature atone for its misdeeds, typically actions that are anathema to your deity. If the creature isn’t truly penitent, the outcome is always a critical failure. This ritual uses Nature if the target is a druid, and Religion in all other cases.
+
+    **Critical Success** The creature receives absolution for its misdeeds, allowing it to regain standing with your deity. It regains any abilities it lost. Before the atonement is complete, the creature must perform a special quest or other task chosen by your deity, as befits its misdeeds. If completed during downtime, this task should take no less than 1 month. For 1 month, the target receives divine insight just before performing an act that would be anathema to your deity.
+
+    **Success** As critical success, but the creature gains no special insight regarding its subsequent actions.
+
+    **Failure** The creature does not receive absolution and must continue to meditate and redress its misdeeds. Any future *atone* rituals for the same misdeeds cost half as much and gain a +4 circumstance bonus to primary and secondary checks.
+
+    **Critical Failure** The creature offends your deity and is permanently cast out from the faith. The creature can’t rejoin your religion without a more direct intervention.
+
+    **Heightened (+1)** Increase the maximum target level by 2 and the base cost by 20 gp.

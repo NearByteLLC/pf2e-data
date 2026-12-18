@@ -1,0 +1,47 @@
+# Player Core p. 171. An unarmed melee Strike whose hit leaves the target stupefied and off-guard until the end of the
+# rogue's next turn. Not declared: that the target is prone; the host checks it.
+id: head-stomp-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- rogue
+target:
+  kind: creature
+  count: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: unarmed
+    mode: melee
+    targets:
+      kind: chosen
+    outcomes:
+      criticalSuccess:
+      - kind: applyCondition
+        condition: stupefied
+        value: 2
+        duration:
+          kind: untilEndOfNextTurn
+      - kind: applyCondition
+        condition: off-guard
+        duration:
+          kind: untilEndOfNextTurn
+      success:
+      - kind: applyCondition
+        condition: stupefied
+        value: 1
+        duration:
+          kind: untilEndOfNextTurn
+      - kind: applyCondition
+        condition: off-guard
+        duration:
+          kind: untilEndOfNextTurn
+presentation:
+  name: Head Stomp
+  slug: head-stomp-action
+  description: |-
+    Make an unarmed melee Strike against a prone target. If it hits, until the end of your next turn the target is stupefied 1 (or stupefied 2 on a critical hit) and off-guard.

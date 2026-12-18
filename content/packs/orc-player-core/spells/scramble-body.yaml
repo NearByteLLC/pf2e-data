@@ -1,0 +1,54 @@
+# Player Core p. 388. The book prints no critical success, so a critical success takes the success entry, which reports
+# `unaffected` to the host (see fear). Not declared: the restriction to a living target, which no target kind reads,
+# and the critical failure's slowed ending when the sickened condition does; the host checks both.
+id: scramble-body
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- wizard
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+outcomes:
+  success:
+  - kind: reportInformation
+    topic: unaffected
+  failure:
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: sickened
+    value: 2
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+presentation:
+  name: Scramble Body
+  slug: scramble-body
+  description: |-
+    **Range** 30 feet; **Targets** 1 living creature
+
+    **Defense** Fortitude
+
+    Your magic throws the creature’s biology into disarray, inducing nausea, fever, and other unpleasant conditions.
+
+    **Success** The target is unaffected.
+
+    **Failure** The target becomes sickened 1.
+
+    **Critical Failure** The target becomes sickened 2 and slowed 1 as long as it’s sickened.

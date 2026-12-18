@@ -1,0 +1,29 @@
+# Player Core p. 48. The bonus is a before-save binding; the critical upgrade is the granted feature.
+id: forlorn
+level: 1
+traits:
+- elf
+prerequisites:
+- kind: trait
+  trait: elf
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - emotion
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: feature
+  value: forlorn-critical
+category: ancestry
+presentation:
+  name: Forlorn
+  slug: forlorn
+  description: |-
+    Watching your friends age and die fills you with moroseness that protects you against harmful emotions. You gain a +1 circumstance bonus to saving throws against emotion effects. If you roll a success on a saving throw against an emotion effect, you get a critical success instead.

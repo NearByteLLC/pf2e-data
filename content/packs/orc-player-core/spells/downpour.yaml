@@ -1,0 +1,34 @@
+# Player Core p. 381. Carried for spell lists, builds, and its stat-block text: the cast reports `downpour` to the host,
+# which runs the spell.
+id: downpour
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: downpour
+presentation:
+  name: Downpour
+  slug: downpour
+  description: |-
+    You call forth a torrential downpour, which extinguishes non-magical flames. Creatures in the area are concealed and gain fire resistance 10. Creatures outside the area are concealed to those inside the area. If a creature with weakness to water ends its turn in the area, the downpour triggers its weakness.
+
+    **Heightened (+1)** The fire resistance increases by 2.

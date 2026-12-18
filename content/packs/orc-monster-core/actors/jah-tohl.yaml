@@ -1,0 +1,165 @@
+# generated
+# Monster Core p. 106. Printed statistics; what no member carries is in the description as the printed line.
+id: jah-tohl
+level: 8
+size: large
+traits:
+- uncommon
+- aberration
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 5
+  intelligence: 4
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 18
+  armorClass: 26
+  fortitude: 15
+  reflex: 13
+  will: 18
+  acrobatics: 17
+  arcana: 18
+  athletics: 16
+  occultism: 21
+  stealth: 17
+speedFeet: 25
+speeds:
+  fly: 30
+maximumHitPoints: 140
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: thoughtsense
+  acuity: precise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- chthonian
+- packId: orc-player-core
+  id: draconic
+- protean
+- settingSlot: underground-common-language
+immunities:
+- condition: confused
+strikes:
+- key: jaws
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - jah-tohl-mind-snatcher-venom
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: jah-tohl-thoughtsense
+- kind: feature
+  value: jah-tohl-brain-blisters
+- kind: feature
+  value: jah-tohl-brain-loss
+- kind: action
+  value: jah-tohl-mind-snatcher-venom
+- kind: action
+  value: jah-tohl-collect-brain
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: feature
+  value: jah-tohl-mind-snatcher-venom-exposure
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 26
+  attack: 18
+  cantripRank: 4
+  slots:
+  - rank: 4
+    count: 2
+  - rank: 3
+    count: 3
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: humanoid-form
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+presentation:
+  name: Jah-tohl
+  slug: jah-tohl
+  description: |-
+    **Skills** Lore (all subcategories) +18
+
+    **Weaknesses** brain loss

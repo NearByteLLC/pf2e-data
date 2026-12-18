@@ -1,0 +1,149 @@
+# generated
+# Monster Core p. 157. Printed statistics; what no member carries is in the description as the printed line.
+id: jaathoom
+level: 5
+size: large
+traits:
+- air
+- elemental
+- genie
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 2
+  intelligence: 2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 15
+  armorClass: 22
+  fortitude: 9
+  reflex: 14
+  will: 11
+  acrobatics: 14
+  arcana: 11
+  athletics: 11
+  crafting: 9
+  deception: 11
+  diplomacy: 13
+  society: 9
+  stealth: 12
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 55
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: air-elemental-language
+speaks: false
+startingItems:
+- key: scimitar
+  definition:
+    packId: orc-player-core
+    id: scimitar
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: scimitar
+  weapon: scimitar
+  attackModifier: 15
+  damageModifier: 10
+- key: fist
+  attackModifier: 16
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: crashing-wind
+  attackModifier: 16
+  effectTraits:
+  - air
+  - arcane
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 8
+grants:
+- kind: feature
+  value: jaathoom-cloud-of-visions
+- kind: feature
+  value: jaathoom-naturally-invisible
+- kind: feature
+  value: jaathoom-turbulent-skies
+- kind: action
+  value: jaathoom-change-shape
+- kind: action
+  value: jaathoom-hurricane-blast
+- kind: action
+  value: jaathoom-ominous-dreams
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 21
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: nightmare
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vapor-form
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ill-omen
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-creature
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Jaathoom
+  slug: jaathoom
+  description: |-
+    **Languages** cloud of visions
+
+    **Ranged** [one-action] crashing wind +16 (air, arcane, range increment 20 feet), **Damage** 1d8+8 bludgeoning
+
+    **Arcane Innate Spells** *interplanar teleport* (to Astral Plane, Elemental Planes, or the Universe only)

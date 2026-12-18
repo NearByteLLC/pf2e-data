@@ -1,0 +1,24 @@
+# Player Core 2 p. 143. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared. Not declared: the prerequisite any oracle mystery.
+# The oracle prerequisite is the class or the oracle dedication, so the archetype's feats reach it.
+id: conduit-of-void-and-vitality
+level: 16
+traits:
+- cursebound
+- divine
+- oracle
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: oracle
+  - kind: feat
+    feat: oracle-dedication
+category: class
+presentation:
+  name: Conduit of Void and Vitality
+  slug: conduit-of-void-and-vitality
+  description: |-
+    **Requirements** You have *heal* or *harm* as a signature spell and an available spell slot to cast it with.
+
+    You use the unstable energy of your curse to manipulate the most basic of divine magic. You cast a 3-action *heal* or *harm* spell, expending the slot as normal. If the spell restores Hit Points to one or more creatures, then one creature healed by this spell regains a number of additional Hit Points equal to 1d8 × your cursebound value; if the spell damages one or more creatures, then one creature harmed by this spell takes additional damage equal to 1d8 × your cursebound value.

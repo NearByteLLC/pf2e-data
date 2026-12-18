@@ -1,0 +1,104 @@
+# generated
+# Monster Core p. 348. Printed statistics; what no member carries is in the description as the printed line.
+id: wight
+level: 3
+traits:
+- undead
+- unholy
+- wight
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 4
+  intelligence: 0
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 10
+  armorClass: 18
+  fortitude: 11
+  reflex: 6
+  will: 10
+  athletics: 10
+  intimidation: 9
+  stealth: 8
+speedFeet: 25
+maximumHitPoints: 40
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: dagger
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - agile
+  - versatile:
+    - slashing
+  riders:
+  - wight-corrupting-spite
+- key: claw
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - wight-corrupting-spite
+- key: dagger-ranged
+  attackModifier: 10
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+  riders:
+  - wight-corrupting-spite
+grants:
+- kind: feature
+  value: wight-grave-weapon
+- kind: action
+  value: wight-finalspite
+- kind: feature
+  value: wight-fueled-by-spite
+- kind: action
+  value: wight-corrupting-spite
+presentation:
+  name: Wight
+  slug: wight
+  description: |-
+    **HP** fueled by spite

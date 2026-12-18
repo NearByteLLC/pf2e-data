@@ -1,0 +1,64 @@
+# Player Core 2 p. 292. Brimstone Fumes: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+id: brimstone-fumes-affliction
+level: 16
+traits:
+- inhaled
+- poison
+save: fortitude
+dc: 36
+onset:
+  kind: rounds
+  amount: 1
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 7
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 8
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 10
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 3
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Brimstone Fumes
+  slug: brimstone-fumes-affliction

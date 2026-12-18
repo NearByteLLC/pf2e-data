@@ -1,0 +1,24 @@
+# Player Core p. 213. Requires the resistance ability and a master of 8th level. The resistance to the two damage types
+# the resistance ability chose rises to the master’s level: the parameter reads that ability’s choice, and its floor
+# replaces the lower one.
+id: major-resistance
+requiresAbilities:
+- resistance
+minimumLevel: 8
+parameter:
+  name: damageType
+  kind: damageType
+  from: resistance
+effects:
+- kind: modify
+  fact: resistance
+  parameter: damageType
+  mode: atLeast
+  value:
+    of: level
+    minimum: 1
+presentation:
+  name: Major Resistance
+  slug: major-resistance
+  description: |-
+    Your familiar increases the resistance it gains from its resistance familiar ability to a value equal to your level. To select this you must be at least 8th level.

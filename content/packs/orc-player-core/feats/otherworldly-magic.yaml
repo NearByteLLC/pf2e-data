@@ -1,0 +1,24 @@
+# Player Core p. 48. One arcane cantrip as an at-will innate spell, heightened like any cantrip.
+id: otherworldly-magic
+level: 1
+traits:
+- elf
+prerequisites:
+- kind: trait
+  trait: elf
+choices:
+- name: otherworldlyMagicCantrip
+  kind: spell
+  spellList:
+    tradition: arcane
+    cantripOnly: true
+innateSpells:
+- choice: otherworldlyMagicCantrip
+  tradition: arcane
+  uses: atWill
+category: ancestry
+presentation:
+  name: Otherworldly Magic
+  slug: otherworldly-magic
+  description: |-
+    Your elven magic manifests as a simple arcane spell, even if you aren’t formally trained in magic. Choose one cantrip from the arcane spell list (page 304). You can cast this cantrip as an arcane innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.

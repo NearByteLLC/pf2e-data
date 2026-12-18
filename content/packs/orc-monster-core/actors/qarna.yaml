@@ -1,0 +1,148 @@
+# generated
+# Monster Core p. 27. Printed statistics; what no member carries is in the description as the printed line.
+id: qarna
+level: 4
+traits:
+- archon
+- celestial
+- holy
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 3
+  intelligence: 1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 11
+  armorClass: 22
+  fortitude: 11
+  reflex: 10
+  will: 11
+  acrobatics: 12
+  athletics: 11
+  intimidation: 11
+  nature: 11
+  religion: 9
+  stealth: 10
+  survival: 11
+speedFeet: 35
+maximumHitPoints: 65
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- utopian
+startingItems:
+- key: composite-longbow
+  definition:
+    packId: orc-player-core
+    id: composite-longbow
+  placement:
+    kind: stowed
+immunities:
+- effectTrait: fear
+weaknesses:
+- trait: unholy
+  value: 5
+strikes:
+- key: horn
+  attackModifier: 13
+  effectTraits:
+  - holy
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - magical
+  riders:
+  - push
+- key: composite-longbow
+  attackModifier: 14
+  effectTraits:
+  - holy
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: action
+  value: qarna-archons-protection
+- kind: action
+  value: qarna-archons-pursuit
+- kind: action
+  value: qarna-distracting-arrow
+- kind: action
+  value: qarna-touch-of-charity
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 21
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Qarna
+  slug: qarna
+  description: |-
+    **Languages** *truespeech*
+
+    **Skills** Survival +11 (+15 to Track)
+
+    **Items** composite longbow (20 arrows)
+
+    **Ranged** [one-action] composite longbow +14 (holy, deadly d10, magical, propulsive, range increment 100 feet, volley 30 feet), **Damage** 1d8+7 piercing
+
+    **Divine Innate Spells** *charm* (animals only)

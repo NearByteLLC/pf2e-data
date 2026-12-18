@@ -1,0 +1,50 @@
+# Player Core 2 p. 285. A lesser dread ampoule, an alchemical bomb of level 1; its alchemical, consumable, bomb,
+# splash, and damage traits are carried as labels. A bomb is a martial thrown weapon with a range increment of 20 feet
+# that adds no Strength modifier to damage and is used up by the Strike; it declares its damage, its persistent damage
+# where it has some, and its splash damage, which reaches 5 feet, and a flat 1 damage is a one-sided die. Not
+# declared: the frightened condition a hit causes.
+id: lesser-dread-ampoule
+category: weapon
+level: 1
+price:
+  gold: 3
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: mental
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 1
+    damageType: mental
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+traits:
+- thrown
+labels:
+- alchemical
+- bomb
+- consumable
+- emotion
+- fear
+- mental
+- poison
+- splash
+presentation:
+  name: Lesser Dread Ampoule
+  slug: lesser-dread-ampoule
+  description: |-
+    This flask is filled with a murky purple gas that briefly interferes with normal brain activity. A dread ampoule deals the listed mental damage and mental splash damage. On a hit, the target becomes frightened 1, or frightened 2 on a critical hit. Many types also grant an item bonus to attack rolls.
+
+    The bomb deals 1d6 mental damage and 1 mental splash damage.

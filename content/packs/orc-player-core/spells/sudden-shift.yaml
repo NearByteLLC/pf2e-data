@@ -1,0 +1,43 @@
+# Player Core p. 379. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `sudden-shift` to the host, which runs the spell.
+id: sudden-shift
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: attack
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventDegree
+        in:
+        - failure
+        - criticalFailure
+      - kind: eventTarget
+        is: self
+      - kind: eventAttack
+        mode: melee
+      - kind: eventSource
+        is: enemy
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: sudden-shift
+presentation:
+  name: Sudden Shift
+  slug: sudden-shift
+  description: |-
+    **Trigger** An enemy misses you with a melee attack.
+
+    You swiftly move from a dangerous spot and veil yourself. You Step and become concealed.

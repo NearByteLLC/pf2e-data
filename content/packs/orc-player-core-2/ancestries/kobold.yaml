@@ -1,0 +1,45 @@
+# Player Core 2 p. 21. Uncommon. The kobold’s own language and the languages of otherworldly creatures and of earth
+# elementals on the printed list are excluded: each is a setting language with a slot (eng/setting-terms.yaml), and a
+# language choice takes language definitions.
+id: kobold
+traits: &id001
+- humanoid
+- kobold
+creatureTraits: *id001
+hitPoints: 6
+size: small
+speedFeet: 25
+boosts:
+- dexterity
+- charisma
+flaws:
+- constitution
+languages:
+- common
+choices:
+- name: koboldFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: koboldLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - diabolic
+  - draconic
+  - dwarven
+  - empyrean
+  - fey
+  - gnomish
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Kobold
+  slug: kobold

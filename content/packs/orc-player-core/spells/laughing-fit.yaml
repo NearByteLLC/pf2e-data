@@ -1,0 +1,39 @@
+# Player Core p. 340. Carried for spell lists, builds, and its stat-block text: the cast reports `laughing-fit` to the
+# host, which runs the spell.
+id: laughing-fit
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- emotion
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: laughing-fit
+presentation:
+  name: Laughing Fit
+  slug: laughing-fit
+  description: |-
+    **Targets** 1 living creature
+
+    The target is overtaken with uncontrollable laughter. It must attempt a Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is plagued with uncontrollable laugher. It can’t use reactions.
+
+    **Failure** The target is slowed 1 and can’t use reactions.
+
+    **Critical Failure** The target falls prone and can’t use actions or reactions for 1 round. It then takes the effects of a failure.

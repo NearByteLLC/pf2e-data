@@ -1,0 +1,28 @@
+# Player Core 2 p. 22. Trains Stealth and Thievery. Fixed training in two skills; the build asks for a substitute when
+# one is already trained (p. 84 of Player Core). Additional Lore is granted with its subject fixed by the grant’s
+# answers.
+id: kobold-lore
+level: 1
+traits:
+- kobold
+prerequisites:
+- kind: trait
+  trait: kobold
+grants:
+- kind: proficiency
+  value: stealth
+- kind: proficiency
+  value: thievery
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Kobold
+category: ancestry
+presentation:
+  name: Kobold Lore
+  slug: kobold-lore
+  description: |-
+    You attentively learned key kobold survival strategies from your elders. You gain the trained proficiency rank in Stealth and Thievery. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Kobold Lore.

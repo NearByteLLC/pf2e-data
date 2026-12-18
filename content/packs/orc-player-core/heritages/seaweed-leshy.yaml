@@ -1,0 +1,23 @@
+# Player Core p. 67. Water breathing is a carried fact; drowning is the host's. The land Speed penalty names no
+# mode, so it is the land Speed's alone.
+id: seaweed-leshy
+prerequisites:
+- kind: ancestry
+  ancestry: leshy
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: replace
+  value: 20
+- kind: modify
+  fact: speed
+  type: untyped
+  value: -5
+- kind: modify
+  fact: breathesWater
+presentation:
+  name: Seaweed Leshy
+  slug: seaweed-leshy
+  description: |-
+    Your body is made from woven seaweed, and you’re just as comfortable underwater as on land. You gain a swim Speed of 20 feet, and you can always breathe underwater. However, your land Speed is reduced by 5 feet (to 20 feet for most seaweed leshies).

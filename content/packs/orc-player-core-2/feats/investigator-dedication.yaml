@@ -1,0 +1,37 @@
+# Player Core 2 p. 178. Grants the on the case class feature, which brings Pursue a Lead and Clue In, training in
+# Society and one more skill (another skill when an answer is already trained, by the overlap rule), and training in the
+# investigator class DC. Refused to an investigator.
+id: investigator-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: investigator
+- kind: attribute
+  attribute: intelligence
+  minimum: 2
+choices:
+- name: investigatorDedicationSkill
+  kind: skill
+  applies: training
+grants:
+- kind: proficiency
+  value: society
+- kind: feature
+  value: on-the-case
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: investigator
+  rank: trained
+category: archetype
+presentation:
+  name: Investigator Dedication
+  slug: investigator-dedication
+  description: |-
+    You gain the on the case class feature, which grants you both the Pursue a Lead activity and Clue In reaction. You become trained in Society and another skill of your choice. If you were already trained in Society, you instead become trained in an additional skill of your choice. You also become trained in investigator class DC.

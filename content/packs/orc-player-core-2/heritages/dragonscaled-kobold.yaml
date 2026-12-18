@@ -1,0 +1,21 @@
+# Player Core 2 p. 21. Ancestry Hit Points of 10 instead of 6 are declared as 4 more maximum Hit Points. The +1
+# circumstance bonus is the granted dragonscaled-kobold-saves feature, a before-save binding for effects with the sleep
+# trait and effects that would make you paralyzed. Not declared: the bonus against dragon breath, because no trait
+# identifies a dragon’s breath.
+id: dragonscaled-kobold
+prerequisites:
+- kind: ancestry
+  ancestry: kobold
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value: 4
+grants:
+- kind: feature
+  value: dragonscaled-kobold-saves
+presentation:
+  name: Dragonscaled Kobold
+  slug: dragonscaled-kobold
+  description: |-
+    Thanks to your warren’s association with a dragon, your scales are sturdier than other kobolds’. You gain 10 Hit Points from your ancestry instead of 6. You gain a +1 circumstance bonus to saves against dragon breath, effects with the sleep trait, and effects that would make you paralyzed.

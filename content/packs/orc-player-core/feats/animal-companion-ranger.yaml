@@ -1,0 +1,42 @@
+# Player Core p. 156. The companion’s type is a choice among the sixteen companion templates the book prints, each
+# answer a template’s id, and the feat grants the companion the answer names; the arboreal sapling and the riding
+# drake are uncommon, and the sapling’s access is through the leaf order, which the choice does not check. A build
+# holds one companion: the same feat from another class is accepted with the same answer and reported with a different
+# one. A familiar is held apart, so a character may keep one beside an animal companion (p. 206). The feat unlocks
+# `starts-large`, the horse’s choice to begin at Large size. Not declared: the Hunt Prey and hunter’s edge benefits
+# the companion shares.
+id: animal-companion-ranger
+level: 1
+traits:
+- ranger
+choices:
+- name: companion
+  kind: option
+  options:
+  - ape-companion
+  - arboreal-sapling-companion
+  - badger-companion
+  - bat-companion
+  - bear-companion
+  - bird-companion
+  - boar-companion
+  - cat-companion
+  - crocodile-companion
+  - dromaeosaur-companion
+  - horse-companion
+  - riding-drake-companion
+  - scorpion-companion
+  - shark-companion
+  - snake-companion
+  - wolf-companion
+grants:
+- kind: companion
+  choice: companion
+unlocksAdvancements:
+- starts-large
+category: class
+presentation:
+  name: Animal Companion
+  slug: animal-companion-ranger
+  description: |-
+    You gain the service of a young animal companion that travels with you and obeys simple commands. When you Hunt Prey, your animal companion gains the action’s benefits and your hunter’s edge benefit if you have one.

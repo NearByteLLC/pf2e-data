@@ -1,0 +1,57 @@
+# Player Core 2 p. 259. Mental damage with a basic Will save, which is the printed degrees (none, half, full, double); a
+# failure also makes the target frightened 1 and a critical failure frightened 2. Not declared: that the target must be
+# living.
+id: ancestral-touch
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- emotion
+- fear
+- focus
+- manipulate
+- mental
+- oracle
+cast:
+  variants:
+  - actions: 1
+defense:
+  kind: will
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 1
+      plus: 1
+    sides: 4
+  damageType: mental
+outcomes:
+  failure:
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: frightened
+    value: 2
+presentation:
+  name: Ancestral Touch
+  slug: ancestral-touch
+  description: |-
+    **Range** touch; **Targets** 1 living creature
+
+    You touch a creature and force them to see and feel the ancestors surrounding you. The target takes {{effects.0.damage|2d4}} mental damage, with results depending on a Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage.
+
+    **Failure** The target is frightened 1 and takes full damage.
+
+    **Critical Failure** The target is frightened 2 and takes double damage.
+
+    **Heightened (+1)** The mental damage increases by 1d4.

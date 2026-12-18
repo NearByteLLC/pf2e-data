@@ -1,0 +1,40 @@
+# Player Core 2 p. 259. Carried for spell lists, builds, and its stat-block text: the cast reports `soul-siphon` to the
+# host, which runs the spell.
+id: soul-siphon
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- focus
+- manipulate
+- oracle
+- void
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: soul-siphon
+presentation:
+  name: Soul Siphon
+  slug: soul-siphon
+  description: |-
+    **Targets** 1 living creature
+
+    You siphon off a portion of the target’s soul to bolster your own vitality. The target must attempt a Fortitude save or take 1d4 void damage. You gain temporary Hit Points equal to the total amount of HP the target loses, including the HP lost from becoming drained.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and becomes drained 1.
+
+    **Critical Failure** The creature takes double damage and becomes drained 2.
+
+    **Heightened (+1)** The damage increases by 1d4.

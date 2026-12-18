@@ -1,0 +1,148 @@
+# generated
+# Monster Core p. 79. Printed statistics; what no member carries is in the description as the printed line.
+id: omox
+level: 12
+traits:
+- demon
+- fiend
+- ooze
+- unholy
+attributes:
+  strength: 7
+  dexterity: 6
+  constitution: 7
+  intelligence: 2
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 22
+  armorClass: 25
+  fortitude: 23
+  reflex: 21
+  will: 20
+  acrobatics: 21
+  athletics: 23
+  religion: 20
+  stealth: 24
+speedFeet: 40
+speeds:
+  climb: 20
+  swim: 80
+maximumHitPoints: 395
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- chthonian
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- acid
+- criticalHits
+- effectTrait: disease
+- poison
+- effectTrait: poison
+- precision
+weaknesses:
+- trait: holy
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: sludge-tendril
+  attackModifier: 25
+  effectTraits:
+  - acid
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 13
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - grab
+- key: slime-ball
+  attackModifier: 23
+  effectTraits:
+  - acid
+  - unholy
+  rangeIncrementFeet: 30
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - brutal
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - omox-slime-trap
+grants:
+- kind: feature
+  value: omox-cleanly-vulnerability
+- kind: action
+  value: omox-absorb-weapon
+- kind: action
+  value: omox-liquid-leap
+- kind: action
+  value: omox-slime-trap
+- kind: action
+  value: omox-smother
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 32
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: toxic-cloud
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+presentation:
+  name: Omox
+  slug: omox
+  description: |-
+    **Ranged** [one-action] slime ball +23 (acid, brutal, range increment 30 feet, unholy), **Damage** 2d4+11 bludgeoning plus 2d6 acid and slime trap
+
+    **Rituals** DC 32; *demonic pact*

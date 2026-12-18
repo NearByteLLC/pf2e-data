@@ -1,0 +1,93 @@
+# generated
+# Monster Core p. 25. Printed statistics; what no member carries is in the description as the printed line.
+id: arboreal-regent
+level: 8
+size: huge
+traits:
+- plant
+- wood
+attributes:
+  strength: 7
+  dexterity: -1
+  constitution: 6
+  intelligence: 1
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 18
+  armorClass: 26
+  fortitude: 20
+  reflex: 11
+  will: 16
+  athletics: 19
+  diplomacy: 16
+  intimidation: 16
+  nature: 18
+  stealth: 11
+speedFeet: 25
+maximumHitPoints: 150
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- arboreal-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: bludgeoning
+  value: 5
+- type: piercing
+  value: 5
+weaknesses:
+- group: axe
+  value: 5
+- type: fire
+  value: 10
+strikes:
+- key: branch
+  attackModifier: 19
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 7
+- key: root
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - trip
+- key: rock
+  attackModifier: 19
+  rangeIncrementFeet: 120
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - brutal
+grants:
+- kind: action
+  value: arboreal-regent-awaken-tree
+- kind: feature
+  value: arboreal-regent-sunder-objects
+- kind: action
+  value: throw-rock
+presentation:
+  name: Arboreal Regent
+  slug: arboreal-regent
+  description: |-
+    **Languages** *speak with plants*
+
+    **Skills** Stealth +11 (+21 in forests)
+
+    **Ranged** [one-action] rock +19 (brutal, range increment 120 feet), **Damage** 2d10+7 bludgeoning
+
+    **Primal Innate Spells** DC 26; **Constant** *speak with plants*

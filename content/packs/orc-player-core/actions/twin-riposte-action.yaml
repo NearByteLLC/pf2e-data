@@ -1,0 +1,52 @@
+# Player Core p. 148. A melee Strike against a creature in reach that critically fails a Strike against the fighter,
+# while Twin Parry or Twinned Defense is active, or with Improved Twin Riposte and two wielded weapons. Not declared:
+# the choice to Disarm in place of the Strike.
+id: twin-riposte-action
+cost:
+  kind: reaction
+traits:
+- fighter
+trigger:
+  event: attack
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventDegree
+      in:
+      - criticalFailure
+    - kind: eventSource
+      is: enemy
+    - kind: eventAttack
+      strike: true
+    - kind: eventTarget
+      is: self
+requirements:
+- kind: any
+  requirements:
+  - kind: activeEffect
+    source: twin-parry-action
+  - kind: activeEffect
+    source: twinned-defense-action
+  - kind: all
+    requirements:
+    - kind: feat
+      feat: improved-twin-riposte
+    - kind: wieldedWeaponCount
+      minimum: 2
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: triggerSource
+presentation:
+  name: Twin Riposte
+  slug: twin-riposte-action
+  description: |-
+    **Trigger** A creature within your reach critically fails to Strike you.
+
+    **Requirements** You are benefiting from Twin Parry.
+
+    A clever parry with one weapon leaves your opponent open to an attack with the other weapon. Make a melee Strike or Disarm action against the triggering opponent.

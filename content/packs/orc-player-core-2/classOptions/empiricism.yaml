@@ -1,0 +1,26 @@
+# Player Core 2 p. 104. Trains one Intelligence-based skill and grants That's Odd and Expeditious Inspection. The Lore
+# skills are also Intelligence-based; a skill choice cannot answer one, so the choice offers the four named skills.
+id: empiricism
+choices:
+- name: empiricismSkill
+  kind: skill
+  applies: training
+  options:
+  - arcana
+  - crafting
+  - occultism
+  - society
+grants:
+- kind: feat
+  value: thats-odd
+- kind: action
+  value: expeditious-inspection
+class: investigator
+choice: methodology
+presentation:
+  name: Empiricism
+  slug: empiricism
+  description: |-
+    Everything comes down to data. Calculating statistics, running numbers, and using inductive reasoning allows you to determine the most likely outcome of any scenario, and anything out of place draws your keen attention.
+
+    You are trained in one Intelligence-based skill of your choice. You gain the That’s Odd investigator feat (page 107), and you gain the Expeditious Inspection free action.

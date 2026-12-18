@@ -1,0 +1,24 @@
+# Player Core p. 71. Rainfall Orc's passive half: +2 circumstance to Athletics checks to Climb or Swim, by the
+# kernel's climb and swim check tags.
+id: rainfall-orc-climber
+level: 0
+traits:
+- orc
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: climb
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: swim
+presentation:
+  name: Rainfall Orc (Climb and Swim)
+  slug: rainfall-orc-climber

@@ -1,0 +1,30 @@
+# Player Core p. 326. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `dream-message` to the host, which runs the spell.
+id: dream-message
+rank: 3
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+- mental
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: dream-message
+presentation:
+  name: Dream Message
+  slug: dream-message
+  description: |-
+    **Range** planetary; **Targets** 1 creature you know by name and have met in person
+
+    You send a message to your target’s dream. The message is one-way, up to 1 minute of speech (roughly 150 words). If the target is asleep, they receive the message instantly. If not, they receive it the next time they sleep. As soon as they receive it, the spell ends, and you know the message was sent.
+
+    **Heightened (4th)** You can target up to 10 creatures you know by name and have met in person. You must send the same message to all of them; the spell ends for each creature individually.

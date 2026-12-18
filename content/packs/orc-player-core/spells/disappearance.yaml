@@ -1,0 +1,30 @@
+# Player Core p. 324. Carried for spell lists, builds, and its stat-block text: the cast reports `disappearance` to the
+# host, which runs the spell.
+id: disappearance
+rank: 8
+traditions:
+- arcane
+- occult
+traits:
+- illusion
+- manipulate
+- subtle
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: disappearance
+presentation:
+  name: Disappearance
+  slug: disappearance
+  description: |-
+    **Range** touch
+
+    You shroud a creature from others’ senses. The target becomes invisible, but not merely to vision. The invisibility granted by *disappearance* applies to all precise senses an observer might have. It’s still possible for a creature to find the target by Seeking using various senses, looking for disturbed dust, hearing gaps in the sound spectrum, or finding some other way to discover the presence of a creature that is otherwise undetectable.

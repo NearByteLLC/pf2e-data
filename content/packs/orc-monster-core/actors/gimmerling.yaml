@@ -1,0 +1,109 @@
+# generated
+# Monster Core p. 170. Printed statistics; what no member carries is in the description as the printed line.
+id: gimmerling
+level: 12
+size: small
+traits:
+- fey
+attributes:
+  strength: 4
+  dexterity: 7
+  constitution: 4
+  intelligence: 5
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 21
+  armorClass: 34
+  fortitude: 22
+  reflex: 25
+  will: 19
+  athletics: 22
+  crafting: 23
+  deception: 25
+  nature: 21
+  stealth: 25
+  thievery: 25
+speedFeet: 30
+maximumHitPoints: 235
+senses:
+- kind: hungersense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 30
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: claw
+  attackModifier: 26
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  riders:
+  - gimmerling-sly-disarm
+- key: jaws
+  attackModifier: 26
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - finesse
+- key: hand-crossbow
+  attackModifier: 28
+  rangeIncrementFeet: 60
+  reload: 1
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 2
+      sides: 6
+grants:
+- kind: feature
+  value: gimmerling-hungersense
+- kind: feature
+  value: gimmerling-treacherous-aura
+- kind: action
+  value: gimmerling-trip-up
+- kind: action
+  value: gimmerling-change-shape
+- kind: action
+  value: gimmerling-sly-disarm
+- kind: feature
+  value: gimmerling-sneak-attack
+- kind: feature
+  value: gimmerling-tricksters-step
+presentation:
+  name: Gimmerling
+  slug: gimmerling
+  description: |-
+    **Items** +1 striking hand crossbow (20 bolts)
+
+    **Speed** trickster’s step
+
+    **Ranged** [one-action] *hand crossbow* +28 (range increment 60 feet, reload 1), **Damage** 2d6+3 piercing plus 2d6 poison

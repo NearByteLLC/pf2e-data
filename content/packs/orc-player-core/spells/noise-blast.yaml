@@ -1,0 +1,40 @@
+# Player Core p. 347. Carried for spell lists, builds, and its stat-block text: the cast reports `noise-blast` to the
+# host, which runs the spell.
+id: noise-blast
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+- sonic
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+area:
+  kind: burst
+  sizeFeet: 10
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: noise-blast
+presentation:
+  name: Noise Blast
+  slug: noise-blast
+  description: |-
+    A cacophonous noise blasts out, dealing 2d10 sonic damage. Each creature must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and is deafened for 1 round.
+
+    **Critical Failure** The creature takes double damage, is deafened for 1 minute, and is stunned 1.
+
+    **Heightened (+1)** The damage increases by 1d10.

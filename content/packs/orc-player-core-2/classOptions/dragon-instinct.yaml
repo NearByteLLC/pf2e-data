@@ -1,0 +1,90 @@
+# Player Core 2 pp. 74-75, with the errata that draconic rage is chosen when you Rage. The dragon type is chosen with
+# the instinct and each type is a marker feature that the Rage action reads for the resistance to the dragon breath’s
+# damage type. Draconic rage is a choice each time the barbarian Rages, between the ordinary Rage damage and the
+# instinct’s (4, then 8 with weapon specialization, then 16 with greater weapon specialization, halved for an agile
+# weapon). Not declared: that the damage takes the dragon breath’s type and the Rage action the tradition’s trait and
+# the type’s trait (a Strike’s damage keeps its own type), and the dragons from other sources a GM allows.
+id: dragon-instinct
+choices:
+- name: dragonInstinctType
+  kind: option
+  options:
+  - adamantine
+  - conspirator
+  - diabolic
+  - empyreal
+  - fortune
+  - horned
+  - mirage
+  - omen
+grants:
+- kind: feature
+  value: dragon-instinct-adamantine
+  when:
+    kind: choice
+    name: dragonInstinctType
+    is: adamantine
+- kind: feature
+  value: dragon-instinct-conspirator
+  when:
+    kind: choice
+    name: dragonInstinctType
+    is: conspirator
+- kind: feature
+  value: dragon-instinct-diabolic
+  when:
+    kind: choice
+    name: dragonInstinctType
+    is: diabolic
+- kind: feature
+  value: dragon-instinct-empyreal
+  when:
+    kind: choice
+    name: dragonInstinctType
+    is: empyreal
+- kind: feature
+  value: dragon-instinct-fortune
+  when:
+    kind: choice
+    name: dragonInstinctType
+    is: fortune
+- kind: feature
+  value: dragon-instinct-horned
+  when:
+    kind: choice
+    name: dragonInstinctType
+    is: horned
+- kind: feature
+  value: dragon-instinct-mirage
+  when:
+    kind: choice
+    name: dragonInstinctType
+    is: mirage
+- kind: feature
+  value: dragon-instinct-omen
+  when:
+    kind: choice
+    name: dragonInstinctType
+    is: omen
+class: barbarian
+choice: instinct
+presentation:
+  name: Dragon Instinct
+  slug: dragon-instinct
+  description: |-
+    **Instinct Ability—Draconic Rage** When you rage, you can increase the additional damage from Rage from 2 to 4 and change its damage type to match that of your instinct’s dragon breath instead of the damage type for your weapon or unarmed attack. If you do this, your Rage action gains the trait matching your dragon instinct’s tradition, as well as the trait matching the damage type where applicable.
+
+    **Specialization Ability (7th)** When you use draconic rage, you increase the additional damage from Rage from 4 to 8. If you have greater weapon specialization, instead increase the damage from Rage when using draconic rage from 8 to 16.
+
+    **Raging Resistance** You resist piercing damage and the damage type of your instinct’s dragon breath.
+
+    **Dragon Instincts**
+
+    - Adamantine: primal tradition, bludgeoning dragon breath
+    - Conspirator: occult tradition, poison dragon breath
+    - Diabolic: divine tradition, fire dragon breath
+    - Empyreal: divine tradition, spirit dragon breath
+    - Fortune: arcane tradition, force dragon breath
+    - Horned: primal tradition, poison dragon breath
+    - Mirage: arcane tradition, mental dragon breath
+    - Omen: occult tradition, mental dragon breath

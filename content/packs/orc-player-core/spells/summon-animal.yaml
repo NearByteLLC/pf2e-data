@@ -1,0 +1,29 @@
+# Player Core p. 360. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-animal` to the
+# host, which runs the spell.
+id: summon-animal
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- summon
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-animal
+presentation:
+  name: Summon Animal
+  slug: summon-animal
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You summon a creature that has the animal trait and whose level is –1 to fight for you.
+
+    **Heightened** As listed in the summon trait.

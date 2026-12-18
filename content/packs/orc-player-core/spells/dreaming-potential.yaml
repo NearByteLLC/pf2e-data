@@ -1,0 +1,27 @@
+# Player Core p. 327. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `dreaming-potential` to the host, which runs the spell.
+id: dreaming-potential
+rank: 5
+traditions:
+- occult
+traits:
+- concentrate
+- manipulate
+- mental
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+duration:
+  kind: hours
+  amount: 8
+effects:
+- kind: reportInformation
+  topic: dreaming-potential
+presentation:
+  name: Dreaming Potential
+  slug: dreaming-potential
+  description: |-
+    **Range** touch; **Targets** 1 willing sleeping creature
+
+    You draw the target into a lucid dream where it can explore the endless possibilities of its own potential within the ever-changing backdrop of its dreamscape. If it sleeps the full 8 hours uninterrupted, when it wakes, it counts as having spent a day of downtime retraining, though it can’t use *dreaming* *potential* for any retraining that would require either an instructor or specialized knowledge it can’t access within the dream.

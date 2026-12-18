@@ -1,0 +1,149 @@
+# generated
+# Monster Core p. 189. Printed statistics; what no member carries is in the description as the printed line.
+id: sweet-hag
+level: 4
+traits:
+- hag
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 3
+  intelligence: 2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 11
+  reflex: 11
+  will: 12
+  acrobatics: 9
+  athletics: 11
+  deception: 10
+  nature: 8
+  occultism: 8
+  stealth: 9
+speedFeet: 25
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: candy-cane-claw
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - agile
+  - magical
+  riders:
+  - sweet-hag-soporific-touch
+grants:
+- kind: feature
+  value: coven
+- kind: action
+  value: sweet-hag-betraying-touch
+- kind: action
+  value: sweet-hag-change-shape
+- kind: action
+  value: sweet-hag-poisoned-candy
+- kind: action
+  value: sweet-hag-soporific-touch
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 20
+  attack: 14
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: create-food
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shrink
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: cleanse-cuisine
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: spider-sting
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Sweet Hag
+  slug: sweet-hag
+  description: |-
+    **Languages** *truespeech*
+
+    **Coven** A sweet hag adds *charm*, *honeyed words*, and *outcast’s curse* to their coven’s spells.
+
+    **Occult Innate Spells** *create food* (sweets only)

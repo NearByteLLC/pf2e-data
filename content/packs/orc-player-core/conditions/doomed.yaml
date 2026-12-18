@@ -1,0 +1,16 @@
+# Player Core p. 443. The dying value at which the creature dies falls by 1 per point, and the value falls by 1 on a
+# full night's rest.
+id: doomed
+valued: true
+effects:
+- kind: modify
+  fact: dyingLimit
+  type: untyped
+  value: -1
+rest:
+  reduceBy: 1
+presentation:
+  name: Doomed
+  slug: doomed
+  description: |-
+    Your soul has been gripped by a powerful force that calls you closer to death. Doomed always includes a value. The dying value at which you die is reduced by your doomed value. If your maximum dying value is reduced to 0, you instantly die. When you die, you’re no longer doomed. Your doomed value decreases by 1 each time you get a full night’s rest.

@@ -1,0 +1,29 @@
+# Player Core p. 52. The printed name and text name a plane that is Reserved Material, so the feat carries a generic name
+# and the text reads the plane through the setting slot `fey-plane` (eng/setting-terms.yaml). One primal cantrip as an at-will innate spell, heightened like any cantrip.
+# Wellspring Gnome's change of this spell's tradition is not declared.
+id: gnome-primal-magic
+level: 1
+traits:
+- gnome
+prerequisites:
+- kind: trait
+  trait: gnome
+choices:
+- name: gnomePrimalMagicCantrip
+  kind: spell
+  spellList:
+    tradition: primal
+    cantripOnly: true
+innateSpells:
+- choice: gnomePrimalMagicCantrip
+  tradition: primal
+  uses: atWill
+category: ancestry
+presentation:
+  name: Gnome Primal Magic
+  slug: gnome-primal-magic
+  slots:
+    realm:
+      id: fey-plane
+  description: |-
+    Your connection to {{slot:realm}} grants you a primal innate spell, much like those of the fey. Choose one cantrip from the primal spell list (page 311). You can cast this spell as a primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.

@@ -1,0 +1,26 @@
+# Player Core 2 p. 152. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# action is not declared: the reaction's trigger is a creature targeting the sorcerer with a spell of the bloodline's
+# tradition, and a spell cast event with before timing carries the caster and the tradition but not whom the spell
+# targets, so the trigger would fire for a spell aimed at anyone. The blood magic effects it would generate are
+# declared as free actions for a cast the sorcerer makes (see `blood-magic`), which no reaction runs.
+id: blood-rising
+level: 1
+traits:
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+category: class
+presentation:
+  name: Blood Rising
+  slug: blood-rising
+  description: |-
+    **Trigger** A creature targets you with a spell of the same tradition as your bloodline.
+
+    The magic in your blood surges in response to your foe’s spell. You generate a blood magic effect you know, even if you are already under the effects of blood magic. The target must be either you or the creature that triggered Blood Rising. If the blood magic effect grants you a bonus to AC or the appropriate saving throw, that bonus applies against the triggering spell. If the effect has a duration, it instead lasts until the beginning of your next turn.
+
+    **Special** This feat has the trait corresponding to the tradition of your bloodline.

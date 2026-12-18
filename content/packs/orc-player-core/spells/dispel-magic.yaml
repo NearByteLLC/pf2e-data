@@ -1,0 +1,26 @@
+# Player Core p. 325. Carried for spell lists, builds, and its stat-block text: the cast reports `dispel-magic` to the
+# host, which runs the spell.
+id: dispel-magic
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+effects:
+- kind: reportInformation
+  topic: dispel-magic
+presentation:
+  name: Dispel Magic
+  slug: dispel-magic
+  description: |-
+    **Targets** 1 spell effect or unattended magic item
+
+    You unravel the magic behind a spell or effect. Attempt a counteract check against the target. If you successfully counteract a magic item, it becomes a mundane item of its type for 10 minutes. This doesn’t change the item’s non-magical properties. If the target is an artifact or similar item, you automatically fail.

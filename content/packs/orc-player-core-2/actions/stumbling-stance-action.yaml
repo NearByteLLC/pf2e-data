@@ -1,0 +1,52 @@
+# Player Core 2 p. 119. A lasting stance: the stumbling swing (1d8 bludgeoning, brawling, agile, backstabber, finesse) is
+# granted and is the only Strike, and a +1 circumstance bonus to Deception checks to Feint. The stumbling swing is nonlethal, as printed. Not declared: choosing a lethal attack at the printed -2 (the engine has
+# no such choice); that an enemy that hits you with a melee Strike is off-guard against your next stumbling swing.
+id: stumbling-stance-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- monk
+- stance
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+effects:
+- kind: grantStrikes
+  strikes:
+  - key: stumbling-swing
+    damage:
+      count: 1
+      sides: 8
+    damageType: bludgeoning
+    group: brawling
+    weaponCategory: unarmed
+    damageCategory: nonlethal
+    traits:
+    - agile
+    - backstabber
+    - finesse
+- kind: restrictStrikes
+  only:
+    kind: strikeKey
+    is: stumbling-swing
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+  when:
+    kind: useCheckTag
+    is: feint
+presentation:
+  name: Stumbling Stance
+  slug: stumbling-stance-action
+  description: |-
+    You enter a seemingly unfocused stance that mimics the movements of the inebriated—bobbing, weaving, leaving false openings, and distracting your enemies from your true movements. While in this stance, you gain a +1 circumstance bonus to Deception checks to Feint. The only Strikes you can make are stumbling swing unarmed attacks. These deal 1d8 bludgeoning damage; are in the brawling group; and have the agile, backstabber, finesse, nonlethal, and unarmed traits. If an enemy hits you with a melee Strike while in this stance, it becomes off-guard against the next stumbling swing Strike you make against it before the end of your next turn.

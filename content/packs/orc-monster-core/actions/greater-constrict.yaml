@@ -1,0 +1,44 @@
+# Monster Core p. 359. Parameters: `damage` (the listed damage) and `dc` (the listed DC). Declared: one action against
+# every creature the monster itself has grabbed or restrained, with one roll of the damage; a basic Fortitude save against the DC for the listed damage, and
+# the unconscious condition on a failure. Left to the host: the one-minute immunity to falling unconscious after a
+# successful save.
+id: greater-constrict
+cost:
+  kind: actions
+  amount: 1
+parameters:
+- name: damage
+  kind: damage
+- name: dc
+  kind: dc
+target:
+  kind: creature
+  count: all
+  where:
+    kind: any
+    requirements:
+    - kind: condition
+      condition: grabbed
+      appliedBy: actor
+    - kind: condition
+      condition: restrained
+      appliedBy: actor
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc:
+    parameter: dc
+  basic: true
+  damage:
+    parameter: damage
+  failure:
+  - kind: applyCondition
+    condition: unconscious
+  criticalFailure:
+  - kind: applyCondition
+    condition: unconscious
+presentation:
+  name: Greater Constrict
+  slug: greater-constrict
+  description: |-
+    The monster deals the listed amount of damage to any number of creatures grabbed or restrained by it. Each of those creatures can attempt a basic Fortitude save with the listed DC. A creature that fails this save falls unconscious, and a creature that succeeds is then temporarily immune to falling unconscious from Greater Constrict for 1 minute.

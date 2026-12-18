@@ -1,0 +1,150 @@
+# generated
+# Monster Core p. 28. Printed statistics; what no member carries is in the description as the printed line.
+id: aesra
+level: 7
+traits:
+- archon
+- celestial
+- holy
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: 1
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 15
+  armorClass: 27
+  fortitude: 17
+  reflex: 11
+  will: 15
+  acrobatics: 13
+  athletics: 14
+  diplomacy: 16
+  intimidation: 16
+  religion: 13
+  survival: 14
+speedFeet: 30
+speeds:
+  fly: 60
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- utopian
+startingItems:
+- key: full-plate
+  definition:
+    packId: orc-player-core
+    id: full-plate
+  placement:
+    kind: worn
+immunities:
+- effectTrait: fear
+resistances:
+- type: fire
+  value: 15
+weaknesses:
+- trait: unholy
+  value: 10
+strikes:
+- key: flame-of-justice
+  attackModifier: 18
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - magical
+  - versatile:
+    - piercing
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - aesra-flame-of-justice
+- key: flame-of-justice-ranged
+  attackModifier: 15
+  effectTraits:
+  - holy
+  rangeIncrementFeet: 30
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - magical
+  - versatile:
+    - piercing
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - aesra-flame-of-justice
+grants:
+- kind: action
+  value: aesra-archons-protection
+- kind: action
+  value: aesra-flame-of-justice
+- kind: action
+  value: aesra-flaming-slash
+- kind: feature
+  value: aesra-maintain-formation
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 24
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Aesra
+  slug: aesra
+  description: |-
+    **Languages** *truespeech*
+
+    **Ranged** [one-action] flame of justice +15 (holy, magical, range increment 30 feet, versatile P), **Damage** 2d10+5 slashing plus 1d6 fire and flame of justice

@@ -1,0 +1,16 @@
+# Player Core p. 255. Not declared: the doubled rest healing, the faster recovery from disease and poison, and drained falling by 2 on
+# rest; the host applies them.
+id: fast-recovery
+level: 1
+traits:
+- general
+prerequisites:
+- kind: attribute
+  attribute: constitution
+  minimum: 2
+category: general
+presentation:
+  name: Fast Recovery
+  slug: fast-recovery
+  description: |-
+    Your body quickly bounces back from afflictions. You regain twice as many Hit Points from resting. Each time you succeed at a Fortitude save against an ongoing disease or poison, you reduce its stage by 2, or by 1 against a virulent disease or poison. Each critical success you achieve against an ongoing disease or poison reduces its stage by 3, or by 2 against a virulent disease or poison. In addition, you reduce the severity of your drained condition by 2 when you rest for a night instead of by 1. S DUBIOUS KNOWLEDGE

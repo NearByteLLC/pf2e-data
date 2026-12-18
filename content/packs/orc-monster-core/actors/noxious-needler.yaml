@@ -1,0 +1,90 @@
+# generated
+# Monster Core p. 242. Printed statistics; what no member carries is in the description as the printed line.
+id: noxious-needler
+level: 9
+size: large
+traits:
+- uncommon
+- alchemical
+- construct
+- mindless
+living: false
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 3
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 15
+  armorClass: 27
+  fortitude: 20
+  reflex: 19
+  will: 15
+  athletics: 22
+speedFeet: 25
+maximumHitPoints: 150
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+  - bludgeoning
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+  - bludgeoning
+strikes:
+- key: syringe
+  attackModifier: 22
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - magical
+  riders:
+  - noxious-needler-alchemical-injection
+grants:
+- kind: feature
+  value: noxious-needler-alchemical-chambers
+- kind: feature
+  value: noxious-needler-alchemical-rupture
+- kind: action
+  value: noxious-needler-alchemical-injection
+- kind: action
+  value: noxious-needler-generate-bomb
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Noxious Needler
+  slug: noxious-needler
+  description: |-
+    **Resistances** spells 10 (except sonic)
+
+    **Ranged** [one-action] bomb +20 (magical, thrown 20 feet), **Damage** see Generate Bomb

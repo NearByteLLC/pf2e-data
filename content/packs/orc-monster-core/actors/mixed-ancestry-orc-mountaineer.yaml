@@ -1,0 +1,92 @@
+# generated
+# Monster Core p. 259. Printed statistics; what no member carries is in the description as the printed line.
+id: mixed-ancestry-orc-mountaineer
+level: 2
+traits:
+- human
+- humanoid
+- orc
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 11
+  armorClass: 19
+  fortitude: 7
+  reflex: 9
+  will: 8
+  athletics: 7
+  acrobatics: 7
+  survival: 8
+speedFeet: 25
+maximumHitPoints: 28
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: orcish
+startingItems:
+- key: pick
+  definition:
+    packId: orc-player-core
+    id: pick
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: bola
+  definition:
+    packId: orc-player-core
+    id: bola
+  placement:
+    kind: stowed
+strikes:
+- key: pick
+  weapon: pick
+  attackModifier: 9
+  damageModifier: 3
+- key: fist
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - shove
+- key: bola
+  attackModifier: 9
+  rangeIncrementFeet: 20
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - rangedTrip
+  - thrown
+grants:
+- kind: action
+  value: ferocity
+- kind: action
+  value: mixed-ancestry-orc-mountaineer-tangle-prey
+presentation:
+  name: Mixed-ancestry Orc Mountaineer
+  slug: mixed-ancestry-orc-mountaineer
+  description: |-
+    **Items** rope (50 feet), bola (6)

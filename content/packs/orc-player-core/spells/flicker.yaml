@@ -1,0 +1,27 @@
+# Player Core p. 332. Carried for spell lists, builds, and its stat-block text: the cast reports `flicker` to the host,
+# which runs the spell.
+id: flicker
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- teleportation
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: flicker
+presentation:
+  name: Flicker
+  slug: flicker
+  description: |-
+    You flicker quickly between your current plane and another. You gain resistance 5 to all damage, except force. At the end of each of your turns, you automatically teleport 10 feet in a random direction, as determined by the GM. You can Sustain the spell to teleport in this way.
+
+    **Heightened (+2)** The resistance increases by 3.

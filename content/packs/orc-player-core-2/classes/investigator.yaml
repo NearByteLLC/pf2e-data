@@ -1,0 +1,233 @@
+# Player Core 2 pp. 101-106. Intelligence is the key attribute; each methodology trains its own skills. Skillful Lessons
+# adds a skill feat at every odd level from 3rd, which the book limits to a skill feat for an Intelligence-, Wisdom-, or
+# Charisma-based skill or for the methodology's skill. Not declared: that limit, because a feat slot filters only by
+# category and feat traits; the host applies it.
+id: investigator
+traits:
+- investigator
+featTrait: investigator
+choices:
+- name: investigatorSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 4
+    minimum: 4
+  applies: training
+hitPoints: 8
+keyAttribute:
+- intelligence
+proficiencies:
+- statistic: perception
+  rank: expert
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: expert
+- statistic: will
+  rank: expert
+- statistic: society
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: martial
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - on-the-case
+  - devise-a-stratagem
+  - methodology
+  - strategic-strike
+- level: 3
+  features:
+  - keen-recollection-investigator
+  - skillful-lessons
+- level: 5
+  features:
+  - investigator-weapon-expertise
+- level: 7
+  features:
+  - vigilant-senses
+  - investigator-weapon-specialization
+- level: 9
+  features:
+  - investigator-fortitude-expertise
+  - investigator-expertise
+- level: 11
+  features:
+  - deductive-improvisation
+  - dogged-will
+- level: 13
+  features:
+  - incredible-senses
+  - investigator-light-armor-expertise
+  - investigator-weapon-mastery
+- level: 15
+  features:
+  - investigator-greater-weapon-specialization
+  - savvy-reflexes
+- level: 17
+  features:
+  - greater-dogged-will
+- level: 19
+  features:
+  - investigator-light-armor-mastery
+  - master-detective
+proficiencyIncreases:
+- level: 5
+  weaponCategory: simple
+  rank: expert
+- level: 5
+  weaponCategory: martial
+  rank: expert
+- level: 5
+  weaponCategory: unarmed
+  rank: expert
+- level: 7
+  statistic: perception
+  rank: master
+- level: 9
+  statistic: fortitude
+  rank: expert
+- level: 9
+  statistic: classDc
+  rank: expert
+- level: 11
+  statistic: will
+  rank: master
+- level: 13
+  statistic: perception
+  rank: legendary
+- level: 13
+  armorCategory: light
+  rank: expert
+- level: 13
+  armorCategory: unarmored
+  rank: expert
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 13
+  weaponCategory: martial
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 15
+  statistic: reflex
+  rank: master
+- level: 17
+  statistic: will
+  rank: legendary
+- level: 19
+  armorCategory: light
+  rank: master
+- level: 19
+  armorCategory: unarmored
+  rank: master
+- level: 19
+  statistic: classDc
+  rank: master
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+- level: 3
+  category: skill
+  count: 1
+- level: 5
+  category: skill
+  count: 1
+- level: 7
+  category: skill
+  count: 1
+- level: 9
+  category: skill
+  count: 1
+- level: 11
+  category: skill
+  count: 1
+- level: 13
+  category: skill
+  count: 1
+- level: 15
+  category: skill
+  count: 1
+- level: 17
+  category: skill
+  count: 1
+- level: 19
+  category: skill
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18
+- 19
+- 20
+classOptions:
+- name: methodology
+  level: 1
+presentation:
+  name: Investigator
+  slug: investigator

@@ -1,0 +1,51 @@
+# Player Core 2 p. 59. The major type of the versatile vial, the alchemist’s own bomb. Its alchemical, acid, bomb,
+# consumable, infused, and splash traits are carried as labels, and the label `versatile-vial` is what Quick Alchemy’s
+# quick vial filters by. A bomb is a martial thrown weapon with a range increment of 20 feet that adds no Strength
+# modifier to damage and is used up by the Strike; it declares its splash damage, which reaches 5 feet, and its +3
+# item bonus to attack rolls as `attackItemBonus`. The pool of versatile vials is thrown through the Throw Versatile
+# Vial action of the alchemist’s highest type, an uncarried Strike, and a quick vial is created as an instance of this
+# definition. Not declared: that the alchemist creates it only at daily preparations or with Quick Alchemy, and that
+# it cannot be duplicated or preserved.
+id: major-versatile-vial
+category: weapon
+level: 18
+bulk: '-'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 4
+    sides: 6
+  damageType: acid
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 4
+      sides: 1
+    damageType: acid
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 3
+traits:
+- thrown
+labels:
+- acid
+- alchemical
+- bomb
+- consumable
+- infused
+- splash
+- versatile-vial
+presentation:
+  name: Major Versatile Vial
+  slug: major-versatile-vial
+  description: |-
+    This tiny glass flask contains volatile chemicals that can be used offensively in a pinch.
+
+    You gain a +3 item bonus to attack rolls. The bomb deals 4d6 acid damage and 4 acid splash damage.

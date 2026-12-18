@@ -1,0 +1,34 @@
+# Player Core 2 p. 57. Helper for the class’s initial proficiency “trained in alchemical bombs” and its 7th- and 15th-
+# level increases (alchemical weapon expertise and mastery, p. 60). Alchemical bombs are martial thrown weapons of the
+# bomb group; the rows name that group. The alchemy feature grants this with the group answered.
+id: alchemical-bomb-proficiency
+level: 1
+traits:
+- alchemist
+choices:
+- name: alchemistBombGroup
+  kind: weaponGroup
+  options:
+  - bomb
+proficiencyIncreases:
+- level: 1
+  weaponGroup:
+    choice: alchemistBombGroup
+    categories:
+    - martial
+  rank: trained
+- level: 7
+  weaponGroup:
+    choice: alchemistBombGroup
+    categories:
+    - martial
+  rank: expert
+- level: 15
+  weaponGroup:
+    choice: alchemistBombGroup
+    categories:
+    - martial
+  rank: master
+presentation:
+  name: Alchemical Bombs
+  slug: alchemical-bomb-proficiency

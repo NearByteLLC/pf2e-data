@@ -1,0 +1,29 @@
+# Player Core p. 64. The prerequisite of casting 3rd-rank spells is a slot of that rank on any slot-casting source. The
+# spell choice takes a cantrip or 1st-rank spell of the tradition Adapted Cantrip chose. Not declared: adding the answer
+# to the class’s source, which no `applies` value does for a 1st-rank spell, and that its heightened versions are not
+# available; the host applies the answer.
+id: adaptive-adept
+level: 5
+traits:
+- human
+prerequisites:
+- kind: trait
+  trait: human
+- kind: feat
+  feat: adapted-cantrip
+- kind: spellcasting
+  minimumRank: 3
+choices:
+- name: adaptiveSpell
+  kind: spell
+  spellList:
+    tradition:
+      option: adapted-cantrip
+      choice: adaptedTradition
+    maxRank: 1
+category: ancestry
+presentation:
+  name: Adaptive Adept
+  slug: adaptive-adept
+  description: |-
+    You’ve continued adapting your magic to blend your class’s tradition with your adapted tradition. Choose a cantrip or 1st‑rank spell from the same magical tradition as your cantrip from Adapted Cantrip. You gain that spell, adding it to your spell options just like the cantrip from Adapted Cantrip. You can cast this spell as a spell of your class’s magical tradition. If you choose a 1st-rank spell, you don’t gain access to the heightened versions of that spell, meaning you can’t prepare them if you prepare spells and you can’t learn them or select the spell as a signature spell if you have a spell repertoire.

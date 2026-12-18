@@ -1,0 +1,30 @@
+# Player Core p. 217. Grants a cleric feat of at most half the level at which this feat is taken, and the feat's level
+# prerequisites read that halved level; each selection grants another.
+id: advanced-dogma
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-dogma
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  prerequisiteLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - cleric
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Dogma
+  slug: advanced-dogma
+  description: |-
+    You gain one cleric feat. For the purpose of meeting its prerequisites, your cleric level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another cleric feat.

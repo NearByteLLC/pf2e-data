@@ -1,0 +1,29 @@
+# Player Core 2 p. 29. Imprecise scent at 30 feet, and +2 circumstance to Seek within 30 feet (the kernel's seek tag).
+# Wind is left to the host.
+id: longsnout-rat
+prerequisites:
+- kind: ancestry
+  ancestry: ratfolk
+effects:
+- kind: grantSense
+  sense: scent
+  acuity: imprecise
+  rangeFeet: 30
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: useCheckTag
+      is: seek
+    - kind: useWithinFeet
+      feet: 30
+presentation:
+  name: Longsnout Rat
+  slug: longsnout-rat
+  description: |-
+    Your long snout gives you a keener sense of smell than most ratfolk. You gain imprecise scent with a range of 30 feet. This means you can use your sense of smell to determine a creature’s location, as explained on page 433 of the *Player Core*. The GM will usually double the range if you’re downwind from the creature or halve the range if you’re upwind.
+
+    In addition, you gain a +2 circumstance bonus to Perception checks to Seek a creature or object within the range of your scent.

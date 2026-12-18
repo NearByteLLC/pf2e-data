@@ -1,0 +1,142 @@
+# generated
+# Monster Core p. 136. Printed statistics; what no member carries is in the description as the printed line.
+id: dybbuk
+level: 15
+traits:
+- uncommon
+- incorporeal
+- spirit
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: -5
+  dexterity: 7
+  constitution: 0
+  intelligence: 1
+  wisdom: 6
+  charisma: 8
+statistics:
+  perception: 27
+  armorClass: 35
+  fortitude: 21
+  reflex: 28
+  will: 29
+  acrobatics: 28
+  deception: 31
+  diplomacy: 27
+  intimidation: 29
+  stealth: 28
+speedFeet: 0
+speeds:
+  fly: 50
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- chthonian
+- packId: orc-player-core
+  id: common
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+- condition: unconscious
+resistances:
+- type: all
+  value: 10
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - vitality
+  nonMagicalMultiplier: 2
+strikes:
+- key: ghostly-hand
+  attackModifier: 28
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 10
+  damageType: void
+  damageModifier: 14
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 30
+    dc: 33
+- kind: action
+  value: dybbuk-malevolent-possession
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 36
+  attack: 30
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: never-mind
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-maneuver
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: chilling-darkness
+    rank: 5
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Dybbuk
+  slug: dybbuk
+  description: |-
+    **Frightful Presence** 30 feet, DC 33

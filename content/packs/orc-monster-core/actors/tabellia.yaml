@@ -1,0 +1,134 @@
+# generated
+# Monster Core p. 17. Printed statistics; what no member carries is in the description as the printed line.
+id: tabellia
+level: 14
+traits:
+- angel
+- celestial
+- holy
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 5
+  intelligence: 4
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 26
+  armorClass: 36
+  fortitude: 27
+  reflex: 26
+  will: 22
+  acrobatics: 24
+  diplomacy: 26
+  intimidation: 28
+  religion: 24
+speedFeet: 40
+speeds:
+  fly: 75
+maximumHitPoints: 285
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: unholy
+  value: 15
+strikes:
+- key: holy-warhammer
+  attackModifier: 30
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - magical
+  - shove
+grants:
+- kind: feature
+  value: tabellia-travelers-aura
+- kind: feature
+  value: tabellia-messengers-amnesty
+- kind: action
+  value: tabellia-stunning-strike
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 36
+  attack: 28
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blessed-boundary
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-decree
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-wrath
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Tabellia
+  slug: tabellia
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** +2 striking warhammer
+
+    **Melee** [one-action] *holy warhammer* +30 (holy, magical, shove), **Damage** 2d8+14 bludgeoning plus 1d4 spirit (or 2d4 spirit vs. an unholy target)
+
+    **Rituals** DC 36; *angelic messenger*
+
+    **Divine Innate Spells** *invisibility* (self only)

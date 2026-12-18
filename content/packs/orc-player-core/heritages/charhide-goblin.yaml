@@ -1,0 +1,29 @@
+# Player Core p. 55. The flat check to end persistent fire damage is DC 10, or DC 5 with particularly appropriate help.
+id: charhide-goblin
+prerequisites:
+- kind: ancestry
+  ancestry: goblin
+effects:
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: persistentDamageCheckDc
+  key: fire
+  mode: replace
+  value: 10
+- kind: modify
+  fact: persistentDamageAssistedCheckDc
+  key: fire
+  mode: replace
+  value: 5
+presentation:
+  name: Charhide Goblin
+  slug: charhide-goblin
+  description: |-
+    Your ancestors have always had a connection to fire and a thicker skin, which allows you to resist burning. You gain fire resistance equal to half your level (minimum 1). You can also recover from being on fire more easily. Your flat check to remove persistent fire damage is DC 10 instead of DC 15, which is reduced to DC 5 if another creature uses a particularly appropriate action to help.

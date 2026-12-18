@@ -1,0 +1,19 @@
+# Player Core p. 256. A +2 circumstance bonus to initiative, whatever statistic is rolled.
+id: incredible-initiative
+level: 1
+traits:
+- general
+trigger:
+  event: initiative
+  timing: before
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+category: general
+presentation:
+  name: Incredible Initiative
+  slug: incredible-initiative
+  description: |-
+    You react more quickly than others can. You gain a +2 circumstance bonus to initiative rolls.

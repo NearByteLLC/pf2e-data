@@ -1,0 +1,29 @@
+# Player Core pp. 113-114. The domain choice, from the deity's domains, applies initialSpell: each selection grants the
+# answered domain's initial spell as a focus spell of the class source, and the focus pool grows with it. The printed
+# Special is declared: repeatable, a different domain each time (distinctAnswers). The focus rules (pool, heightening,
+# refill) are the engine's. Taken through a dedication (Basic Dogma) by a character whose class has a source of its own,
+# the spell goes to the class source and not the dedication's: a general routing limit.
+id: domain-initiate
+level: 1
+traits:
+- cleric
+choices:
+- name: domain
+  kind: domain
+  applies: initialSpell
+  domainList:
+    from: deity
+  distinctAnswers: true
+category: class
+repeatable: true
+presentation:
+  name: Domain Initiate
+  slug: domain-initiate
+  description: |-
+    Your deity bestows a special spell related to their powers. Select one domain—a subject of particular interest to you within your religion—from your deity’s list. You gain an initial domain spell for that domain, a spell unique to the domain and not available to other clerics. Each domain’s theme appears on page 39 and domain spells appear on pages 372–381.
+
+    Domain spells are a type of focus spell. It costs 1 Focus Point to cast a focus spell, and you start with a focus pool of 1 Focus Point. You refill your focus pool during your daily preparations, and you can regain 1 Focus Point by spending 10 minutes using the Refocus activity to pray to your deity or do service toward their causes.
+
+    Focus spells are automatically heightened to half your level rounded up, much like cantrips. Focus spells don’t require spell slots, and can’t be cast using spell slots. Your focus pool can hold one Focus Point for each focus spell you have, up to 3 points. The full rules for focus spells appear on page 298.
+
+    **Special** You can select this feat multiple times, selecting a different domain each time and gaining its domain spell.

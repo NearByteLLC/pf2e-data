@@ -1,0 +1,67 @@
+# generated
+# Monster Core p. 137. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-eagle
+level: 3
+size: large
+traits:
+- beast
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 11
+  armorClass: 17
+  fortitude: 6
+  reflex: 11
+  will: 9
+  acrobatics: 11
+  athletics: 8
+speedFeet: 10
+speeds:
+  fly: 60
+maximumHitPoints: 45
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: air-elemental-language
+- packId: orc-player-core
+  id: fey
+speaks: false
+strikes:
+- key: beak
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 5
+- key: talon
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - agile
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: giant-eagle-evasive-maneuvers
+- kind: feature
+  value: giant-eagle-carry
+- kind: action
+  value: giant-eagle-eagle-dive
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Eagle
+  slug: giant-eagle

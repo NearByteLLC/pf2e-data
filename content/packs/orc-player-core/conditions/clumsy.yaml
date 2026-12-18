@@ -1,0 +1,24 @@
+# Player Core p. 442. A status penalty per point to Dexterity-based checks and DCs, which include AC, Reflex saves, ranged attack
+# rolls, and Acrobatics, Stealth, and Thievery.
+id: clumsy
+valued: true
+effects:
+- kind: modify
+  fact: check
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: dexterity
+- kind: modify
+  fact: dc
+  type: status
+  value: -1
+  when:
+    kind: useAttribute
+    is: dexterity
+presentation:
+  name: Clumsy
+  slug: clumsy
+  description: |-
+    Your movements become clumsy and inexact. Clumsy always includes a value. You take a status penalty equal to the condition value to Dexterity-based rolls and DCs, including AC, Reflex saves, ranged attack rolls, and skill checks using Acrobatics, Stealth, and Thievery.

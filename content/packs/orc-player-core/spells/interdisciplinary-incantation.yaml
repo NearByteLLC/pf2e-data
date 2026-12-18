@@ -1,0 +1,33 @@
+# Player Core p. 388. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `interdisciplinary-incantation` to the host, which runs the spell.
+id: interdisciplinary-incantation
+rank: 4
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- focus
+- wizard
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: spellCast
+    timing: before
+    filter:
+      kind: eventTradition
+      any:
+      - arcane
+rangeFeet: 30
+effects:
+- kind: reportInformation
+  topic: interdisciplinary-incantation
+presentation:
+  name: Interdisciplinary Incantation
+  slug: interdisciplinary-incantation
+  description: |-
+    **Trigger** A creature within 30 feet casts an arcane spell.
+
+    You gather the embers of another caster’s spell, using your understanding of unified magic to pick apart their formulas and incantations well enough to imitate the spell yourself, if only for a short time. Until the end of your next turn, you can Cast the triggering Spell by expending a wizard spell slot of the same rank. That caster’s spells can’t trigger your *interdisciplinary incantation* again for 24 hours.

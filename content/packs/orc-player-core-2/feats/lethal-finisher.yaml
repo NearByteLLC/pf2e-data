@@ -1,0 +1,33 @@
+# Player Core 2 p. 169. Carried for builds, prerequisites, and its stat-block text. Grants the action `lethal-finisher-
+# action`, which declares the Strike without precision dice; the save and its damage are not declared (see the action).
+# Not declared: the prerequisite precise strike 6d6.
+id: lethal-finisher
+level: 18
+traits:
+- death
+- finisher
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+grants:
+- kind: action
+  value: lethal-finisher-action
+category: class
+presentation:
+  name: Lethal Finisher
+  slug: lethal-finisher
+  description: |-
+    You stab your foe in a vital organ, possibly killing them outright. Make a Strike. On a success, you forego your precise strike damage from the finisher. Instead, your target takes additional precision damage based on a Fortitude save against your class DC. If your Strike was a critical hit, the target’s saving throw outcome is one degree worse.
+
+    **Critical Success** You deal 6 precision damage.
+
+    **Success** You deal 6d6 precision damage.
+
+    **Failure** You deal 12d6 precision damage.
+
+    **Critical Failure** You deal 18d6 precision damage.

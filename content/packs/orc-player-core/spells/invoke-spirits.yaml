@@ -1,0 +1,41 @@
+# Player Core p. 340. Carried for spell lists, builds, and its stat-block text: the cast reports `invoke-spirits` to the
+# host, which runs the spell.
+id: invoke-spirits
+rank: 5
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- emotion
+- fear
+- manipulate
+- mental
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 10
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: invoke-spirits
+presentation:
+  name: Invoke Spirits
+  slug: invoke-spirits
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    Ragged apparitions of the dead rise to stalk the living. They deal 2d4 mental damage and 2d4 void damage to each living creature in the area, with a basic Will save. Additionally, creatures that critically fail the save are frightened 2 and are fleeing for 1 round.
+
+    On subsequent rounds, the first time you Sustain the spell each round, you can move the area up to 30 feet within the range of the spell. Living creatures in the new area must attempt saves with the same effects as above, except that critically failing doesn’t make them flee.
+
+    **Heightened (+2)** The mental damage and void damage each increase by 1d4.

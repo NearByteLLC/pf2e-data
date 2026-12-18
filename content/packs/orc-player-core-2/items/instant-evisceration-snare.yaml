@@ -1,0 +1,21 @@
+# Player Core 2 p. 299. A snare, level 20, price 10000 gp. The book prints no usage or Bulk for a snare and says a
+# found snare cannot be collected or sold; the held usage is the schema's required member, not a claim that the snare
+# is carried. Not declared: its trigger, damage, saves, and effects, which are the host's.
+id: instant-evisceration-snare
+category: gear
+level: 20
+price:
+  gold: 10000
+usage:
+  kind: held
+  hands: 1
+labels:
+- consumable
+- mechanical
+- snare
+- trap
+presentation:
+  name: Instant Evisceration Snare
+  slug: instant-evisceration-snare
+  description: |-
+    When a creature enters the snare’s square, the snare releases an unbelievable arsenal of blades at the creature, dealing 18d8 piercing damage (DC 42 basic Reflex save).

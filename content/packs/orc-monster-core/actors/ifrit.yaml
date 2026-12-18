@@ -1,0 +1,144 @@
+# generated
+# Monster Core p. 159. Printed statistics; what no member carries is in the description as the printed line.
+id: ifrit
+level: 9
+size: large
+traits:
+- elemental
+- fire
+- genie
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 4
+  intelligence: 1
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 17
+  armorClass: 28
+  fortitude: 18
+  reflex: 17
+  will: 20
+  arcana: 14
+  athletics: 22
+  crafting: 14
+  deception: 19
+  diplomacy: 17
+  intimidation: 19
+  society: 14
+speedFeet: 25
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: fire-elemental-language
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+immunities:
+- fire
+weaknesses:
+- type: cold
+  value: 10
+- trait: water
+  value: 10
+strikes:
+- key: scimitar
+  attackModifier: 21
+  effectTraits:
+  - fire
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 11
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - forceful
+  - magical
+  - sweep
+- key: fist
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: ifrit-burning-grasp
+- kind: action
+  value: ifrit-change-shape
+- kind: action
+  value: ifrit-combat-grab
+- kind: action
+  value: ifrit-wings-of-flame
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 27
+  attack: 19
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Ifrit
+  slug: ifrit
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** +1 striking scimitar
+
+    **Arcane Innate Spells** *interplanar teleport* (to Astral Plane, Elemental Planes, or the Universe only)

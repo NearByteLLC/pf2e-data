@@ -1,0 +1,139 @@
+# generated
+# Monster Core p. 9. Printed statistics; what no member carries is in the description as the printed line.
+id: axiomite
+level: 8
+traits:
+- aeon
+- monitor
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 3
+  intelligence: 5
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 19
+  armorClass: 26
+  fortitude: 13
+  reflex: 16
+  will: 18
+  acrobatics: 16
+  diplomacy: 15
+  occultism: 17
+  religion: 17
+  lore:
+  - settingSlot: aeon-plane
+    value: 17
+speedFeet: 25
+maximumHitPoints: 155
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- utopian
+startingItems:
+- key: sterling-artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: sterling-artisans-toolkit
+  placement:
+    kind: stowed
+immunities:
+- effectTrait: disease
+- effectTrait: emotion
+- effectTrait: fear
+resistances:
+- type: electricity
+  value: 10
+- type: mental
+  value: 10
+strikes:
+- key: warhammer
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+  - shove
+- key: fist
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - magical
+grants:
+- kind: action
+  value: axiomite-crystalline-dust-form
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 27
+  attack: 17
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-haul
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-maneuver
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Axiomite
+  slug: axiomite
+  description: |-
+    **Skills** Craft +21
+
+    **Items** +1 striking warhammer

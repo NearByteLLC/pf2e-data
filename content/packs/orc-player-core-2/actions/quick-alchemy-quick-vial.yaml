@@ -1,0 +1,40 @@
+# Player Core 2 p. 59. The Quick Vial option of Quick Alchemy: it creates one versatile vial of the alchemist’s level
+# or lower, which spends no vial of the pool. The engine lists the vial types the alchemist could create and the host
+# answers with the highest, since the vial is always the highest type (the engine does not force it). The vial is
+# infused, held when a hand is free, and lost at the end of the alchemist’s turn; it is a bomb to throw, and the
+# field’s vial options are the host’s. The errata clarifies that “remains potent” means the item can be Activated only
+# in that window, and that the 10-minute limit applies to the ongoing effect after it is activated, so a slow-acting
+# affliction can outlast it, which the item’s own activation and the effect duration cap carry as far as the engine
+# reads them. Not declared: holding or wearing an alchemist’s toolkit, and that the vial is the highest type.
+id: quick-alchemy-quick-vial
+cost:
+  kind: actions
+  amount: 1
+traits:
+- alchemist
+- manipulate
+requirements:
+- kind: freeHands
+  minimum: 1
+effects:
+- kind: createItem
+  labels:
+  - versatile-vial
+  maximumLevel:
+    of: level
+    minimum: 0
+  expiry: untilEndOfTurn
+  placement: held
+  mark: infused
+  effectDurationCap:
+    kind: minutes
+    amount: 10
+presentation:
+  name: 'Quick Alchemy: Quick Vial'
+  slug: quick-alchemy-quick-vial
+  description: |-
+    **Requirements** You’re either holding or wearing an alchemist’s toolkit (*Player Core* 287) and you have a free hand.
+
+    You can either use up a versatile vial to make another alchemical consumable at a moment’s notice or create an especially short-lived versatile vial. Any effect created by an item made with Quick Alchemy that would have a duration longer than 10 minutes lasts for 10 minutes instead.
+
+    - **Quick Vial** You create a versatile vial that can be used only as a bomb or for the versatile vial option from your research field (it can’t be used to create a consumable, for example). This item has the infused trait, but it remains potent only until the end of your current turn.

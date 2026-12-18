@@ -1,0 +1,33 @@
+# Player Core 2 p. 121. A +4 circumstance bonus to AC against an enemy's ranged Strike. Not declared: that the Strike is
+# physical and not unusually massive, and the requirements (aware, not off-guard, a hand free), which no filter or
+# requirement kind reads; the host checks them.
+id: deflect-projectile-action
+cost:
+  kind: reaction
+traits:
+- monk
+trigger:
+  event: attack
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: enemy
+    - kind: eventAttack
+      mode: ranged
+      strike: true
+effects:
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 4
+presentation:
+  name: Deflect Projectile
+  slug: deflect-projectile-action
+  description: |-
+    **Trigger** You are the target of a physical ranged attack.
+
+    **Requirements** You’re aware of the attack, are not off-guard against it, and have a hand free.
+
+    You gain a +4 circumstance bonus to AC against the triggering attack. If the attack misses, you have deflected it. You cannot use this feat to deflect unusually massive ranged projectiles (such as boulders or ballista bolts).

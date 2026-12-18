@@ -1,0 +1,63 @@
+# Player Core 2 p. 270. A rank-4 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: that the target is a dead creature; the
+# Will save of the spirit.
+id: rest-eternal
+rank: 4
+traits:
+- uncommon
+- spirit
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 25
+  currency: gp
+  consumed: true
+  scaling:
+  - targetLevel
+primaryCaster:
+  proficiency: expert
+  skills:
+  - religion
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - occultism
+- skills:
+  - religion
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 20
+target:
+  kind: creature
+  count: 1
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Rest Eternal
+  slug: rest-eternal
+  description: |-
+    **Cast** 1 day; **Cost** rare oils to anoint the body worth a total value of the target’s level (minimum 1) × 25 gp; **Secondary Casters** 2
+
+    **Primary Check** Religion (expert); **Secondary Checks** Occultism, Religion
+
+    **Range** 20 feet; **Targets** 1 dead creature
+
+    You call upon gods, spirits, and stranger beings to bar a creature’s spirit from ever returning. A spirit that doesn’t wish to be so constrained can attempt a Will save to resist this ritual; on a critical success, it fools you into believing the ritual succeeded. This ritual has no effect on a target who is undead or whose soul is otherwise not in the afterlife.
+
+    **Critical Success** You sequester the subject’s spirit to the afterlife. Attempts to communicate with the dead creature, return it to life, turn it into an undead, or otherwise disturb its afterlife fail unless the effect’s counteract rank is at least 2 higher than that of *rest eternal* or originates from an artifact or a deity. Successfully returning the creature to life ends the restrictions placed by *rest eternal*.
+
+    **Success** As critical success, but effects to interact with the spirit fail unless the effect’s counteract rank is higher than that of *rest eternal* or originates from an artifact or a deity.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** The ritual fails, and the spirits you appealed to are angered. All casters become doomed 1 for 1 week.

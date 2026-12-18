@@ -1,0 +1,173 @@
+# generated
+# Monster Core p. 125. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-omen-dragon
+level: 16
+size: huge
+traits:
+- uncommon
+- dragon
+- occult
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 7
+  intelligence: 9
+  wisdom: 7
+  charisma: 5
+statistics:
+  perception: 29
+  armorClass: 38
+  fortitude: 27
+  reflex: 28
+  will: 29
+  acrobatics: 28
+  athletics: 30
+  diplomacy: 29
+  occultism: 33
+  society: 31
+  lore:
+  - subject: Fortune-Telling
+    value: 33
+speedFeet: 60
+speeds:
+  fly: 180
+maximumHitPoints: 280
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+immunities:
+- condition: confused
+- condition: doomed
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 30
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 14
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: claw
+  attackModifier: 30
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 14
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 28
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 14
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: wing
+  attackModifier: 28
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 14
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: ancient-omen-dragon-untethered-to-fate
+- kind: action
+  value: ancient-omen-dragon-challenge-fate
+- kind: action
+  value: ancient-omen-dragon-destiny-breath
+- kind: feature
+  value: ancient-omen-dragon-impending-fate
+- kind: action
+  value: ancient-omen-dragon-draconic-frenzy
+- kind: feature
+  value: ancient-omen-dragon-draconic-momentum
+- kind: feature
+  value: ancient-omen-dragon-prophetic-wings
+- kind: action
+  value: ancient-omen-dragon-walk-the-timelines
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 39
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: retrocognition
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ill-omen
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: true-target
+    rank: 7
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+presentation:
+  name: Ancient Omen Dragon
+  slug: ancient-omen-dragon
+  description: |-
+    **Skills** Lore (any one subcategory) +31

@@ -1,0 +1,21 @@
+# Player Core 2 p. 166. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared: a Strike that compares one attack roll against up to two foes in a line, rolls damage once for both,
+# and counts as two attacks has no composite shape (a step binds one target, and each Strike rolls its own damage).
+id: impaling-finisher
+level: 4
+traits:
+- finisher
+- swashbuckler
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: swashbuckler
+  - kind: feat
+    feat: swashbuckler-dedication
+category: class
+presentation:
+  name: Impaling Finisher
+  slug: impaling-finisher
+  description: |-
+    You stab two foes with a single thrust or bash them together with one punch. Make a bludgeoning or piercing melee Strike and compare the attack roll result against the AC of up to two foes. One foe must be adjacent to you, and the other foe must be adjacent to and directly behind the first foe, in a straight line from your space. Roll damage once and apply it to each creature you hit. An Impaling Finisher counts as two attacks when calculating your multiple attack penalty.

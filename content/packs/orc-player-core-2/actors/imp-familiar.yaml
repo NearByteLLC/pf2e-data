@@ -1,0 +1,64 @@
+# Player Core 2 p. 171. A specific familiar (p. 170): the character must spend 7 familiar abilities on it, which the pool below lists as
+# any ordinary selectable ability, and the granted and unique abilities apply without spending any. Statistics the block does not print are the
+# familiar template's (Player Core p. 212).
+# Not declared: the unholy trait (a trait of the actor, not of a familiar's creature types) and its granted resistance (poison), skilled (Deception), and speech, which each name a value a fixed grant cannot supply.
+id: imp-familiar
+level: 1
+minion: true
+size: tiny
+traits:
+- fiend
+attributes:
+  strength: 0
+  dexterity: 0
+  constitution: 0
+  intelligence: 0
+  wisdom: 0
+  charisma: 0
+training: []
+speedFeet: 25
+maximumHitPoints: 5
+strikes: []
+senses:
+- kind: lowLightVision
+  acuity: precise
+specificFamiliar:
+  requiredAbilities:
+  - accompanist
+  - amphibious
+  - burrower
+  - climber
+  - construct-familiar
+  - damage-avoidance
+  - dragon-familiar
+  - echolocation
+  - elemental-familiar
+  - fast-movement
+  - focused-rejuvenation
+  - fungus-familiar
+  - independent
+  - kinspeech
+  - major-resistance
+  - masters-form
+  - partner-in-crime
+  - plant-familiar
+  - plant-form-familiar
+  - resistance
+  - scent
+  - skilled
+  - speech
+  - spellcasting-familiar
+  - toolbearer
+  - tough
+  - valet
+  requiredAbilityCount: 7
+  grantedAbilities:
+  - darkvision
+  - flier
+  - manual-dexterity
+  - touch-telepathy
+  - imp-invisibility
+  - fiendish-temptation
+presentation:
+  name: Imp
+  slug: imp-familiar

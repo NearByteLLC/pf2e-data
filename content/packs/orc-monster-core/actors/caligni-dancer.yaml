@@ -1,0 +1,114 @@
+# generated
+# Monster Core p. 48. Printed statistics; what no member carries is in the description as the printed line.
+id: caligni-dancer
+level: 1
+size: small
+traits:
+- caligni
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 2
+  intelligence: -1
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 7
+  reflex: 9
+  will: 4
+  acrobatics: 7
+  diplomacy: 8
+  performance: 6
+  stealth: 7
+  thievery: 7
+speedFeet: 25
+maximumHitPoints: 18
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- caligni-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: baton
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - shove
+- key: dagger
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: dagger-ranged
+  attackModifier: 9
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: caligni-dancer-distracting-frolic
+- kind: feature
+  value: caligni-dancer-final-dance
+- kind: action
+  value: caligni-dancer-dancers-curse
+- kind: feature
+  value: caligni-dancer-sneak-attack
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 16
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: counter-performance
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: courageous-anthem
+    rank: 0
+    uses: atWill
+presentation:
+  name: Caligni Dancer
+  slug: caligni-dancer
+  description: |-
+    **Perception** light blindness
+
+    **Items** baton (functions as light mace)
+
+    **HP** final dance
+
+    **Occult Innate Spells** *counter performance* (visual only)

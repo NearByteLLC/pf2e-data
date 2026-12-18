@@ -1,0 +1,27 @@
+# Player Core p. 150. One melee Strike against every enemy the chosen strike reaches, all at the penalty in force when the
+# activity began; each counts toward the multiple attack penalty once all are made.
+id: whirlwind-strike-action
+cost:
+  kind: actions
+  amount: 3
+target:
+  kind: self
+  count: 1
+traits:
+- fighter
+- flourish
+subordinateActions:
+  increment: deferred
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: everyInReach
+    penalty:
+      kind: snapshot
+presentation:
+  name: Whirlwind Strike
+  slug: whirlwind-strike-action
+  description: |-
+    You lash out in a blur of motion, attacking all nearby adversaries. Make a melee Strike against each enemy within your melee reach. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks.

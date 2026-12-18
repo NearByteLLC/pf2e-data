@@ -1,0 +1,87 @@
+# Player Core p. 392. A rank-2 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (p. 389). The outcomes are the GM’s to narrate, so each degree is
+# declared as narrative, and a failure as no effect. The book gives the primary check no proficiency rank, so it is
+# declared untrained. The cost is 20 gp for each rank, and 200 gp for each rank from the 7th. The two deities the book
+# names as examples are carried as the setting slots `death-deity` and `sun-deity` (eng/setting-terms.yaml). Not declared: that the secondary casters share the caster’s religion,
+# the bonuses and penalties in the area, and the 7th-rank seal.
+id: consecrate
+rank: 2
+traits:
+- uncommon
+- consecration
+castTimeMinutes: 4320
+cost:
+  kind: material
+  amount: 20
+  currency: gp
+  consumed: true
+  scaling:
+  - rank
+primaryCaster:
+  proficiency: untrained
+  skills:
+  - religion
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - crafting
+- skills:
+  - performance
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 40
+area:
+  kind: burst
+  sizeFeet: 40
+duration:
+  kind: days
+  amount: 365
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+heightening:
+- rank: 7
+  cumulative: true
+  cost:
+    kind: material
+    amount: 200
+    currency: gp
+    consumed: true
+    scaling:
+    - rank
+presentation:
+  name: Consecrate
+  slug: consecrate
+  slots:
+    death:
+      id: death-deity
+    sun:
+      id: sun-deity
+  description: |-
+    **Cast** 3 days; **Cost** rare incense and offerings worth a total value of 20 gp × the spell rank; **Secondary Casters** 2, must be worshippers of your religion
+
+    **Primary Check** Religion; **Secondary Checks** Crafting, Performance
+
+    **Range** 40 feet; **Area** 40-foot-radius burst around an immobile altar, shrine, or fixture of your deity
+
+    **Duration** 1 year
+
+    You consecrate a site to your deity, chanting praises and creating a sacred space. While within the area, worshippers of your deity gain a +1 status bonus to attack rolls, skill checks, saving throws, and Perception checks, and creatures anathema to your deity (such as undead for {{slot:death}} or {{slot:sun}}) take a –1 status penalty to those rolls. If your deity’s divine sanctification allows you to choose holy or unholy, you can choose to make the consecrated site holy or unholy as well. If the deity’s sanctification *must* be holy or unholy, you must make the site match that sanctification. Strikes made by worshippers of your deity within the area gain the site’s sanctification trait, if any.
+
+    **Critical Success** The consecration succeeds, and it either lasts for 10 years instead of 1 or covers an area with twice the radius. Occasionally, with your deity’s favor, this might produce an even more amazing effect, such as a permanently consecrated area or the effect covering an entire cathedral.
+
+    **Success** The consecration succeeds.
+
+    **Failure** The consecration fails.
+
+    **Critical Failure** The consecration fails spectacularly and angers your deity, who sends a sign of displeasure. For at least 1 year, further attempts to consecrate the site fail.
+
+    **Heightened (7th)** The consecrated area also gains the effects of the *planar seal* spell, but the effect doesn’t attempt to counteract teleportation by worshippers of your deity. The cost increases to 200 gp × the spell rank.

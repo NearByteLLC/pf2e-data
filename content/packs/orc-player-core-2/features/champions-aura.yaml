@@ -1,0 +1,20 @@
+# Player Core 2 p. 89. The champion's aura: a 15-foot emanation with the aura and divine traits that moves with the
+# champion (the feature's `aura`, which a build carries). Each cause reaction is offered only for a damaged creature and
+# an enemy the aura holds, the aura feats declare what the creatures inside it hold, and Expand Aura widens it through
+# the `auraRadius` fact. Not declared: the knowledge it gives followers of the deity, suppressing or resuming it with a
+# single concentrate action, and that it ends when the champion falls unconscious (the engine stops projecting the aura
+# at zero Hit Points).
+id: champions-aura
+level: 1
+traits:
+- champion
+aura:
+  radiusFeet: 15
+  traits:
+  - aura
+  - divine
+presentation:
+  name: Champion’s Aura
+  slug: champions-aura
+  description: |-
+    You’re surrounded by an aura in a 15-foot emanation. It has the aura and divine traits. Any follower of your deity within the aura immediately knows you’re a champion of your deity. This aura is used as the range for your champion’s reaction and for various other effects. You can suppress or resume the aura as a single action, which has the concentrate trait, and it ends if you fall unconscious.

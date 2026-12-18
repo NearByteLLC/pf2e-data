@@ -1,0 +1,122 @@
+# Player Core p. 387. A +1 status bonus to every statistic for up to 1 minute. Not declared: the restriction to a creature
+# the caster summoned, which no target kind reads, and ending with the summoning; the host checks both.
+id: fortify-summoning
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- focus
+- wizard
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: modify
+  fact: attack
+  type: status
+  value: 1
+- kind: modify
+  fact: armorClass
+  type: status
+  value: 1
+- kind: modify
+  fact: perception
+  type: status
+  value: 1
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 1
+- kind: modify
+  fact: reflex
+  type: status
+  value: 1
+- kind: modify
+  fact: will
+  type: status
+  value: 1
+- kind: modify
+  fact: acrobatics
+  type: status
+  value: 1
+- kind: modify
+  fact: arcana
+  type: status
+  value: 1
+- kind: modify
+  fact: athletics
+  type: status
+  value: 1
+- kind: modify
+  fact: crafting
+  type: status
+  value: 1
+- kind: modify
+  fact: deception
+  type: status
+  value: 1
+- kind: modify
+  fact: diplomacy
+  type: status
+  value: 1
+- kind: modify
+  fact: intimidation
+  type: status
+  value: 1
+- kind: modify
+  fact: medicine
+  type: status
+  value: 1
+- kind: modify
+  fact: nature
+  type: status
+  value: 1
+- kind: modify
+  fact: occultism
+  type: status
+  value: 1
+- kind: modify
+  fact: performance
+  type: status
+  value: 1
+- kind: modify
+  fact: religion
+  type: status
+  value: 1
+- kind: modify
+  fact: society
+  type: status
+  value: 1
+- kind: modify
+  fact: stealth
+  type: status
+  value: 1
+- kind: modify
+  fact: survival
+  type: status
+  value: 1
+- kind: modify
+  fact: thievery
+  type: status
+  value: 1
+- kind: modify
+  fact: lore
+  type: status
+  value: 1
+presentation:
+  name: Fortify Summoning
+  slug: fortify-summoning
+  description: |-
+    **Range** 30 feet; **Targets** 1 creature you summoned
+
+    As you call a creature to your side, your magic transforms its body, heightening its ferocity and fortifying its resilience. The target gains a +1 status bonus to all checks and DCs (including its AC) for the duration of its summoning, up to 1 minute.

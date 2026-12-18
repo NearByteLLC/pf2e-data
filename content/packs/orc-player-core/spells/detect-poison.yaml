@@ -1,0 +1,28 @@
+# Player Core p. 323. Carried for spell lists, builds, and its stat-block text: the cast reports `detect-poison` to the
+# host, which runs the spell.
+id: detect-poison
+rank: 1
+traditions:
+- divine
+- primal
+traits:
+- uncommon
+- concentrate
+- detection
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+effects:
+- kind: reportInformation
+  topic: detect-poison
+presentation:
+  name: Detect Poison
+  slug: detect-poison
+  description: |-
+    **Targets** 1 object or creature
+
+    You detect whether a creature is venomous or poisonous, or if an object is poison or has been poisoned. You do not ascertain whether the target is poisonous in multiple ways, nor do you learn the type or types of poison. Certain substances, like lead and alcohol, are poisons and so mask other poisons.
+
+    **Heightened (2nd)** You learn the number and types of poison.

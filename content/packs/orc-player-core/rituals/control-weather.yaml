@@ -1,0 +1,69 @@
+# Player Core p. 392. A rank-8 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (p. 389). The outcomes are the GM’s to narrate, so each degree is
+# declared as narrative, and a failure as no effect. The 2-mile circle centered on the caster is declared as an
+# emanation. The duration is 4d12 hours, which the engine rolls at the cast. Not declared: the critical success’s
+# larger area and longer duration.
+id: control-weather
+rank: 8
+traits:
+- uncommon
+castTimeMinutes: 1440
+primaryCaster:
+  proficiency: master
+  skills:
+  - nature
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - survival
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 10560
+duration:
+  kind: hours
+  amount:
+    count: 4
+    sides: 12
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Control Weather
+  slug: control-weather
+  description: |-
+    **Cast** 1 day; **Secondary Casters** 1
+
+    **Primary Check** Nature (master); **Secondary Checks** Survival
+
+    **Area** 2-mile-radius circle centered on you
+
+    **Duration** 4d12 hours
+
+    You alter the weather, making it calm and normal for the season or choosing up to two effects based on the season.
+
+    - **Spring** drizzle, heat, hurricane, sleet, thunderstorm, tornado
+    - **Summer** drizzle, downpour, extreme heat, hail, heat
+    - **Autumn** cold weather, fog, mild heat, sleet
+    - **Winter** blizzard, mild cold, extreme cold, thaw
+
+    You can’t specifically control the manifestations, such as the exact path of a tornado or the targets of lightning strikes.
+
+    **Critical Success** You change the weather as desired and can affect a larger area (up to a 5-mile-radius circle), or a longer duration (any number of additional d12 hours, up to 16d12).
+
+    **Success** You change the weather as desired.
+
+    **Failure** You fail to change the weather as desired.
+
+    **Critical Failure** The weather changes in an unanticipated way, determined by the GM but generally as contradictory to your true desires as possible (for instance, a terrible storm emerges when you would prefer good weather).
+
+    **Heightened (9th)** You can create unseasonable weather and contradictory weather effects, such as extreme cold and a hurricane. You can make the weather calm and normal weather for a different season or choose weather effects from any season’s list.

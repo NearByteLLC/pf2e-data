@@ -1,0 +1,26 @@
+# Player Core 2 p. 22. Dragon’s Presence’s second binding: a failure on a save against a fear effect becomes a critical
+# failure.
+id: dragons-presence-failure
+level: 0
+traits:
+- kobold
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - fear
+    - kind: eventDegree
+      in:
+      - failure
+effects:
+- kind: adjustDegree
+  steps: -1
+presentation:
+  name: Dragon’s Presence (Failure)
+  slug: dragons-presence-failure
+  description: |-
+    When you roll a failure against a fear effect, you get a critical failure instead.

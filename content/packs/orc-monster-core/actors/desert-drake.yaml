@@ -1,0 +1,87 @@
+# generated
+# Monster Core p. 133. Printed statistics; what no member carries is in the description as the printed line.
+id: desert-drake
+level: 8
+size: large
+traits:
+- dragon
+- earth
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 5
+  intelligence: -1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 15
+  armorClass: 27
+  fortitude: 17
+  reflex: 15
+  will: 13
+  acrobatics: 17
+  athletics: 18
+  intimidation: 13
+  stealth: 15
+  survival: 15
+speedFeet: 20
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: draconic
+immunities:
+- condition: paralyzed
+- effectTrait: sleep
+resistances:
+- type: cold
+  value: 10
+- type: fire
+  value: 10
+strikes:
+- key: fangs
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 10
+- key: tail
+  attackModifier: 19
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  riders:
+  - push
+grants:
+- kind: feature
+  value: desert-drake-sandstorm-sight
+- kind: action
+  value: desert-drake-wing-deflection
+- kind: action
+  value: desert-drake-draconic-frenzy
+- kind: action
+  value: desert-drake-sandstorm-breath
+- kind: action
+  value: desert-drake-speed-surge
+- kind: feature
+  value: desert-drake-surprise-attacker
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+presentation:
+  name: Desert Drake
+  slug: desert-drake
+  description: |-
+    **Perception** sandstorm sight
+
+    **Speed** burrow 20 feet (sand only), fly 50 feet

@@ -1,0 +1,39 @@
+# Player Core 2 p. 108. Carried for builds, prerequisites, and its stat-block text; the host applies the formula part of
+# the rule. The increase in the number of versatile vials (one if expert in Crafting, two if master, three if legendary)
+# is added to the pool's maximum, so it adds to the highest source when several give vials. Not declared: the two
+# formulas learned at each level, which the host keeps.
+id: alchemical-discoveries
+level: 4
+traits:
+- investigator
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: investigator
+  - kind: feat
+    feat: investigator-dedication
+- kind: classOption
+  classOption: alchemical-sciences
+effects:
+- kind: modify
+  fact: resourceMaximum
+  key: versatile-vials
+  type: untyped
+  value:
+    of:
+      rankOf: crafting
+    steps:
+    - from: expert
+      value: 1
+    - from: master
+      value: 2
+    - from: legendary
+      value: 3
+    otherwise: 0
+category: class
+presentation:
+  name: Alchemical Discoveries
+  slug: alchemical-discoveries
+  description: |-
+    You’ve devoted extra time in the lab to improve your knowledge of alchemy. You learn the formulas for two alchemical items each time you level up instead of one; these must still be elixirs or tools. The number of versatile vials you can create each day increases by one if you’re an expert in Crafting, two if you’re a master, or three if you’re legendary.

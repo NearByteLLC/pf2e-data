@@ -1,0 +1,22 @@
+# Player Core 2 p. 27. A swim Speed of at least 15 feet. Not declared: the 25 feet of a wetlander lizardfolk.
+id: swift-swimmer
+level: 5
+traits:
+- lizardfolk
+prerequisites:
+- kind: trait
+  trait: lizardfolk
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: atLeast
+  value: 15
+category: ancestry
+presentation:
+  name: Swift Swimmer
+  slug: swift-swimmer
+  description: |-
+    You gain a swim Speed of 15 feet.
+
+    **Special** If you have the wetlander lizardfolk heritage, your swim Speed instead increases to 25 feat.

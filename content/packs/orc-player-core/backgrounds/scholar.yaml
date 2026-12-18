@@ -1,0 +1,39 @@
+# Player Core p. 88. Assurance's skill is bound to the trained skill choice.
+id: scholar
+choices:
+- name: scholarBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - intelligence
+  - wisdom
+- name: scholarFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: scholarSkill
+  kind: skill
+  applies: training
+  options:
+  - arcana
+  - nature
+  - occultism
+  - religion
+grants:
+- kind: feat
+  value: assurance
+  bind:
+    assuranceSkill: scholarSkill
+boosts: []
+lore:
+- Academia
+presentation:
+  name: Scholar
+  slug: scholar
+  description: |-
+    You have a knack for learning and sequestered yourself from the outside world to learn all you could. You read about so many wondrous places and things in your books, always dreaming about one day seeing the real things. Eventually, that curiosity led you to leave your studies and become an adventurer.
+
+    Choose two attribute boosts. One must be to Intelligence or Wisdom, and one is a free attribute boost.
+
+    You’re trained in your choice of the Arcana, Nature, Occultism, or Religion skill, and gain the Assurance skill feat in your chosen skill. You’re also trained in the Academia Lore skill.

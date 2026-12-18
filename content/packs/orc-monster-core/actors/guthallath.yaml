@@ -1,0 +1,126 @@
+# generated
+# Monster Core p. 187. Printed statistics; what no member carries is in the description as the printed line.
+id: guthallath
+level: 19
+size: gargantuan
+traits:
+- rare
+- construct
+living: false
+attributes:
+  strength: 10
+  dexterity: 2
+  constitution: 8
+  intelligence: -4
+  wisdom: 0
+  charisma: -1
+statistics:
+  perception: 30
+  armorClass: 43
+  fortitude: 38
+  reflex: 32
+  will: 30
+  acrobatics: 25
+  athletics: 40
+speedFeet: 40
+speeds:
+  burrow: 50
+maximumHitPoints: 325
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 15
+  except:
+  - adamantine
+- type: piercing
+  value: 15
+  except:
+  - adamantine
+- type: slashing
+  value: 15
+  except:
+  - adamantine
+strikes:
+- key: fist
+  attackModifier: 38
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - magical
+  riders:
+  - improved-grab
+  - improved-push
+- key: foot
+  attackModifier: 38
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - magical
+  riders:
+  - improved-knockdown
+grants:
+- kind: feature
+  value: guthallath-erosion-aura
+- kind: feature
+  value: guthallath-immunity-to-magic
+- kind: feature
+  value: guthallath-innate-primal-spells
+- kind: action
+  value: guthallath-annihilation-beams
+- kind: action
+  value: guthallath-deadly-throw
+- kind: feature
+  value: guthallath-powerful-blows
+- kind: action
+  value: trample
+- kind: action
+  value: improved-grab
+- kind: action
+  value: improved-push
+  parameters:
+    distance: 20
+- kind: action
+  value: improved-knockdown
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Guthallath
+  slug: guthallath
+  description: |-
+    **Perception** truesight
+
+    **Resistances** spells 15 (except cold, earth, or water)
+
+    **Trample** [three-actions] Huge or smaller, foot, DC 45
+
+    **Melee** [one-action] fist +38 (deadly 3d12, magical, reach 20 feet), **Damage** 4d12+18 bludgeoning plus Improved Grab or Improved Push 20 feet
+
+    **Melee** [one-action] foot +38 (deadly 3d12, magical, reach 20 feet), **Damage** 4d8+18 bludgeoning plus Improved Knockdown

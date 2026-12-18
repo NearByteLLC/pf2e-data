@@ -1,0 +1,27 @@
+# Player Core p. 219. Requires expert in any weapon or unarmed attack. Raises simple and martial weapons to expert and
+# advanced weapons to trained.
+id: diverse-weapon-expert
+level: 12
+traits:
+- archetype
+prerequisites:
+- kind: weaponTraining
+  rank: expert
+- kind: feat
+  feat: fighter-dedication
+proficiencyIncreases:
+- level: 12
+  weaponCategory: simple
+  rank: expert
+- level: 12
+  weaponCategory: martial
+  rank: expert
+- level: 12
+  weaponCategory: advanced
+  rank: trained
+category: archetype
+presentation:
+  name: Diverse Weapon Expert
+  slug: diverse-weapon-expert
+  description: |-
+    Your proficiency ranks for simple weapons and martial weapons increase to expert, and your proficiency rank for advanced weapons increases to trained.

@@ -1,0 +1,24 @@
+# Player Core 2 p. 119. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants
+# its stance action, wolf-stance-action, which carries the stance rule as far as the engine expresses it.
+id: wolf-stance
+level: 1
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+grants:
+- kind: action
+  value: wolf-stance-action
+category: class
+presentation:
+  name: Wolf Stance
+  slug: wolf-stance
+  description: |-
+    **Requirements** You are unarmored.
+
+    You enter the stance of a wolf, low to the ground with your hands held like fangs. You can make wolf jaw unarmed attacks. These deal 1d8 piercing damage; are in the brawling group; and have the agile, backstabber, finesse, nonlethal, and unarmed traits.

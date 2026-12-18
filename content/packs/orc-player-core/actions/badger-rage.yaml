@@ -1,0 +1,63 @@
+# Player Core p. 207. The badger companion’s advanced maneuver, which a nimble or savage companion gains through its
+# advancement. A 1-minute effect on the badger: 4 additional damage with its jaws Strikes and 2 with its claw Strikes,
+# told apart by their damage types (piercing and slashing, the badger’s only two), and a –1 penalty to AC. It may not
+# be used while fatigued or while the effect lasts. Not declared: the earlier ends when no enemy is perceived or the
+# badger falls unconscious; that it cannot stop voluntarily; the ban on concentrate actions other than Seek; and the
+# minute before it may rage again; the host applies them.
+id: badger-rage
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- emotion
+- mental
+requirements:
+- kind: not
+  requirement:
+    kind: condition
+    condition: fatigued
+- kind: not
+  requirement:
+    kind: activeEffect
+    source: badger-rage
+target:
+  kind: self
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 4
+  when:
+    kind: strikeDamageType
+    in:
+    - piercing
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 2
+  when:
+    kind: strikeDamageType
+    in:
+    - slashing
+- kind: modify
+  fact: armorClass
+  type: untyped
+  value: -1
+presentation:
+  name: Badger Rage
+  slug: badger-rage
+  description: |-
+    **Requirements** The badger isn’t fatigued or raging.
+
+    The badger enters a state of pure rage that lasts for 1 minute, until there are no enemies it can perceive, or until it falls unconscious, whichever comes first. It can’t voluntarily stop raging. While raging, the badger is affected in the following ways.
+
+    - It deals 4 additional damage with its bite attacks and 2 additional damage with its claw attacks.
+    - It takes a –1 penalty to AC.
+    - It can’t use actions that have the concentrate trait. The animal companion can Seek even while raging.
+
+    After it has stopped raging, it can’t use Badger Rage again for 1 minute.

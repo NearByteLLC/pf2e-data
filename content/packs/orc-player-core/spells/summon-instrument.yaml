@@ -1,0 +1,30 @@
+# Player Core p. 361. The engine reports the casting to the host, which runs the effect.
+id: summon-instrument
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- cantrip
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 3
+target:
+  kind: self
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: summon-instrument
+presentation:
+  name: Summon Instrument
+  slug: summon-instrument
+  description: |-
+    You materialize a handheld musical instrument in your grasp. The instrument is typical for its type, but it plays for only you. It vanishes when the spell ends. If you cast summon instrument again, any instrument you previously summoned disappears.
+
+    **Heightened (5th)** The instrument is instead a virtuoso handheld instrument.

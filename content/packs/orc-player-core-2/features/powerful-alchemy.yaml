@@ -1,0 +1,15 @@
+# Player Core 2 p. 60. Declared in the actions that create an item: the Quick Alchemy action Create Consumable has a
+# form for a character that holds this feature (and each item of advanced alchemy, in the actions
+# advanced-alchemy-item-N-powerful), whose item uses the class DC in place of its saving throw DC (the item
+# records the creator’s class DC when it is created and an activation reads it in place of a literal DC). Not
+# declared: the choice not to change the DC, the class DC for an item that Double Brew, Quick Tincture, or Share
+# Tincture creates (they keep their printed DC).
+id: powerful-alchemy
+level: 5
+traits:
+- alchemist
+presentation:
+  name: Powerful Alchemy
+  slug: powerful-alchemy
+  description: |-
+    Alchemical items you infuse are particularly potent. When you create an infused alchemical item that allows a saving throw, you can change its DC to your class DC.

@@ -1,0 +1,154 @@
+# generated
+# Monster Core p. 111. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-conspirator-dragon
+level: 12
+size: large
+traits:
+- dragon
+- occult
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 4
+  intelligence: 5
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 23
+  armorClass: 33
+  fortitude: 20
+  reflex: 21
+  will: 25
+  acrobatics: 21
+  athletics: 23
+  deception: 25
+  diplomacy: 25
+  intimidation: 23
+  occultism: 23
+  performance: 25
+  society: 23
+  stealth: 21
+speedFeet: 40
+speeds:
+  climb: 40
+  fly: 140
+maximumHitPoints: 215
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: shadow-language
+- settingSlot: air-elemental-language
+immunities:
+- condition: controlled
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 25
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - magical
+- key: claw
+  attackModifier: 25
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+- key: mental-blast
+  attackModifier: 25
+  effectTraits:
+  - mental
+  rangeIncrementFeet: 100
+  damage:
+    count: 3
+    sides: 6
+  damageType: mental
+  damageModifier: 6
+grants:
+- kind: action
+  value: adult-conspirator-dragon-retract-body
+- kind: feature
+  value: adult-conspirator-dragon-conjure-disguise
+- kind: action
+  value: adult-conspirator-dragon-detonate-disguise
+- kind: action
+  value: adult-conspirator-dragon-draconic-frenzy
+- kind: feature
+  value: adult-conspirator-dragon-draconic-momentum
+- kind: action
+  value: adult-conspirator-dragon-rushed-transformation
+- kind: action
+  value: adult-conspirator-dragon-smoke-breath
+- kind: feature
+  value: adult-conspirator-dragon-sneak-attack
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 32
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: atWill
+presentation:
+  name: Adult Conspirator Dragon
+  slug: adult-conspirator-dragon
+  description: |-
+    **Perception** +25 to Sense Motive
+
+    **Skills** Lore (any one region or settlement) +25
+
+    **Ranged** [one-action] mental blast +25 (mental, range 100 feet), **Damage** 3d6+6 mental

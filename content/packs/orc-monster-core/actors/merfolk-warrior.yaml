@@ -1,0 +1,69 @@
+# generated
+# Monster Core p. 231. Printed statistics; what no member carries is in the description as the printed line.
+id: merfolk-warrior
+level: 1
+traits:
+- amphibious
+- humanoid
+- merfolk
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 18
+  fortitude: 6
+  reflex: 9
+  will: 4
+  athletics: 5
+  medicine: 4
+speedFeet: 5
+speeds:
+  swim: 30
+maximumHitPoints: 19
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: water-elemental-language
+startingItems:
+- key: trident
+  definition:
+    packId: orc-player-core
+    id: trident
+  placement:
+    kind: stowed
+strikes:
+- key: trident
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 2
+- key: trident-ranged
+  attackModifier: 9
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - thrown
+grants:
+- kind: action
+  value: merfolk-warrior-aquatic-dash
+presentation:
+  name: Merfolk Warrior
+  slug: merfolk-warrior
+  description: |-
+    **Skills** Athletics +5 (+7 to Swim)
+
+    **Items** trident (2)

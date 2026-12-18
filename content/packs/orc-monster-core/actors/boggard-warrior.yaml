@@ -1,0 +1,97 @@
+# generated
+# Monster Core p. 44. Printed statistics; what no member carries is in the description as the printed line.
+id: boggard-warrior
+level: 2
+traits:
+- amphibious
+- boggard
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 0
+  constitution: 4
+  intelligence: -1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 10
+  reflex: 5
+  will: 8
+  athletics: 8
+  intimidation: 5
+  stealth: 6
+speedFeet: 20
+speeds:
+  swim: 25
+maximumHitPoints: 38
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- boggard-language
+startingItems:
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: stowed
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: club
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+- key: tongue
+  attackModifier: 10
+  reachFeet: 10
+  riders:
+  - boggard-warrior-tongue-grab
+- key: javelin
+  weapon: javelin
+  attackModifier: 6
+  damageModifier: 4
+- key: club-ranged
+  attackModifier: 6
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: boggard-warrior-swamp-passage
+- kind: action
+  value: boggard-warrior-terrifying-croak
+- kind: action
+  value: boggard-warrior-tongue-grab
+presentation:
+  name: Boggard Warrior
+  slug: boggard-warrior
+  description: |-
+    **Skills** Stealth +6 (+8 in water)
+
+    **Items** javelin (3)
+
+    **Speed** swamp passage

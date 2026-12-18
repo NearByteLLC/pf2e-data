@@ -1,0 +1,21 @@
+# Player Core 2 p. 69. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# alchemist prerequisite also admits the alchemist dedication, whose class feat slots take alchemist feats.
+id: eternal-elixir
+level: 16
+traits:
+- alchemist
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+- kind: feat
+  feat: extend-elixir
+category: class
+presentation:
+  name: Eternal Elixir
+  slug: eternal-elixir
+  description: |-
+    Your body readily accepts and retains minor changes. When you drink one of your alchemical items that has the elixir and infused traits and a duration of 1 minute or more, you can make the elixir’s duration indefinite. This can exceed the 10-minute limit of an item made with Quick Alchemy. You can do so only if the elixir’s level is half your level or lower. If you later consume a different elixir and make it indefinite, the effect of the previous indefinite elixir ends.

@@ -1,0 +1,25 @@
+# Player Core p. 167. The weapon expertise is the class's 5th-level rows. A critical hit against a creature that is off-
+# guard to the rogue applies the critical specialization of an agile or finesse weapon or unarmed attack.
+id: weapon-tricks
+level: 5
+traits:
+- rogue
+grants:
+- kind: criticalSpecialization
+  value: weapon-tricks
+  where:
+    kind: all
+    requirements:
+    - kind: strikeTargetOffGuard
+      is: true
+    - kind: any
+      requirements:
+      - kind: strikeTrait
+        is: agile
+      - kind: strikeTrait
+        is: finesse
+presentation:
+  name: Weapon Tricks
+  slug: weapon-tricks
+  description: |-
+    You gain expert proficiency in simple weapons, martial weapons, and unarmed attacks. When you critically succeed at an attack roll against an off-guard creature while using an agile or finesse weapon or an agile or finesse unarmed attack, you apply the critical specialization effect for that weapon or unarmed attack.

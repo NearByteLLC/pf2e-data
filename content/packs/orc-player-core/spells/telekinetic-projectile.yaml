@@ -1,0 +1,47 @@
+id: telekinetic-projectile
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- occult
+traits:
+- attack
+- cantrip
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+parameters:
+- name: objectDamage
+  kind: damageType
+  values:
+  - bludgeoning
+  - piercing
+  - slashing
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 6
+  parameter: objectDamage
+presentation:
+  name: Telekinetic Projectile
+  slug: telekinetic-projectile
+  description: |-
+    You hurl a loose, unattended object that is within range and that has 1 Bulk or less at the target. Make a spell attack roll against the target’s AC. If you hit, you deal {{effects.0.damage|2d6}} bludgeoning, piercing, or slashing damage—as appropriate for the object you hurled. No specific traits or magic properties of the hurled item affect the attack or the damage.
+
+    **Critical Success** You deal double damage.
+
+    **Success** You deal full damage.
+
+    **Heightened (+1)** The damage increases by 1d6.

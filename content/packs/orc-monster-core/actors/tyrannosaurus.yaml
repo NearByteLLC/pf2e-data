@@ -1,0 +1,79 @@
+# generated
+# Monster Core p. 101. Printed statistics; what no member carries is in the description as the printed line.
+id: tyrannosaurus
+level: 10
+size: gargantuan
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 8
+  dexterity: 1
+  constitution: 5
+  intelligence: -4
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 19
+  armorClass: 29
+  fortitude: 21
+  reflex: 15
+  will: 19
+  acrobatics: 15
+  athletics: 24
+speedFeet: 40
+maximumHitPoints: 180
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 22
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - deadly: d12
+  riders:
+  - grab
+- key: foot
+  attackModifier: 22
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 12
+grants:
+- kind: action
+  value: tyrannosaurus-fling
+- kind: action
+  value: tyrannosaurus-pin-prey
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 6
+        flat: 8
+- kind: action
+  value: trample
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Tyrannosaurus
+  slug: tyrannosaurus
+  description: |-
+    **Swallow Whole** [one-action] Medium, 3d6+8 bludgeoning, Rupture 26
+
+    **Trample** [three-actions] Huge or smaller, foot, DC 29

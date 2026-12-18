@@ -1,0 +1,69 @@
+# generated
+# Monster Core p. 68. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-crawling-hand
+level: 5
+traits:
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 4
+  intelligence: -4
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 12
+  armorClass: 22
+  fortitude: 13
+  reflex: 11
+  will: 10
+  athletics: 13
+  stealth: 11
+  survival: 12
+speedFeet: 20
+maximumHitPoints: 75
+senses:
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 30
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  riders:
+  - grab
+grants:
+- kind: action
+  value: giant-crawling-hand-pus-burst
+- kind: feature
+  value: giant-crawling-hand-mark-quarry
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Crawling Hand
+  slug: giant-crawling-hand

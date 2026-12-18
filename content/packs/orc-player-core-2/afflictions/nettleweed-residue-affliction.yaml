@@ -1,0 +1,46 @@
+# Player Core 2 p. 294. Nettleweed Residue: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+id: nettleweed-residue-affliction
+level: 8
+traits:
+- contact
+- poison
+save: fortitude
+dc: 27
+onset:
+  kind: minutes
+  amount: 1
+maximumDuration:
+  kind: minutes
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 6
+      sides: 6
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Nettleweed Residue
+  slug: nettleweed-residue-affliction

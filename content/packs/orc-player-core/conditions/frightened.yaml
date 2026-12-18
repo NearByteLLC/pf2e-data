@@ -1,0 +1,19 @@
+id: frightened
+valued: true
+turnChange:
+  boundary: end
+  delta: -1
+effects:
+- kind: modify
+  fact: check
+  type: status
+  value: -1
+- kind: modify
+  fact: dc
+  type: status
+  value: -1
+presentation:
+  name: Frightened
+  slug: frightened
+  description: |-
+    You’re gripped by fear and struggle to control your nerves. The frightened condition always includes a value. You take a status penalty equal to this value to all your checks and DCs. Unless specified otherwise, at the end of each of your turns, the value of your frightened condition decreases by 1.

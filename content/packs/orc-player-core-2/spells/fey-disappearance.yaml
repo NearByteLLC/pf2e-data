@@ -1,0 +1,30 @@
+# Player Core 2 p. 264. Carried for spell lists, builds, and its stat-block text: the cast reports `fey-disappearance`
+# to the host, which runs the spell.
+id: fey-disappearance
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- manipulate
+- sorcerer
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: fey-disappearance
+presentation:
+  name: Fey Disappearance
+  slug: fey-disappearance
+  description: |-
+    You become invisible and ignore natural difficult terrain (such as underbrush). Any hostile action you use ends this invisibility, but you still ignore natural difficult terrain.
+
+    **Heightened (5th)** If you use a hostile action, the invisibility doesn’t end.

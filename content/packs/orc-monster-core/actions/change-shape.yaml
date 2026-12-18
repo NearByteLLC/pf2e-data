@@ -1,0 +1,19 @@
+# Monster Core p. 358. Carried for its stat-block text: the action reports `change-shape` to the host, which applies the
+# shapes the creature's own entry lists. A shape's Speeds, Strikes, size, and senses are per creature, so they are not a
+# shared form, and the magical tradition trait is the creature's own (a shared definition carries one trait list). The +4
+# status bonus to the Deception DC and the automatic defeat of Perception DCs are the host's.
+id: change-shape
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- polymorph
+effects:
+- kind: reportInformation
+  topic: change-shape
+presentation:
+  name: Change Shape
+  slug: change-shape
+  description: |-
+    The monster changes its shape indefinitely. It can use this action again to return to its natural shape or adopt a new shape. Unless otherwise noted, a monster cannot use Change Shape to appear as a specific individual. Using Change Shape counts as creating a disguise for the Impersonate use of Deception. The monster’s transformation automatically defeats Perception DCs to determine whether the creature is a member of the ancestry or creature type into which it transformed, and it gains a +4 status bonus to its Deception DC to prevent others from seeing through its disguise. Change Shape abilities specify what shapes the monster can adopt. The monster doesn’t gain any special abilities of the new shape, only its physical form. For example, in each shape, it replaces its normal Speeds and Strikes, and might potentially change its senses or size. Any changes are listed in its stat block.

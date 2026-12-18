@@ -1,0 +1,36 @@
+# Player Core p. 223; the basic spellcasting benefits are on p. 215. Adds a 1st-rank slot to the wizard archetype's
+# source at 4th level, a 2nd-rank slot at 6th, and a 3rd-rank slot at 8th. Each new rank adds two spells to the spellbook
+# (the repertoire rows).
+id: basic-wizard-spellcasting
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: wizard-dedication
+spellcasting:
+  extend:
+    source: wizard-dedication
+    slots:
+    - level: 4
+      rank: 1
+      count: 1
+    - level: 6
+      rank: 2
+      count: 1
+    - level: 8
+      rank: 3
+      count: 1
+    repertoire:
+    - level: 4
+      count: 2
+    - level: 6
+      count: 2
+    - level: 8
+      count: 2
+category: archetype
+presentation:
+  name: Basic Wizard Spellcasting
+  slug: basic-wizard-spellcasting
+  description: |-
+    You gain the basic spellcasting benefits. Each time you gain a spell slot of a new rank from the wizard archetype, add two common spells of that rank to your spellbook.

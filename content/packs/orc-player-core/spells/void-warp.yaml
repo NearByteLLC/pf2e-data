@@ -1,0 +1,48 @@
+# Player Core p. 366. Void damage with a basic Fortitude save; a critical failure also enfeebles the target until the
+# start of the caster's next turn. Not declared: that the target is living; the host checks it.
+id: void-warp
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- cantrip
+- concentrate
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 4
+  damageType: void
+outcomes:
+  criticalFailure:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: untilStartOfTurn
+presentation:
+  name: Void Warp
+  slug: void-warp
+  description: |-
+    **Targets** 1 living creature
+
+    You call upon the Void to harm life force. The target takes {{effects.0.damage|2d4}} void damage with a basic Fortitude save. On a critical failure, the target is also enfeebled 1 until the start of your next turn.
+
+    **Heightened (+1)** The damage increases by 1d4.

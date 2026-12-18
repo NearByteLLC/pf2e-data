@@ -1,0 +1,30 @@
+# Player Core 2 p. 249. Carried for spell lists, builds, and its stat-block text: the cast reports `protector-tree` to
+# the host, which runs the spell.
+id: protector-tree
+rank: 1
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+- plant
+- wood
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: protector-tree
+presentation:
+  name: Protector Tree
+  slug: protector-tree
+  description: |-
+    A Medium tree suddenly grows in an unoccupied square within range. The tree has AC 10 and 10 Hit Points. Whenever an ally adjacent to the tree is hit by a Strike, the tree interposes its branches and takes the damage first. Any additional damage beyond what it takes to reduce the tree to 0 Hit Points is dealt to the original target. The tree isn’t large enough to impede movement through its square.
+
+    If the tree is in soil and survives to the end of the spell’s duration, it remains as an ordinary, non-magical tree and continues to grow and thrive. The GM might determine that the tree disappears immediately in certain inhospitable situations.
+
+    **Heightened (+1)** The tree has an additional 10 Hit Points.

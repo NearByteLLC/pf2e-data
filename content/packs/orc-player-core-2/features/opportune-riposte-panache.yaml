@@ -1,0 +1,50 @@
+# Player Core 2 pp. 161, 163. Records panache when the Strike of the swashbuckler’s Opportune Riposte (a bravado action)
+# succeeds: it lasts until the encounter ends, is held in the exclusive group `panache`, and carries the status bonus to
+# Speed of Stylish Combatant and Vivacious Speed. The trigger reads the Strike by the activity that made it. Not
+# declared: panache from the Disarm that Opportune Riposte may attempt instead of the Strike (the action does not
+# declare it).
+id: opportune-riposte-panache
+level: 3
+traits:
+- swashbuckler
+trigger:
+  event: attack
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: opportune-riposte
+    - kind: eventDegree
+      in:
+      - success
+      - criticalSuccess
+duration:
+  kind: encounter
+exclusiveGroup: panache
+effects:
+- kind: modify
+  fact: speed
+  key: all
+  type: status
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 5
+    - from: 3
+      value: 10
+    - from: 7
+      value: 15
+    - from: 11
+      value: 20
+    - from: 15
+      value: 25
+    - from: 19
+      value: 30
+    otherwise: 5
+presentation:
+  name: Opportune Riposte Panache
+  slug: opportune-riposte-panache

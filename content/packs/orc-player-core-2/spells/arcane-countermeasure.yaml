@@ -1,0 +1,37 @@
+# Player Core 2 p. 265. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `arcane-countermeasure` to the host, which runs the spell. Not declared: the spell cast as the
+# target, and that the caster can see the triggering creature.
+id: arcane-countermeasure
+rank: 5
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- manipulate
+- sorcerer
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: spellCast
+    timing: before
+    filter:
+      kind: eventSource
+      is: enemy
+effects:
+- kind: reportInformation
+  topic: arcane-countermeasure
+presentation:
+  name: Arcane Countermeasure
+  slug: arcane-countermeasure
+  description: |-
+    **Range** 120 feet
+
+    **Targets** the spell cast by the triggering creature You undermine the target spell, making it easier to defend against. You reduce the spell’s rank by 1, and targets of the spell gain a +2 status bonus to any saving throws, skill checks, AC, or DC against it. You can’t reduce the spell’s rank below its minimum. For example, a 5th-rank *howling blizzard* would remain 5th-rank, but a 5th-rank *fireball* would become 4th-rank. Targets still gain all the other benefits, even if you don’t reduce the spell’s rank.
+
+    **Trigger** A creature within range that you can see Casts a Spell.

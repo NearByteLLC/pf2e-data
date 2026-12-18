@@ -1,0 +1,130 @@
+# generated
+# Monster Core p. 308. Printed statistics; what no member carries is in the description as the printed line.
+id: shining-child
+level: 12
+traits:
+- astral
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 6
+  intelligence: 2
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 23
+  armorClass: 33
+  fortitude: 22
+  reflex: 19
+  will: 19
+  arcana: 18
+  deception: 23
+  diplomacy: 21
+  intimidation: 21
+  occultism: 18
+speedFeet: 30
+speeds:
+  fly: 50
+maximumHitPoints: 215
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 120
+languages:
+- settingSlot: otherworldly-language
+immunities:
+- condition: blinded
+- condition: dazzled
+- fire
+strikes:
+- key: fist
+  attackModifier: 25
+  damage:
+    count: 3
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 4
+      sides: 6
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 4
+    persistent: true
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: shining-child-radiance-dependence
+- kind: feature
+  value: shining-child-blinding-aura
+- kind: action
+  value: shining-child-overwhelming-light
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 33
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: sunburst
+    rank: 7
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vibrant-pattern
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-force
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: false-vision
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Shining Child
+  slug: shining-child
+  description: |-
+    **Melee** [one-action] fire ray +25 (arcane, magical, range 100 feet), **Damage** 3d10+3 fire, plus 2d10 vitality damage if the target is undead

@@ -1,0 +1,28 @@
+# Player Core p. 329. Carried for spell lists, builds, and its stat-block text: the cast reports `everlight` to the
+# host, which runs the spell.
+id: everlight
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- light
+- manipulate
+cast:
+  variants:
+  - actions: 3
+duration:
+  kind: unlimited
+effects:
+- kind: reportInformation
+  topic: everlight
+presentation:
+  name: Everlight
+  slug: everlight
+  description: |-
+    **Range** touch; **Targets** a gemstone worth 6 gp or more
+
+    The gemstone you touch glows, spreading bright light with a color of your choice in a 20-foot radius (and dim light for the next 20 feet). The spell ends immediately if the gemstone is broken.

@@ -1,0 +1,74 @@
+# generated
+# Monster Core p. 20. Printed statistics; what no member carries is in the description as the printed line.
+id: ankhrav-hive-mother
+level: 8
+size: huge
+traits:
+- uncommon
+- animal
+attributes:
+  strength: 6
+  dexterity: 1
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 16
+  armorClass: 29
+  fortitude: 18
+  reflex: 15
+  will: 14
+  acrobatics: 13
+  athletics: 20
+  stealth: 11
+  survival: 16
+speedFeet: 25
+speeds:
+  burrow: 20
+maximumHitPoints: 120
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 90
+strikes:
+- key: mandibles
+  attackModifier: 20
+  effectTraits:
+  - acid
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 2
+      sides: 6
+- key: acid-spit
+  attackModifier: 17
+  effectTraits:
+  - acid
+  rangeIncrementFeet: 30
+  damage:
+    count: 5
+    sides: 6
+  damageType: acid
+  damageModifier: 0
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: ankhrav-hive-mother-armor-rending-bite
+- kind: action
+  value: ankhrav-hive-mother-frenzy-pheromone
+- kind: action
+  value: ankhrav-hive-mother-spray-acid
+presentation:
+  name: Ankhrav Hive Mother
+  slug: ankhrav-hive-mother
+  description: |-
+    **Ranged** [one-action] acid spit +17 (acid, range 30 feet), **Damage** 5d6 acid

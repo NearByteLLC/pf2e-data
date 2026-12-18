@@ -1,0 +1,196 @@
+# generated
+# Monster Core p. 13. Printed statistics; what no member carries is in the description as the printed line.
+id: vidileth
+level: 14
+size: large
+traits:
+- rare
+- aberration
+- aquatic
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 8
+  intelligence: 7
+  wisdom: 5
+  charisma: 6
+statistics:
+  perception: 25
+  armorClass: 34
+  fortitude: 26
+  reflex: 22
+  will: 24
+  arcana: 27
+  athletics: 24
+  deception: 28
+  intimidation: 26
+  occultism: 29
+  society: 27
+  stealth: 24
+speedFeet: 10
+speeds:
+  swim: 80
+maximumHitPoints: 270
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- alghollthu-language
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+- settingSlot: water-elemental-language
+immunities:
+- condition: controlled
+- electricity
+- mental
+- effectTrait: mental
+resistances:
+- type: cold
+  value: 20
+strikes:
+- key: fangs
+  attackModifier: 28
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - magical
+  - versatile:
+    - slashing
+  riders:
+  - vidileth-consume-memories
+- key: claw
+  attackModifier: 28
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+  riders:
+  - vidileth-shape-flesh
+- key: tentacle
+  attackModifier: 28
+  effectTraits:
+  - electricity
+  reachFeet: 20
+  damage:
+    count: 7
+    sides: 6
+  damageType: electricity
+  damageModifier: 0
+  traits:
+  - agile
+  - magical
+  riders:
+  - vidileth-thoughtlance
+grants:
+- kind: feature
+  value: vidileth-numbing-lights
+- kind: action
+  value: vidileth-change-shape
+- kind: action
+  value: vidileth-consume-memories
+- kind: feature
+  value: vidileth-delayed-suggestion
+- kind: action
+  value: vidileth-shape-flesh
+- kind: action
+  value: vidileth-tentacle-flurry
+- kind: action
+  value: vidileth-thoughtlance
+- kind: feature
+  value: saves-vs-magic-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 37
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: project-image
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: hypnotize
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: levitate
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: water-breathing
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Vidileth
+  slug: vidileth
+  description: |-
+    **Languages** *truespeech*
+
+    **Skills** Lore (any one subcategory) +29
+
+    **Rituals** DC 37; *geas* (5th)

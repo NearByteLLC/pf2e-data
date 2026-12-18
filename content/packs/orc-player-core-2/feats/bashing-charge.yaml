@@ -1,0 +1,23 @@
+# Player Core 2 p. 77. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared.
+id: bashing-charge
+level: 2
+traits:
+- barbarian
+- flourish
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: barbarian
+  - kind: feat
+    feat: barbarian-dedication
+- kind: training
+  statistic: athletics
+  rank: trained
+category: class
+presentation:
+  name: Bashing Charge
+  slug: bashing-charge
+  description: |-
+    You smash, bust, and charge through solid obstacles without hesitation. Stride twice. Once during your movement, if your movement passes through or ends adjacent to a door, window, fence, wall, or similar obstacle, you can attempt an Athletics check to Force Open the obstacle with a +1 circumstance bonus to the roll; on a failure, your movement ends at that obstacle.

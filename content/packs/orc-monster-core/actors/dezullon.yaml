@@ -1,0 +1,102 @@
+# generated
+# Monster Core p. 94. Printed statistics; what no member carries is in the description as the printed line.
+id: dezullon
+level: 10
+traits:
+- plant
+attributes:
+  strength: 5
+  dexterity: 7
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 18
+  armorClass: 30
+  fortitude: 17
+  reflex: 21
+  will: 16
+  acrobatics: 21
+  athletics: 19
+  stealth: 21
+speedFeet: 25
+maximumHitPoints: 130
+senses:
+- kind: lowLightVision
+  acuity: precise
+resistances:
+- type: acid
+  value: 20
+regeneration:
+  amount: 15
+  deactivatedBy:
+  - fire
+strikes:
+- key: vine
+  attackModifier: 21
+  effectTraits:
+  - acid
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 3
+      sides: 6
+  riders:
+  - grab
+- key: acid-glob
+  attackModifier: 23
+  effectTraits:
+  - acid
+  rangeIncrementFeet: 30
+  damage:
+    count: 4
+    sides: 8
+  damageType: acid
+  damageModifier: 0
+  riders:
+  - dezullon-amnesia-venom
+grants:
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 27
+- kind: action
+  value: dezullon-amnesia-venom
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 6
+        flat: 2
+    dc: 29
+- kind: action
+  value: dezullon-root
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Dezullon
+  slug: dezullon
+  description: |-
+    **Skills** Stealth +21 (+24 in forests or swamps)
+
+    **Speed** climb 30 feet
+
+    **Stench** 30 feet, DC 27
+
+    **Constrict** [one-action] 2d6+2 bludgeoning, DC 29
+
+    **Ranged** [one-action] acid glob +23 (acid, range 30 feet), **Damage** 4d8 acid plus amnesia venom

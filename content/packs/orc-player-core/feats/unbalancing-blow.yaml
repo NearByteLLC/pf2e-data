@@ -1,0 +1,34 @@
+# Player Core p. 171. A critical hit with a Strike that deals damage leaves the target off-guard against the rogue's
+# attacks until the end of the rogue's next turn.
+id: unbalancing-blow
+level: 2
+traits:
+- rogue
+prerequisites:
+- kind: classOption
+  classOption: thief
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventAttack
+      strike: true
+    - kind: eventDegree
+      in:
+      - criticalSuccess
+effects:
+- kind: applyCondition
+  condition: off-guard
+  recipient: target
+  offGuardTo:
+    against: source
+  duration:
+    kind: untilEndOfNextTurn
+category: class
+presentation:
+  name: Unbalancing Blow
+  slug: unbalancing-blow
+  description: |-
+    Interweaving attacks, you unbalance your foes. Whenever your Strike is a critical hit and deals damage, the target is off-guard against your attacks until the end of your next turn.

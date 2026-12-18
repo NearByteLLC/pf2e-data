@@ -1,0 +1,147 @@
+# generated
+# Monster Core p. 221. Printed statistics; what no member carries is in the description as the printed line.
+id: ice-linnorm
+level: 17
+size: gargantuan
+traits:
+- uncommon
+- cold
+- dragon
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 7
+  intelligence: -3
+  wisdom: 6
+  charisma: 7
+statistics:
+  perception: 29
+  armorClass: 41
+  fortitude: 32
+  reflex: 28
+  will: 27
+  acrobatics: 28
+  athletics: 32
+speedFeet: 35
+speeds:
+  fly: 100
+  swim: 40
+maximumHitPoints: 330
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+immunities:
+- cold
+- effectTrait: curse
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- type: fire
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+regeneration:
+  amount: 10
+  deactivatedBy:
+  - cold-iron
+strikes:
+- key: jaws
+  attackModifier: 34
+  reachFeet: 25
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - ice-linnorm-ice-linnorm-venom
+- key: claw
+  attackModifier: 34
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 34
+  reachFeet: 25
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+  riders:
+  - improved-grab
+grants:
+- kind: feature
+  value: ice-linnorm-curse-of-frost
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 6
+        flat: 18
+    dc: 38
+- kind: action
+  value: ice-linnorm-ice-linnorm-venom
+- kind: action
+  value: ice-linnorm-icemire-breath
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-grab
+- kind: feature
+  value: ice-linnorm-ice-linnorm-venom-exposure
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 38
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 8
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 7
+    uses: 1
+presentation:
+  name: Ice Linnorm
+  slug: ice-linnorm
+  description: |-
+    **Perception** truesight
+
+    **Speed** unfettered movement
+
+    **Reactive Strike** [reaction] Tail only.
+
+    **Constrict** [one-action] 2d6+18 bludgeoning, DC 38

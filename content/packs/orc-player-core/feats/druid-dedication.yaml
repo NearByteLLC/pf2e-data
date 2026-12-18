@@ -1,0 +1,77 @@
+# Player Core p. 218. Trains Nature and the chosen order's skill (another skill for each already trained, by the
+# overlap rule). Declares the archetype's spellcasting source: primal prepared spells keyed on Wisdom, trained, with 2
+# cantrips; the spellcasting feats add its slots. Refused to a druid. The order is chosen for membership only, so it
+# meets an order prerequisite and grants nothing but its skill, which this feat trains by the answer. Not declared:
+# the druids' language and the anathema. The printed language name is carried as the setting slot `druid-language`
+# (eng/setting-terms.yaml).
+id: druid-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: druid
+- kind: attribute
+  attribute: wisdom
+  minimum: 2
+grants:
+- kind: proficiency
+  value: nature
+- kind: proficiency
+  value: athletics
+  when:
+    kind: choice
+    name: order
+    is: animal-order
+- kind: proficiency
+  value: diplomacy
+  when:
+    kind: choice
+    name: order
+    is: leaf-order
+- kind: proficiency
+  value: acrobatics
+  when:
+    kind: choice
+    name: order
+    is: storm-order
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: order
+    is: untamed-order
+choices:
+- name: order
+  kind: classOption
+  count: 1
+  applies: membership
+  classOptionList:
+    class: druid
+    choice: druidicOrder
+spellcasting:
+  source:
+    tradition: primal
+    type: prepared
+    keyAttribute: wisdom
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 2
+category: archetype
+presentation:
+  name: Druid Dedication
+  slug: druid-dedication
+  slots:
+    language:
+      id: druid-language
+  description: |-
+    You cast spells like a druid. You gain the Cast a Spell activity. You can prepare two common cantrips each day from the primal spell list or any other primal cantrips you learn or discover. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for druid archetype spells is Wisdom, and they are primal druid spells.
+
+    You learn {{slot:language}}, and you are bound by the druid’s anathema.
+
+    Choose a druidic order. You become a member of that order and are also bound by its specific anathema, allowing you to take the order’s feats. You become trained in Nature and your order’s associated skill; for each of these skills in which you were already trained, you become trained in a skill of your choice. You don’t gain any other abilities from your choice of order.

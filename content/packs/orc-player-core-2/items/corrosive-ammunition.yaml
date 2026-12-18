@@ -1,0 +1,27 @@
+# Player Core 2 p. 301. A magical ammunition from the Consumables section, level 7. The book prints no usage or Bulk
+# for it, so usage is held in one hand as for the core book's ammunition and Bulk is omitted. Its ammunition (any)
+# matches no declared ammunition kind, so it carries no ammunition member; the activation and its effect are the
+# host's.
+id: corrosive-ammunition
+category: gear
+level: 7
+price:
+  gold: 70
+usage:
+  kind: held
+  hands: 1
+labels:
+- acid
+- consumable
+- magical
+presentation:
+  name: Corrosive Ammunition
+  slug: corrosive-ammunition
+  description: |-
+    **Ammunition** any
+
+    **Activate** 1 action (manipulate)
+
+    This peculiar ammunition is coated in yellow dust that leaves a stain on anything it touches. When activated *corrosive ammunition* hits a target, it dissolves across the target’s armor. The armor takes 1d8 persistent acid damage that ignores the armor’s Hardness; if the target isn’t wearing armor, it takes the acid damage instead. This damage occurs at the end of the target’s turns.
+
+    The creature can end this effect by spending an Interact action to wipe off the corrosive dust. Otherwise, the effect ends once the armor becomes broken.

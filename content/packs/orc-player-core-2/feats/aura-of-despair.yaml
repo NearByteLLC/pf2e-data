@@ -1,0 +1,53 @@
+# Player Core 2 p. 94. Carried for builds, prerequisites, and its stat-block text. Declares the -1 circumstance penalty to
+# saving throws against fear that each enemy inside the champion's aura holds while there (`auraEffects` on the
+# champion's aura). Not declared: that an enemy which ends its turn in the aura cannot reduce its frightened value below 1
+# (no member holds a condition's lower bound).
+id: aura-of-despair
+level: 4
+traits:
+- uncommon
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+- kind: classOption
+  classOption: unholy-sanctification
+auraEffects:
+- aura: champions-aura
+  affects:
+  - enemy
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: circumstance
+    value: -1
+    when:
+      kind: useTrait
+      any:
+      - fear
+  - kind: modify
+    fact: reflex
+    type: circumstance
+    value: -1
+    when:
+      kind: useTrait
+      any:
+      - fear
+  - kind: modify
+    fact: will
+    type: circumstance
+    value: -1
+    when:
+      kind: useTrait
+      any:
+      - fear
+category: class
+presentation:
+  name: Aura of Despair
+  slug: aura-of-despair
+  description: |-
+    Your presence as an avatar of evil makes your foes more susceptible to terror and makes it almost impossible for them to shake off fear when you are near. Enemies in your champion’s aura take a –1 circumstance penalty to saving throws against fear. In addition, an enemy that ends its turn in your champion’s aura can’t reduce the value of its frightened condition below 1.

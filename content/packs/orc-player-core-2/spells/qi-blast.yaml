@@ -1,0 +1,89 @@
+# Player Core 2 p. 257. Force damage in a cone, declared as a basic Fortitude save, which matches the printed degrees,
+# with a push of 5 feet on a failure and 10 feet on a critical failure. Each cast form declares its own cone and damage:
+# 15 feet and 2d6 for one action, 30 feet and 3d6 for two, 60 feet and 4d6 for three, the first rising by 1d6 a rank
+# and the others by 2d6.
+id: qi-blast
+rank: 3
+focus: true
+traditions:
+- divine
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- force
+- manipulate
+- monk
+cast:
+  variants:
+  - actions: 1
+    area:
+      kind: cone
+      sizeFeet: 15
+    effects:
+    - kind: damage
+      damage:
+        count:
+          of: castRank
+          plus: -1
+          minimum: 1
+        sides: 6
+      damageType: force
+  - actions: 2
+    area:
+      kind: cone
+      sizeFeet: 30
+    effects:
+    - kind: damage
+      damage:
+        count:
+          of: castRank
+          times: 2
+          plus: -3
+          minimum: 1
+        sides: 6
+      damageType: force
+  - actions: 3
+    area:
+      kind: cone
+      sizeFeet: 60
+    effects:
+    - kind: damage
+      damage:
+        count:
+          of: castRank
+          times: 2
+          plus: -2
+          minimum: 1
+        sides: 6
+      damageType: force
+defense:
+  kind: fortitude
+  basic: true
+outcomes:
+  failure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 5
+  criticalFailure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 10
+presentation:
+  name: Qi Blast
+  slug: qi-blast
+  description: |-
+    **Area** 15-foot cone or more
+
+    You unleash your qi as a powerful blast that deals {{cast.variants.0.effects.0.damage|2d6}} force damage. If you use 2 actions to cast *qi blast*, increase the size of the cone to 30 feet and the damage to {{cast.variants.1.effects.0.damage|3d6}}. If you use 3 actions to cast *qi blast*, increase the cone to 60 feet and the damage to {{cast.variants.2.effects.0.damage|4d6}}. Each creature in the area must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and is pushed 5 feet.
+
+    **Critical Failure** The creature takes double damage and is pushed 10 feet.
+
+    **Heightened (+1)** The damage increases by 1d6, or by 2d6 if you use 2 or 3 actions.

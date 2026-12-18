@@ -1,0 +1,44 @@
+# Player Core p. 67. The coined language on the printed list is excluded (eng/reserved-terms.txt). Plant Nourishment is
+# upkeep the host tracks; it has no kernel consumer.
+id: leshy
+traits: &id001
+- leshy
+- plant
+creatureTraits: *id001
+hitPoints: 8
+size: small
+speedFeet: 25
+boosts:
+- constitution
+- wisdom
+flaws:
+- intelligence
+languages:
+- common
+- fey
+choices:
+- name: leshyFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: leshyLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - elven
+  - gnomish
+  - goblin-language
+  - halfling-language
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Leshy
+  slug: leshy

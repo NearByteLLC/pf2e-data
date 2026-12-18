@@ -1,0 +1,25 @@
+# Player Core p. 127. The proficiency increase is the class's 11th-level row.
+id: wild-willpower
+level: 11
+traits:
+- druid
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Wild Willpower
+  slug: wild-willpower
+  description: |-
+    Your primal will, like that of the greatest beast, can’t be tamed. Your proficiency rank for Will saves increases to master. When you roll a success at a Will save, you get a critical success instead.

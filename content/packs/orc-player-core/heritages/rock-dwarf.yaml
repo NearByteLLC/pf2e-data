@@ -1,0 +1,41 @@
+# Player Core p. 43. +2 circumstance to the Fortitude or Reflex DC against Reposition, Shove, and Trip (the kernel's
+# shove and trip tags; `reposition` is the tag a Reposition activity declares) and halved forced movement. Not
+# declared: the bonus to saves versus effects that force movement or knock prone. The engine halves forced movement of 5 feet as
+# well, where the book halves only 10 feet or more.
+id: rock-dwarf
+prerequisites:
+- kind: ancestry
+  ancestry: dwarf
+effects:
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: reposition
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: shove
+- kind: modify
+  fact: dc
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: trip
+- kind: modify
+  fact: forcedMovementDistance
+  mode: scale
+  value: half
+presentation:
+  name: Rock Dwarf
+  slug: rock-dwarf
+  description: |-
+    Your ancestors lived and worked among the ancient stones of the mountains or the depths of the earth. This makes you solid as a rock when you plant your feet. You gain a +2 circumstance bonus to your Fortitude or Reflex DC against attempts to Reposition, Shove, or Trip you. This bonus also applies to saving throws against spells or effects that attempt to force you to move or knock you prone.
+
+    In addition, if any effect would force you to move 10 feet or more, you are moved only half the distance.

@@ -1,0 +1,33 @@
+# Player Core 2 p. 153. Trains one skill of the character's choice. Not declared: the once-per-day mental occult spell
+# added to the repertoire for a day, which the host applies.
+id: occult-evolution
+level: 4
+traits:
+- occult
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+- kind: any
+  requirements:
+  - kind: classOption
+    classOption: aberrant-bloodline
+  - kind: classOption
+    classOption: hag-bloodline
+  - kind: classOption
+    classOption: draconic-bloodline-occult
+choices:
+- name: occultEvolutionSkill
+  kind: skill
+  count: 1
+  applies: training
+category: class
+presentation:
+  name: Occult Evolution
+  slug: occult-evolution
+  description: |-
+    You draw power from the obscure secrets of the universe. You become trained in one skill of your choice. Additionally, once per day, you can spend 1 minute to choose one mental occult spell you don’t know and add it to your spell repertoire. You lose this temporary spell the next time you make your daily preparations (though you can use this ability to add it again later).

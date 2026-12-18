@@ -1,0 +1,88 @@
+# generated
+# Monster Core p. 58. Printed statistics; what no member carries is in the description as the printed line.
+id: centaur-herbalist
+level: 3
+size: large
+traits:
+- beast
+- centaur
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 10
+  armorClass: 18
+  fortitude: 8
+  reflex: 9
+  will: 10
+  athletics: 11
+  diplomacy: 6
+  medicine: 7
+  nature: 7
+  survival: 7
+speedFeet: 40
+maximumHitPoints: 36
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: hoof
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+- key: sling
+  weapon: sling
+  attackModifier: 8
+  damageModifier: 1
+grants:
+- kind: action
+  value: centaur-herbalist-load-sachet
+- kind: action
+  value: trample
+presentation:
+  name: Centaur Herbalist
+  slug: centaur-herbalist
+  description: |-
+    **Items** herbal sachet (6), sling (10 bullets)
+
+    **Trample** [three-actions] Medium or smaller, hoof, DC 18
+
+    **Ranged** [one-action] sling +8 (propulsive, range increment 50 feet, reload 1), **Damage** 1d6+1 bludgeoning

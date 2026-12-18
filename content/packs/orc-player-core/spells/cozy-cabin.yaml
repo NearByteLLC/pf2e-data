@@ -1,0 +1,29 @@
+# Player Core p. 321. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `cozy-cabin` to the host, which runs the spell.
+id: cozy-cabin
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- wood
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+rangeFeet: 30
+duration:
+  kind: hours
+  amount: 12
+effects:
+- kind: reportInformation
+  topic: cozy-cabin
+presentation:
+  name: Cozy Cabin
+  slug: cozy-cabin
+  description: |-
+    You shape a cabin 20 feet on each side and 10 feet high. This cabin has the structure trait and the same restrictions as magic items that create structures. The walls of the hut are simple and wooden, with small, square glass windows, and it has one wooden door. It doesn’t include its own lock, but it has a fastener to which a lock can be applied.
+
+    The interior contains three cots, one chamber pot, and a small fireplace holding a magical fire. The interior is lit with a small magical light that you can light or extinguish at will using a Sustain action. The climate inside the hut is comfortable and allows creatures inside it to withstand most hostile weather conditions, but incredible heat or cold, powerful storms, and winds of hurricane force or greater destroy the hut. Other creatures can freely enter and exit the hut without damaging it, but if you exit the hut, the spell ends. You can Dismiss the spell.

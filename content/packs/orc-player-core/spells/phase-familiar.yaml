@@ -1,0 +1,43 @@
+# Player Core p. 385. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `phase-familiar` to the host, which runs the spell.
+id: phase-familiar
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- hex
+- manipulate
+- witch
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: damageTaken
+    timing: before
+    filter:
+      kind: eventTarget
+      is: dependent
+rangeFeet: 60
+target:
+  kind: ally
+  count: 1
+effects:
+- kind: reportInformation
+  topic: phase-familiar
+presentation:
+  name: Phase Familiar
+  slug: phase-familiar
+  description: |-
+    **Targets** your familiar
+
+    **Trigger** Your familiar would take damage.
+
+    Your patron momentarily recalls your familiar to the ether, shifting it from its solid, physical form into a ghostly version of itself. Against the triggering damage, your familiar gains resistance 5 to all damage and is immune to precision damage.
+
+    **Heightened (+1)** Increase the resistance by 2.

@@ -1,0 +1,62 @@
+# Player Core 2 p. 294. Tears of Death: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: tears-of-death-affliction
+level: 20
+traits:
+- contact
+- poison
+save: fortitude
+dc: 44
+virulent: true
+onset:
+  kind: minutes
+  amount: 1
+maximumDuration:
+  kind: minutes
+  amount: 10
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 20
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 22
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: minutes
+      amount: 1
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 24
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: minutes
+      amount: 1
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Tears of Death
+  slug: tears-of-death-affliction

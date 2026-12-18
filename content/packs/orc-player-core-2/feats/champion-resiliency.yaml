@@ -1,0 +1,28 @@
+# Player Core 2 p. 177. Requires a class that grants 8 Hit Points per level or fewer. Adds 3 Hit Points for each feat
+# the character holds from the champion archetype (the dedication and the list; this feat is on the list, so the value
+# adds 3 for it).
+id: champion-resiliency
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: classHitPoints
+  atMost: 8
+- kind: feat
+  feat: champion-dedication
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value:
+    of:
+      definitionCount:
+        archetype: champion-archetype
+    times: 3
+    plus: 3
+category: archetype
+presentation:
+  name: Champion Resiliency
+  slug: champion-resiliency
+  description: |-
+    You gain 3 additional Hit Points for each champion archetype class feat you have. As you continue selecting champion archetype class feats, you continue to gain additional Hit Points in this way.

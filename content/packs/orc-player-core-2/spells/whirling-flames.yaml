@@ -1,0 +1,33 @@
+# Player Core 2 p. 260. Carried for spell lists, builds, and its stat-block text: the cast reports `whirling-flames` to
+# the host, which runs the spell.
+id: whirling-flames
+rank: 3
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- concentrate
+- fire
+- focus
+- manipulate
+- oracle
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: whirling-flames
+presentation:
+  name: Whirling Flames
+  slug: whirling-flames
+  description: |-
+    **Area** up to two 5-foot bursts that don’t overlap
+
+    You call forth a storm of whirling flames, engulfing all creatures in that area and dealing 5d6 fire damage with a basic Reflex save.
+
+    **Heightened (+2)** The damage increases by 3d6, and you can add another nonoverlapping 5-foot burst to the area.

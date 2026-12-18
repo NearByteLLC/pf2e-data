@@ -1,0 +1,198 @@
+# generated
+# Monster Core p. 90. Printed statistics; what no member carries is in the description as the printed line.
+id: phistophilus
+level: 10
+traits:
+- devil
+- fiend
+- unholy
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 4
+  intelligence: 7
+  wisdom: 5
+  charisma: 5
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 18
+  reflex: 18
+  will: 23
+  arcana: 19
+  athletics: 19
+  deception: 23
+  diplomacy: 21
+  intimidation: 21
+  religion: 19
+  society: 19
+  stealth: 18
+  lore:
+  - subject: Legal
+    value: 25
+speedFeet: 25
+maximumHitPoints: 150
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- diabolic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: underground-common-language
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - silver
+- type: piercing
+  value: 10
+  except:
+  - silver
+- type: slashing
+  value: 10
+  except:
+  - silver
+- type: poison
+  value: 10
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: binding-contract
+  attackModifier: 23
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - agile
+  - disarm
+  - magical
+  - trip
+  riders:
+  - grab
+  - phistophilus-infernal-wound
+- key: horn
+  attackModifier: 21
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - magical
+  riders:
+  - phistophilus-infernal-wound
+grants:
+- kind: feature
+  value: phistophilus-ward-contract
+- kind: action
+  value: phistophilus-draft-contract
+- kind: feature
+  value: phistophilus-infernal-investment
+- kind: action
+  value: phistophilus-infernal-wound
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 31
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: peaceful-bubble
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: silence
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Phistophilus
+  slug: phistophilus
+  description: |-
+    **Languages** *truespeech*
+
+    **Immunities** ward contract
+
+    **Rituals** DC 31; *diabolic pact*
+
+    **Divine Innate Spells** 10th: *scrying* (at will, see infernal investment) **7th** *interplanar teleport*

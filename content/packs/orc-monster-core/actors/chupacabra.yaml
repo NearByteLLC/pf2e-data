@@ -1,0 +1,69 @@
+# generated
+# Monster Core p. 63. Printed statistics; what no member carries is in the description as the printed line.
+id: chupacabra
+level: 3
+size: small
+traits:
+- beast
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: -3
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 9
+  reflex: 11
+  will: 7
+  acrobatics: 9
+  athletics: 9
+  stealth: 9
+speedFeet: 25
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+speaks: false
+strikes:
+- key: jaws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - finesse
+  riders:
+  - grab
+- key: claw
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: action
+  value: chupacabra-pounce
+- kind: action
+  value: chupacabra-suck-blood
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Chupacabra
+  slug: chupacabra
+  description: |-
+    **Skills** Acrobatics +9 (+11 to Leap)
+
+    **Skills** Stealth +9 (+11 in undergrowth or rocky areas)

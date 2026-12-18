@@ -1,0 +1,35 @@
+# Player Core 2 p. 61. Two common 1st-level healing elixirs join the formula book, which the host keeps. Not declared:
+# using the Crafting rank and modifier for Medicine, the engine has no statistic substitution; the errata clarifies that
+# a bonus or penalty to Crafting or Medicine applies to a Medicine check made with Crafting, if it is relevant to the
+# action; and the field vials’ healing, which the host applies. Grants the field’s discoveries at 5th, 11th, and 13th
+# level.
+id: chirurgeon
+grants:
+- kind: feature
+  value: chirurgeon-field-discovery
+  when:
+    kind: level
+    minimum: 5
+- kind: feature
+  value: chirurgeon-advanced-vials
+  when:
+    kind: level
+    minimum: 11
+- kind: feature
+  value: chirurgeon-greater-field-discovery
+  when:
+    kind: level
+    minimum: 13
+class: alchemist
+choice: researchField
+presentation:
+  name: Chirurgeon
+  slug: chirurgeon
+  description: |-
+    You concentrate on healing others with alchemy.
+
+    **Formulas** Two common 1st-level alchemical elixirs with the healing trait (like lesser antidote, lesser antiplague, or minor elixir of life).
+
+    **Field Benefit** You can use your proficiency rank in Crafting for anything that requires a proficiency rank in Medicine (such as prerequisites) and use your Crafting modifier in place of your Medicine modifier for all Medicine checks.
+
+    **Field Vials** Your versatile vials can be used to heal a living creature a number of Hit Points equal to the vial’s initial damage. A creature can drink the vial for this benefit, or you can throw the vial at a willing creature within 20 feet as an Interact action to heal that creature. In either case, a vial used this way loses the acid and splash traits and gains the coagulant and healing traits, plus the elixir trait if a creature drinks it.

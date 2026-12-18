@@ -1,0 +1,55 @@
+# Player Core p. 333. A melee spell attack that deals slashing or piercing damage, chosen at the cast, and persistent
+# bleed damage; a critical hit doubles both.
+id: gouging-claw
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- cantrip
+- concentrate
+- manipulate
+- morph
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+parameters:
+- name: clawDamage
+  kind: damageType
+  values:
+  - slashing
+  - piercing
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 6
+  parameter: clawDamage
+- kind: persistentDamage
+  damage:
+    flat:
+      of: castRank
+      plus: 1
+  damageType: bleed
+presentation:
+  name: Gouging Claw
+  slug: gouging-claw
+  description: |-
+    **Range** touch
+
+    You temporarily morph your limb into a clawed appendage. Make a melee spell attack roll against your target’s AC. If you hit, you deal your choice of {{effects.0.damage|2d6}} slashing damage or {{effects.0.damage|2d6}} piercing damage, plus {{effects.1.damage|2}} persistent bleed damage. On a critical success, you deal double damage and double bleed damage.
+
+    **Heightened (+1)** The damage increases by 1d6 and the persistent bleed damage increases by 1.

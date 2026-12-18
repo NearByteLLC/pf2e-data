@@ -1,0 +1,129 @@
+# generated
+# Monster Core p. 78. Printed statistics; what no member carries is in the description as the printed line.
+id: succubus
+level: 7
+traits:
+- uncommon
+- demon
+- fiend
+- unholy
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 4
+  intelligence: 4
+  wisdom: 2
+  charisma: 7
+statistics:
+  perception: 15
+  armorClass: 23
+  fortitude: 15
+  reflex: 14
+  will: 17
+  acrobatics: 14
+  deception: 18
+  diplomacy: 20
+  intimidation: 16
+  religion: 13
+  society: 15
+  stealth: 14
+speedFeet: 25
+speeds:
+  fly: 35
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: holy
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 16
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: succubus-seductive-presence
+- kind: feature
+  value: succubus-rejection-vulnerability
+- kind: action
+  value: succubus-change-shape
+- kind: action
+  value: succubus-embrace
+- kind: action
+  value: succubus-passionate-kiss
+- kind: action
+  value: succubus-profane-gift
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 26
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Succubus
+  slug: succubus
+  description: |-
+    **Languages** three additional mortal languages, *truespeech*
+
+    **Rituals** DC 26; *demonic pact*

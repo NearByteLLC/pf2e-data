@@ -1,0 +1,80 @@
+# generated
+# Monster Core p. 309. Printed statistics; what no member carries is in the description as the printed line.
+id: shuln
+level: 12
+size: huge
+traits:
+- uncommon
+- beast
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 6
+  intelligence: -3
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 20
+  armorClass: 33
+  fortitude: 25
+  reflex: 19
+  will: 21
+  athletics: 25
+  survival: 22
+speedFeet: 40
+speeds:
+  burrow: 20
+maximumHitPoints: 195
+senses:
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+resistances:
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+  - bludgeoning
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+  - bludgeoning
+- type: poison
+  value: 15
+strikes:
+- key: adamantine-claw
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+- key: adamantine-fangs
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - shuln-shuln-saliva
+grants:
+- kind: feature
+  value: shuln-armor-rending-strikes
+- kind: action
+  value: shuln-shuln-saliva
+- kind: feature
+  value: shuln-unstoppable-burrow
+presentation:
+  name: Shuln
+  slug: shuln
+  description: |-
+    **Speed** unstoppable burrow

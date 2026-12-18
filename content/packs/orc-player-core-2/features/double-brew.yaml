@@ -1,0 +1,20 @@
+# Player Core 2 p. 60. Quick Alchemy creating two items: three actions grant it, two consumables (two vials), a
+# consumable and a quick vial (one vial), and two quick vials (none), each of which creates its items with two
+# creation operations. Not declared: holding or wearing an alchemist’s toolkit, that Abundant Vials limits its extra
+# action to one vial, and Powerful Alchemy’s class DC for the items these actions create, which keep their printed DC.
+id: double-brew
+level: 9
+traits:
+- alchemist
+grants:
+- kind: action
+  value: double-brew-two-consumables
+- kind: action
+  value: double-brew-consumable-and-vial
+- kind: action
+  value: double-brew-two-vials
+presentation:
+  name: Double Brew
+  slug: double-brew
+  description: |-
+    You know your formulas so well that you can concoct two items at once. When using the Quick Alchemy action, you can create two items. These items don’t have to be the same. If you create two consumables, you have to expend a versatile vial for each one.

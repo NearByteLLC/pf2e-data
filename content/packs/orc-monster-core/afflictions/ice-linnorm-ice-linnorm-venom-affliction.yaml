@@ -1,0 +1,40 @@
+# generated
+# Monster Core p. 221. Ice Linnorm.
+id: ice-linnorm-ice-linnorm-venom-affliction
+level: 17
+traits:
+- cold
+- poison
+save: fortitude
+dc: 38
+maximumDuration:
+  kind: rounds
+  amount: 10
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 5
+      sides: 6
+    damageType: cold
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 7
+      sides: 6
+    damageType: cold
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Ice Linnorm Venom
+  slug: ice-linnorm-ice-linnorm-venom-affliction

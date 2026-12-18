@@ -1,0 +1,46 @@
+# Monster Core p. 359. A Strike names this ability in its `riders`. Declared: usable only when the monster's previous
+# Strike this turn hit and names Knockdown; the Trip check (Athletics against Reflex DC, under the kernel's trip tag)
+# against that Strike's target, with Trip's outcomes. The action carries no attack trait, so the check neither takes nor
+# adds to the multiple attack penalty, and it needs no free hand. Not declared: Trip's size limit.
+id: knockdown
+cost:
+  kind: actions
+  amount: 1
+requirements:
+- kind: previousStrike
+  minimumDegree: success
+  where:
+    kind: strikeRider
+    action: knockdown
+target:
+  kind: creature
+  count: 1
+  from: previousStrike
+check:
+  context: skill
+  statistic: athletics
+  defense: reflex
+  tag: trip
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: prone
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: bludgeoning
+  success:
+  - kind: applyCondition
+    condition: prone
+  criticalFailure:
+  - kind: applyCondition
+    condition: prone
+    recipient: actor
+presentation:
+  name: Knockdown
+  slug: knockdown
+  description: |-
+    **Requirements** The monster’s last action was a successful Strike that lists Knockdown in its damage entry.
+
+    **Effect** The monster attempts to Trip the creature. This attempt neither applies nor counts toward the monster’s multiple attack penalty.

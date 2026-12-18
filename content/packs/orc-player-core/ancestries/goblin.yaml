@@ -1,0 +1,43 @@
+# Player Core p. 55. The coined language on the printed list is excluded (eng/reserved-terms.txt).
+id: goblin
+traits: &id001
+- goblin
+- humanoid
+creatureTraits: *id001
+hitPoints: 6
+size: small
+speedFeet: 25
+boosts:
+- dexterity
+- charisma
+flaws:
+- wisdom
+languages:
+- common
+- goblin-language
+choices:
+- name: goblinFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: goblinLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - dwarven
+  - gnomish
+  - halfling-language
+  - orcish
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Goblin
+  slug: goblin

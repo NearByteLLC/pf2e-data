@@ -1,0 +1,46 @@
+# Player Core p. 377. Cast as a reaction in answer to its trigger. Declares the resistance to all damage against the
+# triggering damage, 8 plus the Strength modifier and 2 more for each rank above 4th (a reaction spell's pending resistance,
+# reported to the damage window it answers, ADR 0321), offered for damage to the caster itself.
+id: enduring-might
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: damageTaken
+    timing: before
+    filter:
+      kind: eventTarget
+      is: self
+target:
+  kind: self
+effects:
+- kind: modify
+  fact: resistance
+  key: all
+  mode: atLeast
+  value:
+    sum:
+    - 8
+    - attribute: strength
+    - of: castRank
+      above: 4
+      times: 2
+    minimum: 1
+presentation:
+  name: Enduring Might
+  slug: enduring-might
+  description: |-
+    **Trigger** An attack or effect would deal damage to you.
+
+    Your own might mingles with divine power to protect you from harm. You gain resistance equal to 8 plus your Strength modifier against all damage from the triggering attack or effect.
+
+    **Heightened (+1)** The resistance increases by 2.

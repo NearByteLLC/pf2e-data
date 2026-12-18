@@ -1,0 +1,123 @@
+# generated
+# Monster Core p. 22. Printed statistics; what no member carries is in the description as the printed line.
+id: aolaz
+level: 18
+size: gargantuan
+traits:
+- rare
+- construct
+living: false
+attributes:
+  strength: 9
+  dexterity: 4
+  constitution: 8
+  intelligence: -4
+  wisdom: 6
+  charisma: 3
+statistics:
+  perception: 33
+  armorClass: 42
+  fortitude: 35
+  reflex: 27
+  will: 31
+  athletics: 35
+speedFeet: 50
+maximumHitPoints: 255
+senses:
+- kind: lowLightVision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- sonic
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 15
+  except:
+  - adamantine
+- type: piercing
+  value: 15
+  except:
+  - adamantine
+- type: slashing
+  value: 15
+  except:
+  - adamantine
+strikes:
+- key: trunk
+  attackModifier: 35
+  reachFeet: 20
+  damage:
+    count: 5
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - magical
+  - sweep
+  - trip
+  riders:
+  - grab
+- key: foot
+  attackModifier: 33
+  reachFeet: 10
+  damage:
+    count: 5
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 15
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: aolaz-flawless-hearing
+- kind: action
+  value: aolaz-roll
+- kind: action
+  value: aolaz-trample
+- kind: action
+  value: aolaz-ultrasonic-blast
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 40
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: water-walk
+    rank: 9
+    uses: constant
+presentation:
+  name: Aolaz
+  slug: aolaz
+  description: |-
+    **Perception** flawless hearing
+
+    **Speed** fly
+
+    **Speed** water walk

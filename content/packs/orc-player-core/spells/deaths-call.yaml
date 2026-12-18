@@ -1,0 +1,40 @@
+# Player Core p. 373. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `deaths-call` to the host, which runs the spell. Not declared: that the creature was living or
+# undead.
+id: deaths-call
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- focus
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: death
+    timing: after
+    filter:
+      kind: any
+      requirements:
+      - kind: eventTarget
+        is: ally
+      - kind: eventTarget
+        is: enemy
+rangeFeet: 20
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: deaths-call
+presentation:
+  name: Death’s Call
+  slug: deaths-call
+  description: |-
+    **Trigger** A living creature within 20 feet of you dies, or an undead creature within 20 feet of you is destroyed.
+
+    Seeing another pass from this world invigorates you. You gain temporary Hit Points equal to the triggering creature’s level plus your spellcasting attribute modifier. If the triggering creature was undead, double the number of temporary Hit Points you gain. These last for the duration of the spell, and the spell ends if all the temporary Hit Points are depleted earlier.

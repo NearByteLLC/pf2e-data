@@ -1,0 +1,99 @@
+# generated
+# Monster Core p. 72. Printed statistics; what no member carries is in the description as the printed line.
+id: cacodaemon
+level: 1
+size: tiny
+traits:
+- daemon
+- fiend
+- unholy
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 2
+  intelligence: -1
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 7
+  reflex: 8
+  will: 6
+  acrobatics: 8
+  deception: 5
+  religion: 6
+  stealth: 8
+speedFeet: 5
+speeds:
+  fly: 40
+maximumHitPoints: 22
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- daemonic
+immunities:
+- effectTrait: death
+weaknesses:
+- trait: holy
+  value: 3
+strikes:
+- key: jaws
+  attackModifier: 8
+  effectTraits:
+  - disease
+  - unholy
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - cacodaemon-cacodaemonia
+grants:
+- kind: action
+  value: cacodaemon-cacodaemonia
+- kind: action
+  value: cacodaemon-change-shape
+- kind: action
+  value: cacodaemon-soul-lock
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Cacodaemon
+  slug: cacodaemon
+  description: |-
+    **Divine Innate Spells** *invisibility* (self only)

@@ -1,0 +1,36 @@
+# Player Core 2 p. 280. A specific magic weapon: a longsword. Not declared: its fundamental runes (+2 greater
+# striking, holy, cold iron and silver), because the pack carries no rune definitions (they are GM Core's), so the
+# item bonus to attack and the damage dice are the base weapon's; the drained condition for an unholy wielder and the
+# Sip of Justice activation.
+id: chalice-of-justice
+category: weapon
+level: 14
+price:
+  gold: 4500
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  group: sword
+traits:
+- versatile:
+  - piercing
+labels:
+- uncommon
+- divine
+- holy
+presentation:
+  name: Chalice of Justice
+  slug: chalice-of-justice
+  description: |-
+    This gleaming golden sword is a *+2 greater striking holy cold iron longsword* given only to the worthiest heroes of a holy faith. It’s made of a sacred, secret alloy that makes the blade both cold iron and silver. If you’re unholy, you’re drained 2 while holding a *chalice of justice*. You can’t recover from this condition while holding the weapon.
+
+    **Activate—Sip of Justice** (one action; manipulate) **Frequency** once per day; **Effect** The pommel of the weapon transmutes into the shape of a miniature chalice. You drink deep from the chalice and regain HP equal to the chalice’s level. If you’re holy, you regain double the HP, and for 1 minute, whenever you critically hit an unholy creature with the *chalice of justice*, the creature takes 2d6 persistent spirit damage, and it’s slowed 1 for 1 round. The persistent spirit damage has the holy trait.
+
+    **Craft Requirements** You’re holy.

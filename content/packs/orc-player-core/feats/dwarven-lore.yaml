@@ -1,0 +1,27 @@
+# Player Core p. 43. Fixed training in two skills; the build asks for a substitute when one is already trained (p. 84).
+# Additional Lore is granted with its subject fixed to Dwarf by the grant's answers.
+id: dwarven-lore
+level: 1
+traits:
+- dwarf
+prerequisites:
+- kind: trait
+  trait: dwarf
+grants:
+- kind: proficiency
+  value: crafting
+- kind: proficiency
+  value: religion
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Dwarf
+category: ancestry
+presentation:
+  name: Dwarven Lore
+  slug: dwarven-lore
+  description: |-
+    You eagerly absorbed the old stories and traditions of your ancestors, your gods, and your people, studying subjects and techniques passed down for generation upon generation. You gain the trained proficiency rank in Crafting and Religion. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Dwarf Lore.

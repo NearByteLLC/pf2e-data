@@ -1,0 +1,41 @@
+# Player Core p. 357. Carried for spell lists, builds, and its stat-block text: the cast reports `slow` to the host,
+# which runs the spell.
+id: slow
+rank: 3
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: slow
+presentation:
+  name: Slow
+  slug: slow
+  description: |-
+    **Duration** varies
+
+    You dilate the flow of time around the target, slowing its actions.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is slowed 1 for 1 round.
+
+    **Failure** The target is slowed 1 for 1 minute.
+
+    **Critical Failure** The target is slowed 2 for 1 minute.
+
+    **Heightened (6th)** You can target up to 10 creatures.

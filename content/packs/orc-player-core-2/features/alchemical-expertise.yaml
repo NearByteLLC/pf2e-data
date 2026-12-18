@@ -1,0 +1,18 @@
+# Player Core 2 p. 60. The class DC rank is the class’s 9th-level row. Gathering reagents regains three vials of the
+# versatile vial pool instead of two: the pool's refill is raised to a floor of 3, so the alchemist's floor of 2 does
+# not add to it.
+id: alchemical-expertise
+level: 9
+traits:
+- alchemist
+effects:
+- kind: modify
+  fact: resourceRefill
+  key: versatile-vials
+  mode: atLeast
+  value: 3
+presentation:
+  name: Alchemical Expertise
+  slug: alchemical-expertise
+  description: |-
+    Constant practice has increased the effectiveness of your concoctions. Your proficiency rank for your alchemist class DC increases to expert. In addition, when you gather reagents during exploration mode, you can regain three vials instead of two.

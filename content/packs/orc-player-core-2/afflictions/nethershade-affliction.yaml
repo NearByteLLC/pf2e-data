@@ -1,0 +1,71 @@
+# Player Core 2 p. 294. Nethershade: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies. Not declared: that the enfeebled condition lasts 24 hours.
+id: nethershade-affliction
+level: 10
+traits:
+- injury
+- poison
+- void
+save: fortitude
+dc: 29
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: void
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: void
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: void
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Nethershade
+  slug: nethershade-affliction

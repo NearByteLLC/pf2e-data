@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 57. Magma Worm: exposes a creature its Strike damages.
+id: magma-worm-magma-worm-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: magma-worm-magma-worm-venom
+effects:
+- kind: applyAffliction
+  affliction: magma-worm-magma-worm-venom-affliction
+  recipient: target
+presentation:
+  name: Magma Worm Venom
+  slug: magma-worm-magma-worm-venom-exposure

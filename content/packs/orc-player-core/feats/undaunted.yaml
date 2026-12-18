@@ -1,0 +1,29 @@
+# Player Core p. 68. The critical upgrade is the granted feature.
+id: undaunted
+level: 1
+traits:
+- leshy
+prerequisites:
+- kind: trait
+  trait: leshy
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - emotion
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+grants:
+- kind: feature
+  value: undaunted-critical
+category: ancestry
+presentation:
+  name: Undaunted
+  slug: undaunted
+  description: |-
+    Your spirit has endured many challenges over its long existence. You gain a +1 circumstance bonus to saves against emotion effects. If you roll a success on a saving throw against an emotion effect, you get a critical success instead.

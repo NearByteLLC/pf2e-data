@@ -1,0 +1,24 @@
+# Player Core 2 p. 154. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
+# blood magic effect is not declared: each creature within a 5-foot emanation takes 1d6 damage per rank of the spell
+# cast with a basic Reflex save against the sorcerer's spell DC, and a save in an action can read the class DC or a
+# proficiency DC but not the spell DC, which rises with the sorcerer's spell proficiency and not with the class DC;
+# the damage type is set by the tradition of the bloodline.
+id: explosion-of-power
+level: 8
+traits:
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+category: class
+presentation:
+  name: Explosion of Power
+  slug: explosion-of-power
+  description: |-
+    Your magic explodes. You know the following blood magic effect.
+
+    **Blood Magic—Explosion of Power** Raw power explodes outward from you. Each creature within a 5-foot emanation takes 1d6 damage per rank of the spell you just cast (basic Reflex save). The type of damage depends on the tradition of your bloodline. If you cast arcane spells, you deal force damage. If you cast divine spells, you deal spirit damage. If you cast occult spells, you deal mental damage. If you cast primal spells, you deal fire damage.

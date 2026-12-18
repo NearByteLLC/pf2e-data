@@ -1,0 +1,86 @@
+# generated
+# Monster Core p. 259. Printed statistics; what no member carries is in the description as the printed line.
+id: orc-commander
+level: 2
+traits:
+- humanoid
+- orc
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 1
+  intelligence: -1
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 8
+  armorClass: 19
+  fortitude: 7
+  reflex: 6
+  will: 7
+  athletics: 8
+  intimidation: 6
+  survival: 5
+speedFeet: 25
+maximumHitPoints: 32
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: orcish
+startingItems:
+- key: greatclub
+  definition:
+    packId: orc-player-core
+    id: greatclub
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+strikes:
+- key: greatclub
+  weapon: greatclub
+  attackModifier: 10
+  damageModifier: 4
+- key: fist
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - shove
+- key: javelin
+  weapon: javelin
+  attackModifier: 8
+  damageModifier: 4
+grants:
+- kind: action
+  value: ferocity
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: orc-commander-battle-cry
+presentation:
+  name: Orc Commander
+  slug: orc-commander
+  description: |-
+    **Items** javelin (6)

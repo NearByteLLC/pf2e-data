@@ -1,0 +1,102 @@
+# generated
+# Monster Core p. 353. Printed statistics; what no member carries is in the description as the printed line.
+id: xulgath-leader
+level: 3
+traits:
+- humanoid
+- xulgath
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 2
+  intelligence: -1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 9
+  reflex: 6
+  will: 9
+  athletics: 11
+  intimidation: 6
+  stealth: 6
+speedFeet: 25
+maximumHitPoints: 44
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: draconic
+- settingSlot: underground-common-language
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: stowed
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: greataxe
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - sweep
+- key: jaws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - xulgath-leader-weakening-strike
+- key: claw
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - xulgath-leader-weakening-strike
+- key: javelin
+  weapon: javelin
+  attackModifier: 8
+  damageModifier: 4
+grants:
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 19
+- kind: action
+  value: xulgath-leader-weakening-strike
+presentation:
+  name: Xulgath Leader
+  slug: xulgath-leader
+  description: |-
+    **Items** javelin (4)
+
+    **Stench** 30 feet, DC 19

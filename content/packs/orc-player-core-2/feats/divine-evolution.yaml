@@ -1,0 +1,40 @@
+# Player Core 2 p. 153. An additional spell slot of the highest rank, spent only on heal or harm, whether or not the
+# spell is in the repertoire: the pool is spent after the ordinary slots of that rank, and a pool casts a spell the
+# source does not know.
+id: divine-evolution
+level: 4
+traits:
+- divine
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+- kind: any
+  requirements:
+  - kind: classOption
+    classOption: angelic-bloodline
+  - kind: classOption
+    classOption: demonic-bloodline
+  - kind: classOption
+    classOption: diabolic-bloodline
+  - kind: classOption
+    classOption: undead-bloodline
+  - kind: classOption
+    classOption: draconic-bloodline-divine
+spellcasting:
+  restrictedPools:
+  - level: 4
+    count: 1
+    spells:
+    - heal
+    - harm
+category: class
+presentation:
+  name: Divine Evolution
+  slug: divine-evolution
+  description: |-
+    The divine might provided by your bloodline flows through you. You gain an additional spell slot of your highest rank, which you can use only to cast your choice of *heal* or *harm*. You can cast either of these spells using that spell slot, even if they aren’t in your spell repertoire.

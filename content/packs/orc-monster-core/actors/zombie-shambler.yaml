@@ -1,0 +1,67 @@
+# generated
+# Monster Core p. 356. Printed statistics; what no member carries is in the description as the printed line.
+id: zombie-shambler
+level: -1
+traits:
+- mindless
+- undead
+- unholy
+- zombie
+living: false
+voidHealing: true
+attributes:
+  strength: 3
+  dexterity: -2
+  constitution: 2
+  intelligence: -5
+  wisdom: 0
+  charisma: -2
+statistics:
+  perception: 0
+  armorClass: 12
+  fortitude: 6
+  reflex: 0
+  will: 2
+  athletics: 7
+speedFeet: 25
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+weaknesses:
+- type: slashing
+  value: 5
+- type: vitality
+  value: 5
+strikes:
+- key: fist
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: zombie-shambler-slow
+- kind: action
+  value: zombie-shambler-zombie-bite
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Zombie Shambler
+  slug: zombie-shambler

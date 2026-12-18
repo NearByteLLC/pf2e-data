@@ -1,0 +1,26 @@
+# Player Core p. 156. The proficiency increase is the class's 15th-level row. Not declared: halving damage on a failed Reflex
+# save; the host applies it.
+id: greater-natural-reflexes
+level: 15
+traits:
+- ranger
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - reflex
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Greater Natural Reflexes
+  slug: greater-natural-reflexes
+  description: |-
+    You avoid explosions with reflexes a cat would envy. Your proficiency rank for Reflex saves increases to legendary. When you roll a critical failure on a Reflex save, you get a failure instead. When you fail a Reflex save against an effect that deals damage, you halve the damage you take.

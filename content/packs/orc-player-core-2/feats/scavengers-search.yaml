@@ -1,0 +1,26 @@
+# Player Core 2 p. 34. +2 circumstance to Seek within 30 feet (the kernel's seek tag). Not declared: limiting it to
+# objects, secret doors, and hazards.
+id: scavengers-search
+level: 1
+traits:
+- tengu
+prerequisites:
+- kind: trait
+  trait: tengu
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+  when:
+    kind: all
+    requirements:
+    - kind: useCheckTag
+      is: seek
+    - kind: useWithinFeet
+      feet: 30
+category: ancestry
+presentation:
+  name: Scavenger’s Search
+  slug: scavengers-search
+  description: You’re always on the lookout for supplies and valuables. You gain a +2 circumstance bonus to locate objects (including secret doors and hazards) you search for within 30 feet with a Seek action.

@@ -1,0 +1,33 @@
+# Player Core p. 138. The Will expertise is the class's 3rd-level proficiency row. This binding turns a
+# success on a Will save against a fear effect into a critical success; the frightened reduction is a
+# second binding, so it lives on the granted feature bravery-frightened.
+id: bravery
+level: 3
+traits:
+- fighter
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventTrait
+      any:
+      - fear
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+grants:
+- kind: feature
+  value: bravery-frightened
+presentation:
+  name: Bravery
+  slug: bravery
+  description: |-
+    Having faced countless foes and the chaos of battle, you have learned how to stand strong in the face of fear. Your proficiency rank for Will saves increases to expert. When you roll a success at a Will save against a fear effect, you get a critical success instead. In addition, anytime you gain the frightened condition, reduce its value by 1.

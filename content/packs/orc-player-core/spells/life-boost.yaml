@@ -1,0 +1,40 @@
+# Player Core p. 385. Carried for spell lists, builds, and its stat-block text: the cast reports `life-boost` to the
+# host, which runs the spell.
+id: life-boost
+rank: 1
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- focus
+- healing
+- hex
+- manipulate
+- vitality
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: rounds
+  amount: 4
+effects:
+- kind: reportInformation
+  topic: life-boost
+presentation:
+  name: Life Boost
+  slug: life-boost
+  description: |-
+    **Lesson** life
+
+    Life force from your patron floods into the target, ensuring they can continue doing your patron’s will for just a little longer. The target gains fast healing 2.
+
+    **Heightened (+1)** The fast healing increases by 2.

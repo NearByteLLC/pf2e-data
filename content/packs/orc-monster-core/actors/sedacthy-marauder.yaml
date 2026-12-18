@@ -1,0 +1,104 @@
+# generated
+# Monster Core p. 300. Printed statistics; what no member carries is in the description as the printed line.
+id: sedacthy-marauder
+level: 4
+traits:
+- amphibious
+- humanoid
+- sedacthy
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 0
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 9
+  armorClass: 19
+  fortitude: 14
+  reflex: 9
+  will: 9
+  athletics: 14
+  intimidation: 13
+  survival: 9
+speedFeet: 20
+speeds:
+  swim: 40
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: water-elemental-language
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+- key: spear
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: stowed
+strikes:
+- key: spear
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 4
+- key: claw
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+- key: spear-ranged
+  attackModifier: 11
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: sedacthy-marauder-sea-speech
+- kind: action
+  value: sedacthy-marauder-vengeful-throw
+- kind: action
+  value: sedacthy-marauder-challenging-shriek
+- kind: action
+  value: sedacthy-marauder-shared-feast
+presentation:
+  name: Sedacthy Marauder
+  slug: sedacthy-marauder
+  description: |-
+    **Languages** sea speech
+
+    **Items** spear (2)

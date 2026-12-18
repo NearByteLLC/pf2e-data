@@ -1,0 +1,83 @@
+# generated
+# Monster Core p. 18. Printed statistics; what no member carries is in the description as the printed line.
+id: animated-armor
+level: 2
+traits:
+- construct
+- mindless
+living: false
+attributes:
+  strength: 3
+  dexterity: -3
+  constitution: 4
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 10
+  reflex: 3
+  will: 4
+  athletics: 9
+  hardness: 9
+speedFeet: 20
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: glaive
+  attackModifier: 10
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - deadly: d8
+  - forceful
+  - magical
+- key: gauntlet
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: animated-armor-construct-armor
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Animated Armor
+  slug: animated-armor
+  description: |-
+    **AC** 13 when broken
+
+    **AC** construct armor
+
+    **Melee** [one-action] gauntlet +9 (agile, free-hand, magical), **Damage** 1d6+4 bludgeoning

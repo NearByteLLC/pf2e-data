@@ -1,0 +1,41 @@
+# Player Core p. 333. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `gentle-landing` to the host, which runs the spell.
+id: gentle-landing
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- air
+- concentrate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: falling
+    timing: before
+    filter:
+      kind: any
+      requirements:
+      - kind: eventTarget
+        is: self
+      - kind: eventTarget
+        is: ally
+      - kind: eventTarget
+        is: enemy
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: gentle-landing
+presentation:
+  name: Gentle Landing
+  slug: gentle-landing
+  description: |-
+    **Targets** 1 falling creature
+
+    **Trigger** A creature within range is falling.
+
+    You raise a magical updraft to arrest a fall. The target’s fall slows to 60 feet per round, and the portion of the fall during the spell’s duration doesn’t count when calculating falling damage. If the target reaches the ground while the spell is in effect, it takes no damage from the fall. The spell ends as soon as the target lands.

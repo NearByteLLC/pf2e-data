@@ -1,0 +1,191 @@
+# generated
+# Monster Core p. 191. Printed statistics; what no member carries is in the description as the printed line.
+id: cuckoo-hag
+level: 9
+traits:
+- hag
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 3
+  intelligence: 4
+  wisdom: 3
+  charisma: 6
+statistics:
+  perception: 18
+  armorClass: 28
+  fortitude: 16
+  reflex: 19
+  will: 18
+  arcana: 18
+  crafting: 18
+  deception: 21
+  diplomacy: 19
+  intimidation: 19
+  occultism: 19
+  religion: 18
+  society: 18
+speedFeet: 25
+maximumHitPoints: 170
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- chthonian
+- packId: orc-player-core
+  id: common
+- daemonic
+- diabolic
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+immunities:
+- effectTrait: sleep
+resistances:
+- type: mental
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 8
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: coven
+- kind: feature
+  value: cuckoo-hag-sound-imitation
+- kind: action
+  value: cuckoo-hag-change-shape
+- kind: feature
+  value: cuckoo-hag-cuckoos-lair
+- kind: feature
+  value: cuckoo-hag-soul-covenant
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 29
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: seize-soul
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: dreaming-potential
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: nightmare
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: subconscious-suggestion
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: acid-grip
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dream-message
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+presentation:
+  name: Cuckoo Hag
+  slug: cuckoo-hag
+  description: |-
+    **Coven** A cuckoo hag adds *dominate*, *nightmare*, *outcast’s curse*, and *scrying* to their coven’s spells.
+
+    **Rituals** DC 28; **5th** *animate object*
+
+    **Occult Innate Spells** *seize soul* (see soul covenant)

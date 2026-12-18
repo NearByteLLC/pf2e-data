@@ -1,0 +1,121 @@
+# generated
+# Monster Core p. 211. Printed statistics; what no member carries is in the description as the printed line.
+id: kobold-cavern-mage
+level: 2
+size: small
+traits:
+- humanoid
+- kobold
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: -1
+  intelligence: 0
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 5
+  armorClass: 16
+  fortitude: 5
+  reflex: 6
+  will: 7
+  acrobatics: 6
+  deception: 8
+  diplomacy: 8
+  intimidation: 8
+  nature: 5
+  stealth: 6
+speedFeet: 25
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: earth-elemental-language
+- settingSlot: underground-common-language
+startingItems:
+- key: light-hammer
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: light-hammer
+  weapon: light-hammer
+  attackModifier: 6
+  damageModifier: 2
+- key: claw
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+- key: light-hammer-ranged
+  weapon: light-hammer
+  attackModifier: 6
+  damageModifier: 2
+grants:
+- kind: action
+  value: kobold-cavern-mage-inspiring-display
+- kind: action
+  value: kobold-cavern-mage-scamper
+spellcasting:
+- key: primal-spontaneous
+  tradition: primal
+  type: spontaneous
+  dc: 18
+  cantripRank: 1
+  slots:
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: pummeling-rubble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-weapon
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: Kobold Cavern Mage
+  slug: kobold-cavern-mage

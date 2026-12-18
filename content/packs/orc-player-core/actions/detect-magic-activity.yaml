@@ -1,0 +1,18 @@
+# Player Core p. 438. Carried for its stat-block text: the action reports `detect-magic-activity` to the host, which
+# runs it. An exploration activity; the book gives it no length, and the clock cost is the usual 10 minutes of
+# exploration.
+id: detect-magic-activity
+cost:
+  kind: clock
+  minutes: 10
+traits:
+- concentrate
+- exploration
+effects:
+- kind: reportInformation
+  topic: detect-magic-activity
+presentation:
+  name: Detect Magic
+  slug: detect-magic-activity
+  description: |-
+    You cast *detect magic* at regular intervals. You move at half your travel speed or slower. You have no chance of accidentally overlooking a magic aura at a travel speed up to 300 feet per minute, but must be traveling no more than 150 feet per minute to detect magic auras before the party moves into them.

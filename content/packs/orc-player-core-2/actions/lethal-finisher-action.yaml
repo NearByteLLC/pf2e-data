@@ -1,0 +1,67 @@
+# Player Core 2 p. 169. A melee Strike with an agile or finesse weapon or unarmed attack. It declares no precision dice
+# and the referenced `finisher-underway` keeps Precise Strike’s flat damage off it, because the feat forgoes the precise
+# strike damage of the finisher. The action is usable only while the swashbuckler has panache, and as a finisher it ends
+# panache and withholds every action with the attack trait until the end of the turn. The action is usable only while the
+# swashbuckler has panache, and as a finisher it ends panache and withholds every action with the attack trait until the
+# end of the turn. Not declared: the Fortitude save against the class DC on a success, one degree worse after a critical
+# hit, and its precision damage (6, 6d6, 12d6, or 18d6): an outcome’s damage operation names its own damage type and
+# cannot take the Strike’s, and the printed damage has no declared type of its own; the death trait’s effects; and the
+# prerequisite precise strike 6d6.
+id: lethal-finisher-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- death
+- finisher
+- swashbuckler
+target:
+  kind: enemy
+  count: 1
+requirements:
+- kind: activeEffect
+  group: panache
+duration:
+  kind: untilEndOfTurn
+withholds:
+  traits:
+  - attack
+afterSteps:
+- kind: removeEffect
+  group: panache
+- kind: removeEffect
+  source: finisher-underway#lasting#0
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: finisher-underway
+  - kind: strike
+    select:
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: any
+          requirements:
+          - kind: strikeTrait
+            is: agile
+          - kind: strikeTrait
+            is: finesse
+    mode: melee
+    targets:
+      kind: chosen
+presentation:
+  name: Lethal Finisher
+  slug: lethal-finisher-action
+  description: |-
+    You stab your foe in a vital organ, possibly killing them outright. Make a Strike. On a success, you forego your precise strike damage from the finisher. Instead, your target takes additional precision damage based on a Fortitude save against your class DC. If your Strike was a critical hit, the target’s saving throw outcome is one degree worse.
+
+    **Critical Success** You deal 6 precision damage.
+
+    **Success** You deal 6d6 precision damage.
+
+    **Failure** You deal 12d6 precision damage.
+
+    **Critical Failure** You deal 18d6 precision damage.

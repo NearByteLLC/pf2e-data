@@ -1,0 +1,77 @@
+# generated
+# Monster Core p. 357. Printed statistics; what no member carries is in the description as the printed line.
+id: zombie-hulk
+level: 6
+size: huge
+traits:
+- mindless
+- undead
+- unholy
+- zombie
+living: false
+voidHealing: true
+attributes:
+  strength: 7
+  dexterity: -1
+  constitution: 4
+  intelligence: -5
+  wisdom: 0
+  charisma: -2
+statistics:
+  perception: 8
+  armorClass: 21
+  fortitude: 16
+  reflex: 9
+  will: 12
+  athletics: 18
+speedFeet: 25
+maximumHitPoints: 160
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+weaknesses:
+- type: slashing
+  value: 10
+- type: vitality
+  value: 10
+strikes:
+- key: hunk-of-meat
+  attackModifier: 17
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 9
+- key: corpse
+  attackModifier: 17
+  rangeIncrementFeet: 30
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - brutal
+grants:
+- kind: feature
+  value: zombie-hulk-slow
+- kind: feature
+  value: zombie-hulk-corpse-throwing
+- kind: action
+  value: zombie-hulk-wide-swing
+presentation:
+  name: Zombie Hulk
+  slug: zombie-hulk
+  description: |-
+    **Ranged** [one-action] corpse +17 (brutal, range increment 30 feet), **Damage** 2d6+9 bludgeoning

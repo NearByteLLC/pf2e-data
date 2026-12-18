@@ -1,0 +1,36 @@
+# Player Core 2 p. 181; the basic spellcasting benefits are on p. 173. Adds a 1st-rank slot to the sorcerer archetype's
+# source at 4th level, a 2nd-rank slot at 6th, and a 3rd-rank slot at 8th, and one spell to its repertoire with each new
+# rank.
+id: basic-sorcerer-spellcasting
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: sorcerer-dedication
+spellcasting:
+  extend:
+    source: sorcerer-dedication
+    slots:
+    - level: 4
+      rank: 1
+      count: 1
+    - level: 6
+      rank: 2
+      count: 1
+    - level: 8
+      rank: 3
+      count: 1
+    repertoire:
+    - level: 4
+      count: 1
+    - level: 6
+      count: 1
+    - level: 8
+      count: 1
+category: archetype
+presentation:
+  name: Basic Sorcerer Spellcasting
+  slug: basic-sorcerer-spellcasting
+  description: |-
+    You gain the basic spellcasting benefits. Each time you gain a spell slot of a new rank from the sorcerer archetype, add a spell of the appropriate spell rank to your repertoire: a common spell of your bloodline’s tradition, one of your bloodline’s granted spells, or another spell you have learned or discovered.

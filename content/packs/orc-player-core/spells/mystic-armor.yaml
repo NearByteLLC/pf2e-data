@@ -1,0 +1,79 @@
+id: mystic-armor
+rank: 1
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: self
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: grantArmor
+  category: unarmored
+  armorClassBonus:
+    of: castRank
+    steps:
+    - from: 6
+      value: 2
+    - from: 10
+      value: 3
+    otherwise: 1
+  dexterityCap: 5
+heightening:
+- rank: 4
+  cumulative: true
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: item
+    value:
+      of: castRank
+      steps:
+      - from: 8
+        value: 2
+      - from: 10
+        value: 3
+      otherwise: 1
+  - kind: modify
+    fact: reflex
+    type: item
+    value:
+      of: castRank
+      steps:
+      - from: 8
+        value: 2
+      - from: 10
+        value: 3
+      otherwise: 1
+  - kind: modify
+    fact: will
+    type: item
+    value:
+      of: castRank
+      steps:
+      - from: 8
+        value: 2
+      - from: 10
+        value: 3
+      otherwise: 1
+presentation:
+  name: Mystic Armor
+  slug: mystic-armor
+  description: |-
+    You ward yourself with shimmering magical energy, gaining a +{{effects.0.armorClassBonus|1}} item bonus to AC and a maximum Dexterity modifier of +{{effects.0.dexterityCap|5}}. While wearing *mystic armor*, you use your unarmored proficiency to calculate your AC.
+
+    **Heightened (4th)** You gain a +1 item bonus to saving throws.
+
+    **Heightened (6th)** The item bonus to AC increases to +2, and you gain a +1 item bonus to saving throws.
+
+    **Heightened (8th)** The item bonus to AC increases to +2, and you gain a +2 item bonus to saving throws.
+
+    **Heightened (10th)** The item bonus to AC increases to +3, and you gain a +3 item bonus to saving throws.

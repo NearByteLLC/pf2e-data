@@ -1,0 +1,32 @@
+# Player Core p. 86. The Lore subject is the player's; a deity's name is the game pack's, never this one's.
+id: cultist
+choices:
+- name: cultistBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - intelligence
+  - charisma
+- name: cultistFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: cultistLore
+  kind: lore
+  applies: lore
+grants:
+- kind: feat
+  value: schooled-in-secrets
+boosts: []
+skills:
+- occultism
+presentation:
+  name: Cultist
+  slug: cultist
+  description: |-
+    You were (or still are) a member of a cult whose rites may involve sacred dances to ensure a strong harvest or dire rituals that call upon dark powers. You might have taken up adventuring to further your cult’s aims, to initiate yourself into the world’s grander mysteries, or to flee unsavory practices or strictures.
+
+    Choose two attribute boosts. One must be to Intelligence or Charisma, and one is a free attribute boost.
+
+    You’re trained in the Occultism skill, and a Lore skill related to your deity or cult. You gain the Schooled in Secrets skill feat.

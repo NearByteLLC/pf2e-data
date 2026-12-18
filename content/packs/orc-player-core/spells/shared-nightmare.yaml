@@ -1,0 +1,44 @@
+# Player Core p. 377. Carried for spell lists, builds, and its stat-block text: the cast reports `shared-nightmare` to
+# the host, which runs the spell.
+id: shared-nightmare
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- concentrate
+- emotion
+- focus
+- incapacitation
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: shared-nightmare
+presentation:
+  name: Shared Nightmare
+  slug: shared-nightmare
+  description: |-
+    **Duration** varies
+
+    Merging minds with the target, you swap distressing visions. One of you will become confused, based on the target’s Will save.
+
+    **Critical Success** You are confused for 1 round.
+
+    **Success** At the start of your next turn, you spend your first action with the confused condition, then act normally.
+
+    **Failure** The target spends the first action of each of its turns confused. The duration is 1 minute.
+
+    **Critical Failure** The target is confused. The duration is 1 minute.

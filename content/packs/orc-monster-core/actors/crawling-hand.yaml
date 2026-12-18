@@ -1,0 +1,72 @@
+# generated
+# Monster Core p. 68. Printed statistics; what no member carries is in the description as the printed line.
+id: crawling-hand
+level: -1
+size: tiny
+traits:
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 0
+  intelligence: -4
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 5
+  armorClass: 12
+  fortitude: 2
+  reflex: 5
+  will: 2
+  athletics: 5
+  stealth: 6
+  survival: 2
+speedFeet: 30
+speeds:
+  climb: 30
+maximumHitPoints: 8
+senses:
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 30
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: claw
+  attackModifier: 7
+  reachFeet: 0
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  riders:
+  - crawling-hand-throat-grab
+grants:
+- kind: feature
+  value: crawling-hand-mark-quarry
+- kind: action
+  value: crawling-hand-throat-grab
+presentation:
+  name: Crawling Hand
+  slug: crawling-hand

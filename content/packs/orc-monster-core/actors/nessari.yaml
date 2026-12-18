@@ -1,0 +1,233 @@
+# generated
+# Monster Core p. 92. Printed statistics; what no member carries is in the description as the printed line.
+id: nessari
+level: 20
+size: large
+traits:
+- devil
+- fiend
+- unholy
+attributes:
+  strength: 9
+  dexterity: 8
+  constitution: 9
+  intelligence: 8
+  wisdom: 9
+  charisma: 8
+statistics:
+  perception: 37
+  armorClass: 46
+  fortitude: 37
+  reflex: 32
+  will: 35
+  acrobatics: 34
+  arcana: 32
+  athletics: 33
+  deception: 39
+  diplomacy: 34
+  intimidation: 39
+  religion: 37
+  society: 36
+  stealth: 34
+speedFeet: 35
+speeds:
+  fly: 50
+maximumHitPoints: 335
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 15
+  except:
+  - silver
+- type: piercing
+  value: 15
+  except:
+  - silver
+- type: slashing
+  value: 15
+  except:
+  - silver
+- type: poison
+  value: 15
+weaknesses:
+- trait: holy
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 40
+  effectTraits:
+  - poison
+  - unholy
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - nessari-nessari-venom
+- key: claw
+  attackModifier: 38
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 6
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 36
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - improved-grab
+- key: wing
+  attackModifier: 36
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 6
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: nessari-shape-devils
+- kind: feature
+  value: nessari-commanders-aura
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 20
+    dc: 42
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 10
+        flat: 17
+    dc: 43
+- kind: action
+  value: nessari-fast-swoop
+- kind: action
+  value: nessari-nessari-venom
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-grab
+- kind: feature
+  value: nessari-nessari-venom-exposure
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 42
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: falling-stars
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: manifestation
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: seize-soul
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-decree
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: scrying
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 8
+    uses: constant
+presentation:
+  name: Nessari
+  slug: nessari
+  description: |-
+    **Perception** truesight
+
+    **HP** regeneration 30 (deactivated by holy)
+
+    **Frightful Presence** 20 feet, DC 42
+
+    **Reactive Strike** [reaction] The nessari can make a Reactive Strike when a creature within reach uses a concentrate action, in addition to the usual trigger. The devil can disrupt triggering concentrate actions, and they disrupt actions on any hit, not only a critical hit.
+
+    **Constrict** [one-action] 2d10+17 bludgeoning, DC 43
+
+    **Rituals** DC 42; *diabolic pact*

@@ -1,0 +1,43 @@
+# Player Core p. 235. Athletics against Fortitude DC. The caller chooses where the target moves, up to 10 or 5 feet. Not
+# declared: the size limit, that the target stays within the actor's reach, Repositioning a held target without a free
+# hand, and the target moving the actor on a critical failure, reported to the host as `reposition-critical-failure`.
+id: reposition
+cost:
+  kind: actions
+  amount: 1
+traits:
+- attack
+requirements:
+- kind: freeHands
+  minimum: 1
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: athletics
+  defense: fortitude
+  tag: reposition
+outcomes:
+  criticalSuccess:
+  - kind: move
+    distanceFeet: 10
+  success:
+  - kind: move
+    distanceFeet: 5
+  criticalFailure:
+  - kind: reportInformation
+    topic: reposition-critical-failure
+presentation:
+  name: Reposition
+  slug: reposition
+  description: |-
+    **Requirements** You either have at least one hand free, or you’re grabbing or restraining the target. The target can’t be more than one size larger than you.
+
+    You muscle a creature or object around. Attempt an Athletics check against the target’s Fortitude DC.
+
+    **Critical Success** You move the creature up to 10 feet. It must remain within your reach during this movement, and you can’t move it into or through obstacles.
+
+    **Success** You move the target up to 5 feet. It must remain within your reach during this movement, and you can’t move it into or through obstacles.
+
+    **Critical Failure** The target can move you up to 5 feet as though it successfully Repositioned you.

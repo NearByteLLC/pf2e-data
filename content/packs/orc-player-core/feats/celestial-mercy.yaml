@@ -1,0 +1,28 @@
+# Player Core p. 81. Cleanse affliction as a 4th-rank divine innate spell, twice a day.
+id: celestial-mercy
+level: 13
+traits:
+- nephilim
+prerequisites:
+- kind: trait
+  trait: nephilim
+- kind: any
+  requirements:
+  - kind: feat
+    feat: angelkin
+  - kind: feat
+    feat: lawbringer
+  - kind: feat
+    feat: musetouched
+innateSpells:
+- spell: cleanse-affliction
+  tradition: divine
+  uses: 2
+  heighten:
+    spellRank: 4
+category: ancestry
+presentation:
+  name: Celestial Mercy
+  slug: celestial-mercy
+  description: |-
+    Your celestial powers allow you to remove lesser afflictions with ease. You can cast *cleanse affliction* twice per day as a 4th-rank divine innate spell.

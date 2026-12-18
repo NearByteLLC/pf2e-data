@@ -1,0 +1,26 @@
+# Player Core p. 377. Carried for spell lists, builds, and its stat-block text: the cast reports `athletic-rush` to the
+# host, which runs the spell.
+id: athletic-rush
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- cleric
+- focus
+- manipulate
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: athletic-rush
+presentation:
+  name: Athletic Rush
+  slug: athletic-rush
+  description: |-
+    Your body fills with physical power and skill. You gain a +10-foot status bonus to Speed and a +2 status bonus to Athletics checks. As a part of Casting this Spell, you can use a Stride, Leap, Climb, or Swim action. The spell’s bonuses apply during that action.

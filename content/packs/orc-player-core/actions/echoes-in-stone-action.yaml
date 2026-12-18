@@ -1,0 +1,25 @@
+# Player Core p. 45. Not declared: the requirement to stand on stone or earth, which no requirement kind reads; the host checks it.
+id: echoes-in-stone-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- dwarf
+target:
+  kind: self
+  count: 1
+duration:
+  kind: untilStartOfTurn
+effects:
+- kind: grantSense
+  sense: tremorsense
+  acuity: imprecise
+  rangeFeet: 20
+presentation:
+  name: Echoes in Stone
+  slug: echoes-in-stone-action
+  description: |-
+    **Requirements** You are standing on a stone or earthen surface.
+
+    You pause a moment to attune your senses to the stone around you. Until the start of your next turn, you gain imprecise tremorsense with a range of 20 feet.

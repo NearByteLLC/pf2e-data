@@ -1,0 +1,84 @@
+# generated
+# Monster Core p. 198. Printed statistics; what no member carries is in the description as the printed line.
+id: hobgoblin-soldier
+level: 1
+traits:
+- hobgoblin
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 5
+  reflex: 6
+  will: 5
+  athletics: 6
+  stealth: 6
+speedFeet: 25
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+- key: longsword
+  definition:
+    packId: orc-player-core
+    id: longsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: longsword
+  weapon: longsword
+  attackModifier: 8
+  damageModifier: 3
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 8
+  damageModifier: 0
+grants:
+- kind: feature
+  value: hobgoblin-soldier-formation
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+presentation:
+  name: Hobgoblin Soldier
+  slug: hobgoblin-soldier
+  description: |-
+    **AC** 20 with shield raised
+
+    **Items** shortbow (10 arrows), wooden shield (Hardness 3, HP 12, BT 6)
+
+    **Ranged** [one-action] shortbow +8 (deadly d10, range increment 60 feet, reload 0), **Damage** 1d6 piercing

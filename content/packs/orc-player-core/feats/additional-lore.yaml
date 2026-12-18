@@ -1,0 +1,31 @@
+# Player Core p. 252. The chosen subject is trained, and rises to expert, master, and legendary at 3rd, 7th, and
+# 15th level. Each selection chooses its own subject, and distinctAnswers refuses a subject chosen twice.
+id: additional-lore
+level: 1
+traits:
+- general
+- skill
+choices:
+- name: additionalLoreSubject
+  kind: lore
+  applies: lore
+  distinctAnswers: true
+proficiencyIncreases:
+- level: 3
+  choice: additionalLoreSubject
+  rank: expert
+- level: 7
+  choice: additionalLoreSubject
+  rank: master
+- level: 15
+  choice: additionalLoreSubject
+  rank: legendary
+category: skill
+repeatable: true
+presentation:
+  name: Additional Lore
+  slug: additional-lore
+  description: |-
+    Your knowledge has expanded to encompass a new field. Choose a Lore skill subcategory. You become trained in it. At 3rd, 7th, and 15th levels, you gain an additional skill increase you can apply only to the chosen Lore subcategory.
+
+    **Special** You can select this feat more than once. Each time you must select a new subcategory of Lore and you gain the additional skill increases to that subcategory for the listed levels.

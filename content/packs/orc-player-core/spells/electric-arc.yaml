@@ -1,0 +1,37 @@
+id: electric-arc
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- cantrip
+- concentrate
+- electricity
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  minimum: 1
+  maximum: 2
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 4
+  damageType: electricity
+presentation:
+  name: Electric Arc
+  slug: electric-arc
+  description: |-
+    An arc of lightning leaps from one target to another. Each target takes {{effects.0.damage|2d4}} electricity damage with a basic Reflex save.
+
+    **Heightened (+1)** The damage increases by 1d4.

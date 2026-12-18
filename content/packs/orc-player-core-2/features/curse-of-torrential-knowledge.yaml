@@ -1,0 +1,80 @@
+# Player Core 2 p. 137. Carried as text, with the errata applied (at cursebound 4 the oracle can still cast spells but
+# is stupefied 1) and the status penalty to Perception checks and Will saves equal to the cursebound value declared. Not
+# declared: the loss of speech and of linguistic effects at cursebound 4, and the stupefied 1 there; the host applies
+# them.
+id: curse-of-torrential-knowledge
+level: 1
+traits:
+- curse
+- divine
+- oracle
+effects:
+- kind: modify
+  fact: perception
+  type: status
+  value: -1
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: will
+  type: status
+  value: -1
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 1
+- kind: modify
+  fact: perception
+  type: status
+  value: -2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 2
+- kind: modify
+  fact: will
+  type: status
+  value: -2
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 2
+- kind: modify
+  fact: perception
+  type: status
+  value: -3
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: will
+  type: status
+  value: -3
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 3
+- kind: modify
+  fact: perception
+  type: status
+  value: -4
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 4
+- kind: modify
+  fact: will
+  type: status
+  value: -4
+  when:
+    kind: conditionValue
+    condition: cursebound
+    atLeast: 4
+presentation:
+  name: Curse of Torrential Knowledge
+  slug: curse-of-torrential-knowledge
+  description: |-
+    You have a link to true divine knowledge, but your mortal mind struggles to process and act on what you know. Loose materials around you, such as dust, grains of rice, and droplets of water, slowly shift to form strange runes or faint, indecipherable writing, and you sometimes speak unintelligible truths or statements in unknown languages without realizing it. You take a status penalty to Perception checks and Will saving throws equal to your cursebound value due to the torrential distractions of unasked-for knowledge flooding your mind. If you are cursebound 4, you additionally can’t speak, use linguistic effects, or otherwise communicate with your allies. You can still cast spells, but you’re stupefied 1.

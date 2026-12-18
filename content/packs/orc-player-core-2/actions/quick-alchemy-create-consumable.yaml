@@ -1,0 +1,56 @@
+# Player Core 2 p. 59. The Create Consumable option of Quick Alchemy: it uses up one vial of the pool
+# `versatile-vials` and creates one alchemical consumable of the alchemist’s level or lower, which the host chooses
+# from its formula book (the engine lists every alchemical consumable up to that level and the host answers with one
+# it knows, or none, which spends the vial and creates nothing). The item is infused, held when a hand is free, and
+# lost at the start of the alchemist’s next turn; an activation of it records no duration longer than 10 minutes. The
+# errata clarifies that “remains potent” means the item can be Activated only in that window, and that the 10-minute
+# limit applies to the ongoing effect after it is activated, so a slow-acting affliction can outlast it, which the
+# item’s own activation and the effect duration cap carry as far as the engine reads them. This action is offered to a
+# character without Powerful Alchemy, whose items keep their printed DC. Quick Alchemy is split into this action and
+# Quick Vial, because a program cannot create an item inside a choice. Not declared: holding or wearing an alchemist’s
+# toolkit (a worn kit is used with one hand, a held one with two), and the formula book, which the host keeps.
+id: quick-alchemy-create-consumable
+cost:
+  kind: actions
+  amount: 1
+traits:
+- alchemist
+- manipulate
+requirements:
+- kind: freeHands
+  minimum: 1
+- kind: resource
+  resource: versatile-vials
+  minimum: 1
+- kind: not
+  requirement:
+    kind: feat
+    feat: powerful-alchemy
+effects:
+- kind: createItem
+  labels:
+  - alchemical
+  - consumable
+  maximumLevel:
+    of: level
+    minimum: 0
+  expiry: untilStartOfTurn
+  placement: held
+  mark: infused
+  effectDurationCap:
+    kind: minutes
+    amount: 10
+- kind: modify
+  fact: resource
+  key: versatile-vials
+  type: untyped
+  value: -1
+presentation:
+  name: 'Quick Alchemy: Create Consumable'
+  slug: quick-alchemy-create-consumable
+  description: |-
+    **Requirements** You’re either holding or wearing an alchemist’s toolkit (*Player Core* 287) and you have a free hand.
+
+    You can either use up a versatile vial to make another alchemical consumable at a moment’s notice or create an especially short-lived versatile vial. Any effect created by an item made with Quick Alchemy that would have a duration longer than 10 minutes lasts for 10 minutes instead.
+
+    - **Create Consumable** You expend one of your versatile vials to create a single alchemical consumable item of your level or lower that’s in your formula book. You don’t have to spend the normal monetary cost in alchemical raw materials or need to attempt a Crafting check. This item has the infused trait, but it remains potent only until the start of your next turn. (As normal, you need only one formula for an item to create any level of that item.)

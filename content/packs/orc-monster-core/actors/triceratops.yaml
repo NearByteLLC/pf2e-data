@@ -1,0 +1,65 @@
+# generated
+# Monster Core p. 100. Printed statistics; what no member carries is in the description as the printed line.
+id: triceratops
+level: 8
+size: huge
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 7
+  dexterity: 0
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 18
+  reflex: 12
+  will: 14
+  athletics: 21
+speedFeet: 30
+maximumHitPoints: 140
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: horns
+  attackModifier: 19
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  riders:
+  - knockdown
+- key: foot
+  attackModifier: 19
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+grants:
+- kind: action
+  value: triceratops-frill-defense
+- kind: action
+  value: triceratops-lumbering-charge
+- kind: action
+  value: trample
+- kind: feature
+  value: triceratops-vicious-gore
+- kind: action
+  value: knockdown
+presentation:
+  name: Triceratops
+  slug: triceratops
+  description: |-
+    **Trample** [three-actions] Large or smaller, foot, DC 26

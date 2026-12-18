@@ -1,0 +1,407 @@
+# Player Core p. 168. A follow-up to a Strike that hit an off-guard creature and dealt damage: the rogue chooses one
+# debilitation, which lasts until the end of the rogue's next turn, and a new debilitation ends the previous one. The
+# feats that add debilitations (pp. 175-176) each gate their options here: no reactions and no flanking (Tactical), no
+# flanking and no bonus from a raised shield or from lesser or standard cover (Methodical), and after a critical hit a
+# Fortitude save against the class DC (Critical Debilitation). With Double Debilitation the rogue chooses a second,
+# different one. Precise Debilitations' precision option records only the answer; the feat's Strike damage reads it from
+# the effect. Not declared: Critical Debilitation as a second debilitation.
+id: debilitating-strike-action
+cost:
+  kind: free
+traits:
+- rogue
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventAttack
+      strike: true
+    - kind: eventTargetOffGuard
+      is: true
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: untilEndOfNextTurn
+exclusiveGroup: debilitation
+effects:
+- kind: choice
+  choice: debilitation
+  options:
+  - id: speed
+    effects:
+    - kind: modify
+      fact: speed
+      key: all
+      type: status
+      value: -10
+  - id: enfeebled
+    effects:
+    - kind: applyCondition
+      condition: enfeebled
+      value: 1
+  - id: bleed
+    when:
+      kind: feat
+      feat: bloody-debilitation
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 3
+        sides: 6
+      damageType: bleed
+  - id: precision
+    when:
+      kind: feat
+      feat: precise-debilitations
+    effects:
+    - kind: reportInformation
+      topic: precise-debilitation
+  - id: off-guard
+    when:
+      kind: feat
+      feat: precise-debilitations
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+  - id: clumsy
+    when:
+      kind: feat
+      feat: vicious-debilitations
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+  - id: weakness-bludgeoning
+    when:
+      kind: feat
+      feat: vicious-debilitations
+    effects:
+    - kind: modify
+      fact: weakness
+      key: bludgeoning
+      mode: atLeast
+      value: 5
+  - id: weakness-piercing
+    when:
+      kind: feat
+      feat: vicious-debilitations
+    effects:
+    - kind: modify
+      fact: weakness
+      key: piercing
+      mode: atLeast
+      value: 5
+  - id: weakness-slashing
+    when:
+      kind: feat
+      feat: vicious-debilitations
+    effects:
+    - kind: modify
+      fact: weakness
+      key: slashing
+      mode: atLeast
+      value: 5
+  - id: no-reactions
+    when:
+      kind: feat
+      feat: tactical-debilitations
+    effects:
+    - kind: modify
+      fact: cannotReact
+  - id: no-flanking
+    when:
+      kind: any
+      requirements:
+      - kind: feat
+        feat: tactical-debilitations
+      - kind: feat
+        feat: methodical-debilitations
+    effects:
+    - kind: modify
+      fact: cannotFlank
+  - id: no-shield-or-cover
+    when:
+      kind: feat
+      feat: methodical-debilitations
+    effects:
+    - kind: modify
+      fact: shieldBonusDenied
+    - kind: modify
+      fact: coverBonus
+      key: lesser
+      type: circumstance
+      value: -1
+    - kind: modify
+      fact: coverBonus
+      key: standard
+      type: circumstance
+      value: -2
+  - id: critical
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: critical-debilitation
+      - kind: eventDegree
+        in:
+        - criticalSuccess
+    effects:
+    - kind: reportInformation
+      topic: critical-debilitation
+- kind: when
+  when:
+    kind: answered
+    choice: debilitation
+    is: critical
+  effects:
+  - kind: requestSave
+    defense: fortitude
+    classDc: true
+    criticalSuccess:
+      noEffect: true
+    success:
+    - kind: applyCondition
+      condition: slowed
+      value: 1
+    failure:
+    - kind: applyCondition
+      condition: slowed
+      value: 2
+    criticalFailure:
+    - kind: applyCondition
+      condition: paralyzed
+- kind: choice
+  choice: secondDebilitation
+  options:
+  - id: speed
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: speed
+    effects:
+    - kind: modify
+      fact: speed
+      key: all
+      type: status
+      value: -10
+  - id: enfeebled
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: enfeebled
+    effects:
+    - kind: applyCondition
+      condition: enfeebled
+      value: 1
+  - id: bleed
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: bleed
+      - kind: feat
+        feat: bloody-debilitation
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 3
+        sides: 6
+      damageType: bleed
+  - id: precision
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: precision
+      - kind: feat
+        feat: precise-debilitations
+    effects:
+    - kind: reportInformation
+      topic: precise-debilitation
+  - id: off-guard
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: off-guard
+      - kind: feat
+        feat: precise-debilitations
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+  - id: clumsy
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: clumsy
+      - kind: feat
+        feat: vicious-debilitations
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+  - id: weakness-bludgeoning
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: weakness-bludgeoning
+      - kind: feat
+        feat: vicious-debilitations
+    effects:
+    - kind: modify
+      fact: weakness
+      key: bludgeoning
+      mode: atLeast
+      value: 5
+  - id: weakness-piercing
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: weakness-piercing
+      - kind: feat
+        feat: vicious-debilitations
+    effects:
+    - kind: modify
+      fact: weakness
+      key: piercing
+      mode: atLeast
+      value: 5
+  - id: weakness-slashing
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: weakness-slashing
+      - kind: feat
+        feat: vicious-debilitations
+    effects:
+    - kind: modify
+      fact: weakness
+      key: slashing
+      mode: atLeast
+      value: 5
+  - id: no-reactions
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: no-reactions
+      - kind: feat
+        feat: tactical-debilitations
+    effects:
+    - kind: modify
+      fact: cannotReact
+  - id: no-flanking
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: no-flanking
+      - kind: any
+        requirements:
+        - kind: feat
+          feat: tactical-debilitations
+        - kind: feat
+          feat: methodical-debilitations
+    effects:
+    - kind: modify
+      fact: cannotFlank
+  - id: no-shield-or-cover
+    when:
+      kind: all
+      requirements:
+      - kind: feat
+        feat: double-debilitation
+      - kind: not
+        requirement:
+          kind: answered
+          choice: debilitation
+          is: no-shield-or-cover
+      - kind: feat
+        feat: methodical-debilitations
+    effects:
+    - kind: modify
+      fact: shieldBonusDenied
+    - kind: modify
+      fact: coverBonus
+      key: lesser
+      type: circumstance
+      value: -1
+    - kind: modify
+      fact: coverBonus
+      key: standard
+      type: circumstance
+      value: -2
+presentation:
+  name: Debilitating Strike
+  slug: debilitating-strike-action
+  description: |-
+    **Trigger** Your Strike hits an off-guard creature and deals damage.
+
+    You apply one of the following debilitations, which lasts until the end of your next turn.
+
+    - **Debilitation** The target takes a –10-foot status penalty to its Speeds.
+    - **Debilitation** The target becomes enfeebled 1.

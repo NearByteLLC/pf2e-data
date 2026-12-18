@@ -1,0 +1,32 @@
+# Player Core p. 370. Cast as a free action. Carried for spell lists, builds, and its stat-block text: the cast reports
+# `fortissimo-composition-spell` to the host, which runs the spell.
+id: fortissimo-composition-spell
+rank: 4
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- bard
+- concentrate
+- focus
+- spellshape
+cast:
+  cost:
+    kind: free
+effects:
+- kind: reportInformation
+  topic: fortissimo-composition-spell
+presentation:
+  name: Fortissimo Composition
+  slug: fortissimo-composition-spell
+  description: |-
+    **Muse** maestro
+
+    You call upon your muse to greatly increase the benefits you provide with your *courageous anthem, rallying anthem*, or *song of strength* composition. If your next action is to cast one of these compositions, attempt a Performance check. The DC is usually the highest Will DC of the composition’s targets, but the GM can assign a different DC based on the circumstances. The effect of your composition depends on the result of your check.
+
+    **Critical Success** The status bonus from your composition increases to +3.
+
+    **Success** The status bonus from your composition increases to +2.
+
+    **Failure** Your composition provides only its normal bonus of +1, but you don’t spend the Focus Point for casting this spell.

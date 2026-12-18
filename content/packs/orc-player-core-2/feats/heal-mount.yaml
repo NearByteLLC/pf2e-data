@@ -1,0 +1,21 @@
+# Player Core 2 p. 97. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the prerequisite *lay on hands*.
+id: heal-mount
+level: 8
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+- kind: feat
+  feat: faithful-steed
+category: class
+presentation:
+  name: Heal Mount
+  slug: heal-mount
+  description: |-
+    Your devotion to your mount manifests as a surge of vital energy. When you cast *lay on hands* on your mount, instead of the normal amount, the spell restores 10 Hit Points, plus 10 for each heightened rank.

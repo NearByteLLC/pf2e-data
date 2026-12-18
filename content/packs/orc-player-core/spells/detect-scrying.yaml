@@ -1,0 +1,31 @@
+# Player Core p. 324. Carried for spell lists, builds, and its stat-block text: the cast reports `detect-scrying` to the
+# host, which runs the spell.
+id: detect-scrying
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- uncommon
+- concentrate
+- detection
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 30
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: detect-scrying
+presentation:
+  name: Detect Scrying
+  slug: detect-scrying
+  description: |-
+    By reading trace auras, you detect the presence of scrying effects in the area. If *detect scrying* is higher rank than a scrying effect, you gain a glimpse of the scrying creature and learn its approximate distance and direction.
+
+    **Heightened (6th)** The duration is until your next daily preparations.

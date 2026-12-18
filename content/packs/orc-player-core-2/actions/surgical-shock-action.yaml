@@ -1,0 +1,68 @@
+# Player Core 2 p. 112. Medicine against the target's Fortitude DC: clumsy or stupefied at the severity the result
+# gives, until the end of the investigator's next turn. Not declared: that the target is within reach; the 1 hour
+# immunity after a critical success; the circumstance bonus to the next attack action against the target on a failure;
+# and the reactions a critical failure triggers as a manipulate action.
+id: surgical-shock-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- attack
+- investigator
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: medicine
+  defense: fortitude
+outcomes:
+  criticalSuccess:
+  - kind: choice
+    choice: surgicalShockCriticalSuccess
+    options:
+    - id: clumsy
+      effects:
+      - kind: applyCondition
+        condition: clumsy
+        value: 3
+        duration:
+          kind: untilEndOfNextTurn
+    - id: stupefied
+      effects:
+      - kind: applyCondition
+        condition: stupefied
+        value: 3
+        duration:
+          kind: untilEndOfNextTurn
+  success:
+  - kind: choice
+    choice: surgicalShockSuccess
+    options:
+    - id: clumsy
+      effects:
+      - kind: applyCondition
+        condition: clumsy
+        value: 2
+        duration:
+          kind: untilEndOfNextTurn
+    - id: stupefied
+      effects:
+      - kind: applyCondition
+        condition: stupefied
+        value: 2
+        duration:
+          kind: untilEndOfNextTurn
+presentation:
+  name: Surgical Shock
+  slug: surgical-shock-action
+  description: |-
+    With a few well-placed jabs with your fist or weapon, you render your opponent disoriented or ungainly. Attempt a Medicine check against the Fortitude DC of a target within your reach. The result of your check determines the severity of the condition you inflict.
+
+    **Critical Success** The target is either clumsy 3 or stupefied 3 until the end of your next turn. The target is then immune to Surgical Shock for 1 hour.
+
+    **Success** As critical success, but the target is either clumsy 2 or stupefied 2.
+
+    **Failure** The target is minorly inconvenienced. You gain a +1 circumstance bonus to the next attack action you attempt against it before the end of your turn.
+
+    **Critical Failure** The target is unaffected and you overextend yourself, triggering reactions as if you had used a manipulate action.

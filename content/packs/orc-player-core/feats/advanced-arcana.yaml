@@ -1,0 +1,30 @@
+# Player Core p. 223. Grants a wizard feat of at most half the level at which this feat is taken, and the feat's level
+# prerequisites read that halved level; each selection grants another.
+id: advanced-arcana
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-arcana
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  prerequisiteLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - wizard
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Arcana
+  slug: advanced-arcana
+  description: |-
+    You gain one wizard feat. For the purpose of meeting its prerequisites, your wizard level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another wizard feat.

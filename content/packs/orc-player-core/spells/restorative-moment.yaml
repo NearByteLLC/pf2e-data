@@ -1,0 +1,34 @@
+# Player Core p. 385. Carried for spell lists, builds, and its stat-block text: the cast reports `restorative-moment` to
+# the host, which runs the spell.
+id: restorative-moment
+rank: 5
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- hex
+- manipulate
+- witch
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: restorative-moment
+presentation:
+  name: Restorative Moment
+  slug: restorative-moment
+  description: |-
+    **Lesson** renewal
+
+    Your patron weaves the threads of time around the target, giving them some of the benefits of a day’s passage. The target decreases the values of any doomed and drained conditions it has by 1 and can immediately attempt one saving throw against each affliction it has with a stage length of 1 day or less. The target is then temporarily immune for 1 day.

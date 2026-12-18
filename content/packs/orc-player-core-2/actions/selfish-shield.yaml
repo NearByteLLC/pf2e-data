@@ -1,0 +1,91 @@
+# Player Core 2 p. 91. The Desecration champion's reaction. Declares the resistance to all damage against the triggering
+# damage, 2 + half the level (the engine's pending resistance, ADR 0317), offered when an enemy in the champion's aura
+# (`withinAura` on the champion's aura, so Expand Aura widens it) damages the character; the relentless benefit (the
+# Charisma modifier plus half the level, which only exceeds the base resistance when the Charisma modifier is +3 or
+# greater, and the higher resistance is the one that applies; gated on the relentless reaction by the modifier's own
+# `when`); the extra spirit damage on the character's Strikes against the triggering creature until the end of the
+# character's next turn (an empty `lasting` block marks the enemy as the one this reaction was used against, ADR 0321,
+# and the Desecration cause's `grantStrikeDamage` reads that mark with `targetEffect`); and the exalted benefit on the
+# triggering enemy: a -1 status penalty to its attack rolls against the character until the start of the character's next
+# turn (a `when` branch on the character's exalted reaction that holds a `lasting` block on the creature that dealt the
+# damage, whose `modify` is read only against the character with `targetIsCreator`). Not declared: the exalted penalty on
+# each other enemy in the champion's aura (a reaction's program has one target), and that the damage the extra Strike
+# damage deals gains the holy or unholy trait.
+id: selfish-shield
+cost:
+  kind: reaction
+traits:
+- champion
+- divine
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: enemy
+    - kind: withinAura
+      aura: champions-aura
+      creature: eventSource
+target:
+  kind: self
+  count: 1
+effects:
+- kind: modify
+  fact: resistance
+  key: all
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    plus: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: all
+  mode: atLeast
+  value:
+    sum:
+    - of: level
+      every: 2
+    - attribute: charisma
+    minimum: 1
+  when:
+    kind: feat
+    feat: relentless-reaction
+- kind: lasting
+  recipient: eventSource
+  duration:
+    kind: untilEndOfNextTurn
+  effects: []
+- kind: when
+  subject: actor
+  when:
+    kind: feat
+    feat: exalted-reaction
+  effects:
+  - kind: lasting
+    recipient: eventSource
+    duration:
+      kind: untilStartOfTurn
+    effects:
+    - kind: modify
+      fact: attack
+      type: status
+      value: -1
+      when:
+        kind: targetIsCreator
+presentation:
+  name: Selfish Shield
+  slug: selfish-shield
+  description: |-
+    **Trigger** An enemy in your champion’s aura damages you
+
+    Your self-interest keeps you safe. You gain resistance against the triggering damage equal to 2 + half your level, regardless of damage type.
+
+    In addition, your Strikes against the triggering creature deal 1 extra spirit damage until the end of your next turn. This extra damage increases to 2 at 9th level and 3 at 16th level.
+
+    **Relentless Reaction (9th)** If your Charisma modifier is +3 or greater, your resistance against the triggering damage equals your Charisma modifier + half your level.
+
+    **Exalted Reaction (11th)** Each enemy in your champion’s aura takes a –1 status penalty to attack rolls against you until the start of your next turn.

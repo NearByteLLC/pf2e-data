@@ -1,0 +1,87 @@
+# Player Core 2 p. 153. Teaches the blood magic effect Propelling Sorcery, whose self choice (a free Step) is granted
+# as the action `blood-magic-propelling-<bloodline>` for each bloodline, because each is offered after Casting a Spell
+# that is one of that bloodline's sorcerous gifts cast from a spell slot or one of its bloodline spells cast with a
+# Focus Point. Not declared: the other choice, moving a target 5 feet in a direction of the sorcerer's choice (a
+# triggered program cannot ask for a direction); the effect for the elemental bloodline (a feat's grant cannot read
+# the elemental influence the class option asks for, and the six influences have different gift spells); that the
+# choice is made before the spell resolves.
+id: propelling-sorcery
+level: 2
+traits:
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+grants:
+- kind: action
+  value: blood-magic-propelling-aberrant
+  when:
+    kind: classOption
+    classOption: aberrant-bloodline
+- kind: action
+  value: blood-magic-propelling-angelic
+  when:
+    kind: classOption
+    classOption: angelic-bloodline
+- kind: action
+  value: blood-magic-propelling-demonic
+  when:
+    kind: classOption
+    classOption: demonic-bloodline
+- kind: action
+  value: blood-magic-propelling-diabolic
+  when:
+    kind: classOption
+    classOption: diabolic-bloodline
+- kind: action
+  value: blood-magic-propelling-fey
+  when:
+    kind: classOption
+    classOption: fey-bloodline
+- kind: action
+  value: blood-magic-propelling-imperial
+  when:
+    kind: classOption
+    classOption: imperial-bloodline
+- kind: action
+  value: blood-magic-propelling-undead
+  when:
+    kind: classOption
+    classOption: undead-bloodline
+- kind: action
+  value: blood-magic-propelling-draconic-arcane
+  when:
+    kind: classOption
+    classOption: draconic-bloodline-arcane
+- kind: action
+  value: blood-magic-propelling-draconic-divine
+  when:
+    kind: classOption
+    classOption: draconic-bloodline-divine
+- kind: action
+  value: blood-magic-propelling-draconic-occult
+  when:
+    kind: classOption
+    classOption: draconic-bloodline-occult
+- kind: action
+  value: blood-magic-propelling-draconic-primal
+  when:
+    kind: classOption
+    classOption: draconic-bloodline-primal
+- kind: action
+  value: blood-magic-propelling-hag
+  when:
+    kind: classOption
+    classOption: hag-bloodline
+category: class
+presentation:
+  name: Propelling Sorcery
+  slug: propelling-sorcery
+  description: |-
+    The force of your magic can be used to propel yourself or another. You know the following blood magic effect.
+
+    **Blood Magic—Propelling Sorcery** You channel your magic outward into a rush of movement. Either you Step as a free action or move the target 5 feet in a direction of your choice.

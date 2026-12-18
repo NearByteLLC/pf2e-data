@@ -1,0 +1,130 @@
+# Player Core 2 p. 167. Two melee Strikes with agile or finesse weapons or unarmed attacks, one with each weapon (the
+# second step must use the other hand), each against a different foe and each a finisher Strike with the precision dice.
+# The second takes a –2 penalty when its weapon is not agile; both use the multiple attack penalty in force when the
+# action began, and the action counts as two attacks. The action is usable only while the swashbuckler has panache, and as
+# a finisher it ends panache (every panache effect, by its exclusive group) and withholds every action with the attack
+# trait until the end of the turn. Its Strike deals the finisher’s precision dice (2d6, and 3d6, 4d6, 5d6, and 6d6 at 5th,
+# 9th, 13th, and 17th level) in the weapon’s damage type, doubled on a critical hit, in place of Precise Strike’s flat
+# damage, which the referenced `finisher-underway` keeps off the Strike. Not declared: the requirement that the two
+# weapons are melee weapons held one in each hand beyond what the second step’s hand rule enforces (an unarmed attack is
+# not a second weapon here, since both steps read a wielded weapon).
+id: dual-finisher-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- finisher
+- swashbuckler
+target:
+  kind: enemy
+  count: 2
+requirements:
+- kind: activeEffect
+  group: panache
+duration:
+  kind: untilEndOfTurn
+withholds:
+  traits:
+  - attack
+afterSteps:
+- kind: removeEffect
+  group: panache
+- kind: removeEffect
+  source: finisher-underway#lasting#0
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: finisher-underway
+  - kind: strike
+    select:
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeSource
+          is: weapon
+        - kind: any
+          requirements:
+          - kind: strikeTrait
+            is: agile
+          - kind: strikeTrait
+            is: finesse
+    mode: melee
+    targets:
+      kind: chosen
+    additionalDamage:
+      dice:
+        of: level
+        steps:
+        - from: 1
+          value: 2
+        - from: 5
+          value: 3
+        - from: 9
+          value: 4
+        - from: 13
+          value: 5
+        - from: 17
+          value: 6
+        otherwise: 2
+      sides: 6
+      category: precision
+    penalty:
+      kind: snapshot
+  - kind: strike
+    select:
+      where:
+        kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: strikeSource
+          is: weapon
+        - kind: any
+          requirements:
+          - kind: strikeTrait
+            is: agile
+          - kind: strikeTrait
+            is: finesse
+    mode: melee
+    targets:
+      kind: differentFromStep
+      step: 2
+    hands:
+      kind: differentFromStep
+      step: 2
+    attackModifiers:
+    - value: -2
+      when:
+        kind: not
+        requirement:
+          kind: strikeTrait
+          is: agile
+    additionalDamage:
+      dice:
+        of: level
+        steps:
+        - from: 1
+          value: 2
+        - from: 5
+          value: 3
+        - from: 9
+          value: 4
+        - from: 13
+          value: 5
+        - from: 17
+          value: 6
+        otherwise: 2
+      sides: 6
+      category: precision
+    penalty:
+      kind: snapshot
+presentation:
+  name: Dual Finisher
+  slug: dual-finisher-action
+  description: |-
+    **Requirements** You wield two melee weapons, one in each hand.
+
+    You split your attacks. Make two melee Strikes, one with each required weapon, each against a different foe. If the second Strike is made with a non-agile weapon, it takes a –2 penalty. Increase your multiple attack penalty only after attempting both Strikes.

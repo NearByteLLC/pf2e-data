@@ -1,0 +1,34 @@
+id: fireball
+rank: 3
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- fire
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 500
+area:
+  kind: burst
+  sizeFeet: 20
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+    sides: 6
+  damageType: fire
+presentation:
+  name: Fireball
+  slug: fireball
+  description: |-
+    A roaring blast of fire detonates at a spot you designate, dealing {{effects.0.damage|6d6}} fire damage.
+
+    **Heightened (+1)** The damage increases by 2d6.

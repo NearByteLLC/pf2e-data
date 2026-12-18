@@ -1,0 +1,59 @@
+# Player Core p. 174. A Strike that would deal sneak attack damage if the target were off-guard deals 1d6 precision
+# damage to a target that is not, 2d6 at 14th level. The strike test repeats the Sneak Attack feature's; a ruffian's
+# wider weapon list is not covered.
+id: sly-striker
+level: 8
+traits:
+- rogue
+effects:
+- kind: grantStrikeDamage
+  dice:
+    count:
+      of: level
+      steps:
+      - from: 14
+        value: 2
+      otherwise: 1
+    sides: 6
+  category: precision
+  where:
+    kind: all
+    requirements:
+    - kind: strikeTargetOffGuard
+      is: false
+    - kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: strikeMode
+          is: melee
+        - kind: any
+          requirements:
+          - kind: strikeTrait
+            is: agile
+          - kind: strikeTrait
+            is: finesse
+      - kind: all
+        requirements:
+        - kind: strikeMode
+          is: ranged
+        - kind: strikeThrown
+          is: false
+      - kind: all
+        requirements:
+        - kind: strikeThrown
+          is: true
+        - kind: any
+          requirements:
+          - kind: strikeTrait
+            is: agile
+          - kind: strikeTrait
+            is: finesse
+category: class
+presentation:
+  name: Sly Striker
+  slug: sly-striker
+  description: |-
+    Your attacks deal more damage, even against creatures that aren’t off-guard. When you succeed or critically succeed at a Strike against a creature that isn’t off-guard, you also deal 1d6 precision damage. This applies only if you’re using a weapon or unarmed attack you could deal sneak attack damage with.
+
+    At 14th level, if you would normally deal 3d6 or more sneak attack damage to off-guard creatures, you deal 2d6 precision damage to creatures that aren’t off-guard.

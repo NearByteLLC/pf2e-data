@@ -1,0 +1,36 @@
+# Player Core p. 220. Trains Survival (another skill if already trained, by the overlap rule) and the ranger class DC,
+# and grants the Hunt Prey action. Refused to a ranger. Not declared: spell training once a warden spell is gained.
+id: ranger-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: ranger
+- kind: attribute
+  attribute: dexterity
+  minimum: 2
+grants:
+- kind: proficiency
+  value: survival
+- kind: action
+  value: hunt-prey-action
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: ranger
+  rank: trained
+category: archetype
+presentation:
+  name: Ranger Dedication
+  slug: ranger-dedication
+  description: |-
+    You become trained in Survival; if you were already trained in Survival, you instead become trained in another skill of your choice. You become trained in ranger class DC.
+
+    If you gain a warden spell through this archetype, you become trained in spell attacks and spell DCs. Your spellcasting attribute is Wisdom.
+
+    You can use the Hunt Prey action.

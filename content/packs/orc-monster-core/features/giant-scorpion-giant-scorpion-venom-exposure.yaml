@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 298. Giant Scorpion: exposes a creature its Strike damages.
+id: giant-scorpion-giant-scorpion-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: giant-scorpion-giant-scorpion-venom
+effects:
+- kind: applyAffliction
+  affliction: giant-scorpion-giant-scorpion-venom-affliction
+  recipient: target
+presentation:
+  name: Giant Scorpion Venom
+  slug: giant-scorpion-giant-scorpion-venom-exposure

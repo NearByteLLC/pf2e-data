@@ -1,0 +1,24 @@
+# Player Core p. 344. Carried for spell lists, builds, and its stat-block text: the cast reports `mindlink` to the host,
+# which runs the spell.
+id: mindlink
+rank: 1
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+effects:
+- kind: reportInformation
+  topic: mindlink
+presentation:
+  name: Mindlink
+  slug: mindlink
+  description: |-
+    **Range** touch; **Targets** 1 willing creature
+
+    You link your mind to the target’s mind and mentally impart to that target an amount of information in an instant that could otherwise be communicated in 10 minutes.

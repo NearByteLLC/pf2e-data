@@ -1,0 +1,31 @@
+# Player Core 2 p. 252. Carried for spell lists, builds, and its stat-block text: the cast reports `spirit-sense` to the
+# host, which runs the spell.
+id: spirit-sense
+rank: 2
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- detection
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 30
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: spirit-sense
+presentation:
+  name: Spirit Sense
+  slug: spirit-sense
+  description: |-
+    You open your mind to the metaphysical, enabling you to sense nearby spirits. Even if you aren’t Searching, you get a check to find haunts and spirits in the area. You gain a +1 status bonus to the following checks regarding haunts or spirits: Perception checks to Seek, attempts to Recall Knowledge, skill checks to determine the reason for their existence, and skill checks to disable a haunt. You also gain a +1 status bonus to AC and saving throws against haunts and spirits.
+
+    **Heightened (6th)** The spell’s duration lasts until the next time you make your daily preparations.

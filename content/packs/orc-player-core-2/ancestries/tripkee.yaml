@@ -1,0 +1,56 @@
+# Player Core 2 p. 37. Uncommon. The printed language list also offers the language of water elementals, which has a
+# setting slot and is left out, since a language choice takes language definitions. Natural Climber is a +2 circumstance
+# bonus to Climb checks.
+id: tripkee
+traits:
+- tripkee
+- humanoid
+creatureTraits:
+- tripkee
+- humanoid
+hitPoints: 6
+size: small
+speedFeet: 25
+boosts:
+- dexterity
+- wisdom
+flaws:
+- strength
+languages:
+- common
+- tripkee-language
+choices:
+- name: tripkeeFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: tripkeeLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - boggard-language
+  - chthonian
+  - draconic
+  - elven
+  - fey
+  - iruxi-language
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+  when:
+    kind: useCheckTag
+    is: climb
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Tripkee
+  slug: tripkee

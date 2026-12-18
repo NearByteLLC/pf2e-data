@@ -1,0 +1,36 @@
+# Player Core p. 48. The listed martial weapons count as simple. The elf weapons count as simple too.
+# Access to uncommon elf weapons and the 5th-level critical specialization are not declared.
+id: elven-weapon-familiarity
+level: 1
+traits:
+- elf
+prerequisites:
+- kind: trait
+  trait: elf
+grants:
+- kind: weaponAsCategory
+  value: longbow
+  as: simple
+- kind: weaponAsCategory
+  value: shortbow
+  as: simple
+- kind: weaponAsCategory
+  value: rapier
+  as: simple
+- kind: weaponAsCategory
+  value: composite-longbow
+  as: simple
+- kind: weaponAsCategory
+  value: composite-shortbow
+  as: simple
+- kind: weaponAsCategory
+  value: elven-curve-blade
+  as: simple
+category: ancestry
+presentation:
+  name: Elven Weapon Familiarity
+  slug: elven-weapon-familiarity
+  description: |-
+    You favor bows and other elegant weapons. You gain access to all uncommon weapons with the elf trait. You have familiarity with weapons with the elf trait plus longbows, composite longbows, rapiers, shortbows, and composite shortbows—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons and any that are advanced weapons as martial weapons.
+
+    At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.

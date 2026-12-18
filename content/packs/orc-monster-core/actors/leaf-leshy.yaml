@@ -1,0 +1,92 @@
+# generated
+# Monster Core p. 216. Printed statistics; what no member carries is in the description as the printed line.
+id: leaf-leshy
+level: 0
+size: small
+traits:
+- leshy
+- plant
+attributes:
+  strength: -1
+  dexterity: 2
+  constitution: 2
+  intelligence: -2
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 4
+  armorClass: 18
+  fortitude: 6
+  reflex: 6
+  will: 4
+  acrobatics: 4
+  nature: 4
+  stealth: 4
+speedFeet: 25
+maximumHitPoints: 15
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: longspear
+  definition:
+    packId: orc-player-core
+    id: longspear
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+strikes:
+- key: longspear
+  weapon: longspear
+  attackModifier: 3
+  damageModifier: -1
+- key: seedpod
+  attackModifier: 6
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+  riders:
+  - leaf-leshy-deafening-blow
+grants:
+- kind: feature
+  value: leaf-leshy-verdant-burst
+- kind: action
+  value: leaf-leshy-change-shape
+- kind: action
+  value: leaf-leshy-deafening-blow
+- kind: action
+  value: leaf-leshy-glide
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 14
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 3
+    uses: constant
+presentation:
+  name: Leaf Leshy
+  slug: leaf-leshy
+  description: |-
+    **Languages** *speak with plants* (trees only)
+
+    **HP** Weaknesses fire 2
+
+    **Speed** Glide
+
+    **Ranged** [one-action] seedpod +6 (range increment 30 feet), **Damage** 1d6 bludgeoning plus deafening blow
+
+    **Primal Innate Spells** *speak with plants* (trees only)

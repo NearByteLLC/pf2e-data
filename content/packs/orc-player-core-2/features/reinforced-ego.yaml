@@ -1,0 +1,25 @@
+# Player Core 2 p. 162. The proficiency increase is the class’s 17th-level row.
+id: reinforced-ego
+level: 17
+traits:
+- swashbuckler
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Reinforced Ego
+  slug: reinforced-ego
+  description: |-
+    You’ve steeled your mind with resolve. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.

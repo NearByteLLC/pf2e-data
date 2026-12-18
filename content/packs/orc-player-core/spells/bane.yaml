@@ -1,0 +1,32 @@
+# Player Core p. 317. Carried for spell lists, builds, and its stat-block text: the cast reports `bane` to the host,
+# which runs the spell.
+id: bane
+rank: 1
+traditions:
+- divine
+- occult
+traits:
+- aura
+- concentrate
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 10
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: bane
+presentation:
+  name: Bane
+  slug: bane
+  description: |-
+    You fill the minds of your enemies with doubt. Enemies in the area must succeed at a Will save or take a –1 status penalty to attack rolls as long as they are in the area. Once per round on subsequent turns, you can Sustain the spell to increase the emanation’s radius by 10 feet and force enemies in the area that weren’t yet affected to attempt another saving throw. *Bane* can counteract *bless*.

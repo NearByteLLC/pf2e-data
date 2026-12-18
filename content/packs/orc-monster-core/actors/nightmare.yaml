@@ -1,0 +1,91 @@
+# generated
+# Monster Core p. 238. Printed statistics; what no member carries is in the description as the printed line.
+id: nightmare
+level: 6
+size: large
+traits:
+- beast
+- fiend
+- unholy
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 3
+  intelligence: 1
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 15
+  reflex: 15
+  will: 12
+  acrobatics: 13
+  athletics: 16
+  intimidation: 14
+  survival: 12
+speedFeet: 40
+speeds:
+  fly: 90
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- chthonian
+- daemonic
+- diabolic
+resistances:
+- type: fire
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 16
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+- key: hoof
+  attackModifier: 16
+  effectTraits:
+  - fire
+  - unholy
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 8
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: nightmare-smoke
+- kind: action
+  value: nightmare-flaming-gallop
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+presentation:
+  name: Nightmare
+  slug: nightmare
+  description: |-
+    **Divine Innate Spells** *interplanar teleport* (self and rider only)

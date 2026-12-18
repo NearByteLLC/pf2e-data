@@ -1,0 +1,24 @@
+# Player Core p. 352. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `read-omens` to the host, which runs the spell.
+id: read-omens
+rank: 4
+traditions:
+- divine
+- occult
+traits:
+- uncommon
+- concentrate
+- manipulate
+- prediction
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+effects:
+- kind: reportInformation
+  topic: read-omens
+presentation:
+  name: Read Omens
+  slug: read-omens
+  description: |-
+    You peek into the future. Choose a particular goal or activity you plan to engage in within 1 week, or an event you expect might happen within 1 week. You learn a cryptic clue or piece of advice that could help with the chosen event, often in the form of a rhyme or omen.

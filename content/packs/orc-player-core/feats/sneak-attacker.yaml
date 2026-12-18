@@ -1,0 +1,43 @@
+# Player Core p. 221. Sneak attack at reduced strength: one precision die on the Strikes Sneak Attack covers, a d4
+# that becomes a d6 at 6th level, with no further dice.
+id: sneak-attacker
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: rogue-dedication
+effects:
+- kind: grantStrikeDamage
+  dice:
+    count: 1
+    sides:
+      of: level
+      steps:
+      - from: 6
+        value: 6
+      otherwise: 4
+  category: precision
+  where:
+    kind: all
+    requirements:
+    - kind: strikeTargetOffGuard
+      is: true
+    - kind: any
+      requirements:
+      - kind: strikeTrait
+        is: agile
+      - kind: strikeTrait
+        is: finesse
+      - kind: all
+        requirements:
+        - kind: strikeMode
+          is: ranged
+        - kind: strikeWeaponKind
+          is: ranged
+category: archetype
+presentation:
+  name: Sneak Attacker
+  slug: sneak-attacker
+  description: |-
+    You gain the sneak attack class feature, except it deals 1d4 damage, increasing to 1d6 at 6th level. You don’t increase the number of dice as you gain levels.

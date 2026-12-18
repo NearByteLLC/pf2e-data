@@ -1,0 +1,27 @@
+# Player Core 2 p. 77. Stride twice, then a melee Strike if an enemy is in reach; the Strike is skipped otherwise. Not
+# declared: Burrowing, Climbing, Flying, or Swimming in place of a Stride.
+id: sudden-charge-barbarian-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- barbarian
+- flourish
+target:
+  kind: enemy
+  count: 1
+subordinateActions:
+  steps:
+  - kind: stride
+  - kind: stride
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    optional: true
+presentation:
+  name: Sudden Charge
+  slug: sudden-charge-barbarian-action
+  description: |-
+    With a quick sprint, you dash up to your foe and swing. Stride twice. If you end your movement within melee reach of at least one enemy, you can make a melee Strike against that enemy. You can use Sudden Charge while Burrowing, Climbing, Flying, or Swimming instead of Striding if you have the corresponding movement type.

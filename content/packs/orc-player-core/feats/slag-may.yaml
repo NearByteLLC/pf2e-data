@@ -1,0 +1,31 @@
+# Player Core p. 77. A lineage feat: taken only at 1st level, never retrained, and one to a character. A natural claw
+# unarmed attack with the grapple trait. Not declared: that the claws are cold iron.
+id: slag-may
+level: 1
+traits:
+- changeling
+- lineage
+prerequisites:
+- kind: trait
+  trait: changeling
+limits:
+  uniqueTrait: lineage
+  firstLevelOnly: true
+  retrainable: false
+strikes:
+- key: claw
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - grapple
+  - unarmed
+category: ancestry
+presentation:
+  name: Slag May
+  slug: slag-may
+  description: |-
+    Your mother was an iron hag known for physical prowess, and you have one violet or steel-gray eye. You have thick, sturdy claws made of cold iron that grow naturally from your body. You gain a claw unarmed attack that deals 1d6 slashing damage. Your claws are in the brawling group, have the unarmed and grapple traits, and are cold iron.

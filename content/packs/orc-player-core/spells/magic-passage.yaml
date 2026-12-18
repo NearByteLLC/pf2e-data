@@ -1,0 +1,30 @@
+# Player Core p. 342. Carried for spell lists, builds, and its stat-block text: the cast reports `magic-passage` to the
+# host, which runs the spell.
+id: magic-passage
+rank: 5
+traditions:
+- arcane
+- primal
+traits:
+- uncommon
+- concentrate
+- earth
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: magic-passage
+presentation:
+  name: Magic Passage
+  slug: magic-passage
+  description: |-
+    **Range** touch; **Area** 5-foot-wide, 10-foot-tall, 10-foot-deep section of wooden, plaster, or stone wall
+
+    You create a visible tunnel through the wall in the chosen area, replacing the area with empty space. If the wall is thicker than 10 feet, the tunnel ends 10 feet in. Even a small layer of metal in the wall prevents this spell from functioning. This spell doesn’t reduce the integrity of the structure. When the spell ends, anyone inside the tunnel is shunted to the nearest exit.
+
+    **Heightened (7th)** The tunnel can be up to 20 feet deep. The areas of the wall that contain your tunnel’s entrance appear completely normal (unless viewed with *truesight* or a similar effect), despite the tunnel’s existence. The tunnel’s entrance functions as a solid wall, but you can specify a password or a trigger, allowing creatures to enter freely.

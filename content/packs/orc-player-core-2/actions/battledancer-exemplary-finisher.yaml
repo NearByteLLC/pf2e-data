@@ -1,0 +1,30 @@
+# Player Core 2 p. 162. The battledancer’s exemplary finisher: a free action offered when a Strike that is part of a
+# finisher hits, which runs the free Step of `battledancer-exemplary-step`. The trigger reads the Strike by the traits of the activity that made it
+# (a finisher). Not declared: that the Step comes after the whole finisher and not after the Strike’s hit.
+id: battledancer-exemplary-finisher
+cost:
+  kind: free
+traits:
+- swashbuckler
+trigger:
+  event: hit
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      traits:
+      - finisher
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: battledancer-exemplary-step
+presentation:
+  name: Battledancer Exemplary Finisher
+  slug: battledancer-exemplary-finisher

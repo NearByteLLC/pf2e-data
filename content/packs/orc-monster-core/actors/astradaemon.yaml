@@ -1,0 +1,151 @@
+# generated
+# Monster Core p. 75. Printed statistics; what no member carries is in the description as the printed line.
+id: astradaemon
+level: 16
+size: large
+traits:
+- daemon
+- fiend
+- unholy
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 7
+  intelligence: 2
+  wisdom: 4
+  charisma: 7
+statistics:
+  perception: 28
+  armorClass: 39
+  fortitude: 27
+  reflex: 30
+  will: 26
+  acrobatics: 28
+  athletics: 32
+  intimidation: 33
+  religion: 26
+  stealth: 28
+  survival: 26
+speedFeet: 60
+speeds:
+  fly: 60
+maximumHitPoints: 240
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 30
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- daemonic
+immunities:
+- effectTrait: death
+- void
+weaknesses:
+- trait: holy
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 32
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+  riders:
+  - astradaemon-essence-drain
+  - grab
+- key: claw
+  attackModifier: 32
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  - magical
+  riders:
+  - astradaemon-essence-drain
+- key: tail
+  attackModifier: 32
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - magical
+  riders:
+  - astradaemon-essence-drain
+grants:
+- kind: feature
+  value: astradaemon-soul-siphon
+- kind: feature
+  value: astradaemon-bent-light
+- kind: action
+  value: astradaemon-devour-soul
+- kind: action
+  value: astradaemon-essence-drain
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 37
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: pinpoint
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+presentation:
+  name: Astradaemon
+  slug: astradaemon
+  description: |-
+    **Perception** truesight

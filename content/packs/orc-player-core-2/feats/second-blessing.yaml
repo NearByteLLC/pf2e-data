@@ -1,0 +1,28 @@
+# Player Core 2 p. 97. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: the prerequisite blessing of the devoted. Records the second blessing as a class-option membership (not
+# declared: that it differs from the first, the benefits of the blessing itself, and the blessing of the devoted
+# prerequisite).
+id: second-blessing
+level: 8
+traits:
+- champion
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: champion
+  - kind: feat
+    feat: champion-dedication
+choices:
+- name: secondBlessing
+  kind: classOption
+  applies: membership
+  classOptionList:
+    class: champion
+    choice: blessing
+category: class
+presentation:
+  name: Second Blessing
+  slug: second-blessing
+  description: |-
+    Your continued service grants you another boon. Choose a second blessing of the devoted (different from your first one) and gain its benefits.

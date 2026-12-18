@@ -1,0 +1,33 @@
+# Player Core 2 p. 246. Carried for spell lists, builds, and its stat-block text: the cast reports `haunting-hymn` to
+# the host, which runs the spell.
+id: haunting-hymn
+rank: 1
+cantrip: true
+traditions:
+- divine
+- occult
+traits:
+- auditory
+- cantrip
+- concentrate
+- manipulate
+- sonic
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: cone
+  sizeFeet: 15
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: haunting-hymn
+presentation:
+  name: Haunting Hymn
+  slug: haunting-hymn
+  description: |-
+    You echo a jarring hymn that only creatures in the area can hear. The hymn deals 1d8 sonic damage, with a basic Fortitude save. If a target critically fails the save, it’s also deafened for 1 minute.
+
+    **Heightened (+2)** The damage increases by 1d8.

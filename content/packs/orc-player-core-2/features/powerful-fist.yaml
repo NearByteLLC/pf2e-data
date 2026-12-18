@@ -1,0 +1,27 @@
+# Player Core 2 p. 116. The fist becomes a d6 unarmed attack and stays nonlethal (the printed text changes only the die and
+# removes the -2 on a lethal attack), so the replacement names the nonlethal category. Not declared: the exemption from
+# the -2 penalty on a lethal attack with an unarmed attack (the engine has no choice of a lethal attack with a nonlethal
+# weapon).
+id: powerful-fist
+level: 1
+traits:
+- monk
+strikes:
+- key: unarmed
+  replace: true
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  damageCategory: nonlethal
+  traits:
+  - agile
+  - finesse
+  - unarmed
+presentation:
+  name: Powerful Fist
+  slug: powerful-fist
+  description: |-
+    Your fists are deadly weapons. The damage die for your fist increases to 1d6 instead of 1d4. You don’t take the normal –2 circumstance penalty when making a lethal attack with your fist or any other unarmed attacks.

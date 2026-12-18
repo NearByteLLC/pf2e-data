@@ -1,0 +1,40 @@
+# generated
+# Monster Core p. 222. Tor Linnorm.
+id: tor-linnorm-tor-linnorm-venom-affliction
+level: 21
+traits:
+- fire
+- poison
+save: fortitude
+dc: 44
+maximumDuration:
+  kind: rounds
+  amount: 10
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 8
+      sides: 6
+    damageType: fire
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 12
+      sides: 6
+    damageType: fire
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Tor Linnorm Venom
+  slug: tor-linnorm-tor-linnorm-venom-affliction

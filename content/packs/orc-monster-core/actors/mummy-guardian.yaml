@@ -1,0 +1,69 @@
+# generated
+# Monster Core p. 234. Printed statistics; what no member carries is in the description as the printed line.
+id: mummy-guardian
+level: 6
+traits:
+- mummy
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: 0
+  constitution: 2
+  intelligence: -2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 16
+  armorClass: 23
+  fortitude: 14
+  reflex: 10
+  will: 16
+  athletics: 15
+  stealth: 11
+speedFeet: 20
+maximumHitPoints: 125
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: fist
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  riders:
+  - mummy-guardian-choking-pain
+grants:
+- kind: feature
+  value: mummy-guardian-alchemical-weakness
+- kind: action
+  value: mummy-guardian-blighted-consumption
+- kind: action
+  value: mummy-guardian-choking-pain
+presentation:
+  name: Mummy Guardian
+  slug: mummy-guardian
+  description: |-
+    **Languages** plus any one language they knew while alive
+
+    **Weaknesses** alchemical 5 (see alchemical weakness)

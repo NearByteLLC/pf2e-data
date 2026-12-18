@@ -1,0 +1,76 @@
+# generated
+# Monster Core p. 24. Printed statistics; what no member carries is in the description as the printed line.
+id: arboreal-warden
+level: 4
+size: large
+traits:
+- plant
+- wood
+attributes:
+  strength: 5
+  dexterity: 1
+  constitution: 3
+  intelligence: 1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 11
+  armorClass: 20
+  fortitude: 13
+  reflex: 9
+  will: 11
+  athletics: 13
+  stealth: 9
+speedFeet: 25
+maximumHitPoints: 75
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- arboreal-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: bludgeoning
+  value: 5
+- type: piercing
+  value: 5
+weaknesses:
+- group: axe
+  value: 5
+- type: fire
+  value: 10
+strikes:
+- key: stone-longsword
+  attackModifier: 13
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+- key: shield-bash
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: arboreal-warden-shield-push
+presentation:
+  name: Arboreal Warden
+  slug: arboreal-warden
+  description: |-
+    **Skills** Stealth +9 (+14 in forests)
+
+    **AC** 22 with shield raised
+
+    **Items** large bark shield (Hardness 3, Hit Points 20, BT 10), stone longsword

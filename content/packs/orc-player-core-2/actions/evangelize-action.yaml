@@ -1,0 +1,47 @@
+# Player Core 2 p. 230. A Diplomacy check against one target's Will DC; the target is then immune for a day, which the per-target day frequency declares
+# (it restores at daily preparation). Not declared: that the target hears and understands the actor, that it does not already agree, and that the
+# immunity is with respect to the actor's deity or philosophy.
+id: evangelize-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- auditory
+- linguistic
+- mental
+target:
+  kind: creature
+  count: 1
+frequency:
+  period: day
+  scope: target
+check:
+  context: skill
+  statistic: diplomacy
+  defense: will
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: stupefied
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  success:
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+presentation:
+  name: Evangelize
+  slug: evangelize-action
+  description: |-
+    You point out a detail that incontrovertibly supports your faith, causing a listener’s mind to whirl. Attempt a Diplomacy check and compare the result to the Will DC of a single target that can hear you and understands your language; that target is then temporarily immune to Evangelize with respect to your deity or philosophy for 1 day. A creature that already agrees with you is unaffected, and at the GM’s discretion, a target that genuinely changes its perspective to support your faith as a result of the argument is also otherwise unaffected.
+
+    **Critical Success** The target is stupefied 2 for 1 round.
+
+    **Success** The target is stupefied 1 for 1 round.
+
+    **Failure** The target is unaffected.

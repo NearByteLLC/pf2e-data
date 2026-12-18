@@ -1,0 +1,28 @@
+# Player Core p. 360. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-construct` to
+# the host, which runs the spell.
+id: summon-construct
+rank: 1
+traditions:
+- arcane
+traits:
+- concentrate
+- manipulate
+- summon
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: summon-construct
+presentation:
+  name: Summon Construct
+  slug: summon-construct
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You summon a creature that has the construct trait and whose level is –1 to fight for you.
+
+    **Heightened** As listed in the summon trait.

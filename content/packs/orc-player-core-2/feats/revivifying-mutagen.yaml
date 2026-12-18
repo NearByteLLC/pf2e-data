@@ -1,0 +1,23 @@
+# Player Core 2 p. 64. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared. Its alchemist prerequisite also admits the alchemist dedication, whose class feat slots take
+# alchemist feats.
+id: revivifying-mutagen
+level: 2
+traits:
+- alchemist
+- concentrate
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: alchemist
+  - kind: feat
+    feat: alchemist-dedication
+category: class
+presentation:
+  name: Revivifying Mutagen
+  slug: revivifying-mutagen
+  description: |-
+    **Requirements** You are under the effects of a mutagen.
+
+    You metabolize a mutagen to heal yourself. You regain 1d6 Hit Points for every 2 levels you have, but the mutagen’s duration immediately ends.

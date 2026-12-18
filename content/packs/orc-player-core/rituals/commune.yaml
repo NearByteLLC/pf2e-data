@@ -1,0 +1,71 @@
+# Player Core p. 392. A rank-6 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (p. 389). A success and a critical success are the GM’s to
+# narrate and a failure does nothing; a critical failure leaves the primary caster stupefied 4 for a week. The
+# secondary check uses the primary check’s skill. Not declared: that the condition cannot be removed. The duration is
+# the 10 minutes the text allows at most. The cost is a fixed 150 gp.
+id: commune
+rank: 6
+traits:
+- uncommon
+- prediction
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 150
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: master
+  skills:
+  - nature
+  - occultism
+  - religion
+secondaryCasters: 1
+secondaryChecks:
+- follows: primary
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+duration:
+  kind: minutes
+  amount: 10
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+  - kind: applyCondition
+    condition: stupefied
+    value: 4
+    duration:
+      kind: days
+      amount: 7
+presentation:
+  name: Commune
+  slug: commune
+  description: |-
+    **Cast** 1 day; **Cost** rare incense worth a total value of 150 gp; **Secondary Casters** 1
+
+    **Primary Check** Nature (master), Occultism (master), or Religion (master); **Secondary Checks** Nature, Occultism, or Religion (whichever is used for the primary check)
+
+    **Duration** up to 10 minutes
+
+    You call upon an unknown, powerful being to answer questions. The being varies depending on the skill used for the primary check.
+
+    - **Nature** Primal spirits of nature, which know about animals, beasts, fey, fungi, plants, topography, and natural resources within a 3-mile radius.
+    - **Occultism** Planar and other mysterious entities such as elementals, forgotten spirits, and monitors, which know about forgotten knowledge, the planes, obscure secrets, and other esoterica.
+    - **Religion** Divine beings like celestials and fiends that know about the gods they serve and the god’s respective purview; these are typically a servitor of your deity if you have one.
+
+    You can ask up to seven questions that could be answered with “Yes” or “No.” The entity answers with one-word answers such as “Yes,” “No,” “Likely,” and “Unknown,” though its answers always reflect its own agenda and could be deceptive.
+
+    **Critical Success** You contact a more powerful entity aligned strongly with your interests, possibly even your deity. The entity won’t attempt to deceive you, though it still might not know the answers. When it’s important to provide clarity, the entity will answer your questions with up to five words, such as “If you leave immediately” or “That was true once.”
+
+    **Success** You can ask your questions and receive answers.
+
+    **Failure** You fail to contact an appropriate being.
+
+    **Critical Failure** You are exposed to the enormity of the cosmos and are stupefied 4 for 1 week (can’t remove by any means).

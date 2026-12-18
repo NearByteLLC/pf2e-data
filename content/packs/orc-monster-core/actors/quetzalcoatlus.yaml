@@ -1,0 +1,69 @@
+# generated
+# Monster Core p. 278. Printed statistics; what no member carries is in the description as the printed line.
+id: quetzalcoatlus
+level: 7
+size: huge
+traits:
+- animal
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 16
+  reflex: 17
+  will: 12
+  acrobatics: 14
+  athletics: 17
+speedFeet: 15
+speeds:
+  fly: 50
+maximumHitPoints: 110
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: beak
+  attackModifier: 17
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - deadly: d10
+- key: talon
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: quetzalcoatlus-carry
+- kind: action
+  value: quetzalcoatlus-swoop
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Quetzalcoatlus
+  slug: quetzalcoatlus

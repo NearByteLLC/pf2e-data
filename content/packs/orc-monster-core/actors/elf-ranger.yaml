@@ -1,0 +1,101 @@
+# generated
+# Monster Core p. 151. Printed statistics; what no member carries is in the description as the printed line.
+id: elf-ranger
+level: 1
+traits:
+- elf
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 3
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 10
+  armorClass: 16
+  fortitude: 4
+  reflex: 10
+  will: 7
+  acrobatics: 7
+  athletics: 3
+  diplomacy: 3
+  nature: 6
+  stealth: 7
+  survival: 6
+speedFeet: 30
+maximumHitPoints: 17
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: shortbow
+  attackModifier: 9
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - deadly: d8
+- key: dagger-ranged
+  attackModifier: 9
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: elf-ranger-double-shot
+- kind: action
+  value: elf-ranger-elf-step
+- kind: feature
+  value: elf-ranger-unimpeded-journey
+presentation:
+  name: Elf Ranger
+  slug: elf-ranger
+  description: |-
+    **Items** shortbow (20 arrows)
+
+    **Speed** unimpeded journey
+
+    **Ranged** [one-action] shortbow +9 (deadly d8, range increment 60 feet), **Damage** 1d6+2 piercing

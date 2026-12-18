@@ -1,0 +1,184 @@
+# Player Core 2 pp. 57-62. Intelligence is the key attribute. The initial training in alchemical bombs is the alchemy
+# feature’s, which grants a feature that names the bomb group.
+id: alchemist
+traits:
+- alchemist
+featTrait: alchemist
+choices:
+- name: alchemistSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 3
+    minimum: 3
+  applies: training
+hitPoints: 8
+keyAttribute:
+- intelligence
+proficiencies:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: expert
+- statistic: reflex
+  rank: expert
+- statistic: will
+  rank: trained
+- statistic: crafting
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: medium
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - alchemy
+  - research-field
+- level: 5
+  features:
+  - field-discovery
+  - powerful-alchemy
+- level: 7
+  features:
+  - alchemical-weapon-expertise
+  - alchemist-will-expertise
+- level: 9
+  features:
+  - alchemical-expertise
+  - double-brew
+  - alchemist-perception-expertise
+- level: 11
+  features:
+  - advanced-vials
+  - chemical-hardiness
+- level: 13
+  features:
+  - greater-field-discovery
+  - alchemist-medium-armor-expertise
+  - alchemist-weapon-specialization
+- level: 15
+  features:
+  - alchemical-weapon-mastery
+  - explosion-dodger
+- level: 17
+  features:
+  - abundant-vials
+  - alchemical-mastery
+- level: 19
+  features:
+  - alchemist-medium-armor-mastery
+proficiencyIncreases:
+- level: 7
+  weaponCategory: simple
+  rank: expert
+- level: 7
+  weaponCategory: unarmed
+  rank: expert
+- level: 7
+  statistic: will
+  rank: expert
+- level: 9
+  statistic: classDc
+  rank: expert
+- level: 9
+  statistic: perception
+  rank: expert
+- level: 11
+  statistic: fortitude
+  rank: master
+- level: 13
+  armorCategory: light
+  rank: expert
+- level: 13
+  armorCategory: medium
+  rank: expert
+- level: 13
+  armorCategory: unarmored
+  rank: expert
+- level: 15
+  weaponCategory: simple
+  rank: master
+- level: 15
+  weaponCategory: unarmed
+  rank: master
+- level: 15
+  statistic: reflex
+  rank: master
+- level: 17
+  statistic: classDc
+  rank: master
+- level: 19
+  armorCategory: light
+  rank: master
+- level: 19
+  armorCategory: medium
+  rank: master
+- level: 19
+  armorCategory: unarmored
+  rank: master
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: researchField
+  level: 1
+presentation:
+  name: Alchemist
+  slug: alchemist

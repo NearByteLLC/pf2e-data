@@ -1,0 +1,41 @@
+id: darkvision-spell
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: self
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: grantSense
+  sense: darkvision
+  acuity: precise
+heightening:
+- rank: 3
+  cumulative: false
+  target:
+    kind: creature
+    count: 1
+- rank: 5
+  cumulative: false
+  duration:
+    kind: untilDailyPreparation
+presentation:
+  name: Darkvision
+  slug: darkvision-spell
+  description: |-
+    You grant yourself supernatural sight in areas of darkness. You gain darkvision.
+
+    **Heightened (3rd)** The spell’s range is touch and it targets 1 willing creature.
+
+    **Heightened (5th)** The spell’s range is touch and it targets 1 willing creature. The duration is until your next daily preparations.

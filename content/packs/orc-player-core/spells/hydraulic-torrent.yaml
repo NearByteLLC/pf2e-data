@@ -1,0 +1,29 @@
+# Player Core p. 336. Carried for spell lists, builds, and its stat-block text: the cast reports `hydraulic-torrent` to
+# the host, which runs the spell.
+id: hydraulic-torrent
+rank: 4
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+- water
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: line
+  sizeFeet: 60
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: hydraulic-torrent
+presentation:
+  name: Hydraulic Torrent
+  slug: hydraulic-torrent
+  description: |-
+    A swirling torrent of water manifests along a straight line, battering creatures and unattended objects in its path and possibly pushing them away from you. The torrent deals 8d6 bludgeoning damage. Each creature in the area must attempt a basic Fortitude save; unattended objects automatically fail. Creatures and objects that fail are also knocked back 5 feet (10 feet on a critical failure).
+
+    **Heightened (+1)** The damage increases by 2d6.

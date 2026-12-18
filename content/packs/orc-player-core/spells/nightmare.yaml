@@ -1,0 +1,40 @@
+# Player Core p. 346. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `nightmare` to the host, which runs the spell.
+id: nightmare
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- illusion
+- manipulate
+- mental
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+duration:
+  kind: days
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: nightmare
+presentation:
+  name: Nightmare
+  slug: nightmare
+  description: |-
+    **Range** planetary; **Targets** 1 creature you know by name
+
+    You send disturbing nightmares to your target. The next time the target falls asleep, it must attempt a Will save. If you know the target only by name and have never met them, the target gets a +4 circumstance bonus to the Will save.
+
+    **Critical Success** The target is unaffected and is temporarily immune for 1 week.
+
+    **Success** The target has the nightmares but has no adverse effects other than unpleasant memories.
+
+    **Failure** The target has the nightmares and awakens fatigued.
+
+    **Critical Failure** The target has the nightmares, awakens fatigued, and is drained 2 until it is no longer fatigued.

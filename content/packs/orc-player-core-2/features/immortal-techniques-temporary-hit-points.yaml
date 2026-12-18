@@ -1,0 +1,42 @@
+# Player Core 2 p. 127. Gives 20 temporary Hit Points when the monk uses an action that has both the monk and stance
+# traits (two trait tests, since a trait test is met by any listed trait). The first use each round is the one that
+# counts: the feature records an effect in the exclusive group `immortal-techniques` until the start of the monk’s next
+# turn, and its requirement that no such effect is held keeps a second stance from giving more. The effect carries a
+# modifier of zero that records it. Not declared: that the temporary Hit Points themselves end at the start of the next
+# turn.
+id: immortal-techniques-temporary-hit-points
+level: 20
+traits:
+- monk
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventTrait
+      any:
+      - monk
+    - kind: eventTrait
+      any:
+      - stance
+requirements:
+- kind: not
+  requirement:
+    kind: activeEffect
+    group: immortal-techniques
+duration:
+  kind: untilStartOfTurn
+exclusiveGroup: immortal-techniques
+effects:
+- kind: temporaryHitPoints
+  amount: 20
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 0
+presentation:
+  name: Immortal Techniques (Temporary Hit Points)
+  slug: immortal-techniques-temporary-hit-points

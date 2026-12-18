@@ -1,0 +1,56 @@
+# Player Core 2 p. 228. Diplomacy against the target’s Will DC under the content tag `bon-mot`, which a wit’s panache
+# feature reads. The penalty is a status penalty to Perception and Will saves for 1 minute. Not declared: the target’s
+# retort that ends the effect early; the penalty a critical failure puts on the actor and its end when the actor issues
+# another Bon Mot and succeeds.
+id: bon-mot-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- auditory
+- concentrate
+- emotion
+- linguistic
+- mental
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: diplomacy
+  defense: will
+  tag: bon-mot
+duration:
+  kind: minutes
+  amount: 1
+outcomes:
+  criticalSuccess:
+  - kind: modify
+    fact: perception
+    type: status
+    value: -3
+  - kind: modify
+    fact: will
+    type: status
+    value: -3
+  success:
+  - kind: modify
+    fact: perception
+    type: status
+    value: -2
+  - kind: modify
+    fact: will
+    type: status
+    value: -2
+presentation:
+  name: Bon Mot
+  slug: bon-mot-action
+  description: |-
+    You launch an insightful quip at a foe, distracting them. Choose a foe within 30 feet and roll a Diplomacy check against the target’s Will DC.
+
+    **Critical Success** The target is distracted and takes a –3 status penalty to Perception and Will saves for 1 minute. The target can end the effect early with a retort to your Bon Mot. This can either be a single action that has the concentrate trait or an appropriate skill action to frame their retort. The GM determines which skill actions qualify, though they must take at least 1 action. Typically, the retort needs to use a linguistic Charisma-based skill action.
+
+    **Success** As critical success, but the penalty is –2.
+
+    **Critical Failure** Your quip is atrocious. You take the same penalty an enemy would take had you succeeded. This ends after 1 minute or if you issue another Bon Mot and succeed.

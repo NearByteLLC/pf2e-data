@@ -1,0 +1,49 @@
+# Player Core p. 387. Carried for spell lists, builds, and its stat-block text: the cast reports `wilding-word` to the
+# host, which runs the spell.
+id: wilding-word
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- cantrip
+- hex
+- mental
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: wilding-word
+presentation:
+  name: Wilding Word
+  slug: wilding-word
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    **Patron** Wilding Steward
+
+    Your patron’s majesty—or their displeasure—comes in a growl from your throat, making other creatures reluctant to harm you. The target must attempt a Will save; if the creature is an animal, fungus, or plant, it takes a –1 circumstance penalty to its save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** When the target attempts an attack roll or skill check that would harm you, it takes a –2 status penalty to its roll.
+
+    **Failure** As success, but the target also becomes sickened 1 each time it damages you.
+
+    **Critical Failure** As failure, but the sickened value is 2.

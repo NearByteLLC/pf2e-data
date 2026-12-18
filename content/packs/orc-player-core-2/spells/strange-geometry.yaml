@@ -1,0 +1,34 @@
+# Player Core 2 p. 252. Carried for spell lists, builds, and its stat-block text: the cast reports `strange-geometry` to
+# the host, which runs the spell.
+id: strange-geometry
+rank: 5
+traditions:
+- occult
+traits:
+- concentrate
+- illusion
+- manipulate
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: strange-geometry
+presentation:
+  name: Strange Geometry
+  slug: strange-geometry
+  description: |-
+    **Area** 4 cubes, each 10 feet on a side
+
+    You cause the areas to appear to swell, bend, and break, twisting together in a bizarre spatial geometry. The cubes of the spell’s area can’t be adjacent to one another. A creature must attempt a Will save if it’s in one of the cubes when you Cast the Spell, or if it later enters one of the areas, with the following effects. A creature interacting with the illusion can also attempt a Will save to disbelieve the illusion, as normal.
+
+    **Success** The creature disbelieves the illusion.
+
+    **Failure** All terrain in the cubes is difficult terrain for the creature, including the air if the creature is flying, walls if it’s climbing, and so on. When the creature would exit one of the cubes, it exits from one randomly determined by the GM. This is a teleportation effect. It can exit from any edge of that cube it chooses. When selecting a random cube, the GM excludes any that don’t match the creature’s terrain; for instance, if the creature were exiting along the ground, the GM would exclude any cube that didn’t have an exit on the ground.

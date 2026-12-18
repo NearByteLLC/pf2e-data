@@ -1,0 +1,50 @@
+# Player Core 2 p. 204. The marshal's aura: a 15-foot emanation with the emotion, mental, and visual traits that moves with
+# the character, and the +1 status bonus to saving throws against fear that the character and each ally inside it hold
+# while there (`auraEffects` on the aura itself). Granted by Marshal Dedication. Not declared: that the aura exists only
+# while the character is conscious (the engine stops projecting an aura at zero Hit Points and not on another kind of
+# unconsciousness).
+id: marshals-aura
+level: 2
+traits:
+- archetype
+aura:
+  radiusFeet: 15
+  traits:
+  - emotion
+  - mental
+  - visual
+auraEffects:
+- aura: marshals-aura
+  affects:
+  - self
+  - ally
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: status
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - fear
+  - kind: modify
+    fact: reflex
+    type: status
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - fear
+  - kind: modify
+    fact: will
+    type: status
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - fear
+presentation:
+  name: Marshal’s Aura
+  slug: marshals-aura
+  description: |-
+    While you’re conscious, you’re surrounded by a marshal’s aura in a 15-foot emanation. Your aura has the emotion, mental, and visual traits and grants you and allies in the aura a +1 status bonus to saving throws against fear.

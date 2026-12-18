@@ -1,0 +1,26 @@
+# Player Core p. 320. Carried for spell lists, builds, and its stat-block text: the cast reports `cleanse-cuisine` to
+# the host, which runs the spell.
+id: cleanse-cuisine
+rank: 1
+traditions:
+- divine
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 10
+effects:
+- kind: reportInformation
+  topic: cleanse-cuisine
+presentation:
+  name: Cleanse Cuisine
+  slug: cleanse-cuisine
+  description: |-
+    **Area** 1 cubic foot
+
+    You transform all food and beverages in the area into delicious fare, changing water into wine or another fine beverage, or enhancing the food’s taste and ingredients to make it a gourmet treat. You can also choose to remove all toxins and contaminations from the food. This spell doesn’t prevent future contamination, natural decay, or spoilage, nor does it make the food any more nutritious.
+
+    **Heightened (+2)** Add another cubic foot to the area, which must be contiguous with the rest.

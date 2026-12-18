@@ -1,0 +1,152 @@
+# generated
+# Monster Core p. 221. Printed statistics; what no member carries is in the description as the printed line.
+id: tarn-linnorm
+level: 20
+size: gargantuan
+traits:
+- uncommon
+- acid
+- amphibious
+- dragon
+attributes:
+  strength: 10
+  dexterity: 6
+  constitution: 8
+  intelligence: -1
+  wisdom: 7
+  charisma: 8
+statistics:
+  perception: 35
+  armorClass: 46
+  fortitude: 36
+  reflex: 32
+  will: 31
+  acrobatics: 32
+  athletics: 38
+  stealth: 34
+speedFeet: 35
+speeds:
+  fly: 100
+  swim: 80
+maximumHitPoints: 400
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+immunities:
+- acid
+- effectTrait: curse
+- condition: paralyzed
+- effectTrait: sleep
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+regeneration:
+  amount: 15
+  deactivatedBy:
+  - cold-iron
+strikes:
+- key: jaws
+  attackModifier: 38
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 18
+  traits:
+  - magical
+  riders:
+  - tarn-linnorm-tarn-linnorm-venom
+- key: claw
+  attackModifier: 38
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 8
+  damageType: slashing
+  damageModifier: 18
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 38
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - agile
+  - magical
+  riders:
+  - improved-grab
+grants:
+- kind: feature
+  value: tarn-linnorm-curse-of-death
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 6
+        flat: 18
+    dc: 44
+- kind: action
+  value: tarn-linnorm-corrosive-breath
+- kind: action
+  value: tarn-linnorm-double-bite
+- kind: action
+  value: tarn-linnorm-double-breath
+- kind: action
+  value: tarn-linnorm-tarn-linnorm-venom
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-grab
+- kind: feature
+  value: tarn-linnorm-tarn-linnorm-venom-exposure
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 42
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 8
+    uses: 1
+presentation:
+  name: Tarn Linnorm
+  slug: tarn-linnorm
+  description: |-
+    **Perception** truesight
+
+    **Speed** unfettered movement
+
+    **Reactive Strike** [reaction] Tail only.
+
+    **Constrict** [one-action] 3d6+18 bludgeoning, DC 44

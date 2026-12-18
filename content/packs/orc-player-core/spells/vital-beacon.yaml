@@ -1,0 +1,28 @@
+# Player Core p. 366. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `vital-beacon` to the host, which runs the spell.
+id: vital-beacon
+rank: 4
+traditions:
+- divine
+- primal
+traits:
+- concentrate
+- healing
+- manipulate
+- vitality
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: vital-beacon
+presentation:
+  name: Vital Beacon
+  slug: vital-beacon
+  description: |-
+    Vitality radiates outward from you, allowing others to supplicate and receive healing. Once per round, either you or an ally can use an Interact action to supplicate and lay hands upon you to regain Hit Points. Each time the beacon heals someone, it decreases in strength. It restores 4d10 Hit Points to the first creature, 4d8 Hit Points to the second, 4d6 Hit Points to the third, and 4d4 Hit Points to the fourth, after which the spell ends. You can have only one *vital beacon* active at a time.
+
+    **Heightened (+1)** The beacon restores one additional die of HP each time it heals, using the normal die size for that step.

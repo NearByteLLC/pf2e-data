@@ -1,0 +1,41 @@
+# Player Core p. 69. A +1 circumstance bonus to saves against magical effects at all times; it does not stack with Leshy Superstition's.
+# Losing and replacing the keepsake is the host's.
+id: lucky-keepsake
+level: 9
+traits:
+- leshy
+prerequisites:
+- kind: trait
+  trait: leshy
+- kind: feat
+  feat: leshy-superstition
+effects:
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+- kind: modify
+  fact: reflex
+  type: circumstance
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+- kind: modify
+  fact: will
+  type: circumstance
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+category: ancestry
+presentation:
+  name: Lucky Keepsake
+  slug: lucky-keepsake
+  description: |-
+    **Prerequisites** Leshy Superstition
+
+    You have a keepsake that grants you luck. You gain a +1 circumstance bonus to saves against spells and magical effects at all times, not just when you use Leshy Superstition. If you lose the keepsake, you lose the bonus until you designate a new keepsake, typically over the course of a week.

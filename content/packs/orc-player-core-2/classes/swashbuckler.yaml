@@ -1,0 +1,207 @@
+# Player Core 2 pp. 159-163. Dexterity is the class’s key attribute. The skill the swashbuckler’s style trains is the
+# class option’s grant, so a style skill the character already has trained asks for another by the overlap rule. The
+# panache features, precise strike, stylish combatant, and the style’s skill are class features and options; the class
+# DC rows, saves, Perception, weapon and armor ranks, and feat slots are declared here. The class’s skill feat slots at
+# 3rd, 7th, and 15th level are Stylish Tricks’ additional skill feats (not restricted to Acrobatics or the style’s
+# skill). Not declared: Stylish Tricks’ additional skill increases.
+id: swashbuckler
+traits:
+- swashbuckler
+featTrait: swashbuckler
+choices:
+- name: swashbucklerSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 4
+    minimum: 4
+  applies: training
+hitPoints: 10
+keyAttribute:
+- dexterity
+proficiencies:
+- statistic: perception
+  rank: expert
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: expert
+- statistic: will
+  rank: expert
+- statistic: acrobatics
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: martial
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - swashbuckler-panache
+  - precise-strike
+  - stylish-combatant
+  - swashbucklers-style
+  - confident-finisher-feature
+- level: 3
+  features:
+  - swashbuckler-fortitude-expertise
+  - opportune-riposte-feature
+  - stylish-tricks
+  - vivacious-speed
+- level: 5
+  features:
+  - swashbuckler-weapon-expertise
+- level: 7
+  features:
+  - confident-evasion
+  - swashbuckler-weapon-specialization
+- level: 9
+  features:
+  - exemplary-finisher
+  - swashbuckler-expertise
+- level: 11
+  features:
+  - continuous-flair
+  - swashbuckler-perception-mastery
+- level: 13
+  features:
+  - assured-evasion
+  - swashbuckler-light-armor-expertise
+  - swashbuckler-weapon-mastery
+- level: 15
+  features:
+  - swashbuckler-greater-weapon-specialization
+  - keen-flair
+- level: 17
+  features:
+  - reinforced-ego
+- level: 19
+  features:
+  - eternal-confidence
+  - swashbuckler-light-armor-mastery
+proficiencyIncreases:
+- level: 3
+  statistic: fortitude
+  rank: expert
+- level: 5
+  weaponCategory: simple
+  rank: expert
+- level: 5
+  weaponCategory: martial
+  rank: expert
+- level: 5
+  weaponCategory: unarmed
+  rank: expert
+- level: 7
+  statistic: reflex
+  rank: master
+- level: 9
+  statistic: classDc
+  rank: expert
+- level: 11
+  statistic: perception
+  rank: master
+- level: 13
+  statistic: reflex
+  rank: legendary
+- level: 13
+  armorCategory: light
+  rank: expert
+- level: 13
+  armorCategory: unarmored
+  rank: expert
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 13
+  weaponCategory: martial
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 17
+  statistic: will
+  rank: master
+- level: 19
+  armorCategory: light
+  rank: master
+- level: 19
+  armorCategory: unarmored
+  rank: master
+- level: 19
+  statistic: classDc
+  rank: master
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+- level: 3
+  category: skill
+  count: 1
+- level: 7
+  category: skill
+  count: 1
+- level: 15
+  category: skill
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: swashbucklerStyle
+  level: 1
+presentation:
+  name: Swashbuckler
+  slug: swashbuckler

@@ -1,0 +1,17 @@
+# Player Core 2 p. 38. Prodigious Climber's passive half: a stickytoe tripkee has a climb Speed of at least 20 feet.
+id: prodigious-climber-stickytoe
+level: 0
+traits:
+- tripkee
+effects:
+- kind: modify
+  fact: speed
+  key: climb
+  mode: atLeast
+  value: 20
+  when:
+    kind: heritage
+    heritage: stickytoe-tripkee
+presentation:
+  name: Prodigious Climber (Stickytoe)
+  slug: prodigious-climber-stickytoe

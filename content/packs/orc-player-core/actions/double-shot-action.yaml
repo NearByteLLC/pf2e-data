@@ -1,0 +1,49 @@
+# Player Core p. 143. Two ranged weapon Strikes against different targets, each at -2, both at the penalty in force when
+# the activity began; it requires a wielded ranged weapon with reload 0.
+id: double-shot-action
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: 2
+traits:
+- fighter
+- flourish
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 1
+  type: ranged
+  reloadAtMost: 0
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: ranged
+    targets:
+      kind: chosen
+    attackModifier: -2
+    penalty:
+      kind: snapshot
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: ranged
+    targets:
+      kind: differentFromStep
+      step: 1
+    attackModifier: -2
+    penalty:
+      kind: snapshot
+presentation:
+  name: Double Shot
+  slug: double-shot-action
+  description: |-
+    **Requirements** You are wielding a ranged weapon with reload 0.
+
+    You shoot twice in blindingly fast succession. Make two Strikes, each against a separate target and with a –2 penalty. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both of them.

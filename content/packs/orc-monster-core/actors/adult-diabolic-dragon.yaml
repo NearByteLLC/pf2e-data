@@ -1,0 +1,187 @@
+# generated
+# Monster Core p. 113. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-diabolic-dragon
+level: 15
+size: huge
+traits:
+- divine
+- dragon
+- unholy
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: 3
+  wisdom: 5
+  charisma: 5
+statistics:
+  perception: 26
+  armorClass: 36
+  fortitude: 29
+  reflex: 25
+  will: 26
+  acrobatics: 27
+  athletics: 30
+  deception: 26
+  diplomacy: 28
+  intimidation: 26
+  religion: 26
+  society: 24
+  thievery: 27
+  lore:
+  - settingSlot: devil-plane
+    value: 24
+  - subject: Legal
+    value: 26
+speedFeet: 60
+speeds:
+  fly: 150
+maximumHitPoints: 285
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: undead-language
+- settingSlot: fire-elemental-language
+immunities:
+- fire
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 30
+  effectTraits:
+  - fire
+  - unholy
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+- key: claws
+  attackModifier: 30
+  effectTraits:
+  - fire
+  - unholy
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - agile
+  - magical
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - grab
+- key: tail
+  attackModifier: 28
+  effectTraits:
+  - fire
+  - unholy
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - improved-knockdown
+grants:
+- kind: feature
+  value: adult-diabolic-dragon-smoke-vision
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 34
+- kind: action
+  value: adult-diabolic-dragon-hells-sting
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: adult-diabolic-dragon-diabolic-fire
+- kind: action
+  value: adult-diabolic-dragon-draconic-frenzy
+- kind: feature
+  value: adult-diabolic-dragon-draconic-momentum
+- kind: action
+  value: adult-diabolic-dragon-hellfire-breath
+- kind: feature
+  value: saves-vs-divine-status-2
+- kind: action
+  value: grab
+- kind: action
+  value: improved-knockdown
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 34
+  attack: 26
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+presentation:
+  name: Adult Diabolic Dragon
+  slug: adult-diabolic-dragon
+  description: |-
+    **Perception** smoke vision
+
+    **Frightful Presence** 90 feet, DC 34
+
+    **Divine Innate Spells** *interplanar teleport* (self only)

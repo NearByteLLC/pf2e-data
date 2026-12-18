@@ -1,0 +1,197 @@
+# generated
+# Monster Core p. 246. Printed statistics; what no member carries is in the description as the printed line.
+id: naiad-queen
+level: 7
+traits:
+- uncommon
+- amphibious
+- fey
+- nymph
+- water
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 4
+  intelligence: 3
+  wisdom: 4
+  charisma: 7
+statistics:
+  perception: 18
+  armorClass: 26
+  fortitude: 15
+  reflex: 18
+  will: 17
+  acrobatics: 16
+  athletics: 9
+  diplomacy: 20
+  medicine: 15
+  nature: 15
+  performance: 20
+  stealth: 14
+  survival: 15
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 100
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: water-elemental-language
+resistances:
+- type: fire
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: aqueous-fist
+  attackModifier: 18
+  effectTraits:
+  - water
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: water-orb
+  attackModifier: 18
+  rangeIncrementFeet: 60
+  effectTraits:
+  - water
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: naiad-queen-animal-empathy
+- kind: feature
+  value: naiad-queen-tied-to-the-land
+- kind: feature
+  value: naiad-queen-nymphs-beauty
+- kind: feature
+  value: naiad-queen-water-healing
+- kind: action
+  value: change-shape
+- kind: action
+  value: naiad-queen-focus-beauty
+- kind: action
+  value: naiad-queen-inspiration
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 28
+  attack: 18
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: summon-animal
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: aqueous-orb
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: one-with-plants
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: air-bubble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 28
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: tidal-surge
+    rank: 4
+    uses: atWill
+presentation:
+  name: Naiad Queen
+  slug: naiad-queen
+  description: |-
+    **Skills** Athletics +9 (+13 to Swim)
+
+    **Ranged** [one-action] water orb +18 (magical, range 60 feet, water), **Damage** 4d6 bludgeoning

@@ -1,0 +1,45 @@
+# Player Core p. 235. An Athletics action (untrained): a Stride, then a Leap that a DC 30 Athletics check precedes,
+# failed without a roll when the Stride moved less than 10 feet. A critical success allows 10 feet across and reports
+# 8 feet up, a success 5 feet across and 5 up, a failure the ordinary Leap, and a critical failure no Leap and prone in
+# place (`noLeap`). Not declared: the height itself, which the engine reports and does not model.
+id: high-jump
+cost:
+  kind: actions
+  amount: 2
+traits:
+- move
+subordinateActions:
+  steps:
+  - kind: stride
+  - kind: leap
+    check:
+      purpose: jump
+      statistic: athletics
+      dc: 30
+      afterStrideFeet: 10
+      reach:
+        criticalSuccess:
+          maxFeet: 10
+          verticalFeet: 8
+        success:
+          maxFeet: 5
+          verticalFeet: 5
+        criticalFailure:
+          noLeap: true
+      outcomes:
+        criticalFailure:
+        - kind: applyCondition
+          condition: prone
+presentation:
+  name: High Jump
+  slug: high-jump
+  description: |-
+    You Stride, then attempt a DC 30 Athletics check to jump vertically. If you didn’t Stride at least 10 feet, you automatically fail. This DC might be increased or decreased due to the situation, as determined by the GM.
+
+    **Critical Success** You Leap up to 8 feet vertically and 10 feet horizontally.
+
+    **Success** You Leap up to 5 feet vertically and 5 feet horizontally.
+
+    **Failure** You Leap normally.
+
+    **Critical Failure** You fall prone in your space.

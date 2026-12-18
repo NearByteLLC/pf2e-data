@@ -1,0 +1,30 @@
+# Player Core p. 51. A chosen tradition (arcane, divine, or occult) and one of its cantrips as an at-will innate
+# spell, heightened like any cantrip. Not declared: changing the tradition of a primal innate spell from a gnome
+# ancestry feat to the chosen one (Gnome Primal Magic stays primal).
+id: wellspring-gnome
+prerequisites:
+- kind: ancestry
+  ancestry: gnome
+choices:
+- name: wellspringGnomeTradition
+  kind: tradition
+  options:
+  - arcane
+  - divine
+  - occult
+- name: wellspringGnomeCantrip
+  kind: spell
+  spellList:
+    tradition: wellspringGnomeTradition
+    cantripOnly: true
+innateSpells:
+- choice: wellspringGnomeCantrip
+  traditionChoice: wellspringGnomeTradition
+  uses: atWill
+presentation:
+  name: Wellspring Gnome
+  slug: wellspring-gnome
+  description: |-
+    Some other source of magic has a greater hold on you than the primal magic of your fey lineage does. This connection might come from an occult plane or an ancient occult song; a deity, celestial, or fiend; magical effluent left behind by a mage war; or ancient rune magic.
+
+    Choose arcane, divine, or occult. You gain one cantrip from that magical tradition’s spell list (pages 304–309). You can cast this spell as an innate spell at will, as a spell of your chosen tradition. A cantrip is heightened to a spell rank equal to half your level rounded up. Whenever you gain a primal innate spell from a gnome ancestry feat, change its tradition from primal to your chosen tradition.

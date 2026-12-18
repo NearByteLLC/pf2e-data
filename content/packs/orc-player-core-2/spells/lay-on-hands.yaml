@@ -1,0 +1,44 @@
+# Player Core 2 p. 256. Carried for spell lists, builds, and its stat-block text. Declares the healing of a living
+# target, 6 Hit Points per rank. Not declared: the vitality damage to an undead target with its basic Fortitude save and
+# the –2 status penalty to AC on a failure; the +2 status bonus to AC for a healed target other than the caster (no
+# predicate says the target is the caster); that the target is willing.
+id: lay-on-hands
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- champion
+- focus
+- healing
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 1
+    target:
+      kind: creature
+      count: 1
+effects:
+- kind: when
+  when:
+    kind: living
+  effects:
+  - kind: heal
+    amount:
+      of: castRank
+      times: 6
+    energy: vitality
+presentation:
+  name: Lay on Hands
+  slug: lay-on-hands
+  description: |-
+    **Range** touch; **Targets** 1 willing living creature or 1 undead creature
+
+    Your hands become infused with powerful vitality, capable of healing a living creature or damaging an undead creature with a touch.
+
+    - **Willing Living Creature** The target regains 6 Hit Points. If the target is someone other than yourself, it also gains a +2 status bonus to AC for 1 round.
+    - **Undead Creature** The target takes 1d6 vitality damage with a basic Fortitude save; on a failure, the target also takes a –2 status penalty to AC for 1 round.
+
+    **Heightened (+1)** The amount of healing increases by 6, and the damage to an undead target increases by 1d6.

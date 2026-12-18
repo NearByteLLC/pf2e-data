@@ -1,0 +1,89 @@
+# Player Core 2 pp. 149-152. Sets the sorcerer's spellcasting tradition to occult, trains the two bloodline skills,
+# grants the sorcerous gift spells (each at its rank: the cantrip and 1st-rank spell at 1st level, the others at the
+# level the sorcerer first casts that rank), the initial bloodline spell as a focus spell, and the blood magic effect.
+# The introductory paragraph is left out. The gift cantrip is a one-answer cantrip choice, because a granted cantrip
+# joins the known spells and cannot be heightened; the source adds the answer to its cantrips and heightens it. Blood
+# magic (Eerie Veil) is declared as free actions the sorcerer is offered after Casting a Spell that is one of the
+# bloodline's sorcerous gifts cast from a spell slot or one of its bloodline spells cast with a Focus Point:
+# `blood-magic-aberrant-self` (a +2 status bonus to Will saving throws for 1 round) and `blood-magic-aberrant-target` (a
+# –1 status penalty to a foe's Will saving throws for 1 round, after a hit or a failed save). Not declared: that the
+# choice is made before the spell resolves (it is offered after the cast), and the target choice against a foe for a
+# gift spell that is carried as text, which makes no attack or save for the engine to read (only the self choice is
+# offered for it).
+id: aberrant-bloodline
+choices:
+- name: bloodlineCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - daze
+grants:
+- kind: proficiency
+  value: intimidation
+- kind: proficiency
+  value: occultism
+- kind: spell
+  value: phantom-pain
+- kind: spell
+  value: stupefy
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: vampiric-feast
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: confusion
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: slither
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: never-mind
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: warp-mind
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: uncontrollable-dance
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: unfathomable-song
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: tentacular-limbs
+- kind: feature
+  value: blood-magic-aberrant
+- kind: action
+  value: blood-magic-aberrant-self
+- kind: action
+  value: blood-magic-aberrant-target
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: occult
+presentation:
+  name: Aberrant
+  slug: aberrant-bloodline
+  description: |-
+    **Tradition** occult; **Bloodline Skills** Intimidation, Occultism
+
+    **Sorcerous Gifts** cantrip: *daze*; 1st: *phantom pain*; 2nd: *stupefy*; 3rd: *vampiric feast*; 4th: *confusion*; 5th: *slither*; 6th: *never mind*; 7th: *warp mind*; 8th: *uncontrollable dance*; 9th: *unfathomable song*
+
+    **Bloodline Spells** initial: *tentacular limbs*; advanced: *aberrant whispers*; greater: *unusual anatomy*
+
+    **Blood Magic—Eerie Veil** An ominous pall spills from your mind. Either one target takes a –1 status penalty to Will saving throws for 1 round or you gain a +2 status bonus to Will saving throws for 1 round.

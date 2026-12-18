@@ -1,0 +1,27 @@
+# Player Core 2 p. 49. A +1 circumstance bonus to saves against death effects and diseases. Not declared: the bonus
+# against undead or sahkil effects, and the +2 against their death effects and diseases.
+id: ward-against-corruption
+level: 5
+traits:
+- duskwalker
+prerequisites:
+- kind: trait
+  trait: duskwalker
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - death
+    - disease
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 1
+category: ancestry
+presentation:
+  name: Ward Against Corruption
+  slug: ward-against-corruption
+  description: Your soul is warded against the power of undeath and plague, as well as that of the evil former psychopomps known as sahkils. You gain a +1 circumstance bonus to saving throws against death effects, disease, and all effects from undead or sahkils. This bonus increases to +2 against an undead or sahkil’s death effect or disease.

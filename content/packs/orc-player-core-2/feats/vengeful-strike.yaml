@@ -1,0 +1,26 @@
+# Player Core 2 p. 83. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action
+# is not declared.
+id: vengeful-strike
+level: 14
+traits:
+- barbarian
+- rage
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: barbarian
+  - kind: feat
+    feat: barbarian-dedication
+- kind: feat
+  feat: come-and-get-me
+category: class
+presentation:
+  name: Vengeful Strike
+  slug: vengeful-strike
+  description: |-
+    **Trigger** A creature within your reach succeeds at an attack against you.
+
+    **Requirements** You’re under the effect of Come and Get Me.
+
+    When struck by an enemy, you respond in turn. Make a melee Strike against the triggering creature. If the triggering attack was a critical success, you can use Vengeful Strike as a free action instead of a reaction.

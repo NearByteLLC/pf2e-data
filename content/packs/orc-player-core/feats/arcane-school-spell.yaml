@@ -1,0 +1,58 @@
+# Player Core p. 223. Grants the initial school spell of the school chosen at Wizard Dedication as a focus spell of
+# the wizard archetype's source, with the focus pool that goes with it: each grant reads the build's school membership.
+id: arcane-school-spell
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: wizard-dedication
+grants:
+- kind: spell
+  value: protective-wards
+  source: wizard-dedication
+  when:
+    kind: classOption
+    classOption: school-of-ars-grammatica
+- kind: spell
+  value: force-bolt
+  source: wizard-dedication
+  when:
+    kind: classOption
+    classOption: school-of-battle-magic
+- kind: spell
+  value: earthworks
+  source: wizard-dedication
+  when:
+    kind: classOption
+    classOption: school-of-civic-wizardry
+- kind: spell
+  value: charming-push
+  source: wizard-dedication
+  when:
+    kind: classOption
+    classOption: school-of-mentalism
+- kind: spell
+  value: scramble-body
+  source: wizard-dedication
+  when:
+    kind: classOption
+    classOption: school-of-protean-form
+- kind: spell
+  value: fortify-summoning
+  source: wizard-dedication
+  when:
+    kind: classOption
+    classOption: school-of-the-boundary
+- kind: spell
+  value: hand-of-the-apprentice
+  source: wizard-dedication
+  when:
+    kind: classOption
+    classOption: school-of-unified-magical-theory
+category: archetype
+presentation:
+  name: Arcane School Spell
+  slug: arcane-school-spell
+  description: |-
+    You gain your school’s initial school spell. If you don’t already have one, you gain a focus pool of 1 Focus Point, which you can Refocus by studying.

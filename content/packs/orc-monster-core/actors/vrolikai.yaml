@@ -1,0 +1,156 @@
+# generated
+# Monster Core p. 82. Printed statistics; what no member carries is in the description as the printed line.
+id: vrolikai
+level: 20
+size: large
+traits:
+- demon
+- fiend
+- unholy
+attributes:
+  strength: 10
+  dexterity: 7
+  constitution: 9
+  intelligence: 6
+  wisdom: 6
+  charisma: 8
+statistics:
+  perception: 34
+  armorClass: 45
+  fortitude: 35
+  reflex: 33
+  will: 34
+  acrobatics: 37
+  arcana: 33
+  athletics: 36
+  deception: 36
+  intimidation: 38
+  religion: 34
+  stealth: 34
+  survival: 34
+speedFeet: 35
+speeds:
+  fly: 50
+maximumHitPoints: 440
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- chthonian
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+weaknesses:
+- trait: holy
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: black-flame-knife
+  attackModifier: 40
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 4
+  damageType: piercing
+  damageModifier: 18
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - magical
+- key: jaws
+  attackModifier: 38
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 18
+  traits:
+  - magical
+- key: stinger
+  attackModifier: 38
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 18
+  traits:
+  - magical
+  riders:
+  - vrolikai-mindwarping
+grants:
+- kind: feature
+  value: vrolikai-death-stealing-gaze
+- kind: action
+  value: vrolikai-black-flame-knives
+- kind: action
+  value: vrolikai-consume-death
+- kind: action
+  value: vrolikai-focused-flames
+- kind: action
+  value: vrolikai-mindwarping
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 44
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: massacre
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vampiric-exsanguination
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: regenerate
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: atWill
+presentation:
+  name: Vrolikai
+  slug: vrolikai
+  description: |-
+    **Perception** truesight
+
+    **Saves** +1 to all saves vs. magic
+
+    **Rituals** DC 44; *demonic pact*
+
+    **Divine Innate Spells** **Constant** *truesight

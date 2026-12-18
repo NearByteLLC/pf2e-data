@@ -1,0 +1,21 @@
+# Player Core p. 43. Poison resistance of half the level, minimum 1. Not declared: the faster recovery from a poison
+# affliction's stages, which the host applies.
+id: strong-blooded-dwarf
+prerequisites:
+- kind: ancestry
+  ancestry: dwarf
+
+effects:
+- kind: modify
+  fact: resistance
+  key: poison
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Strong-Blooded Dwarf
+  slug: strong-blooded-dwarf
+  description: |-
+    Your blood runs hearty and strong, and you can shake off toxins. You gain poison resistance equal to half your level (minimum 1), and each of your successful saving throws against a poison affliction reduces its stage by 2, or by 1 for a virulent poison. Each critical success against an ongoing poison reduces its stage by 3, or by 2 for a virulent poison.

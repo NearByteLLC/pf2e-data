@@ -1,0 +1,88 @@
+# Player Core 2 pp. 149-152. Sets the sorcerer's spellcasting tradition to divine, trains the two bloodline skills,
+# grants the sorcerous gift spells (each at its rank: the cantrip and 1st-rank spell at 1st level, the others at the
+# level the sorcerer first casts that rank), the initial bloodline spell as a focus spell, and the blood magic effect.
+# The introductory paragraph is left out. The gift cantrip is a one-answer cantrip choice, because a granted cantrip
+# joins the known spells and cannot be heightened; the source adds the answer to its cantrips and heightens it. Blood
+# magic (Divine Aura) is declared as free actions the sorcerer is offered after Casting a Spell that is one of the
+# bloodline's sorcerous gifts cast from a spell slot or one of its bloodline spells cast with a Focus Point:
+# `blood-magic-angelic-self` and `blood-magic-angelic-ally` (a +1 status bonus to saving throws for 1 round, to the
+# sorcerer or to an ally the spell reached). Not declared: that the choice is made before the spell resolves (it is
+# offered after the cast), and the target choice against a foe for a gift spell that is carried as text, which makes no
+# attack or save for the engine to read (only the self choice is offered for it).
+id: angelic-bloodline
+choices:
+- name: bloodlineCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - light
+grants:
+- kind: proficiency
+  value: diplomacy
+- kind: proficiency
+  value: religion
+- kind: spell
+  value: heal
+- kind: spell
+  value: spiritual-armament
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: holy-light
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: divine-wrath
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: divine-immolation
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: blessed-boundary
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: divine-decree
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: moment-of-renewal
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: foresight
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: angelic-halo
+- kind: feature
+  value: blood-magic-angelic
+- kind: action
+  value: blood-magic-angelic-self
+- kind: action
+  value: blood-magic-angelic-ally
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: divine
+presentation:
+  name: Angelic
+  slug: angelic-bloodline
+  description: |-
+    **Tradition** divine; **Bloodline Skills** Diplomacy, Religion
+
+    **Sorcerous Gifts** cantrip: *light*; 1st: *heal*; 2nd: *spiritual armament*; 3rd: *holy light*; 4th: *divine wrath*; 5th: *divine immolation*; 6th: *blessed boundary*; 7th: *divine decree*; 8th: *moment of renewal*; 9th: *foresight*
+
+    **Bloodline Spells** initial: *angelic halo*; advanced: *angelic wings*; greater: *celestial brand*
+
+    **Blood Magic—Divine Aura** You project a warming aura that protects you or one target, granting a +1 status bonus to saving throws for 1 round.

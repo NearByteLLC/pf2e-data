@@ -1,0 +1,39 @@
+# Player Core p. 359. Carried for spell lists, builds, and its stat-block text: the cast reports `stupefy` to the host,
+# which runs the spell.
+id: stupefy
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: stupefy
+presentation:
+  name: Stupefy
+  slug: stupefy
+  description: |-
+    **Duration** varies
+
+    You dull the target’s mind, depending on its Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is stupefied 1 until the start of your next turn.
+
+    **Failure** The target is stupefied 2 for 1 minute.
+
+    **Critical Failure** The target is stupefied 3 for 1 minute.

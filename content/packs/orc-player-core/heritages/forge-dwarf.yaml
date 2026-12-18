@@ -1,0 +1,18 @@
+id: forge-dwarf
+prerequisites:
+- kind: ancestry
+  ancestry: dwarf
+effects:
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Forge Dwarf
+  slug: forge-dwarf
+  description: |-
+    You have a remarkable adaptation to hot environments. This grants you fire resistance equal to half your level (minimum 1), and you treat environmental heat effects as if they were one step less extreme (incredible heat becomes extreme, extreme heat becomes severe, and so on).

@@ -1,0 +1,35 @@
+# Player Core 2 p. 244. Carried for spell lists, builds, and its stat-block text: the cast reports `d-j-vu` to the host,
+# which runs the spell.
+id: d-j-vu
+rank: 1
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- incapacitation
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 100
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: rounds
+  amount: 2
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: d-j-vu
+presentation:
+  name: Déjà Vu
+  slug: d-j-vu
+  description: |-
+    You loop a thought process in the target’s mind, forcing it to repeat a moment’s worth of actions. The target must attempt a Will save. If the target fails, whatever actions the target uses on its next turn, it must repeat on its following turn. The actions must be repeated in the same order and as close to the same specifics as possible. For example, if the target makes an attack, it must repeat the attack against the same creature, if possible, and if the target moves, it must move the same distance and direction, if possible, on its next turn.
+
+    If the target can’t repeat an action, such as Casting a Spell that has been exhausted or needing to target a creature that has died, it can act as it chooses for that action but becomes stupefied 1 until the end of its turn.

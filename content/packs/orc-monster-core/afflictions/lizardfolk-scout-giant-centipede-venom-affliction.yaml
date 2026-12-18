@@ -1,0 +1,55 @@
+# generated
+# Monster Core p. 227. Lizardfolk Scout.
+id: lizardfolk-scout-giant-centipede-venom-affliction
+level: 1
+traits:
+- poison
+save: fortitude
+dc: 14
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 4
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 4
+    damageType: poison
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 4
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: fatigued
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Giant Centipede Venom
+  slug: lizardfolk-scout-giant-centipede-venom-affliction

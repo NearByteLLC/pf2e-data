@@ -1,0 +1,27 @@
+# generated
+# Monster Core p. 32. Lyrakien: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: lyrakien-starlight-blast
+cost:
+  kind: actions
+  amount: 2
+traits:
+- holy
+- light
+area:
+  kind: emanation
+  sizeFeet: 5
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 17
+  basic: true
+  damage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Starlight Blast
+  slug: lyrakien-starlight-blast
+  description: |-
+    The lyrakien unleashes a blast of holy starlight in a 5-foot emanation. Enemies in the area take 2d6 spirit damage with a DC 17 basic Reflex save. The lyrakien can’t use Starlight Blast or their starlight ray ranged attack for 1d4 rounds.

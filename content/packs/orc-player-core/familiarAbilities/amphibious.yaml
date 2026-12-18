@@ -1,0 +1,17 @@
+# Player Core p. 259. A pet ability (p. 259), which a familiar may also select (p. 213). Gives a swim Speed of 25 feet,
+# the pet’s land Speed, and lets it breathe water. Not declared: the amphibious trait, and a swim or land Speed that
+# follows a faster Speed of the other kind.
+id: amphibious
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: atLeast
+  value: 25
+- kind: modify
+  fact: breathesWater
+presentation:
+  name: Amphibious
+  slug: amphibious
+  description: |-
+    It gains the amphibious trait, allowing it to breathe in both air and water, and has both a land Speed and a swim Speed, each equal to its highest land Speed or swim Speed.

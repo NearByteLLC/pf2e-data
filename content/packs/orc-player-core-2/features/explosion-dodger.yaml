@@ -1,0 +1,25 @@
+# Player Core 2 p. 60. The Reflex rank is the class’s 15th-level row.
+id: explosion-dodger
+level: 15
+traits:
+- alchemist
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - reflex
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Explosion Dodger
+  slug: explosion-dodger
+  description: |-
+    Your experiments taught you to fling yourself out of the way of sudden explosions. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.

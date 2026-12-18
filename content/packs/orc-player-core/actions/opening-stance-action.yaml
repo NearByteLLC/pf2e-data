@@ -1,0 +1,24 @@
+# Player Core p. 150. A free action when initiative is rolled that uses one single-action stance the fighter has.
+id: opening-stance-action
+cost:
+  kind: free
+traits:
+- fighter
+trigger:
+  event: initiative
+  timing: after
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    select:
+      trait: stance
+presentation:
+  name: Opening Stance
+  slug: opening-stance-action
+  description: |-
+    **Trigger** You roll initiative.
+
+    At the first sign of trouble, often before you consciously realize the danger, you drop into a stance with a mere thought. Use an action that has the stance trait.

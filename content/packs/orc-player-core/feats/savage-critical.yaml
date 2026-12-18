@@ -1,0 +1,36 @@
+# Player Core p. 151. When the fighter Strikes with a weapon or unarmed attack for which they are legendary, a roll of 19
+# on the die whose result is a success becomes a critical success; a failure on a 19 is left alone. The binding reads the
+# attack once its degree is known: the fighter is the attacker, the Strike's proficiency rank is legendary
+# (`strikeRank` inside `eventStrike` reads the attacker's rank with that Strike), the natural die is 19, and the degree is
+# a success, which `adjustDegree` raises one step.
+id: savage-critical
+level: 18
+traits:
+- fighter
+trigger:
+  event: attack
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventStrike
+      where:
+        kind: strikeRank
+        atLeast: legendary
+    - kind: eventNatural
+      atLeast: 19
+      atMost: 19
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+category: class
+presentation:
+  name: Savage Critical
+  slug: savage-critical
+  description: |-
+    The wounds you inflict are grievous. When you Strike with a weapon or unarmed attack for which you have legendary proficiency, you critically succeed if you roll a 19 on the die as long as that result would be a success. This has no effect on a 19 if the result would be a failure.

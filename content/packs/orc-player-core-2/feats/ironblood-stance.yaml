@@ -1,0 +1,26 @@
+# Player Core 2 p. 123. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants
+# its stance action, ironblood-stance-action, which carries the stance rule as far as the engine expresses it.
+id: ironblood-stance
+level: 8
+traits:
+- monk
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: monk
+  - kind: feat
+    feat: monk-dedication
+grants:
+- kind: action
+  value: ironblood-stance-action
+category: class
+presentation:
+  name: Ironblood Stance
+  slug: ironblood-stance
+  description: |-
+    **Requirements** You are unarmored.
+
+    You enter the stance of impenetrable iron, refusing to yield to any blow. You can make iron sweep unarmed attacks. These deal 1d8 bludgeoning damage; are in the brawling group; and have the nonlethal, parry, sweep, and unarmed traits.
+
+    While in Ironblood Stance, you gain resistance 2 to all damage. The resistance increases to 3 at 12th level, to 4 at 16th level, and to 5 at 20th level.

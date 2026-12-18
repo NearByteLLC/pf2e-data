@@ -1,0 +1,181 @@
+# generated
+# Monster Core p. 34. Printed statistics; what no member carries is in the description as the printed line.
+id: kanya
+level: 7
+size: large
+traits:
+- azata
+- celestial
+- holy
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 5
+  intelligence: 2
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 14
+  reflex: 16
+  will: 16
+  acrobatics: 14
+  athletics: 17
+  deception: 16
+  diplomacy: 18
+  nature: 14
+  performance: 20
+  religion: 14
+  survival: 12
+speedFeet: 25
+speeds:
+  fly: 45
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: unholy
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: longsword
+  attackModifier: 18
+  effectTraits:
+  - holy
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  extraDamage:
+  - damageType: sonic
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: tail
+  attackModifier: 17
+  effectTraits:
+  - holy
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: kanya-free-expression
+- kind: feature
+  value: kanya-muses-courage
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 26
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: counter-performance
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: courageous-anthem
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: summon-instrument
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: uplifting-overture-spell
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Kanya
+  slug: kanya
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** +1 longsword, virtuoso harp

@@ -1,0 +1,121 @@
+# generated
+# Monster Core p. 134. Printed statistics; what no member carries is in the description as the printed line.
+id: dullahan
+level: 7
+traits:
+- uncommon
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 2
+  intelligence: 2
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 28
+  fortitude: 13
+  reflex: 15
+  will: 17
+  athletics: 15
+  intimidation: 17
+  stealth: 13
+  survival: 15
+speedFeet: 20
+maximumHitPoints: 95
+senses:
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: full-plate
+  definition:
+    packId: orc-player-core
+    id: full-plate
+  placement:
+    kind: worn
+immunities:
+- bleed
+- effectTrait: fear
+- effectTrait: death
+- effectTrait: disease
+- poison
+- effectTrait: poison
+- condition: paralyzed
+- condition: unconscious
+weaknesses:
+- trait: holy
+  value: 5
+fastHealing: 5
+strikes:
+- key: keen-longsword
+  attackModifier: 18
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: keen-returning-hatchet
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - sweep
+- key: fist
+  attackModifier: 18
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+- key: keen-returning-hatchet-ranged
+  attackModifier: 14
+  rangeIncrementFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - thrown
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 30
+    dc: 23
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: dullahan-head-hunter
+- kind: action
+  value: dullahan-reap
+- kind: action
+  value: dullahan-summon-steed
+presentation:
+  name: Dullahan
+  slug: dullahan
+  description: |-
+    **Items** +1 hatchet, +1 longsword
+
+    **Frightful Presence** 30 feet, DC 23.

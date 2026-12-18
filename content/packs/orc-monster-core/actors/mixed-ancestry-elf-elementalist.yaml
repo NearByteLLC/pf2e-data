@@ -1,0 +1,124 @@
+# generated
+# Monster Core p. 151. Printed statistics; what no member carries is in the description as the printed line.
+id: mixed-ancestry-elf-elementalist
+level: 2
+traits:
+- elf
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 0
+  intelligence: 4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 11
+  armorClass: 17
+  fortitude: 5
+  reflex: 11
+  will: 8
+  acrobatics: 7
+  arcana: 8
+  athletics: 5
+  deception: 4
+  nature: 6
+  stealth: 7
+  lore:
+  - subject: Elemental
+    value: 8
+speedFeet: 30
+maximumHitPoints: 20
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: dagger-ranged
+  attackModifier: 9
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: mixed-ancestry-elf-elementalist-elf-step
+- kind: action
+  value: mixed-ancestry-elf-elementalist-elemental-field
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 18
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: thunderstrike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+presentation:
+  name: Mixed-ancestry Elf Elementalist
+  slug: mixed-ancestry-elf-elementalist

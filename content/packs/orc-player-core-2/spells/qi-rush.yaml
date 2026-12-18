@@ -1,0 +1,24 @@
+# Player Core 2 p. 257. Carried for spell lists, builds, and its stat-block text: the cast reports `qi-rush` to the
+# host, which runs the spell.
+id: qi-rush
+rank: 1
+focus: true
+traditions:
+- divine
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- monk
+cast:
+  variants:
+  - actions: 1
+effects:
+- kind: reportInformation
+  topic: qi-rush
+presentation:
+  name: Qi Rush
+  slug: qi-rush
+  description: |-
+    Accelerated by your qi, you move with such speed you become a blur. Move two times: two Strides, two Steps, or one Stride and one Step (in either order). You gain the concealed condition during this movement and until the start of your next turn.

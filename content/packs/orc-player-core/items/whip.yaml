@@ -1,0 +1,31 @@
+# Player Core p. 278. The nonlethal trait is carried as the `nonlethal` weapon flag with the knockout it applies, and kept as a label.
+id: whip
+category: weapon
+level: 0
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  nonlethal: true
+  knockoutCondition: unconscious
+  group: flail
+price:
+  silver: 1
+bulk: '1'
+traits:
+- disarm
+- finesse
+- reach
+- trip
+labels:
+- nonlethal
+presentation:
+  name: Whip
+  slug: whip
+  description: |-
+    This long strand of thick leather, often braided, delivers a painful but nonlethal slash at a distance, usually accompanied by a distinctive cracking sound.

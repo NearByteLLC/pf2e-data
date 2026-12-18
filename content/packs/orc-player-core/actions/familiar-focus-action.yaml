@@ -1,0 +1,21 @@
+# Player Core p. 214. The familiar’s two actions, once a day, restore 1 Focus Point to its master, up to the pool’s
+# maximum. Offered through the familiar focus ability.
+id: familiar-focus-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- concentrate
+frequency:
+  period: day
+target:
+  kind: master
+  count: 1
+effects:
+- kind: restoreFocus
+  amount: 1
+presentation:
+  name: Familiar Focus
+  slug: familiar-focus-action
+  description: |-
+    Once per day, your familiar can use 2 actions with the concentrate trait to restore 1 Focus Point to your focus pool, up to your usual maximum. You must have a focus pool to select this.

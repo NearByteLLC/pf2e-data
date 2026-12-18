@@ -1,0 +1,115 @@
+# generated
+# Monster Core p. 346. Printed statistics; what no member carries is in the description as the printed line.
+id: werewolf
+level: 3
+traits:
+- beast
+- human
+- humanoid
+- werecreature
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 2
+  intelligence: -1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 9
+  armorClass: 17
+  fortitude: 11
+  reflex: 9
+  will: 7
+  acrobatics: 7
+  athletics: 9
+  survival: 10
+speedFeet: 25
+maximumHitPoints: 63
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: battle-axe
+  definition:
+    packId: orc-player-core
+    id: battle-axe
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+materialWeaknesses:
+- material: silver
+  amount: 5
+strikes:
+- key: battle-axe
+  weapon: battle-axe
+  attackModifier: 11
+  damageModifier: 8
+- key: claw
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+- key: jaws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+- key: composite-shortbow
+  attackModifier: 9
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - deadly: d10
+grants:
+- kind: feature
+  value: werewolf-wolfempathy
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: werewolf-change-shape
+- kind: feature
+  value: werewolf-curseofthewerewolf
+- kind: feature
+  value: werewolf-moonfrenzy
+- kind: feature
+  value: werewolf-packattack
+presentation:
+  name: Werewolf
+  slug: werewolf
+  description: |-
+    **Languages** wolf empathy
+
+    **Items** composite shortbow (20 arrows)
+
+    **Melee** [one-action] jaws +11, **Damage** 1d8+8 piercing plus curse of the werewolf
+
+    **Ranged** [one-action] composite shortbow +9 (deadly d10, range increment 60 feet, reload 0), **Damage** 1d6+4 piercing

@@ -1,0 +1,28 @@
+# generated
+# Monster Core p. 235. Mummy Pharaoh: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: mummy-pharaoh-veil-of-sand
+cost:
+  kind: actions
+  amount: 1
+traits:
+- aura
+- divine
+- earth
+area:
+  kind: emanation
+  sizeFeet: 5
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 28
+  basic: true
+  damage:
+  - damageType: slashing
+    damage:
+      count: 4
+      sides: 6
+presentation:
+  name: Veil of Sand
+  slug: mummy-pharaoh-veil-of-sand
+  description: |-
+    Sand whirls around the mummy pharaoh in a 5-foot emanation until the beginning of their next turn. Creatures inside the sand are concealed to those outside it and any living creature ending its turn within the sand takes 4d6 slashing damage with a DC 28 basic Fortitude save. Veil of Sand ends if the mummy takes damage from their water weakness.

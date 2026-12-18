@@ -1,0 +1,61 @@
+# generated
+# Monster Core p. 41. Printed statistics; what no member carries is in the description as the printed line.
+id: cave-bear
+level: 6
+size: large
+traits:
+- animal
+attributes:
+  strength: 6
+  dexterity: 1
+  constitution: 6
+  intelligence: -4
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 13
+  armorClass: 24
+  fortitude: 16
+  reflex: 11
+  will: 13
+  athletics: 16
+  survival: 11
+speedFeet: 35
+maximumHitPoints: 95
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+- key: claw
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - grab
+grants:
+- kind: feature
+  value: cave-bear-mauler
+- kind: action
+  value: cave-bear-rush
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Cave Bear
+  slug: cave-bear

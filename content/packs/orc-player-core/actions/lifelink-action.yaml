@@ -1,0 +1,23 @@
+# Player Core p. 214. Carried for its stat-block text: the action reports `lifelink-action` to the host, which runs it.
+# The master’s reaction, offered whenever a dependent of the master is about to take damage. Not declared: that the
+# damage would reduce the familiar to 0 Hit Points, and the transfer of the damage. Offered through the lifelink
+# ability.
+id: lifelink-action
+cost:
+  kind: reaction
+traits:
+- concentrate
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: eventTarget
+    is: dependent
+effects:
+- kind: reportInformation
+  topic: lifelink-action
+presentation:
+  name: Lifelink
+  slug: lifelink-action
+  description: |-
+    If your familiar would be reduced to 0 HP by damage, as a reaction with the concentrate trait, you can take all the damage, and your familiar takes none. However, special effects that would occur due to that damage (such as snake venom) still apply.

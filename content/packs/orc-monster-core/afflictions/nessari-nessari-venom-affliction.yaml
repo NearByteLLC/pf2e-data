@@ -1,0 +1,51 @@
+# generated
+# Monster Core p. 92. Nessari.
+id: nessari-nessari-venom-affliction
+level: 20
+traits:
+- poison
+save: fortitude
+dc: 43
+maximumDuration:
+  kind: rounds
+  amount: 10
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 6
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 7
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 8
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 3
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Nessari Venom
+  slug: nessari-nessari-venom-affliction

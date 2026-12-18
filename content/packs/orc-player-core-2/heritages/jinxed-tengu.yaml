@@ -1,0 +1,26 @@
+# Player Core 2 p. 33. A success on a save against a curse or misfortune effect becomes a critical success. Not
+# declared: the DC 17 flat check that reduces a doomed condition you would gain.
+id: jinxed-tengu
+prerequisites:
+- kind: ancestry
+  ancestry: tengu
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - curse
+      - misfortune
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Jinxed Tengu
+  slug: jinxed-tengu
+  description: Your lineage has been exposed to curse after curse, and now they slide off your feathers like rain. If you succeed at a saving throw against a curse or misfortune effect, you get a critical success instead. When you would gain the doomed condition, attempt a DC 17 flat check. On a success, reduce the value of the doomed condition you would gain by 1.

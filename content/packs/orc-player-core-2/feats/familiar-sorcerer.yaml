@@ -1,0 +1,23 @@
+# Player Core 2 p. 152. Grants a familiar with the ordinary number of abilities.
+id: familiar-sorcerer
+level: 1
+traits:
+- sorcerer
+prerequisites:
+- kind: any
+  requirements:
+  - kind: class
+    class: sorcerer
+  - kind: feat
+    feat: sorcerer-dedication
+grants:
+- kind: companion
+  value: familiar-template
+  role: familiar
+  replacement: downtime
+category: class
+presentation:
+  name: Familiar
+  slug: familiar-sorcerer
+  description: |-
+    An animal serves you and assists your spellcasting. You gain a familiar (rules for familiars are found on page 212 of *Player Core*).

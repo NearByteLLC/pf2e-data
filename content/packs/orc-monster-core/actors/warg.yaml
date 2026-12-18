@@ -1,0 +1,73 @@
+# generated
+# Monster Core p. 341. Printed statistics; what no member carries is in the description as the printed line.
+id: warg
+level: 2
+traits:
+- beast
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 3
+  intelligence: -1
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 11
+  reflex: 9
+  will: 6
+  acrobatics: 7
+  athletics: 8
+  deception: 6
+  intimidation: 6
+  stealth: 7
+  survival: 8
+speedFeet: 40
+maximumHitPoints: 36
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+- packId: orc-player-core
+  id: orcish
+strikes:
+- key: jaws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  riders:
+  - grab
+grants:
+- kind: action
+  value: warg-avengingbite
+- kind: feature
+  value: warg-packattack
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 6
+        flat: 2
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Warg
+  slug: warg
+  description: |-
+    **Swallow Whole** [one-action] Small, 1d6+2 bludgeoning, Rupture 9

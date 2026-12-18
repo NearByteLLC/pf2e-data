@@ -1,0 +1,18 @@
+# generated
+# Monster Core p. 92. Nessari: exposes a creature its Strike damages.
+id: nessari-nessari-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: nessari-nessari-venom
+effects:
+- kind: applyAffliction
+  affliction: nessari-nessari-venom-affliction
+  recipient: target
+presentation:
+  name: Nessari Venom
+  slug: nessari-nessari-venom-exposure

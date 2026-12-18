@@ -1,0 +1,40 @@
+id: force-bolt
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- focus
+- force
+- manipulate
+- wizard
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      above: 1
+      every: 2
+      plus: 1
+    sides: 4
+    flat:
+      of: castRank
+      above: 1
+      every: 2
+      plus: 1
+  damageType: force
+presentation:
+  name: Force Bolt
+  slug: force-bolt
+  description: |-
+    You fire an arrow-shaped bolt of force, one of the most common and reliable forms of battle magic. It automatically hits and deals {{effects.0.damage|1d4+1}} force damage to the target.
+
+    **Heightened (+2)** The damage increases by 1d4+1.

@@ -1,0 +1,94 @@
+# generated
+# Monster Core p. 64. Printed statistics; what no member carries is in the description as the printed line.
+id: clay-effigy
+level: 10
+size: large
+traits:
+- uncommon
+- construct
+- mindless
+living: false
+attributes:
+  strength: 6
+  dexterity: -1
+  constitution: 6
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 16
+  armorClass: 29
+  fortitude: 23
+  reflex: 16
+  will: 17
+  athletics: 24
+speedFeet: 20
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - adamantine
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+strikes:
+- key: fist
+  attackModifier: 24
+  reachFeet: 10
+  effectTraits:
+  - sanctified
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: clay-effigy-sacred-art
+- kind: feature
+  value: clay-effigy-effigys-curse
+- kind: action
+  value: clay-effigy-cast-out
+- kind: action
+  value: clay-effigy-heavy-stride
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Clay Effigy
+  slug: clay-effigy
+  description: |-
+    **Resistances** spells 10 (except cold, earth, or water)

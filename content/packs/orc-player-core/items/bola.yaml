@@ -1,0 +1,31 @@
+# Player Core p. 281. The nonlethal trait is carried as the `nonlethal` weapon flag with the knockout it applies, and kept as a label.
+id: bola
+category: weapon
+level: 0
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  nonlethal: true
+  knockoutCondition: unconscious
+  group: sling
+  rangeIncrementFeet: 20
+price:
+  silver: 5
+bulk: 'L'
+traits:
+- rangedTrip
+- thrown
+labels:
+- nonlethal
+presentation:
+  name: Bola
+  slug: bola
+  description: |-
+    This throwing weapon consists of weights tied to the end of long cords, which can be used to bludgeon foes or entangle their legs.

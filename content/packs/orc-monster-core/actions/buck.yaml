@@ -1,0 +1,40 @@
+# Monster Core p. 358. Parameter `dc`: the listed DC. Display only: no trigger can name "a creature Mounts, or uses
+# Command an Animal while riding, this monster" (an `activityUse` filter reads the activity's traits and its source's side,
+# not which activity it is or whom it is used on), so the engine never offers it and the host does. The program is
+# declared for the host to run against the triggering creature: a Reflex save against the DC, prone on a failure, and
+# 1d6 bludgeoning besides on a critical failure. Left to the host: ending the rider's mount link and the fall's damage.
+id: buck
+cost:
+  kind: reaction
+displayOnly: true
+parameters:
+- name: dc
+  kind: dc
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: requestSave
+  defense: reflex
+  dc:
+    parameter: dc
+  failure:
+  - kind: applyCondition
+    condition: prone
+  criticalFailure:
+  - kind: applyCondition
+    condition: prone
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: bludgeoning
+presentation:
+  name: Buck
+  slug: buck
+  description: |-
+    Most monsters that serve as mounts can attempt to buck off unwanted or annoying riders, but most mounts won’t use this reaction against a trusted creature unless they’re spooked or mistreated.
+
+    **Trigger** A creature Mounts or uses the Command an Animal action while riding the monster.
+
+    **Effect** The triggering creature must succeed at a Reflex saving throw against the listed DC or fall off the creature and land prone. If the save is a critical failure, the triggering creature also takes 1d6 bludgeoning damage in addition to the normal damage for the fall.

@@ -1,0 +1,25 @@
+# Player Core p. 197. The proficiency increase is the class's 17th-level row.
+id: prodigious-will
+level: 17
+traits:
+- wizard
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Prodigious Will
+  slug: prodigious-will
+  description: |-
+    Your mind is simply too complex and sophisticated to be tampered with. Your proficiency rank for Will saves increases to master. When you roll a success at a Will save, you get a critical success instead.
