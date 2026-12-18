@@ -160,7 +160,31 @@ GENERIC_OPTION_FIELDS = (
 # Kinds exported as arrays of opaque token strings rather than definition objects. Each token is authored
 # as its own file so it can carry a presentation entry.
 VOCABULARY_KINDS = ("creatureTraits", "creatureTypes")
-VOCABULARY_FIELDS = ("id",)
+# A token may carry `identification`: the skills that identify a creature with the trait and the difficulty the
+# trait adds to the check. It is authored on the token's own file and exported as the engine's
+# `creatureIdentification` table, which is keyed by trait and is not a directory of its own.
+VOCABULARY_FIELDS = ("id", "identification")
+IDENTIFICATION_KIND = "creatureIdentification"
+IDENTIFICATION_FIELDS = ("skills", "difficulty")
+IDENTIFICATION_SKILLS = (
+    "acrobatics",
+    "arcana",
+    "athletics",
+    "crafting",
+    "deception",
+    "diplomacy",
+    "intimidation",
+    "medicine",
+    "nature",
+    "occultism",
+    "performance",
+    "religion",
+    "society",
+    "stealth",
+    "survival",
+    "thievery",
+)
+IDENTIFICATION_DIFFICULTIES = ("hard", "veryHard", "incrediblyHard")
 
 DEFINITION_FIELDS = {
     "items": ITEM_FIELDS,
@@ -685,6 +709,10 @@ def load_pack(directory: Path, problems: list[str]) -> Pack | None:
         )
         for kind, entities in definitions.items()
     }
+    identification = _identification_table(directory, definitions, problems)
+
+    if identification:
+        exported_definitions[IDENTIFICATION_KIND] = identification
 
     envelope = {
         "schemaVersion": data.get("schemaVersion"),
@@ -710,6 +738,63 @@ def load_pack(directory: Path, problems: list[str]) -> Pack | None:
         source=data.get("source") if isinstance(data.get("source"), str) else None,
         provenance=provenance,
     )
+
+
+def _identification_table(
+    directory: Path,
+    definitions: dict[str, list[dict[str, Any]]],
+    problems: list[str],
+) -> list[dict[str, Any]]:
+    """Collects the `identification` members of the vocabulary tokens into the engine's table, in kind then file
+    order. An entry names its token as `trait` and carries `skills`, `difficulty`, or both."""
+    table: list[dict[str, Any]] = []
+
+    for kind in VOCABULARY_KINDS:
+        for entity in definitions.get(kind, []):
+            if "identification" not in entity:
+                continue
+
+            token = entity.get("id")
+            where = f"{directory / kind}: '{token}' identification"
+            value = entity["identification"]
+
+            if not isinstance(value, dict) or not value:
+                problems.append(f"{where} must be a mapping with 'skills', 'difficulty', or both.")
+                continue
+
+            for key in value:
+                if key not in IDENTIFICATION_FIELDS:
+                    problems.append(f"{where} has unknown member '{key}'.")
+
+            entry: dict[str, Any] = {"trait": token}
+
+            if "skills" in value:
+                skills = value["skills"]
+
+                if (
+                    not isinstance(skills, list)
+                    or not skills
+                    or any(skill not in IDENTIFICATION_SKILLS for skill in skills)
+                    or len(set(skills)) != len(skills)
+                ):
+                    problems.append(
+                        f"{where}: 'skills' must be a non-empty list of distinct skills other than Lore."
+                    )
+                else:
+                    entry["skills"] = list(skills)
+
+            if "difficulty" in value:
+                if value["difficulty"] not in IDENTIFICATION_DIFFICULTIES:
+                    problems.append(
+                        f"{where}: 'difficulty' must be one of {', '.join(IDENTIFICATION_DIFFICULTIES)}."
+                    )
+                else:
+                    entry["difficulty"] = value["difficulty"]
+
+            if len(entry) > 1:
+                table.append(entry)
+
+    return table
 
 
 def _load_entities(

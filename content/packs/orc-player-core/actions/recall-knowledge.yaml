@@ -1,6 +1,10 @@
-# Player Core p. 231. A general skill action (untrained). Carried for its stat-block text: the action reports `recall-
-# knowledge` to the host, which runs it. Not declared: the check, whose skill the player suggests and whose DC the GM
-# sets.
+# Player Core p. 231. A general skill action (untrained), declared for its use on a creature: the check identifies the
+# target, so the engine rolls a skill that identifies it (the `identification` each creature type declares) against the
+# level-based DC for its level, adjusted for its rarity and for the actor's earlier attempts on the same kind of creature.
+# The action reports `recall-knowledge` on a success; what the answer is belongs to the host, as it belongs to the GM. A
+# critical failure declares nothing: a false answer is the GM's to give or withhold.
+# Not declared: recalling knowledge about a topic that is not a creature, whose skill the player suggests and whose DC the
+# GM sets, and a Lore skill used to identify a creature.
 id: recall-knowledge
 cost:
   kind: actions
@@ -8,9 +12,20 @@ cost:
 traits:
 - concentrate
 - secret
-effects:
-- kind: reportInformation
-  topic: recall-knowledge
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  dc: identification
+  tag: recall-knowledge
+outcomes:
+  criticalSuccess:
+  - kind: reportInformation
+    topic: recall-knowledge
+  success:
+  - kind: reportInformation
+    topic: recall-knowledge
 presentation:
   name: Recall Knowledge
   slug: recall-knowledge

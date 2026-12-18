@@ -249,7 +249,8 @@ class PackExportTests(unittest.TestCase):
                     **{
                         field: None
                         for field in fields
-                        if field != "id"
+                        # A vocabulary token is exported as its id alone; its identification is a table of its own.
+                        if field != "id" and kind not in pack_export.VOCABULARY_KINDS
                     },
                     "presentation": {"name": f"Test {kind}"},
                 }
@@ -821,6 +822,74 @@ class PackExportTests(unittest.TestCase):
 
             with self.assertRaisesRegex(pack_export.PackError, "unknown member 'level'"):
                 pack_export.build_export(root)
+
+    def test_identification_is_exported_as_a_table_keyed_by_trait(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            _write_pack(root, {
+                "creatureTypes": [{
+                    "id": "test-type",
+                    "identification": {"skills": ["arcana", "nature"]},
+                    "presentation": {"name": "Test Type"},
+                }],
+                "creatureTraits": [
+                    {
+                        "id": "test-scarce",
+                        "identification": {"difficulty": "veryHard"},
+                        "presentation": {"name": "Test Scarce"},
+                    },
+                    {"id": "test-plain", "presentation": {"name": "Test Plain"}},
+                ],
+            })
+            exported = json.loads(
+                pack_export.build_export(root)["export/packs/test-pack.json"]
+            )
+
+        self.assertEqual(
+            exported["definitions"]["creatureTraits"], ["test-plain", "test-scarce"]
+        )
+        self.assertEqual(exported["definitions"]["creatureTypes"], ["test-type"])
+        self.assertEqual(
+            exported["definitions"]["creatureIdentification"],
+            [
+                {"trait": "test-scarce", "difficulty": "veryHard"},
+                {"trait": "test-type", "skills": ["arcana", "nature"]},
+            ],
+        )
+
+    def test_a_pack_with_no_identification_exports_no_table(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            _write_pack(root, {"creatureTypes": [{
+                "id": "test-type",
+                "presentation": {"name": "Test Type"},
+            }]})
+            exported = json.loads(
+                pack_export.build_export(root)["export/packs/test-pack.json"]
+            )
+
+        self.assertNotIn("creatureIdentification", exported["definitions"])
+
+    def test_identification_rejects_what_the_engine_refuses(self) -> None:
+        cases = {
+            "must be a mapping": {},
+            "unknown member 'lore'": {"skills": ["arcana"], "lore": "test"},
+            "'skills' must be": {"skills": ["lore"]},
+            "'skills' must be a": {"skills": ["arcana", "arcana"]},
+            "'difficulty' must be": {"difficulty": "easy"},
+        }
+
+        for message, identification in cases.items():
+            with self.subTest(message=message), tempfile.TemporaryDirectory() as temporary:
+                root = Path(temporary)
+                _write_pack(root, {"creatureTypes": [{
+                    "id": "test-type",
+                    "identification": identification,
+                    "presentation": {"name": "Test Type"},
+                }]})
+
+                with self.assertRaisesRegex(pack_export.PackError, message):
+                    pack_export.build_export(root)
 
     def test_policy_admits_every_engine_kind_except_deities(self) -> None:
         policy = pack_export.load_policy(pack_export.repository_root())

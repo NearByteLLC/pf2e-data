@@ -17992,12 +17992,29 @@
           "concentrate",
           "secret"
         ],
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "recall-knowledge"
-          }
-        ]
+        "target": {
+          "kind": "creature",
+          "count": 1
+        },
+        "check": {
+          "context": "skill",
+          "dc": "identification",
+          "tag": "recall-knowledge"
+        },
+        "outcomes": {
+          "criticalSuccess": [
+            {
+              "kind": "reportInformation",
+              "topic": "recall-knowledge"
+            }
+          ],
+          "success": [
+            {
+              "kind": "reportInformation",
+              "topic": "recall-knowledge"
+            }
+          ]
+        }
       },
       {
         "id": "refocus",
@@ -66723,6 +66740,45 @@
       {
         "id": "wealth-deity",
         "kind": "deity"
+      }
+    ],
+    "creatureIdentification": [
+      {
+        "trait": "animal",
+        "skills": [
+          "nature"
+        ]
+      },
+      {
+        "trait": "construct",
+        "skills": [
+          "arcana",
+          "crafting"
+        ]
+      },
+      {
+        "trait": "elemental",
+        "skills": [
+          "arcana"
+        ]
+      },
+      {
+        "trait": "fey",
+        "skills": [
+          "nature"
+        ]
+      },
+      {
+        "trait": "humanoid",
+        "skills": [
+          "society"
+        ]
+      },
+      {
+        "trait": "plant",
+        "skills": [
+          "nature"
+        ]
       }
     ]
   }
