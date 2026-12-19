@@ -2,6 +2,8 @@
 # GM Core p. 236. A weapon property rune.
 # Not declared: the 1d4 spirit damage to fiends and 1d4 vitality damage to undead, the blinding on a critical hit, the
 # greater rune's resistance bypass, and the Shine Bright! activation.
+# Not declared: that the grades of this rune replace one another on an item, at the difference in price: the engine
+# knows each grade only as a rune of its own, so an item can carry two of them.
 # Not declared: the Shine Bright! activation, which is carried as text.
 id: greater-brilliant
 category: gear
@@ -16,6 +18,8 @@ rune:
     count: 1
     sides: 4
   damageType: fire
+  usage:
+    item: weapon
 labels:
 - magical
 presentation:

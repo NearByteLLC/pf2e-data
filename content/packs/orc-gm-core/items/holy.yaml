@@ -1,7 +1,5 @@
 # generated
 # GM Core p. 238. A weapon property rune.
-# Not declared: usage etched onto a weapon that isn’t unholy (the rune profile declares no limit on what a rune is
-# etched onto).
 # Not declared: the extra 2d4 spirit damage against an unholy target in place of 1d4, the holy trait the Strikes gain,
 # the enfeebled condition on an unholy wielder, and the Holy Healing activation.
 # Not declared: the Holy Healing activation, which is carried as text.
@@ -18,6 +16,10 @@ rune:
     count: 1
     sides: 4
   damageType: spirit
+  usage:
+    item: weapon
+    excludedTraits:
+    - unholy
 labels:
 - holy
 - magical

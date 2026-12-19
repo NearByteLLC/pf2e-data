@@ -1,7 +1,5 @@
 # generated
 # GM Core p. 239. A weapon property rune.
-# Not declared: usage etched onto a bludgeoning melee weapon (the rune profile declares no limit on what a rune is
-# etched onto).
 # Not declared: the bludgeoning splash damage equal to the number of weapon damage dice.
 id: shockwave
 category: gear
@@ -12,6 +10,11 @@ usage:
   kind: worn
 rune:
   family: property
+  usage:
+    item: weapon
+    kind: melee
+    damageTypes:
+    - bludgeoning
 labels:
 - uncommon
 - magical

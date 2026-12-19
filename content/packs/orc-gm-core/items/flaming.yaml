@@ -1,6 +1,8 @@
 # generated
 # GM Core p. 237. A weapon property rune.
 # Not declared: the persistent fire damage on a critical hit, and the greater rune's fire resistance bypass.
+# Not declared: that the grades of this rune replace one another on an item, at the difference in price: the engine
+# knows each grade only as a rune of its own, so an item can carry two of them.
 id: flaming
 category: gear
 level: 8
@@ -14,6 +16,8 @@ rune:
     count: 1
     sides: 6
   damageType: fire
+  usage:
+    item: weapon
 labels:
 - fire
 - magical

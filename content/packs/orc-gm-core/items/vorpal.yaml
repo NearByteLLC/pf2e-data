@@ -1,7 +1,5 @@
 # generated
 # GM Core p. 239. A weapon property rune.
-# Not declared: usage etched onto a slashing melee weapon (the rune profile declares no limit on what a rune is etched
-# onto).
 # Not declared: the Snicker-Snack activation, which is carried as text.
 id: vorpal
 category: gear
@@ -12,6 +10,11 @@ usage:
   kind: worn
 rune:
   family: property
+  usage:
+    item: weapon
+    kind: melee
+    damageTypes:
+    - slashing
 labels:
 - rare
 - magical

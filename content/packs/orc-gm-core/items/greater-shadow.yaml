@@ -1,8 +1,8 @@
 # generated
 # GM Core p. 227. A armor property rune.
-# Not declared: usage etched onto light or medium armor (the rune profile declares no limit on what a rune is etched
-# onto).
 # Not declared: the item bonus to Stealth checks.
+# Not declared: that the grades of this rune replace one another on an item, at the difference in price: the engine
+# knows each grade only as a rune of its own, so an item can carry two of them.
 id: greater-shadow
 category: gear
 level: 9
@@ -12,6 +12,11 @@ usage:
   kind: worn
 rune:
   family: property
+  usage:
+    item: armor
+    armorCategories:
+    - light
+    - medium
 labels:
 - magical
 - shadow

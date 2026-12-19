@@ -1,8 +1,8 @@
 # generated
-# GM Core p. 235. A specific magic shield: steel shield, with the base item's profile.
-# Not declared: shield rune family: the shield is a high-grade greater reinforcing adamantine shield, so the Hardness
-# and Hit Points printed for it are declared as printed and its reinforcing rune is not; its material is part of the
-# item.
+# GM Core p. 235. A specific magic shield: steel shield, with the base item's profile and its fundamental runes (major-reinforcing).
+# The entry names the greater reinforcing rune, but the Hardness 17 and 136 Hit Points it prints are the major rune's
+# maxima over a high-grade adamantine shield (13 and 52); the greater rune stops at 15 and 120. The pack etches the
+# major rune, which gives the printed numbers.
 # Not declared: that it can be damaged only by a disintegrate spell or an artifact tied to destruction.
 id: indestructible-shield
 category: shield
@@ -15,8 +15,13 @@ usage:
   hands: 1
 shield:
   armorClassBonus: 2
-  hardness: 17
-  hitPoints: 136
+  hardness: 13
+  hitPoints: 52
+  etchedRunes:
+  - major-reinforcing
+material:
+  id: adamantine
+  grade: high
 labels:
 - rare
 - magical

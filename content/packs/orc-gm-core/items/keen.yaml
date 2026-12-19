@@ -1,7 +1,6 @@
 # generated
 # GM Core p. 238. A weapon property rune.
-# Not declared: usage etched onto a piercing or slashing melee weapon (the rune profile declares no limit on what a rune
-# is etched onto).
+# Not declared: the critical hit on a 19 on the die when that result is a success.
 id: keen
 category: gear
 level: 13
@@ -11,6 +10,12 @@ usage:
   kind: worn
 rune:
   family: property
+  usage:
+    item: weapon
+    kind: melee
+    damageTypes:
+    - piercing
+    - slashing
 labels:
 - uncommon
 - magical

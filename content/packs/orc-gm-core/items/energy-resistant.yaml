@@ -2,6 +2,8 @@
 # GM Core p. 226. A armor property rune.
 # Not declared: the resistance to acid, cold, electricity or fire (chosen when the rune is made), and the rule that each
 # energy-resistant rune on one armor gives a different type.
+# Not declared: that the grades of this rune replace one another on an item, at the difference in price: the engine
+# knows each grade only as a rune of its own, so an item can carry two of them.
 id: energy-resistant
 category: gear
 level: 8
@@ -11,6 +13,8 @@ usage:
   kind: worn
 rune:
   family: property
+  usage:
+    item: armor
 labels:
 - magical
 presentation:

@@ -1,6 +1,8 @@
 # generated
 # GM Core p. 226. A armor property rune.
 # Not declared: the speed of donning the armor.
+# Not declared: that the grades of this rune replace one another on an item, at the difference in price: the engine
+# knows each grade only as a rune of its own, so an item can carry two of them.
 id: ready
 category: gear
 level: 6
@@ -10,6 +12,8 @@ usage:
   kind: worn
 rune:
   family: property
+  usage:
+    item: armor
 labels:
 - magical
 presentation:

@@ -1,4 +1,5 @@
-# Player Core p. 256. The invested-item limit is the host's.
+# Player Core p. 256. The feat raises the limit on invested items from 10 to 12 through the investmentLimit fact (GM Core p. 219 and the engine's
+# investment rules); the effect was added with the GM Core pack and the limit is no longer the host's.
 id: incredible-investiture
 level: 11
 traits:
@@ -8,6 +9,11 @@ prerequisites:
   attribute: charisma
   minimum: 3
 category: general
+effects:
+- kind: modify
+  fact: investmentLimit
+  type: untyped
+  value: 2
 presentation:
   name: Incredible Investiture
   slug: incredible-investiture
