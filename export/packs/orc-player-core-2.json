@@ -1568,7 +1568,57 @@
           "consumable",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "arms": {
+              "effects": [
+                {
+                  "kind": "requestSave",
+                  "defense": "fortitude",
+                  "dc": 19,
+                  "failure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "slowed",
+                      "value": 1,
+                      "duration": {
+                        "kind": "rounds",
+                        "amount": 1
+                      }
+                    }
+                  ],
+                  "criticalFailure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "slowed",
+                      "value": 1,
+                      "duration": {
+                        "kind": "minutes",
+                        "amount": 1
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ammunition": {
+          "kinds": [
+            "arrow",
+            "bolt",
+            "slingBullet",
+            "blowgunDart"
+          ],
+          "rounds": 1
+        }
       },
       {
         "id": "ghost-ink",

@@ -1,7 +1,7 @@
-# Player Core 2 p. 301. A magical ammunition from the Consumables section, level 5. The book prints no usage or Bulk
-# for it, so usage is held in one hand as for the core book's ammunition and Bulk is omitted. Its ammunition (any)
-# matches no declared ammunition kind, so it carries no ammunition member; the activation and its effect are the
-# host's.
+# Player Core 2 p. 301. A magical ammunition from the Consumables section, level 5. The book prints no usage or Bulk for
+# it, so usage is held in one hand as for the core book's ammunition and Bulk is omitted. Its ammunition (any) is
+# declared as every ammunition kind the packs define. Declared: the activation, which arms the round, and the Fortitude
+# save of its hit.
 id: freezing-ammunition
 category: gear
 level: 5
@@ -14,7 +14,38 @@ labels:
 - cold
 - consumable
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  arms:
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      dc: 19
+      failure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: rounds
+          amount: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: minutes
+          amount: 1
+ammunition:
+  kinds:
+  - arrow
+  - bolt
+  - slingBullet
+  - blowgunDart
+  rounds: 1
 presentation:
   name: Freezing Ammunition
   slug: freezing-ammunition
