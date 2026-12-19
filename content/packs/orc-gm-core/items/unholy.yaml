@@ -1,7 +1,5 @@
 # generated
 # GM Core p. 239. A weapon property rune.
-# Not declared: the extra 2d4 spirit damage against a holy target in place of 1d4, the unholy trait the Strikes gain,
-# the enfeebled condition on a holy wielder, and the Unholy Bloodshed activation.
 # Not declared: the Unholy Bloodshed activation, which is carried as text.
 id: unholy
 category: gear
@@ -12,14 +10,40 @@ usage:
   kind: worn
 rune:
   family: property
-  damage:
-    count: 1
-    sides: 4
-  damageType: spirit
   usage:
     item: weapon
     excludedTraits:
     - holy
+  effectTraits:
+  - unholy
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 4
+    damageType: spirit
+    where:
+      kind: not
+      requirement:
+        kind: targetTrait
+        any:
+        - holy
+  - damage:
+      count: 2
+      sides: 4
+    damageType: spirit
+    where:
+      kind: targetTrait
+      any:
+      - holy
+  effects:
+  - kind: when
+    when:
+      kind: trait
+      trait: holy
+    effects:
+    - kind: applyCondition
+      condition: enfeebled
+      value: 2
 labels:
 - magical
 - unholy

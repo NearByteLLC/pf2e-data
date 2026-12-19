@@ -541,7 +541,62 @@
           "damageType": "fire",
           "usage": {
             "item": "weapon"
-          }
+          },
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 1,
+                "sides": 4
+              },
+              "damageType": "spirit",
+              "where": {
+                "kind": "targetTrait",
+                "any": [
+                  "fiend"
+                ]
+              }
+            },
+            {
+              "damage": {
+                "count": 1,
+                "sides": 4
+              },
+              "damageType": "vitality",
+              "where": {
+                "kind": "targetTrait",
+                "any": [
+                  "undead"
+                ]
+              }
+            }
+          ],
+          "criticalEffects": [
+            {
+              "kind": "requestSave",
+              "defense": "fortitude",
+              "dc": 29,
+              "failure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "blinded",
+                  "duration": {
+                    "kind": "rounds",
+                    "amount": 1
+                  }
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "blinded",
+                  "duration": {
+                    "kind": "rounds",
+                    "amount": 1
+                  }
+                }
+              ]
+            }
+          ]
         },
         "labels": [
           "magical"
@@ -1195,7 +1250,18 @@
           "damageType": "void",
           "usage": {
             "item": "weapon"
-          }
+          },
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 2,
+                "sides": 4
+              },
+              "damageType": "void",
+              "persistent": true,
+              "on": "criticalHit"
+            }
+          ]
         },
         "labels": [
           "magical",
@@ -1488,9 +1554,32 @@
         },
         "rune": {
           "family": "property",
+          "line": "energy-resistant",
+          "grade": 1,
           "usage": {
             "item": "armor"
-          }
+          },
+          "parameters": [
+            {
+              "name": "energy",
+              "kind": "energy",
+              "values": [
+                "acid",
+                "cold",
+                "electricity",
+                "fire"
+              ]
+            }
+          ],
+          "effects": [
+            {
+              "kind": "modify",
+              "fact": "resistance",
+              "parameter": "energy",
+              "mode": "atLeast",
+              "value": 5
+            }
+          ]
         },
         "labels": [
           "magical"
@@ -1888,7 +1977,14 @@
           "grade": 1,
           "usage": {
             "item": "weapon"
-          }
+          },
+          "criticalEffects": [
+            {
+              "kind": "applyCondition",
+              "condition": "frightened",
+              "value": 1
+            }
+          ]
         },
         "labels": [
           "emotion",
@@ -1969,7 +2065,18 @@
           "damageType": "fire",
           "usage": {
             "item": "weapon"
-          }
+          },
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 1,
+                "sides": 10
+              },
+              "damageType": "fire",
+              "persistent": true,
+              "on": "criticalHit"
+            }
+          ]
         },
         "labels": [
           "fire",
@@ -2144,7 +2251,34 @@
           "damageType": "cold",
           "usage": {
             "item": "weapon"
-          }
+          },
+          "criticalEffects": [
+            {
+              "kind": "requestSave",
+              "defense": "fortitude",
+              "dc": 24,
+              "failure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "slowed",
+                  "value": 1,
+                  "duration": {
+                    "kind": "untilEndOfNextTurn"
+                  }
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "slowed",
+                  "value": 1,
+                  "duration": {
+                    "kind": "untilEndOfNextTurn"
+                  }
+                }
+              ]
+            }
+          ]
         },
         "labels": [
           "cold",
@@ -2587,6 +2721,11 @@
           "damageType": "spirit",
           "usage": {
             "item": "weapon"
+          },
+          "bypass": {
+            "resistance": [
+              "spirit"
+            ]
           }
         },
         "labels": [
@@ -2685,6 +2824,68 @@
           "damageType": "fire",
           "usage": {
             "item": "weapon"
+          },
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 1,
+                "sides": 4
+              },
+              "damageType": "spirit",
+              "where": {
+                "kind": "targetTrait",
+                "any": [
+                  "fiend"
+                ]
+              }
+            },
+            {
+              "damage": {
+                "count": 1,
+                "sides": 4
+              },
+              "damageType": "vitality",
+              "where": {
+                "kind": "targetTrait",
+                "any": [
+                  "undead"
+                ]
+              }
+            }
+          ],
+          "criticalEffects": [
+            {
+              "kind": "requestSave",
+              "defense": "fortitude",
+              "dc": 41,
+              "failure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "blinded",
+                  "duration": {
+                    "kind": "rounds",
+                    "amount": 1
+                  }
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "blinded",
+                  "duration": {
+                    "kind": "rounds",
+                    "amount": 1
+                  }
+                }
+              ]
+            }
+          ],
+          "bypass": {
+            "resistance": [
+              "fire",
+              "spirit",
+              "vitality"
+            ]
           }
         },
         "labels": [
@@ -2797,6 +2998,11 @@
           "damageType": "acid",
           "usage": {
             "item": "weapon"
+          },
+          "bypass": {
+            "resistance": [
+              "acid"
+            ]
           }
         },
         "labels": [
@@ -2929,6 +3135,25 @@
           "damageType": "void",
           "usage": {
             "item": "weapon"
+          },
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 4,
+                "sides": 4
+              },
+              "damageType": "void",
+              "persistent": true,
+              "on": "criticalHit"
+            }
+          ],
+          "bypass": {
+            "resistance": [
+              "void"
+            ],
+            "immunity": [
+              "void"
+            ]
           }
         },
         "labels": [
@@ -3035,9 +3260,32 @@
         },
         "rune": {
           "family": "property",
+          "line": "energy-resistant",
+          "grade": 2,
           "usage": {
             "item": "armor"
-          }
+          },
+          "parameters": [
+            {
+              "name": "energy",
+              "kind": "energy",
+              "values": [
+                "acid",
+                "cold",
+                "electricity",
+                "fire"
+              ]
+            }
+          ],
+          "effects": [
+            {
+              "kind": "modify",
+              "fact": "resistance",
+              "parameter": "energy",
+              "mode": "atLeast",
+              "value": 10
+            }
+          ]
         },
         "labels": [
           "magical"
@@ -3117,7 +3365,14 @@
           "grade": 2,
           "usage": {
             "item": "weapon"
-          }
+          },
+          "criticalEffects": [
+            {
+              "kind": "applyCondition",
+              "condition": "frightened",
+              "value": 2
+            }
+          ]
         },
         "labels": [
           "emotion",
@@ -3147,6 +3402,22 @@
           "damageType": "fire",
           "usage": {
             "item": "weapon"
+          },
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 2,
+                "sides": 10
+              },
+              "damageType": "fire",
+              "persistent": true,
+              "on": "criticalHit"
+            }
+          ],
+          "bypass": {
+            "resistance": [
+              "fire"
+            ]
           }
         },
         "labels": [
@@ -3273,6 +3544,38 @@
           "damageType": "cold",
           "usage": {
             "item": "weapon"
+          },
+          "criticalEffects": [
+            {
+              "kind": "requestSave",
+              "defense": "fortitude",
+              "dc": 34,
+              "failure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "slowed",
+                  "value": 1,
+                  "duration": {
+                    "kind": "untilEndOfNextTurn"
+                  }
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "slowed",
+                  "value": 1,
+                  "duration": {
+                    "kind": "untilEndOfNextTurn"
+                  }
+                }
+              ]
+            }
+          ],
+          "bypass": {
+            "resistance": [
+              "cold"
+            ]
           }
         },
         "labels": [
@@ -4009,6 +4312,11 @@
           "damageType": "electricity",
           "usage": {
             "item": "weapon"
+          },
+          "bypass": {
+            "resistance": [
+              "electricity"
+            ]
           }
         },
         "labels": [
@@ -4764,6 +5072,30 @@
           "damageType": "sonic",
           "usage": {
             "item": "weapon"
+          },
+          "criticalEffects": [
+            {
+              "kind": "requestSave",
+              "defense": "fortitude",
+              "dc": 34,
+              "failure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "deafened"
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "deafened"
+                }
+              ]
+            }
+          ],
+          "bypass": {
+            "resistance": [
+              "sonic"
+            ]
           }
         },
         "labels": [
@@ -4897,7 +5229,50 @@
           "grade": 2,
           "usage": {
             "item": "weapon"
-          }
+          },
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 2,
+                "sides": 6
+              },
+              "damageType": "vitality",
+              "persistent": true,
+              "where": {
+                "kind": "targetTrait",
+                "any": [
+                  "undead"
+                ]
+              }
+            }
+          ],
+          "criticalEffects": [
+            {
+              "kind": "when",
+              "when": {
+                "kind": "trait",
+                "trait": "undead"
+              },
+              "effects": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "enfeebled",
+                  "value": 1,
+                  "endsWhen": {
+                    "persistentDamageEnds": "vitality"
+                  }
+                },
+                {
+                  "kind": "applyCondition",
+                  "condition": "stupefied",
+                  "value": 1,
+                  "endsWhen": {
+                    "persistentDamageEnds": "vitality"
+                  }
+                }
+              ]
+            }
+          ]
         },
         "labels": [
           "magical"
@@ -5095,17 +5470,62 @@
         },
         "rune": {
           "family": "property",
-          "damage": {
-            "count": 1,
-            "sides": 4
-          },
-          "damageType": "spirit",
           "usage": {
             "item": "weapon",
             "excludedTraits": [
               "unholy"
             ]
-          }
+          },
+          "effectTraits": [
+            "holy"
+          ],
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 1,
+                "sides": 4
+              },
+              "damageType": "spirit",
+              "where": {
+                "kind": "not",
+                "requirement": {
+                  "kind": "targetTrait",
+                  "any": [
+                    "unholy"
+                  ]
+                }
+              }
+            },
+            {
+              "damage": {
+                "count": 2,
+                "sides": 4
+              },
+              "damageType": "spirit",
+              "where": {
+                "kind": "targetTrait",
+                "any": [
+                  "unholy"
+                ]
+              }
+            }
+          ],
+          "effects": [
+            {
+              "kind": "when",
+              "when": {
+                "kind": "trait",
+                "trait": "unholy"
+              },
+              "effects": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "enfeebled",
+                  "value": 2
+                }
+              ]
+            }
+          ]
         },
         "labels": [
           "holy",
@@ -10247,7 +10667,34 @@
           "damageType": "sonic",
           "usage": {
             "item": "weapon"
-          }
+          },
+          "criticalEffects": [
+            {
+              "kind": "requestSave",
+              "defense": "fortitude",
+              "dc": 24,
+              "failure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "deafened",
+                  "duration": {
+                    "kind": "minutes",
+                    "amount": 1
+                  }
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "deafened",
+                  "duration": {
+                    "kind": "hours",
+                    "amount": 1
+                  }
+                }
+              ]
+            }
+          ]
         },
         "labels": [
           "magical",
@@ -10555,17 +11002,62 @@
         },
         "rune": {
           "family": "property",
-          "damage": {
-            "count": 1,
-            "sides": 4
-          },
-          "damageType": "spirit",
           "usage": {
             "item": "weapon",
             "excludedTraits": [
               "holy"
             ]
-          }
+          },
+          "effectTraits": [
+            "unholy"
+          ],
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 1,
+                "sides": 4
+              },
+              "damageType": "spirit",
+              "where": {
+                "kind": "not",
+                "requirement": {
+                  "kind": "targetTrait",
+                  "any": [
+                    "holy"
+                  ]
+                }
+              }
+            },
+            {
+              "damage": {
+                "count": 2,
+                "sides": 4
+              },
+              "damageType": "spirit",
+              "where": {
+                "kind": "targetTrait",
+                "any": [
+                  "holy"
+                ]
+              }
+            }
+          ],
+          "effects": [
+            {
+              "kind": "when",
+              "when": {
+                "kind": "trait",
+                "trait": "holy"
+              },
+              "effects": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "enfeebled",
+                  "value": 2
+                }
+              ]
+            }
+          ]
         },
         "labels": [
           "magical",
@@ -10701,7 +11193,42 @@
           "grade": 1,
           "usage": {
             "item": "weapon"
-          }
+          },
+          "extraDamage": [
+            {
+              "damage": {
+                "count": 1,
+                "sides": 6
+              },
+              "damageType": "vitality",
+              "persistent": true,
+              "where": {
+                "kind": "targetTrait",
+                "any": [
+                  "undead"
+                ]
+              }
+            }
+          ],
+          "criticalEffects": [
+            {
+              "kind": "when",
+              "when": {
+                "kind": "trait",
+                "trait": "undead"
+              },
+              "effects": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "enfeebled",
+                  "value": 1,
+                  "duration": {
+                    "kind": "untilEndOfNextTurn"
+                  }
+                }
+              ]
+            }
+          ]
         },
         "labels": [
           "magical"
@@ -11321,16 +11848,22 @@
         ]
       }
     ],
+    "creatureTraits": [
+      "holy",
+      "unholy"
+    ],
     "creatureTypes": [
       "astral",
       "dragon",
       "dream",
       "elemental",
       "ethereal",
+      "fiend",
       "fungus",
       "monitor",
       "shade",
-      "time"
+      "time",
+      "undead"
     ],
     "specialMaterials": [
       {
@@ -12642,6 +13175,12 @@
         ]
       },
       {
+        "trait": "fiend",
+        "skills": [
+          "religion"
+        ]
+      },
+      {
         "trait": "fungus",
         "skills": [
           "nature"
@@ -12663,6 +13202,12 @@
         "trait": "time",
         "skills": [
           "occultism"
+        ]
+      },
+      {
+        "trait": "undead",
+        "skills": [
+          "religion"
         ]
       }
     ]

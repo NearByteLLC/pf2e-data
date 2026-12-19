@@ -1,7 +1,7 @@
 # generated
 # GM Core p. 237. A weapon property rune.
-# Not declared: the persistent void damage on a critical hit (to the target, or to a raised shield), that the damage
-# harms objects and constructs, and the greater rune's void resistance and immunity bypass.
+# Not declared: the persistent void damage to a raised shield on a critical hit (no item holds persistent damage), and
+# that the void damage harms objects and constructs.
 id: greater-decaying
 category: gear
 level: 15
@@ -19,6 +19,18 @@ rune:
   damageType: void
   usage:
     item: weapon
+  extraDamage:
+  - damage:
+      count: 4
+      sides: 4
+    damageType: void
+    persistent: true
+    'on': criticalHit
+  bypass:
+    resistance:
+    - void
+    immunity:
+    - void
 labels:
 - magical
 - void

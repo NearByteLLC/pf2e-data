@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 239. A weapon property rune.
-# Not declared: the persistent vitality damage and the enfeebled and stupefied conditions, which apply to undead only.
 id: greater-vitalizing
 category: gear
 level: 14
@@ -14,6 +13,32 @@ rune:
   grade: 2
   usage:
     item: weapon
+  extraDamage:
+  - damage:
+      count: 2
+      sides: 6
+    damageType: vitality
+    persistent: true
+    where:
+      kind: targetTrait
+      any:
+      - undead
+  criticalEffects:
+  - kind: when
+    when:
+      kind: trait
+      trait: undead
+    effects:
+    - kind: applyCondition
+      condition: enfeebled
+      value: 1
+      endsWhen:
+        persistentDamageEnds: vitality
+    - kind: applyCondition
+      condition: stupefied
+      value: 1
+      endsWhen:
+        persistentDamageEnds: vitality
 labels:
 - magical
 presentation:

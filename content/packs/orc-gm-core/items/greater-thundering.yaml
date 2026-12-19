@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 239. A weapon property rune.
-# Not declared: the deafness on a critical hit, and the greater rune's sonic resistance bypass.
 id: greater-thundering
 category: gear
 level: 15
@@ -18,6 +17,19 @@ rune:
   damageType: sonic
   usage:
     item: weapon
+  criticalEffects:
+  - kind: requestSave
+    defense: fortitude
+    dc: 34
+    failure:
+    - kind: applyCondition
+      condition: deafened
+    criticalFailure:
+    - kind: applyCondition
+      condition: deafened
+  bypass:
+    resistance:
+    - sonic
 labels:
 - magical
 - sonic

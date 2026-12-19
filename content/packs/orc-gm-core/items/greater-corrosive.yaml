@@ -1,7 +1,7 @@
 # generated
 # GM Core p. 237. A weapon property rune.
-# Not declared: the damage to a target's armor or raised shield on a critical hit, and the greater rune's acid
-# resistance bypass.
+# Not declared: the damage to a target's armor or raised shield on a critical hit (no operation damages a worn armor or
+# a raised shield).
 id: greater-corrosive
 category: gear
 level: 15
@@ -19,6 +19,9 @@ rune:
   damageType: acid
   usage:
     item: weapon
+  bypass:
+    resistance:
+    - acid
 labels:
 - acid
 - magical

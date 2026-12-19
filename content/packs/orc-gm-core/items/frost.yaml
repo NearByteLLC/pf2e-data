@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 237. A weapon property rune.
-# Not declared: the slowed condition on a critical hit, and the greater rune's cold resistance bypass.
 id: frost
 category: gear
 level: 8
@@ -18,6 +17,22 @@ rune:
   damageType: cold
   usage:
     item: weapon
+  criticalEffects:
+  - kind: requestSave
+    defense: fortitude
+    dc: 24
+    failure:
+    - kind: applyCondition
+      condition: slowed
+      value: 1
+      duration:
+        kind: untilEndOfNextTurn
+    criticalFailure:
+    - kind: applyCondition
+      condition: slowed
+      value: 1
+      duration:
+        kind: untilEndOfNextTurn
 labels:
 - cold
 - magical

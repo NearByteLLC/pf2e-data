@@ -1,7 +1,5 @@
 # generated
 # GM Core p. 238. A weapon property rune.
-# Not declared: the extra 2d4 spirit damage against an unholy target in place of 1d4, the holy trait the Strikes gain,
-# the enfeebled condition on an unholy wielder, and the Holy Healing activation.
 # Not declared: the Holy Healing activation, which is carried as text.
 id: holy
 category: gear
@@ -12,14 +10,40 @@ usage:
   kind: worn
 rune:
   family: property
-  damage:
-    count: 1
-    sides: 4
-  damageType: spirit
   usage:
     item: weapon
     excludedTraits:
     - unholy
+  effectTraits:
+  - holy
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 4
+    damageType: spirit
+    where:
+      kind: not
+      requirement:
+        kind: targetTrait
+        any:
+        - unholy
+  - damage:
+      count: 2
+      sides: 4
+    damageType: spirit
+    where:
+      kind: targetTrait
+      any:
+      - unholy
+  effects:
+  - kind: when
+    when:
+      kind: trait
+      trait: unholy
+    effects:
+    - kind: applyCondition
+      condition: enfeebled
+      value: 2
 labels:
 - holy
 - magical

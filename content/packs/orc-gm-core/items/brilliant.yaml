@@ -1,7 +1,5 @@
 # generated
 # GM Core p. 236. A weapon property rune.
-# Not declared: the 1d4 spirit damage to fiends and 1d4 vitality damage to undead, the blinding on a critical hit, the
-# greater rune's resistance bypass, and the Shine Bright! activation.
 # Not declared: the Shine Bright! activation, which is carried as text.
 id: brilliant
 category: gear
@@ -20,6 +18,39 @@ rune:
   damageType: fire
   usage:
     item: weapon
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 4
+    damageType: spirit
+    where:
+      kind: targetTrait
+      any:
+      - fiend
+  - damage:
+      count: 1
+      sides: 4
+    damageType: vitality
+    where:
+      kind: targetTrait
+      any:
+      - undead
+  criticalEffects:
+  - kind: requestSave
+    defense: fortitude
+    dc: 29
+    failure:
+    - kind: applyCondition
+      condition: blinded
+      duration:
+        kind: rounds
+        amount: 1
+    criticalFailure:
+    - kind: applyCondition
+      condition: blinded
+      duration:
+        kind: rounds
+        amount: 1
 labels:
 - magical
 presentation:

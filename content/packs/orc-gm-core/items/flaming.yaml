@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 237. A weapon property rune.
-# Not declared: the persistent fire damage on a critical hit, and the greater rune's fire resistance bypass.
 id: flaming
 category: gear
 level: 8
@@ -18,6 +17,13 @@ rune:
   damageType: fire
   usage:
     item: weapon
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 10
+    damageType: fire
+    persistent: true
+    'on': criticalHit
 labels:
 - fire
 - magical

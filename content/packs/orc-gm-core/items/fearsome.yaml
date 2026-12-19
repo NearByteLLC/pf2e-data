@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 237. A weapon property rune.
-# Not declared: the frightened condition a critical hit gives the target.
 id: fearsome
 category: gear
 level: 5
@@ -14,6 +13,10 @@ rune:
   grade: 1
   usage:
     item: weapon
+  criticalEffects:
+  - kind: applyCondition
+    condition: frightened
+    value: 1
 labels:
 - emotion
 - fear
