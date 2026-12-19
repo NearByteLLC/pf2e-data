@@ -1,0 +1,41 @@
+# generated
+# GM Core p. 230. A specific magic armor: scale mail, with the base item's profile and its fundamental runes (armor-potency-2, greater-resilient, fortification).
+# Not declared: the resistance to physical damage the armor's scales give.
+# Its Strength threshold is the base armor’s plus one, because the fortification rune it carries raises the Strength
+# modifier needed to reduce the armor’s penalties by 1 (errata, p. 226); its printed Bulk already counts the rune.
+id: impenetrable-scale
+category: armor
+level: 17
+price:
+  gold: 12800
+bulk: '3'
+usage:
+  kind: worn
+armor:
+  category: medium
+  armorClassBonus: 3
+  dexterityCap: 2
+  checkPenalty: 2
+  strengthThreshold: 3
+  speedPenaltyFeet: 5
+  group: composite
+  etchedRunes:
+  - armor-potency-2
+  - greater-resilient
+  - fortification
+material:
+  id: adamantine
+  grade: standard
+labels:
+- uncommon
+- invested
+- magical
+presentation:
+  name: Impenetrable Scale
+  slug: impenetrable-scale
+  description: |-
+    Made of overlapping, lustrous black scales of standard-grade adamantine, this *+2 greater resilient fortification adamantine scale mail* seems to momentarily thicken at the point of impact when hit. Whenever the armor’s *fortification* rune successfully turns a significant foe’s critical hit into a normal hit, one of the scales on the armor turns violet. You gain resistance to physical damage equal to the number of violet scales, to a maximum of 8.
+
+    At dawn each day, all the violet scales return to normal.
+
+    **Craft Requirements** The initial raw materials must include 1,600 gp of adamantine.

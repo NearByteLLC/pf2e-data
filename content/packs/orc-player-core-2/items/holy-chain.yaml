@@ -1,8 +1,7 @@
 # Player Core 2 p. 278. A specific magic armor: chain mail with no Speed reduction and no armor check penalty and a
-# Bulk of 1, as printed. Not declared: its fundamental runes (+2 resilient), because the pack carries no rune
-# definitions (they are GM Core's), so the item bonus to attack or AC, its extra damage dice or saving throw bonus,
-# and any property rune are missing from the profile, which is the base item's; the circumstance bonus against fiends,
-# the Diplomacy bonus, the drained condition for an unholy wearer, and the Celestial Flight activation.
+# Bulk of 1, as printed. Declared: Its fundamental runes (+2 resilient) are etched from GM Core's runes; not declared:
+# the circumstance bonus against fiends, the Diplomacy bonus, the drained condition for an unholy wearer, and the
+# Celestial Flight activation.
 id: holy-chain
 category: armor
 level: 13
@@ -19,6 +18,9 @@ armor:
   strengthThreshold: 3
   speedPenaltyFeet: 0
   group: chain
+  etchedRunes:
+  - armor-potency-2
+  - resilient
 traits:
 - flexible
 - noisy

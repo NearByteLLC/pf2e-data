@@ -1,6 +1,6 @@
-# Player Core 2 p. 280. A specific magic weapon: a crossbow with the printed Bulk of 2. Not declared: its fundamental
-# runes (+1 striking ghost touch), because the pack carries no rune definitions (they are GM Core's), so the item
-# bonus to attack and the damage dice are the base weapon's; the Ethereal Vision and Ethereal Shot activations.
+# Player Core 2 p. 280. A specific magic weapon: a crossbow with the printed Bulk of 2. Declared: Its fundamental
+# runes (+1 striking) and its ghost touch rune are etched from GM Core's runes; not declared: the Ethereal Vision and
+# Ethereal Shot activations.
 id: spiritsight-crossbow
 category: weapon
 level: 8
@@ -20,6 +20,10 @@ weapon:
   rangeIncrementFeet: 120
   reload: 1
   ammunition: bolt
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - ghost-touch
 traits:
 - magical
 labels:

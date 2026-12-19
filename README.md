@@ -9,6 +9,8 @@ engine consumes.
 > errata applied. `orc-player-core-2` is Player Core 2: its eight ancestries, 57 heritages, 24 backgrounds, eight classes with their options,
 > 43 archetypes, 1,012 feats, 158 spells, 13 rituals, familiars, and equipment, with the three errata releases applied.
 > Each pack's `provenance.yaml` records the pages reviewed, what is carried as text, and what is held back.
+> `orc-gm-core` is the part of GM Core a character or a creature uses: the creature types' Recall Knowledge skills, the weapon, armor and
+> shield runes, the specific magic weapons, armor and shields, and the precious materials; Monster Core and Player Core 2 depend on it.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 
 The repository names a game system; it is not affiliated with or endorsed by the publisher of that system.

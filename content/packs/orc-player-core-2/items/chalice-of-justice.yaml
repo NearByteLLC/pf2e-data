@@ -1,7 +1,6 @@
-# Player Core 2 p. 280. A specific magic weapon: a longsword. Not declared: its fundamental runes (+2 greater
-# striking, holy, cold iron and silver), because the pack carries no rune definitions (they are GM Core's), so the
-# item bonus to attack and the damage dice are the base weapon's; the drained condition for an unholy wielder and the
-# Sip of Justice activation.
+# Player Core 2 p. 280. A specific magic weapon: a longsword. Declared: Its fundamental runes (+2 greater striking)
+# and its holy rune are etched from GM Core's runes; not declared: its cold iron and silver (an item has one material
+# in the engine), the drained condition for an unholy wielder and the Sip of Justice activation.
 id: chalice-of-justice
 category: weapon
 level: 14
@@ -18,6 +17,10 @@ weapon:
     sides: 8
   damageType: slashing
   group: sword
+  etchedRunes:
+  - weapon-potency-2
+  - greater-striking
+  - holy
 traits:
 - versatile:
   - piercing

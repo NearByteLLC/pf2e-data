@@ -19,6 +19,12 @@
       "packVersions": [
         "draft-1"
       ]
+    },
+    {
+      "packId": "orc-gm-core",
+      "packVersions": [
+        "draft-1"
+      ]
     }
   ],
   "definitions": {
@@ -483,7 +489,12 @@
             "sides": 8
           },
           "damageType": "slashing",
-          "group": "sword"
+          "group": "sword",
+          "etchedRunes": [
+            "weapon-potency-2",
+            "greater-striking",
+            "holy"
+          ]
         },
         "traits": [
           {
@@ -1010,7 +1021,11 @@
           "checkPenalty": 3,
           "strengthThreshold": 4,
           "speedPenaltyFeet": 10,
-          "group": "plate"
+          "group": "plate",
+          "etchedRunes": [
+            "armor-potency-2",
+            "greater-resilient"
+          ]
         },
         "traits": [
           {
@@ -1351,7 +1366,11 @@
             "sides": 6
           },
           "damageType": "slashing",
-          "group": "sword"
+          "group": "sword",
+          "etchedRunes": [
+            "weapon-potency-2",
+            "striking"
+          ]
         },
         "traits": [
           "agile",
@@ -1419,7 +1438,10 @@
           "checkPenalty": 2,
           "strengthThreshold": 2,
           "speedPenaltyFeet": 5,
-          "group": "leather"
+          "group": "leather",
+          "etchedRunes": [
+            "armor-potency-1"
+          ]
         },
         "labels": [
           "uncommon",
@@ -2856,7 +2878,11 @@
           "checkPenalty": 2,
           "strengthThreshold": 3,
           "speedPenaltyFeet": 5,
-          "group": "plate"
+          "group": "plate",
+          "etchedRunes": [
+            "armor-potency-2",
+            "greater-resilient"
+          ]
         },
         "labels": [
           "invested",
@@ -3104,7 +3130,11 @@
           "checkPenalty": 0,
           "strengthThreshold": 3,
           "speedPenaltyFeet": 0,
-          "group": "chain"
+          "group": "chain",
+          "etchedRunes": [
+            "armor-potency-2",
+            "resilient"
+          ]
         },
         "traits": [
           "flexible",
@@ -3171,7 +3201,11 @@
             "sides": 6
           },
           "damageType": "piercing",
-          "group": "sword"
+          "group": "sword",
+          "etchedRunes": [
+            "weapon-potency-1",
+            "striking"
+          ]
         },
         "traits": [
           "agile",
@@ -5074,7 +5108,10 @@
           "checkPenalty": 3,
           "strengthThreshold": 3,
           "speedPenaltyFeet": 10,
-          "group": "composite"
+          "group": "composite",
+          "etchedRunes": [
+            "armor-potency-1"
+          ]
         },
         "labels": [
           "uncommon",
@@ -6338,7 +6375,11 @@
           "checkPenalty": 1,
           "strengthThreshold": 2,
           "speedPenaltyFeet": 5,
-          "group": "leather"
+          "group": "leather",
+          "etchedRunes": [
+            "armor-potency-1",
+            "resilient"
+          ]
         },
         "labels": [
           "invested",
@@ -6689,7 +6730,11 @@
             "sides": 4
           },
           "damageType": "piercing",
-          "group": "knife"
+          "group": "knife",
+          "etchedRunes": [
+            "weapon-potency-1",
+            "striking"
+          ]
         },
         "traits": [
           "agile",
@@ -6817,7 +6862,12 @@
           "group": "crossbow",
           "rangeIncrementFeet": 120,
           "reload": 1,
-          "ammunition": "bolt"
+          "ammunition": "bolt",
+          "etchedRunes": [
+            "weapon-potency-1",
+            "striking",
+            "ghost-touch"
+          ]
         },
         "traits": [
           "magical"
@@ -7334,7 +7384,11 @@
           "checkPenalty": 3,
           "strengthThreshold": 4,
           "speedPenaltyFeet": 10,
-          "group": "plate"
+          "group": "plate",
+          "etchedRunes": [
+            "armor-potency-2",
+            "resilient"
+          ]
         },
         "traits": [
           {
@@ -7822,7 +7876,11 @@
           "checkPenalty": 2,
           "strengthThreshold": 3,
           "speedPenaltyFeet": 5,
-          "group": "plate"
+          "group": "plate",
+          "etchedRunes": [
+            "armor-potency-1",
+            "resilient"
+          ]
         },
         "labels": [
           "invested",
@@ -72714,28 +72772,6 @@
     ],
     "specialMaterials": [
       {
-        "id": "adamantine",
-        "appliesTo": [
-          "weapon"
-        ],
-        "grades": [
-          {
-            "grade": "standard"
-          }
-        ]
-      },
-      {
-        "id": "cold-iron",
-        "appliesTo": [
-          "weapon"
-        ],
-        "grades": [
-          {
-            "grade": "standard"
-          }
-        ]
-      },
-      {
         "id": "dragonhide",
         "appliesTo": [
           "gear",
@@ -72866,17 +72902,6 @@
                 "hitPoints": 28
               }
             ]
-          }
-        ]
-      },
-      {
-        "id": "silver",
-        "appliesTo": [
-          "weapon"
-        ],
-        "grades": [
-          {
-            "grade": "standard"
           }
         ]
       }

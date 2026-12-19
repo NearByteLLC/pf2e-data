@@ -1,0 +1,3863 @@
+{
+  "schemaVersion": "1.0",
+  "ruleset": "remaster",
+  "packId": "orc-gm-core",
+  "packVersion": "draft-1",
+  "license": {
+    "identifier": "LicenseRef-ORC",
+    "attribution": [
+      "This product is licensed under the ORC License located at the Library of Congress at TX 9-307-067 and available online at various locations including www.azoralaw.com/orclicense, paizo.com/orclicense, and others. All warranties are disclaimed as set forth therein.",
+      "Pathfinder GM Core © 2023 Paizo Inc., Designed by Logan Bonner and Mark Seifter. Authors: Amirali Attar Olyaee, Logan Bonner, Creighton Broadhurst, Jason Bulmahn, James Case, Jesse Decker, Eleanor Ferron, Fabby Garza Marroquín, Jaym Gates, Matthew Goetz, James Jacobs, Brian R. James, Jenny Jarzabski, Dustin Knight, Jason LeMaitre, Lyz Liddell, Luis Loza, Ron Lundeen, Stephen Radney-MacFarland, David N. Ross, Michael Sayre, Mark Seifter, Owen K.C. Stephens, Amber Stewart, Clark Valentine, Landon Winkler, and Linda Zayas-Palmer.",
+      "Pathfinder Player Core © 2023 Paizo Inc., Authors: Logan Bonner, Jason Bulmahn, Stephen Radney-MacFarland, and Mark Seifter, with Alexander Augunas, Kate Baker, Carlos Cabrera, Calder CaDavid, James Case, Eleanor Ferron, Steven Hammond, Joan Hong, Vanessa Hoskins, James Jacobs, Jenny Jarzabski, Erik Keith, Dustin Knight, Lyz Liddell, Luis Loza, Patchen Mortimer, Dennis Muldoon, Mikhail Rekun, David N. Ross, Michael Sayre, Kendra Leigh Speedling, Mark Thompson, Clark Valentine, Andrew White, Landon Winkler, and Linda Zayas-Palmer.",
+      "pf2e-data, © 2026 NearByte LLC."
+    ],
+    "url": "https://www.azoralaw.com/orclicense"
+  },
+  "dependencies": [
+    {
+      "packId": "orc-player-core",
+      "packVersions": [
+        "draft-1"
+      ]
+    }
+  ],
+  "definitions": {
+    "items": [
+      {
+        "id": "animated",
+        "category": "gear",
+        "level": 13,
+        "price": {
+          "gold": 2700
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "antimagic",
+        "category": "gear",
+        "level": 15,
+        "price": {
+          "gold": 6500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "armor-potency-1",
+        "category": "gear",
+        "level": 5,
+        "price": {
+          "gold": 160
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "potency",
+          "value": 1
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "armor-potency-2",
+        "category": "gear",
+        "level": 11,
+        "price": {
+          "gold": 1060
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "potency",
+          "value": 2
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "armor-potency-3",
+        "category": "gear",
+        "level": 18,
+        "price": {
+          "gold": 20560
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "potency",
+          "value": 3
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "astral",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 450
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "spirit"
+        },
+        "labels": [
+          "magical",
+          "spirit"
+        ]
+      },
+      {
+        "id": "bloodletting-kukri",
+        "category": "weapon",
+        "level": 6,
+        "price": {
+          "gold": 240
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "slashing",
+          "group": "knife",
+          "etchedRunes": [
+            "weapon-potency-1",
+            "striking"
+          ]
+        },
+        "traits": [
+          "agile",
+          "finesse",
+          "trip"
+        ],
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "brilliant",
+        "category": "gear",
+        "level": 12,
+        "price": {
+          "gold": 2000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 4
+          },
+          "damageType": "fire"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "caterwaul-sling",
+        "category": "weapon",
+        "level": 5,
+        "price": {
+          "gold": 155
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "simple",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "bludgeoning",
+          "group": "sling",
+          "rangeIncrementFeet": 50,
+          "reload": 1,
+          "ammunition": "slingBullet",
+          "etchedRunes": [
+            "weapon-potency-1",
+            "striking"
+          ]
+        },
+        "traits": [
+          "propulsive"
+        ],
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "chaplains-cudgel",
+        "category": "weapon",
+        "level": 9,
+        "price": {
+          "gold": 650
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "simple",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "bludgeoning",
+          "group": "club",
+          "etchedRunes": [
+            "weapon-potency-1",
+            "striking"
+          ]
+        },
+        "traits": [
+          "shove"
+        ],
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "corrosive",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "acid"
+        },
+        "labels": [
+          "acid",
+          "magical"
+        ]
+      },
+      {
+        "id": "decaying",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 4
+          },
+          "damageType": "void"
+        },
+        "labels": [
+          "magical",
+          "void"
+        ]
+      },
+      {
+        "id": "dragonslayers-shield",
+        "category": "shield",
+        "level": 9,
+        "price": {
+          "gold": 670
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 8,
+          "hitPoints": 32
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "electric-eelskin",
+        "category": "armor",
+        "level": 10,
+        "price": {
+          "gold": 950
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "light",
+          "armorClassBonus": 1,
+          "dexterityCap": 4,
+          "checkPenalty": 1,
+          "group": "leather",
+          "etchedRunes": [
+            "armor-potency-1",
+            "resilient",
+            "greater-slick"
+          ]
+        },
+        "labels": [
+          "invested",
+          "magical"
+        ]
+      },
+      {
+        "id": "elven-chain",
+        "category": "armor",
+        "level": 13,
+        "price": {
+          "gold": 2500
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "light",
+          "armorClassBonus": 2,
+          "dexterityCap": 3,
+          "checkPenalty": 0,
+          "strengthThreshold": 1,
+          "group": "chain"
+        },
+        "traits": [
+          "flexible"
+        ],
+        "material": {
+          "id": "dawnsilver",
+          "grade": "standard"
+        },
+        "labels": [
+          "uncommon"
+        ]
+      },
+      {
+        "id": "energy-resistant",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 420
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "extending",
+        "category": "gear",
+        "level": 9,
+        "price": {
+          "gold": 700
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "fearsome",
+        "category": "gear",
+        "level": 5,
+        "price": {
+          "gold": 160
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "emotion",
+          "fear",
+          "magical",
+          "mental"
+        ]
+      },
+      {
+        "id": "fighters-fork",
+        "category": "weapon",
+        "level": 3,
+        "price": {
+          "gold": 50
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "kind": "melee",
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 8
+          },
+          "damageType": "piercing",
+          "group": "spear",
+          "rangeIncrementFeet": 20,
+          "etchedRunes": [
+            "weapon-potency-1"
+          ]
+        },
+        "traits": [
+          "thrown"
+        ],
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "flaming",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "fire"
+        },
+        "labels": [
+          "fire",
+          "magical"
+        ]
+      },
+      {
+        "id": "floating-shield",
+        "category": "shield",
+        "level": 11,
+        "price": {
+          "gold": 1250
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 1,
+          "hardness": 6,
+          "hitPoints": 24
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "force-shield",
+        "category": "shield",
+        "level": 9,
+        "price": {
+          "gold": 650
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 8,
+          "hitPoints": 32
+        },
+        "labels": [
+          "uncommon",
+          "force",
+          "magical"
+        ]
+      },
+      {
+        "id": "forge-warden",
+        "category": "shield",
+        "level": 10,
+        "price": {
+          "gold": 975
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 8,
+          "hitPoints": 72
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "fortification",
+        "category": "gear",
+        "level": 12,
+        "price": {
+          "gold": 2000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "frost",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "cold"
+        },
+        "labels": [
+          "cold",
+          "magical"
+        ]
+      },
+      {
+        "id": "ghost-touch",
+        "category": "gear",
+        "level": 4,
+        "price": {
+          "gold": 75
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "gloom-blade",
+        "category": "weapon",
+        "level": 9,
+        "price": {
+          "gold": 700
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "piercing",
+          "group": "sword",
+          "etchedRunes": [
+            "weapon-potency-1"
+          ]
+        },
+        "traits": [
+          "agile",
+          "finesse",
+          {
+            "versatile": [
+              "slashing"
+            ]
+          }
+        ],
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-astral",
+        "category": "gear",
+        "level": 15,
+        "price": {
+          "gold": 6000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "spirit"
+        },
+        "labels": [
+          "magical",
+          "spirit"
+        ]
+      },
+      {
+        "id": "greater-brilliant",
+        "category": "gear",
+        "level": 18,
+        "price": {
+          "gold": 24000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 4
+          },
+          "damageType": "fire"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-corrosive",
+        "category": "gear",
+        "level": 15,
+        "price": {
+          "gold": 6500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "acid"
+        },
+        "labels": [
+          "acid",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-decaying",
+        "category": "gear",
+        "level": 15,
+        "price": {
+          "gold": 6500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 4
+          },
+          "damageType": "void"
+        },
+        "labels": [
+          "magical",
+          "void"
+        ]
+      },
+      {
+        "id": "greater-energy-resistant",
+        "category": "gear",
+        "level": 12,
+        "price": {
+          "gold": 1650
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-extending",
+        "category": "gear",
+        "level": 13,
+        "price": {
+          "gold": 3000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-fearsome",
+        "category": "gear",
+        "level": 12,
+        "price": {
+          "gold": 2000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "emotion",
+          "fear",
+          "magical",
+          "mental"
+        ]
+      },
+      {
+        "id": "greater-flaming",
+        "category": "gear",
+        "level": 15,
+        "price": {
+          "gold": 6500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "fire"
+        },
+        "labels": [
+          "fire",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-floating-shield",
+        "category": "shield",
+        "level": 16,
+        "price": {
+          "gold": 9000
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 1,
+          "hardness": 6,
+          "hitPoints": 24
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-fortification",
+        "category": "gear",
+        "level": 18,
+        "price": {
+          "gold": 24000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-frost",
+        "category": "gear",
+        "level": 15,
+        "price": {
+          "gold": 6500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "cold"
+        },
+        "labels": [
+          "cold",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-invisibility",
+        "category": "gear",
+        "level": 10,
+        "price": {
+          "gold": 1000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "illusion",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-life-saver-mail",
+        "category": "armor",
+        "level": 20,
+        "price": {
+          "gold": 52500
+        },
+        "bulk": "3",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "heavy",
+          "armorClassBonus": 5,
+          "dexterityCap": 1,
+          "checkPenalty": 3,
+          "strengthThreshold": 4,
+          "speedPenaltyFeet": 10,
+          "group": "composite",
+          "etchedRunes": [
+            "armor-potency-3",
+            "greater-resilient",
+            "fortification"
+          ]
+        },
+        "labels": [
+          "invested",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-lions-armor",
+        "category": "armor",
+        "level": 19,
+        "price": {
+          "gold": 30500
+        },
+        "bulk": "3",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "heavy",
+          "armorClassBonus": 5,
+          "dexterityCap": 1,
+          "checkPenalty": 3,
+          "strengthThreshold": 3,
+          "speedPenaltyFeet": 10,
+          "group": "plate",
+          "etchedRunes": [
+            "armor-potency-3",
+            "greater-resilient"
+          ]
+        },
+        "labels": [
+          "invested",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-ready",
+        "category": "gear",
+        "level": 11,
+        "price": {
+          "gold": 1200
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-reinforcing",
+        "category": "gear",
+        "level": 13,
+        "price": {
+          "gold": 2500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-resilient",
+        "category": "gear",
+        "level": 14,
+        "price": {
+          "gold": 3440
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "resilient",
+          "value": 2
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-searing-blade",
+        "category": "weapon",
+        "level": 17,
+        "price": {
+          "gold": 13800
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 8
+          },
+          "damageType": "slashing",
+          "group": "sword",
+          "etchedRunes": [
+            "weapon-potency-3",
+            "greater-striking",
+            "greater-flaming"
+          ]
+        },
+        "traits": [
+          {
+            "versatile": [
+              "piercing"
+            ]
+          }
+        ],
+        "labels": [
+          "fire",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-shadow",
+        "category": "gear",
+        "level": 9,
+        "price": {
+          "gold": 650
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical",
+          "shadow"
+        ]
+      },
+      {
+        "id": "greater-shock",
+        "category": "gear",
+        "level": 15,
+        "price": {
+          "gold": 6500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "electricity"
+        },
+        "labels": [
+          "electricity",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-slick",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 450
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-storm-flash",
+        "category": "weapon",
+        "level": 18,
+        "price": {
+          "gold": 21000
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "piercing",
+          "group": "sword",
+          "etchedRunes": [
+            "weapon-potency-3",
+            "greater-striking",
+            "greater-shock"
+          ]
+        },
+        "traits": [
+          {
+            "deadly": "d8"
+          },
+          "disarm",
+          "finesse"
+        ],
+        "labels": [
+          "electricity",
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-striking",
+        "category": "gear",
+        "level": 12,
+        "price": {
+          "gold": 1065
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "striking",
+          "value": 2
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-sturdy-shield",
+        "category": "shield",
+        "level": 13,
+        "price": {
+          "gold": 3000
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 15,
+          "hitPoints": 120
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-thundering",
+        "category": "gear",
+        "level": 15,
+        "price": {
+          "gold": 6500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "sonic"
+        },
+        "labels": [
+          "magical",
+          "sonic"
+        ]
+      },
+      {
+        "id": "greater-vitalizing",
+        "category": "gear",
+        "level": 14,
+        "price": {
+          "gold": 4300
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "greater-winged",
+        "category": "gear",
+        "level": 19,
+        "price": {
+          "gold": 35000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "grievous",
+        "category": "gear",
+        "level": 9,
+        "price": {
+          "gold": 700
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "high-grade-elven-chain",
+        "category": "armor",
+        "level": 20,
+        "price": {
+          "gold": 52000
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "light",
+          "armorClassBonus": 2,
+          "dexterityCap": 3,
+          "checkPenalty": 0,
+          "strengthThreshold": 1,
+          "group": "chain"
+        },
+        "traits": [
+          "flexible"
+        ],
+        "material": {
+          "id": "dawnsilver",
+          "grade": "high"
+        },
+        "labels": [
+          "uncommon"
+        ]
+      },
+      {
+        "id": "holy",
+        "category": "gear",
+        "level": 11,
+        "price": {
+          "gold": 1400
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 4
+          },
+          "damageType": "spirit"
+        },
+        "labels": [
+          "holy",
+          "magical"
+        ]
+      },
+      {
+        "id": "hunters-anthem",
+        "category": "weapon",
+        "level": 11,
+        "price": {
+          "gold": 1300
+        },
+        "bulk": "2",
+        "usage": {
+          "kind": "held",
+          "hands": 2
+        },
+        "weapon": {
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 8
+          },
+          "damageType": "piercing",
+          "group": "bow",
+          "rangeIncrementFeet": 100,
+          "reload": 0,
+          "ammunition": "arrow",
+          "volleyFeet": 30,
+          "etchedRunes": [
+            "weapon-potency-2",
+            "striking"
+          ]
+        },
+        "traits": [
+          {
+            "deadly": "d10"
+          }
+        ],
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "icicle",
+        "category": "weapon",
+        "level": 16,
+        "price": {
+          "gold": 10000
+        },
+        "bulk": "2",
+        "usage": {
+          "kind": "held",
+          "hands": 2
+        },
+        "weapon": {
+          "category": "simple",
+          "damage": {
+            "count": 1,
+            "sides": 8
+          },
+          "damageType": "piercing",
+          "group": "spear",
+          "etchedRunes": [
+            "weapon-potency-2",
+            "greater-striking",
+            "greater-frost"
+          ]
+        },
+        "traits": [
+          "reach"
+        ],
+        "labels": [
+          "cold",
+          "magical"
+        ]
+      },
+      {
+        "id": "impenetrable-scale",
+        "category": "armor",
+        "level": 17,
+        "price": {
+          "gold": 12800
+        },
+        "bulk": "3",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "medium",
+          "armorClassBonus": 3,
+          "dexterityCap": 2,
+          "checkPenalty": 2,
+          "strengthThreshold": 3,
+          "speedPenaltyFeet": 5,
+          "group": "composite",
+          "etchedRunes": [
+            "armor-potency-2",
+            "greater-resilient",
+            "fortification"
+          ]
+        },
+        "material": {
+          "id": "adamantine",
+          "grade": "standard"
+        },
+        "labels": [
+          "uncommon",
+          "invested",
+          "magical"
+        ]
+      },
+      {
+        "id": "indestructible-shield",
+        "category": "shield",
+        "level": 18,
+        "price": {
+          "gold": 24000
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 17,
+          "hitPoints": 136
+        },
+        "labels": [
+          "rare",
+          "magical"
+        ]
+      },
+      {
+        "id": "invisibility",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "illusion",
+          "magical"
+        ]
+      },
+      {
+        "id": "keen",
+        "category": "gear",
+        "level": 13,
+        "price": {
+          "gold": 3000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "lesser-reinforcing",
+        "category": "gear",
+        "level": 7,
+        "price": {
+          "gold": 300
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "lesser-sturdy-shield",
+        "category": "shield",
+        "level": 7,
+        "price": {
+          "gold": 360
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 10,
+          "hitPoints": 80
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "life-saver-mail",
+        "category": "armor",
+        "level": 14,
+        "price": {
+          "gold": 4000
+        },
+        "bulk": "3",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "heavy",
+          "armorClassBonus": 5,
+          "dexterityCap": 1,
+          "checkPenalty": 3,
+          "strengthThreshold": 4,
+          "speedPenaltyFeet": 10,
+          "group": "composite",
+          "etchedRunes": [
+            "armor-potency-2",
+            "resilient",
+            "fortification"
+          ]
+        },
+        "labels": [
+          "invested",
+          "magical"
+        ]
+      },
+      {
+        "id": "lions-armor",
+        "category": "armor",
+        "level": 12,
+        "price": {
+          "gold": 2000
+        },
+        "bulk": "3",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "heavy",
+          "armorClassBonus": 5,
+          "dexterityCap": 1,
+          "checkPenalty": 3,
+          "strengthThreshold": 3,
+          "speedPenaltyFeet": 10,
+          "group": "plate",
+          "etchedRunes": [
+            "armor-potency-2",
+            "resilient"
+          ]
+        },
+        "labels": [
+          "invested",
+          "magical"
+        ]
+      },
+      {
+        "id": "lions-shield",
+        "category": "shield",
+        "level": 6,
+        "price": {
+          "gold": 245
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 6,
+          "hitPoints": 36
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "lodestone-shield",
+        "category": "shield",
+        "level": 11,
+        "price": {
+          "gold": 1350
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 10,
+          "hitPoints": 92
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "major-reinforcing",
+        "category": "gear",
+        "level": 16,
+        "price": {
+          "gold": 8000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "major-resilient",
+        "category": "gear",
+        "level": 20,
+        "price": {
+          "gold": 49440
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "resilient",
+          "value": 3
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "major-shadow",
+        "category": "gear",
+        "level": 17,
+        "price": {
+          "gold": 14000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical",
+          "shadow"
+        ]
+      },
+      {
+        "id": "major-slick",
+        "category": "gear",
+        "level": 16,
+        "price": {
+          "gold": 9000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "major-striking",
+        "category": "gear",
+        "level": 19,
+        "price": {
+          "gold": 31065
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "striking",
+          "value": 3
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "major-sturdy-shield",
+        "category": "shield",
+        "level": 16,
+        "price": {
+          "gold": 10000
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 17,
+          "hitPoints": 136
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "minor-reinforcing",
+        "category": "gear",
+        "level": 4,
+        "price": {
+          "gold": 75
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "minor-sturdy-shield",
+        "category": "shield",
+        "level": 4,
+        "price": {
+          "gold": 100
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 8,
+          "hitPoints": 64
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "moderate-reinforcing",
+        "category": "gear",
+        "level": 10,
+        "price": {
+          "gold": 900
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "moderate-sturdy-shield",
+        "category": "shield",
+        "level": 10,
+        "price": {
+          "gold": 1000
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 13,
+          "hitPoints": 104
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "moonlit-chain",
+        "category": "armor",
+        "level": 7,
+        "price": {
+          "gold": 360
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "light",
+          "armorClassBonus": 2,
+          "dexterityCap": 3,
+          "checkPenalty": 1,
+          "strengthThreshold": 1,
+          "group": "chain",
+          "etchedRunes": [
+            "armor-potency-1"
+          ]
+        },
+        "traits": [
+          "flexible",
+          "noisy"
+        ],
+        "material": {
+          "id": "silver",
+          "grade": "low"
+        },
+        "labels": [
+          "invested",
+          "magical"
+        ]
+      },
+      {
+        "id": "quickstrike",
+        "category": "gear",
+        "level": 16,
+        "price": {
+          "gold": 10000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "rare",
+          "magical"
+        ]
+      },
+      {
+        "id": "raiment",
+        "category": "gear",
+        "level": 5,
+        "price": {
+          "gold": 140
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "illusion",
+          "magical"
+        ]
+      },
+      {
+        "id": "ready",
+        "category": "gear",
+        "level": 6,
+        "price": {
+          "gold": 200
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "reflecting-shield",
+        "category": "shield",
+        "level": 18,
+        "price": {
+          "gold": 18000
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 1,
+          "hardness": 6,
+          "hitPoints": 24
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "resilient",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 340
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "resilient",
+          "value": 1
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "retribution-axe",
+        "category": "weapon",
+        "level": 3,
+        "price": {
+          "gold": 60
+        },
+        "bulk": "2",
+        "usage": {
+          "kind": "held",
+          "hands": 2
+        },
+        "weapon": {
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 12
+          },
+          "damageType": "slashing",
+          "group": "axe",
+          "etchedRunes": [
+            "weapon-potency-1"
+          ]
+        },
+        "traits": [
+          "sweep"
+        ],
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "returning",
+        "category": "gear",
+        "level": 3,
+        "price": {
+          "gold": 55
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "searing-blade",
+        "category": "weapon",
+        "level": 13,
+        "price": {
+          "gold": 2800
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 8
+          },
+          "damageType": "slashing",
+          "group": "sword",
+          "etchedRunes": [
+            "weapon-potency-2",
+            "greater-striking",
+            "flaming"
+          ]
+        },
+        "traits": [
+          {
+            "versatile": [
+              "piercing"
+            ]
+          }
+        ],
+        "labels": [
+          "fire",
+          "magical"
+        ]
+      },
+      {
+        "id": "serpent-dagger",
+        "category": "weapon",
+        "level": 5,
+        "price": {
+          "gold": 150
+        },
+        "bulk": "L",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "kind": "melee",
+          "category": "simple",
+          "damage": {
+            "count": 1,
+            "sides": 4
+          },
+          "damageType": "piercing",
+          "group": "knife",
+          "rangeIncrementFeet": 10,
+          "etchedRunes": [
+            "weapon-potency-1",
+            "striking"
+          ]
+        },
+        "traits": [
+          "agile",
+          "finesse",
+          "thrown",
+          {
+            "versatile": [
+              "slashing"
+            ]
+          }
+        ],
+        "labels": [
+          "magical",
+          "poison"
+        ]
+      },
+      {
+        "id": "shadow",
+        "category": "gear",
+        "level": 5,
+        "price": {
+          "gold": 55
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical",
+          "shadow"
+        ]
+      },
+      {
+        "id": "shifting",
+        "category": "gear",
+        "level": 6,
+        "price": {
+          "gold": 225
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "shock",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "electricity"
+        },
+        "labels": [
+          "electricity",
+          "magical"
+        ]
+      },
+      {
+        "id": "shockwave",
+        "category": "gear",
+        "level": 13,
+        "price": {
+          "gold": 3000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "size-changing",
+        "category": "gear",
+        "level": 7,
+        "price": {
+          "gold": 350
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "sky-hammer",
+        "category": "weapon",
+        "level": 20,
+        "price": {
+          "gold": 70000
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 8
+          },
+          "damageType": "bludgeoning",
+          "group": "hammer",
+          "etchedRunes": [
+            "weapon-potency-3",
+            "major-striking",
+            "flaming",
+            "shock"
+          ]
+        },
+        "traits": [
+          "shove"
+        ],
+        "material": {
+          "id": "orichalcum",
+          "grade": "high"
+        },
+        "labels": [
+          "rare",
+          "magical"
+        ]
+      },
+      {
+        "id": "slick",
+        "category": "gear",
+        "level": 5,
+        "price": {
+          "gold": 45
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "spell-reservoir",
+        "category": "gear",
+        "level": 13,
+        "price": {
+          "gold": 2700
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "uncommon",
+          "magical"
+        ]
+      },
+      {
+        "id": "spellguard-shield",
+        "category": "shield",
+        "level": 6,
+        "price": {
+          "gold": 250
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 6,
+          "hitPoints": 24
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "spined-shield",
+        "category": "shield",
+        "level": 7,
+        "price": {
+          "gold": 360
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 6,
+          "hitPoints": 24
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "storm-flash",
+        "category": "weapon",
+        "level": 14,
+        "price": {
+          "gold": 4000
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "martial",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "piercing",
+          "group": "sword",
+          "etchedRunes": [
+            "weapon-potency-2",
+            "greater-striking",
+            "shock"
+          ]
+        },
+        "traits": [
+          {
+            "deadly": "d8"
+          },
+          "disarm",
+          "finesse"
+        ],
+        "labels": [
+          "electricity",
+          "magical"
+        ]
+      },
+      {
+        "id": "striking",
+        "category": "gear",
+        "level": 4,
+        "price": {
+          "gold": 65
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "striking",
+          "value": 1
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "supreme-reinforcing",
+        "category": "gear",
+        "level": 19,
+        "price": {
+          "gold": 32000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "supreme-sturdy-shield",
+        "category": "shield",
+        "level": 19,
+        "price": {
+          "gold": 40000
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "shield": {
+          "armorClassBonus": 2,
+          "hardness": 20,
+          "hitPoints": 160
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "thundering",
+        "category": "gear",
+        "level": 8,
+        "price": {
+          "gold": 500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "sonic"
+        },
+        "labels": [
+          "magical",
+          "sonic"
+        ]
+      },
+      {
+        "id": "tideplate",
+        "category": "armor",
+        "level": 10,
+        "price": {
+          "gold": 1000
+        },
+        "bulk": "4",
+        "usage": {
+          "kind": "worn"
+        },
+        "armor": {
+          "category": "heavy",
+          "armorClassBonus": 6,
+          "dexterityCap": 0,
+          "checkPenalty": 3,
+          "strengthThreshold": 4,
+          "speedPenaltyFeet": 10,
+          "group": "plate",
+          "etchedRunes": [
+            "armor-potency-1",
+            "resilient"
+          ]
+        },
+        "traits": [
+          {
+            "bulwark": 3
+          }
+        ],
+        "labels": [
+          "invested",
+          "magical"
+        ]
+      },
+      {
+        "id": "twining-staff",
+        "category": "weapon",
+        "level": 6,
+        "price": {
+          "gold": 250
+        },
+        "bulk": "1",
+        "usage": {
+          "kind": "held",
+          "hands": 1
+        },
+        "weapon": {
+          "category": "simple",
+          "damage": {
+            "count": 1,
+            "sides": 4
+          },
+          "damageType": "bludgeoning",
+          "group": "club",
+          "etchedRunes": [
+            "weapon-potency-1",
+            "striking"
+          ]
+        },
+        "traits": [
+          {
+            "two-hand": "d8"
+          }
+        ],
+        "labels": [
+          "magical",
+          "wood",
+          "monk"
+        ]
+      },
+      {
+        "id": "unholy",
+        "category": "gear",
+        "level": 11,
+        "price": {
+          "gold": 1400
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 4
+          },
+          "damageType": "spirit"
+        },
+        "labels": [
+          "magical",
+          "unholy"
+        ]
+      },
+      {
+        "id": "vitalizing",
+        "category": "gear",
+        "level": 5,
+        "price": {
+          "gold": 150
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "vorpal",
+        "category": "gear",
+        "level": 17,
+        "price": {
+          "gold": 15000
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "rare",
+          "magical"
+        ]
+      },
+      {
+        "id": "weapon-potency-1",
+        "category": "gear",
+        "level": 2,
+        "price": {
+          "gold": 35
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "potency",
+          "value": 1
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "weapon-potency-2",
+        "category": "gear",
+        "level": 10,
+        "price": {
+          "gold": 935
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "potency",
+          "value": 2
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "weapon-potency-3",
+        "category": "gear",
+        "level": 16,
+        "price": {
+          "gold": 8935
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "potency",
+          "value": 3
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "winged",
+        "category": "gear",
+        "level": 13,
+        "price": {
+          "gold": 2500
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property"
+        },
+        "labels": [
+          "magical"
+        ]
+      },
+      {
+        "id": "wounding",
+        "category": "gear",
+        "level": 7,
+        "price": {
+          "gold": 340
+        },
+        "usage": {
+          "kind": "worn"
+        },
+        "rune": {
+          "family": "property",
+          "damage": {
+            "count": 1,
+            "sides": 6
+          },
+          "damageType": "bleed"
+        },
+        "labels": [
+          "magical"
+        ]
+      }
+    ],
+    "creatureTypes": [
+      "astral",
+      "dragon",
+      "dream",
+      "elemental",
+      "ethereal",
+      "fungus",
+      "monitor",
+      "shade",
+      "time"
+    ],
+    "specialMaterials": [
+      {
+        "id": "adamantine",
+        "appliesTo": [
+          "gear",
+          "weapon",
+          "armor",
+          "shield"
+        ],
+        "labels": [
+          "uncommon",
+          "precious"
+        ],
+        "grades": [
+          {
+            "grade": "standard",
+            "object": {
+              "level": 8,
+              "pricePerBulk": {
+                "gold": 350
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 11,
+              "price": {
+                "gold": 1400
+              },
+              "pricePerBulk": {
+                "gold": 140
+              }
+            },
+            "armor": {
+              "level": 12,
+              "price": {
+                "gold": 1600
+              },
+              "pricePerBulk": {
+                "gold": 160
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 14,
+              "hitPoints": 56
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 8,
+                "price": {
+                  "gold": 400
+                },
+                "hardness": 8,
+                "hitPoints": 32
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 8,
+                "price": {
+                  "gold": 440
+                },
+                "hardness": 10,
+                "hitPoints": 40
+              }
+            ]
+          },
+          {
+            "grade": "high",
+            "object": {
+              "level": 16,
+              "pricePerBulk": {
+                "gold": 6000
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 17,
+              "price": {
+                "gold": 13500
+              },
+              "pricePerBulk": {
+                "gold": 1350
+              }
+            },
+            "armor": {
+              "level": 19,
+              "price": {
+                "gold": 32000
+              },
+              "pricePerBulk": {
+                "gold": 3200
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 17,
+              "hitPoints": 68
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 16,
+                "price": {
+                  "gold": 8000
+                },
+                "hardness": 11,
+                "hitPoints": 44
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 16,
+                "price": {
+                  "gold": 8800
+                },
+                "hardness": 13,
+                "hitPoints": 52
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cold-iron",
+        "appliesTo": [
+          "gear",
+          "weapon",
+          "armor",
+          "shield"
+        ],
+        "labels": [
+          "precious"
+        ],
+        "grades": [
+          {
+            "grade": "low",
+            "object": {
+              "level": 2,
+              "pricePerBulk": {
+                "gold": 20
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 2,
+              "price": {
+                "gold": 40
+              },
+              "pricePerBulk": {
+                "gold": 4
+              }
+            },
+            "armor": {
+              "level": 5,
+              "price": {
+                "gold": 140
+              },
+              "pricePerBulk": {
+                "gold": 14
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 9,
+              "hitPoints": 36
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 2,
+                "price": {
+                  "gold": 30
+                },
+                "hardness": 3,
+                "hitPoints": 12
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 2,
+                "price": {
+                  "gold": 34
+                },
+                "hardness": 5,
+                "hitPoints": 20
+              }
+            ]
+          },
+          {
+            "grade": "standard",
+            "object": {
+              "level": 7,
+              "pricePerBulk": {
+                "gold": 250
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 10,
+              "price": {
+                "gold": 880
+              },
+              "pricePerBulk": {
+                "gold": 88
+              }
+            },
+            "armor": {
+              "level": 11,
+              "price": {
+                "gold": 1200
+              },
+              "pricePerBulk": {
+                "gold": 120
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 11,
+              "hitPoints": 44
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 7,
+                "price": {
+                  "gold": 300
+                },
+                "hardness": 5,
+                "hitPoints": 20
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 7,
+                "price": {
+                  "gold": 340
+                },
+                "hardness": 7,
+                "hitPoints": 28
+              }
+            ]
+          },
+          {
+            "grade": "high",
+            "object": {
+              "level": 15,
+              "pricePerBulk": {
+                "gold": 4500
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 16,
+              "price": {
+                "gold": 9000
+              },
+              "pricePerBulk": {
+                "gold": 900
+              }
+            },
+            "armor": {
+              "level": 18,
+              "price": {
+                "gold": 20000
+              },
+              "pricePerBulk": {
+                "gold": 2000
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 14,
+              "hitPoints": 56
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 15,
+                "price": {
+                  "gold": 5000
+                },
+                "hardness": 8,
+                "hitPoints": 32
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 15,
+                "price": {
+                  "gold": 5500
+                },
+                "hardness": 10,
+                "hitPoints": 40
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dawnsilver",
+        "appliesTo": [
+          "gear",
+          "weapon",
+          "armor",
+          "shield"
+        ],
+        "labels": [
+          "uncommon",
+          "precious"
+        ],
+        "grades": [
+          {
+            "grade": "standard",
+            "facts": [
+              {
+                "kind": "strengthThresholdReduction",
+                "amount": 1
+              },
+              {
+                "kind": "speedPenaltyReduction",
+                "amount": 5
+              }
+            ],
+            "object": {
+              "level": 8,
+              "pricePerBulk": {
+                "gold": 350
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 11,
+              "price": {
+                "gold": 1400
+              },
+              "pricePerBulk": {
+                "gold": 140
+              }
+            },
+            "armor": {
+              "level": 12,
+              "price": {
+                "gold": 1600
+              },
+              "pricePerBulk": {
+                "gold": 160
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 9,
+              "hitPoints": 36
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 8,
+                "price": {
+                  "gold": 400
+                },
+                "hardness": 3,
+                "hitPoints": 12
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 8,
+                "price": {
+                  "gold": 440
+                },
+                "hardness": 5,
+                "hitPoints": 20
+              }
+            ]
+          },
+          {
+            "grade": "high",
+            "facts": [
+              {
+                "kind": "strengthThresholdReduction",
+                "amount": 1
+              },
+              {
+                "kind": "speedPenaltyReduction",
+                "amount": 5
+              }
+            ],
+            "object": {
+              "level": 16,
+              "pricePerBulk": {
+                "gold": 6000
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 17,
+              "price": {
+                "gold": 13500
+              },
+              "pricePerBulk": {
+                "gold": 1350
+              }
+            },
+            "armor": {
+              "level": 19,
+              "price": {
+                "gold": 32000
+              },
+              "pricePerBulk": {
+                "gold": 3200
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 12,
+              "hitPoints": 48
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 16,
+                "price": {
+                  "gold": 8000
+                },
+                "hardness": 6,
+                "hitPoints": 24
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 16,
+                "price": {
+                  "gold": 8800
+                },
+                "hardness": 8,
+                "hitPoints": 32
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "duskwood",
+        "appliesTo": [
+          "gear",
+          "weapon",
+          "armor",
+          "shield"
+        ],
+        "labels": [
+          "uncommon",
+          "precious"
+        ],
+        "grades": [
+          {
+            "grade": "standard",
+            "facts": [
+              {
+                "kind": "strengthThresholdReduction",
+                "amount": 1
+              },
+              {
+                "kind": "speedPenaltyReduction",
+                "amount": 5
+              }
+            ],
+            "object": {
+              "level": 8,
+              "pricePerBulk": {
+                "gold": 350
+              },
+              "items": [
+                "cane",
+                "chest",
+                "crutch",
+                "ladder",
+                "ten-foot-pole",
+                "wooden-religious-symbol"
+              ]
+            },
+            "weapon": {
+              "level": 11,
+              "price": {
+                "gold": 1400
+              },
+              "pricePerBulk": {
+                "gold": 140
+              },
+              "groups": [
+                "bow",
+                "club",
+                "crossbow"
+              ]
+            },
+            "armor": {
+              "level": 12,
+              "price": {
+                "gold": 1600
+              },
+              "pricePerBulk": {
+                "gold": 160
+              },
+              "groups": [
+                "wood"
+              ],
+              "hardness": 7,
+              "hitPoints": 28
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 8,
+                "price": {
+                  "gold": 400
+                },
+                "hardness": 3,
+                "hitPoints": 12
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 8,
+                "price": {
+                  "gold": 440
+                },
+                "hardness": 5,
+                "hitPoints": 20
+              },
+              {
+                "items": [
+                  "tower-shield"
+                ],
+                "level": 8,
+                "price": {
+                  "gold": 560
+                },
+                "hardness": 5,
+                "hitPoints": 20
+              }
+            ]
+          },
+          {
+            "grade": "high",
+            "facts": [
+              {
+                "kind": "strengthThresholdReduction",
+                "amount": 1
+              },
+              {
+                "kind": "speedPenaltyReduction",
+                "amount": 5
+              }
+            ],
+            "object": {
+              "level": 16,
+              "pricePerBulk": {
+                "gold": 6000
+              },
+              "items": [
+                "cane",
+                "chest",
+                "crutch",
+                "ladder",
+                "ten-foot-pole",
+                "wooden-religious-symbol"
+              ]
+            },
+            "weapon": {
+              "level": 17,
+              "price": {
+                "gold": 13500
+              },
+              "pricePerBulk": {
+                "gold": 1350
+              },
+              "groups": [
+                "bow",
+                "club",
+                "crossbow"
+              ]
+            },
+            "armor": {
+              "level": 19,
+              "price": {
+                "gold": 32000
+              },
+              "pricePerBulk": {
+                "gold": 3200
+              },
+              "groups": [
+                "wood"
+              ],
+              "hardness": 10,
+              "hitPoints": 40
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 16,
+                "price": {
+                  "gold": 8000
+                },
+                "hardness": 6,
+                "hitPoints": 24
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 16,
+                "price": {
+                  "gold": 8800
+                },
+                "hardness": 8,
+                "hitPoints": 32
+              },
+              {
+                "items": [
+                  "tower-shield"
+                ],
+                "level": 16,
+                "price": {
+                  "gold": 11200
+                },
+                "hardness": 8,
+                "hitPoints": 32
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "orichalcum",
+        "appliesTo": [
+          "gear",
+          "weapon",
+          "armor",
+          "shield"
+        ],
+        "labels": [
+          "rare",
+          "precious"
+        ],
+        "grades": [
+          {
+            "grade": "high",
+            "object": {
+              "level": 17,
+              "pricePerBulk": {
+                "gold": 10000
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 18,
+              "price": {
+                "gold": 22500
+              },
+              "pricePerBulk": {
+                "gold": 2250
+              }
+            },
+            "armor": {
+              "level": 20,
+              "price": {
+                "gold": 55000
+              },
+              "pricePerBulk": {
+                "gold": 5500
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 18,
+              "hitPoints": 72
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 17,
+                "price": {
+                  "gold": 12000
+                },
+                "hardness": 14,
+                "hitPoints": 56
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 17,
+                "price": {
+                  "gold": 13200
+                },
+                "hardness": 16,
+                "hitPoints": 64
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "silver",
+        "appliesTo": [
+          "gear",
+          "weapon",
+          "armor",
+          "shield"
+        ],
+        "labels": [
+          "precious"
+        ],
+        "grades": [
+          {
+            "grade": "low",
+            "object": {
+              "level": 2,
+              "pricePerBulk": {
+                "gold": 20
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 2,
+              "price": {
+                "gold": 40
+              },
+              "pricePerBulk": {
+                "gold": 4
+              }
+            },
+            "armor": {
+              "level": 5,
+              "price": {
+                "gold": 140
+              },
+              "pricePerBulk": {
+                "gold": 14
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 5,
+              "hitPoints": 20
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 2,
+                "price": {
+                  "gold": 30
+                },
+                "hardness": 1,
+                "hitPoints": 4
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 2,
+                "price": {
+                  "gold": 34
+                },
+                "hardness": 3,
+                "hitPoints": 12
+              }
+            ]
+          },
+          {
+            "grade": "standard",
+            "object": {
+              "level": 7,
+              "pricePerBulk": {
+                "gold": 250
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 10,
+              "price": {
+                "gold": 880
+              },
+              "pricePerBulk": {
+                "gold": 88
+              }
+            },
+            "armor": {
+              "level": 11,
+              "price": {
+                "gold": 1200
+              },
+              "pricePerBulk": {
+                "gold": 120
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 7,
+              "hitPoints": 28
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 7,
+                "price": {
+                  "gold": 300
+                },
+                "hardness": 3,
+                "hitPoints": 12
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 7,
+                "price": {
+                  "gold": 340
+                },
+                "hardness": 5,
+                "hitPoints": 20
+              }
+            ]
+          },
+          {
+            "grade": "high",
+            "object": {
+              "level": 15,
+              "pricePerBulk": {
+                "gold": 4500
+              },
+              "items": [
+                "caltrops",
+                "chain",
+                "crowbar",
+                "levered-crowbar",
+                "grappling-hook",
+                "hammer",
+                "piton",
+                "cookware",
+                "flint-and-steel",
+                "hooded-lantern",
+                "bulls-eye-lantern",
+                "poor-lock",
+                "simple-lock",
+                "average-lock",
+                "good-lock",
+                "superior-lock",
+                "poor-manacles",
+                "simple-manacles",
+                "average-manacles",
+                "good-manacles",
+                "superior-manacles"
+              ]
+            },
+            "weapon": {
+              "level": 16,
+              "price": {
+                "gold": 9000
+              },
+              "pricePerBulk": {
+                "gold": 900
+              }
+            },
+            "armor": {
+              "level": 18,
+              "price": {
+                "gold": 20000
+              },
+              "pricePerBulk": {
+                "gold": 2000
+              },
+              "groups": [
+                "chain",
+                "composite",
+                "plate"
+              ],
+              "hardness": 10,
+              "hitPoints": 40
+            },
+            "shields": [
+              {
+                "items": [
+                  "buckler"
+                ],
+                "level": 15,
+                "price": {
+                  "gold": 5000
+                },
+                "hardness": 6,
+                "hitPoints": 24
+              },
+              {
+                "items": [
+                  "wooden-shield",
+                  "steel-shield"
+                ],
+                "level": 15,
+                "price": {
+                  "gold": 5500
+                },
+                "hardness": 8,
+                "hitPoints": 32
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "settingSlots": [
+      {
+        "id": "forge-deity",
+        "kind": "deity"
+      }
+    ],
+    "creatureIdentification": [
+      {
+        "trait": "astral",
+        "skills": [
+          "occultism"
+        ]
+      },
+      {
+        "trait": "dragon",
+        "skills": [
+          "arcana"
+        ]
+      },
+      {
+        "trait": "dream",
+        "skills": [
+          "occultism"
+        ]
+      },
+      {
+        "trait": "elemental",
+        "skills": [
+          "arcana",
+          "nature"
+        ]
+      },
+      {
+        "trait": "ethereal",
+        "skills": [
+          "occultism"
+        ]
+      },
+      {
+        "trait": "fungus",
+        "skills": [
+          "nature"
+        ]
+      },
+      {
+        "trait": "monitor",
+        "skills": [
+          "religion"
+        ]
+      },
+      {
+        "trait": "shade",
+        "skills": [
+          "religion"
+        ]
+      },
+      {
+        "trait": "time",
+        "skills": [
+          "occultism"
+        ]
+      }
+    ]
+  }
+}

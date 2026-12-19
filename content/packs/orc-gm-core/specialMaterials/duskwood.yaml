@@ -1,0 +1,142 @@
+# generated
+# GM Core p. 254, with the armor (p. 228), shield (p. 233) and weapon (p. 240) entries of each material. A precious material: each grade declares what an object, a weapon, armor and each kind of shield made of it are (level, price, Hardness and Hit Points).
+# It is the one definition of this material in the packs: Monster Core and Player Core 2 depend on this pack and use its id as the key of a weakness, a resistance or a Strike’s material.
+# Which items each application takes is the pack’s reading of the printed rule that metal weapons, armor and shields are
+# made of metal and wooden ones of duskwood, and the GM is the final arbiter (p. 252); the object application lists the
+# Player Core gear that is plausibly made of the material.
+# Not declared: the Bulk reduction of 1 (the engine does not reduce Bulk for a material).
+id: duskwood
+appliesTo:
+- gear
+- weapon
+- armor
+- shield
+labels:
+- uncommon
+- precious
+grades:
+- grade: standard
+  facts: &id001
+  - kind: strengthThresholdReduction
+    amount: 1
+  - kind: speedPenaltyReduction
+    amount: 5
+  object:
+    level: 8
+    pricePerBulk:
+      gold: 350
+    items: &id002
+    - cane
+    - chest
+    - crutch
+    - ladder
+    - ten-foot-pole
+    - wooden-religious-symbol
+  weapon:
+    level: 11
+    price:
+      gold: 1400
+    pricePerBulk:
+      gold: 140
+    groups: &id003
+    - bow
+    - club
+    - crossbow
+  armor:
+    level: 12
+    price:
+      gold: 1600
+    pricePerBulk:
+      gold: 160
+    groups: &id004
+    - wood
+    hardness: 7
+    hitPoints: 28
+  shields:
+  - items: &id005
+    - buckler
+    level: 8
+    price:
+      gold: 400
+    hardness: 3
+    hitPoints: 12
+  - items: &id006
+    - wooden-shield
+    - steel-shield
+    level: 8
+    price:
+      gold: 440
+    hardness: 5
+    hitPoints: 20
+  - items: &id007
+    - tower-shield
+    level: 8
+    price:
+      gold: 560
+    hardness: 5
+    hitPoints: 20
+- grade: high
+  facts: *id001
+  object:
+    level: 16
+    pricePerBulk:
+      gold: 6000
+    items: *id002
+  weapon:
+    level: 17
+    price:
+      gold: 13500
+    pricePerBulk:
+      gold: 1350
+    groups: *id003
+  armor:
+    level: 19
+    price:
+      gold: 32000
+    pricePerBulk:
+      gold: 3200
+    groups: *id004
+    hardness: 10
+    hitPoints: 40
+  shields:
+  - items: *id005
+    level: 16
+    price:
+      gold: 8000
+    hardness: 6
+    hitPoints: 24
+  - items: *id006
+    level: 16
+    price:
+      gold: 8800
+    hardness: 8
+    hitPoints: 32
+  - items: *id007
+    level: 16
+    price:
+      gold: 11200
+    hardness: 8
+    hitPoints: 32
+presentation:
+  name: Duskwood
+  slug: duskwood
+  description: |-
+    Duskwood is a very lightweight wood found primarily in old-growth forests; it is dark as ebony but has a slight purple tint. A duskwood item’s Bulk is reduced by 1 (or to light Bulk if its normal Bulk is 1, with no effect on an item that normally has light Bulk). The Price of an item made of duskwood is based on the item’s normal Bulk, not its reduced Bulk for being made of duskwood, but reduce the Bulk before making any further Bulk adjustments for the size of the item.
+
+    - **Type** standard-grade duskwood object; **Level** 8; **Price** 350 gp per Bulk
+    - **Type** high-grade duskwood object; **Level** 16; **Price** 6,000 gp per Bulk
+
+    | Duskwood Items | Hardness | HP | BT |
+    | --- | --- | --- | --- |
+    | Thin items, standard-grade | 5 | 20 | 10 |
+    | Thin items, high-grade | 8 | 32 | 16 |
+    | Items, standard-grade | 7 | 28 | 14 |
+    | Items, high-grade | 10 | 40 | 20 |
+    | Structures, standard-grade | 14 | 56 | 28 |
+    | Structures, high-grade | 20 | 80 | 40 |
+
+    **Armor** Duskwood armor is 1 Bulk lighter than normal (or light Bulk if its normal Bulk is 1, with no effect on armor that normally has light Bulk). It’s easier to wear than normal wood armor, reducing the Strength modifier necessary to ignore its check penalty by 1 and reducing its Speed penalty by 5 feet. (There are no types of wood armor in this book.)
+
+    **Shields** Duskwood shields are 1 Bulk lighter than normal (or light Bulk if their normal Bulk is 1, with no effect on a shield that normally has light Bulk).
+
+    **Weapons** Duskwood weapons are as dark as ebony, with a slight purple tint. A duskwood weapon’s Bulk is reduced by 1 (or to light Bulk if its normal Bulk is 1, with no effect on a weapon that normally has light Bulk).

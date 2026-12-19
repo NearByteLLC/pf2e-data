@@ -1,0 +1,99 @@
+# generated
+# GM Core p. 254, with the armor (p. 228), shield (p. 233) and weapon (p. 240) entries of each material. A precious material: each grade declares what an object, a weapon, armor and each kind of shield made of it are (level, price, Hardness and Hit Points).
+# It is the one definition of this material in the packs: Monster Core and Player Core 2 depend on this pack and use its id as the key of a weakness, a resistance or a Strike’s material.
+# Which items each application takes is the pack’s reading of the printed rule that metal weapons, armor and shields are
+# made of metal and wooden ones of duskwood, and the GM is the final arbiter (p. 252); the object application lists the
+# Player Core gear that is plausibly made of the material.
+# Not declared: the four property runes an orichalcum weapon or armor holds in place of three, the +1 circumstance bonus
+# to initiative rolls its armor gives, the weapon’s half-price quickstrike rune, and the repair and survival rules for
+# the item and its shields.
+id: orichalcum
+appliesTo:
+- gear
+- weapon
+- armor
+- shield
+labels:
+- rare
+- precious
+grades:
+- grade: high
+  object:
+    level: 17
+    pricePerBulk:
+      gold: 10000
+    items:
+    - caltrops
+    - chain
+    - crowbar
+    - levered-crowbar
+    - grappling-hook
+    - hammer
+    - piton
+    - cookware
+    - flint-and-steel
+    - hooded-lantern
+    - bulls-eye-lantern
+    - poor-lock
+    - simple-lock
+    - average-lock
+    - good-lock
+    - superior-lock
+    - poor-manacles
+    - simple-manacles
+    - average-manacles
+    - good-manacles
+    - superior-manacles
+  weapon:
+    level: 18
+    price:
+      gold: 22500
+    pricePerBulk:
+      gold: 2250
+  armor:
+    level: 20
+    price:
+      gold: 55000
+    pricePerBulk:
+      gold: 5500
+    groups:
+    - chain
+    - composite
+    - plate
+    hardness: 18
+    hitPoints: 72
+  shields:
+  - items:
+    - buckler
+    level: 17
+    price:
+      gold: 12000
+    hardness: 14
+    hitPoints: 56
+  - items:
+    - wooden-shield
+    - steel-shield
+    level: 17
+    price:
+      gold: 13200
+    hardness: 16
+    hitPoints: 64
+presentation:
+  name: Orichalcum
+  slug: orichalcum
+  description: |-
+    The most rare and valuable skymetal, orichalcum is coveted for its incredible time-related magical properties. This dull, coppery metal isn’t as physically sturdy as adamantine, but orichalcum’s time-bending properties protect it, granting it greater Hardness and Hit Points. If an orichalcum item takes damage but isn’t destroyed, it repairs itself completely 24 hours later.
+
+    - **Type** high-grade orichalcum object; **Level** 17; **Price** 10,000 gp per Bulk
+
+    | Orichalcum Items | Hardness | HP | BT |
+    | --- | --- | --- | --- |
+    | Thin items, high-grade | 16 | 64 | 32 |
+    | Items, high-grade | 18 | 72 | 36 |
+    | Structures, high-grade | 35 | 140 | 70 |
+
+    **Armor** Orichalcum armor can be etched with four magic property runes instead of three due to the magical empowerment of orichalcum. If you’re wearing armor made of orichalcum, the armor grants you insights into the future, granting you a +1 circumstance bonus to initiative rolls.
+
+    **Shields** Orichalcum shields’ time-bending properties are particularly useful for keeping them intact. The first time each day an orichalcum shield would be destroyed, it’s instead left with 1 Hit Point and the broken condition.
+
+    **Weapons** Orichalcum weapons can have four magic property runes instead of three. Due to orichalcum’s temporal properties, etching the *quickstrike* weapon property rune onto an orichalcum weapon costs half the normal Price (though transferring the rune to a weapon made of another material requires you to first pay the remaining Price and then pay the cost to transfer).

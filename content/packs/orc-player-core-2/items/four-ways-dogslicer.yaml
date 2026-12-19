@@ -1,6 +1,6 @@
-# Player Core 2 p. 280. A specific magic weapon: a dogslicer. Not declared: its fundamental runes (+2 striking and the
-# flaming, frost, or shock rune in play), because the pack carries no rune definitions (they are GM Core's), so the
-# item bonus to attack and the damage dice are the base weapon's; the Gem Twist activation and the property runes.
+# Player Core 2 p. 280. A specific magic weapon: a dogslicer. Declared: Its fundamental runes (+2 striking) are etched
+# from GM Core's runes; not declared: the flaming, frost or shock rune in play (it changes with the Gem Twist
+# activation, which is carried as text).
 id: four-ways-dogslicer
 category: weapon
 level: 12
@@ -17,6 +17,9 @@ weapon:
     sides: 6
   damageType: slashing
   group: sword
+  etchedRunes:
+  - weapon-potency-2
+  - striking
 traits:
 - agile
 - backstabber

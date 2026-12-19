@@ -1,0 +1,33 @@
+# generated
+# GM Core p. 234. A specific magic shield: steel shield, with the base item's profile.
+# Not declared: shield rune family: the shield is a lesser reinforcing steel shield, so the Hardness and Hit Points
+# printed for it are declared as printed and its reinforcing rune is not.
+# Not declared: the Forge Fires activation, which is carried as text.
+id: forge-warden
+category: shield
+level: 10
+price:
+  gold: 975
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+shield:
+  armorClassBonus: 2
+  hardness: 8
+  hitPoints: 72
+labels:
+- uncommon
+- magical
+presentation:
+  name: Forge Warden
+  slug: forge-warden
+  slots:
+    forgeDeity:
+      id: forge-deity
+  description: |-
+    An ornate hammer of dwarven construction, the religious symbol of {{slot:forgeDeity}}, adorns the face of this *lesser reinforcing steel shield* (Hardness 8, HP 72, BT 36). The shield is a religious symbol of {{slot:forgeDeity}}.
+
+    You and any adjacent allies have fire resistance 5 while you have the shield raised. When used for a Shield Block, the *forge warden* rings out like the hammer strike of a blacksmith, and the symbol glows as if lit by the fires of a furnace.
+
+    **Activate—Forge Fires** [free-action] (concentrate, fire); **Trigger** You use the *forge warden* to Shield Block an adjacent creature’s attack, and the shield takes damage; **Effect** The attacking creature takes 2d6 fire damage.

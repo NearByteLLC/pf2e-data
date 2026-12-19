@@ -1,8 +1,6 @@
-# Player Core 2 p. 279. A specific magic armor: a breastplate, with the base item’s profile. Not declared: its
-# fundamental runes (+1 resilient), because the pack carries no rune definitions (they are GM Core's), so the item
-# bonus to attack or AC, its extra damage dice or saving throw bonus, and any property rune are missing from the
-# profile, which is the base item's; the Diplomacy bonus and Stealth and Deception penalties and the Command Bravery
-# activation.
+# Player Core 2 p. 279. A specific magic armor: a breastplate, with the base item’s profile. Declared: Its fundamental
+# runes (+1 resilient) are etched from GM Core's runes; not declared: the Diplomacy bonus and Stealth and Deception
+# penalties and the Command Bravery activation.
 id: warleaders-bulwark
 category: armor
 level: 10
@@ -19,6 +17,9 @@ armor:
   strengthThreshold: 3
   speedPenaltyFeet: 5
   group: plate
+  etchedRunes:
+  - armor-potency-1
+  - resilient
 labels:
 - invested
 - magical

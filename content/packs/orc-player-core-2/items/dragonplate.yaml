@@ -1,8 +1,7 @@
-# Player Core 2 p. 278. A specific magic armor: full plate, with the base item’s profile.  Not declared: its
-# fundamental runes (+2 greater resilient), because the pack carries no rune definitions (they are GM Core's), so the
-# item bonus to attack or AC, its extra damage dice or saving throw bonus, and any property rune are missing from the
-# profile, which is the base item's; the dragonhide it is made of, whose grade the entry does not print; and the
-# Dragon Breath activation (a cone whose damage and save follow the dragon’s tradition).
+# Player Core 2 p. 278. A specific magic armor: full plate, with the base item’s profile. Declared: Its fundamental
+# runes (+2 greater resilient) are etched from GM Core's runes; not declared: the dragonhide it is made of, whose
+# grade the entry does not print, and the Dragon Breath activation (a cone whose damage and save follow the dragon’s
+# tradition).
 id: dragonplate
 category: armor
 level: 16
@@ -19,6 +18,9 @@ armor:
   strengthThreshold: 4
   speedPenaltyFeet: 10
   group: plate
+  etchedRunes:
+  - armor-potency-2
+  - greater-resilient
 traits:
 - bulwark: 3
 labels:

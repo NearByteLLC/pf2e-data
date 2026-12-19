@@ -1,0 +1,142 @@
+# generated
+# GM Core p. 253, with the armor (p. 228), shield (p. 233) and weapon (p. 240) entries of each material. A precious material: each grade declares what an object, a weapon, armor and each kind of shield made of it are (level, price, Hardness and Hit Points).
+# It is the one definition of this material in the packs: Monster Core and Player Core 2 depend on this pack and use its id as the key of a weakness, a resistance or a Strike’s material.
+# Which items each application takes is the pack’s reading of the printed rule that metal weapons, armor and shields are
+# made of metal and wooden ones of duskwood, and the GM is the final arbiter (p. 252); the object application lists the
+# Player Core gear that is plausibly made of the material.
+# Not declared: its being treated as silver against a creature’s weakness to silver, and the Bulk reduction of 1 (the
+# engine does not reduce Bulk for a material).
+id: dawnsilver
+appliesTo:
+- gear
+- weapon
+- armor
+- shield
+labels:
+- uncommon
+- precious
+grades:
+- grade: standard
+  facts: &id001
+  - kind: strengthThresholdReduction
+    amount: 1
+  - kind: speedPenaltyReduction
+    amount: 5
+  object:
+    level: 8
+    pricePerBulk:
+      gold: 350
+    items: &id002
+    - caltrops
+    - chain
+    - crowbar
+    - levered-crowbar
+    - grappling-hook
+    - hammer
+    - piton
+    - cookware
+    - flint-and-steel
+    - hooded-lantern
+    - bulls-eye-lantern
+    - poor-lock
+    - simple-lock
+    - average-lock
+    - good-lock
+    - superior-lock
+    - poor-manacles
+    - simple-manacles
+    - average-manacles
+    - good-manacles
+    - superior-manacles
+  weapon:
+    level: 11
+    price:
+      gold: 1400
+    pricePerBulk:
+      gold: 140
+  armor:
+    level: 12
+    price:
+      gold: 1600
+    pricePerBulk:
+      gold: 160
+    groups: &id003
+    - chain
+    - composite
+    - plate
+    hardness: 9
+    hitPoints: 36
+  shields:
+  - items: &id004
+    - buckler
+    level: 8
+    price:
+      gold: 400
+    hardness: 3
+    hitPoints: 12
+  - items: &id005
+    - wooden-shield
+    - steel-shield
+    level: 8
+    price:
+      gold: 440
+    hardness: 5
+    hitPoints: 20
+- grade: high
+  facts: *id001
+  object:
+    level: 16
+    pricePerBulk:
+      gold: 6000
+    items: *id002
+  weapon:
+    level: 17
+    price:
+      gold: 13500
+    pricePerBulk:
+      gold: 1350
+  armor:
+    level: 19
+    price:
+      gold: 32000
+    pricePerBulk:
+      gold: 3200
+    groups: *id003
+    hardness: 12
+    hitPoints: 48
+  shields:
+  - items: *id004
+    level: 16
+    price:
+      gold: 8000
+    hardness: 6
+    hitPoints: 24
+  - items: *id005
+    level: 16
+    price:
+      gold: 8800
+    hardness: 8
+    hitPoints: 32
+presentation:
+  name: Dawnsilver
+  slug: dawnsilver
+  description: |-
+    Dawnsilver is renowned for its lightness, durability, and effectiveness against a range of creatures including devils and werecreatures. It has the same sheen as silver but a slightly lighter hue. Dawnsilver weapons and armor are treated as if they were silver for the purpose of damaging creatures with weakness to silver. A metal item made of dawnsilver is lighter than one made of iron or steel: the item’s Bulk is reduced by 1 (reduced to light Bulk if its normal Bulk is 1, with no effect on an item that normally has light Bulk). The Price of an item made of this material is based on the item’s normal Bulk, not its reduced Bulk for being made of dawnsilver, but reduce the Bulk before making any further Bulk adjustments for the size of the item.
+
+    - **Type** standard-grade dawnsilver object; **Level** 8; **Price** 350 gp per Bulk
+    - **Type** high-grade dawnsilver object; **Level** 16; **Price** 6,000 gp per Bulk
+
+    | Dawnsilver Items | Hardness | HP | BT |
+    | --- | --- | --- | --- |
+    | Thin items, standard-grade | 5 | 20 | 10 |
+    | Thin items, high-grade | 8 | 32 | 16 |
+    | Items, standard-grade | 9 | 36 | 18 |
+    | Items, high-grade | 12 | 48 | 24 |
+    | Structures, standard-grade | 18 | 72 | 36 |
+    | Structures, high-grade | 24 | 96 | 48 |
+
+    **Armor** Dawnsilver armor is 1 Bulk lighter than normal (or light Bulk if its normal Bulk is 1, with no effect on armor that normally has light Bulk). It’s easier to wear than normal metal armor, reducing the Strength modifier necessary to ignore its check penalty by 1 and reducing its Speed penalty by 5 feet.
+
+    **Shields** Dawnsilver shields are 1 Bulk lighter than normal (or light Bulk if their normal Bulk is 1, with no effect on a shield that normally has light Bulk). When used for a shield bash, they’re treated as silver weapons.
+
+    **Weapons** Dawnsilver weapons are slightly lighter than silver. A dawnsilver weapon is 1 Bulk lighter than normal (or light Bulk if its normal Bulk is 1, with no effect on a weapon that normally has light Bulk).

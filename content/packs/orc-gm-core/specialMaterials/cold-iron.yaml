@@ -1,0 +1,174 @@
+# generated
+# GM Core p. 253, with the armor (p. 228), shield (p. 233) and weapon (p. 240) entries of each material. A precious material: each grade declares what an object, a weapon, armor and each kind of shield made of it are (level, price, Hardness and Hit Points).
+# It is the one definition of this material in the packs: Monster Core and Player Core 2 depend on this pack and use its id as the key of a weakness, a resistance or a Strike’s material.
+# It replaces the one-grade definition of the same id that Monster Core and Player Core 2 carried before this pack was a source.
+# Which items each application takes is the pack’s reading of the printed rule that metal weapons, armor and shields are
+# made of metal and wooden ones of duskwood, and the GM is the final arbiter (p. 252); the object application lists the
+# Player Core gear that is plausibly made of the material.
+# Not declared: the armor rule that a creature with a weakness to cold iron is sickened 1 while it wears the armor or
+# when it critically fails an unarmed attack against its wearer.
+id: cold-iron
+appliesTo:
+- gear
+- weapon
+- armor
+- shield
+labels:
+- precious
+grades:
+- grade: low
+  object:
+    level: 2
+    pricePerBulk:
+      gold: 20
+    items: &id001
+    - caltrops
+    - chain
+    - crowbar
+    - levered-crowbar
+    - grappling-hook
+    - hammer
+    - piton
+    - cookware
+    - flint-and-steel
+    - hooded-lantern
+    - bulls-eye-lantern
+    - poor-lock
+    - simple-lock
+    - average-lock
+    - good-lock
+    - superior-lock
+    - poor-manacles
+    - simple-manacles
+    - average-manacles
+    - good-manacles
+    - superior-manacles
+  weapon:
+    level: 2
+    price:
+      gold: 40
+    pricePerBulk:
+      gold: 4
+  armor:
+    level: 5
+    price:
+      gold: 140
+    pricePerBulk:
+      gold: 14
+    groups: &id002
+    - chain
+    - composite
+    - plate
+    hardness: 9
+    hitPoints: 36
+  shields:
+  - items: &id003
+    - buckler
+    level: 2
+    price:
+      gold: 30
+    hardness: 3
+    hitPoints: 12
+  - items: &id004
+    - wooden-shield
+    - steel-shield
+    level: 2
+    price:
+      gold: 34
+    hardness: 5
+    hitPoints: 20
+- grade: standard
+  object:
+    level: 7
+    pricePerBulk:
+      gold: 250
+    items: *id001
+  weapon:
+    level: 10
+    price:
+      gold: 880
+    pricePerBulk:
+      gold: 88
+  armor:
+    level: 11
+    price:
+      gold: 1200
+    pricePerBulk:
+      gold: 120
+    groups: *id002
+    hardness: 11
+    hitPoints: 44
+  shields:
+  - items: *id003
+    level: 7
+    price:
+      gold: 300
+    hardness: 5
+    hitPoints: 20
+  - items: *id004
+    level: 7
+    price:
+      gold: 340
+    hardness: 7
+    hitPoints: 28
+- grade: high
+  object:
+    level: 15
+    pricePerBulk:
+      gold: 4500
+    items: *id001
+  weapon:
+    level: 16
+    price:
+      gold: 9000
+    pricePerBulk:
+      gold: 900
+  armor:
+    level: 18
+    price:
+      gold: 20000
+    pricePerBulk:
+      gold: 2000
+    groups: *id002
+    hardness: 14
+    hitPoints: 56
+  shields:
+  - items: *id003
+    level: 15
+    price:
+      gold: 5000
+    hardness: 8
+    hitPoints: 32
+  - items: *id004
+    level: 15
+    price:
+      gold: 5500
+    hardness: 10
+    hitPoints: 40
+presentation:
+  name: Cold Iron
+  slug: cold-iron
+  description: |-
+    Weapons made from cold iron are deadly to demons and fey alike. Cold iron looks like normal iron but is mined from particularly pure sources and shaped with little or no heat. This process is extremely difficult, especially for high-grade cold iron items.
+
+    - **Type** low-grade cold iron object; **Level** 2; **Price** 20 gp per Bulk
+    - **Type** standard-grade cold iron object; **Level** 7; **Price** 250 gp per Bulk
+    - **Type** high-grade cold iron object; **Level** 15; **Price** 4,500 gp per Bulk
+
+    | Cold Iron Items | Hardness | HP | BT |
+    | --- | --- | --- | --- |
+    | Thin items, low-grade | 5 | 20 | 10 |
+    | Thin items, standard-grade | 7 | 28 | 14 |
+    | Thin items, high-grade | 10 | 40 | 20 |
+    | Items, low-grade | 9 | 36 | 18 |
+    | Items, standard-grade | 11 | 44 | 22 |
+    | Items, high-grade | 14 | 56 | 28 |
+    | Structures, low-grade | 18 | 72 | 36 |
+    | Structures, standard-grade | 22 | 88 | 44 |
+    | Structures, high-grade | 28 | 112 | 56 |
+
+    **Armor** Cold iron armor sickens certain creatures that touch it. A creature with weakness to cold iron (such as most demons and fey) that critically fails an unarmed attack against a creature in cold iron armor becomes sickened 1. A creature with weakness to cold iron is sickened 1 as long as it wears cold iron armor.
+
+    **Shields** Cold iron shields don’t typically have an additional effect, though when used for a shield bash, they’re cold iron weapons.
+
+    **Weapons** Cold iron weapons deal additional damage to creatures with weakness to cold iron, like demons and fey.
