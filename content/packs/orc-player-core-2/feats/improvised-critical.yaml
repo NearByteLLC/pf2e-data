@@ -1,4 +1,6 @@
-# Player Core 2 p. 221. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 221. The grant covers a Strike with an improvised weapon, an item labelled `improvised`. The GM's choice of the
+# most applicable effect is the host's: it gives the improvised weapon the group and program the object calls for, by default its
+# damage type's (engine ADR 0437). The setting `improvised-critical-specialization` set to `none` refuses the effect.
 id: improvised-critical
 level: 8
 traits:
@@ -6,6 +8,12 @@ traits:
 prerequisites:
 - kind: feat
   feat: weapon-improviser-dedication
+grants:
+- kind: criticalSpecialization
+  value: improvised-critical
+  where:
+    kind: strikeLabel
+    is: improvised
 category: archetype
 presentation:
   name: Improvised Critical
