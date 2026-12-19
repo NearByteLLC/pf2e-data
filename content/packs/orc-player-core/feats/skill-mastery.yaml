@@ -3,7 +3,8 @@
 # skill and an expert skill is declared as a skill held at expert and no higher (an expert skill is also trained, so the
 # trained skill is not a second test): the printed text is also met by a master skill alone, but the feat's first half has then
 # no skill to raise, which no build can answer, so the pack asks for the expert skill the effect needs. A Lore skill held at expert
-# does not count, since the choices name skills only. Not declared: that the skill feat belongs to one of the two skills.
+# does not count, since the choices name skills only. The expert skill is chosen first: the prerequisite reads the build with both
+# answers, so the raised expert skill is what lets an only expert skill be raised to master. Not declared: that the skill feat belongs to one of the two skills.
 id: skill-mastery
 level: 8
 traits:
@@ -177,10 +178,10 @@ repeatable: true
 limits:
   maxSelections: 5
 choices:
-- name: skillMasteryMaster
+- name: skillMasteryExpert
   kind: skill
   count: 1
-- name: skillMasteryExpert
+- name: skillMasteryMaster
   kind: skill
   count: 1
 additionalFeats:
