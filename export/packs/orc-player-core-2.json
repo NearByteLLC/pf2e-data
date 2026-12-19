@@ -68923,6 +68923,10 @@
           ]
         },
         "rangeFeet": 60,
+        "target": {
+          "kind": "creature",
+          "count": 1
+        },
         "defense": {
           "kind": "fortitude",
           "basic": true
@@ -69969,14 +69973,19 @@
           ]
         },
         "rangeFeet": 60,
+        "area": {
+          "kind": "burst",
+          "sizeFeet": 15
+        },
         "duration": {
           "kind": "minutes",
           "amount": 1
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "mud-pit"
+            "kind": "createManifestation",
+            "manifestation": "mud-pit-area",
+            "anchor": "origin"
           }
         ]
       },
@@ -71522,8 +71531,55 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "summon-lesser-servitor"
+            "kind": "summon",
+            "count": 1,
+            "maximumLevel": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 2,
+                  "value": 1
+                },
+                {
+                  "from": 3,
+                  "value": 2
+                },
+                {
+                  "from": 4,
+                  "value": 3
+                },
+                {
+                  "from": 5,
+                  "value": 5
+                },
+                {
+                  "from": 6,
+                  "value": 7
+                },
+                {
+                  "from": 7,
+                  "value": 9
+                },
+                {
+                  "from": 8,
+                  "value": 11
+                },
+                {
+                  "from": 9,
+                  "value": 13
+                },
+                {
+                  "from": 10,
+                  "value": 15
+                }
+              ],
+              "otherwise": -1
+            },
+            "traits": [
+              "celestial",
+              "fiend",
+              "monitor"
+            ]
           }
         ]
       },
@@ -75698,6 +75754,23 @@
             }
           }
         ]
+      }
+    ],
+    "manifestations": [
+      {
+        "id": "mud-pit-area",
+        "kind": "terrain",
+        "area": {
+          "kind": "burst",
+          "sizeFeet": 15
+        },
+        "movementCost": {
+          "extraFeet": 5
+        },
+        "duration": {
+          "kind": "minutes",
+          "amount": 1
+        }
       }
     ],
     "creatureTraits": [

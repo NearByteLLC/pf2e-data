@@ -1,5 +1,5 @@
-# Player Core p. 360. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-fey` to the
-# host, which runs the spell.
+# Player Core p. 360. Summons a creature with the fey trait, of the level the summon trait's table gives the rank; the
+# host picks the creature the engine requests.
 id: summon-fey
 rank: 1
 traditions:
@@ -16,8 +16,32 @@ rangeFeet: 30
 duration:
   kind: sustained
 effects:
-- kind: reportInformation
-  topic: summon-fey
+- kind: summon
+  count: 1
+  maximumLevel:
+    of: castRank
+    steps:
+    - from: 2
+      value: 1
+    - from: 3
+      value: 2
+    - from: 4
+      value: 3
+    - from: 5
+      value: 5
+    - from: 6
+      value: 7
+    - from: 7
+      value: 9
+    - from: 8
+      value: 11
+    - from: 9
+      value: 13
+    - from: 10
+      value: 15
+    otherwise: -1
+  traits:
+  - fey
 presentation:
   name: Summon Fey
   slug: summon-fey

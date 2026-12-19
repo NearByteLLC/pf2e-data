@@ -1,5 +1,5 @@
-# Player Core p. 361. Carried for spell lists, builds, and its stat-block text: the cast reports `summon-plant-or-
-# fungus` to the host, which runs the spell.
+# Player Core p. 361. Summons a creature with the plant or fungus trait, of the level the summon trait's table gives the
+# rank; the host picks the creature the engine requests.
 id: summon-plant-or-fungus
 rank: 1
 traditions:
@@ -15,8 +15,33 @@ rangeFeet: 30
 duration:
   kind: sustained
 effects:
-- kind: reportInformation
-  topic: summon-plant-or-fungus
+- kind: summon
+  count: 1
+  maximumLevel:
+    of: castRank
+    steps:
+    - from: 2
+      value: 1
+    - from: 3
+      value: 2
+    - from: 4
+      value: 3
+    - from: 5
+      value: 5
+    - from: 6
+      value: 7
+    - from: 7
+      value: 9
+    - from: 8
+      value: 11
+    - from: 9
+      value: 13
+    - from: 10
+      value: 15
+    otherwise: -1
+  traits:
+  - plant
+  - fungus
 presentation:
   name: Summon Plant or Fungus
   slug: summon-plant-or-fungus

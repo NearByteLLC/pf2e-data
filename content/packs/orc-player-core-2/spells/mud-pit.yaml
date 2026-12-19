@@ -1,5 +1,4 @@
-# Player Core 2 p. 248. Carried for spell lists, builds, and its stat-block text: the cast reports `mud-pit` to the
-# host, which runs the spell.
+# Player Core 2 p. 248. A 15-foot burst of difficult terrain for a minute, placed at a point within 60 feet.
 id: mud-pit
 rank: 1
 traditions:
@@ -14,12 +13,16 @@ cast:
   variants:
   - actions: 3
 rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 15
 duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: mud-pit
+- kind: createManifestation
+  manifestation: mud-pit-area
+  anchor: origin
 presentation:
   name: Mud Pit
   slug: mud-pit
