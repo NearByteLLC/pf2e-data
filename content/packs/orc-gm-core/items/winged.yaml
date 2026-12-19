@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 227. A armor property rune.
-# Not declared: the Take to the Skies activation, which is carried as text.
 id: winged
 category: gear
 level: 13
@@ -14,9 +13,36 @@ rune:
   grade: 1
   usage:
     item: armor
+  activation:
+    cost:
+      kind: actions
+      amount: 2
+    traits:
+    - concentrate
+    - manipulate
+    target:
+      kind: self
+      count: 1
+    frequency:
+      period: hour
+      count: 1
+    name: Take to the Skies
+    effects:
+    - kind: modify
+      fact: speed
+      key: fly
+      mode: atLeast
+      value:
+        of:
+          fact: speed
+          key: land
+        maximum: 25
+    duration:
+      kind: minutes
+      amount: 5
+    dismissible: true
 labels:
 - magical
-undeclaredActivations: 1
 presentation:
   name: Winged Rune
   slug: winged

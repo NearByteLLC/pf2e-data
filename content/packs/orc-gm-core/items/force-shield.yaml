@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 234. A specific magic shield: steel shield, with the base item's profile.
-# Not declared: the Force Bubble activation, which is carried as text.
+# Not declared: the end of the activation when the user ceases to hold the shield.
 id: force-shield
 category: shield
 level: 9
@@ -18,7 +18,40 @@ labels:
 - uncommon
 - force
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - concentrate
+  - force
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  name: Force Bubble
+  effects:
+  - kind: modify
+    fact: resistance
+    key: bludgeoning
+    mode: atLeast
+    value: 5
+  - kind: modify
+    fact: resistance
+    key: piercing
+    mode: atLeast
+    value: 5
+  - kind: modify
+    fact: resistance
+    key: slashing
+    mode: atLeast
+    value: 5
+  duration:
+    kind: minutes
+    amount: 1
+  dismissible: true
 presentation:
   name: Force Shield
   slug: force-shield

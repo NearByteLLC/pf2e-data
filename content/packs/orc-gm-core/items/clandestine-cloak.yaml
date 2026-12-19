@@ -1,6 +1,7 @@
 # generated
 # GM Core p. 287. A worn item, level 6; its traits are carried as labels.
-# Not declared: the Cloak Identity activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
+# Not declared: the end of the benefits when the user pulls the hood back down.
 id: clandestine-cloak
 category: gear
 level: 6
@@ -14,7 +15,23 @@ labels:
 - uncommon
 - invested
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  name: Cloak Identity
+  casts:
+    spells:
+    - veil-of-privacy
 presentation:
   name: Clandestine Cloak
   slug: clandestine-cloak

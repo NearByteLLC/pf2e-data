@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 270. An apex item, level 17; its traits are carried as labels.
-# Not declared: the Ride the Wind activation and the effects its text describes, which are carried as text.
+# Not declared: the concealed condition the activation gives for the hour (no pack defines a concealed condition).
 id: cloak-of-swiftness
 category: gear
 level: 17
@@ -14,7 +14,28 @@ labels:
 - apex
 - invested
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  name: Ride the Wind
+  effects:
+  - kind: modify
+    fact: speed
+    key: fly
+    mode: atLeast
+    value: 30
+  duration:
+    kind: hours
+    amount: 1
 presentation:
   name: Cloak of Swiftness
   slug: cloak-of-swiftness

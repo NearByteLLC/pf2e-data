@@ -931,7 +931,32 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate",
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Cloak Identity",
+            "casts": {
+              "spells": [
+                "veil-of-privacy"
+              ]
+            }
+          }
+        ]
       },
       {
         "id": "clawed-bracers",
@@ -1030,7 +1055,39 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Ride the Wind",
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "fly",
+                "mode": "atLeast",
+                "value": 30
+              }
+            ],
+            "duration": {
+              "kind": "hours",
+              "amount": 1
+            }
+          }
+        ]
       },
       {
         "id": "cloud-pouch",
@@ -1787,7 +1844,48 @@
           "magical",
           "talisman"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "requirements": [
+              {
+                "kind": "training",
+                "statistic": "athletics",
+                "rank": "trained"
+              }
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "swim",
+                "mode": "atLeast",
+                "value": {
+                  "of": {
+                    "fact": "speed",
+                    "key": "land"
+                  },
+                  "every": 2
+                }
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 1
+            }
+          }
+        ]
       },
       {
         "id": "dragonslayers-shield",
@@ -2703,7 +2801,55 @@
           "force",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "concentrate",
+              "force"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Force Bubble",
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "resistance",
+                "key": "bludgeoning",
+                "mode": "atLeast",
+                "value": 5
+              },
+              {
+                "kind": "modify",
+                "fact": "resistance",
+                "key": "piercing",
+                "mode": "atLeast",
+                "value": 5
+              },
+              {
+                "kind": "modify",
+                "fact": "resistance",
+                "key": "slashing",
+                "mode": "atLeast",
+                "value": 5
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 1
+            },
+            "dismissible": true
+          }
+        ]
       },
       {
         "id": "forge-warden",
@@ -3570,7 +3716,33 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate",
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Cloak Identity",
+            "casts": {
+              "spells": [
+                "veil-of-privacy"
+              ],
+              "rank": 5
+            }
+          }
+        ]
       },
       {
         "id": "greater-cloak-of-illusions",
@@ -3922,7 +4094,45 @@
           "magical",
           "talisman"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "requirements": [
+              {
+                "kind": "training",
+                "statistic": "athletics",
+                "rank": "trained"
+              }
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "swim",
+                "mode": "atLeast",
+                "value": {
+                  "fact": "speed",
+                  "key": "land"
+                }
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 1
+            }
+          }
+        ]
       },
       {
         "id": "greater-emerald-grasshopper",
@@ -4752,7 +4962,34 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "name": "Darkvision",
+            "effects": [
+              {
+                "kind": "grantSense",
+                "sense": "darkvision",
+                "acuity": "precise"
+              }
+            ],
+            "duration": {
+              "kind": "hours",
+              "amount": 1
+            },
+            "dismissible": true
+          }
+        ]
       },
       {
         "id": "greater-oil-of-potency",
@@ -6358,12 +6595,50 @@
           "grade": 2,
           "usage": {
             "item": "armor"
+          },
+          "activation": {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate",
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "hour",
+              "count": 1
+            },
+            "name": "Take to the Skies",
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "fly",
+                "mode": "atLeast",
+                "value": {
+                  "of": {
+                    "fact": "speed",
+                    "key": "land"
+                  },
+                  "maximum": 25
+                }
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 5
+            },
+            "dismissible": true
           }
         },
         "labels": [
           "magical"
-        ],
-        "undeclaredActivations": 1
+        ]
       },
       {
         "id": "grievous",
@@ -8214,7 +8489,34 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "name": "Darkvision",
+            "effects": [
+              {
+                "kind": "grantSense",
+                "sense": "greaterDarkvision",
+                "acuity": "precise"
+              }
+            ],
+            "duration": {
+              "kind": "hours",
+              "amount": 1
+            },
+            "dismissible": true
+          }
+        ]
       },
       {
         "id": "major-oil-of-potency",
@@ -14103,7 +14405,40 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "air",
+              "concentrate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Awaken Wings",
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "fly",
+                "mode": "atLeast",
+                "value": 30
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 10
+            }
+          }
+        ]
       },
       {
         "id": "winged",
@@ -14121,12 +14456,50 @@
           "grade": 1,
           "usage": {
             "item": "armor"
+          },
+          "activation": {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate",
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "hour",
+              "count": 1
+            },
+            "name": "Take to the Skies",
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "fly",
+                "mode": "atLeast",
+                "value": {
+                  "of": {
+                    "fact": "speed",
+                    "key": "land"
+                  },
+                  "maximum": 25
+                }
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 5
+            },
+            "dismissible": true
           }
         },
         "labels": [
           "magical"
-        ],
-        "undeclaredActivations": 1
+        ]
       },
       {
         "id": "wolf-fang",

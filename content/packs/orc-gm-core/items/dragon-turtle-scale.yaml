@@ -1,7 +1,7 @@
 # generated
 # GM Core p. 264. A talisman item, level 4; its traits are carried as labels.
 # Not declared: its usage, “affixed to armor” (the engine has no affixed usage, so it is carried as held in one hand).
-# Not declared: its activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: dragon-turtle-scale
 category: gear
 level: 4
@@ -15,7 +15,33 @@ labels:
 - consumable
 - magical
 - talisman
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - concentrate
+  requirements:
+  - kind: training
+    statistic: athletics
+    rank: trained
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  effects:
+  - kind: modify
+    fact: speed
+    key: swim
+    mode: atLeast
+    value:
+      of:
+        fact: speed
+        key: land
+      every: 2
+  duration:
+    kind: minutes
+    amount: 1
 presentation:
   name: Dragon Turtle Scale
   slug: dragon-turtle-scale

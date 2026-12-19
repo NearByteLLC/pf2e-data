@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 293. A worn item, level 11; its traits are carried as labels.
-# Not declared: the Darkvision activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: greater-obsidian-goggles
 category: gear
 level: 11
@@ -13,7 +13,24 @@ usage:
 labels:
 - invested
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  name: Darkvision
+  effects:
+  - kind: grantSense
+    sense: darkvision
+    acuity: precise
+  duration:
+    kind: hours
+    amount: 1
+  dismissible: true
 presentation:
   name: Greater Obsidian Goggles
   slug: greater-obsidian-goggles
