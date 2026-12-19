@@ -4,6 +4,18 @@ level: 2
 traits:
 - archetype
 - dedication
+grants:
+- kind: criticalSpecialization
+  value: archer-dedication
+  where:
+    kind: all
+    requirements:
+    - kind: strikeGroup
+      in:
+      - bow
+      - crossbow
+    - kind: strikeRank
+      atLeast: expert
 category: archetype
 presentation:
   name: Archer Dedication

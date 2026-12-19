@@ -20,6 +20,24 @@ grants:
 - kind: weaponAsCategory
   value: scythe
   as: simple
+- kind: criticalSpecialization
+  value: duskwalker-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeWeapon
+      is: bo-staff
+    - kind: strikeWeapon
+      is: longbow
+    - kind: strikeWeapon
+      is: composite-longbow
+    - kind: strikeWeapon
+      is: scythe
+    - kind: strikeWeapon
+      is: staff
 category: ancestry
 presentation:
   name: Duskwalker Weapon Familiarity

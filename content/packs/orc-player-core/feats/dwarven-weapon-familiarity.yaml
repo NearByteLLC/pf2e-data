@@ -1,5 +1,5 @@
 # Player Core p. 44. Grants access to every uncommon weapon with the dwarf trait. The listed martial weapons count as
-# simple, and the dwarven waraxe as martial. The 5th-level critical specialization is not declared.
+# simple, and the dwarven waraxe as martial.
 id: dwarven-weapon-familiarity
 accessGrants:
 - category: weapon
@@ -24,6 +24,22 @@ grants:
 - kind: weaponAsCategory
   value: dwarven-waraxe
   as: martial
+- kind: criticalSpecialization
+  value: dwarven-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: dwarf
+    - kind: strikeWeapon
+      is: battle-axe
+    - kind: strikeWeapon
+      is: pick
+    - kind: strikeWeapon
+      is: warhammer
 category: ancestry
 presentation:
   name: Dwarven Weapon Familiarity

@@ -6,6 +6,23 @@ traits:
 prerequisites:
 - kind: feat
   feat: pirate-dedication
+grants:
+- kind: criticalSpecialization
+  value: pirate-combat-training
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeWeapon
+      is: hatchet
+    - kind: strikeWeapon
+      is: rapier
+    - kind: strikeWeapon
+      is: scimitar
+    - kind: strikeWeapon
+      is: whip
 category: archetype
 presentation:
   name: Pirate Combat Training

@@ -31,6 +31,28 @@ grants:
 - kind: weaponAsCategory
   value: shortbow
   as: simple
+- kind: criticalSpecialization
+  value: hobgoblin-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: hobgoblin
+    - kind: strikeWeapon
+      is: composite-longbow
+    - kind: strikeWeapon
+      is: composite-shortbow
+    - kind: strikeWeapon
+      is: glaive
+    - kind: strikeWeapon
+      is: longbow
+    - kind: strikeWeapon
+      is: longsword
+    - kind: strikeWeapon
+      is: shortbow
 category: ancestry
 presentation:
   name: Hobgoblin Weapon Familiarity

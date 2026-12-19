@@ -1,5 +1,5 @@
 # Player Core p. 72. The listed martial weapons count as simple, and the orc weapons one category lower.
-# Grants access to every uncommon weapon with the orc trait. The 5th-level critical specialization is not declared.
+# Grants access to every uncommon weapon with the orc trait.
 id: orc-weapon-familiarity
 accessGrants:
 - category: weapon
@@ -24,6 +24,20 @@ grants:
 - kind: weaponAsCategory
   value: orc-necksplitter
   as: martial
+- kind: criticalSpecialization
+  value: orc-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: orc
+    - kind: strikeWeapon
+      is: falchion
+    - kind: strikeWeapon
+      is: greataxe
 category: ancestry
 presentation:
   name: Orc Weapon Familiarity

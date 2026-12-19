@@ -22,6 +22,20 @@ grants:
 - kind: weaponAsCategory
   value: halfling-sling-staff
   as: simple
+- kind: criticalSpecialization
+  value: halfling-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: halfling
+    - kind: strikeWeapon
+      is: sling
+    - kind: strikeWeapon
+      is: shortsword
 category: ancestry
 presentation:
   name: Halfling Weapon Familiarity

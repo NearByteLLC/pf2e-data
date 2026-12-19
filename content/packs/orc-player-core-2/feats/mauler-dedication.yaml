@@ -8,6 +8,22 @@ prerequisites:
 - kind: attribute
   attribute: strength
   minimum: 2
+grants:
+- kind: criticalSpecialization
+  value: mauler-dedication
+  where:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: any
+      requirements:
+      - kind: strikeHands
+        atLeast: 2
+      - kind: strikeTrait
+        is: two-hand
+    - kind: strikeRank
+      atLeast: expert
 category: archetype
 presentation:
   name: Mauler Dedication

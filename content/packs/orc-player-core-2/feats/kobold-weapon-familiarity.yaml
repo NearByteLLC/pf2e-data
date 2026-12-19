@@ -22,6 +22,22 @@ grants:
 - kind: weaponAsCategory
   value: pick
   as: simple
+- kind: criticalSpecialization
+  value: kobold-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: kobold
+    - kind: strikeWeapon
+      is: greatpick
+    - kind: strikeWeapon
+      is: light-pick
+    - kind: strikeWeapon
+      is: pick
 category: ancestry
 presentation:
   name: Kobold Weapon Familiarity

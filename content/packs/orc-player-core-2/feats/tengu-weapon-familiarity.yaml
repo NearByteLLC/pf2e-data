@@ -30,6 +30,24 @@ grants:
 - kind: weaponAsCategory
   value: wakizashi
   as: simple
+- kind: criticalSpecialization
+  value: tengu-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: tengu
+    - kind: strikeWeapon
+      is: katana
+    - kind: strikeWeapon
+      is: khakkara
+    - kind: strikeWeapon
+      is: temple-sword
+    - kind: strikeWeapon
+      is: wakizashi
 category: ancestry
 presentation:
   name: Tengu Weapon Familiarity

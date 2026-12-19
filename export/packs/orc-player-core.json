@@ -398,7 +398,7 @@
                 "margin": 1,
                 "secondaryTarget": {
                   "fromTargetFeet": 5,
-                  "fromSourceFeet": 5
+                  "withinWeaponReach": true
                 },
                 "effects": [
                   {
@@ -1600,7 +1600,7 @@
                 "margin": 1,
                 "secondaryTarget": {
                   "fromTargetFeet": 5,
-                  "fromSourceFeet": 5
+                  "withinWeaponReach": true
                 },
                 "effects": [
                   {
@@ -2294,7 +2294,7 @@
                 "margin": 1,
                 "secondaryTarget": {
                   "fromTargetFeet": 5,
-                  "fromSourceFeet": 5
+                  "withinWeaponReach": true
                 },
                 "effects": [
                   {
@@ -2677,7 +2677,7 @@
                 "margin": 1,
                 "secondaryTarget": {
                   "fromTargetFeet": 5,
-                  "fromSourceFeet": 5
+                  "withinWeaponReach": true
                 },
                 "effects": [
                   {
@@ -3363,7 +3363,16 @@
             }
           ],
           "damageAttribute": "none",
-          "consumed": true
+          "consumed": true,
+          "criticalSpecialization": {
+            "group": "bomb",
+            "effects": [
+              {
+                "kind": "widenSplash",
+                "radiusFeet": 10
+              }
+            ]
+          }
         },
         "traits": [
           "thrown"
@@ -3416,7 +3425,16 @@
             }
           ],
           "damageAttribute": "none",
-          "consumed": true
+          "consumed": true,
+          "criticalSpecialization": {
+            "group": "bomb",
+            "effects": [
+              {
+                "kind": "widenSplash",
+                "radiusFeet": 10
+              }
+            ]
+          }
         },
         "traits": [
           "thrown"
@@ -4211,7 +4229,7 @@
                 "margin": 1,
                 "secondaryTarget": {
                   "fromTargetFeet": 5,
-                  "fromSourceFeet": 5
+                  "withinWeaponReach": true
                 },
                 "effects": [
                   {
@@ -27459,6 +27477,15 @@
             "bind": {
               "domain": "cloisteredDomain"
             }
+          },
+          {
+            "kind": "criticalSpecialization",
+            "value": "cloistered-cleric-doctrine-favored-weapon",
+            "when": {
+              "kind": "level",
+              "minimum": 11
+            },
+            "favoredWeapon": true
           }
         ],
         "class": "cleric",
@@ -28839,6 +28866,15 @@
           {
             "kind": "feature",
             "value": "warpriest-doctrine"
+          },
+          {
+            "kind": "criticalSpecialization",
+            "value": "warpriest-doctrine-favored-weapon",
+            "when": {
+              "kind": "level",
+              "minimum": 7
+            },
+            "favoredWeapon": true
           }
         ],
         "class": "cleric",
@@ -33495,6 +33531,35 @@
             "kind": "weaponAsCategory",
             "value": "dwarven-waraxe",
             "as": "martial"
+          },
+          {
+            "kind": "criticalSpecialization",
+            "value": "dwarven-weapon-familiarity",
+            "when": {
+              "kind": "level",
+              "minimum": 5
+            },
+            "where": {
+              "kind": "any",
+              "requirements": [
+                {
+                  "kind": "strikeLabel",
+                  "is": "dwarf"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "battle-axe"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "pick"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "warhammer"
+                }
+              ]
+            }
           }
         ],
         "category": "ancestry"
@@ -33787,6 +33852,43 @@
             "kind": "weaponAsCategory",
             "value": "elven-curve-blade",
             "as": "simple"
+          },
+          {
+            "kind": "criticalSpecialization",
+            "value": "elven-weapon-familiarity",
+            "when": {
+              "kind": "level",
+              "minimum": 5
+            },
+            "where": {
+              "kind": "any",
+              "requirements": [
+                {
+                  "kind": "strikeLabel",
+                  "is": "elf"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "longbow"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "composite-longbow"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "rapier"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "shortbow"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "composite-shortbow"
+                }
+              ]
+            }
           }
         ],
         "category": "ancestry"
@@ -35323,6 +35425,31 @@
             "kind": "weaponAsCategory",
             "value": "gnome-flickmace",
             "as": "martial"
+          },
+          {
+            "kind": "criticalSpecialization",
+            "value": "gnome-weapon-familiarity",
+            "when": {
+              "kind": "level",
+              "minimum": 5
+            },
+            "where": {
+              "kind": "any",
+              "requirements": [
+                {
+                  "kind": "strikeLabel",
+                  "is": "gnome"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "glaive"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "kukri"
+                }
+              ]
+            }
           }
         ],
         "category": "ancestry"
@@ -35418,6 +35545,18 @@
             "kind": "weaponAsCategory",
             "value": "horsechopper",
             "as": "simple"
+          },
+          {
+            "kind": "criticalSpecialization",
+            "value": "goblin-weapon-familiarity",
+            "when": {
+              "kind": "level",
+              "minimum": 5
+            },
+            "where": {
+              "kind": "strikeLabel",
+              "is": "goblin"
+            }
           }
         ],
         "category": "ancestry"
@@ -35774,6 +35913,31 @@
             "kind": "weaponAsCategory",
             "value": "halfling-sling-staff",
             "as": "simple"
+          },
+          {
+            "kind": "criticalSpecialization",
+            "value": "halfling-weapon-familiarity",
+            "when": {
+              "kind": "level",
+              "minimum": 5
+            },
+            "where": {
+              "kind": "any",
+              "requirements": [
+                {
+                  "kind": "strikeLabel",
+                  "is": "halfling"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "sling"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "shortsword"
+                }
+              ]
+            }
           }
         ],
         "category": "ancestry"
@@ -39230,6 +39394,31 @@
             "kind": "weaponAsCategory",
             "value": "orc-necksplitter",
             "as": "martial"
+          },
+          {
+            "kind": "criticalSpecialization",
+            "value": "orc-weapon-familiarity",
+            "when": {
+              "kind": "level",
+              "minimum": 5
+            },
+            "where": {
+              "kind": "any",
+              "requirements": [
+                {
+                  "kind": "strikeLabel",
+                  "is": "orc"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "falchion"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "is": "greataxe"
+                }
+              ]
+            }
           }
         ],
         "category": "ancestry"

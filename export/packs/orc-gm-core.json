@@ -6393,6 +6393,27 @@
               ]
             },
             {
+              "group": "knife",
+              "effects": [
+                {
+                  "kind": "persistentDamage",
+                  "damage": {
+                    "count": 1,
+                    "sides": 6
+                  },
+                  "damageType": "bleed",
+                  "itemBonus": true
+                },
+                {
+                  "kind": "applyCondition",
+                  "condition": "grievous-knife",
+                  "endsWhen": {
+                    "persistentDamageEnds": "bleed"
+                  }
+                }
+              ]
+            },
+            {
               "group": "spear",
               "durationRounds": 2,
               "effects": [
@@ -6475,7 +6496,7 @@
                   "margin": 1,
                   "secondaryTarget": {
                     "fromTargetFeet": 5,
-                    "fromSourceFeet": 5
+                    "withinWeaponReach": true
                   },
                   "effects": [
                     {
@@ -6489,7 +6510,7 @@
                   "margin": 1,
                   "secondaryTarget": {
                     "fromTargetFeet": 5,
-                    "fromSourceFeet": 5
+                    "withinWeaponReach": true
                   },
                   "effects": [
                     {
@@ -6920,10 +6941,6 @@
           "reload": 0,
           "ammunition": "arrow",
           "volleyFeet": 30,
-          "etchedRunes": [
-            "weapon-potency-2",
-            "striking"
-          ],
           "criticalSpecialization": {
             "group": "bow",
             "effects": [
@@ -6933,7 +6950,11 @@
                 "escapeDc": 10
               }
             ]
-          }
+          },
+          "etchedRunes": [
+            "weapon-potency-2",
+            "striking"
+          ]
         },
         "traits": [
           {
@@ -10891,7 +10912,7 @@
                 "margin": 1,
                 "secondaryTarget": {
                   "fromTargetFeet": 5,
-                  "fromSourceFeet": 5
+                  "withinWeaponReach": true
                 },
                 "effects": [
                   {
@@ -14087,6 +14108,21 @@
         },
         "labels": [
           "magical"
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "id": "grievous-knife",
+        "valued": false,
+        "effects": [
+          {
+            "kind": "modify",
+            "fact": "speed",
+            "key": "all",
+            "type": "status",
+            "value": -5
+          }
         ]
       }
     ],

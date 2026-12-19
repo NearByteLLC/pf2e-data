@@ -6,6 +6,12 @@ grants:
   value: shield-block
 - kind: feature
   value: warpriest-doctrine
+- kind: criticalSpecialization
+  value: warpriest-doctrine-favored-weapon
+  when:
+    kind: level
+    minimum: 7
+  favoredWeapon: true
 class: cleric
 choice: doctrine
 presentation:

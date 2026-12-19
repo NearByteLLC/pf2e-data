@@ -1,6 +1,6 @@
 # Player Core 2 p. 26. A natural unarmed attack chosen at the build: claws replace the claw with a 1d6 slashing one that
-# has versatile P, or fangs or a tail are added. Selectable more than once with a different option each time. Not
-# declared: the critical specialization effect at 5th level, which a repeatable choice cannot gate.
+# has versatile P, or fangs or a tail are added. Selectable more than once with a different option each time. At
+# 5th level a critical hit with one of its attacks gains the brawling critical specialization effect.
 id: iruxi-armaments
 level: 1
 traits:
@@ -48,6 +48,25 @@ strikes:
   traits:
   - sweep
   - unarmed
+grants:
+- kind: criticalSpecialization
+  value: iruxi-armaments
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: all
+    requirements:
+    - kind: feat
+      feat: iruxi-armaments
+    - kind: any
+      requirements:
+      - kind: strikeKey
+        is: claw
+      - kind: strikeKey
+        is: fangs
+      - kind: strikeKey
+        is: tail
 category: ancestry
 repeatable: true
 presentation:

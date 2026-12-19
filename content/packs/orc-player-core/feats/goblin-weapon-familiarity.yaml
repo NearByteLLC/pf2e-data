@@ -1,5 +1,5 @@
 # Player Core p. 56. Grants access to every uncommon weapon with the goblin trait. The goblin weapons count as simple.
-# The 5th-level critical specialization is not declared.
+#
 id: goblin-weapon-familiarity
 accessGrants:
 - category: weapon
@@ -18,6 +18,14 @@ grants:
 - kind: weaponAsCategory
   value: horsechopper
   as: simple
+- kind: criticalSpecialization
+  value: goblin-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: strikeLabel
+    is: goblin
 category: ancestry
 presentation:
   name: Goblin Weapon Familiarity

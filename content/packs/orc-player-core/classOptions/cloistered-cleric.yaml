@@ -15,6 +15,12 @@ grants:
   value: domain-initiate
   bind:
     domain: cloisteredDomain
+- kind: criticalSpecialization
+  value: cloistered-cleric-doctrine-favored-weapon
+  when:
+    kind: level
+    minimum: 11
+  favoredWeapon: true
 class: cleric
 choice: doctrine
 presentation:

@@ -21,6 +21,26 @@ grants:
 - kind: weaponAsCategory
   value: shortbow
   as: simple
+- kind: criticalSpecialization
+  value: tripkee-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: tripkee
+    - kind: strikeWeapon
+      is: blowgun
+    - kind: strikeWeapon
+      is: dart
+    - kind: strikeWeapon
+      is: hatchet
+    - kind: strikeWeapon
+      is: scythe
+    - kind: strikeWeapon
+      is: shortbow
 category: ancestry
 presentation:
   name: Tripkee Weapon Familiarity

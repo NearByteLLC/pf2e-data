@@ -27,6 +27,20 @@ grants:
 - kind: weaponAsCategory
   value: gnome-flickmace
   as: martial
+- kind: criticalSpecialization
+  value: gnome-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: gnome
+    - kind: strikeWeapon
+      is: glaive
+    - kind: strikeWeapon
+      is: kukri
 category: ancestry
 presentation:
   name: Gnome Weapon Familiarity

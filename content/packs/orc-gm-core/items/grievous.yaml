@@ -1,8 +1,7 @@
 # generated
 # GM Core p. 238. A weapon property rune.
-# Not declared: the extra critical specialization benefit of the firearm (a penalty to the save) and knife (a Speed
-# penalty while the bleed lasts) groups; the declared groups run only for a weapon that has a program of its own for its
-# group, as the engine reads a rune's program.
+# Not declared: the extra critical specialization benefit of the firearm group (a penalty to the save); the declared
+# groups run only for a weapon that has a program of its own for its group, as the engine reads a rune's program.
 id: grievous
 category: gear
 level: 9
@@ -39,6 +38,18 @@ rune:
         sides: 6
       damageType: bleed
       itemBonus: true
+  - group: knife
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+    - kind: applyCondition
+      condition: grievous-knife
+      endsWhen:
+        persistentDamageEnds: bleed
   - group: spear
     durationRounds: 2
     effects:
@@ -85,7 +96,7 @@ rune:
       margin: 1
       secondaryTarget:
         fromTargetFeet: 5
-        fromSourceFeet: 5
+        withinWeaponReach: true
       effects:
       - kind: damage
         weaponDice: 4
@@ -93,7 +104,7 @@ rune:
       margin: 1
       secondaryTarget:
         fromTargetFeet: 5
-        fromSourceFeet: 5
+        withinWeaponReach: true
       effects:
       - kind: damage
         weaponDice: 4

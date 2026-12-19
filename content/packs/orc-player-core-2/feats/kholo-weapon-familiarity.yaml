@@ -19,6 +19,24 @@ grants:
 - kind: weaponAsCategory
   value: war-flail
   as: simple
+- kind: criticalSpecialization
+  value: kholo-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: kholo
+    - kind: strikeWeapon
+      is: flail
+    - kind: strikeWeapon
+      is: khopesh
+    - kind: strikeWeapon
+      is: mambele
+    - kind: strikeWeapon
+      is: war-flail
 category: ancestry
 presentation:
   name: Kholo Weapon Familiarity

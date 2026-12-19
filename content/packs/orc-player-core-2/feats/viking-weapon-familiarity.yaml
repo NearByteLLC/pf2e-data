@@ -6,6 +6,27 @@ traits:
 prerequisites:
 - kind: feat
   feat: viking-dedication
+grants:
+- kind: criticalSpecialization
+  value: viking-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeWeapon
+      is: battle-axe
+    - kind: strikeWeapon
+      is: hatchet
+    - kind: strikeWeapon
+      is: longsword
+    - kind: strikeWeapon
+      is: shield-boss
+    - kind: strikeWeapon
+      is: shield-spikes
+    - kind: strikeWeapon
+      is: shortsword
 category: archetype
 presentation:
   name: Viking Weapon Familiarity
