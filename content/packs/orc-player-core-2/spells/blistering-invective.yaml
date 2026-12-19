@@ -1,5 +1,6 @@
-# Player Core 2 p. 241. Carried for spell lists, builds, and its stat-block text: the cast reports `blistering-
-# invective` to the host, which runs the spell.
+# Player Core 2 p. 241. Persistent fire damage by Will save (half on a success, double on a critical failure), with
+# frightened 1 on a failure and 2 on a critical failure; two more targets and 2d6 more for every two ranks above the
+# second. Not declared: the +4 circumstance bonus for a target who does not understand the language.
 id: blistering-invective
 rank: 2
 traditions:
@@ -17,13 +18,38 @@ cast:
 rangeFeet: 30
 target:
   kind: creature
-  count: 1
+  minimum: 1
+  maximum:
+    of: castRank
+    every: 2
+    above: 2
+    times: 2
+    plus: 1
+    minimum: 1
 defense:
   kind: will
-  basic: false
+  basic: true
 effects:
-- kind: reportInformation
-  topic: blistering-invective
+- kind: persistentDamage
+  damage:
+    count:
+      of: castRank
+      above: 2
+      every: 2
+      times: 2
+      plus: 2
+      minimum: 2
+    sides: 6
+  damageType: fire
+outcomes:
+  failure:
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: frightened
+    value: 2
 presentation:
   name: Blistering Invective
   slug: blistering-invective

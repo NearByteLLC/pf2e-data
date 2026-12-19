@@ -1,5 +1,5 @@
-# Player Core p. 386. Carried for spell lists, builds, and its stat-block text: the cast reports `clinging-ice` to the
-# host, which runs the spell.
+# Player Core p. 386. Cold damage with a basic Reflex save; a failure takes 5 feet off every Speed until the spell ends
+# and a critical failure 10.
 id: clinging-ice
 rank: 1
 cantrip: true
@@ -27,10 +27,25 @@ duration:
   kind: sustained
 defense:
   kind: reflex
-  basic: false
+  basic: true
 effects:
-- kind: reportInformation
-  topic: clinging-ice
+- kind: damage
+  damage:
+    count:
+      of: castRank
+    sides: 4
+  damageType: cold
+outcomes:
+  failure:
+  - kind: modify
+    fact: speed
+    type: circumstance
+    value: -5
+  criticalFailure:
+  - kind: modify
+    fact: speed
+    type: circumstance
+    value: -10
 presentation:
   name: Clinging Ice
   slug: clinging-ice

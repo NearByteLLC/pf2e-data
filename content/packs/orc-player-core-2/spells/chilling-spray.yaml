@@ -1,5 +1,5 @@
-# Player Core 2 p. 242. Carried for spell lists, builds, and its stat-block text: the cast reports `chilling-spray` to
-# the host, which runs the spell.
+# Player Core 2 p. 242. Cold damage in a cone with a basic Reflex save; a failure takes 5 feet off every Speed for 2
+# rounds and a critical failure 10.
 id: chilling-spray
 rank: 1
 traditions:
@@ -17,10 +17,36 @@ area:
   sizeFeet: 15
 defense:
   kind: reflex
-  basic: false
+  basic: true
 effects:
-- kind: reportInformation
-  topic: chilling-spray
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+    sides: 4
+  damageType: cold
+outcomes:
+  failure:
+  - kind: lasting
+    duration:
+      kind: rounds
+      amount: 2
+    effects:
+    - kind: modify
+      fact: speed
+      type: status
+      value: -5
+  criticalFailure:
+  - kind: lasting
+    duration:
+      kind: rounds
+      amount: 2
+    effects:
+    - kind: modify
+      fact: speed
+      type: status
+      value: -10
 presentation:
   name: Chilling Spray
   slug: chilling-spray

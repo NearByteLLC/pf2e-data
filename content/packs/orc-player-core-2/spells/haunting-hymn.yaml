@@ -1,5 +1,4 @@
-# Player Core 2 p. 246. Carried for spell lists, builds, and its stat-block text: the cast reports `haunting-hymn` to
-# the host, which runs the spell.
+# Player Core 2 p. 246. Sonic damage in a cone with a basic Fortitude save; a critical failure deafens for 1 minute.
 id: haunting-hymn
 rank: 1
 cantrip: true
@@ -22,8 +21,22 @@ defense:
   kind: fortitude
   basic: true
 effects:
-- kind: reportInformation
-  topic: haunting-hymn
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      above: 1
+      every: 2
+      plus: 1
+    sides: 8
+  damageType: sonic
+outcomes:
+  criticalFailure:
+  - kind: applyCondition
+    condition: deafened
+    duration:
+      kind: minutes
+      amount: 1
 presentation:
   name: Haunting Hymn
   slug: haunting-hymn

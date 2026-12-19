@@ -1,5 +1,5 @@
-# Player Core 2 p. 246. Carried for spell lists, builds, and its stat-block text: the cast reports `grisly-growths` to
-# the host, which runs the spell.
+# Player Core 2 p. 246. Piercing damage to one corporeal creature with a basic Fortitude save. Not declared: the Will
+# save of creatures within 30 feet and its mental effect.
 id: grisly-growths
 rank: 5
 traditions:
@@ -16,8 +16,14 @@ defense:
   kind: fortitude
   basic: true
 effects:
-- kind: reportInformation
-  topic: grisly-growths
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+      minimum: 10
+    sides: 6
+  damageType: piercing
 presentation:
   name: Grisly Growths
   slug: grisly-growths

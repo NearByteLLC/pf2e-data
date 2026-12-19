@@ -1,5 +1,5 @@
-# Player Core p. 356. Carried for spell lists, builds, and its stat-block text: the cast reports `shrink` to the host,
-# which runs the spell.
+# Player Core p. 356. The target becomes Tiny with reach 0 for five minutes. Not declared: the up to ten creatures from
+# 6th rank.
 id: shrink
 rank: 2
 traditions:
@@ -17,8 +17,9 @@ duration:
   kind: minutes
   amount: 5
 effects:
-- kind: reportInformation
-  topic: shrink
+- kind: changeSize
+  size: tiny
+  reachFeet: 0
 presentation:
   name: Shrink
   slug: shrink

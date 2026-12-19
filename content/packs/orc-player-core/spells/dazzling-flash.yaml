@@ -1,5 +1,5 @@
-# Player Core p. 379. Carried for spell lists, builds, and its stat-block text: the cast reports `dazzling-flash` to the
-# host, which runs the spell.
+# Player Core p. 379. A cone that dazzles or blinds by Fortitude save, the area doubling from 3rd rank. Not declared:
+# the Interact action that ends blinded early.
 id: dazzling-flash
 rank: 1
 focus: true
@@ -18,13 +18,46 @@ cast:
   - actions: 2
 area:
   kind: cone
-  sizeFeet: 15
+  sizeFeet:
+    of: castRank
+    steps:
+    - from: 3
+      value: 30
+    otherwise: 15
 defense:
   kind: fortitude
   basic: false
-effects:
-- kind: reportInformation
-  topic: dazzling-flash
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: rounds
+      amount: 1
+  failure:
+  - kind: applyCondition
+    condition: blinded
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: minutes
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: blinded
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: hours
+      amount: 1
 presentation:
   name: Dazzling Flash
   slug: dazzling-flash

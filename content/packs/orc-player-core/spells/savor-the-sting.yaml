@@ -1,5 +1,6 @@
-# Player Core p. 378. Carried for spell lists, builds, and its stat-block text: the cast reports `savor-the-sting` to
-# the host, which runs the spell.
+# Player Core p. 378. Mental damage and persistent mental damage by Will save: half and no persistent damage on a
+# success, full on a failure, double of both on a critical failure. Not declared: the caster's +1 status bonus against
+# the target while the persistent damage lasts.
 id: savor-the-sting
 rank: 1
 focus: true
@@ -20,10 +21,32 @@ target:
   count: 1
 defense:
   kind: will
-  basic: false
+  basic: true
 effects:
-- kind: reportInformation
-  topic: savor-the-sting
+- kind: damage
+  damage:
+    count:
+      of: castRank
+    sides: 4
+  damageType: mental
+  category: nonlethal
+  knockoutCondition: unconscious
+outcomes:
+  failure:
+  - kind: persistentDamage
+    damage:
+      count:
+        of: castRank
+      sides: 4
+    damageType: mental
+  criticalFailure:
+  - kind: persistentDamage
+    damage:
+      count:
+        of: castRank
+        times: 2
+      sides: 4
+    damageType: mental
 presentation:
   name: Savor the Sting
   slug: savor-the-sting

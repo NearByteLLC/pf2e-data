@@ -1,5 +1,5 @@
-# Player Core p. 335. Carried for spell lists, builds, and its stat-block text: the cast reports `haste` to the host,
-# which runs the spell.
+# Player Core p. 335. Quickened for a minute, the extra action only for Strike and Stride; up to six creatures from 7th
+# rank.
 id: haste
 rank: 3
 traditions:
@@ -15,13 +15,23 @@ cast:
 rangeFeet: 30
 target:
   kind: creature
-  count: 1
+  minimum: 1
+  maximum:
+    of: castRank
+    steps:
+    - from: 7
+      value: 6
+    otherwise: 1
 duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: haste
+- kind: applyCondition
+  condition: quickened
+  value: 1
+  uses:
+  - strike
+  - stride
 presentation:
   name: Haste
   slug: haste

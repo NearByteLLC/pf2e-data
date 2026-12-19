@@ -66339,8 +66339,23 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "angelic-wings"
+            "kind": "modify",
+            "fact": "speed",
+            "key": "fly",
+            "value": {
+              "fact": "speed"
+            },
+            "mode": "atLeast"
+          }
+        ],
+        "heightening": [
+          {
+            "rank": 5,
+            "cumulative": false,
+            "duration": {
+              "kind": "minutes",
+              "amount": 1
+            }
           }
         ]
       },
@@ -66499,8 +66514,54 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "armor-of-bones"
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "cold",
+            "value": {
+              "of": "castRank",
+              "minimum": 3
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "electricity",
+            "value": {
+              "of": "castRank",
+              "minimum": 3
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "fire",
+            "value": {
+              "of": "castRank",
+              "minimum": 3
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "piercing",
+            "value": {
+              "of": "castRank",
+              "minimum": 3
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "slashing",
+            "value": {
+              "of": "castRank",
+              "minimum": 3
+            },
+            "mode": "atLeast"
           }
         ]
       },
@@ -66734,18 +66795,53 @@
         "rangeFeet": 30,
         "target": {
           "kind": "creature",
-          "count": 1
+          "minimum": 1,
+          "maximum": {
+            "of": "castRank",
+            "every": 2,
+            "above": 2,
+            "times": 2,
+            "plus": 1,
+            "minimum": 1
+          }
         },
         "defense": {
           "kind": "will",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "blistering-invective"
+            "kind": "persistentDamage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "above": 2,
+                "every": 2,
+                "times": 2,
+                "plus": 2,
+                "minimum": 2
+              },
+              "sides": 6
+            },
+            "damageType": "fire"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "frightened",
+              "value": 1
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "frightened",
+              "value": 2
+            }
+          ]
+        }
       },
       {
         "id": "brain-drain",
@@ -67058,14 +67154,57 @@
         },
         "defense": {
           "kind": "reflex",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "chilling-spray"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "times": 2
+              },
+              "sides": 4
+            },
+            "damageType": "cold"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "lasting",
+              "duration": {
+                "kind": "rounds",
+                "amount": 2
+              },
+              "effects": [
+                {
+                  "kind": "modify",
+                  "fact": "speed",
+                  "type": "status",
+                  "value": -5
+                }
+              ]
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "lasting",
+              "duration": {
+                "kind": "rounds",
+                "amount": 2
+              },
+              "effects": [
+                {
+                  "kind": "modify",
+                  "fact": "speed",
+                  "type": "status",
+                  "value": -10
+                }
+              ]
+            }
+          ]
+        }
       },
       {
         "id": "chroma-leach",
@@ -67282,27 +67421,72 @@
         "cast": {
           "variants": [
             {
-              "actions": 1
+              "actions": 1,
+              "rangeFeet": 30,
+              "target": {
+                "kind": "enemy",
+                "count": 1
+              },
+              "effects": [
+                {
+                  "kind": "damage",
+                  "damage": {
+                    "count": {
+                      "of": "castRank"
+                    },
+                    "sides": 4
+                  },
+                  "damageType": "sonic"
+                }
+              ]
             },
             {
-              "actions": 2
+              "actions": 2,
+              "rangeFeet": 30,
+              "area": {
+                "kind": "burst",
+                "sizeFeet": 10
+              },
+              "effects": [
+                {
+                  "kind": "damage",
+                  "damage": {
+                    "count": {
+                      "of": "castRank",
+                      "times": 2
+                    },
+                    "sides": 4
+                  },
+                  "damageType": "sonic"
+                }
+              ]
             },
             {
-              "actions": 3
+              "actions": 3,
+              "area": {
+                "kind": "emanation",
+                "sizeFeet": 30
+              },
+              "effects": [
+                {
+                  "kind": "damage",
+                  "damage": {
+                    "count": {
+                      "of": "castRank",
+                      "times": 2
+                    },
+                    "sides": 4
+                  },
+                  "damageType": "sonic"
+                }
+              ]
             }
           ]
         },
-        "rangeFeet": 30,
         "defense": {
           "kind": "fortitude",
           "basic": true
-        },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "concordant-choir"
-          }
-        ]
+        }
       },
       {
         "id": "confusing-colors",
@@ -67469,8 +67653,16 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "crashing-wave"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "times": 2,
+                "minimum": 6
+              },
+              "sides": 6
+            },
+            "damageType": "bludgeoning"
           }
         ]
       },
@@ -67711,12 +67903,33 @@
         },
         "duration": {
           "kind": "minutes",
-          "amount": 1
+          "amount": {
+            "of": "castRank",
+            "steps": [
+              {
+                "from": 8,
+                "value": 10
+              }
+            ],
+            "otherwise": 1
+          }
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "dragon-wings"
+            "kind": "modify",
+            "fact": "speed",
+            "key": "fly",
+            "value": {
+              "fact": "speed"
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "speed",
+            "key": "fly",
+            "value": 60,
+            "mode": "atLeast"
           }
         ]
       },
@@ -68464,14 +68677,36 @@
         },
         "defense": {
           "kind": "fortitude",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "gale-blast"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank"
+              },
+              "sides": 6
+            },
+            "damageType": "bludgeoning"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "forcedMove",
+              "movement": "push",
+              "distanceFeet": 5
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "forcedMove",
+              "movement": "push",
+              "distanceFeet": 10
+            }
+          ]
+        }
       },
       {
         "id": "ghostly-tragedy",
@@ -68535,12 +68770,32 @@
           "kind": "will",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "ghoulish-cravings"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "sickened",
+              "value": 1
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "sickened",
+              "value": 2
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "sickened",
+              "value": 2
+            }
+          ]
+        }
       },
       {
         "id": "gluttons-jaws",
@@ -68674,8 +68929,16 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "grisly-growths"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "times": 2,
+                "minimum": 10
+              },
+              "sides": 6
+            },
+            "damageType": "piercing"
           }
         ]
       },
@@ -68741,10 +69004,31 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "haunting-hymn"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "above": 1,
+                "every": 2,
+                "plus": 1
+              },
+              "sides": 8
+            },
+            "damageType": "sonic"
           }
-        ]
+        ],
+        "outcomes": {
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "deafened",
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "hellfire-plume",
@@ -68895,12 +69179,32 @@
             }
           ]
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "horrific-visage"
-          }
-        ]
+        "defense": {
+          "kind": "will",
+          "basic": false
+        },
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": {
+            "noEffect": true
+          },
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "frightened",
+              "value": 1
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "frightened",
+              "value": 2
+            }
+          ]
+        }
       },
       {
         "id": "ice-storm",
@@ -69250,12 +69554,71 @@
           "kind": "fortitude",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "leaden-steps"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "encumbered",
+              "duration": {
+                "kind": "untilEndOfNextTurn"
+              }
+            },
+            {
+              "kind": "lasting",
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              },
+              "effects": [
+                {
+                  "kind": "modify",
+                  "fact": "weakness",
+                  "key": "electricity",
+                  "value": {
+                    "of": "castRank",
+                    "plus": 1
+                  },
+                  "mode": "atLeast"
+                }
+              ]
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "encumbered"
+            },
+            {
+              "kind": "modify",
+              "fact": "weakness",
+              "key": "electricity",
+              "value": {
+                "of": "castRank",
+                "plus": 1
+              },
+              "mode": "atLeast"
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "encumbered"
+            },
+            {
+              "kind": "modify",
+              "fact": "weakness",
+              "key": "electricity",
+              "value": {
+                "of": "castRank",
+                "plus": 2
+              },
+              "mode": "atLeast"
+            }
+          ]
+        }
       },
       {
         "id": "life-giving-form",
@@ -69430,12 +69793,97 @@
           "kind": "armorClass",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "live-wire"
+        "outcomes": {
+          "criticalSuccess": [
+            {
+              "kind": "damage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 1,
+                  "every": 2,
+                  "times": 2,
+                  "plus": 2
+                },
+                "sides": 4
+              },
+              "damageType": "slashing"
+            },
+            {
+              "kind": "damage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 1,
+                  "every": 2,
+                  "times": 2,
+                  "plus": 2
+                },
+                "sides": 4
+              },
+              "damageType": "electricity"
+            },
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 1,
+                  "every": 2,
+                  "plus": 1
+                },
+                "sides": 4
+              },
+              "damageType": "electricity"
+            }
+          ],
+          "success": [
+            {
+              "kind": "damage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 1,
+                  "every": 2,
+                  "plus": 1
+                },
+                "sides": 4
+              },
+              "damageType": "slashing"
+            },
+            {
+              "kind": "damage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 1,
+                  "every": 2,
+                  "plus": 1
+                },
+                "sides": 4
+              },
+              "damageType": "electricity"
+            }
+          ],
+          "failure": [
+            {
+              "kind": "damage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 1,
+                  "every": 2,
+                  "plus": 1
+                },
+                "sides": 4
+              },
+              "damageType": "electricity"
+            }
+          ],
+          "criticalFailure": {
+            "noEffect": true
           }
-        ]
+        }
       },
       {
         "id": "medusas-wrath",
@@ -69752,14 +70200,56 @@
         },
         "defense": {
           "kind": "fortitude",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "puff-of-poison"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "above": 1,
+                "every": 2,
+                "plus": 1
+              },
+              "sides": 4
+            },
+            "damageType": "poison"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 1,
+                  "every": 2,
+                  "plus": 1
+                },
+                "sides": 4
+              },
+              "damageType": "poison"
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 1,
+                  "every": 2,
+                  "times": 2,
+                  "plus": 2
+                },
+                "sides": 4
+              },
+              "damageType": "poison"
+            }
+          ]
+        }
       },
       {
         "id": "qi-blast",
@@ -70822,16 +71312,38 @@
           ]
         },
         "rangeFeet": 30,
+        "area": {
+          "kind": "burst",
+          "sizeFeet": 5
+        },
         "defense": {
           "kind": "reflex",
           "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "spout"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "plus": 1
+              },
+              "sides": 4
+            },
+            "damageType": "bludgeoning"
           }
-        ]
+        ],
+        "outcomes": {
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "off-guard",
+              "duration": {
+                "kind": "untilEndOfNextTurn"
+              }
+            }
+          ]
+        }
       },
       {
         "id": "spray-of-stars",
@@ -70862,14 +71374,53 @@
         },
         "defense": {
           "kind": "reflex",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "spray-of-stars"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "plus": 1
+              },
+              "sides": 4
+            },
+            "damageType": "fire"
           }
-        ]
+        ],
+        "outcomes": {
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              }
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "rounds",
+                "amount": 3
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "strange-geometry",
@@ -70935,8 +71486,15 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "sudden-blight"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "minimum": 2
+              },
+              "sides": 10
+            },
+            "damageType": "void"
           }
         ]
       },
@@ -71143,14 +71701,64 @@
         },
         "defense": {
           "kind": "fortitude",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "tempest-touch"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank"
+              },
+              "sides": 4
+            },
+            "damageType": "bludgeoning"
+          },
+          {
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank"
+              },
+              "sides": 4
+            },
+            "damageType": "cold"
           }
-        ]
+        ],
+        "outcomes": {
+          "success": [
+            {
+              "kind": "lasting",
+              "duration": {
+                "kind": "untilEndOfNextTurn"
+              },
+              "effects": [
+                {
+                  "kind": "modify",
+                  "fact": "speed",
+                  "type": "circumstance",
+                  "value": -5
+                }
+              ]
+            }
+          ],
+          "failure": [
+            {
+              "kind": "lasting",
+              "duration": {
+                "kind": "untilEndOfNextTurn"
+              },
+              "effects": [
+                {
+                  "kind": "modify",
+                  "fact": "speed",
+                  "type": "circumstance",
+                  "value": -10
+                }
+              ]
+            }
+          ]
+        }
       },
       {
         "id": "tentacular-limbs",
@@ -71268,18 +71876,73 @@
         "rangeFeet": 100,
         "area": {
           "kind": "burst",
-          "sizeFeet": 20
+          "sizeFeet": {
+            "of": "castRank",
+            "every": 2,
+            "above": 3,
+            "times": 5,
+            "plus": 20,
+            "minimum": 20
+          }
         },
         "defense": {
           "kind": "fortitude",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "thunderburst"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "above": 3,
+                "every": 2,
+                "times": 2,
+                "plus": 2,
+                "minimum": 2
+              },
+              "sides": 6
+            },
+            "damageType": "bludgeoning"
+          },
+          {
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "above": 3,
+                "every": 2,
+                "times": 2,
+                "plus": 2,
+                "minimum": 2
+              },
+              "sides": 6
+            },
+            "damageType": "sonic"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "deafened",
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "deafened",
+              "duration": {
+                "kind": "hours",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "touch-of-death",
@@ -71538,10 +72201,33 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "vomit-swarm"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "minimum": 2
+              },
+              "sides": 8
+            },
+            "damageType": "piercing"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "sickened",
+              "value": 1
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "sickened",
+              "value": 1
+            }
+          ]
+        }
       },
       {
         "id": "wall-of-flesh",
@@ -71764,12 +72450,76 @@
           "kind": "fortitude",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "whispers-of-the-void"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 4,
+                  "every": 2,
+                  "plus": 2,
+                  "minimum": 2
+                },
+                "sides": 8
+              },
+              "damageType": "void"
+            }
+          ],
+          "failure": [
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 4,
+                  "every": 2,
+                  "times": 2,
+                  "plus": 4,
+                  "minimum": 4
+                },
+                "sides": 8
+              },
+              "damageType": "void"
+            },
+            {
+              "kind": "applyCondition",
+              "condition": "drained",
+              "value": 1
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "above": 4,
+                  "every": 2,
+                  "times": 2,
+                  "plus": 4,
+                  "minimum": 4
+                },
+                "sides": 8
+              },
+              "damageType": "void"
+            },
+            {
+              "kind": "applyCondition",
+              "condition": "drained",
+              "value": 2
+            },
+            {
+              "kind": "applyCondition",
+              "condition": "doomed",
+              "value": 1
+            }
+          ]
+        }
       },
       {
         "id": "wild-winds-stance",

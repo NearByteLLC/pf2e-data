@@ -1,5 +1,5 @@
-# Player Core p. 347. Carried for spell lists, builds, and its stat-block text: the cast reports `noise-blast` to the
-# host, which runs the spell.
+# Player Core p. 347. Sonic damage in a burst with a basic Fortitude save; a failure deafens for a round, and a critical
+# failure deafens for a minute and stuns 1.
 id: noise-blast
 rank: 2
 traditions:
@@ -19,10 +19,31 @@ area:
   sizeFeet: 10
 defense:
   kind: fortitude
-  basic: false
+  basic: true
 effects:
-- kind: reportInformation
-  topic: noise-blast
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      minimum: 2
+    sides: 10
+  damageType: sonic
+outcomes:
+  failure:
+  - kind: applyCondition
+    condition: deafened
+    duration:
+      kind: rounds
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: deafened
+    duration:
+      kind: minutes
+      amount: 1
+  - kind: applyCondition
+    condition: stunned
+    value: 1
 presentation:
   name: Noise Blast
   slug: noise-blast

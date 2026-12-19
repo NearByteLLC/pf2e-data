@@ -1,5 +1,4 @@
-# Player Core p. 374. Carried for spell lists, builds, and its stat-block text: the cast reports `eradicate-undeath` to
-# the host, which runs the spell.
+# Player Core p. 374. Vitality damage in a 30-foot cone to undead, with a basic Fortitude save.
 id: eradicate-undeath
 rank: 4
 focus: true
@@ -22,8 +21,17 @@ defense:
   kind: fortitude
   basic: true
 effects:
-- kind: reportInformation
-  topic: eradicate-undeath
+- kind: when
+  when:
+    kind: voidHealing
+  effects:
+  - kind: damage
+    damage:
+      count:
+        of: castRank
+        minimum: 4
+      sides: 12
+    damageType: vitality
 presentation:
   name: Eradicate Undeath
   slug: eradicate-undeath

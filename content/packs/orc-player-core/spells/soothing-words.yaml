@@ -1,5 +1,5 @@
-# Player Core p. 374. Carried for spell lists, builds, and its stat-block text: the cast reports `soothing-words` to the
-# host, which runs the spell.
+# Player Core p. 374. A status bonus to Will saves, larger against emotion effects, for a minute. Not declared: the
+# counteract attempt against one emotion effect when cast.
 id: soothing-words
 rank: 1
 focus: true
@@ -23,8 +23,28 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: soothing-words
+- kind: modify
+  fact: will
+  type: status
+  value:
+    of: castRank
+    steps:
+    - from: 5
+      value: 2
+    otherwise: 1
+- kind: modify
+  fact: will
+  type: status
+  value:
+    of: castRank
+    steps:
+    - from: 5
+      value: 3
+    otherwise: 2
+  when:
+    kind: useTrait
+    any:
+    - emotion
 presentation:
   name: Soothing Words
   slug: soothing-words

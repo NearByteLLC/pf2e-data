@@ -1,5 +1,4 @@
-# Player Core p. 370. Carried for spell lists, builds, and its stat-block text: the cast reports `allegro-spell` to the
-# host, which runs the spell.
+# Player Core p. 370. Quickened for one round, the extra action only for Strike, Stride and Step.
 id: allegro-spell
 rank: 1
 cantrip: true
@@ -25,10 +24,15 @@ duration:
   kind: rounds
   amount: 1
 effects:
-- kind: reportInformation
-  topic: allegro-spell
+- kind: applyCondition
+  condition: quickened
+  value: 1
+  uses:
+  - strike
+  - stride
+  - step
 presentation:
   name: Allegro
   slug: allegro-spell
-  description: |-
-    You perform rapidly, speeding up your ally. The ally becomes quickened and can use the additional action to Strike, Stride, or Step.
+  description: You perform rapidly, speeding up your ally. The ally becomes quickened and can use the additional action to
+    Strike, Stride, or Step.

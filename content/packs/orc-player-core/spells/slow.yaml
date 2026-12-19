@@ -1,5 +1,5 @@
-# Player Core p. 357. Carried for spell lists, builds, and its stat-block text: the cast reports `slow` to the host,
-# which runs the spell.
+# Player Core p. 357. Slowed by Fortitude save: slowed 1 for a round on a success, slowed 1 for a minute on a failure,
+# slowed 2 for a minute on a critical failure; up to ten creatures from 6th rank.
 id: slow
 rank: 3
 traditions:
@@ -15,13 +15,40 @@ cast:
 rangeFeet: 30
 target:
   kind: creature
-  count: 1
+  minimum: 1
+  maximum:
+    of: castRank
+    steps:
+    - from: 6
+      value: 10
+    otherwise: 1
 defense:
   kind: fortitude
   basic: false
-effects:
-- kind: reportInformation
-  topic: slow
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  failure:
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+    duration:
+      kind: minutes
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: slowed
+    value: 2
+    duration:
+      kind: minutes
+      amount: 1
 presentation:
   name: Slow
   slug: slow

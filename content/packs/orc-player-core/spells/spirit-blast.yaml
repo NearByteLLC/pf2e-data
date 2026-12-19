@@ -1,5 +1,4 @@
-# Player Core p. 358. Carried for spell lists, builds, and its stat-block text: the cast reports `spirit-blast` to the
-# host, which runs the spell.
+# Player Core p. 358. Spirit damage with a basic Fortitude save.
 id: spirit-blast
 rank: 6
 traditions:
@@ -20,8 +19,15 @@ defense:
   kind: fortitude
   basic: true
 effects:
-- kind: reportInformation
-  topic: spirit-blast
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+      plus: 4
+      minimum: 16
+    sides: 6
+  damageType: spirit
 presentation:
   name: Spirit Blast
   slug: spirit-blast

@@ -1,5 +1,5 @@
-# Player Core p. 351. Carried for spell lists, builds, and its stat-block text: the cast reports `protection` to the
-# host, which runs the spell.
+# Player Core p. 351. A +1 status bonus to AC and saving throws for a minute. Not declared: the heightened choice to
+# extend the benefit to allies in a 10-foot emanation.
 id: protection
 rank: 1
 traditions:
@@ -15,8 +15,22 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: protection
+- kind: modify
+  fact: armorClass
+  type: status
+  value: 1
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 1
+- kind: modify
+  fact: reflex
+  type: status
+  value: 1
+- kind: modify
+  fact: will
+  type: status
+  value: 1
 presentation:
   name: Protection
   slug: protection

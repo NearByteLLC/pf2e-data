@@ -1,5 +1,5 @@
-# Player Core p. 371. Carried for spell lists, builds, and its stat-block text: the cast reports `rallying-anthem-spell`
-# to the host, which runs the spell.
+# Player Core p. 371. A +1 status bonus to AC and saving throws, and from 2nd rank resistance to physical damage of half
+# the spell rank, for a round, to the caster and allies in the emanation.
 id: rallying-anthem-spell
 rank: 1
 cantrip: true
@@ -24,10 +24,48 @@ duration:
   kind: rounds
   amount: 1
 effects:
-- kind: reportInformation
-  topic: rallying-anthem-spell
+- kind: modify
+  fact: armorClass
+  type: status
+  value: 1
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 1
+- kind: modify
+  fact: reflex
+  type: status
+  value: 1
+- kind: modify
+  fact: will
+  type: status
+  value: 1
+heightening:
+- rank: 2
+  cumulative: true
+  effects:
+  - kind: modify
+    fact: resistance
+    key: bludgeoning
+    value: &id001
+      of: castRank
+      steps:
+      - from: 4
+        value: 2
+      otherwise: 1
+    mode: atLeast
+  - kind: modify
+    fact: resistance
+    key: piercing
+    value: *id001
+    mode: atLeast
+  - kind: modify
+    fact: resistance
+    key: slashing
+    value: *id001
+    mode: atLeast
 presentation:
   name: Rallying Anthem
   slug: rallying-anthem-spell
-  description: |-
-    Your song moves allies to protect themselves more effectively. You and all allies in the area gain a +1 status bonus to AC and saving throws, as well as resistance equal to half the spell’s rank to physical damage.
+  description: Your song moves allies to protect themselves more effectively. You and all allies in the area gain a +1 status
+    bonus to AC and saving throws, as well as resistance equal to half the spell’s rank to physical damage.

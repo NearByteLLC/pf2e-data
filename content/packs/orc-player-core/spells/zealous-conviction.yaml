@@ -1,5 +1,6 @@
-# Player Core p. 369. Carried for spell lists, builds, and its stat-block text: the cast reports `zealous-conviction` to
-# the host, which runs the spell.
+# Player Core p. 369. Up to ten willing creatures gain 12 temporary Hit Points and a +2 status bonus to Will saves
+# against mental effects for ten minutes; 18 and +3 from 9th rank. Not declared: the compliance and the save that ends
+# it.
 id: zealous-conviction
 rank: 6
 traditions:
@@ -14,12 +15,34 @@ cast:
   variants:
   - actions: 2
 rangeFeet: 30
+target:
+  kind: creature
+  minimum: 1
+  maximum: 10
 duration:
   kind: minutes
   amount: 10
 effects:
-- kind: reportInformation
-  topic: zealous-conviction
+- kind: temporaryHitPoints
+  amount:
+    of: castRank
+    steps:
+    - from: 9
+      value: 18
+    otherwise: 12
+- kind: modify
+  fact: will
+  type: status
+  value:
+    of: castRank
+    steps:
+    - from: 9
+      value: 3
+    otherwise: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
 presentation:
   name: Zealous Conviction
   slug: zealous-conviction

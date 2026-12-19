@@ -1,5 +1,5 @@
-# Player Core p. 379. Carried for spell lists, builds, and its stat-block text: the cast reports `travelers-transit` to
-# the host, which runs the spell.
+# Player Core p. 379. A climb Speed or a swim Speed, chosen when cast, equal to the caster's land Speed for five
+# minutes. Not declared: the 5th-rank fly Speed.
 id: travelers-transit
 rank: 4
 focus: true
@@ -18,8 +18,25 @@ duration:
   kind: minutes
   amount: 5
 effects:
-- kind: reportInformation
-  topic: travelers-transit
+- kind: choice
+  choice: travelersTransitSpeed
+  options:
+  - id: climb
+    effects:
+    - kind: modify
+      fact: speed
+      key: climb
+      value:
+        fact: speed
+      mode: atLeast
+  - id: swim
+    effects:
+    - kind: modify
+      fact: speed
+      key: swim
+      value:
+        fact: speed
+      mode: atLeast
 presentation:
   name: Traveler’s Transit
   slug: travelers-transit

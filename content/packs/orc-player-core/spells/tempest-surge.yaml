@@ -1,5 +1,4 @@
-# Player Core p. 382. Carried for spell lists, builds, and its stat-block text: the cast reports `tempest-surge` to the
-# host, which runs the spell.
+# Player Core p. 382. Electricity damage with a basic Reflex save; a failure leaves the target clumsy 2 for 1 round.
 id: tempest-surge
 rank: 1
 focus: true
@@ -24,8 +23,20 @@ defense:
   kind: reflex
   basic: true
 effects:
-- kind: reportInformation
-  topic: tempest-surge
+- kind: damage
+  damage:
+    count:
+      of: castRank
+    sides: 12
+  damageType: electricity
+outcomes:
+  failure:
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
 presentation:
   name: Tempest Surge
   slug: tempest-surge

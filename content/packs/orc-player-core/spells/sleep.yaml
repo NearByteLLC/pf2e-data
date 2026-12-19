@@ -1,5 +1,5 @@
-# Player Core p. 357. Carried for spell lists, builds, and its stat-block text: the cast reports `sleep` to the host,
-# which runs the spell.
+# Player Core p. 357. A drowsiness by Will save: a status penalty to Perception for a round on a success, unconscious
+# for a minute on a failure and an hour on a critical failure. Not declared: the 4th-rank heightened durations.
 id: sleep
 rank: 1
 traditions:
@@ -21,9 +21,31 @@ area:
 defense:
   kind: will
   basic: false
-effects:
-- kind: reportInformation
-  topic: sleep
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: lasting
+    duration:
+      kind: rounds
+      amount: 1
+    effects:
+    - kind: modify
+      fact: perception
+      type: status
+      value: -1
+  failure:
+  - kind: applyCondition
+    condition: unconscious
+    duration:
+      kind: minutes
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: unconscious
+    duration:
+      kind: hours
+      amount: 1
 presentation:
   name: Sleep
   slug: sleep

@@ -1,5 +1,4 @@
-# Player Core p. 387. Carried for spell lists, builds, and its stat-block text: the cast reports `stoke-the-heart` to
-# the host, which runs the spell.
+# Player Core p. 387. A +2 status bonus to damage rolls for the target, sustained; heightening adds 1 every two ranks.
 id: stoke-the-heart
 rank: 1
 cantrip: true
@@ -26,8 +25,14 @@ target:
 duration:
   kind: sustained
 effects:
-- kind: reportInformation
-  topic: stoke-the-heart
+- kind: modify
+  fact: damage
+  type: status
+  value:
+    of: castRank
+    every: 2
+    above: 1
+    plus: 2
 presentation:
   name: Stoke the Heart
   slug: stoke-the-heart

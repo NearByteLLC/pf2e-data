@@ -1,5 +1,5 @@
-# Player Core 2 p. 246. Carried for spell lists, builds, and its stat-block text: the cast reports `ghoulish-cravings`
-# to the host, which runs the spell.
+# Player Core 2 p. 246. Sickened by Will save: sickened 1 on a success and 2 on a failure or critical failure. Not
+# declared: the floor on the condition until the target eats raw meat.
 id: ghoulish-cravings
 rank: 2
 traditions:
@@ -19,9 +19,21 @@ target:
 defense:
   kind: will
   basic: false
-effects:
-- kind: reportInformation
-  topic: ghoulish-cravings
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  failure:
+  - kind: applyCondition
+    condition: sickened
+    value: 2
+  criticalFailure:
+  - kind: applyCondition
+    condition: sickened
+    value: 2
 presentation:
   name: Ghoulish Cravings
   slug: ghoulish-cravings

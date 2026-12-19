@@ -1,5 +1,5 @@
-# Player Core 2 p. 253. Carried for spell lists, builds, and its stat-block text: the cast reports `sudden-blight` to
-# the host, which runs the spell.
+# Player Core 2 p. 253. Void damage to each living creature in a burst with a basic Fortitude save. Not declared: the
+# penalty to the save of a diseased creature and the withering of plants.
 id: sudden-blight
 rank: 2
 traditions:
@@ -20,8 +20,13 @@ defense:
   kind: fortitude
   basic: true
 effects:
-- kind: reportInformation
-  topic: sudden-blight
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      minimum: 2
+    sides: 10
+  damageType: void
 presentation:
   name: Sudden Blight
   slug: sudden-blight

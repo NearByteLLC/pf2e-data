@@ -1,5 +1,5 @@
-# Player Core 2 p. 243. Carried for spell lists, builds, and its stat-block text: the cast reports `crashing-wave` to
-# the host, which runs the spell.
+# Player Core 2 p. 243. Bludgeoning damage in a 30-foot cone with a basic Reflex save. Not declared: putting out
+# non-magical fires.
 id: crashing-wave
 rank: 3
 traditions:
@@ -19,8 +19,14 @@ defense:
   kind: reflex
   basic: true
 effects:
-- kind: reportInformation
-  topic: crashing-wave
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+      minimum: 6
+    sides: 6
+  damageType: bludgeoning
 presentation:
   name: Crashing Wave
   slug: crashing-wave

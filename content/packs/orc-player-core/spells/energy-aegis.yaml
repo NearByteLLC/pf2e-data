@@ -1,5 +1,5 @@
-# Player Core p. 328. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
-# its stat-block text: the cast reports `energy-aegis` to the host, which runs the spell.
+# Player Core p. 328. Resistance 5 to acid, cold, electricity, fire, force, sonic, vitality and void damage until the
+# next daily preparations; 10 from 9th rank.
 id: energy-aegis
 rank: 7
 traditions:
@@ -20,8 +20,86 @@ target:
 duration:
   kind: untilDailyPreparation
 effects:
-- kind: reportInformation
-  topic: energy-aegis
+- kind: modify
+  fact: resistance
+  key: acid
+  value:
+    of: castRank
+    steps:
+    - from: 9
+      value: 10
+    otherwise: 5
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: cold
+  value:
+    of: castRank
+    steps:
+    - from: 9
+      value: 10
+    otherwise: 5
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: electricity
+  value:
+    of: castRank
+    steps:
+    - from: 9
+      value: 10
+    otherwise: 5
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: fire
+  value:
+    of: castRank
+    steps:
+    - from: 9
+      value: 10
+    otherwise: 5
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: force
+  value:
+    of: castRank
+    steps:
+    - from: 9
+      value: 10
+    otherwise: 5
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: sonic
+  value:
+    of: castRank
+    steps:
+    - from: 9
+      value: 10
+    otherwise: 5
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: vitality
+  value:
+    of: castRank
+    steps:
+    - from: 9
+      value: 10
+    otherwise: 5
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: void
+  value:
+    of: castRank
+    steps:
+    - from: 9
+      value: 10
+    otherwise: 5
+  mode: atLeast
 presentation:
   name: Energy Aegis
   slug: energy-aegis

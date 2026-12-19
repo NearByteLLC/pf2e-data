@@ -1,5 +1,5 @@
-# Player Core p. 320. Carried for spell lists, builds, and its stat-block text: the cast reports `chilling-darkness` to
-# the host, which runs the spell.
+# Player Core p. 320. A ranged spell attack for cold damage, doubled on a critical hit, with extra spirit damage to a
+# holy target. Not declared: counteracting magical light.
 id: chilling-darkness
 rank: 3
 traditions:
@@ -22,8 +22,29 @@ defense:
   kind: armorClass
   basic: false
 effects:
-- kind: reportInformation
-  topic: chilling-darkness
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+      plus: -1
+      minimum: 5
+    sides: 6
+  damageType: cold
+- kind: when
+  when:
+    kind: trait
+    trait: holy
+  effects:
+  - kind: damage
+    damage:
+      count:
+        of: castRank
+        times: 2
+        plus: -1
+        minimum: 5
+      sides: 6
+    damageType: spirit
 presentation:
   name: Chilling Darkness
   slug: chilling-darkness

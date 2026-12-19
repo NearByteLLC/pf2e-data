@@ -1,5 +1,5 @@
-# Player Core p. 332. Carried for spell lists, builds, and its stat-block text: the cast reports `fly` to the host,
-# which runs the spell.
+# Player Core p. 332. A fly Speed equal to the creature's Speed or 20 feet, whichever is greater, for five minutes, or
+# an hour from 7th rank.
 id: fly
 rank: 4
 traditions:
@@ -20,8 +20,23 @@ duration:
   kind: minutes
   amount: 5
 effects:
-- kind: reportInformation
-  topic: fly
+- kind: modify
+  fact: speed
+  key: fly
+  value:
+    fact: speed
+  mode: atLeast
+- kind: modify
+  fact: speed
+  key: fly
+  value: 20
+  mode: atLeast
+heightening:
+- rank: 7
+  cumulative: false
+  duration:
+    kind: hours
+    amount: 1
 presentation:
   name: Fly
   slug: fly

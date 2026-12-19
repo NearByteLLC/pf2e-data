@@ -1,5 +1,5 @@
-# Player Core p. 336. Carried for spell lists, builds, and its stat-block text: the cast reports `hydraulic-torrent` to
-# the host, which runs the spell.
+# Player Core p. 336. Bludgeoning damage along a 60-foot line with a basic Fortitude save; a failure knocks back 5 feet
+# and a critical failure 10. Not declared: unattended objects, which fail automatically.
 id: hydraulic-torrent
 rank: 4
 traditions:
@@ -16,10 +16,25 @@ area:
   sizeFeet: 60
 defense:
   kind: fortitude
-  basic: false
+  basic: true
 effects:
-- kind: reportInformation
-  topic: hydraulic-torrent
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+      minimum: 8
+    sides: 6
+  damageType: bludgeoning
+outcomes:
+  failure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 5
+  criticalFailure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 10
 presentation:
   name: Hydraulic Torrent
   slug: hydraulic-torrent

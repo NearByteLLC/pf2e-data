@@ -1,5 +1,5 @@
-# Player Core 2 p. 243. Carried for spell lists, builds, and its stat-block text: the cast reports `concordant-choir` to
-# the host, which runs the spell.
+# Player Core 2 p. 243. Sonic damage with a basic Fortitude save: one enemy at 30 feet for 1 action, a 10-foot burst at
+# 30 feet for 2, a 30-foot emanation for 3.
 id: concordant-choir
 rank: 1
 traditions:
@@ -11,15 +11,45 @@ traits:
 cast:
   variants:
   - actions: 1
+    rangeFeet: 30
+    target:
+      kind: enemy
+      count: 1
+    effects:
+    - kind: damage
+      damage:
+        count:
+          of: castRank
+        sides: 4
+      damageType: sonic
   - actions: 2
+    rangeFeet: 30
+    area:
+      kind: burst
+      sizeFeet: 10
+    effects:
+    - kind: damage
+      damage:
+        count:
+          of: castRank
+          times: 2
+        sides: 4
+      damageType: sonic
   - actions: 3
-rangeFeet: 30
+    area:
+      kind: emanation
+      sizeFeet: 30
+    effects:
+    - kind: damage
+      damage:
+        count:
+          of: castRank
+          times: 2
+        sides: 4
+      damageType: sonic
 defense:
   kind: fortitude
   basic: true
-effects:
-- kind: reportInformation
-  topic: concordant-choir
 presentation:
   name: Concordant Choir
   slug: concordant-choir

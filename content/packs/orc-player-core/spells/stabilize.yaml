@@ -1,5 +1,4 @@
-# Player Core p. 359. Carried for spell lists, builds, and its stat-block text: the cast reports `stabilize` to the
-# host, which runs the spell.
+# Player Core p. 359. Removes the dying condition from a creature; it stays unconscious at 0 Hit Points.
 id: stabilize
 rank: 1
 cantrip: true
@@ -17,8 +16,8 @@ cast:
   - actions: 2
 rangeFeet: 30
 effects:
-- kind: reportInformation
-  topic: stabilize
+- kind: removeCondition
+  condition: dying
 presentation:
   name: Stabilize
   slug: stabilize

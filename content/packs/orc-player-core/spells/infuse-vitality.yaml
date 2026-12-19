@@ -1,6 +1,5 @@
-# Player Core p. 338. Carried for spell lists, builds, and its stat-block text: the cast reports `infuse-vitality` to
-# the host, which runs the spell.
-# Each form declares its targets: one creature per action, within 30 feet.
+# Player Core p. 338. An extra die of vitality damage on the unarmed and weapon Strikes of one to three willing
+# creatures for a minute, one per action spent.
 id: infuse-vitality
 rank: 1
 traditions:
@@ -12,17 +11,14 @@ traits:
 cast:
   variants:
   - actions: 1
-    rangeFeet: 30
     target:
       kind: creature
       count: 1
   - actions: 2
-    rangeFeet: 30
     target:
       kind: creature
       count: 2
   - actions: 3
-    rangeFeet: 30
     target:
       kind: creature
       count: 3
@@ -30,8 +26,25 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: infuse-vitality
+- kind: grantStrikeDamage
+  dice:
+    count:
+      of: castRank
+      steps:
+      - from: 3
+        value: 2
+      - from: 5
+        value: 3
+      otherwise: 1
+    sides: 4
+  damageType: vitality
+  where:
+    kind: any
+    requirements:
+    - kind: strikeSource
+      is: unarmed
+    - kind: strikeSource
+      is: weapon
 presentation:
   name: Infuse Vitality
   slug: infuse-vitality

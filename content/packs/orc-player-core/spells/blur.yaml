@@ -1,5 +1,4 @@
-# Player Core p. 318. Carried for spell lists, builds, and its stat-block text: the cast reports `blur` to the host,
-# which runs the spell.
+# Player Core p. 318. Concealed for a minute. Not declared: the bar on using the concealment to Hide or Sneak.
 id: blur
 rank: 2
 traditions:
@@ -20,8 +19,8 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: blur
+- kind: applyCondition
+  condition: concealed
 presentation:
   name: Blur
   slug: blur

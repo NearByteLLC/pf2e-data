@@ -1,5 +1,4 @@
-# Player Core p. 331. Carried for spell lists, builds, and its stat-block text: the cast reports `false-vitality` to the
-# host, which runs the spell.
+# Player Core p. 331. 10 temporary Hit Points for eight hours, 3 more for each rank above the second.
 id: false-vitality
 rank: 2
 traditions:
@@ -15,8 +14,12 @@ duration:
   kind: hours
   amount: 8
 effects:
-- kind: reportInformation
-  topic: false-vitality
+- kind: temporaryHitPoints
+  amount:
+    of: castRank
+    times: 3
+    plus: 4
+    minimum: 10
 presentation:
   name: False Vitality
   slug: false-vitality

@@ -1,5 +1,5 @@
-# Player Core p. 371. Carried for spell lists, builds, and its stat-block text: the cast reports `song-of-strength-
-# spell` to the host, which runs the spell.
+# Player Core p. 371. A +1 status bonus to Athletics checks for a round for the caster and allies in the emanation. Not
+# declared: the matching bonus to their DCs against Athletics skill actions.
 id: song-of-strength-spell
 rank: 1
 cantrip: true
@@ -24,8 +24,10 @@ duration:
   kind: rounds
   amount: 1
 effects:
-- kind: reportInformation
-  topic: song-of-strength-spell
+- kind: modify
+  fact: athletics
+  type: status
+  value: 1
 presentation:
   name: Song of Strength
   slug: song-of-strength-spell

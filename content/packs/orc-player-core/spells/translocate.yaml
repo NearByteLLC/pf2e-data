@@ -1,5 +1,5 @@
-# Player Core p. 363. Carried for spell lists, builds, and its stat-block text: the cast reports `translocate` to the
-# host, which runs the spell.
+# Player Core p. 363. Teleports the caster up to 120 feet to an unoccupied space. Not declared: the 5th-rank range of a
+# mile and the immunity that follows.
 id: translocate
 rank: 4
 traditions:
@@ -14,8 +14,8 @@ cast:
   - actions: 2
 rangeFeet: 120
 effects:
-- kind: reportInformation
-  topic: translocate
+- kind: teleport
+  distanceFeet: 120
 presentation:
   name: Translocate
   slug: translocate

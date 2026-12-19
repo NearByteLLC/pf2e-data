@@ -1,5 +1,5 @@
-# Player Core p. 357. Carried for spell lists, builds, and its stat-block text: the cast reports `soothe` to the host,
-# which runs the spell.
+# Player Core p. 357. Heals 1d10+4 and gives a +2 status bonus to saving throws against mental effects for a minute;
+# heightening adds another 1d10+4.
 id: soothe
 rank: 1
 traditions:
@@ -18,8 +18,38 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: soothe
+- kind: heal
+  dice:
+    count:
+      of: castRank
+    sides: 10
+    flat:
+      of: castRank
+      times: 4
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
+- kind: modify
+  fact: reflex
+  type: status
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
+- kind: modify
+  fact: will
+  type: status
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
 presentation:
   name: Soothe
   slug: soothe

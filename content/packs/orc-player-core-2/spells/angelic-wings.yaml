@@ -1,5 +1,5 @@
-# Player Core 2 p. 262. Carried for spell lists, builds, and its stat-block text: the cast reports `angelic-wings` to
-# the host, which runs the spell.
+# Player Core 2 p. 262. A fly Speed equal to the caster's Speed for three rounds, a minute from 5th rank. Not declared:
+# the bright light and the soft landing.
 id: angelic-wings
 rank: 3
 focus: true
@@ -22,8 +22,18 @@ duration:
   kind: rounds
   amount: 3
 effects:
-- kind: reportInformation
-  topic: angelic-wings
+- kind: modify
+  fact: speed
+  key: fly
+  value:
+    fact: speed
+  mode: atLeast
+heightening:
+- rank: 5
+  cumulative: false
+  duration:
+    kind: minutes
+    amount: 1
 presentation:
   name: Angelic Wings
   slug: angelic-wings

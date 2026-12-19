@@ -1,5 +1,4 @@
-# Player Core p. 325. Carried for spell lists, builds, and its stat-block text: the cast reports `divine-lance` to the
-# host, which runs the spell.
+# Player Core p. 325. A ranged spell attack for spirit damage, doubled on a critical hit.
 id: divine-lance
 rank: 1
 cantrip: true
@@ -23,8 +22,13 @@ defense:
   kind: armorClass
   basic: false
 effects:
-- kind: reportInformation
-  topic: divine-lance
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 4
+  damageType: spirit
 presentation:
   name: Divine Lance
   slug: divine-lance

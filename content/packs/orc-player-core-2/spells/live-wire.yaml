@@ -1,5 +1,5 @@
-# Player Core 2 p. 248. Carried for spell lists, builds, and its stat-block text: the cast reports `live-wire` to the
-# host, which runs the spell.
+# Player Core 2 p. 248. A spell attack for slashing and electricity damage; a critical hit doubles the damage and adds
+# persistent electricity damage, and a failure deals the electricity damage alone.
 id: live-wire
 rank: 1
 cantrip: true
@@ -23,9 +23,68 @@ target:
 defense:
   kind: armorClass
   basic: false
-effects:
-- kind: reportInformation
-  topic: live-wire
+outcomes:
+  criticalSuccess:
+  - kind: damage
+    damage:
+      count:
+        of: castRank
+        above: 1
+        every: 2
+        times: 2
+        plus: 2
+      sides: 4
+    damageType: slashing
+  - kind: damage
+    damage:
+      count:
+        of: castRank
+        above: 1
+        every: 2
+        times: 2
+        plus: 2
+      sides: 4
+    damageType: electricity
+  - kind: persistentDamage
+    damage:
+      count:
+        of: castRank
+        above: 1
+        every: 2
+        plus: 1
+      sides: 4
+    damageType: electricity
+  success:
+  - kind: damage
+    damage:
+      count:
+        of: castRank
+        above: 1
+        every: 2
+        plus: 1
+      sides: 4
+    damageType: slashing
+  - kind: damage
+    damage:
+      count:
+        of: castRank
+        above: 1
+        every: 2
+        plus: 1
+      sides: 4
+    damageType: electricity
+  failure:
+  - kind: damage
+    damage:
+      count:
+        of: castRank
+        above: 1
+        every: 2
+        plus: 1
+      sides: 4
+    damageType: electricity
+  criticalFailure:
+    noEffect: true
 presentation:
   name: Live Wire
   slug: live-wire

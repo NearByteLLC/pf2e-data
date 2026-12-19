@@ -1,5 +1,4 @@
-# Player Core p. 333. Carried for spell lists, builds, and its stat-block text: the cast reports `gecko-grip` to the
-# host, which runs the spell.
+# Player Core p. 333. A climb Speed equal to the target's Speed for ten minutes, an hour from 5th rank.
 id: gecko-grip
 rank: 2
 traditions:
@@ -18,8 +17,18 @@ duration:
   kind: minutes
   amount: 10
 effects:
-- kind: reportInformation
-  topic: gecko-grip
+- kind: modify
+  fact: speed
+  key: climb
+  value:
+    fact: speed
+  mode: atLeast
+heightening:
+- rank: 5
+  cumulative: false
+  duration:
+    kind: hours
+    amount: 1
 presentation:
   name: Gecko Grip
   slug: gecko-grip

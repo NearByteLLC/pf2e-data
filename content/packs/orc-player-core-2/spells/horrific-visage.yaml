@@ -1,5 +1,5 @@
-# Player Core 2 p. 264. Carried for spell lists, builds, and its stat-block text: the cast reports `horrific-visage` to
-# the host, which runs the spell.
+# Player Core 2 p. 264. A 30-foot emanation of fear by Will save: frightened 1 on a failure and 2 on a critical failure.
+# Not declared: the 5th-rank heightening that frightens on a success too.
 id: horrific-visage
 rank: 3
 focus: true
@@ -22,9 +22,21 @@ traits:
 cast:
   variants:
   - actions: 2
-effects:
-- kind: reportInformation
-  topic: horrific-visage
+defense:
+  kind: will
+  basic: false
+outcomes:
+  criticalSuccess: &id001
+    noEffect: true
+  success: *id001
+  failure:
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: frightened
+    value: 2
 presentation:
   name: Horrific Visage
   slug: horrific-visage

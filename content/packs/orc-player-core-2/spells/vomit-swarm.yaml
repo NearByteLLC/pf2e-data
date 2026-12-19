@@ -1,5 +1,4 @@
-# Player Core 2 p. 254. Carried for spell lists, builds, and its stat-block text: the cast reports `vomit-swarm` to the
-# host, which runs the spell.
+# Player Core 2 p. 254. Piercing damage in a cone with a basic Reflex save; a creature that fails is sickened 1.
 id: vomit-swarm
 rank: 2
 traditions:
@@ -19,8 +18,22 @@ defense:
   kind: reflex
   basic: true
 effects:
-- kind: reportInformation
-  topic: vomit-swarm
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      minimum: 2
+    sides: 8
+  damageType: piercing
+outcomes:
+  failure:
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: sickened
+    value: 1
 presentation:
   name: Vomit Swarm
   slug: vomit-swarm

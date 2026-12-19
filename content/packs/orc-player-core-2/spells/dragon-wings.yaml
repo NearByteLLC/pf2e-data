@@ -1,5 +1,5 @@
-# Player Core 2 p. 264. Carried for spell lists, builds, and its stat-block text: the cast reports `dragon-wings` to the
-# host, which runs the spell.
+# Player Core 2 p. 264. A fly Speed of 60 feet or the caster's Speed, whichever is faster, for a minute, ten minutes
+# from 8th rank. Not declared: floating down when it ends.
 id: dragon-wings
 rank: 5
 focus: true
@@ -20,10 +20,24 @@ cast:
   - actions: 2
 duration:
   kind: minutes
-  amount: 1
+  amount:
+    of: castRank
+    steps:
+    - from: 8
+      value: 10
+    otherwise: 1
 effects:
-- kind: reportInformation
-  topic: dragon-wings
+- kind: modify
+  fact: speed
+  key: fly
+  value:
+    fact: speed
+  mode: atLeast
+- kind: modify
+  fact: speed
+  key: fly
+  value: 60
+  mode: atLeast
 presentation:
   name: Dragon Wings
   slug: dragon-wings

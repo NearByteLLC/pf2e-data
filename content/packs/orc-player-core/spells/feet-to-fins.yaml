@@ -1,5 +1,4 @@
-# Player Core p. 331. Carried for spell lists, builds, and its stat-block text: the cast reports `feet-to-fins` to the
-# host, which runs the spell.
+# Player Core p. 331. A swim Speed equal to the land Speed and a land Speed no more than 5 feet, for ten minutes.
 id: feet-to-fins
 rank: 3
 traditions:
@@ -16,8 +15,16 @@ duration:
   kind: minutes
   amount: 10
 effects:
-- kind: reportInformation
-  topic: feet-to-fins
+- kind: modify
+  fact: speed
+  key: swim
+  value:
+    fact: speed
+  mode: atLeast
+- kind: modify
+  fact: speed
+  value: 5
+  mode: replace
 presentation:
   name: Feet to Fins
   slug: feet-to-fins

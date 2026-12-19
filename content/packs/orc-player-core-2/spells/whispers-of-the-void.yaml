@@ -1,5 +1,6 @@
-# Player Core 2 p. 255. Carried for spell lists, builds, and its stat-block text: the cast reports `whispers-of-the-
-# void` to the host, which runs the spell.
+# Player Core 2 p. 255. Persistent void damage in a burst by Fortitude save: 2d8 on a success; 4d8 and drained 1 on a
+# failure; 4d8 with drained 2 and doomed 1 on a critical failure. Each heightened step adds 1d8 on a success and 2d8
+# otherwise.
 id: whispers-of-the-void
 rank: 4
 traditions:
@@ -20,9 +21,53 @@ area:
 defense:
   kind: fortitude
   basic: false
-effects:
-- kind: reportInformation
-  topic: whispers-of-the-void
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: persistentDamage
+    damage:
+      count:
+        of: castRank
+        above: 4
+        every: 2
+        plus: 2
+        minimum: 2
+      sides: 8
+    damageType: void
+  failure:
+  - kind: persistentDamage
+    damage:
+      count:
+        of: castRank
+        above: 4
+        every: 2
+        times: 2
+        plus: 4
+        minimum: 4
+      sides: 8
+    damageType: void
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  criticalFailure:
+  - kind: persistentDamage
+    damage:
+      count:
+        of: castRank
+        above: 4
+        every: 2
+        times: 2
+        plus: 4
+        minimum: 4
+      sides: 8
+    damageType: void
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  - kind: applyCondition
+    condition: doomed
+    value: 1
 presentation:
   name: Whispers of the Void
   slug: whispers-of-the-void

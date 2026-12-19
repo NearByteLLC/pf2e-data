@@ -1,6 +1,5 @@
-# Player Core p. 366. Carried for spell lists, builds, and its stat-block text: the cast reports `vitality-lash` to the
-# host, which runs the spell.
-# The printed plane name is carried as the setting slot `vitality-plane` (eng/setting-terms.yaml).
+# Player Core p. 366. Vitality damage with a basic Fortitude save to a creature that is undead or has void healing; a
+# critical failure leaves it enfeebled 1 until the start of the caster's next turn.
 id: vitality-lash
 rank: 1
 cantrip: true
@@ -20,8 +19,28 @@ defense:
   kind: fortitude
   basic: true
 effects:
-- kind: reportInformation
-  topic: vitality-lash
+- kind: when
+  when:
+    kind: voidHealing
+  effects:
+  - kind: damage
+    damage:
+      count:
+        of: castRank
+        plus: 1
+      sides: 6
+    damageType: vitality
+outcomes:
+  criticalFailure:
+  - kind: when
+    when:
+      kind: voidHealing
+    effects:
+    - kind: applyCondition
+      condition: enfeebled
+      value: 1
+      duration:
+        kind: untilStartOfTurn
 presentation:
   name: Vitality Lash
   slug: vitality-lash

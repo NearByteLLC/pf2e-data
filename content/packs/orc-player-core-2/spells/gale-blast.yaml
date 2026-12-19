@@ -1,5 +1,5 @@
-# Player Core 2 p. 246. Carried for spell lists, builds, and its stat-block text: the cast reports `gale-blast` to the
-# host, which runs the spell.
+# Player Core 2 p. 246. Bludgeoning damage in a 5-foot emanation with a basic Fortitude save; a failure pushes 5 feet
+# away from the caster and a critical failure 10.
 id: gale-blast
 rank: 1
 cantrip: true
@@ -19,10 +19,23 @@ area:
   sizeFeet: 5
 defense:
   kind: fortitude
-  basic: false
+  basic: true
 effects:
-- kind: reportInformation
-  topic: gale-blast
+- kind: damage
+  damage:
+    count:
+      of: castRank
+    sides: 6
+  damageType: bludgeoning
+outcomes:
+  failure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 5
+  criticalFailure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 10
 presentation:
   name: Gale Blast
   slug: gale-blast

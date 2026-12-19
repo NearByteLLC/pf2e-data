@@ -1,5 +1,5 @@
-# Player Core 2 p. 260. Carried for spell lists, builds, and its stat-block text: the cast reports `spray-of-stars` to
-# the host, which runs the spell.
+# Player Core 2 p. 260. Fire damage in a cone with a basic Reflex save; dazzled for 1 round on a success, 3 rounds on a
+# failure and 1 minute on a critical failure.
 id: spray-of-stars
 rank: 1
 focus: true
@@ -21,10 +21,34 @@ area:
   sizeFeet: 15
 defense:
   kind: reflex
-  basic: false
+  basic: true
 effects:
-- kind: reportInformation
-  topic: spray-of-stars
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 4
+  damageType: fire
+outcomes:
+  success:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: rounds
+      amount: 1
+  failure:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: rounds
+      amount: 3
+  criticalFailure:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: minutes
+      amount: 1
 presentation:
   name: Spray of Stars
   slug: spray-of-stars

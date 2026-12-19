@@ -1,5 +1,5 @@
-# Player Core p. 329. Carried for spell lists, builds, and its stat-block text: the cast reports `execute` to the host,
-# which runs the spell.
+# Player Core p. 329. Void damage with a basic Fortitude save, or vitality damage to an undead creature or one with void
+# healing; 10 more for each rank above the seventh.
 id: execute
 rank: 7
 traditions:
@@ -21,8 +21,25 @@ defense:
   kind: fortitude
   basic: true
 effects:
-- kind: reportInformation
-  topic: execute
+- kind: when
+  when:
+    kind: voidHealing
+  effects:
+  - kind: damage
+    damage:
+      flat:
+        of: castRank
+        times: 10
+        minimum: 70
+    damageType: vitality
+  otherwise:
+  - kind: damage
+    damage:
+      flat:
+        of: castRank
+        times: 10
+        minimum: 70
+    damageType: void
 presentation:
   name: Execute
   slug: execute

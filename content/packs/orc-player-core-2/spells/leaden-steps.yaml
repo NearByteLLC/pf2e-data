@@ -1,5 +1,5 @@
-# Player Core 2 p. 247. Carried for spell lists, builds, and its stat-block text: the cast reports `leaden-steps` to the
-# host, which runs the spell.
+# Player Core 2 p. 247. Encumbers a foe and gives it weakness to electricity by Fortitude save: until the end of the
+# caster's next turn on a success, and for as long as the spell is sustained on a failure.
 id: leaden-steps
 rank: 1
 traditions:
@@ -22,9 +22,46 @@ duration:
 defense:
   kind: fortitude
   basic: false
-effects:
-- kind: reportInformation
-  topic: leaden-steps
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: encumbered
+    duration:
+      kind: untilEndOfNextTurn
+  - kind: lasting
+    duration:
+      kind: rounds
+      amount: 1
+    effects:
+    - kind: modify
+      fact: weakness
+      key: electricity
+      value:
+        of: castRank
+        plus: 1
+      mode: atLeast
+  failure:
+  - kind: applyCondition
+    condition: encumbered
+  - kind: modify
+    fact: weakness
+    key: electricity
+    value:
+      of: castRank
+      plus: 1
+    mode: atLeast
+  criticalFailure:
+  - kind: applyCondition
+    condition: encumbered
+  - kind: modify
+    fact: weakness
+    key: electricity
+    value:
+      of: castRank
+      plus: 2
+    mode: atLeast
 presentation:
   name: Leaden Steps
   slug: leaden-steps

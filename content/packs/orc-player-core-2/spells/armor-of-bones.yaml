@@ -1,5 +1,5 @@
-# Player Core 2 p. 259. Carried for spell lists, builds, and its stat-block text: the cast reports `armor-of-bones` to
-# the host, which runs the spell.
+# Player Core 2 p. 259. Resistance 3 to cold, electricity, fire, piercing and slashing damage for a minute, 1 more for
+# each rank above the third.
 id: armor-of-bones
 rank: 3
 focus: true
@@ -17,8 +17,41 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: armor-of-bones
+- kind: modify
+  fact: resistance
+  key: cold
+  value:
+    of: castRank
+    minimum: 3
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: electricity
+  value:
+    of: castRank
+    minimum: 3
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: fire
+  value:
+    of: castRank
+    minimum: 3
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: piercing
+  value:
+    of: castRank
+    minimum: 3
+  mode: atLeast
+- kind: modify
+  fact: resistance
+  key: slashing
+  value:
+    of: castRank
+    minimum: 3
+  mode: atLeast
 presentation:
   name: Armor of Bones
   slug: armor-of-bones

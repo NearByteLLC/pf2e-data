@@ -1,5 +1,5 @@
-# Player Core p. 353. Carried for spell lists, builds, and its stat-block text: the cast reports `revealing-light` to
-# the host, which runs the spell.
+# Player Core p. 353. A burst that dazzles by Reflex save, for two rounds on a success, a minute on a failure and ten
+# minutes on a critical failure. Not declared: bringing an invisible creature to concealed.
 id: revealing-light
 rank: 2
 traditions:
@@ -21,9 +21,27 @@ area:
 defense:
   kind: reflex
   basic: false
-effects:
-- kind: reportInformation
-  topic: revealing-light
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: rounds
+      amount: 2
+  failure:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: minutes
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: minutes
+      amount: 10
 presentation:
   name: Revealing Light
   slug: revealing-light

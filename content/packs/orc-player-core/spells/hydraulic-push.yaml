@@ -1,5 +1,5 @@
-# Player Core p. 336. Carried for spell lists, builds, and its stat-block text: the cast reports `hydraulic-push` to the
-# host, which runs the spell.
+# Player Core p. 336. A ranged spell attack for bludgeoning damage that knocks the target back 5 feet, or 10 and double
+# damage on a critical hit.
 id: hydraulic-push
 rank: 1
 traditions:
@@ -14,12 +14,30 @@ cast:
   variants:
   - actions: 2
 rangeFeet: 60
+target:
+  kind: creature
+  count: 1
 defense:
   kind: armorClass
   basic: false
 effects:
-- kind: reportInformation
-  topic: hydraulic-push
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+      plus: 1
+    sides: 6
+  damageType: bludgeoning
+outcomes:
+  success:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 5
+  criticalSuccess:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 10
 presentation:
   name: Hydraulic Push
   slug: hydraulic-push

@@ -1,5 +1,5 @@
-# Player Core p. 372. Carried for spell lists, builds, and its stat-block text: the cast reports `pushing-gust` to the
-# host, which runs the spell.
+# Player Core p. 372. A push of 5 feet on a success and 10 on a failure by Fortitude save, with prone on a critical
+# failure.
 id: pushing-gust
 rank: 1
 focus: true
@@ -22,9 +22,23 @@ target:
 defense:
   kind: fortitude
   basic: false
-effects:
-- kind: reportInformation
-  topic: pushing-gust
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 5
+  failure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 10
+  criticalFailure:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 10
+  - kind: applyCondition
+    condition: prone
 presentation:
   name: Pushing Gust
   slug: pushing-gust

@@ -48660,8 +48660,14 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "allegro-spell"
+            "kind": "applyCondition",
+            "condition": "quickened",
+            "value": 1,
+            "uses": [
+              "strike",
+              "stride",
+              "step"
+            ]
           }
         ]
       },
@@ -49413,8 +49419,8 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "blur"
+            "kind": "applyCondition",
+            "condition": "concealed"
           }
         ]
       },
@@ -49970,8 +49976,39 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "chilling-darkness"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "times": 2,
+                "plus": -1,
+                "minimum": 5
+              },
+              "sides": 6
+            },
+            "damageType": "cold"
+          },
+          {
+            "kind": "when",
+            "when": {
+              "kind": "trait",
+              "trait": "holy"
+            },
+            "effects": [
+              {
+                "kind": "damage",
+                "damage": {
+                  "count": {
+                    "of": "castRank",
+                    "times": 2,
+                    "plus": -1,
+                    "minimum": 5
+                  },
+                  "sides": 6
+                },
+                "damageType": "spirit"
+              }
+            ]
           }
         ]
       },
@@ -50152,14 +50189,38 @@
         },
         "defense": {
           "kind": "reflex",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "clinging-ice"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank"
+              },
+              "sides": 4
+            },
+            "damageType": "cold"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "modify",
+              "fact": "speed",
+              "type": "circumstance",
+              "value": -5
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "modify",
+              "fact": "speed",
+              "type": "circumstance",
+              "value": -10
+            }
+          ]
+        }
       },
       {
         "id": "cloak-of-shadow",
@@ -51135,18 +51196,72 @@
         },
         "area": {
           "kind": "cone",
-          "sizeFeet": 15
+          "sizeFeet": {
+            "of": "castRank",
+            "steps": [
+              {
+                "from": 3,
+                "value": 30
+              }
+            ],
+            "otherwise": 15
+          }
         },
         "defense": {
           "kind": "fortitude",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "dazzling-flash"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              }
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "blinded",
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              }
+            },
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "blinded",
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              }
+            },
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "hours",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "deafness",
@@ -51829,20 +51944,54 @@
             }
           ]
         },
+        "target": {
+          "kind": "enemy"
+        },
         "area": {
           "kind": "emanation",
           "sizeFeet": 40
         },
         "defense": {
           "kind": "fortitude",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "divine-decree"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "minimum": 7
+              },
+              "sides": 10
+            },
+            "damageType": "spirit"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "enfeebled",
+              "value": 2,
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "enfeebled",
+              "value": 2,
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "divine-immolation",
@@ -51871,14 +52020,53 @@
         },
         "defense": {
           "kind": "reflex",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "divine-immolation"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "plus": 1,
+                "minimum": 6
+              },
+              "sides": 6
+            },
+            "damageType": "fire"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "plus": -3,
+                  "minimum": 2
+                },
+                "sides": 6
+              },
+              "damageType": "fire"
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "times": 2,
+                  "plus": -6,
+                  "minimum": 4
+                },
+                "sides": 6
+              },
+              "damageType": "fire"
+            }
+          ]
+        }
       },
       {
         "id": "divine-inspiration",
@@ -51938,8 +52126,15 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "divine-lance"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "plus": 1
+              },
+              "sides": 4
+            },
+            "damageType": "spirit"
           }
         ]
       },
@@ -52408,14 +52603,50 @@
         },
         "defense": {
           "kind": "reflex",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "eclipse-burst"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "plus": 1,
+                "minimum": 8
+              },
+              "sides": 10
+            },
+            "damageType": "cold"
+          },
+          {
+            "kind": "when",
+            "when": {
+              "kind": "living"
+            },
+            "effects": [
+              {
+                "kind": "damage",
+                "damage": {
+                  "count": {
+                    "of": "castRank",
+                    "plus": 1,
+                    "minimum": 8
+                  },
+                  "sides": 4
+                },
+                "damageType": "void"
+              }
+            ]
           }
-        ]
+        ],
+        "outcomes": {
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "blinded"
+            }
+          ]
+        }
       },
       {
         "id": "electric-arc",
@@ -52763,8 +52994,132 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "energy-aegis"
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "acid",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 10
+                }
+              ],
+              "otherwise": 5
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "cold",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 10
+                }
+              ],
+              "otherwise": 5
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "electricity",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 10
+                }
+              ],
+              "otherwise": 5
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "fire",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 10
+                }
+              ],
+              "otherwise": 5
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "force",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 10
+                }
+              ],
+              "otherwise": 5
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "sonic",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 10
+                }
+              ],
+              "otherwise": 5
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "vitality",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 10
+                }
+              ],
+              "otherwise": 5
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "resistance",
+            "key": "void",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 10
+                }
+              ],
+              "otherwise": 5
+            },
+            "mode": "atLeast"
           }
         ]
       },
@@ -52894,8 +53249,52 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "enlarge"
+            "kind": "changeSize",
+            "size": "large",
+            "reachFeet": 10
+          },
+          {
+            "kind": "applyCondition",
+            "condition": "clumsy",
+            "value": 1
+          },
+          {
+            "kind": "modify",
+            "fact": "damage",
+            "type": "status",
+            "value": 2,
+            "when": {
+              "kind": "strikeMode",
+              "is": "melee"
+            }
+          }
+        ],
+        "heightening": [
+          {
+            "rank": 4,
+            "cumulative": false,
+            "effects": [
+              {
+                "kind": "changeSize",
+                "size": "huge",
+                "reachFeet": 15
+              },
+              {
+                "kind": "applyCondition",
+                "condition": "clumsy",
+                "value": 1
+              },
+              {
+                "kind": "modify",
+                "fact": "damage",
+                "type": "status",
+                "value": 4,
+                "when": {
+                  "kind": "strikeMode",
+                  "is": "melee"
+                }
+              }
+            ]
           }
         ]
       },
@@ -53058,8 +53457,23 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "eradicate-undeath"
+            "kind": "when",
+            "when": {
+              "kind": "voidHealing"
+            },
+            "effects": [
+              {
+                "kind": "damage",
+                "damage": {
+                  "count": {
+                    "of": "castRank",
+                    "minimum": 4
+                  },
+                  "sides": 12
+                },
+                "damageType": "vitality"
+              }
+            ]
           }
         ]
       },
@@ -53170,8 +53584,36 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "execute"
+            "kind": "when",
+            "when": {
+              "kind": "voidHealing"
+            },
+            "effects": [
+              {
+                "kind": "damage",
+                "damage": {
+                  "flat": {
+                    "of": "castRank",
+                    "times": 10,
+                    "minimum": 70
+                  }
+                },
+                "damageType": "vitality"
+              }
+            ],
+            "otherwise": [
+              {
+                "kind": "damage",
+                "damage": {
+                  "flat": {
+                    "of": "castRank",
+                    "times": 10,
+                    "minimum": 70
+                  }
+                },
+                "damageType": "void"
+              }
+            ]
           }
         ]
       },
@@ -53327,8 +53769,13 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "false-vitality"
+            "kind": "temporaryHitPoints",
+            "amount": {
+              "of": "castRank",
+              "times": 3,
+              "plus": 4,
+              "minimum": 10
+            }
           }
         ]
       },
@@ -53470,8 +53917,19 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "feet-to-fins"
+            "kind": "modify",
+            "fact": "speed",
+            "key": "swim",
+            "value": {
+              "fact": "speed"
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "speed",
+            "value": 5,
+            "mode": "replace"
           }
         ]
       },
@@ -53879,8 +54337,30 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "fly"
+            "kind": "modify",
+            "fact": "speed",
+            "key": "fly",
+            "value": {
+              "fact": "speed"
+            },
+            "mode": "atLeast"
+          },
+          {
+            "kind": "modify",
+            "fact": "speed",
+            "key": "fly",
+            "value": 20,
+            "mode": "atLeast"
+          }
+        ],
+        "heightening": [
+          {
+            "rank": 7,
+            "cumulative": false,
+            "duration": {
+              "kind": "hours",
+              "amount": 1
+            }
           }
         ]
       },
@@ -54397,8 +54877,23 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "gecko-grip"
+            "kind": "modify",
+            "fact": "speed",
+            "key": "climb",
+            "value": {
+              "fact": "speed"
+            },
+            "mode": "atLeast"
+          }
+        ],
+        "heightening": [
+          {
+            "rank": 5,
+            "cumulative": false,
+            "duration": {
+              "kind": "hours",
+              "amount": 1
+            }
           }
         ]
       },
@@ -55084,7 +55579,17 @@
         "rangeFeet": 30,
         "target": {
           "kind": "creature",
-          "count": 1
+          "minimum": 1,
+          "maximum": {
+            "of": "castRank",
+            "steps": [
+              {
+                "from": 7,
+                "value": 6
+              }
+            ],
+            "otherwise": 1
+          }
         },
         "duration": {
           "kind": "minutes",
@@ -55092,8 +55597,13 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "haste"
+            "kind": "applyCondition",
+            "condition": "quickened",
+            "value": 1,
+            "uses": [
+              "strike",
+              "stride"
+            ]
           }
         ]
       },
@@ -55377,8 +55887,403 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "heroism"
+            "kind": "modify",
+            "fact": "attack",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "perception",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "fortitude",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "reflex",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "will",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "acrobatics",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "arcana",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "athletics",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "crafting",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "deception",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "diplomacy",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "intimidation",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "medicine",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "nature",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "occultism",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "performance",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "religion",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "society",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "stealth",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "survival",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "thievery",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 6,
+                  "value": 2
+                },
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 1
+            }
           }
         ]
       },
@@ -55449,8 +56354,39 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "holy-light"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "times": 2,
+                "plus": -1,
+                "minimum": 5
+              },
+              "sides": 6
+            },
+            "damageType": "fire"
+          },
+          {
+            "kind": "when",
+            "when": {
+              "kind": "trait",
+              "trait": "unholy"
+            },
+            "effects": [
+              {
+                "kind": "damage",
+                "damage": {
+                  "count": {
+                    "of": "castRank",
+                    "times": 2,
+                    "plus": -1,
+                    "minimum": 5
+                  },
+                  "sides": 6
+                },
+                "damageType": "spirit"
+              }
+            ]
           }
         ]
       },
@@ -55708,16 +56644,44 @@
           ]
         },
         "rangeFeet": 60,
+        "target": {
+          "kind": "creature",
+          "count": 1
+        },
         "defense": {
           "kind": "armorClass",
           "basic": false
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "hydraulic-push"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "times": 2,
+                "plus": 1
+              },
+              "sides": 6
+            },
+            "damageType": "bludgeoning"
           }
-        ]
+        ],
+        "outcomes": {
+          "success": [
+            {
+              "kind": "forcedMove",
+              "movement": "push",
+              "distanceFeet": 5
+            }
+          ],
+          "criticalSuccess": [
+            {
+              "kind": "forcedMove",
+              "movement": "push",
+              "distanceFeet": 10
+            }
+          ]
+        }
       },
       {
         "id": "hydraulic-torrent",
@@ -55743,14 +56707,38 @@
         },
         "defense": {
           "kind": "fortitude",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "hydraulic-torrent"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "times": 2,
+                "minimum": 8
+              },
+              "sides": 6
+            },
+            "damageType": "bludgeoning"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "forcedMove",
+              "movement": "push",
+              "distanceFeet": 5
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "forcedMove",
+              "movement": "push",
+              "distanceFeet": 10
+            }
+          ]
+        }
       },
       {
         "id": "hymn-of-healing-spell",
@@ -56294,7 +57282,6 @@
           "variants": [
             {
               "actions": 1,
-              "rangeFeet": 30,
               "target": {
                 "kind": "creature",
                 "count": 1
@@ -56302,7 +57289,6 @@
             },
             {
               "actions": 2,
-              "rangeFeet": 30,
               "target": {
                 "kind": "creature",
                 "count": 2
@@ -56310,7 +57296,6 @@
             },
             {
               "actions": 3,
-              "rangeFeet": 30,
               "target": {
                 "kind": "creature",
                 "count": 3
@@ -56324,8 +57309,38 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "infuse-vitality"
+            "kind": "grantStrikeDamage",
+            "dice": {
+              "count": {
+                "of": "castRank",
+                "steps": [
+                  {
+                    "from": 3,
+                    "value": 2
+                  },
+                  {
+                    "from": 5,
+                    "value": 3
+                  }
+                ],
+                "otherwise": 1
+              },
+              "sides": 4
+            },
+            "damageType": "vitality",
+            "where": {
+              "kind": "any",
+              "requirements": [
+                {
+                  "kind": "strikeSource",
+                  "is": "unarmed"
+                },
+                {
+                  "kind": "strikeSource",
+                  "is": "weapon"
+                }
+              ]
+            }
           }
         ]
       },
@@ -57974,10 +58989,39 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "moonbeam"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "plus": 1
+              },
+              "sides": 6
+            },
+            "damageType": "fire"
           }
-        ]
+        ],
+        "outcomes": {
+          "criticalSuccess": [
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ],
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "mountain-resilience",
@@ -58384,14 +59428,48 @@
         },
         "defense": {
           "kind": "fortitude",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "noise-blast"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "minimum": 2
+              },
+              "sides": 10
+            },
+            "damageType": "sonic"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "deafened",
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "deafened",
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            },
+            {
+              "kind": "applyCondition",
+              "condition": "stunned",
+              "value": 1
+            }
+          ]
+        }
       },
       {
         "id": "nudge-fate",
@@ -58703,12 +59781,38 @@
           "kind": "will",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "paralyze"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "stunned",
+              "value": 1
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "paralyzed",
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "paralyzed",
+              "duration": {
+                "kind": "rounds",
+                "amount": 4
+              }
+            }
+          ]
+        }
       },
       {
         "id": "paranoia",
@@ -59648,8 +60752,28 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "protection"
+            "kind": "modify",
+            "fact": "armorClass",
+            "type": "status",
+            "value": 1
+          },
+          {
+            "kind": "modify",
+            "fact": "fortitude",
+            "type": "status",
+            "value": 1
+          },
+          {
+            "kind": "modify",
+            "fact": "reflex",
+            "type": "status",
+            "value": 1
+          },
+          {
+            "kind": "modify",
+            "fact": "will",
+            "type": "status",
+            "value": 1
           }
         ]
       },
@@ -59914,12 +61038,36 @@
           "kind": "fortitude",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "pushing-gust"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "forcedMove",
+              "movement": "push",
+              "distanceFeet": 5
+            }
+          ],
+          "failure": [
+            {
+              "kind": "forcedMove",
+              "movement": "push",
+              "distanceFeet": 10
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "forcedMove",
+              "movement": "push",
+              "distanceFeet": 10
+            },
+            {
+              "kind": "applyCondition",
+              "condition": "prone"
+            }
+          ]
+        }
       },
       {
         "id": "quandary",
@@ -60016,8 +61164,84 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "rallying-anthem-spell"
+            "kind": "modify",
+            "fact": "armorClass",
+            "type": "status",
+            "value": 1
+          },
+          {
+            "kind": "modify",
+            "fact": "fortitude",
+            "type": "status",
+            "value": 1
+          },
+          {
+            "kind": "modify",
+            "fact": "reflex",
+            "type": "status",
+            "value": 1
+          },
+          {
+            "kind": "modify",
+            "fact": "will",
+            "type": "status",
+            "value": 1
+          }
+        ],
+        "heightening": [
+          {
+            "rank": 2,
+            "cumulative": true,
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "resistance",
+                "key": "bludgeoning",
+                "value": {
+                  "of": "castRank",
+                  "steps": [
+                    {
+                      "from": 4,
+                      "value": 2
+                    }
+                  ],
+                  "otherwise": 1
+                },
+                "mode": "atLeast"
+              },
+              {
+                "kind": "modify",
+                "fact": "resistance",
+                "key": "piercing",
+                "value": {
+                  "of": "castRank",
+                  "steps": [
+                    {
+                      "from": 4,
+                      "value": 2
+                    }
+                  ],
+                  "otherwise": 1
+                },
+                "mode": "atLeast"
+              },
+              {
+                "kind": "modify",
+                "fact": "resistance",
+                "key": "slashing",
+                "value": {
+                  "of": "castRank",
+                  "steps": [
+                    {
+                      "from": 4,
+                      "value": 2
+                    }
+                  ],
+                  "otherwise": 1
+                },
+                "mode": "atLeast"
+              }
+            ]
           }
         ]
       },
@@ -60160,7 +61384,6 @@
           "variants": [
             {
               "actions": 1,
-              "rangeFeet": 20,
               "target": {
                 "kind": "creature",
                 "count": 1
@@ -60168,7 +61391,6 @@
             },
             {
               "actions": 2,
-              "rangeFeet": 20,
               "target": {
                 "kind": "creature",
                 "count": 2
@@ -60176,7 +61398,6 @@
             },
             {
               "actions": 3,
-              "rangeFeet": 20,
               "target": {
                 "kind": "creature",
                 "count": 3
@@ -60184,10 +61405,19 @@
             }
           ]
         },
+        "rangeFeet": 20,
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "rebuke-death"
+            "kind": "heal",
+            "dice": {
+              "count": {
+                "of": "castRank",
+                "plus": -1,
+                "minimum": 3
+              },
+              "sides": 6
+            },
+            "energy": "vitality"
           }
         ]
       },
@@ -60498,12 +61728,41 @@
           "kind": "reflex",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "revealing-light"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "rounds",
+                "amount": 2
+              }
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "dazzled",
+              "duration": {
+                "kind": "minutes",
+                "amount": 10
+              }
+            }
+          ]
+        }
       },
       {
         "id": "revival",
@@ -60833,14 +62092,49 @@
         },
         "defense": {
           "kind": "will",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "savor-the-sting"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank"
+              },
+              "sides": 4
+            },
+            "damageType": "mental",
+            "category": "nonlethal",
+            "knockoutCondition": "unconscious"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank"
+                },
+                "sides": 4
+              },
+              "damageType": "mental"
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "persistentDamage",
+              "damage": {
+                "count": {
+                  "of": "castRank",
+                  "times": 2
+                },
+                "sides": 4
+              },
+              "damageType": "mental"
+            }
+          ]
+        }
       },
       {
         "id": "scholarly-recollection",
@@ -61379,8 +62673,9 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "shrink"
+            "kind": "changeSize",
+            "size": "tiny",
+            "reachFeet": 0
           }
         ]
       },
@@ -61518,12 +62813,48 @@
           "kind": "will",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "sleep"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "lasting",
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              },
+              "effects": [
+                {
+                  "kind": "modify",
+                  "fact": "perception",
+                  "type": "status",
+                  "value": -1
+                }
+              ]
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "unconscious",
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "unconscious",
+              "duration": {
+                "kind": "hours",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "slither",
@@ -61586,18 +62917,60 @@
         "rangeFeet": 30,
         "target": {
           "kind": "creature",
-          "count": 1
+          "minimum": 1,
+          "maximum": {
+            "of": "castRank",
+            "steps": [
+              {
+                "from": 6,
+                "value": 10
+              }
+            ],
+            "otherwise": 1
+          }
         },
         "defense": {
           "kind": "fortitude",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "slow"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "slowed",
+              "value": 1,
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              }
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "slowed",
+              "value": 1,
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "slowed",
+              "value": 2,
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "song-of-marching-spell",
@@ -61670,8 +63043,10 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "song-of-strength-spell"
+            "kind": "modify",
+            "fact": "athletics",
+            "type": "status",
+            "value": 1
           }
         ]
       },
@@ -61702,8 +63077,53 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "soothe"
+            "kind": "heal",
+            "dice": {
+              "count": {
+                "of": "castRank"
+              },
+              "sides": 10,
+              "flat": {
+                "of": "castRank",
+                "times": 4
+              }
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "fortitude",
+            "type": "status",
+            "value": 2,
+            "when": {
+              "kind": "useTrait",
+              "any": [
+                "mental"
+              ]
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "reflex",
+            "type": "status",
+            "value": 2,
+            "when": {
+              "kind": "useTrait",
+              "any": [
+                "mental"
+              ]
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "will",
+            "type": "status",
+            "value": 2,
+            "when": {
+              "kind": "useTrait",
+              "any": [
+                "mental"
+              ]
+            }
           }
         ]
       },
@@ -61804,8 +63224,40 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "soothing-words"
+            "kind": "modify",
+            "fact": "will",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 5,
+                  "value": 2
+                }
+              ],
+              "otherwise": 1
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "will",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 5,
+                  "value": 3
+                }
+              ],
+              "otherwise": 2
+            },
+            "when": {
+              "kind": "useTrait",
+              "any": [
+                "emotion"
+              ]
+            }
           }
         ]
       },
@@ -62068,8 +63520,17 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "spirit-blast"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "times": 2,
+                "plus": 4,
+                "minimum": 16
+              },
+              "sides": 6
+            },
+            "damageType": "spirit"
           }
         ]
       },
@@ -62195,8 +63656,8 @@
         "rangeFeet": 30,
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "stabilize"
+            "kind": "removeCondition",
+            "condition": "dying"
           }
         ]
       },
@@ -62266,8 +63727,15 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "stoke-the-heart"
+            "kind": "modify",
+            "fact": "damage",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "every": 2,
+              "above": 1,
+              "plus": 2
+            }
           }
         ]
       },
@@ -62332,8 +63800,13 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "stormwind-flight"
+            "kind": "modify",
+            "fact": "speed",
+            "key": "fly",
+            "value": {
+              "fact": "speed"
+            },
+            "mode": "atLeast"
           }
         ]
       },
@@ -62365,12 +63838,43 @@
           "kind": "will",
           "basic": false
         },
-        "effects": [
-          {
-            "kind": "reportInformation",
-            "topic": "stupefy"
-          }
-        ]
+        "outcomes": {
+          "criticalSuccess": {
+            "noEffect": true
+          },
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "stupefied",
+              "value": 1,
+              "duration": {
+                "kind": "untilStartOfTurn"
+              }
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "stupefied",
+              "value": 2,
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "stupefied",
+              "value": 3,
+              "duration": {
+                "kind": "minutes",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "subconscious-suggestion",
@@ -63525,10 +65029,29 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "tempest-surge"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank"
+              },
+              "sides": 12
+            },
+            "damageType": "electricity"
           }
-        ]
+        ],
+        "outcomes": {
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "clumsy",
+              "value": 2,
+              "duration": {
+                "kind": "rounds",
+                "amount": 1
+              }
+            }
+          ]
+        }
       },
       {
         "id": "tempt-fate",
@@ -63882,8 +65405,8 @@
         "rangeFeet": 120,
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "translocate"
+            "kind": "teleport",
+            "distanceFeet": 120
           }
         ]
       },
@@ -63914,8 +65437,38 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "travelers-transit"
+            "kind": "choice",
+            "choice": "travelersTransitSpeed",
+            "options": [
+              {
+                "id": "climb",
+                "effects": [
+                  {
+                    "kind": "modify",
+                    "fact": "speed",
+                    "key": "climb",
+                    "value": {
+                      "fact": "speed"
+                    },
+                    "mode": "atLeast"
+                  }
+                ]
+              },
+              {
+                "id": "swim",
+                "effects": [
+                  {
+                    "kind": "modify",
+                    "fact": "speed",
+                    "key": "swim",
+                    "value": {
+                      "fact": "speed"
+                    },
+                    "mode": "atLeast"
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -64027,8 +65580,10 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "triple-time-spell"
+            "kind": "modify",
+            "fact": "speed",
+            "type": "status",
+            "value": 10
           }
         ]
       },
@@ -64864,14 +66419,52 @@
         "rangeFeet": 120,
         "defense": {
           "kind": "will",
-          "basic": false
+          "basic": true
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "vision-of-death"
+            "kind": "damage",
+            "damage": {
+              "count": {
+                "of": "castRank",
+                "times": 2,
+                "minimum": 8
+              },
+              "sides": 6
+            },
+            "damageType": "mental"
           }
-        ]
+        ],
+        "outcomes": {
+          "success": [
+            {
+              "kind": "applyCondition",
+              "condition": "frightened",
+              "value": 1
+            }
+          ],
+          "failure": [
+            {
+              "kind": "applyCondition",
+              "condition": "frightened",
+              "value": 2
+            }
+          ],
+          "criticalFailure": [
+            {
+              "kind": "applyCondition",
+              "condition": "frightened",
+              "value": 4
+            },
+            {
+              "kind": "applyCondition",
+              "condition": "fleeing",
+              "endsWhen": {
+                "conditionEnds": "frightened"
+              }
+            }
+          ]
+        }
       },
       {
         "id": "vital-beacon",
@@ -64964,10 +66557,45 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "vitality-lash"
+            "kind": "when",
+            "when": {
+              "kind": "voidHealing"
+            },
+            "effects": [
+              {
+                "kind": "damage",
+                "damage": {
+                  "count": {
+                    "of": "castRank",
+                    "plus": 1
+                  },
+                  "sides": 6
+                },
+                "damageType": "vitality"
+              }
+            ]
           }
-        ]
+        ],
+        "outcomes": {
+          "criticalFailure": [
+            {
+              "kind": "when",
+              "when": {
+                "kind": "voidHealing"
+              },
+              "effects": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "enfeebled",
+                  "value": 1,
+                  "duration": {
+                    "kind": "untilStartOfTurn"
+                  }
+                }
+              ]
+            }
+          ]
+        }
       },
       {
         "id": "void-warp",
@@ -65759,14 +67387,49 @@
           ]
         },
         "rangeFeet": 30,
+        "target": {
+          "kind": "creature",
+          "minimum": 1,
+          "maximum": 10
+        },
         "duration": {
           "kind": "minutes",
           "amount": 10
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "zealous-conviction"
+            "kind": "temporaryHitPoints",
+            "amount": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 18
+                }
+              ],
+              "otherwise": 12
+            }
+          },
+          {
+            "kind": "modify",
+            "fact": "will",
+            "type": "status",
+            "value": {
+              "of": "castRank",
+              "steps": [
+                {
+                  "from": 9,
+                  "value": 3
+                }
+              ],
+              "otherwise": 2
+            },
+            "when": {
+              "kind": "useTrait",
+              "any": [
+                "mental"
+              ]
+            }
           }
         ]
       }

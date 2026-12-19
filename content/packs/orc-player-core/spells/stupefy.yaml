@@ -1,5 +1,5 @@
-# Player Core p. 359. Carried for spell lists, builds, and its stat-block text: the cast reports `stupefy` to the host,
-# which runs the spell.
+# Player Core p. 359. Stupefied by Will save: stupefied 1 until the start of the caster's next turn on a success,
+# stupefied 2 for a minute on a failure, stupefied 3 on a critical failure.
 id: stupefy
 rank: 2
 traditions:
@@ -19,9 +19,29 @@ target:
 defense:
   kind: will
   basic: false
-effects:
-- kind: reportInformation
-  topic: stupefy
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+    duration:
+      kind: untilStartOfTurn
+  failure:
+  - kind: applyCondition
+    condition: stupefied
+    value: 2
+    duration:
+      kind: minutes
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: stupefied
+    value: 3
+    duration:
+      kind: minutes
+      amount: 1
 presentation:
   name: Stupefy
   slug: stupefy

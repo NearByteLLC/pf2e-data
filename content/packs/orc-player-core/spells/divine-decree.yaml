@@ -1,5 +1,6 @@
-# Player Core p. 325. Carried for spell lists, builds, and its stat-block text: the cast reports `divine-decree` to the
-# host, which runs the spell.
+# Player Core p. 325. Spirit damage to enemies in a 40-foot emanation with a basic Fortitude save; a failure or critical
+# failure leaves enfeebled 2 for a minute. Not declared: sending a creature to its home plane and the further saves,
+# paralysis and death of lower-level creatures on a critical failure.
 id: divine-decree
 rank: 7
 traditions:
@@ -12,15 +13,37 @@ traits:
 cast:
   variants:
   - actions: 2
+target:
+  kind: enemy
 area:
   kind: emanation
   sizeFeet: 40
 defense:
   kind: fortitude
-  basic: false
+  basic: true
 effects:
-- kind: reportInformation
-  topic: divine-decree
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      minimum: 7
+    sides: 10
+  damageType: spirit
+outcomes:
+  failure:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: minutes
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: minutes
+      amount: 1
 presentation:
   name: Divine Decree
   slug: divine-decree

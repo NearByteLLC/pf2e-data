@@ -1,5 +1,6 @@
-# Player Core p. 348. Carried for spell lists, builds, and its stat-block text: the cast reports `paralyze` to the host,
-# which runs the spell.
+# Player Core p. 348. Will save: stunned 1 on a success, paralyzed for a round on a failure and for four rounds on a
+# critical failure. Not declared: the new save each turn that shortens the critical failure, and the ten targets from
+# 7th rank.
 id: paralyze
 rank: 3
 traditions:
@@ -20,9 +21,25 @@ target:
 defense:
   kind: will
   basic: false
-effects:
-- kind: reportInformation
-  topic: paralyze
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: stunned
+    value: 1
+  failure:
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: rounds
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: paralyzed
+    duration:
+      kind: rounds
+      amount: 4
 presentation:
   name: Paralyze
   slug: paralyze

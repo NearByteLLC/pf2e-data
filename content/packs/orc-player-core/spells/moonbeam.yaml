@@ -1,5 +1,5 @@
-# Player Core p. 377. Carried for spell lists, builds, and its stat-block text: the cast reports `moonbeam` to the host,
-# which runs the spell.
+# Player Core p. 377. A ranged spell attack for fire damage, doubled on a critical hit; the target is dazzled for a
+# round on a hit and a minute on a critical hit.
 id: moonbeam
 rank: 1
 focus: true
@@ -25,8 +25,26 @@ defense:
   kind: armorClass
   basic: false
 effects:
-- kind: reportInformation
-  topic: moonbeam
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 6
+  damageType: fire
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: minutes
+      amount: 1
+  success:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: rounds
+      amount: 1
 presentation:
   name: Moonbeam
   slug: moonbeam

@@ -1,6 +1,5 @@
-# Player Core p. 376. Carried for spell lists, builds, and its stat-block text: the cast reports `rebuke-death` to the
-# host, which runs the spell.
-# Each form declares its targets: one creature per action, within the 20-foot emanation, which is declared as a range.
+# Player Core p. 376. Heals 3d6 Hit Points to one living creature per action spent, up to three, in a 20-foot emanation.
+# Not declared: leaving the wounded condition as it is when it ends dying.
 id: rebuke-death
 rank: 4
 focus: true
@@ -16,23 +15,27 @@ traits:
 cast:
   variants:
   - actions: 1
-    rangeFeet: 20
     target:
       kind: creature
       count: 1
   - actions: 2
-    rangeFeet: 20
     target:
       kind: creature
       count: 2
   - actions: 3
-    rangeFeet: 20
     target:
       kind: creature
       count: 3
+rangeFeet: 20
 effects:
-- kind: reportInformation
-  topic: rebuke-death
+- kind: heal
+  dice:
+    count:
+      of: castRank
+      plus: -1
+      minimum: 3
+    sides: 6
+  energy: vitality
 presentation:
   name: Rebuke Death
   slug: rebuke-death

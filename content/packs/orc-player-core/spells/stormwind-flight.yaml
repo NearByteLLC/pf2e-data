@@ -1,5 +1,5 @@
-# Player Core p. 382. Carried for spell lists, builds, and its stat-block text: the cast reports `stormwind-flight` to
-# the host, which runs the spell.
+# Player Core p. 382. A fly Speed equal to the caster's Speed for a minute. Not declared: floating down when the
+# duration ends, and the 6th-rank wind terrain.
 id: stormwind-flight
 rank: 4
 focus: true
@@ -19,8 +19,12 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: stormwind-flight
+- kind: modify
+  fact: speed
+  key: fly
+  value:
+    fact: speed
+  mode: atLeast
 presentation:
   name: Stormwind Flight
   slug: stormwind-flight

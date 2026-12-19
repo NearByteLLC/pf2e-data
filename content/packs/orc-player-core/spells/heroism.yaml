@@ -1,5 +1,5 @@
-# Player Core p. 335. Carried for spell lists, builds, and its stat-block text: the cast reports `heroism` to the host,
-# which runs the spell.
+# Player Core p. 335. A status bonus to attack rolls, Perception, saving throws and skill checks for ten minutes: +1, +2
+# from 6th rank, +3 from 9th. Not declared: Lore checks.
 id: heroism
 rank: 3
 traditions:
@@ -19,8 +19,97 @@ duration:
   kind: minutes
   amount: 10
 effects:
-- kind: reportInformation
-  topic: heroism
+- kind: modify
+  fact: attack
+  type: status
+  value: &id001
+    of: castRank
+    steps:
+    - from: 6
+      value: 2
+    - from: 9
+      value: 3
+    otherwise: 1
+- kind: modify
+  fact: perception
+  type: status
+  value: *id001
+- kind: modify
+  fact: fortitude
+  type: status
+  value: *id001
+- kind: modify
+  fact: reflex
+  type: status
+  value: *id001
+- kind: modify
+  fact: will
+  type: status
+  value: *id001
+- kind: modify
+  fact: acrobatics
+  type: status
+  value: *id001
+- kind: modify
+  fact: arcana
+  type: status
+  value: *id001
+- kind: modify
+  fact: athletics
+  type: status
+  value: *id001
+- kind: modify
+  fact: crafting
+  type: status
+  value: *id001
+- kind: modify
+  fact: deception
+  type: status
+  value: *id001
+- kind: modify
+  fact: diplomacy
+  type: status
+  value: *id001
+- kind: modify
+  fact: intimidation
+  type: status
+  value: *id001
+- kind: modify
+  fact: medicine
+  type: status
+  value: *id001
+- kind: modify
+  fact: nature
+  type: status
+  value: *id001
+- kind: modify
+  fact: occultism
+  type: status
+  value: *id001
+- kind: modify
+  fact: performance
+  type: status
+  value: *id001
+- kind: modify
+  fact: religion
+  type: status
+  value: *id001
+- kind: modify
+  fact: society
+  type: status
+  value: *id001
+- kind: modify
+  fact: stealth
+  type: status
+  value: *id001
+- kind: modify
+  fact: survival
+  type: status
+  value: *id001
+- kind: modify
+  fact: thievery
+  type: status
+  value: *id001
 presentation:
   name: Heroism
   slug: heroism
