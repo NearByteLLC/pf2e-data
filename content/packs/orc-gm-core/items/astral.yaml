@@ -1,6 +1,8 @@
 # generated
 # GM Core p. 236. A weapon property rune.
-# Not declared: the effects of a ghost touch rune, and the possessed-creature and possession-expulsion rules.
+# Not declared: incorporeal creatures' being able to touch, hold and wield the weapon, which the rune's ghost touch
+# effects include (the engine keeps no rule about which creatures may touch or wield an item), and the
+# possessed-creature and possession-expulsion rules.
 id: astral
 category: gear
 level: 8
@@ -18,6 +20,8 @@ rune:
   damageType: spirit
   usage:
     item: weapon
+  effectTraits:
+  - ghost-touch
 labels:
 - magical
 - spirit

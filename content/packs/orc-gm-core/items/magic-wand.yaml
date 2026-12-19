@@ -2,7 +2,8 @@
 # GM Core p. 282. The wand template: one item for every spell, held at one of the ranks its table prints (a level and a price for each), so it declares none of its own. A host buys “a wand of <spell> at rank N” through the outfit.
 # The engine casts from it by its own rules: the spell must be on the caster’s list, the caster’s own spell attack
 # modifier and DC apply, and cantrips, focus spells and rituals cannot be held; a wand is used once a day, with
-# overcharge.
+# overcharge, and has the Hardness, Hit Points and Broken Threshold of a thin wood item (3, 12, 6), so an overcharge
+# that breaks it lowers its Hit Points to the threshold and a Repair mends it.
 id: magic-wand
 category: gear
 spellItem:
@@ -48,6 +49,10 @@ bulk: L
 usage:
   kind: held
   hands: 1
+durability:
+  hardness: 3
+  hitPoints: 12
+  brokenThreshold: 6
 labels:
 - magical
 - wand

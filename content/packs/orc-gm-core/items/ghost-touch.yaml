@@ -1,7 +1,7 @@
 # generated
 # GM Core p. 238. A weapon property rune.
-# Not declared: the weapon's harming creatures without physical form, and incorporeal creatures' being able to touch,
-# hold and wield it.
+# Not declared: incorporeal creatures' being able to touch, hold and wield the weapon (the engine keeps no rule about
+# which creatures may touch or wield an item).
 id: ghost-touch
 category: gear
 level: 4
@@ -13,6 +13,8 @@ rune:
   family: property
   usage:
     item: weapon
+  effectTraits:
+  - ghost-touch
 labels:
 - magical
 presentation:

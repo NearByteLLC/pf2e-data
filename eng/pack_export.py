@@ -65,6 +65,8 @@ ITEM_FIELDS = (
     "light",
     "spellItem",
     "staff",
+    "durability",
+    "undeclaredActivations",
     "access",
 )
 
@@ -321,7 +323,7 @@ DEFINITION_FIELDS = {
     ),
     "domains": ("id", "initialSpell", "advancedSpell", "classOptions"),
     "languages": ("id", "labels", "access"),
-    "traditions": ("id",),
+    "traditions": ("id", "skill"),
     "spells": (
         "id",
         "rank",

@@ -1,14 +1,15 @@
 # generated
 # GM Core p. 230. A specific magic armor: scale mail, with the base item's profile and its fundamental runes (armor-potency-2, greater-resilient, fortification).
 # Not declared: the resistance to physical damage the armor's scales give.
-# Its Strength threshold is the base armor’s plus one, because the fortification rune it carries raises the Strength
-# modifier needed to reduce the armor’s penalties by 1 (errata, p. 226); its printed Bulk already counts the rune.
+# Its printed Bulk (3) and Strength threshold (the base armor’s plus one, errata p. 226) count the fortification rune it
+# carries, which adds its own Bulk 1 and Strength threshold 1 (ADR 0410); the profile declares the base armor’s Strength
+# threshold and the Bulk the printed one less the rune’s.
 id: impenetrable-scale
 category: armor
 level: 17
 price:
   gold: 12800
-bulk: '3'
+bulk: '2'
 usage:
   kind: worn
 armor:
@@ -16,7 +17,7 @@ armor:
   armorClassBonus: 3
   dexterityCap: 2
   checkPenalty: 2
-  strengthThreshold: 3
+  strengthThreshold: 2
   speedPenaltyFeet: 5
   group: composite
   etchedRunes:

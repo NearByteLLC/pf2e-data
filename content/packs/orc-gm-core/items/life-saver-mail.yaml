@@ -1,13 +1,14 @@
 # generated
 # GM Core p. 230. A specific magic armor: splint mail, with the base item's profile and its fundamental runes (armor-potency-2, resilient, fortification).
-# Its Strength threshold is the base armor’s plus one, because the fortification rune it carries raises the Strength
-# modifier needed to reduce the armor’s penalties by 1 (errata, p. 226); its printed Bulk already counts the rune.
+# Its printed Bulk (3) and Strength threshold (the base armor’s plus one, errata p. 226) count the fortification rune it
+# carries, which adds its own Bulk 1 and Strength threshold 1 (ADR 0410); the profile declares the base armor’s Strength
+# threshold and the Bulk the printed one less the rune’s.
 id: life-saver-mail
 category: armor
 level: 14
 price:
   gold: 4000
-bulk: '3'
+bulk: '2'
 usage:
   kind: worn
 armor:
@@ -15,7 +16,7 @@ armor:
   armorClassBonus: 5
   dexterityCap: 1
   checkPenalty: 3
-  strengthThreshold: 4
+  strengthThreshold: 3
   speedPenaltyFeet: 10
   group: composite
   etchedRunes:

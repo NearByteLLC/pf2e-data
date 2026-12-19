@@ -1,6 +1,10 @@
 # generated
 # GM Core p. 238. A weapon property rune.
-# Not declared: the extra critical specialization benefit of each weapon group.
+# Not declared: the extra critical specialization benefit of the axe, bow, brawling, club, crossbow, firearm, flail,
+# hammer, knife, polearm, pick, shield and sling groups (each needs a choice of direction or distance, a second or third
+# creature, a save penalty, an item bonus to a shield, a Speed penalty, a surface the target sticks to, or damage per
+# weapon die, none of which a critical specialization program can state); the declared groups run only for a weapon that
+# has a program of its own for its group, as the engine reads a rune's program.
 id: grievous
 category: gear
 level: 9
@@ -12,6 +16,31 @@ rune:
   family: property
   usage:
     item: weapon
+  criticalSpecialization:
+  - group: dart
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 2
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+  - group: spear
+    durationRounds: 2
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+      duration:
+        kind: rounds
+        amount: 2
+  - group: sword
+    durationRounds: 2
+    effects:
+    - kind: applyCondition
+      condition: offGuard
+      duration:
+        kind: untilEndOfNextTurn
 labels:
 - magical
 presentation:

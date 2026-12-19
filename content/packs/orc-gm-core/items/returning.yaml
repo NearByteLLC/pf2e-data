@@ -1,7 +1,7 @@
 # generated
 # GM Core p. 238. A weapon property rune.
-# Not declared: the weapon's flying back to the wielder's hand after a thrown Strike, and its falling in the wielder's
-# space when the hands are full.
+# Not declared: the weapon's falling to the ground in the wielder's space when the hands are full (the engine returns
+# the weapon to the hand that threw it).
 id: returning
 category: gear
 level: 3
@@ -15,6 +15,7 @@ rune:
     item: weapon
     traits:
     - thrown
+  returns: true
 labels:
 - magical
 presentation:

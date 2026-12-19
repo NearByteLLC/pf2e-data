@@ -1,5 +1,5 @@
-# Player Core p. 264. A single action; the action is not declared, since this pack has no wands or scrolls, and the
-# host runs it.
+# Player Core p. 264. A single action. The feat's flag fact lets the engine offer `trick:<item>` for an item the character could
+# not use (ADR 0416); the check, its DC and its result are the engine's.
 id: trick-magic-item
 level: 1
 traits:
@@ -22,6 +22,9 @@ prerequisites:
     statistic: religion
     rank: trained
 category: skill
+effects:
+- kind: modify
+  fact: trickMagicItems
 presentation:
   name: Trick Magic Item
   slug: trick-magic-item
