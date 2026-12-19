@@ -54,6 +54,7 @@ ITEM_FIELDS = (
     "traits",
     "labels",
     "weapon",
+    "unarmedRunes",
     "armor",
     "shield",
     "ammunition",
