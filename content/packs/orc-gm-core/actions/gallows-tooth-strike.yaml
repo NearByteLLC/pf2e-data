@@ -1,0 +1,33 @@
+# GM Core p. 265. The Strike the gallows tooth's activation makes: a melee Strike against an adjacent creature that is
+# off-guard against the Strike and until the end of your turn. The talisman's activation performs this action.
+id: gallows-tooth-strike
+cost:
+  kind: actions
+  amount: 1
+traits:
+- manipulate
+target:
+  kind: enemy
+  count: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    targetOffGuard: true
+    outcomes:
+      criticalSuccess: &offguard
+      - kind: applyCondition
+        condition: off-guard
+        duration:
+          kind: untilEndOfTurn
+      success: *offguard
+      failure: *offguard
+      criticalFailure: *offguard
+presentation:
+  name: Gallows Tooth Strike
+  slug: gallows-tooth-strike
+  description: |-
+    Make a melee Strike against an adjacent creature. That creature is off-guard against the Strike and until the end of your turn.

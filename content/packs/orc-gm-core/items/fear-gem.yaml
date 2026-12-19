@@ -2,7 +2,7 @@
 # GM Core p. 264. A talisman item, level 4; its traits are carried as labels.
 # Not declared: its usage, “affixed to a weapon” (the engine has no affixed usage, so it is carried as held in one
 # hand).
-# Not declared: its activation and the effects its text describes, which are carried as text.
+# Declared: the activation, which performs the fear-gem-strike action.
 id: fear-gem
 category: gear
 level: 4
@@ -19,7 +19,17 @@ labels:
 - magical
 - mental
 - talisman
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  target:
+    kind: enemy
+    count: 1
+  performs: fear-gem-strike
+  consumable: true
 presentation:
   name: Fear Gem
   slug: fear-gem

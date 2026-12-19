@@ -2451,7 +2451,23 @@
           "mental",
           "talisman"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "target": {
+              "kind": "enemy",
+              "count": 1
+            },
+            "performs": "fear-gem-strike",
+            "consumable": true
+          }
+        ]
       },
       {
         "id": "fearsome",
@@ -2970,7 +2986,23 @@
           "magical",
           "talisman"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "enemy",
+              "count": 1
+            },
+            "performs": "gallows-tooth-strike",
+            "consumable": true
+          }
+        ]
       },
       {
         "id": "gecko-potion",
@@ -14109,6 +14141,153 @@
         "labels": [
           "magical"
         ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "fear-gem-strike",
+        "cost": {
+          "kind": "actions",
+          "amount": 2
+        },
+        "traits": [
+          "concentrate",
+          "emotion",
+          "fear",
+          "mental"
+        ],
+        "target": {
+          "kind": "enemy",
+          "count": 1
+        },
+        "subordinateActions": {
+          "steps": [
+            {
+              "kind": "strike",
+              "select": {},
+              "mode": "melee",
+              "targets": {
+                "kind": "chosen"
+              },
+              "outcomesRequire": "damageDealt",
+              "outcomes": {
+                "criticalSuccess": [
+                  {
+                    "kind": "when",
+                    "when": {
+                      "kind": "feat",
+                      "feat": "intimidating-strike"
+                    },
+                    "subject": "actor",
+                    "effects": [
+                      {
+                        "kind": "applyCondition",
+                        "condition": "frightened",
+                        "value": 3
+                      }
+                    ],
+                    "otherwise": [
+                      {
+                        "kind": "applyCondition",
+                        "condition": "frightened",
+                        "value": 2
+                      }
+                    ]
+                  }
+                ],
+                "success": [
+                  {
+                    "kind": "when",
+                    "when": {
+                      "kind": "feat",
+                      "feat": "intimidating-strike"
+                    },
+                    "subject": "actor",
+                    "effects": [
+                      {
+                        "kind": "applyCondition",
+                        "condition": "frightened",
+                        "value": 2
+                      }
+                    ],
+                    "otherwise": [
+                      {
+                        "kind": "applyCondition",
+                        "condition": "frightened",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "gallows-tooth-strike",
+        "cost": {
+          "kind": "actions",
+          "amount": 1
+        },
+        "traits": [
+          "manipulate"
+        ],
+        "target": {
+          "kind": "enemy",
+          "count": 1
+        },
+        "subordinateActions": {
+          "steps": [
+            {
+              "kind": "strike",
+              "select": {},
+              "mode": "melee",
+              "targets": {
+                "kind": "chosen"
+              },
+              "targetOffGuard": true,
+              "outcomes": {
+                "criticalSuccess": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "off-guard",
+                    "duration": {
+                      "kind": "untilEndOfTurn"
+                    }
+                  }
+                ],
+                "success": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "off-guard",
+                    "duration": {
+                      "kind": "untilEndOfTurn"
+                    }
+                  }
+                ],
+                "failure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "off-guard",
+                    "duration": {
+                      "kind": "untilEndOfTurn"
+                    }
+                  }
+                ],
+                "criticalFailure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "off-guard",
+                    "duration": {
+                      "kind": "untilEndOfTurn"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
       }
     ],
     "conditions": [
