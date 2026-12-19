@@ -1,6 +1,5 @@
-# generated
 # GM Core p. 260. A potion item, level 6; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
+# Declared: the activation, which gives resistance to the drinker's choice of acid, cold, electricity, fire or sonic damage for an hour.
 id: lesser-potion-of-resistance
 category: gear
 level: 6
@@ -14,7 +13,58 @@ labels:
 - consumable
 - magical
 - potion
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  effects:
+  - kind: choice
+    choice: resistanceType
+    options:
+    - id: acid
+      effects:
+      - kind: modify
+        fact: resistance
+        key: acid
+        mode: atLeast
+        value: 5
+    - id: cold
+      effects:
+      - kind: modify
+        fact: resistance
+        key: cold
+        mode: atLeast
+        value: 5
+    - id: electricity
+      effects:
+      - kind: modify
+        fact: resistance
+        key: electricity
+        mode: atLeast
+        value: 5
+    - id: fire
+      effects:
+      - kind: modify
+        fact: resistance
+        key: fire
+        mode: atLeast
+        value: 5
+    - id: sonic
+      effects:
+      - kind: modify
+        fact: resistance
+        key: sonic
+        mode: atLeast
+        value: 5
+  duration:
+    kind: hours
+    amount: 1
 presentation:
   name: Lesser Potion of Resistance
   slug: lesser-potion-of-resistance
