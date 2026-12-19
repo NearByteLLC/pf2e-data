@@ -1,6 +1,4 @@
-# Player Core 2 p. 278. A specific magic armor: full plate, with the base item’s profile. Declared: Its fundamental
-# runes (+2 resilient) are etched from GM Core's runes; not declared: the helmet’s horns attack, the drained condition
-# for a holy wearer, and the Demonic Slip activation.
+# Player Core 2 p. 278. A specific magic armor: full plate, with the base item’s profile. Declared: its fundamental runes (+2 resilient) are etched from GM Core's runes, and the Demonic Slip activation, which casts translocate. Not declared: the helmet’s horns attack and the drained condition for a holy wearer.
 id: unholy-plate
 category: armor
 level: 13
@@ -26,7 +24,22 @@ labels:
 - divine
 - invested
 - unholy
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  name: Demonic Slip
+  casts:
+    spells:
+    - translocate
 presentation:
   name: Unholy Plate
   slug: unholy-plate

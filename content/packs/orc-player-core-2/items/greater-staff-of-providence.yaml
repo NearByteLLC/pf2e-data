@@ -1,5 +1,7 @@
-# Player Core 2 p. 308. A staff, level 10; one of the types printed for it. Not declared: its charges, its spell list,
-# and its Cast a Spell activation.
+# Player Core 2 p. 308. A staff, level 10; its spell list is declared as the `staff` member, each type listing the lower
+# types' spells again.
+# Not declared: the effects its text describes beside the spell list (a bonus or a benefit while it is wielded), which
+# are carried as text.
 id: greater-staff-of-providence
 category: gear
 level: 10
@@ -12,7 +14,29 @@ usage:
 labels:
 - magical
 - staff
-undeclaredActivations: 1
+staff:
+  cantrips:
+  - guidance
+  ranks:
+  - rank: 1
+    spells:
+    - bless
+    - create-water
+  - rank: 2
+    spells:
+    - augury
+    - create-food
+    - see-the-unseen
+    - status
+  - rank: 3
+    spells:
+    - safe-passage
+    - wanderers-guide
+  - rank: 4
+    spells:
+    - cleanse-affliction
+    - dispelling-globe
+    - status
 presentation:
   name: Greater Staff of Providence
   slug: greater-staff-of-providence

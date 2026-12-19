@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 259. A potion item, level 4; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: invisibility-potion
 category: gear
 level: 4
@@ -16,7 +15,20 @@ labels:
 - illusion
 - magical
 - potion
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  casts:
+    spells:
+    - invisibility
+    rank: 2
 presentation:
   name: Invisibility Potion
   slug: invisibility-potion

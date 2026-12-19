@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 296. A worn item, level 19; its traits are carried as labels.
-# Not declared: the Truesight activation and the effects its text describes, which are carried as text.
 id: third-eye
 category: gear
 level: 19
@@ -12,7 +11,23 @@ usage:
 labels:
 - invested
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  name: Truesight
+  casts:
+    spells:
+    - truesight
+    rank: 8
 presentation:
   name: Third Eye
   slug: third-eye

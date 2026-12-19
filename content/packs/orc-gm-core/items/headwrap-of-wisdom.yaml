@@ -1,7 +1,6 @@
 # generated
 # GM Core p. 270. An apex item, level 17; its traits are carried as labels.
-# Not declared: the Consider the Consequences and Reclaim Your Mind activations and the effects its text describes,
-# which are carried as text.
+# Not declared: the Reclaim Your Mind activation and the effects its text describes, which are carried as text.
 id: headwrap-of-wisdom
 category: gear
 level: 17
@@ -15,7 +14,23 @@ labels:
 - apex
 - invested
 - magical
-undeclaredActivations: 2
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - concentrate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  name: Consider the Consequences
+  casts:
+    spells:
+    - augury
+undeclaredActivations: 1
 presentation:
   name: Headwrap of Wisdom
   slug: headwrap-of-wisdom

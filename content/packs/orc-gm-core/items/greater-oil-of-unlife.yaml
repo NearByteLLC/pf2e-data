@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 258. An oil item, level 12; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: greater-oil-of-unlife
 category: gear
 level: 12
@@ -15,7 +14,24 @@ labels:
 - magical
 - oil
 - void
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: creature
+    count: 1
+  consumable: true
+  effects:
+  - kind: heal
+    dice:
+      count: 6
+      sides: 8
+      flat: 20
+    energy: void
+  rangeFeet: 5
 presentation:
   name: Greater Oil of Unlife
   slug: greater-oil-of-unlife

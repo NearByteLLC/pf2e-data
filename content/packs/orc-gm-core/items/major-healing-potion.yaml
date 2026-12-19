@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 259. A potion item, level 18; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: major-healing-potion
 category: gear
 level: 18
@@ -16,7 +15,23 @@ labels:
 - magical
 - potion
 - vitality
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  effects:
+  - kind: heal
+    dice:
+      count: 8
+      sides: 8
+      flat: 30
+    energy: vitality
 presentation:
   name: Major Healing Potion
   slug: major-healing-potion

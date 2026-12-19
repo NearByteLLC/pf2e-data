@@ -1,5 +1,7 @@
-# Player Core 2 p. 308. A staff, level 14; one of the types printed for it. Not declared: its charges, its spell list,
-# and its Cast a Spell activation. The printed italics run two spells together; they are set as two.
+# Player Core 2 p. 308. A staff, level 14; its spell list is declared as the `staff` member, each type listing the lower
+# types' spells again.
+# Not declared: the effects its text describes beside the spell list (a bonus or a benefit while it is wielded), which
+# are carried as text.
 id: major-staff-of-providence
 category: gear
 level: 14
@@ -12,7 +14,39 @@ usage:
 labels:
 - magical
 - staff
-undeclaredActivations: 1
+staff:
+  cantrips:
+  - guidance
+  ranks:
+  - rank: 1
+    spells:
+    - bless
+    - create-water
+  - rank: 2
+    spells:
+    - augury
+    - create-food
+    - see-the-unseen
+    - status
+  - rank: 3
+    spells:
+    - safe-passage
+    - wanderers-guide
+  - rank: 4
+    spells:
+    - cleanse-affliction
+    - dispelling-globe
+    - status
+  - rank: 5
+    spells:
+    - dispelling-globe
+    - scouting-eye
+    - see-the-unseen
+  - rank: 6
+    spells:
+    - dispelling-globe
+    - scintillating-safeguard
+    - truesight
 presentation:
   name: Major Staff of Providence
   slug: major-staff-of-providence

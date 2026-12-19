@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 270. An apex item, level 17; its traits are carried as labels.
-# Not declared: the Search Your Mind activation and the effects its text describes, which are carried as text.
 id: crown-of-intellect
 category: gear
 level: 17
@@ -14,7 +13,22 @@ labels:
 - apex
 - invested
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - concentrate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: hour
+    count: 1
+  name: Search Your Mind
+  casts:
+    spells:
+    - hypercognition
 presentation:
   name: Crown of Intellect
   slug: crown-of-intellect

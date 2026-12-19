@@ -1,5 +1,6 @@
-# Player Core 2 p. 279. The greater type of a specific magic shield: a steel shield with the printed Hardness 15 and
-# 60 Hit Points. Not declared: the Petrifying Gaze activation, which casts a spell, and its once-per-hour frequency.
+# Player Core 2 p. 279. The greater type of a specific magic shield: a steel shield with the printed Hardness 15 and 60
+# Hit Points. Declared: the Petrifying Gaze activation, which casts petrify at a printed DC against one creature within
+# 30 feet.
 id: greater-medusas-scream
 category: shield
 level: 16
@@ -15,7 +16,21 @@ shield:
   hitPoints: 60
 labels:
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  - visual
+  frequency:
+    period: day
+    count: 1
+  name: Petrifying Gaze
+  casts:
+    spells:
+    - petrify
+    dc: 30
 presentation:
   name: Greater Medusa’s Scream
   slug: greater-medusas-scream

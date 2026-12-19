@@ -1,5 +1,7 @@
-# Player Core 2 p. 308. A staff, level 16; one of the types printed for it. Not declared: its charges, its spell list,
-# and its Cast a Spell activation.
+# Player Core 2 p. 308. A staff, level 16; its spell list is declared as the `staff` member, each type listing the lower
+# types' spells again.
+# Not declared: the effects its text describes beside the spell list (a bonus or a benefit while it is wielded), which
+# are carried as text.
 id: major-staff-of-impossible-visions
 category: gear
 level: 16
@@ -13,7 +15,37 @@ labels:
 - uncommon
 - magical
 - staff
-undeclaredActivations: 1
+staff:
+  cantrips:
+  - daze
+  ranks:
+  - rank: 1
+    spells:
+    - fear
+    - phantom-pain
+  - rank: 2
+    spells:
+    - augury
+    - paranoia
+  - rank: 3
+    spells:
+    - hypnotize
+    - paralyze
+  - rank: 4
+    spells:
+    - countless-eyes
+    - vision-of-death
+  - rank: 5
+    spells:
+    - strange-geometry
+  - rank: 6
+    spells:
+    - blinding-fury
+    - phantasmal-calamity
+  - rank: 7
+    spells:
+    - visions-of-danger
+    - warp-mind
 presentation:
   name: Major Staff of Impossible Visions
   slug: major-staff-of-impossible-visions

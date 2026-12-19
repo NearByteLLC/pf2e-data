@@ -1296,7 +1296,31 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "hour",
+              "count": 1
+            },
+            "name": "Search Your Mind",
+            "casts": {
+              "spells": [
+                "hypercognition"
+              ]
+            }
+          }
+        ]
       },
       {
         "id": "crown-of-witchcraft",
@@ -4658,7 +4682,38 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "creature",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Healer’s Touch",
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 4,
+                  "sides": 6,
+                  "flat": 15
+                },
+                "energy": "vitality"
+              }
+            ],
+            "rangeFeet": 5
+          }
+        ]
       },
       {
         "id": "greater-healing-potion",
@@ -4679,7 +4734,33 @@
           "potion",
           "vitality"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 6,
+                  "sides": 8,
+                  "flat": 20
+                },
+                "energy": "vitality"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "greater-invisibility",
@@ -4700,13 +4781,36 @@
             "armorCategories": [
               "light"
             ]
+          },
+          "activation": {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 3
+            },
+            "name": "Go Invisible",
+            "casts": {
+              "spells": [
+                "invisibility"
+              ],
+              "rank": 2
+            }
           }
         },
         "labels": [
           "illusion",
           "magical"
-        ],
-        "undeclaredActivations": 1
+        ]
       },
       {
         "id": "greater-life-saver-mail",
@@ -5135,7 +5239,34 @@
           "oil",
           "void"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "creature",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 6,
+                  "sides": 8,
+                  "flat": 20
+                },
+                "energy": "void"
+              }
+            ],
+            "rangeFeet": 5
+          }
+        ]
       },
       {
         "id": "greater-oil-of-weightlessness",
@@ -6564,7 +6695,33 @@
           "divine",
           "invested"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate",
+              "manipulate"
+            ],
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Presence",
+            "casts": {
+              "spells": [
+                "bane",
+                "bless",
+                "divine-wrath",
+                "cleanse-affliction"
+              ],
+              "rank": 4,
+              "dc": 27
+            }
+          }
+        ]
       },
       {
         "id": "greater-thundering",
@@ -6667,7 +6824,25 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "name": "Throw Voice",
+            "casts": {
+              "spells": [
+                "ventriloquism"
+              ],
+              "rank": 2,
+              "dc": 27
+            }
+          }
+        ]
       },
       {
         "id": "greater-verdant-staff",
@@ -7224,7 +7399,32 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 2
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Consider the Consequences",
+            "casts": {
+              "spells": [
+                "augury"
+              ]
+            }
+          }
+        ],
+        "undeclaredActivations": 1
       },
       {
         "id": "healers-gloves",
@@ -7242,7 +7442,38 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "creature",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Healer’s Touch",
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 2,
+                  "sides": 6,
+                  "flat": 7
+                },
+                "energy": "vitality"
+              }
+            ],
+            "rangeFeet": 5
+          }
+        ]
       },
       {
         "id": "hellfire-boots",
@@ -7666,7 +7897,28 @@
           "magical",
           "potion"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "casts": {
+              "spells": [
+                "invisibility"
+              ],
+              "rank": 2
+            }
+          }
+        ]
       },
       {
         "id": "invisibility",
@@ -7687,13 +7939,36 @@
             "armorCategories": [
               "light"
             ]
+          },
+          "activation": {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Go Invisible",
+            "casts": {
+              "spells": [
+                "invisibility"
+              ],
+              "rank": 2
+            }
           }
         },
         "labels": [
           "illusion",
           "magical"
-        ],
-        "undeclaredActivations": 1
+        ]
       },
       {
         "id": "iron-cube",
@@ -7831,7 +8106,33 @@
           "potion",
           "vitality"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 2,
+                  "sides": 8,
+                  "flat": 5
+                },
+                "energy": "vitality"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "lesser-maestros-instrument",
@@ -7889,7 +8190,34 @@
           "oil",
           "void"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "creature",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 2,
+                  "sides": 8,
+                  "flat": 5
+                },
+                "energy": "void"
+              }
+            ],
+            "rangeFeet": 5
+          }
+        ]
       },
       {
         "id": "lesser-potion-of-resistance",
@@ -8747,7 +9075,33 @@
           "potion",
           "vitality"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 8,
+                  "sides": 8,
+                  "flat": 30
+                },
+                "energy": "vitality"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "major-mentalists-staff",
@@ -8890,7 +9244,34 @@
           "oil",
           "void"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "creature",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 8,
+                  "sides": 8,
+                  "flat": 30
+                },
+                "energy": "void"
+              }
+            ],
+            "rangeFeet": 5
+          }
+        ]
       },
       {
         "id": "major-potency-crystal",
@@ -9831,7 +10212,33 @@
           "divine",
           "invested"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate",
+              "manipulate"
+            ],
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Presence",
+            "casts": {
+              "spells": [
+                "bane",
+                "bless",
+                "divine-wrath",
+                "cleanse-affliction"
+              ],
+              "rank": 6,
+              "dc": 38
+            }
+          }
+        ]
       },
       {
         "id": "marvelous-medicines",
@@ -10128,7 +10535,32 @@
           "potion",
           "vitality"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 1,
+                  "sides": 8
+                },
+                "energy": "vitality"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "minor-oil-of-unlife",
@@ -10148,7 +10580,33 @@
           "oil",
           "void"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "creature",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 1,
+                  "sides": 8
+                },
+                "energy": "void"
+              }
+            ],
+            "rangeFeet": 5
+          }
+        ]
       },
       {
         "id": "minor-reinforcing",
@@ -10247,7 +10705,33 @@
           "potion",
           "vitality"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 3,
+                  "sides": 8,
+                  "flat": 10
+                },
+                "energy": "vitality"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "moderate-maestros-instrument",
@@ -10306,7 +10790,34 @@
           "oil",
           "void"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "creature",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "heal",
+                "dice": {
+                  "count": 3,
+                  "sides": 8,
+                  "flat": 10
+                },
+                "energy": "void"
+              }
+            ],
+            "rangeFeet": 5
+          }
+        ]
       },
       {
         "id": "moderate-potion-of-resistance",
@@ -13134,7 +13645,35 @@
             }
           ]
         },
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "effects": [
+              {
+                "kind": "attachLight",
+                "anchor": "target",
+                "light": {
+                  "brightRadiusFeet": 20,
+                  "magical": true
+                }
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 10
+            }
+          }
+        ]
       },
       {
         "id": "staff-of-phantasms",
@@ -13552,7 +14091,30 @@
           "divine",
           "invested"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate",
+              "manipulate"
+            ],
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Presence",
+            "casts": {
+              "spells": [
+                "bane",
+                "bless"
+              ],
+              "dc": 18
+            }
+          }
+        ]
       },
       {
         "id": "third-eye",
@@ -13569,7 +14131,32 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Truesight",
+            "casts": {
+              "spells": [
+                "truesight"
+              ],
+              "rank": 8
+            }
+          }
+        ]
       },
       {
         "id": "thundering",
@@ -13871,7 +14458,29 @@
           "magical",
           "potion"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "casts": {
+              "spells": [
+                "truesight"
+              ],
+              "rank": 7,
+              "attack": 25
+            }
+          }
+        ]
       },
       {
         "id": "truth-potion",
@@ -14072,7 +14681,28 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Throw Voice",
+            "casts": {
+              "spells": [
+                "ventriloquism"
+              ],
+              "dc": 19
+            }
+          }
+        ]
       },
       {
         "id": "verdant-staff",
@@ -14884,7 +15514,26 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 3
+            },
+            "traits": [
+              "concentrate",
+              "manipulate"
+            ],
+            "consumable": true,
+            "name": "Release the Lie",
+            "casts": {
+              "spells": [
+                "fabricated-truth"
+              ],
+              "dc": 47
+            }
+          }
+        ]
       },
       {
         "id": "winged-sandals",

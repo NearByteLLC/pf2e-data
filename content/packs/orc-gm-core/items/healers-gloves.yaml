@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 290. A worn item, level 4; its traits are carried as labels.
-# Not declared: the Healer’s Touch activation and the effects its text describes, which are carried as text.
 id: healers-gloves
 category: gear
 level: 4
@@ -13,7 +12,27 @@ usage:
 labels:
 - invested
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: creature
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  name: Healer’s Touch
+  effects:
+  - kind: heal
+    dice:
+      count: 2
+      sides: 6
+      flat: 7
+    energy: vitality
+  rangeFeet: 5
 presentation:
   name: Healer’s Gloves
   slug: healers-gloves

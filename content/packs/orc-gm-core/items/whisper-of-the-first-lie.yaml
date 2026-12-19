@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 297. A worn item, level 20; its traits are carried as labels.
-# Not declared: the Release the Lie activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: whisper-of-the-first-lie
 category: gear
 level: 20
@@ -13,7 +13,19 @@ labels:
 - rare
 - invested
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 3
+  traits:
+  - concentrate
+  - manipulate
+  consumable: true
+  name: Release the Lie
+  casts:
+    spells:
+    - fabricated-truth
+    dc: 47
 presentation:
   name: Whisper of the First Lie
   slug: whisper-of-the-first-lie

@@ -1,6 +1,8 @@
 # generated
 # GM Core p. 296. A worn item, level 4; its traits are carried as labels.
-# Not declared: the Presence activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
+# Not declared: the counteract modifier of +8.
+# Not declared: which the cast does not take.
 id: symbol-of-conflict
 category: gear
 level: 4
@@ -13,7 +15,22 @@ labels:
 - uncommon
 - divine
 - invested
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  name: Presence
+  casts:
+    spells:
+    - bane
+    - bless
+    dc: 18
 presentation:
   name: Symbol of Conflict
   slug: symbol-of-conflict

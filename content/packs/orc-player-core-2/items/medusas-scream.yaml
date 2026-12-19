@@ -1,5 +1,6 @@
-# Player Core 2 p. 279. A specific magic shield: a steel shield with the Hardness 13 and 52 Hit Points the errata
-# (Fall 2024) gives it. Not declared: the Petrifying Gaze activation, which casts a spell.
+# Player Core 2 p. 279. A specific magic shield: a steel shield with the Hardness 13 and 52 Hit Points the errata (Fall
+# 2024) gives it. Declared: the Petrifying Gaze activation, which casts petrify at a printed DC against one creature
+# within 30 feet.
 id: medusas-scream
 category: shield
 level: 13
@@ -15,7 +16,21 @@ shield:
   hitPoints: 52
 labels:
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  - visual
+  frequency:
+    period: day
+    count: 1
+  name: Petrifying Gaze
+  casts:
+    spells:
+    - petrify
+    dc: 30
 presentation:
   name: Medusa’s Scream
   slug: medusas-scream

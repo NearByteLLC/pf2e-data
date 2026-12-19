@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 258. An oil item, level 1; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: minor-oil-of-unlife
 category: gear
 level: 1
@@ -15,7 +14,23 @@ labels:
 - magical
 - oil
 - void
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: creature
+    count: 1
+  consumable: true
+  effects:
+  - kind: heal
+    dice:
+      count: 1
+      sides: 8
+    energy: void
+  rangeFeet: 5
 presentation:
   name: Minor Oil of Unlife
   slug: minor-oil-of-unlife

@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 261. A potion item, level 16; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: truesight-potion
 category: gear
 level: 16
@@ -14,7 +13,21 @@ labels:
 - consumable
 - magical
 - potion
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  casts:
+    spells:
+    - truesight
+    rank: 7
+    attack: 25
 presentation:
   name: Truesight Potion
   slug: truesight-potion

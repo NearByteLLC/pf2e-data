@@ -1,6 +1,8 @@
 # generated
 # GM Core p. 296. A worn item, level 10; its traits are carried as labels.
-# Not declared: the Presence activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
+# Not declared: the counteract modifier of +17.
+# Not declared: which the cast does not take.
 id: greater-symbol-of-conflict
 category: gear
 level: 10
@@ -13,7 +15,25 @@ labels:
 - uncommon
 - divine
 - invested
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  name: Presence
+  casts:
+    spells:
+    - bane
+    - bless
+    - divine-wrath
+    - cleanse-affliction
+    rank: 4
+    dc: 27
 presentation:
   name: Greater Symbol of Conflict
   slug: greater-symbol-of-conflict

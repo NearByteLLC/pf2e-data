@@ -25,7 +25,24 @@ staff:
     spells:
     - everlight
     - holy-light
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  effects:
+  - kind: attachLight
+    anchor: target
+    light:
+      brightRadiusFeet: 20
+      magical: true
+  duration:
+    kind: minutes
+    amount: 10
 presentation:
   name: Staff of Illumination
   slug: staff-of-illumination

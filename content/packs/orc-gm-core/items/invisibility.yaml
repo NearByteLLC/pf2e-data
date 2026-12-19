@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 226. A armor property rune.
-# Not declared: the Go Invisible activation, which is carried as text.
 id: invisibility
 category: gear
 level: 8
@@ -16,10 +15,26 @@ rune:
     item: armor
     armorCategories:
     - light
+  activation:
+    cost:
+      kind: actions
+      amount: 1
+    traits:
+    - concentrate
+    target:
+      kind: self
+      count: 1
+    frequency:
+      period: day
+      count: 1
+    name: Go Invisible
+    casts:
+      spells:
+      - invisibility
+      rank: 2
 labels:
 - illusion
 - magical
-undeclaredActivations: 1
 presentation:
   name: Invisibility Rune
   slug: invisibility

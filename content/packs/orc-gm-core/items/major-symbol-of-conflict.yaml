@@ -1,6 +1,10 @@
 # generated
 # GM Core p. 296. A worn item, level 18; its traits are carried as labels.
-# Not declared: the Presence activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
+# Not declared: the counteract modifier of +28.
+# Not declared: which the cast does not take.
+# Not declared: and the 6th-rank summon celestial for a holy user and summon fiend for an unholy one (the list is not
+# conditional on the user).
 id: major-symbol-of-conflict
 category: gear
 level: 18
@@ -13,7 +17,25 @@ labels:
 - uncommon
 - divine
 - invested
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  name: Presence
+  casts:
+    spells:
+    - bane
+    - bless
+    - divine-wrath
+    - cleanse-affliction
+    rank: 6
+    dc: 38
 presentation:
   name: Major Symbol of Conflict
   slug: major-symbol-of-conflict

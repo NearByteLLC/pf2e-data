@@ -1,5 +1,9 @@
-# Player Core 2 p. 308. A staff, level 6; one of the types printed for it. Not declared: its charges, its spell list,
-# and its Cast a Spell activation.
+# Player Core 2 p. 308. A staff, level 6; its spell list is declared as the `staff` member, each type listing the lower
+# types' spells again.
+# Not declared: a spell of its list that the staff may cast only in part (resist energy (electricity only)), which the
+# `staff` member cannot restrict, so it is left out of the declared list.
+# Not declared: the effects its text describes beside the spell list (a bonus or a benefit while it is wielded), which
+# are carried as text.
 id: staff-of-the-tempest
 category: gear
 level: 6
@@ -12,7 +16,18 @@ usage:
 labels:
 - magical
 - staff
-undeclaredActivations: 1
+staff:
+  cantrips:
+  - electric-arc
+  ranks:
+  - rank: 1
+    spells:
+    - hydraulic-push
+    - thunderstrike
+  - rank: 2
+    spells:
+    - mist
+    - thunderstrike
 presentation:
   name: Staff of the Tempest
   slug: staff-of-the-tempest

@@ -1,5 +1,10 @@
-# Player Core 2 p. 308. A staff, level 14; one of the types printed for it. Not declared: its charges, its spell list,
-# and its Cast a Spell activation. The Spring 2026 erratum corrects its Price to 4,000 gp (printed 14,000 gp).
+# Player Core 2 p. 308. A staff, level 14; its spell list is declared as the `staff` member, each type listing the lower
+# types' spells again.
+# Not declared: a spell of its list that the staff may cast only in part (resist energy (electricity only)), which the
+# `staff` member cannot restrict, so it is left out of the declared list.
+# Not declared: the effects its text describes beside the spell list (a bonus or a benefit while it is wielded), which
+# are carried as text.
+# The Spring 2026 erratum corrects its Price to 4,000 gp (printed 14,000 gp).
 id: major-staff-of-the-tempest
 category: gear
 level: 14
@@ -12,7 +17,34 @@ usage:
 labels:
 - magical
 - staff
-undeclaredActivations: 1
+staff:
+  cantrips:
+  - electric-arc
+  ranks:
+  - rank: 1
+    spells:
+    - hydraulic-push
+    - thunderstrike
+  - rank: 2
+    spells:
+    - mist
+    - thunderstrike
+  - rank: 3
+    spells:
+    - lightning-bolt
+    - wall-of-wind
+  - rank: 4
+    spells:
+    - hydraulic-torrent
+    - lightning-bolt
+  - rank: 5
+    spells:
+    - hydraulic-torrent
+    - lightning-storm
+  - rank: 6
+    spells:
+    - chain-lightning
+    - hydraulic-torrent
 presentation:
   name: Major Staff of the Tempest
   slug: major-staff-of-the-tempest
