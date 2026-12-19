@@ -1105,7 +1105,31 @@
           "magical",
           "water"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "hour",
+              "count": 1
+            },
+            "name": "Disperse",
+            "casts": {
+              "spells": [
+                "mist"
+              ]
+            }
+          }
+        ]
       },
       {
         "id": "collar-of-empathy",
@@ -5579,7 +5603,28 @@
           "magical",
           "potion"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "casts": {
+              "spells": [
+                "shrink"
+              ],
+              "rank": 4
+            }
+          }
+        ]
       },
       {
         "id": "greater-skeleton-key",
@@ -7401,7 +7446,33 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "concentrate",
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Inexplicable Patch",
+            "casts": {
+              "spells": [
+                "mending"
+              ],
+              "rank": 3
+            }
+          }
+        ]
       },
       {
         "id": "invisibility-potion",
@@ -11142,7 +11213,43 @@
           "invested",
           "magical"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "name": "Quickening Stomp",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "quickened",
+                "uses": [
+                  "stride"
+                ],
+                "duration": {
+                  "kind": "minutes",
+                  "amount": 1
+                }
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 1
+            }
+          }
+        ]
       },
       {
         "id": "quickstrike",
@@ -11829,7 +11936,27 @@
           "magical",
           "potion"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "casts": {
+              "spells": [
+                "shrink"
+              ]
+            }
+          }
+        ]
       },
       {
         "id": "size-changing",

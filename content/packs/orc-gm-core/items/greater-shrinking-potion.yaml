@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 261. A potion item, level 8; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
+# Not declared: the 1 hour duration and the +2 item bonus to Stealth checks while shrunken.
 id: greater-shrinking-potion
 category: gear
 level: 8
@@ -14,7 +14,20 @@ labels:
 - consumable
 - magical
 - potion
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  casts:
+    spells:
+    - shrink
+    rank: 4
 presentation:
   name: Greater Shrinking Potion
   slug: greater-shrinking-potion

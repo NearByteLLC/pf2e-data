@@ -1,6 +1,7 @@
 # generated
 # GM Core p. 294. A worn item, level 13; its traits are carried as labels.
-# Not declared: the Quickening Stomp activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
+# Not declared: the extra action being usable also to Climb or Swim.
 id: propulsive-boots
 category: gear
 level: 13
@@ -13,7 +14,30 @@ usage:
 labels:
 - invested
 - magical
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  name: Quickening Stomp
+  effects:
+  - kind: applyCondition
+    condition: quickened
+    uses:
+    - stride
+    duration:
+      kind: minutes
+      amount: 1
+  duration:
+    kind: minutes
+    amount: 1
 presentation:
   name: Propulsive Boots
   slug: propulsive-boots
