@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 259. A potion item, level 4; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: oak-potion
 category: gear
 level: 4
@@ -16,6 +15,20 @@ labels:
 - potion
 - primal
 - wood
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  casts:
+    spells:
+    - oaken-resilience
+    rank: 2
 presentation:
   name: Oak Potion
   slug: oak-potion

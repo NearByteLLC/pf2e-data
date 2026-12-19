@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 259. A potion item, level 15; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: greater-potion-of-flying
 category: gear
 level: 15
@@ -14,6 +13,25 @@ labels:
 - consumable
 - magical
 - potion
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  effects:
+  - kind: modify
+    fact: speed
+    key: fly
+    mode: atLeast
+    value: 40
+  duration:
+    kind: hours
+    amount: 1
 presentation:
   name: Greater Potion of Flying
   slug: greater-potion-of-flying

@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 286. A worn item, level 3; its traits are carried as labels.
-# Not declared: the Jangling Dash activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: bracelet-of-dashing
 category: gear
 level: 3
@@ -12,6 +12,26 @@ usage:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - concentrate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  effects:
+  - kind: modify
+    fact: speed
+    type: status
+    value: 10
+  duration:
+    kind: minutes
+    amount: 1
 presentation:
   name: Bracelet of Dashing
   slug: bracelet-of-dashing

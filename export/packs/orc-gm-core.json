@@ -483,6 +483,37 @@
         "labels": [
           "invested",
           "magical"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "type": "status",
+                "value": 10
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 1
+            }
+          }
         ]
       },
       {
@@ -881,6 +912,30 @@
         "labels": [
           "invested",
           "occult"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "casts": {
+              "spells": [
+                "invisibility"
+              ]
+            }
+          }
         ]
       },
       {
@@ -3319,6 +3374,31 @@
         "labels": [
           "invested",
           "occult"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 2
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "casts": {
+              "spells": [
+                "invisibility"
+              ],
+              "rank": 4
+            }
+          }
         ]
       },
       {
@@ -4573,6 +4653,35 @@
           "consumable",
           "magical",
           "potion"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "fly",
+                "mode": "atLeast",
+                "value": 40
+              }
+            ],
+            "duration": {
+              "kind": "hours",
+              "amount": 1
+            }
+          }
         ]
       },
       {
@@ -4609,6 +4718,38 @@
           "consumable",
           "magical",
           "potion"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "swim",
+                "mode": "atLeast",
+                "value": {
+                  "fact": "speed",
+                  "key": "land"
+                }
+              }
+            ],
+            "duration": {
+              "kind": "hours",
+              "amount": 1
+            }
+          }
         ]
       },
       {
@@ -9137,6 +9278,28 @@
           "potion",
           "primal",
           "wood"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "casts": {
+              "spells": [
+                "oaken-resilience"
+              ],
+              "rank": 2
+            }
+          }
         ]
       },
       {
@@ -9172,6 +9335,30 @@
         "labels": [
           "invested",
           "magical"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "frequency": {
+              "period": "day",
+              "count": 1
+            },
+            "casts": {
+              "spells": [
+                "darkvision-spell"
+              ]
+            }
+          }
         ]
       },
       {
@@ -9576,6 +9763,35 @@
           "consumable",
           "magical",
           "potion"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "fly",
+                "mode": "atLeast",
+                "value": 40
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 1
+            }
+          }
         ]
       },
       {
@@ -9612,6 +9828,27 @@
           "consumable",
           "magical",
           "potion"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "casts": {
+              "spells": [
+                "haste"
+              ]
+            }
+          }
         ]
       },
       {
@@ -9649,6 +9886,38 @@
           "consumable",
           "magical",
           "potion"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "modify",
+                "fact": "speed",
+                "key": "swim",
+                "mode": "atLeast",
+                "value": {
+                  "fact": "speed",
+                  "key": "land"
+                }
+              }
+            ],
+            "duration": {
+              "kind": "minutes",
+              "amount": 10
+            }
+          }
         ]
       },
       {
@@ -9704,6 +9973,28 @@
           "consumable",
           "magical",
           "potion"
+        ],
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "casts": {
+              "spells": [
+                "water-breathing"
+              ],
+              "rank": 2
+            }
+          }
         ]
       },
       {

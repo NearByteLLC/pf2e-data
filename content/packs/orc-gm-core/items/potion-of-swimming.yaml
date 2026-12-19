@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 260. A potion item, level 6; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: potion-of-swimming
 category: gear
 level: 6
@@ -14,6 +13,27 @@ labels:
 - consumable
 - magical
 - potion
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  effects:
+  - kind: modify
+    fact: speed
+    key: swim
+    mode: atLeast
+    value:
+      fact: speed
+      key: land
+  duration:
+    kind: minutes
+    amount: 10
 presentation:
   name: Potion of Swimming
   slug: potion-of-swimming
