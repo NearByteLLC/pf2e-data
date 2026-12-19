@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 288. A worn item, level 10; its traits are carried as labels.
-# Not declared: the Leering Mask activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: greater-demon-mask
 category: gear
 level: 10
@@ -13,6 +13,20 @@ usage:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - fear
+    rank: 3
+    dc: 29
 presentation:
   name: Greater Demon Mask
   slug: greater-demon-mask

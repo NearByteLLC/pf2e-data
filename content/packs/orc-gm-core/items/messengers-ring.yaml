@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 292. A worn item, level 9; its traits are carried as labels.
-# Not declared: the Dispatch Messenger activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: messengers-ring
 category: gear
 level: 9
@@ -12,6 +12,18 @@ usage:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: clock
+    minutes: 1
+  traits:
+  - concentrate
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - animal-messenger
 presentation:
   name: Messenger’s Ring
   slug: messengers-ring

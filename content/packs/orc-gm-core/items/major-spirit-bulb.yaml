@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 269. A wondrous consumable item, level 14; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: major-spirit-bulb
 category: gear
 level: 14
@@ -15,6 +14,19 @@ labels:
 - consumable
 - magical
 - plant
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  consumable: true
+  casts:
+    spells:
+    - plant-form
+    - summon-plant-or-fungus
+    rank: 7
 presentation:
   name: Major Spirit Bulb
   slug: major-spirit-bulb

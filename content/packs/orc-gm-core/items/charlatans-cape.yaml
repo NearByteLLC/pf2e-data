@@ -1,6 +1,8 @@
 # generated
 # GM Core p. 286. A worn item, level 10; its traits are carried as labels.
-# Not declared: the Puff of Smoke activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
+# Not declared: the smoke that fills the space the wearer leaves and the space it appears in, concealing anyone within
+# until they leave it or the end of the wearer’s next turn.
 id: charlatans-cape
 category: gear
 level: 10
@@ -14,6 +16,18 @@ labels:
 - uncommon
 - invested
 - magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - translocate
 presentation:
   name: Charlatan’s Cape
   slug: charlatans-cape

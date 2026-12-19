@@ -1,6 +1,7 @@
 # generated
 # GM Core p. 292. A worn item, level 7; its traits are carried as labels.
-# Not declared: the Masquerade activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
+# Not declared: the disguise ending at once if the scarf is removed.
 id: greater-masquerade-scarf
 category: gear
 level: 7
@@ -12,6 +13,19 @@ usage:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  casts:
+    spells:
+    - illusory-disguise
+    rank: 2
 presentation:
   name: Greater Masquerade Scarf
   slug: greater-masquerade-scarf

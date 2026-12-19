@@ -1,7 +1,8 @@
 # generated
 # GM Core p. 294. A worn item, level 14; its traits are carried as labels.
-# Not declared: the Anoint, Bind and Cultivate activations and the effects its text describes, which are carried as
-# text.
+# Not declared: the Bind and Cultivate activations and the effects its text describes, which are carried as text.
+# Not declared: the Bind activation (the one with plant spell, which no loaded pack defines) and the Cultivate
+# activation (a field of life that can be sustained).
 id: greater-primeval-mistletoe
 category: gear
 level: 14
@@ -13,6 +14,20 @@ usage:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  frequency:
+    period: tenMinutes
+    count: 1
+  casts:
+    spells:
+    - runic-weapon
+    - runic-body
+    rank: 6
 presentation:
   name: Greater Primeval Mistletoe
   slug: greater-primeval-mistletoe

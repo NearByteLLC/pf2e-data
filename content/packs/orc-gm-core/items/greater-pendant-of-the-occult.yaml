@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 293. A worn item, level 9; its traits are carried as labels.
-# Not declared: the Dream Message activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: greater-pendant-of-the-occult
 category: gear
 level: 9
@@ -12,6 +12,20 @@ usage:
 labels:
 - invested
 - occult
+activations:
+- cost:
+    kind: clock
+    minutes: 10
+  traits:
+  - concentrate
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - dream-message
+    rank: 4
 presentation:
   name: Greater Pendant of the Occult
   slug: greater-pendant-of-the-occult

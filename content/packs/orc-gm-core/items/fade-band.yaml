@@ -1,7 +1,7 @@
 # generated
 # GM Core p. 264. A talisman item, level 12; its traits are carried as labels.
 # Not declared: its usage, “affixed to armor” (the engine has no affixed usage, so it is carried as held in one hand).
-# Not declared: its activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: fade-band
 category: gear
 level: 12
@@ -16,6 +16,34 @@ labels:
 - illusion
 - magical
 - talisman
+activations:
+- cost:
+    kind: reaction
+  traits:
+  - concentrate
+  trigger:
+    event: attack
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventTarget
+        is: self
+      - kind: eventDegree
+        in:
+        - failure
+        - criticalFailure
+  requirements:
+  - kind: training
+    statistic: stealth
+    rank: trained
+  target:
+    kind: self
+    count: 1
+  casts:
+    spells:
+    - invisibility
+    rank: 2
 presentation:
   name: Fade Band
   slug: fade-band

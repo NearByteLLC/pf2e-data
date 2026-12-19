@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 230. A specific magic armor: leather armor, with the base item's profile and its fundamental runes (armor-potency-1, resilient, greater-slick).
-# Not declared: the Unleash Charge activation, which is carried as text.
 id: electric-eelskin
 category: armor
 level: 10
@@ -22,6 +21,20 @@ armor:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  frequency:
+    period: hour
+    count: 1
+  casts:
+    spells:
+    - thunderstrike
+    rank: 2
+    dc: 29
 presentation:
   name: Electric Eelskin
   slug: electric-eelskin

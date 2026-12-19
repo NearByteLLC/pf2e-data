@@ -1,7 +1,6 @@
 # generated
 # GM Core p. 292. A worn item, level 17; its traits are carried as labels.
-# Not declared: the Dispatch Messenger and Sending activations and the effects its text describes, which are carried as
-# text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: greater-messengers-ring
 category: gear
 level: 17
@@ -13,6 +12,29 @@ usage:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: clock
+    minutes: 1
+  traits:
+  - concentrate
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - animal-messenger
+- cost:
+    kind: actions
+    amount: 3
+  traits:
+  - concentrate
+  frequency:
+    period: hour
+    count: 1
+  casts:
+    spells:
+    - sending
 presentation:
   name: Greater Messenger’s Ring
   slug: greater-messengers-ring

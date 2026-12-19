@@ -2,7 +2,6 @@
 # GM Core p. 230. A specific magic armor: splint mail, with the base item's profile and its fundamental runes (armor-potency-3, greater-resilient, fortification).
 # Its Strength threshold is the base armor’s plus one, because the fortification rune it carries raises the Strength
 # modifier needed to reduce the armor’s penalties by 1 (errata, p. 226); its printed Bulk already counts the rune.
-# Not declared: the Second Chance, Shielding Light activations, which is carried as text.
 id: greater-life-saver-mail
 category: armor
 level: 20
@@ -26,6 +25,38 @@ armor:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: reaction
+  traits:
+  - concentrate
+  trigger:
+    event: death
+    timing: before
+    filter:
+      kind: all
+      requirements:
+      - kind: eventTarget
+        is: self
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - breath-of-life
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  casts:
+    spells:
+    - shield
+    rank: 9
 presentation:
   name: Greater Life-Saver Mail
   slug: greater-life-saver-mail

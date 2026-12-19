@@ -1,6 +1,7 @@
 # generated
 # GM Core p. 243. A specific magic weapon: rapier, with the base item's profile and its fundamental runes (weapon-potency-3, greater-striking, greater-shock).
-# Not declared: the Lightning Stab, Divert Lightning activations, which is carried as text.
+# Not declared: the Divert Lightning activation, which is carried as text.
+# Not declared: the Divert Lightning activation (a melee attack roll against the DC of the electricity effect).
 id: greater-storm-flash
 category: weapon
 level: 18
@@ -28,6 +29,21 @@ traits:
 labels:
 - electricity
 - magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - lightning-bolt
+    rank: 8
+    dc: 38
 presentation:
   name: Greater Storm Flash
   slug: greater-storm-flash

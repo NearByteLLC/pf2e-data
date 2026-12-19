@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 257. An oil item, level 3; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: oil-of-mending
 category: gear
 level: 3
@@ -14,6 +13,17 @@ labels:
 - consumable
 - magical
 - oil
+activations:
+- cost:
+    kind: clock
+    minutes: 1
+  traits:
+  - manipulate
+  consumable: true
+  casts:
+    spells:
+    - mending
+    rank: 2
 presentation:
   name: Oil of Mending
   slug: oil-of-mending

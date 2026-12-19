@@ -1,6 +1,7 @@
 # generated
 # GM Core p. 294. A worn item, level 6; its traits are carried as labels.
-# Not declared: the Anoint and Bind activations and the effects its text describes, which are carried as text.
+# Not declared: the Bind activation and the effects its text describes, which are carried as text.
+# Not declared: the Bind activation (the one with plant spell, which no loaded pack defines).
 id: primeval-mistletoe
 category: gear
 level: 6
@@ -12,6 +13,19 @@ usage:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  frequency:
+    period: tenMinutes
+    count: 1
+  casts:
+    spells:
+    - runic-weapon
+    - runic-body
 presentation:
   name: Primeval Mistletoe
   slug: primeval-mistletoe

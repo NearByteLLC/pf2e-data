@@ -1,6 +1,7 @@
 # generated
 # GM Core p. 292. A worn item, level 2; its traits are carried as labels.
-# Not declared: the Masquerade activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
+# Not declared: the disguise ending at once if the scarf is removed.
 id: masquerade-scarf
 category: gear
 level: 2
@@ -12,6 +13,22 @@ usage:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: clock
+    minutes: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - illusory-disguise
+    rank: 1
 presentation:
   name: Masquerade Scarf
   slug: masquerade-scarf

@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 288. A worn item, level 11; its traits are carried as labels.
-# Not declared: the Prototype activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: greater-crafters-eyepiece
 category: gear
 level: 11
@@ -13,6 +13,19 @@ usage:
 labels:
 - invested
 - magical
+activations:
+- cost:
+    kind: clock
+    minutes: 1
+  traits:
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - creation
+    rank: 5
 presentation:
   name: Greater Crafter’s Eyepiece
   slug: greater-crafters-eyepiece

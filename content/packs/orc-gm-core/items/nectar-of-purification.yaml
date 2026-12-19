@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 257. An oil item, level 1; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: nectar-of-purification
 category: gear
 level: 1
@@ -14,6 +13,17 @@ labels:
 - consumable
 - magical
 - oil
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  consumable: true
+  casts:
+    spells:
+    - cleanse-cuisine
+    rank: 1
 presentation:
   name: Nectar of Purification
   slug: nectar-of-purification

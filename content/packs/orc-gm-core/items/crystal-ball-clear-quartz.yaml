@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 273. A held item, level 14; its traits are carried as labels.
-# Not declared: the Clairvoyance and Scrying activations and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: crystal-ball-clear-quartz
 category: gear
 level: 14
@@ -14,6 +14,32 @@ labels:
 - uncommon
 - magical
 - scrying
+activations:
+- cost:
+    kind: clock
+    minutes: 1
+  traits:
+  - concentrate
+  - manipulate
+  frequency:
+    period: hour
+    count: 1
+  casts:
+    spells:
+    - clairvoyance
+- cost:
+    kind: clock
+    minutes: 10
+  traits:
+  - concentrate
+  - manipulate
+  frequency:
+    period: day
+    count: 2
+  casts:
+    spells:
+    - scrying
+    dc: 33
 presentation:
   name: Crystal Ball (Clear Quartz)
   slug: crystal-ball-clear-quartz

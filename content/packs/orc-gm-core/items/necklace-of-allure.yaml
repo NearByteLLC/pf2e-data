@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 271. An apex item, level 17; its traits are carried as labels.
-# Not declared: the Win Them Over activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: necklace-of-allure
 category: gear
 level: 17
@@ -13,6 +13,20 @@ labels:
 - apex
 - invested
 - magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  frequency:
+    period: hour
+    count: 1
+  casts:
+    spells:
+    - charm
+    rank: 4
+    dc: 38
 presentation:
   name: Necklace of Allure
   slug: necklace-of-allure
