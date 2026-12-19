@@ -1,5 +1,5 @@
-# Player Core p. 341. Carried for spell lists, builds, and its stat-block text: the cast reports `lightning-bolt` to the
-# host, which runs the spell.
+# Player Core p. 341. Electricity damage in a 120-foot line with a basic Reflex save; a heightened casting adds a die of
+# damage per rank. Resolved by the engine, so an item that changes the cast (a wider line, a rider) is applied by it.
 id: lightning-bolt
 rank: 3
 traditions:
@@ -19,12 +19,17 @@ defense:
   kind: reflex
   basic: true
 effects:
-- kind: reportInformation
-  topic: lightning-bolt
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      plus: 1
+    sides: 12
+  damageType: electricity
 presentation:
   name: Lightning Bolt
   slug: lightning-bolt
   description: |-
-    A bolt of lightning strikes outward from your hand, dealing 4d12 electricity damage with a basic Reflex save.
+    A bolt of lightning strikes outward from your hand, dealing {{effects.0.damage|4d12}} electricity damage with a basic Reflex save.
 
     **Heightened (+1)** The damage increases by 1d12.
