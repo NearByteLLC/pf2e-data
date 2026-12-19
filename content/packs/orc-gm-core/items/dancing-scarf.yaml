@@ -1,6 +1,6 @@
-# generated
 # GM Core p. 288. A worn item, level 3; its traits are carried as labels.
-# Not declared: the Swirling Scarf activation and the effects its text describes, which are carried as text.
+# Declared: the Swirling Scarf activation, which makes you concealed until the start of your next turn.
+# Not declared: its requirement that your most recent action was a successful Performance check to dance (the engine records no such check for an action).
 id: dancing-scarf
 category: gear
 level: 3
@@ -14,7 +14,21 @@ labels:
 - invested
 - magical
 - visual
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  name: Swirling Scarf
+  effects:
+  - kind: applyCondition
+    condition: concealed
+    duration:
+      kind: untilStartOfTurn
 presentation:
   name: Dancing Scarf
   slug: dancing-scarf

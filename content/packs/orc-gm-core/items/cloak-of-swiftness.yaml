@@ -1,6 +1,5 @@
-# generated
 # GM Core p. 270. An apex item, level 17; its traits are carried as labels.
-# Not declared: the concealed condition the activation gives for the hour (no pack defines a concealed condition).
+# Declared: the concealed condition for the hour, which the activation applies beside the fly Speed.
 id: cloak-of-swiftness
 category: gear
 level: 17
@@ -33,6 +32,11 @@ activations:
     key: fly
     mode: atLeast
     value: 30
+  - kind: applyCondition
+    condition: concealed
+    duration:
+      kind: hours
+      amount: 1
   duration:
     kind: hours
     amount: 1

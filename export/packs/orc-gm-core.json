@@ -1083,6 +1083,14 @@
                 "key": "fly",
                 "mode": "atLeast",
                 "value": 30
+              },
+              {
+                "kind": "applyCondition",
+                "condition": "concealed",
+                "duration": {
+                  "kind": "hours",
+                  "amount": 1
+                }
               }
             ],
             "duration": {
@@ -1651,7 +1659,31 @@
           "magical",
           "visual"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "actions",
+              "amount": 1
+            },
+            "traits": [
+              "manipulate"
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "name": "Swirling Scarf",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "concealed",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "daredevil-boots",
