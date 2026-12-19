@@ -13407,7 +13407,7 @@
         ]
       },
       {
-        "id": "apprentice-advanced-alchemy-batch",
+        "id": "apprentice-advanced-alchemy-item-1",
         "cost": {
           "kind": "free"
         },
@@ -13429,8 +13429,42 @@
               "alchemical",
               "consumable"
             ],
-            "maximumLevel": 1,
-            "count": 2,
+            "maximumLevel": {
+              "of": "level",
+              "minimum": 0
+            },
+            "expiry": "untilDailyPreparation",
+            "mark": "infused"
+          }
+        ]
+      },
+      {
+        "id": "apprentice-advanced-alchemy-item-2",
+        "cost": {
+          "kind": "free"
+        },
+        "traits": [
+          "alchemist"
+        ],
+        "trigger": {
+          "event": "dailyPreparation",
+          "timing": "after"
+        },
+        "target": {
+          "kind": "self",
+          "count": 1
+        },
+        "effects": [
+          {
+            "kind": "createItem",
+            "labels": [
+              "alchemical",
+              "consumable"
+            ],
+            "maximumLevel": {
+              "of": "level",
+              "minimum": 0
+            },
             "expiry": "untilDailyPreparation",
             "mark": "infused"
           }
@@ -57573,7 +57607,11 @@
         "grants": [
           {
             "kind": "action",
-            "value": "apprentice-advanced-alchemy-batch"
+            "value": "apprentice-advanced-alchemy-item-1"
+          },
+          {
+            "kind": "action",
+            "value": "apprentice-advanced-alchemy-item-2"
           }
         ]
       },

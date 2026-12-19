@@ -1,0 +1,34 @@
+# GM Core p. 84 as the errata rewrites it: an apprentice alchemist can create two alchemical items per day instead of 4 plus
+# the Intelligence modifier, so the apprentice has item 1 of 2, a free action offered at each daily preparation, once the preparation
+# has run, which asks which alchemical consumable to create and makes it as an item that lasts until the next daily preparations
+# (the infused item), as advanced-alchemy-item-1 does. The printed rule gives the apprentice no advanced alchemy level of its
+# own (the unerrata'd text named level 1; the errata removed it), so the item level limit is the character's level, which is 0. It
+# is offered only through the apprentice-advanced-alchemy feature, so it carries no requirement. Not declared: that the item must
+# be one whose formula the character knows (the host checks it; no action reads the formulas a character knows), the toolkit it is
+# made with and the days and raw materials it ignores.
+id: apprentice-advanced-alchemy-item-1
+cost:
+  kind: free
+traits:
+- alchemist
+trigger:
+  event: dailyPreparation
+  timing: after
+target:
+  kind: self
+  count: 1
+effects:
+- kind: createItem
+  labels:
+  - alchemical
+  - consumable
+  maximumLevel:
+    of: level
+    minimum: 0
+  expiry: untilDailyPreparation
+  mark: infused
+presentation:
+  name: 'Apprentice Advanced Alchemy: Item 1'
+  slug: apprentice-advanced-alchemy-item-1
+  description: |-
+    During your daily preparations, you create an alchemical item (item 1 of 2) that can be used over the course of the day. This item has the infused trait and remains potent for 24 hours or until your next daily preparations, whichever comes first.
