@@ -1,22 +1,36 @@
-# generated
 # GM Core p. 264. A talisman item, level 12; its traits are carried as labels.
-# Not declared: its usage, “affixed to armor” (the engine has no affixed usage, so it is carried as held in one hand).
-# Not declared: its activation and the effects its text describes, which are carried as text.
+# Declared: the activation, a fortune effect on the Perception roll for initiative (the roll is made twice and the higher result used).
 id: eye-of-apprehension
 category: gear
 level: 12
 price:
   gold: 400
 bulk: '-'
-usage:
-  kind: held
-  hands: 1
+affixesTo:
+- item: armor
 labels:
 - consumable
 - fortune
 - magical
 - talisman
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: free
+  traits:
+  - concentrate
+  trigger:
+    event: initiative
+    timing: before
+  requirements:
+  - kind: training
+    statistic: perception
+    rank: master
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  effects:
+  - kind: fortune
 presentation:
   name: Eye of Apprehension
   slug: eye-of-apprehension

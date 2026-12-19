@@ -347,10 +347,11 @@
         "price": {
           "gold": 150
         },
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "shield"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -452,10 +453,11 @@
           "gold": 20
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -674,10 +676,11 @@
           "gold": 7
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -1314,10 +1317,11 @@
           "gold": 7
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "divine",
@@ -1674,10 +1678,11 @@
           "gold": 900
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -1824,10 +1829,11 @@
           "gold": 2400
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -1859,10 +1865,11 @@
           "gold": 13
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -1981,10 +1988,11 @@
           "gold": 7
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -2081,10 +2089,11 @@
           "gold": 30
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -2376,10 +2385,11 @@
           "gold": 4500
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "uncommon",
           "consumable",
@@ -2396,10 +2406,11 @@
           "gold": 400
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "uncommon",
           "consumable",
@@ -2440,17 +2451,48 @@
           "gold": 400
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "fortune",
           "magical",
           "talisman"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "free"
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "trigger": {
+              "event": "initiative",
+              "timing": "before"
+            },
+            "requirements": [
+              {
+                "kind": "training",
+                "statistic": "perception",
+                "rank": "master"
+              }
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "fortune"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "eye-of-fortune",
@@ -2495,10 +2537,11 @@
           "gold": 320
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "illusion",
@@ -2561,10 +2604,11 @@
           "gold": 20
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "emotion",
@@ -2631,10 +2675,11 @@
           "gold": 8
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -3147,10 +3192,11 @@
           "gold": 100
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -3216,10 +3262,11 @@
           "gold": 1800
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "illusion",
@@ -3537,10 +3584,11 @@
           "gold": 100
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -4109,10 +4157,11 @@
           "gold": 75
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -4166,10 +4215,11 @@
           "gold": 150
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -4548,10 +4598,11 @@
           "gold": 250
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -5139,10 +5190,11 @@
           "gold": 150
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -7024,10 +7076,11 @@
           "gold": 55
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -7099,10 +7152,11 @@
           "gold": 1500
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -7530,10 +7584,11 @@
           "gold": 50
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -7549,10 +7604,11 @@
           "gold": 175
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -7568,10 +7624,11 @@
           "gold": 6
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -8054,10 +8111,11 @@
           "gold": 10
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -8636,10 +8694,11 @@
           "gold": 1300
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -9729,10 +9788,14 @@
           "gold": 525
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          },
+          {
+            "item": "shield"
+          }
+        ],
         "labels": [
           "uncommon",
           "consumable",
@@ -9780,10 +9843,11 @@
           "gold": 7
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -10154,10 +10218,11 @@
           "gold": 6
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -10209,10 +10274,11 @@
           "gold": 175
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -10228,10 +10294,11 @@
           "gold": 66
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -10576,10 +10643,11 @@
           "gold": 7
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -10857,10 +10925,11 @@
           "gold": 4
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -11130,10 +11199,11 @@
           "gold": 3
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -11607,10 +11677,11 @@
           "gold": 7
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "force",
@@ -11798,10 +11869,11 @@
           "gold": 23
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -12163,10 +12235,11 @@
           "gold": 22
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -12972,10 +13045,11 @@
           "gold": 80
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -13156,10 +13230,11 @@
           "gold": 70
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "shield"
+          }
+        ],
         "labels": [
           "uncommon",
           "consumable",
@@ -13327,10 +13402,11 @@
           "gold": 30
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -13675,10 +13751,11 @@
           "gold": 160
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "illusion",
@@ -13773,10 +13850,11 @@
           "gold": 850
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "weapon"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",
@@ -14636,10 +14714,11 @@
           "gold": 4
         },
         "bulk": "-",
-        "usage": {
-          "kind": "held",
-          "hands": 1
-        },
+        "affixesTo": [
+          {
+            "item": "armor"
+          }
+        ],
         "labels": [
           "consumable",
           "magical",

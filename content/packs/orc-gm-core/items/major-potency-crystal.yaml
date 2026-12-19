@@ -1,7 +1,5 @@
 # generated
 # GM Core p. 266. A talisman item, level 15; its traits are carried as labels.
-# Not declared: its usage, “affixed to a weapon” (the engine has no affixed usage, so it is carried as held in one
-# hand).
 # Not declared: its activation and the effects its text describes, which are carried as text.
 id: major-potency-crystal
 category: gear
@@ -9,9 +7,8 @@ level: 15
 price:
   gold: 1300
 bulk: '-'
-usage:
-  kind: held
-  hands: 1
+affixesTo:
+- item: weapon
 labels:
 - consumable
 - magical

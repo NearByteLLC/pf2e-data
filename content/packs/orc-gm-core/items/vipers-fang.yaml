@@ -1,6 +1,4 @@
 # GM Core p. 267. A talisman item, level 14; its traits are carried as labels.
-# Not declared: its usage, “affixed to a weapon” (the engine has no affixed usage, so it is carried as held in one
-# hand).
 # Not declared: its activation, a reaction Strike against a creature that uses a manipulate or move action, with no multiple attack penalty, that disrupts the action on a critical hit; an item activation is not offered in a movement or action window.
 id: vipers-fang
 category: gear
@@ -8,9 +6,8 @@ level: 14
 price:
   gold: 850
 bulk: '-'
-usage:
-  kind: held
-  hands: 1
+affixesTo:
+- item: weapon
 labels:
 - consumable
 - magical

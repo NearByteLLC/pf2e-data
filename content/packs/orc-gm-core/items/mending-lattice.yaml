@@ -1,7 +1,5 @@
 # generated
 # GM Core p. 266. A talisman item, level 13; its traits are carried as labels.
-# Not declared: its usage, “affixed to a shield or weapon” (the engine has no affixed usage, so it is carried as held in
-# one hand).
 # Not declared: its activation and the effects its text describes, which are carried as text.
 id: mending-lattice
 category: gear
@@ -9,9 +7,9 @@ level: 13
 price:
   gold: 525
 bulk: '-'
-usage:
-  kind: held
-  hands: 1
+affixesTo:
+- item: weapon
+- item: shield
 labels:
 - uncommon
 - consumable

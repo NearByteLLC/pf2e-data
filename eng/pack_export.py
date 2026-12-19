@@ -68,6 +68,7 @@ ITEM_FIELDS = (
     "staff",
     "durability",
     "undeclaredActivations",
+    "affixesTo",
     "access",
 )
 

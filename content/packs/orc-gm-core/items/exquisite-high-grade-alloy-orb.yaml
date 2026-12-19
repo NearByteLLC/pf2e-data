@@ -1,7 +1,7 @@
 # generated
 # GM Core p. 263. A talisman item, level 18; its traits are carried as labels.
-# Not declared: its usage, “affixed to a metal weapon” (the engine has no affixed usage, so it is carried as held in one
-# hand).
+# Not declared: the limit of its usage, “affixed to a metal weapon”, to a metal weapon (the engine declares no material
+# for a weapon type, so any weapon is allowed).
 # Not declared: its activation and the effects its text describes, which are carried as text.
 id: exquisite-high-grade-alloy-orb
 category: gear
@@ -9,9 +9,8 @@ level: 18
 price:
   gold: 4500
 bulk: '-'
-usage:
-  kind: held
-  hands: 1
+affixesTo:
+- item: weapon
 labels:
 - uncommon
 - consumable
