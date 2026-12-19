@@ -15,6 +15,18 @@ weapon:
   damageType: piercing
   group: flail
   rangeIncrementFeet: 10
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
 price:
   gold: 6
 bulk: '1'

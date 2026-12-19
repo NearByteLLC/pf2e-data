@@ -16,6 +16,17 @@ weapon:
     sides: 12
   damageType: slashing
   group: axe
+  criticalSpecialization:
+    group: axe
+    effects:
+    - kind: compareAttack
+      margin: 1
+      secondaryTarget:
+        fromTargetFeet: 5
+        fromSourceFeet: 5
+      effects:
+      - kind: damage
+        weaponDice: 4
   etchedRunes:
   - weapon-potency-1
 traits:

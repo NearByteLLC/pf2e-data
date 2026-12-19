@@ -12,6 +12,18 @@ weapon:
     sides: 6
   damageType: bludgeoning
   group: hammer
+  criticalSpecialization:
+    group: hammer
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
 price:
   gold: 2
 bulk: '1'

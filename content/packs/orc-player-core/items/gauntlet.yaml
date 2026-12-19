@@ -13,6 +13,24 @@ weapon:
     sides: 4
   damageType: bludgeoning
   group: brawling
+  criticalSpecialization:
+    group: brawling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: untilEndOfNextTurn
+      criticalFailure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: untilEndOfNextTurn
 price:
   silver: 2
 bulk: 'L'

@@ -13,6 +13,17 @@ weapon:
   damageType: slashing
   group: axe
   rangeIncrementFeet: 10
+  criticalSpecialization:
+    group: axe
+    effects:
+    - kind: compareAttack
+      margin: 1
+      secondaryTarget:
+        fromTargetFeet: 5
+        fromSourceFeet: 5
+      effects:
+      - kind: damage
+        weaponDice: 4
 price:
   silver: 4
 bulk: 'L'

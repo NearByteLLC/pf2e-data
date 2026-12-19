@@ -12,6 +12,17 @@ weapon:
     sides: 8
   damageType: slashing
   group: axe
+  criticalSpecialization:
+    group: axe
+    effects:
+    - kind: compareAttack
+      margin: 1
+      secondaryTarget:
+        fromTargetFeet: 5
+        fromSourceFeet: 5
+      effects:
+      - kind: damage
+        weaponDice: 4
 price:
   gold: 2
 bulk: '1'

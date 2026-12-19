@@ -11,6 +11,13 @@ weapon:
     sides: 6
   damageType: slashing
   group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
 price:
   gold: 1
 bulk: '1'

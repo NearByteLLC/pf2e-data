@@ -415,6 +415,20 @@
           },
           "damageType": "slashing",
           "group": "knife",
+          "criticalSpecialization": {
+            "group": "knife",
+            "effects": [
+              {
+                "kind": "persistentDamage",
+                "damage": {
+                  "count": 1,
+                  "sides": 6
+                },
+                "damageType": "bleed",
+                "itemBonus": true
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-1",
             "striking"
@@ -713,6 +727,30 @@
           "rangeIncrementFeet": 50,
           "reload": 1,
           "ammunition": "slingBullet",
+          "criticalSpecialization": {
+            "group": "sling",
+            "effects": [
+              {
+                "kind": "requestSave",
+                "defense": "fortitude",
+                "classDc": true,
+                "failure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "stunned",
+                    "value": 1
+                  }
+                ],
+                "criticalFailure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "stunned",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-1",
             "striking"
@@ -763,6 +801,15 @@
           },
           "damageType": "bludgeoning",
           "group": "club",
+          "criticalSpecialization": {
+            "group": "club",
+            "effects": [
+              {
+                "kind": "push",
+                "distanceFeet": 10
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-1",
             "striking"
@@ -2463,6 +2510,19 @@
           "damageType": "piercing",
           "group": "spear",
           "rangeIncrementFeet": 20,
+          "criticalSpecialization": {
+            "group": "spear",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "clumsy",
+                "value": 1,
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-1"
           ]
@@ -3021,6 +3081,18 @@
           },
           "damageType": "piercing",
           "group": "sword",
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-1"
           ]
@@ -5072,6 +5144,18 @@
           },
           "damageType": "slashing",
           "group": "sword",
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-3",
             "greater-striking",
@@ -5854,6 +5938,18 @@
           },
           "damageType": "piercing",
           "group": "sword",
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-3",
             "greater-striking",
@@ -6259,10 +6355,69 @@
               "effects": [
                 {
                   "kind": "applyCondition",
-                  "condition": "offGuard",
+                  "condition": "off-guard",
                   "duration": {
                     "kind": "untilEndOfNextTurn"
                   }
+                }
+              ]
+            },
+            {
+              "group": "club",
+              "effects": [
+                {
+                  "kind": "push",
+                  "distanceFeet": 15
+                }
+              ]
+            },
+            {
+              "group": "hammer",
+              "effects": [
+                {
+                  "kind": "requestSave",
+                  "defense": "fortitude",
+                  "classDc": true,
+                  "failure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "prone"
+                    }
+                  ],
+                  "criticalFailure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "prone"
+                    }
+                  ]
+                },
+                {
+                  "kind": "push",
+                  "distanceFeet": 5
+                }
+              ]
+            },
+            {
+              "group": "pick",
+              "effects": [
+                {
+                  "kind": "damage",
+                  "damageType": "piercing",
+                  "damage": {
+                    "flat": {
+                      "of": "strikeDice",
+                      "times": 4
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "group": "shield",
+              "effects": [
+                {
+                  "kind": "push",
+                  "distanceFeet": 10
                 }
               ]
             }
@@ -6584,6 +6739,19 @@
           },
           "damageType": "piercing",
           "group": "spear",
+          "criticalSpecialization": {
+            "group": "spear",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "clumsy",
+                "value": 1,
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-2",
             "greater-striking",
@@ -10480,6 +10648,25 @@
           },
           "damageType": "slashing",
           "group": "axe",
+          "criticalSpecialization": {
+            "group": "axe",
+            "effects": [
+              {
+                "kind": "compareAttack",
+                "margin": 1,
+                "secondaryTarget": {
+                  "fromTargetFeet": 5,
+                  "fromSourceFeet": 5
+                },
+                "effects": [
+                  {
+                    "kind": "damage",
+                    "weaponDice": 4
+                  }
+                ]
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-1"
           ]
@@ -10719,6 +10906,18 @@
           },
           "damageType": "slashing",
           "group": "sword",
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-2",
             "greater-striking",
@@ -10760,6 +10959,20 @@
           "damageType": "piercing",
           "group": "knife",
           "rangeIncrementFeet": 10,
+          "criticalSpecialization": {
+            "group": "knife",
+            "effects": [
+              {
+                "kind": "persistentDamage",
+                "damage": {
+                  "count": 1,
+                  "sides": 6
+                },
+                "damageType": "bleed",
+                "itemBonus": true
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-1",
             "striking"
@@ -11072,6 +11285,28 @@
           },
           "damageType": "bludgeoning",
           "group": "hammer",
+          "criticalSpecialization": {
+            "group": "hammer",
+            "effects": [
+              {
+                "kind": "requestSave",
+                "defense": "fortitude",
+                "classDc": true,
+                "failure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "prone"
+                  }
+                ],
+                "criticalFailure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "prone"
+                  }
+                ]
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-3",
             "major-striking",
@@ -12035,6 +12270,18 @@
           },
           "damageType": "piercing",
           "group": "sword",
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-2",
             "greater-striking",
@@ -12542,6 +12789,15 @@
           },
           "damageType": "bludgeoning",
           "group": "club",
+          "criticalSpecialization": {
+            "group": "club",
+            "effects": [
+              {
+                "kind": "push",
+                "distanceFeet": 10
+              }
+            ]
+          },
           "etchedRunes": [
             "weapon-potency-1",
             "striking"

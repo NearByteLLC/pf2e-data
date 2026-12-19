@@ -18,6 +18,20 @@ weapon:
   group: sling
   rangeIncrementFeet: 50
   reload: 1
+  criticalSpecialization:
+    group: sling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
 price:
   gold: 5
 bulk: L

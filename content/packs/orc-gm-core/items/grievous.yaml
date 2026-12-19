@@ -1,10 +1,9 @@
 # generated
 # GM Core p. 238. A weapon property rune.
-# Not declared: the extra critical specialization benefit of the axe, bow, brawling, club, crossbow, firearm, flail,
-# hammer, knife, polearm, pick, shield and sling groups (each needs a choice of direction or distance, a second or third
-# creature, a save penalty, an item bonus to a shield, a Speed penalty, a surface the target sticks to, or damage per
-# weapon die, none of which a critical specialization program can state); the declared groups run only for a weapon that
-# has a program of its own for its group, as the engine reads a rune's program.
+# Not declared: the extra critical specialization benefit of the axe (a third creature), bow and crossbow (the surface
+# the missile sticks to), brawling and firearm (a penalty to the save), flail and polearm (a choice of direction), knife
+# (a Speed penalty while the bleed lasts) and sling (a Speed penalty) groups; the declared groups run only for a weapon
+# that has a program of its own for its group, as the engine reads a rune's program.
 id: grievous
 category: gear
 level: 9
@@ -38,9 +37,38 @@ rune:
     durationRounds: 2
     effects:
     - kind: applyCondition
-      condition: offGuard
+      condition: off-guard
       duration:
         kind: untilEndOfNextTurn
+  - group: club
+    effects:
+    - kind: push
+      distanceFeet: 15
+  - group: hammer
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+    - kind: push
+      distanceFeet: 5
+  - group: pick
+    effects:
+    - kind: damage
+      damageType: piercing
+      damage:
+        flat:
+          of: strikeDice
+          times: 4
+  - group: shield
+    effects:
+    - kind: push
+      distanceFeet: 10
 labels:
 - magical
 presentation:

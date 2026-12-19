@@ -13,6 +13,14 @@ weapon:
   damageType: piercing
   group: spear
   rangeIncrementFeet: 20
+  criticalSpecialization:
+    group: spear
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+      duration:
+        kind: untilStartOfTurn
 price:
   silver: 1
 bulk: '1'

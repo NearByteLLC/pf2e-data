@@ -17,6 +17,20 @@ weapon:
   rangeIncrementFeet: 50
   reload: 1
   ammunition: slingBullet
+  criticalSpecialization:
+    group: sling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
 bulk: 'L'
 traits:
 - propulsive

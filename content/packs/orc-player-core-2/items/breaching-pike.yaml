@@ -13,6 +13,14 @@ weapon:
     sides: 6
   damageType: piercing
   group: spear
+  criticalSpecialization:
+    group: spear
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+      duration:
+        kind: untilStartOfTurn
 price:
   gold: 8
 bulk: '1'

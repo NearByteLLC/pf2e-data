@@ -12,6 +12,18 @@ weapon:
     sides: 6
   damageType: bludgeoning
   group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
 price:
   gold: 3
 bulk: '1'

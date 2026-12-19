@@ -16,6 +16,20 @@ weapon:
   knockoutCondition: unconscious
   group: sling
   rangeIncrementFeet: 20
+  criticalSpecialization:
+    group: sling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
 price:
   silver: 5
 bulk: 'L'

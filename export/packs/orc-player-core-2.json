@@ -44,7 +44,26 @@
             "sides": 10
           },
           "damageType": "slashing",
-          "group": "axe"
+          "group": "axe",
+          "criticalSpecialization": {
+            "group": "axe",
+            "effects": [
+              {
+                "kind": "compareAttack",
+                "margin": 1,
+                "secondaryTarget": {
+                  "fromTargetFeet": 5,
+                  "fromSourceFeet": 5
+                },
+                "effects": [
+                  {
+                    "kind": "damage",
+                    "weaponDice": 4
+                  }
+                ]
+              }
+            ]
+          }
         },
         "price": {
           "gold": 1
@@ -316,7 +335,20 @@
             "sides": 6
           },
           "damageType": "piercing",
-          "group": "spear"
+          "group": "spear",
+          "criticalSpecialization": {
+            "group": "spear",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "clumsy",
+                "value": 1,
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          }
         },
         "price": {
           "gold": 8
@@ -497,7 +529,19 @@
             "weapon-potency-2",
             "greater-striking",
             "holy"
-          ]
+          ],
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          }
         },
         "traits": [
           {
@@ -806,7 +850,21 @@
             "sides": 4
           },
           "damageType": "slashing",
-          "group": "knife"
+          "group": "knife",
+          "criticalSpecialization": {
+            "group": "knife",
+            "effects": [
+              {
+                "kind": "persistentDamage",
+                "damage": {
+                  "count": 1,
+                  "sides": 6
+                },
+                "damageType": "bleed",
+                "itemBonus": true
+              }
+            ]
+          }
         },
         "price": {
           "gold": 2
@@ -883,7 +941,16 @@
           },
           "damageType": "bludgeoning",
           "group": "club",
-          "rangeIncrementFeet": 30
+          "rangeIncrementFeet": 30,
+          "criticalSpecialization": {
+            "group": "club",
+            "effects": [
+              {
+                "kind": "push",
+                "distanceFeet": 10
+              }
+            ]
+          }
         },
         "price": {
           "silver": 4
@@ -1194,7 +1261,37 @@
             "sides": 4
           },
           "damageType": "slashing",
-          "group": "brawling"
+          "group": "brawling",
+          "criticalSpecialization": {
+            "group": "brawling",
+            "effects": [
+              {
+                "kind": "requestSave",
+                "defense": "fortitude",
+                "classDc": true,
+                "failure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "slowed",
+                    "value": 1,
+                    "duration": {
+                      "kind": "untilEndOfNextTurn"
+                    }
+                  }
+                ],
+                "criticalFailure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "slowed",
+                    "value": 1,
+                    "duration": {
+                      "kind": "untilEndOfNextTurn"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
         },
         "price": {
           "gold": 4
@@ -1324,7 +1421,29 @@
           },
           "damageType": "piercing",
           "group": "flail",
-          "rangeIncrementFeet": 10
+          "rangeIncrementFeet": 10,
+          "criticalSpecialization": {
+            "group": "flail",
+            "effects": [
+              {
+                "kind": "requestSave",
+                "defense": "reflex",
+                "classDc": true,
+                "failure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "prone"
+                  }
+                ],
+                "criticalFailure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "prone"
+                  }
+                ]
+              }
+            ]
+          }
         },
         "price": {
           "gold": 6
@@ -1384,7 +1503,19 @@
           "etchedRunes": [
             "weapon-potency-2",
             "striking"
-          ]
+          ],
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          }
         },
         "traits": [
           "agile",
@@ -3016,7 +3147,26 @@
           },
           "damageType": "slashing",
           "group": "axe",
-          "rangeIncrementFeet": 10
+          "rangeIncrementFeet": 10,
+          "criticalSpecialization": {
+            "group": "axe",
+            "effects": [
+              {
+                "kind": "compareAttack",
+                "margin": 1,
+                "secondaryTarget": {
+                  "fromTargetFeet": 5,
+                  "fromSourceFeet": 5
+                },
+                "effects": [
+                  {
+                    "kind": "damage",
+                    "weaponDice": 4
+                  }
+                ]
+              }
+            ]
+          }
         },
         "price": {
           "silver": 5
@@ -3246,7 +3396,19 @@
           "etchedRunes": [
             "weapon-potency-1",
             "striking"
-          ]
+          ],
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          }
         },
         "traits": [
           "agile",
@@ -3347,7 +3509,19 @@
             "sides": 8
           },
           "damageType": "slashing",
-          "group": "sword"
+          "group": "sword",
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          }
         },
         "price": {
           "gold": 2
@@ -5125,7 +5299,26 @@
           },
           "damageType": "slashing",
           "group": "axe",
-          "rangeIncrementFeet": 20
+          "rangeIncrementFeet": 20,
+          "criticalSpecialization": {
+            "group": "axe",
+            "effects": [
+              {
+                "kind": "compareAttack",
+                "margin": 1,
+                "secondaryTarget": {
+                  "fromTargetFeet": 5,
+                  "fromSourceFeet": 5
+                },
+                "effects": [
+                  {
+                    "kind": "damage",
+                    "weaponDice": 4
+                  }
+                ]
+              }
+            ]
+          }
         },
         "price": {
           "silver": 6
@@ -6804,7 +6997,21 @@
           "etchedRunes": [
             "weapon-potency-1",
             "striking"
-          ]
+          ],
+          "criticalSpecialization": {
+            "group": "knife",
+            "effects": [
+              {
+                "kind": "persistentDamage",
+                "damage": {
+                  "count": 1,
+                  "sides": 6
+                },
+                "damageType": "bleed",
+                "itemBonus": true
+              }
+            ]
+          }
         },
         "traits": [
           "agile",
@@ -6891,7 +7098,29 @@
             "sides": 12
           },
           "damageType": "bludgeoning",
-          "group": "flail"
+          "group": "flail",
+          "criticalSpecialization": {
+            "group": "flail",
+            "effects": [
+              {
+                "kind": "requestSave",
+                "defense": "reflex",
+                "classDc": true,
+                "failure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "prone"
+                  }
+                ],
+                "criticalFailure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "prone"
+                  }
+                ]
+              }
+            ]
+          }
         },
         "price": {
           "gold": 2
@@ -6937,7 +7166,21 @@
             "weapon-potency-1",
             "striking",
             "ghost-touch"
-          ]
+          ],
+          "criticalSpecialization": {
+            "group": "crossbow",
+            "effects": [
+              {
+                "kind": "persistentDamage",
+                "damage": {
+                  "count": 1,
+                  "sides": 8
+                },
+                "damageType": "bleed",
+                "itemBonus": true
+              }
+            ]
+          }
         },
         "traits": [
           "magical"
@@ -7233,7 +7476,19 @@
             "sides": 6
           },
           "damageType": "slashing",
-          "group": "sword"
+          "group": "sword",
+          "criticalSpecialization": {
+            "group": "sword",
+            "effects": [
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "duration": {
+                  "kind": "untilStartOfTurn"
+                }
+              }
+            ]
+          }
         },
         "price": {
           "gold": 4
@@ -7287,7 +7542,31 @@
           "damageType": "piercing",
           "group": "sling",
           "rangeIncrementFeet": 50,
-          "reload": 1
+          "reload": 1,
+          "criticalSpecialization": {
+            "group": "sling",
+            "effects": [
+              {
+                "kind": "requestSave",
+                "defense": "fortitude",
+                "classDc": true,
+                "failure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "stunned",
+                    "value": 1
+                  }
+                ],
+                "criticalFailure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "stunned",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         },
         "price": {
           "gold": 5
@@ -7354,7 +7633,22 @@
             "sides": 6
           },
           "damageType": "piercing",
-          "group": "pick"
+          "group": "pick",
+          "criticalSpecialization": {
+            "group": "pick",
+            "effects": [
+              {
+                "kind": "damage",
+                "damageType": "piercing",
+                "damage": {
+                  "flat": {
+                    "of": "strikeDice",
+                    "times": 2
+                  }
+                }
+              }
+            ]
+          }
         },
         "price": {
           "gold": 10
@@ -8009,7 +8303,29 @@
             "sides": 6
           },
           "damageType": "slashing",
-          "group": "flail"
+          "group": "flail",
+          "criticalSpecialization": {
+            "group": "flail",
+            "effects": [
+              {
+                "kind": "requestSave",
+                "defense": "reflex",
+                "classDc": true,
+                "failure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "prone"
+                  }
+                ],
+                "criticalFailure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "prone"
+                  }
+                ]
+              }
+            ]
+          }
         },
         "price": {
           "gold": 5

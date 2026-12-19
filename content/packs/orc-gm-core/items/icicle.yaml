@@ -18,6 +18,14 @@ weapon:
     sides: 8
   damageType: piercing
   group: spear
+  criticalSpecialization:
+    group: spear
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+      duration:
+        kind: untilStartOfTurn
   etchedRunes:
   - weapon-potency-2
   - greater-striking
