@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 263. A talisman item, level 14; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: dazing-coil
 category: gear
 level: 14
@@ -13,7 +12,41 @@ labels:
 - consumable
 - magical
 - talisman
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: free
+  traits:
+  - concentrate
+  trigger:
+    event: damageDealt
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventAttack
+        strike: true
+      - kind: eventTargetOffGuard
+        is: true
+  target:
+    kind: creature
+    count: 1
+  consumable: true
+  effects:
+  - kind: requestSave
+    defense: will
+    dc: 31
+    criticalSuccess:
+      noEffect: true
+    success:
+      noEffect: true
+    failure:
+    - kind: applyCondition
+      condition: stunned
+      value: 1
+    criticalFailure:
+    - kind: applyCondition
+      condition: stunned
+      value: 2
 presentation:
   name: Dazing Coil
   slug: dazing-coil

@@ -1744,7 +1744,65 @@
           "magical",
           "talisman"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "free"
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "trigger": {
+              "event": "damageDealt",
+              "timing": "after",
+              "filter": {
+                "kind": "all",
+                "requirements": [
+                  {
+                    "kind": "eventAttack",
+                    "strike": true
+                  },
+                  {
+                    "kind": "eventTargetOffGuard",
+                    "is": true
+                  }
+                ]
+              }
+            },
+            "target": {
+              "kind": "creature",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "requestSave",
+                "defense": "will",
+                "dc": 31,
+                "criticalSuccess": {
+                  "noEffect": true
+                },
+                "success": {
+                  "noEffect": true
+                },
+                "failure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "stunned",
+                    "value": 1
+                  }
+                ],
+                "criticalFailure": [
+                  {
+                    "kind": "applyCondition",
+                    "condition": "stunned",
+                    "value": 2
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "decaying",
@@ -11108,7 +11166,55 @@
           "magical",
           "talisman"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "free"
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "trigger": {
+              "event": "damageDealt",
+              "timing": "after",
+              "filter": {
+                "kind": "all",
+                "requirements": [
+                  {
+                    "kind": "eventAttack",
+                    "strike": true
+                  },
+                  {
+                    "kind": "eventTargetOffGuard",
+                    "is": true
+                  }
+                ]
+              }
+            },
+            "target": {
+              "kind": "creature",
+              "count": 1
+            },
+            "consumable": true,
+            "effects": [
+              {
+                "kind": "persistentDamage",
+                "damage": {
+                  "count": 1,
+                  "sides": 6
+                },
+                "damageType": "bleed"
+              },
+              {
+                "kind": "applyCondition",
+                "condition": "off-guard",
+                "endsWhen": {
+                  "persistentDamageEnds": "bleed"
+                }
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "necklace-of-allure",

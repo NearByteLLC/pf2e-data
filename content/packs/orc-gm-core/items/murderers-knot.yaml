@@ -1,6 +1,7 @@
 # generated
 # GM Core p. 266. A talisman item, level 7; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
+# Not declared: the Twist the Knife alternative.
+# Not declared: a persistent bleed equal to the user's sneak attack damage.
 id: murderers-knot
 category: gear
 level: 7
@@ -13,7 +14,35 @@ labels:
 - consumable
 - magical
 - talisman
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: free
+  traits:
+  - concentrate
+  trigger:
+    event: damageDealt
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventAttack
+        strike: true
+      - kind: eventTargetOffGuard
+        is: true
+  target:
+    kind: creature
+    count: 1
+  consumable: true
+  effects:
+  - kind: persistentDamage
+    damage:
+      count: 1
+      sides: 6
+    damageType: bleed
+  - kind: applyCondition
+    condition: off-guard
+    endsWhen:
+      persistentDamageEnds: bleed
 presentation:
   name: Murderer’s Knot
   slug: murderers-knot
