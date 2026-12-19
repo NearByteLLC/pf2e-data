@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 282. A wand item, level 7; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: wand-of-continuation-2nd-rank
 category: gear
 level: 7
@@ -13,11 +12,31 @@ usage:
 labels:
 - magical
 - wand
+spellItem:
+  kind: wand
+  eligibility:
+    kind: all
+    requirements:
+    - kind: spellCastTime
+      atMost: 2
+    - kind: spellDuration
+      is: present
+      atLeastMinutes: 10
+      atMostMinutes: 60
+  cast:
+    extraActions: 1
+    durationScale:
+    - 3
+    - 2
+  ranks:
+  - rank: 2
+    level: 7
+    price:
+      gold: 360
 durability:
   hardness: 3
   hitPoints: 12
   brokenThreshold: 6
-undeclaredActivations: 1
 presentation:
   name: Wand of Continuation (2nd-Rank Spell)
   slug: wand-of-continuation-2nd-rank

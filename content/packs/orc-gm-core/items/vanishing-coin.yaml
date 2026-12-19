@@ -1,6 +1,6 @@
 # generated
 # GM Core p. 267. A talisman item, level 10; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
+# Not declared: the effects its text describes beside its declared activations, which are carried as text.
 id: vanishing-coin
 category: gear
 level: 10
@@ -14,7 +14,33 @@ labels:
 - illusion
 - magical
 - talisman
-undeclaredActivations: 1
+activations:
+- cost:
+    kind: free
+  traits:
+  - concentrate
+  trigger:
+    event: initiative
+    timing: before
+    filter:
+      kind: eventStatistic
+      in:
+      - stealth
+  requirements:
+  - kind: training
+    statistic: stealth
+    rank: trained
+  target:
+    kind: self
+    count: 1
+  consumable: true
+  casts:
+    spells:
+    - invisibility
+    rank: 2
+    change:
+      duration:
+        kind: untilEndOfNextTurn
 presentation:
   name: Vanishing Coin
   slug: vanishing-coin

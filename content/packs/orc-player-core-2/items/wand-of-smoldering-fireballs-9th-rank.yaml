@@ -1,5 +1,6 @@
-# Player Core 2 p. 309. A wand, level 20; one of the types printed for it. Not declared: its Cast a Spell activation,
-# its once-per-day use and overcharge.
+# Player Core 2 p. 309. A wand, level 20; one of the types printed for it. Declared its Cast a Spell activation, which
+# holds the spell fireball at the rank of the type, and the persistent fire damage each creature that fails its save
+# takes.
 id: wand-of-smoldering-fireballs-9th-rank
 category: gear
 level: 20
@@ -13,7 +14,25 @@ labels:
 - fire
 - magical
 - wand
-undeclaredActivations: 1
+spellItem:
+  kind: wand
+  spell: fireball
+  cast:
+    riders:
+    - degrees:
+      - failure
+      - criticalFailure
+      effects:
+      - damage:
+          count: 4
+          sides: 6
+        damageType: fire
+        kind: persistentDamage
+  ranks:
+  - rank: 9
+    level: 20
+    price:
+      gold: 70000
 presentation:
   name: Wand of Smoldering Fireballs (9th-Rank Spell)
   slug: wand-of-smoldering-fireballs-9th-rank

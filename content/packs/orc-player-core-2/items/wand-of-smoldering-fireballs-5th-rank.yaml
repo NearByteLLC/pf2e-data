@@ -1,5 +1,6 @@
-# Player Core 2 p. 309. A wand, level 12; one of the types printed for it. Not declared: its Cast a Spell activation,
-# its once-per-day use and overcharge.
+# Player Core 2 p. 309. A wand, level 12; one of the types printed for it. Declared its Cast a Spell activation, which
+# holds the spell fireball at the rank of the type, and the persistent fire damage each creature that fails its save
+# takes.
 id: wand-of-smoldering-fireballs-5th-rank
 category: gear
 level: 12
@@ -13,7 +14,25 @@ labels:
 - fire
 - magical
 - wand
-undeclaredActivations: 1
+spellItem:
+  kind: wand
+  spell: fireball
+  cast:
+    riders:
+    - degrees:
+      - failure
+      - criticalFailure
+      effects:
+      - damage:
+          count: 2
+          sides: 6
+        damageType: fire
+        kind: persistentDamage
+  ranks:
+  - rank: 5
+    level: 12
+    price:
+      gold: 2000
 presentation:
   name: Wand of Smoldering Fireballs (5th-Rank Spell)
   slug: wand-of-smoldering-fireballs-5th-rank

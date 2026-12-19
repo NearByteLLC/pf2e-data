@@ -14770,7 +14770,49 @@
           "magical",
           "talisman"
         ],
-        "undeclaredActivations": 1
+        "activations": [
+          {
+            "cost": {
+              "kind": "free"
+            },
+            "traits": [
+              "concentrate"
+            ],
+            "trigger": {
+              "event": "initiative",
+              "timing": "before",
+              "filter": {
+                "kind": "eventStatistic",
+                "in": [
+                  "stealth"
+                ]
+              }
+            },
+            "requirements": [
+              {
+                "kind": "training",
+                "statistic": "stealth",
+                "rank": "trained"
+              }
+            ],
+            "target": {
+              "kind": "self",
+              "count": 1
+            },
+            "consumable": true,
+            "casts": {
+              "spells": [
+                "invisibility"
+              ],
+              "rank": 2,
+              "change": {
+                "duration": {
+                  "kind": "untilEndOfNextTurn"
+                }
+              }
+            }
+          }
+        ]
       },
       {
         "id": "ventriloquists-ring",
@@ -15044,12 +15086,45 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "present",
+                "atLeastMinutes": 10,
+                "atMostMinutes": 60
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "durationScale": [
+              3,
+              2
+            ]
+          },
+          "ranks": [
+            {
+              "rank": 1,
+              "level": 5,
+              "price": {
+                "gold": 160
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-continuation-2nd-rank",
@@ -15067,12 +15142,45 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "present",
+                "atLeastMinutes": 10,
+                "atMostMinutes": 60
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "durationScale": [
+              3,
+              2
+            ]
+          },
+          "ranks": [
+            {
+              "rank": 2,
+              "level": 7,
+              "price": {
+                "gold": 360
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-continuation-3rd-rank",
@@ -15090,12 +15198,45 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "present",
+                "atLeastMinutes": 10,
+                "atMostMinutes": 60
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "durationScale": [
+              3,
+              2
+            ]
+          },
+          "ranks": [
+            {
+              "rank": 3,
+              "level": 9,
+              "price": {
+                "gold": 700
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-continuation-4th-rank",
@@ -15113,12 +15254,45 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "present",
+                "atLeastMinutes": 10,
+                "atMostMinutes": 60
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "durationScale": [
+              3,
+              2
+            ]
+          },
+          "ranks": [
+            {
+              "rank": 4,
+              "level": 11,
+              "price": {
+                "gold": 1400
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-continuation-5th-rank",
@@ -15136,12 +15310,45 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "present",
+                "atLeastMinutes": 10,
+                "atMostMinutes": 60
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "durationScale": [
+              3,
+              2
+            ]
+          },
+          "ranks": [
+            {
+              "rank": 5,
+              "level": 13,
+              "price": {
+                "gold": 3000
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-continuation-6th-rank",
@@ -15159,12 +15366,45 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "present",
+                "atLeastMinutes": 10,
+                "atMostMinutes": 60
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "durationScale": [
+              3,
+              2
+            ]
+          },
+          "ranks": [
+            {
+              "rank": 6,
+              "level": 15,
+              "price": {
+                "gold": 6500
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-continuation-7th-rank",
@@ -15182,12 +15422,45 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "present",
+                "atLeastMinutes": 10,
+                "atMostMinutes": 60
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "durationScale": [
+              3,
+              2
+            ]
+          },
+          "ranks": [
+            {
+              "rank": 7,
+              "level": 17,
+              "price": {
+                "gold": 15000
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-continuation-8th-rank",
@@ -15205,12 +15478,45 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "present",
+                "atLeastMinutes": 10,
+                "atMostMinutes": 60
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "durationScale": [
+              3,
+              2
+            ]
+          },
+          "ranks": [
+            {
+              "rank": 8,
+              "level": 19,
+              "price": {
+                "gold": 40000
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-shardstorm-1st-rank",
@@ -15324,12 +15630,86 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "none"
+              },
+              {
+                "kind": "any",
+                "requirements": [
+                  {
+                    "kind": "spellArea",
+                    "is": "burst"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "cone"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "line"
+                  }
+                ]
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "modification": {
+              "kind": "area",
+              "byShape": [
+                {
+                  "shape": "burst",
+                  "addFeet": 5,
+                  "minimumSizeFeet": 10
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                }
+              ]
+            }
+          },
+          "ranks": [
+            {
+              "rank": 1,
+              "level": 4,
+              "price": {
+                "gold": 100
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-widening-2nd-rank",
@@ -15347,12 +15727,86 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "none"
+              },
+              {
+                "kind": "any",
+                "requirements": [
+                  {
+                    "kind": "spellArea",
+                    "is": "burst"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "cone"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "line"
+                  }
+                ]
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "modification": {
+              "kind": "area",
+              "byShape": [
+                {
+                  "shape": "burst",
+                  "addFeet": 5,
+                  "minimumSizeFeet": 10
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                }
+              ]
+            }
+          },
+          "ranks": [
+            {
+              "rank": 2,
+              "level": 6,
+              "price": {
+                "gold": 250
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-widening-3rd-rank",
@@ -15370,12 +15824,86 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "none"
+              },
+              {
+                "kind": "any",
+                "requirements": [
+                  {
+                    "kind": "spellArea",
+                    "is": "burst"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "cone"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "line"
+                  }
+                ]
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "modification": {
+              "kind": "area",
+              "byShape": [
+                {
+                  "shape": "burst",
+                  "addFeet": 5,
+                  "minimumSizeFeet": 10
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                }
+              ]
+            }
+          },
+          "ranks": [
+            {
+              "rank": 3,
+              "level": 8,
+              "price": {
+                "gold": 500
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-widening-4th-rank",
@@ -15393,12 +15921,86 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "none"
+              },
+              {
+                "kind": "any",
+                "requirements": [
+                  {
+                    "kind": "spellArea",
+                    "is": "burst"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "cone"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "line"
+                  }
+                ]
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "modification": {
+              "kind": "area",
+              "byShape": [
+                {
+                  "shape": "burst",
+                  "addFeet": 5,
+                  "minimumSizeFeet": 10
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                }
+              ]
+            }
+          },
+          "ranks": [
+            {
+              "rank": 4,
+              "level": 10,
+              "price": {
+                "gold": 1000
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-widening-5th-rank",
@@ -15416,12 +16018,86 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "none"
+              },
+              {
+                "kind": "any",
+                "requirements": [
+                  {
+                    "kind": "spellArea",
+                    "is": "burst"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "cone"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "line"
+                  }
+                ]
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "modification": {
+              "kind": "area",
+              "byShape": [
+                {
+                  "shape": "burst",
+                  "addFeet": 5,
+                  "minimumSizeFeet": 10
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                }
+              ]
+            }
+          },
+          "ranks": [
+            {
+              "rank": 5,
+              "level": 12,
+              "price": {
+                "gold": 2000
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-widening-6th-rank",
@@ -15439,12 +16115,86 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "none"
+              },
+              {
+                "kind": "any",
+                "requirements": [
+                  {
+                    "kind": "spellArea",
+                    "is": "burst"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "cone"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "line"
+                  }
+                ]
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "modification": {
+              "kind": "area",
+              "byShape": [
+                {
+                  "shape": "burst",
+                  "addFeet": 5,
+                  "minimumSizeFeet": 10
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                }
+              ]
+            }
+          },
+          "ranks": [
+            {
+              "rank": 6,
+              "level": 14,
+              "price": {
+                "gold": 4500
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-widening-7th-rank",
@@ -15462,12 +16212,86 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "none"
+              },
+              {
+                "kind": "any",
+                "requirements": [
+                  {
+                    "kind": "spellArea",
+                    "is": "burst"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "cone"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "line"
+                  }
+                ]
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "modification": {
+              "kind": "area",
+              "byShape": [
+                {
+                  "shape": "burst",
+                  "addFeet": 5,
+                  "minimumSizeFeet": 10
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                }
+              ]
+            }
+          },
+          "ranks": [
+            {
+              "rank": 7,
+              "level": 16,
+              "price": {
+                "gold": 10000
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-widening-8th-rank",
@@ -15485,12 +16309,86 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "none"
+              },
+              {
+                "kind": "any",
+                "requirements": [
+                  {
+                    "kind": "spellArea",
+                    "is": "burst"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "cone"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "line"
+                  }
+                ]
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "modification": {
+              "kind": "area",
+              "byShape": [
+                {
+                  "shape": "burst",
+                  "addFeet": 5,
+                  "minimumSizeFeet": 10
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                }
+              ]
+            }
+          },
+          "ranks": [
+            {
+              "rank": 8,
+              "level": 18,
+              "price": {
+                "gold": 24000
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wand-of-widening-9th-rank",
@@ -15508,12 +16406,86 @@
           "magical",
           "wand"
         ],
+        "spellItem": {
+          "kind": "wand",
+          "eligibility": {
+            "kind": "all",
+            "requirements": [
+              {
+                "kind": "spellCastTime",
+                "atMost": 2
+              },
+              {
+                "kind": "spellDuration",
+                "is": "none"
+              },
+              {
+                "kind": "any",
+                "requirements": [
+                  {
+                    "kind": "spellArea",
+                    "is": "burst"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "cone"
+                  },
+                  {
+                    "kind": "spellArea",
+                    "is": "line"
+                  }
+                ]
+              }
+            ]
+          },
+          "cast": {
+            "extraActions": 1,
+            "modification": {
+              "kind": "area",
+              "byShape": [
+                {
+                  "shape": "burst",
+                  "addFeet": 5,
+                  "minimumSizeFeet": 10
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "cone",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 5,
+                  "maximumSizeFeet": 15
+                },
+                {
+                  "shape": "line",
+                  "addFeet": 10,
+                  "minimumSizeFeet": 20
+                }
+              ]
+            }
+          },
+          "ranks": [
+            {
+              "rank": 9,
+              "level": 20,
+              "price": {
+                "gold": 70000
+              }
+            }
+          ]
+        },
         "durability": {
           "hardness": 3,
           "hitPoints": 12,
           "brokenThreshold": 6
-        },
-        "undeclaredActivations": 1
+        }
       },
       {
         "id": "wayfinder",

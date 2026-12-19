@@ -1,5 +1,6 @@
-# Player Core 2 p. 309. A wand, level 10; one of the types printed for it. Not declared: its Cast a Spell activation,
-# its once-per-day use and overcharge.
+# Player Core 2 p. 309. A wand, level 10; one of the types printed for it. Declared its Cast a Spell activation, which
+# holds the spell lightning bolt at the rank of the type, with the line twice as wide and the off-guard condition for a
+# round on each creature that fails its save.
 id: wand-of-crackling-lightning-4th-rank
 category: gear
 level: 10
@@ -13,7 +14,26 @@ labels:
 - electricity
 - magical
 - wand
-undeclaredActivations: 1
+spellItem:
+  kind: wand
+  spell: lightning-bolt
+  cast:
+    lineWidthFactor: 2
+    riders:
+    - degrees:
+      - failure
+      - criticalFailure
+      effects:
+      - condition: off-guard
+        duration:
+          amount: 1
+          kind: rounds
+        kind: applyCondition
+  ranks:
+  - rank: 4
+    level: 10
+    price:
+      gold: 1000
 presentation:
   name: Wand of Crackling Lightning (4th-Rank Spell)
   slug: wand-of-crackling-lightning-4th-rank

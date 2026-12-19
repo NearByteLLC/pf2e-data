@@ -1,6 +1,5 @@
 # generated
 # GM Core p. 283. A wand item, level 20; its traits are carried as labels.
-# Not declared: its activation and the effects its text describes, which are carried as text.
 id: wand-of-widening-9th-rank
 category: gear
 level: 20
@@ -13,11 +12,52 @@ usage:
 labels:
 - magical
 - wand
+spellItem:
+  kind: wand
+  eligibility:
+    kind: all
+    requirements:
+    - kind: spellCastTime
+      atMost: 2
+    - kind: spellDuration
+      is: none
+    - kind: any
+      requirements:
+      - kind: spellArea
+        is: burst
+      - kind: spellArea
+        is: cone
+      - kind: spellArea
+        is: line
+  cast:
+    extraActions: 1
+    modification:
+      kind: area
+      byShape:
+      - shape: burst
+        addFeet: 5
+        minimumSizeFeet: 10
+      - shape: cone
+        addFeet: 5
+        maximumSizeFeet: 15
+      - shape: cone
+        addFeet: 10
+        minimumSizeFeet: 20
+      - shape: line
+        addFeet: 5
+        maximumSizeFeet: 15
+      - shape: line
+        addFeet: 10
+        minimumSizeFeet: 20
+  ranks:
+  - rank: 9
+    level: 20
+    price:
+      gold: 70000
 durability:
   hardness: 3
   hitPoints: 12
   brokenThreshold: 6
-undeclaredActivations: 1
 presentation:
   name: Wand of Widening (9th-Rank Spell)
   slug: wand-of-widening-9th-rank
