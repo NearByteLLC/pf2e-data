@@ -9,10 +9,17 @@ engine consumes.
 > errata applied. `orc-player-core-2` is Player Core 2: its eight ancestries, 57 heritages, 24 backgrounds, eight classes with their options,
 > 43 archetypes, 1,012 feats, 158 spells, 13 rituals, familiars, and equipment, with the three errata releases applied.
 > Each pack's `provenance.yaml` records the pages reviewed, what is carried as text, and what is held back.
-> `orc-gm-core` is the part of GM Core a character or a creature uses: the creature types' Recall Knowledge skills, the weapon, armor and
-> shield runes, the specific magic weapons, armor and shields, and the precious materials; Monster Core and Player Core 2 depend on it, so a game that loads either needs `orc-gm-core`
+> `orc-gm-core` is the part of GM Core a character or a creature uses (497 items, 9 creature types, 6 special materials, 8 setting slots): the creature types'
+> Recall Knowledge skills; 72 weapon, armor, shield and property runes (with the investment and reinforcement rules they need); the specific magic weapons, armor
+> and shields; the precious materials; and the Treasure Trove from ammunition to worn items: oils, potions, talismans and other consumables, the scroll and wand
+> templates (one `magic-scroll` and one `magic-wand`, priced by rank as printed, with the errata applied), 43 staves with their spell lists declared, 21 specific
+> wands, and the held, worn, apex and companion items. Activations that the engine can model are declared; the rest stay in the item's text, each item naming the remainder in a
+> `Not declared:` comment. Gems and art objects are one item per printed tier that lists its rows; their printed prices are rolls (such as 1d4×5 sp),
+> which an item's `price` cannot express, so no price is carried. Alchemical items (bombs, elixirs, poisons, tools) are printed in Player Core, Player Core 2 and GM Core alike and are carried once, in
+> the earlier pack; GM Core's level and Price for each were compared with that copy and agree. Artifacts, intelligent items, cursed items and relic gifts (5, 3, 4 and 64) are held: they are
+> story items that need rules the engine does not model. The pack's counts are in its `provenance.yaml`. Monster Core and Player Core 2 depend on it, so a game that loads either needs `orc-gm-core`
 > too (Player Core 2's specific items etch the potency and striking runes that only GM Core prints, and its monk (Metal Strikes, Adamantine Strikes), barbarian (dragon instinct) and
-> Precious Ammunition feats name silver, cold iron and adamantine, whose rows only GM Core prints; the engine refuses the pack without it).
+> Precious Ammunition feats name silver, cold iron and adamantine, whose rows only GM Core prints; the engine refuses the pack without it). It depends on `orc-player-core` for the spells its staves name.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 
 The repository names a game system; it is not affiliated with or endorsed by the publisher of that system.
