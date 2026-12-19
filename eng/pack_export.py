@@ -122,6 +122,7 @@ OPTION_FIELDS = (
     "id",
     "access",
     "accessGrants",
+    "dailyChoices",
     "level",
     "traits",
     "creatureTraits",

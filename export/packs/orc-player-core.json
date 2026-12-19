@@ -45440,6 +45440,41 @@
         "level": 11,
         "traits": [
           "bard"
+        ],
+        "grants": [
+          {
+            "kind": "criticalSpecialization",
+            "value": "bard-weapon-expertise",
+            "where": {
+              "kind": "all",
+              "requirements": [
+                {
+                  "kind": "activeEffect",
+                  "created": true,
+                  "traits": [
+                    "composition"
+                  ]
+                },
+                {
+                  "kind": "any",
+                  "requirements": [
+                    {
+                      "kind": "strikeCategory",
+                      "is": "simple"
+                    },
+                    {
+                      "kind": "strikeCategory",
+                      "is": "martial"
+                    },
+                    {
+                      "kind": "strikeCategory",
+                      "is": "unarmed"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         ]
       },
       {

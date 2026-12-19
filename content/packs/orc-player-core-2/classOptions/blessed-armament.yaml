@@ -1,11 +1,26 @@
 # Player Core 2 p. 89, with the Spring 2025 clarification: the rune the blessing grants does not count toward the
 # weapon's number of property runes, and works even when the weapon already has its maximum. Carried for builds,
-# prerequisites, and its stat-block text. Not declared: the critical specialization effect of the chosen weapon and the
-# temporary property rune, which the character chooses at each daily preparation (a rune is etched into the item's
-# declared content, not granted to a carried instance).
+# prerequisites, and its stat-block text. The weapon (or handwraps of mighty blows) and the rune are a daily choice made
+# at each daily preparation; the weapon gains its critical specialization effect. Not declared: the temporary property
+# rune itself, which the engine records as the choice's answer and a host applies (a rune is etched into an item's
+# declared content, not granted to a carried instance), and handwraps of mighty blows, which the packs carry as text.
 id: blessed-armament
 class: champion
 choice: blessing
+dailyChoices:
+- id: blessed-armament
+  options:
+  - fearsome
+  - ghost-touch
+  - returning
+  - shifting
+  - vitalizing
+grants:
+- kind: criticalSpecialization
+  value: blessed-armament
+  where:
+    kind: strikeWeapon
+    chosen: blessed-armament
 presentation:
   name: Blessed Armament
   slug: blessed-armament

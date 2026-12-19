@@ -1,9 +1,27 @@
-# Player Core p. 99. The proficiency increase is the class's 11th-level row. Not declared: critical specialization
-# while a composition is active; the host applies it.
+# Player Core p. 99. The proficiency increase is the class's 11th-level row. Critical specialization applies to a
+# critical hit with a simple or martial weapon or an unarmed attack while one of the bard's compositions is active.
 id: bard-weapon-expertise
 level: 11
 traits:
 - bard
+grants:
+- kind: criticalSpecialization
+  value: bard-weapon-expertise
+  where:
+    kind: all
+    requirements:
+    - kind: activeEffect
+      created: true
+      traits:
+      - composition
+    - kind: any
+      requirements:
+      - kind: strikeCategory
+        is: simple
+      - kind: strikeCategory
+        is: martial
+      - kind: strikeCategory
+        is: unarmed
 presentation:
   name: Bard Weapon Expertise
   slug: bard-weapon-expertise

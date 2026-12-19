@@ -35189,7 +35189,29 @@
       {
         "id": "blessed-armament",
         "class": "champion",
-        "choice": "blessing"
+        "choice": "blessing",
+        "dailyChoices": [
+          {
+            "id": "blessed-armament",
+            "options": [
+              "fearsome",
+              "ghost-touch",
+              "returning",
+              "shifting",
+              "vitalizing"
+            ]
+          }
+        ],
+        "grants": [
+          {
+            "kind": "criticalSpecialization",
+            "value": "blessed-armament",
+            "where": {
+              "kind": "strikeWeapon",
+              "chosen": "blessed-armament"
+            }
+          }
+        ]
       },
       {
         "id": "blessed-shield",
@@ -56348,6 +56370,13 @@
             ]
           }
         ],
+        "dailyChoices": [
+          {
+            "id": "tengu-practice",
+            "weaponGroup": "sword",
+            "familiarity": true
+          }
+        ],
         "level": 1,
         "traits": [
           "tengu"
@@ -56408,6 +56437,10 @@
                 {
                   "kind": "strikeWeapon",
                   "is": "wakizashi"
+                },
+                {
+                  "kind": "strikeWeapon",
+                  "chosen": "tengu-practice"
                 }
               ]
             }
