@@ -1,9 +1,8 @@
 # generated
 # GM Core p. 238. A weapon property rune.
-# Not declared: the extra critical specialization benefit of the axe (a third creature), bow and crossbow (the surface
-# the missile sticks to), brawling and firearm (a penalty to the save), flail and polearm (a choice of direction), knife
-# (a Speed penalty while the bleed lasts) and sling (a Speed penalty) groups; the declared groups run only for a weapon
-# that has a program of its own for its group, as the engine reads a rune's program.
+# Not declared: the extra critical specialization benefit of the bow and crossbow (the surface the missile sticks to), firearm (a
+# penalty to the save) and knife (a Speed penalty while the bleed lasts) groups; the declared groups run only for a weapon that has a
+# program of its own for its group, as the engine reads a rune's program.
 id: grievous
 category: gear
 level: 9
@@ -44,6 +43,95 @@ rune:
     effects:
     - kind: push
       distanceFeet: 15
+      direction: chosen
+  - group: polearm
+    effects:
+    - kind: move
+      distanceFeet: 10
+      direction: chosen
+  - group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+    - kind: move
+      distanceFeet: 5
+      direction: chosenNotAway
+  - group: axe
+    effects:
+    - kind: compareAttack
+      margin: 1
+      secondaryTarget:
+        fromTargetFeet: 5
+        fromSourceFeet: 5
+      effects:
+      - kind: damage
+        weaponDice: 4
+    - kind: compareAttack
+      margin: 1
+      secondaryTarget:
+        fromTargetFeet: 5
+        fromSourceFeet: 5
+      effects:
+      - kind: damage
+        weaponDice: 4
+  - group: brawling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      circumstanceModifier: -4
+      failure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: untilEndOfNextTurn
+      criticalFailure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: untilEndOfNextTurn
+  - group: sling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      - kind: lasting
+        duration:
+          kind: rounds
+          amount: 1
+        effects:
+        - kind: modify
+          fact: speed
+          key: all
+          type: status
+          value: -10
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      - kind: lasting
+        duration:
+          kind: rounds
+          amount: 1
+        effects:
+        - kind: modify
+          fact: speed
+          key: all
+          type: status
+          value: -10
   - group: hammer
     effects:
     - kind: requestSave
@@ -74,37 +162,52 @@ labels:
 presentation:
   name: Grievous Rune
   slug: grievous
-  description: |-
-    When your attack roll with this weapon is a critical hit and gains the critical specialization effect, you gain an additional benefit depending on the weapon group.
+  description: 'When your attack roll with this weapon is a critical hit and gains the critical specialization effect, you gain an additional benefit depending on the weapon group.
+
 
     **Axe** You can damage a third creature, with the same restrictions.
 
+
     **Bow** The Athletics check to pull the missile free is DC 20.
+
 
     **Brawling** The target takes a –4 circumstance penalty to its save.
 
+
     **Club** You can knock the target up to 15 feet away.
+
 
     **Crossbow** If the target of the critical hit is adjacent to a surface, it gets stuck to that surface by the missile, as the bow critical specialization.
 
+
     **Dart** The base persistent bleed damage increases to 2d6.
+
 
     **Firearm** The target takes a –4 circumstance penalty to its save.
 
+
     **Flail** You move the target 5 feet. You can’t move it away from you, but you can move it in another direction of your choice.
+
 
     **Hammer** You can also knock the target 5 feet away from you.
 
+
     **Knife** The target takes a –5-foot status penalty to its Speed while it has the persistent bleed damage.
+
 
     **Pick** The extra damage from the critical specialization effect increases to 4 per weapon damage die.
 
+
     **Polearm** You can move the target up to 10 feet.
+
 
     **Shield** You can knock the target up to 10 feet away.
 
+
     **Sling** The target also takes a –10-foot status penalty to its Speed for 1 round if it fails the save.
+
 
     **Spear** The clumsy condition lasts for 2 rounds.
 
-    **Sword** The target is off-guard until the end of your next turn.
+
+    **Sword** The target is off-guard until the end of your next turn.'

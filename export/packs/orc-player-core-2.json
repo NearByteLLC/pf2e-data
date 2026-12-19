@@ -433,7 +433,17 @@
             "sides": 10
           },
           "damageType": "piercing",
-          "group": "polearm"
+          "group": "polearm",
+          "criticalSpecialization": {
+            "group": "polearm",
+            "effects": [
+              {
+                "kind": "move",
+                "distanceFeet": 5,
+                "direction": "chosen"
+              }
+            ]
+          }
         },
         "price": {
           "gold": 9
@@ -947,7 +957,8 @@
             "effects": [
               {
                 "kind": "push",
-                "distanceFeet": 10
+                "distanceFeet": 10,
+                "direction": "chosen"
               }
             ]
           }

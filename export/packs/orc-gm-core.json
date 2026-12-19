@@ -807,7 +807,8 @@
             "effects": [
               {
                 "kind": "push",
-                "distanceFeet": 10
+                "distanceFeet": 10,
+                "direction": "chosen"
               }
             ]
           },
@@ -6395,7 +6396,165 @@
               "effects": [
                 {
                   "kind": "push",
-                  "distanceFeet": 15
+                  "distanceFeet": 15,
+                  "direction": "chosen"
+                }
+              ]
+            },
+            {
+              "group": "polearm",
+              "effects": [
+                {
+                  "kind": "move",
+                  "distanceFeet": 10,
+                  "direction": "chosen"
+                }
+              ]
+            },
+            {
+              "group": "flail",
+              "effects": [
+                {
+                  "kind": "requestSave",
+                  "defense": "reflex",
+                  "classDc": true,
+                  "failure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "prone"
+                    }
+                  ],
+                  "criticalFailure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "prone"
+                    }
+                  ]
+                },
+                {
+                  "kind": "move",
+                  "distanceFeet": 5,
+                  "direction": "chosenNotAway"
+                }
+              ]
+            },
+            {
+              "group": "axe",
+              "effects": [
+                {
+                  "kind": "compareAttack",
+                  "margin": 1,
+                  "secondaryTarget": {
+                    "fromTargetFeet": 5,
+                    "fromSourceFeet": 5
+                  },
+                  "effects": [
+                    {
+                      "kind": "damage",
+                      "weaponDice": 4
+                    }
+                  ]
+                },
+                {
+                  "kind": "compareAttack",
+                  "margin": 1,
+                  "secondaryTarget": {
+                    "fromTargetFeet": 5,
+                    "fromSourceFeet": 5
+                  },
+                  "effects": [
+                    {
+                      "kind": "damage",
+                      "weaponDice": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "group": "brawling",
+              "effects": [
+                {
+                  "kind": "requestSave",
+                  "defense": "fortitude",
+                  "classDc": true,
+                  "circumstanceModifier": -4,
+                  "failure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "slowed",
+                      "value": 1,
+                      "duration": {
+                        "kind": "untilEndOfNextTurn"
+                      }
+                    }
+                  ],
+                  "criticalFailure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "slowed",
+                      "value": 1,
+                      "duration": {
+                        "kind": "untilEndOfNextTurn"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "group": "sling",
+              "effects": [
+                {
+                  "kind": "requestSave",
+                  "defense": "fortitude",
+                  "classDc": true,
+                  "failure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "stunned",
+                      "value": 1
+                    },
+                    {
+                      "kind": "lasting",
+                      "duration": {
+                        "kind": "rounds",
+                        "amount": 1
+                      },
+                      "effects": [
+                        {
+                          "kind": "modify",
+                          "fact": "speed",
+                          "key": "all",
+                          "type": "status",
+                          "value": -10
+                        }
+                      ]
+                    }
+                  ],
+                  "criticalFailure": [
+                    {
+                      "kind": "applyCondition",
+                      "condition": "stunned",
+                      "value": 1
+                    },
+                    {
+                      "kind": "lasting",
+                      "duration": {
+                        "kind": "rounds",
+                        "amount": 1
+                      },
+                      "effects": [
+                        {
+                          "kind": "modify",
+                          "fact": "speed",
+                          "key": "all",
+                          "type": "status",
+                          "value": -10
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -12835,7 +12994,8 @@
             "effects": [
               {
                 "kind": "push",
-                "distanceFeet": 10
+                "distanceFeet": 10,
+                "direction": "chosen"
               }
             ]
           },
