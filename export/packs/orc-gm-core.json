@@ -6350,6 +6350,35 @@
           },
           "criticalSpecialization": [
             {
+              "group": "bow",
+              "effects": [
+                {
+                  "kind": "pinToSurface",
+                  "condition": "immobilized",
+                  "escapeDc": 20
+                }
+              ]
+            },
+            {
+              "group": "crossbow",
+              "effects": [
+                {
+                  "kind": "persistentDamage",
+                  "damage": {
+                    "count": 1,
+                    "sides": 8
+                  },
+                  "damageType": "bleed",
+                  "itemBonus": true
+                },
+                {
+                  "kind": "pinToSurface",
+                  "condition": "immobilized",
+                  "escapeDc": 10
+                }
+              ]
+            },
+            {
               "group": "dart",
               "effects": [
                 {
@@ -6894,7 +6923,17 @@
           "etchedRunes": [
             "weapon-potency-2",
             "striking"
-          ]
+          ],
+          "criticalSpecialization": {
+            "group": "bow",
+            "effects": [
+              {
+                "kind": "pinToSurface",
+                "condition": "immobilized",
+                "escapeDc": 10
+              }
+            ]
+          }
         },
         "traits": [
           {

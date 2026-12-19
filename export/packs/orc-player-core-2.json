@@ -1013,7 +1013,17 @@
           "group": "bow",
           "rangeIncrementFeet": 80,
           "reload": 0,
-          "ammunition": "arrow"
+          "ammunition": "arrow",
+          "criticalSpecialization": {
+            "group": "bow",
+            "effects": [
+              {
+                "kind": "pinToSurface",
+                "condition": "immobilized",
+                "escapeDc": 10
+              }
+            ]
+          }
         },
         "price": {
           "gold": 8
