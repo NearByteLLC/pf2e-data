@@ -269,6 +269,7 @@ DEFINITION_FIELDS = {
         "featSlots",
         "attributeBoosts",
         "skillIncreases",
+        "apprentice",
         "spellcasting",
         "classOptions",
         *OPTION_TRAILING_FIELDS,

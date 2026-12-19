@@ -1,0 +1,21 @@
+# GM Core p. 84 (the apprentice option of a level 0 character). An apprentice alchemist has only the advanced alchemy portion of
+# the alchemy class feature, at advanced alchemy level 1, with one batch of infused reagents each day, and can make only infused
+# alchemical items. The batch is the older rules' unit (the book's words for it were not updated): one batch makes two of one
+# alchemical item, so the feature's one action creates two infused alchemical consumables of item level 1 or lower at the daily
+# preparations (ADR 0080: the book leaves the batch undefined; this is the reading of the rules that name it). It makes no
+# versatile vials, no Quick Alchemy and no formula book. Not declared: that each item must be one whose formula the character
+# knows (the host checks it; no action reads the formulas a character knows), the toolkit it is made with and the days and raw
+# materials it ignores. Granted by the alchemist's `apprentice` member, so only a level 0 apprentice holds it; a 1st-level
+# alchemist has the whole alchemy feature.
+id: apprentice-advanced-alchemy
+level: 1
+traits:
+- alchemist
+grants:
+- kind: action
+  value: apprentice-advanced-alchemy-batch
+presentation:
+  name: Apprentice Advanced Alchemy
+  slug: apprentice-advanced-alchemy
+  description: |-
+    An apprentice alchemist gains the advanced alchemy portion of the alchemy class feature. Their advanced alchemy level is 1, and they have one batch of infused reagents each day. They can make only infused alchemical items.

@@ -13407,6 +13407,36 @@
         ]
       },
       {
+        "id": "apprentice-advanced-alchemy-batch",
+        "cost": {
+          "kind": "free"
+        },
+        "traits": [
+          "alchemist"
+        ],
+        "trigger": {
+          "event": "dailyPreparation",
+          "timing": "after"
+        },
+        "target": {
+          "kind": "self",
+          "count": 1
+        },
+        "effects": [
+          {
+            "kind": "createItem",
+            "labels": [
+              "alchemical",
+              "consumable"
+            ],
+            "maximumLevel": 1,
+            "count": 2,
+            "expiry": "untilDailyPreparation",
+            "mark": "infused"
+          }
+        ]
+      },
+      {
         "id": "battledancer-exemplary-finisher",
         "cost": {
           "kind": "free"
@@ -30254,7 +30284,12 @@
             "name": "researchField",
             "level": 1
           }
-        ]
+        ],
+        "apprentice": {
+          "features": [
+            "apprentice-advanced-alchemy"
+          ]
+        }
       },
       {
         "id": "barbarian",
@@ -30971,6 +31006,12 @@
               "rank": "master"
             }
           ]
+        },
+        "apprentice": {
+          "features": [
+            "apprentice-champion-training"
+          ],
+          "defaultPackage": false
         }
       },
       {
@@ -31609,7 +31650,12 @@
             "name": "thirdPathToPerfection",
             "level": 15
           }
-        ]
+        ],
+        "apprentice": {
+          "features": [
+            "powerful-fist"
+          ]
+        }
       },
       {
         "id": "oracle",
@@ -57517,6 +57563,36 @@
             "versatile-vial"
           ]
         }
+      },
+      {
+        "id": "apprentice-advanced-alchemy",
+        "level": 1,
+        "traits": [
+          "alchemist"
+        ],
+        "grants": [
+          {
+            "kind": "action",
+            "value": "apprentice-advanced-alchemy-batch"
+          }
+        ]
+      },
+      {
+        "id": "apprentice-champion-training",
+        "level": 1,
+        "traits": [
+          "champion"
+        ],
+        "grants": [
+          {
+            "kind": "proficiency",
+            "value": "light"
+          },
+          {
+            "kind": "proficiency",
+            "value": "simple"
+          }
+        ]
       },
       {
         "id": "assured-evasion",
