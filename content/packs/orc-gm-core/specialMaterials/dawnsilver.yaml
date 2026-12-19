@@ -4,8 +4,8 @@
 # Which items each application takes is the pack’s reading of the printed rule that metal weapons, armor and shields are
 # made of metal and wooden ones of duskwood, and the GM is the final arbiter (p. 252); the object application lists the
 # Player Core gear that is plausibly made of the material.
-# Not declared: its being treated as silver against a creature’s weakness to silver, and the Bulk reduction of 1 (the
-# engine does not reduce Bulk for a material).
+# Not declared: the shield bash being a silver weapon when the shield is dawnsilver (the shield bash is a weapon of its
+# own with no link to the shield held).
 id: dawnsilver
 appliesTo:
 - gear
@@ -15,18 +15,22 @@ appliesTo:
 labels:
 - uncommon
 - precious
+treatedAs:
+- silver
 grades:
 - grade: standard
-  facts: &id001
+  facts:
   - kind: strengthThresholdReduction
     amount: 1
   - kind: speedPenaltyReduction
     amount: 5
+  - kind: bulkReduction
+    amount: 1
   object:
     level: 8
     pricePerBulk:
       gold: 350
-    items: &id002
+    items: &id001
     - caltrops
     - chain
     - crowbar
@@ -60,21 +64,21 @@ grades:
       gold: 1600
     pricePerBulk:
       gold: 160
-    groups: &id003
+    groups: &id002
     - chain
     - composite
     - plate
     hardness: 9
     hitPoints: 36
   shields:
-  - items: &id004
+  - items: &id003
     - buckler
     level: 8
     price:
       gold: 400
     hardness: 3
     hitPoints: 12
-  - items: &id005
+  - items: &id004
     - wooden-shield
     - steel-shield
     level: 8
@@ -83,12 +87,18 @@ grades:
     hardness: 5
     hitPoints: 20
 - grade: high
-  facts: *id001
+  facts:
+  - kind: strengthThresholdReduction
+    amount: 1
+  - kind: speedPenaltyReduction
+    amount: 5
+  - kind: bulkReduction
+    amount: 1
   object:
     level: 16
     pricePerBulk:
       gold: 6000
-    items: *id002
+    items: *id001
   weapon:
     level: 17
     price:
@@ -101,17 +111,17 @@ grades:
       gold: 32000
     pricePerBulk:
       gold: 3200
-    groups: *id003
+    groups: *id002
     hardness: 12
     hitPoints: 48
   shields:
-  - items: *id004
+  - items: *id003
     level: 16
     price:
       gold: 8000
     hardness: 6
     hitPoints: 24
-  - items: *id005
+  - items: *id004
     level: 16
     price:
       gold: 8800

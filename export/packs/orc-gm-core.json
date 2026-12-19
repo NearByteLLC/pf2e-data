@@ -11348,6 +11348,12 @@
         "grades": [
           {
             "grade": "standard",
+            "facts": [
+              {
+                "kind": "halveObjectHardness",
+                "amount": 10
+              }
+            ],
             "object": {
               "level": 8,
               "pricePerBulk": {
@@ -11430,6 +11436,12 @@
           },
           {
             "grade": "high",
+            "facts": [
+              {
+                "kind": "halveObjectHardness",
+                "amount": 13
+              }
+            ],
             "object": {
               "level": 16,
               "pricePerBulk": {
@@ -11784,6 +11796,9 @@
           "uncommon",
           "precious"
         ],
+        "treatedAs": [
+          "silver"
+        ],
         "grades": [
           {
             "grade": "standard",
@@ -11795,6 +11810,10 @@
               {
                 "kind": "speedPenaltyReduction",
                 "amount": 5
+              },
+              {
+                "kind": "bulkReduction",
+                "amount": 1
               }
             ],
             "object": {
@@ -11887,6 +11906,10 @@
               {
                 "kind": "speedPenaltyReduction",
                 "amount": 5
+              },
+              {
+                "kind": "bulkReduction",
+                "amount": 1
               }
             ],
             "object": {
@@ -11994,6 +12017,10 @@
               {
                 "kind": "speedPenaltyReduction",
                 "amount": 5
+              },
+              {
+                "kind": "bulkReduction",
+                "amount": 1
               }
             ],
             "object": {
@@ -12085,6 +12112,10 @@
               {
                 "kind": "speedPenaltyReduction",
                 "amount": 5
+              },
+              {
+                "kind": "bulkReduction",
+                "amount": 1
               }
             ],
             "object": {
@@ -12183,6 +12214,12 @@
         "grades": [
           {
             "grade": "high",
+            "facts": [
+              {
+                "kind": "extraPropertyRunes",
+                "amount": 1
+              }
+            ],
             "object": {
               "level": 17,
               "pricePerBulk": {
@@ -12235,7 +12272,19 @@
                 "plate"
               ],
               "hardness": 18,
-              "hitPoints": 72
+              "hitPoints": 72,
+              "trigger": {
+                "event": "initiative",
+                "timing": "before"
+              },
+              "effects": [
+                {
+                  "kind": "modify",
+                  "fact": "check",
+                  "type": "circumstance",
+                  "value": 1
+                }
+              ]
             },
             "shields": [
               {

@@ -4,9 +4,10 @@
 # Which items each application takes is the pack’s reading of the printed rule that metal weapons, armor and shields are
 # made of metal and wooden ones of duskwood, and the GM is the final arbiter (p. 252); the object application lists the
 # Player Core gear that is plausibly made of the material.
-# Not declared: the four property runes an orichalcum weapon or armor holds in place of three, the +1 circumstance bonus
-# to initiative rolls its armor gives, the weapon’s half-price quickstrike rune, and the repair and survival rules for
-# the item and its shields.
+# Not declared: the weapon’s half-price quickstrike rune (a price that depends on the item’s material), the shield that
+# is left with 1 Hit Point and broken the first time each day it would be destroyed, and the item that repairs itself
+# completely 24 hours after taking damage that did not destroy it (an item’s state has no per-day flag and no damage
+# time).
 id: orichalcum
 appliesTo:
 - gear
@@ -18,6 +19,9 @@ labels:
 - precious
 grades:
 - grade: high
+  facts:
+  - kind: extraPropertyRunes
+    amount: 1
   object:
     level: 17
     pricePerBulk:
@@ -62,6 +66,14 @@ grades:
     - plate
     hardness: 18
     hitPoints: 72
+    trigger:
+      event: initiative
+      timing: before
+    effects:
+    - kind: modify
+      fact: check
+      type: circumstance
+      value: 1
   shields:
   - items:
     - buckler

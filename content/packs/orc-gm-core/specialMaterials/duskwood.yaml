@@ -4,7 +4,6 @@
 # Which items each application takes is the pack’s reading of the printed rule that metal weapons, armor and shields are
 # made of metal and wooden ones of duskwood, and the GM is the final arbiter (p. 252); the object application lists the
 # Player Core gear that is plausibly made of the material.
-# Not declared: the Bulk reduction of 1 (the engine does not reduce Bulk for a material).
 id: duskwood
 appliesTo:
 - gear
@@ -16,16 +15,18 @@ labels:
 - precious
 grades:
 - grade: standard
-  facts: &id001
+  facts:
   - kind: strengthThresholdReduction
     amount: 1
   - kind: speedPenaltyReduction
     amount: 5
+  - kind: bulkReduction
+    amount: 1
   object:
     level: 8
     pricePerBulk:
       gold: 350
-    items: &id002
+    items: &id001
     - cane
     - chest
     - crutch
@@ -38,7 +39,7 @@ grades:
       gold: 1400
     pricePerBulk:
       gold: 140
-    groups: &id003
+    groups: &id002
     - bow
     - club
     - crossbow
@@ -48,19 +49,19 @@ grades:
       gold: 1600
     pricePerBulk:
       gold: 160
-    groups: &id004
+    groups: &id003
     - wood
     hardness: 7
     hitPoints: 28
   shields:
-  - items: &id005
+  - items: &id004
     - buckler
     level: 8
     price:
       gold: 400
     hardness: 3
     hitPoints: 12
-  - items: &id006
+  - items: &id005
     - wooden-shield
     - steel-shield
     level: 8
@@ -68,7 +69,7 @@ grades:
       gold: 440
     hardness: 5
     hitPoints: 20
-  - items: &id007
+  - items: &id006
     - tower-shield
     level: 8
     price:
@@ -76,42 +77,48 @@ grades:
     hardness: 5
     hitPoints: 20
 - grade: high
-  facts: *id001
+  facts:
+  - kind: strengthThresholdReduction
+    amount: 1
+  - kind: speedPenaltyReduction
+    amount: 5
+  - kind: bulkReduction
+    amount: 1
   object:
     level: 16
     pricePerBulk:
       gold: 6000
-    items: *id002
+    items: *id001
   weapon:
     level: 17
     price:
       gold: 13500
     pricePerBulk:
       gold: 1350
-    groups: *id003
+    groups: *id002
   armor:
     level: 19
     price:
       gold: 32000
     pricePerBulk:
       gold: 3200
-    groups: *id004
+    groups: *id003
     hardness: 10
     hitPoints: 40
   shields:
-  - items: *id005
+  - items: *id004
     level: 16
     price:
       gold: 8000
     hardness: 6
     hitPoints: 24
-  - items: *id006
+  - items: *id005
     level: 16
     price:
       gold: 8800
     hardness: 8
     hitPoints: 32
-  - items: *id007
+  - items: *id006
     level: 16
     price:
       gold: 11200

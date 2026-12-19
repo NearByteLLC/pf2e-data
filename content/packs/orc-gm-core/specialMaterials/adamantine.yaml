@@ -5,8 +5,8 @@
 # Which items each application takes is the pack’s reading of the printed rule that metal weapons, armor and shields are
 # made of metal and wooden ones of duskwood, and the GM is the final arbiter (p. 252); the object application lists the
 # Player Core gear that is plausibly made of the material.
-# Not declared: the weapon rule that an object it hits has half as much Hardness as usual unless the object’s Hardness
-# is greater than the weapon’s (the engine ignores a flat amount of Hardness, not a half).
+# Not declared: the shield bash being an adamantine weapon when the shield is adamantine (the shield bash is a weapon of
+# its own with no link to the shield held).
 id: adamantine
 appliesTo:
 - gear
@@ -18,6 +18,9 @@ labels:
 - precious
 grades:
 - grade: standard
+  facts:
+  - kind: halveObjectHardness
+    amount: 10
   object:
     level: 8
     pricePerBulk:
@@ -79,6 +82,9 @@ grades:
     hardness: 10
     hitPoints: 40
 - grade: high
+  facts:
+  - kind: halveObjectHardness
+    amount: 13
   object:
     level: 16
     pricePerBulk:

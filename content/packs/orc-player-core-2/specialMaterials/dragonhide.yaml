@@ -8,8 +8,9 @@
 # Player Core gear whose make is leather or hide (saddlebags, tack, a waterskin, a parrying scabbard and cold-weather
 # clothing of furs and hides), not a backpack, a book or other gear; a GM may allow others. Each item is immune to the
 # damage type of its dragon's tradition (ADR 0383): force (arcane), spirit (divine), mental (occult) or poison (primal),
-# chosen for the item. Not declared: the armor's circumstance bonus against that type, and the thin items' Hardness and
-# Hit Points, which the engine keeps for no item it makes; they are in the text. Dragonhide reduces no Bulk.
+# chosen for the item. The armor gives its wearer a +1 circumstance bonus to AC and saves against that type (declared as the
+# fact immuneTypeDefenseBonus). Not declared: the thin items' Hardness and Hit Points, which the engine keeps for no item it
+# makes; they are in the text. Dragonhide reduces no Bulk.
 id: dragonhide
 appliesTo:
 - gear
@@ -26,6 +27,9 @@ immunity:
   - poison
 grades:
 - grade: standard
+  facts:
+  - kind: immuneTypeDefenseBonus
+    amount: 1
   object:
     level: 8
     pricePerBulk:
@@ -64,6 +68,9 @@ grades:
     hardness: 4
     hitPoints: 16
 - grade: high
+  facts:
+  - kind: immuneTypeDefenseBonus
+    amount: 1
   object:
     level: 16
     pricePerBulk:
@@ -125,3 +132,5 @@ presentation:
     | Standard items, high-grade | 11 | 44 | 22 |
 
     Materials with the precious trait can be substituted for base materials. You can make leather, hide, or any armor usually made out of plates (such as breastplate, half plate, and full plate) from dragonhide. Because armor’s Bulk is reduced when the armor is worn, use its carried Bulk when determining its material Price. You can make bucklers and most shields (except tower shields) out of dragonhide.
+
+    **Armor** Dragonhide armor is immune to one damage type based on the type of dragon it’s made from (as listed in the table above). Wearing armor made from dragonhide also grants you a +1 circumstance bonus to your AC and saving throws against attacks and spells that deal the corresponding damage type.
