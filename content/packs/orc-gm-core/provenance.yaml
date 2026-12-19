@@ -1,18 +1,24 @@
 # Pathfinder GM Core, the parts a character or a creature uses: the creature types' Recall Knowledge skills (p. 54), the weapon, armor and
-# shield runes and the specific magic weapons, armor and shields of Armor & Armaments (pp. 224-243, bought items only), and the precious
-# materials (pp. 252-254). The materials' rows were checked against Archives of Nethys' Remaster pages (2026-12-18) and matched. Page numbers are printed book pages; the PDF page is one more. The book's errata (Spring 2026) is applied.
+# shield runes and the specific magic weapons, armor and shields of Armor & Armaments (pp. 224-243, bought items only), the precious
+# materials (pp. 252-254), and the rest of the Treasure Trove (pp. 255-299: ammunition, oils, potions, the scroll and wand templates, talismans, wondrous consumables, apex, companion, held, worn items, staves, gems and art objects). The materials' rows were checked against Archives of Nethys' Remaster pages (2026-12-18) and matched. Page numbers are printed book pages; the PDF page is one more. The book's errata (Spring 2026) is applied.
 role: orc
 source: Pathfinder GM Core (Second Edition, first printing 2023)
 pagesReviewed:
   - "54"
   - "224-243"
+  - "244-251"
   - "252-254"
+  - "255-299"
+  - "300-319"
 categoriesExcluded:
   - "chapters of game-mastering advice, adventure and encounter building, subsystems, variant rules and settings (Chapters 1-3, 5-6); nothing there is a stat block"
-  - "held, not carried: held artifacts, intelligent items, cursed items and relics (Chapter 3 and Armor & Armaments' sections for them)"
+  - "held, not carried (the engine has no model for a unique item with a quest, a mind of its own, a curse or a gift of its own; reviewed on pp. 300-319): 5 artifacts, 3 intelligent items, 4 cursed items (and the 7 curses beside them) and 64 relic gifts"
+  - "alchemical items (bombs, elixirs, poisons, tools; pp. 244-251): each is printed in Player Core or Player Core 2 and is carried once, in the earlier pack (orc-player-core, then orc-player-core-2), so none is repeated here"
+  - "gems and art objects (pp. 298-299): each tier is one item that lists its rows in its text; the printed price is a roll (such as 1d4×5 sp), which the engine cannot declare, so no price is carried"
+  - "the Treasure Table (pp. 320-325): a table for building hoards, not an item"
   - "variant rules (pp. 83-85): automatic bonus progression and proficiency without level are engine settings that a pack declares nothing for; the class-specific apprentice data (p. 84) is carried in orc-player-core-2 (the alchemist, monk and champion `apprentice` members and their features), not here"
   - "carried with the engine's shield and investment rules: the six reinforcing runes have a `reinforcement` profile, and the forge warden, lodestone shield and indestructible shield etch one (the last the major rune, whose maxima are the Hardness 17 and 136 Hit Points it prints); every rune declares its printed `usage`; the items printed with the invested trait carry the label; Player Core's Incredible Investiture declares the `investmentLimit` modification (edited in orc-player-core with this pack)"
-  - "not carried as definitions: the generic Magic Armor and Magic Weapon quick-reference blocks and the armor, shield and weapon precious-material entries (they are the rows of each material), and Alchemy, Momentary Magic and Trappings of Power"
+  - "not carried as definitions: the generic Magic Armor and Magic Weapon quick-reference blocks and the armor, shield and weapon precious-material entries (they are the rows of each material), the scroll and wand examples (Scroll of Illusory Disguise and Wand of Heal) and the Affix a Talisman activity"
   - "carried as text for the host: the rule the engine has no member for. Each such definition names the remainder in a `Not declared:` comment (the activations, each rune's critical effects and the limits on what a rune is etched onto)"
   - "host-supplied: the setting names carried as slots (eng/setting-terms.yaml); the region where duskwood is found is not carried"
   - setting lore, places, organizations, and other proper nouns
@@ -25,7 +31,7 @@ allowedDefinitionKinds:
   - specialMaterials
 expectedCounts:
   actors: 0
-  items: 114
+  items: 497
   actions: 0
   ancestries: 0
   heritages: 0
@@ -49,4 +55,4 @@ expectedCounts:
   creatureTraits: 0
   creatureTypes: 9
   specialMaterials: 6
-  settingSlots: 1
+  settingSlots: 8

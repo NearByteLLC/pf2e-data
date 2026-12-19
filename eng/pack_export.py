@@ -63,6 +63,8 @@ ITEM_FIELDS = (
     "ruleExceptions",
     "companionUse",
     "light",
+    "spellItem",
+    "staff",
     "access",
 )
 

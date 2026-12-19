@@ -1,0 +1,50 @@
+# generated
+# GM Core p. 280. A staff, level 10; its spell list is declared as the `staff` member, each type listing the lower types' spells again.
+# Not declared: the effects its text describes beside the spell list (a bonus or a benefit while it is wielded), which
+# are carried as text.
+id: greater-staff-of-protection
+category: gear
+level: 10
+price:
+  gold: 900
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+labels:
+- magical
+- staff
+staff:
+  cantrips:
+  - shield
+  ranks:
+  - rank: 1
+    spells:
+    - alarm
+    - mystic-armor
+  - rank: 2
+    spells:
+    - dispel-magic
+    - environmental-endurance
+    - resist-energy
+  - rank: 3
+    spells:
+    - alarm
+    - safe-passage
+  - rank: 4
+    spells:
+    - dispel-magic
+    - mystic-armor
+    - resist-energy
+presentation:
+  name: Greater Staff of Protection
+  slug: greater-staff-of-protection
+  description: |-
+    This wooden staff is remarkably sturdy and unyielding. While wielding the staff, you gain a +1 circumstance bonus to your DC to avoid being shoved or tripped.
+
+    **Activate** Cast a Spell; **Effect** You expend a number of charges from the staff to cast a spell from its list.
+
+    - **3rd** *alarm, safe passage*
+    - **4th** *dispel magic*, *mystic armor*, *resist energy*
+
+    **Craft Requirements** Supply one casting of all listed ranks of all listed spells.

@@ -1,0 +1,36 @@
+# generated
+# GM Core p. 297. A worn item, level 2; its traits are carried as labels.
+# Organization slot `exploration-society` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the Light activation and the effects its text describes, which are carried as text.
+id: wayfinder
+category: gear
+level: 2
+price:
+  gold: 28
+bulk: '-'
+usage:
+  kind: worn
+labels:
+- uncommon
+- invested
+- magical
+access:
+- slot:
+    id: exploration-society
+  tie: member
+presentation:
+  name: Wayfinder
+  slug: wayfinder
+  slots:
+    explorationSociety:
+      id: exploration-society
+  description: |-
+    **Access** member of {{slot:explorationSociety}}
+
+    This compact compass repurposes ancient technology to draw fantastic powers from the mysterious magical items called *aeon stones*. It serves as a badge of office for agents of {{slot:explorationSociety}} and as a status symbol among adventurers of any stripe. A *wayfinder* functions as a compass.
+
+    An indentation in the middle of the *wayfinder* can hold a single *aeon stone*. Placing an *aeon stone* in this indentation provides you all the benefits of having the *aeon stone* orbiting your head, but it protects the stone from being noticed or stolen as easily. You invest a *wayfinder* and the *aeon stone* within it simultaneously, and they count as only one item toward your investiture limit. An invested *aeon stone* slotted in a *wayfinder* also grants its resonant power.
+
+    If you have more than one *wayfinder* with an invested *aeon stone* on your person at a given time, destructive interference from their resonance prevents you from gaining benefits from any of them. You can still benefit from additional *aeon stones* orbiting your head, just not in *wayfinders*.
+
+    **Activate—Light** [one-action] (concentrate) **Effect** The *wayfinder* is targeted by a 1st-rank *light* spell.

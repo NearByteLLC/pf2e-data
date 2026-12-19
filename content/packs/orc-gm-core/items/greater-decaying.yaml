@@ -2,8 +2,6 @@
 # GM Core p. 237. A weapon property rune.
 # Not declared: the persistent void damage on a critical hit (to the target, or to a raised shield), that the damage
 # harms objects and constructs, and the greater rune's void resistance and immunity bypass.
-# Not declared: that the grades of this rune replace one another on an item, at the difference in price: the engine
-# knows each grade only as a rune of its own, so an item can carry two of them.
 id: greater-decaying
 category: gear
 level: 15
@@ -13,6 +11,8 @@ usage:
   kind: worn
 rune:
   family: property
+  line: decaying
+  grade: 2
   damage:
     count: 1
     sides: 4

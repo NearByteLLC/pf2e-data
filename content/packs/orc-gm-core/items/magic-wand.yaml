@@ -1,0 +1,62 @@
+# generated
+# GM Core p. 282. The wand template: one item for every spell, held at one of the ranks its table prints (a level and a price for each), so it declares none of its own. A host buys “a wand of <spell> at rank N” through the outfit.
+# The engine casts from it by its own rules: the spell must be on the caster’s list, the caster’s own spell attack
+# modifier and DC apply, and cantrips, focus spells and rituals cannot be held; a wand is used once a day, with
+# overcharge.
+id: magic-wand
+category: gear
+spellItem:
+  kind: wand
+  ranks:
+  - rank: 1
+    level: 3
+    price:
+      gold: 60
+  - rank: 2
+    level: 5
+    price:
+      gold: 160
+  - rank: 3
+    level: 7
+    price:
+      gold: 360
+  - rank: 4
+    level: 9
+    price:
+      gold: 700
+  - rank: 5
+    level: 11
+    price:
+      gold: 1400
+  - rank: 6
+    level: 13
+    price:
+      gold: 3000
+  - rank: 7
+    level: 15
+    price:
+      gold: 6500
+  - rank: 8
+    level: 17
+    price:
+      gold: 15000
+  - rank: 9
+    level: 19
+    price:
+      gold: 40000
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- magical
+- wand
+presentation:
+  name: Magic Wand
+  slug: magic-wand
+  description: |-
+    This baton is about a foot long and contains a single spell. The appearance typically relates to the spell within.
+
+    **Activate** Cast a Spell; **Frequency** once per day, plus overcharge; **Effect** You Cast the Spell at the indicated rank.
+
+    **Craft Requirements** Supply a casting of the spell at the listed rank.

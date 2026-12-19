@@ -1,0 +1,53 @@
+# generated
+# GM Core p. 278. A staff, level 12; its spell list is declared as the `staff` member, each type listing the lower types' spells again.
+# Not declared: the effects its text describes beside the spell list (a bonus or a benefit while it is wielded), which
+# are carried as text.
+id: major-animal-staff
+category: gear
+level: 12
+price:
+  gold: 1900
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+labels:
+- magical
+- staff
+staff:
+  cantrips:
+  - know-the-way
+  ranks:
+  - rank: 1
+    spells:
+    - runic-body
+    - summon-animal
+  - rank: 2
+    spells:
+    - animal-messenger
+    - speak-with-animals
+    - summon-animal
+  - rank: 3
+    spells:
+    - animal-form
+    - summon-animal
+  - rank: 4
+    spells:
+    - summon-animal
+  - rank: 5
+    spells:
+    - animal-form
+    - moon-frenzy
+    - summon-animal
+presentation:
+  name: Major Animal Staff
+  slug: major-animal-staff
+  description: |-
+    This staff is topped with carved animal and monster heads. While wielding the staff, you gain a +2 circumstance bonus to Nature checks to identify animals.
+
+    **Activate** Cast a Spell; **Effect** You expend a number of charges from the staff to cast a spell from its list.
+
+    - **4th** *summon animal*
+    - **5th** *animal form*, *moon frenzy*, *summon animal*
+
+    **Craft Requirements** Supply one casting of all listed ranks of all listed spells.

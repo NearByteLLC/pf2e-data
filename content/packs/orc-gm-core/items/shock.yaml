@@ -2,8 +2,6 @@
 # GM Core p. 238. A weapon property rune.
 # Not declared: the electricity damage a critical hit arcs to up to two other creatures, and the greater rune's
 # electricity resistance bypass.
-# Not declared: that the grades of this rune replace one another on an item, at the difference in price: the engine
-# knows each grade only as a rune of its own, so an item can carry two of them.
 id: shock
 category: gear
 level: 8
@@ -13,6 +11,8 @@ usage:
   kind: worn
 rune:
   family: property
+  line: shock
+  grade: 1
   damage:
     count: 1
     sides: 6

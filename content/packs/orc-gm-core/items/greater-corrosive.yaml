@@ -2,8 +2,6 @@
 # GM Core p. 237. A weapon property rune.
 # Not declared: the damage to a target's armor or raised shield on a critical hit, and the greater rune's acid
 # resistance bypass.
-# Not declared: that the grades of this rune replace one another on an item, at the difference in price: the engine
-# knows each grade only as a rune of its own, so an item can carry two of them.
 id: greater-corrosive
 category: gear
 level: 15
@@ -13,6 +11,8 @@ usage:
   kind: worn
 rune:
   family: property
+  line: corrosive
+  grade: 2
   damage:
     count: 1
     sides: 6
