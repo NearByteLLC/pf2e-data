@@ -1,0 +1,45 @@
+# Player Core p. 342. Ranger's bramble: entangling flora with bleeding briars.
+id: rangers-bramble-area
+kind: terrain
+area:
+  kind: burst
+  sizeFeet: 5
+movementCost:
+  extraFeet: 5
+effectsEndOnLeaving: true
+zoneTriggers:
+- when:
+  - startTurn
+  respondsWith:
+  - reflex
+  spellDc: true
+  outcomes:
+    failure:
+    - kind: modify
+      fact: speed
+      key: all
+      type: circumstance
+      value: -10
+    criticalFailure:
+    - kind: modify
+      fact: speed
+      key: all
+      type: circumstance
+      value: -10
+    - kind: applyCondition
+      condition: immobilized
+      duration:
+        kind: rounds
+        amount: 1
+    - kind: persistentDamage
+      damage:
+        count: 2
+        sides: 4
+      damageType: bleed
+duration:
+  kind: minutes
+  amount: 1
+presentation:
+  name: Ranger's Bramble
+  slug: rangers-bramble-area
+  description: Plants in the area entangle your foes.

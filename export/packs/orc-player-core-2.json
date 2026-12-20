@@ -70052,14 +70052,11 @@
           "kind": "rounds",
           "amount": 1
         },
-        "defense": {
-          "kind": "fortitude",
-          "basic": true
-        },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "noxious-vapors"
+            "kind": "createManifestation",
+            "manifestation": "noxious-vapors-cloud",
+            "anchor": "origin"
           }
         ]
       },
@@ -72217,14 +72214,12 @@
           "kind": "minutes",
           "amount": 1
         },
-        "defense": {
-          "kind": "will",
-          "basic": true
-        },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "visions-of-danger"
+            "kind": "createManifestation",
+            "manifestation": "visions-of-danger-area",
+            "anchor": "caller",
+            "rangeFeet": 500
           }
         ]
       },
@@ -75767,6 +75762,127 @@
         "movementCost": {
           "extraFeet": 5
         },
+        "duration": {
+          "kind": "minutes",
+          "amount": 1
+        }
+      },
+      {
+        "id": "noxious-vapors-cloud",
+        "kind": "terrain",
+        "area": {
+          "kind": "emanation",
+          "sizeFeet": 10
+        },
+        "obscures": true,
+        "zoneTriggers": [
+          {
+            "when": [
+              "placed"
+            ],
+            "respondsWith": [
+              "fortitude"
+            ],
+            "spellDc": true,
+            "basic": true,
+            "excludesCreator": true,
+            "outcomes": {
+              "success": [
+                {
+                  "kind": "damage",
+                  "damage": {
+                    "count": 1,
+                    "sides": 6
+                  },
+                  "damageType": "poison"
+                }
+              ],
+              "failure": [
+                {
+                  "kind": "damage",
+                  "damage": {
+                    "count": 1,
+                    "sides": 6
+                  },
+                  "damageType": "poison"
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "damage",
+                  "damage": {
+                    "count": 1,
+                    "sides": 6
+                  },
+                  "damageType": "poison"
+                },
+                {
+                  "kind": "applyCondition",
+                  "condition": "sickened",
+                  "value": 1
+                }
+              ]
+            }
+          }
+        ],
+        "duration": {
+          "kind": "rounds",
+          "amount": 1
+        }
+      },
+      {
+        "id": "visions-of-danger-area",
+        "kind": "terrain",
+        "area": {
+          "kind": "burst",
+          "sizeFeet": 30
+        },
+        "zoneTriggers": [
+          {
+            "when": [
+              "placed",
+              "enter",
+              "startTurn"
+            ],
+            "respondsWith": [
+              "will"
+            ],
+            "spellDc": true,
+            "basic": true,
+            "outcomes": {
+              "success": [
+                {
+                  "kind": "damage",
+                  "damage": {
+                    "count": 8,
+                    "sides": 8
+                  },
+                  "damageType": "mental"
+                }
+              ],
+              "failure": [
+                {
+                  "kind": "damage",
+                  "damage": {
+                    "count": 8,
+                    "sides": 8
+                  },
+                  "damageType": "mental"
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "damage",
+                  "damage": {
+                    "count": 8,
+                    "sides": 8
+                  },
+                  "damageType": "mental"
+                }
+              ]
+            }
+          }
+        ],
         "duration": {
           "kind": "minutes",
           "amount": 1

@@ -1,5 +1,8 @@
-# Player Core p. 384. Carried for spell lists, builds, and its stat-block text: the cast reports `rangers-bramble` to
-# the host, which runs the spell.
+# Player Core p. 384. A 5-foot burst of difficult terrain for a minute with the effects of entangling flora: a creature
+# that starts its turn in it attempts a Reflex save against the spell DC; a failure takes a 10-foot circumstance penalty
+# to its Speeds until it leaves and a critical failure is also immobilized for 1 round and takes 2d4 persistent bleed
+# damage. Not declared: the 1d4 more bleed for each rank above 3rd, only the squares that contain plants, and Escape
+# removing the penalty.
 id: rangers-bramble
 rank: 3
 focus: true
@@ -16,12 +19,17 @@ cast:
   variants:
   - actions: 2
 rangeFeet: 100
+area:
+  kind: burst
+  sizeFeet: 5
 duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: rangers-bramble
+- kind: createManifestation
+  manifestation: rangers-bramble-area
+  anchor: caller
+  rangeFeet: 100
 presentation:
   name: Ranger’s Bramble
   slug: rangers-bramble

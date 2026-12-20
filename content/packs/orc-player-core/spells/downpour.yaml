@@ -1,5 +1,6 @@
-# Player Core p. 381. Carried for spell lists, builds, and its stat-block text: the cast reports `downpour` to the host,
-# which runs the spell.
+# Player Core p. 381. A 30-foot burst of torrential rain for a minute: creatures in it are concealed and have fire
+# resistance 10 (2 more for each rank above 4th), and creatures outside are concealed to those inside. Not declared:
+# extinguishing non-magical flames and triggering a weakness to water.
 id: downpour
 rank: 4
 focus: true
@@ -23,8 +24,10 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: downpour
+- kind: createManifestation
+  manifestation: downpour-area
+  anchor: caller
+  rangeFeet: 120
 presentation:
   name: Downpour
   slug: downpour

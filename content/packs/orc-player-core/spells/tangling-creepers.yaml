@@ -1,5 +1,6 @@
-# Player Core p. 362. Carried for spell lists, builds, and its stat-block text: the cast reports `tangling-creepers` to
-# the host, which runs the spell.
+# Player Core p. 362. A 40-foot burst of creepers for ten minutes that gives each creature in it a -10-foot circumstance
+# penalty to its Speeds while it stays in the area. Not declared: the vine the caster sustains to pull a creature in and
+# immobilize it.
 id: tangling-creepers
 rank: 6
 traditions:
@@ -21,10 +22,16 @@ duration:
   kind: minutes
   amount: 10
 effects:
-- kind: reportInformation
-  topic: tangling-creepers
+- kind: createManifestation
+  manifestation: tangling-creepers-area
+  anchor: caller
+  rangeFeet: 500
 presentation:
   name: Tangling Creepers
   slug: tangling-creepers
-  description: |-
-    Dense, twitching creepers sprout from every surface and fill any bodies of water in the area. Any creature moving on the land, or Climbing or Swimming within the creepers, takes a –10-foot circumstance penalty to its Speeds while in the area. Once per round, you can Sustain the spell to make a vine lash out from any square within the expanse of creepers. This vine has a 15-foot reach. Make a melee spell attack roll against the target; on a success, the vine pulls the target into the creepers and makes it immobilized for 1 round or until the creature Escapes (against your spell DC), whichever comes first.
+  description: Dense, twitching creepers sprout from every surface and fill any bodies of water in the area. Any creature
+    moving on the land, or Climbing or Swimming within the creepers, takes a –10-foot circumstance penalty to its Speeds while
+    in the area. Once per round, you can Sustain the spell to make a vine lash out from any square within the expanse of creepers.
+    This vine has a 15-foot reach. Make a melee spell attack roll against the target; on a success, the vine pulls the target
+    into the creepers and makes it immobilized for 1 round or until the creature Escapes (against your spell DC), whichever
+    comes first.

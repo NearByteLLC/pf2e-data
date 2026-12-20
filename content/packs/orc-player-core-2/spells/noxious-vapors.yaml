@@ -1,5 +1,7 @@
-# Player Core 2 p. 248. Carried for spell lists, builds, and its stat-block text: the cast reports `noxious-vapors` to
-# the host, which runs the spell.
+# Player Core 2 p. 248. A 10-foot emanation of toxic smoke for a round: each creature in it but the caster takes poison
+# damage by a basic Fortitude save against the spell DC (critically failing also sickens it 1), and the smoke conceals
+# everyone in it and everyone outside it from those inside. Not declared: the 1d6 more damage for each rank above 1st,
+# and dispersal by a strong wind.
 id: noxious-vapors
 rank: 1
 traditions:
@@ -18,12 +20,10 @@ area:
 duration:
   kind: rounds
   amount: 1
-defense:
-  kind: fortitude
-  basic: true
 effects:
-- kind: reportInformation
-  topic: noxious-vapors
+- kind: createManifestation
+  manifestation: noxious-vapors-cloud
+  anchor: origin
 presentation:
   name: Noxious Vapors
   slug: noxious-vapors

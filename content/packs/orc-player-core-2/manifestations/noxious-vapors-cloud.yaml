@@ -1,0 +1,44 @@
+# Player Core 2 p. 247. Noxious vapors: a cloud that conceals and poisons the creatures in it.
+id: noxious-vapors-cloud
+kind: terrain
+area:
+  kind: emanation
+  sizeFeet: 10
+obscures: true
+zoneTriggers:
+- when:
+  - placed
+  respondsWith:
+  - fortitude
+  spellDc: true
+  basic: true
+  excludesCreator: true
+  outcomes:
+    success:
+    - kind: damage
+      damage:
+        count: 1
+        sides: 6
+      damageType: poison
+    failure:
+    - kind: damage
+      damage:
+        count: 1
+        sides: 6
+      damageType: poison
+    criticalFailure:
+    - kind: damage
+      damage:
+        count: 1
+        sides: 6
+      damageType: poison
+    - kind: applyCondition
+      condition: sickened
+      value: 1
+duration:
+  kind: rounds
+  amount: 1
+presentation:
+  name: Noxious Vapors
+  slug: noxious-vapors-cloud
+  description: A cloud of toxic smoke conceals the creatures in and around it.

@@ -1,0 +1,29 @@
+# Player Core p. 340. Downpour: concealing rain that resists fire while a creature stands in it.
+id: downpour-area
+kind: terrain
+area:
+  kind: burst
+  sizeFeet: 30
+obscures: true
+effectsEndOnLeaving: true
+zoneTriggers:
+- when:
+  - placed
+  - enter
+  effects:
+  - kind: modify
+    fact: resistance
+    key: fire
+    value:
+      of: castRank
+      times: 2
+      plus: 2
+      minimum: 10
+    mode: atLeast
+duration:
+  kind: minutes
+  amount: 1
+presentation:
+  name: Downpour
+  slug: downpour-area
+  description: A torrential downpour douses fires and conceals creatures.

@@ -1,0 +1,41 @@
+# Player Core 2 p. 267. Visions of danger: an illusion that damages the creatures in it.
+id: visions-of-danger-area
+kind: terrain
+area:
+  kind: burst
+  sizeFeet: 30
+zoneTriggers:
+- when:
+  - placed
+  - enter
+  - startTurn
+  respondsWith:
+  - will
+  spellDc: true
+  basic: true
+  outcomes:
+    success:
+    - kind: damage
+      damage:
+        count: 8
+        sides: 8
+      damageType: mental
+    failure:
+    - kind: damage
+      damage:
+        count: 8
+        sides: 8
+      damageType: mental
+    criticalFailure:
+    - kind: damage
+      damage:
+        count: 8
+        sides: 8
+      damageType: mental
+duration:
+  kind: minutes
+  amount: 1
+presentation:
+  name: Visions of Danger
+  slug: visions-of-danger-area
+  description: An illusion of horrific creatures fills the area.

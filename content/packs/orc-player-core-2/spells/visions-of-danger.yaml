@@ -1,5 +1,6 @@
-# Player Core 2 p. 254. Carried for spell lists, builds, and its stat-block text: the cast reports `visions-of-danger`
-# to the host, which runs the spell.
+# Player Core 2 p. 254. A 30-foot burst of illusory swarms for a minute: each creature in it when it is created, that
+# enters it or that starts its turn in it takes 8d8 mental damage by a basic Will save against the spell DC. Not
+# declared: the 1d8 more damage for each rank above 7th, and disbelieving the illusion.
 id: visions-of-danger
 rank: 7
 traditions:
@@ -20,12 +21,11 @@ area:
 duration:
   kind: minutes
   amount: 1
-defense:
-  kind: will
-  basic: true
 effects:
-- kind: reportInformation
-  topic: visions-of-danger
+- kind: createManifestation
+  manifestation: visions-of-danger-area
+  anchor: caller
+  rangeFeet: 500
 presentation:
   name: Visions of Danger
   slug: visions-of-danger

@@ -1,0 +1,24 @@
+# Player Core p. 360. Tangling creepers: a speed penalty while a creature stays in the creepers.
+id: tangling-creepers-area
+kind: terrain
+area:
+  kind: burst
+  sizeFeet: 40
+effectsEndOnLeaving: true
+zoneTriggers:
+- when:
+  - placed
+  - enter
+  effects:
+  - kind: modify
+    fact: speed
+    key: all
+    type: circumstance
+    value: -10
+duration:
+  kind: minutes
+  amount: 10
+presentation:
+  name: Tangling Creepers
+  slug: tangling-creepers-area
+  description: Dense creepers sprout from every surface and fill any water in the area.
