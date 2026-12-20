@@ -53329,8 +53329,10 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "entangling-flora"
+            "kind": "createManifestation",
+            "manifestation": "entangling-flora-area",
+            "anchor": "caller",
+            "rangeFeet": 120
           }
         ]
       },
@@ -55203,8 +55205,10 @@
         },
         "effects": [
           {
-            "kind": "reportInformation",
-            "topic": "grease"
+            "kind": "createManifestation",
+            "manifestation": "grease-area",
+            "anchor": "caller",
+            "rangeFeet": 30
           }
         ]
       },
@@ -71199,6 +71203,101 @@
         "movementCost": {
           "extraFeet": 5
         },
+        "duration": {
+          "kind": "minutes",
+          "amount": 1
+        }
+      },
+      {
+        "id": "entangling-flora-area",
+        "kind": "terrain",
+        "area": {
+          "kind": "burst",
+          "sizeFeet": 20
+        },
+        "movementCost": {
+          "extraFeet": 5
+        },
+        "effectsEndOnLeaving": true,
+        "zoneTriggers": [
+          {
+            "when": [
+              "startTurn"
+            ],
+            "respondsWith": [
+              "reflex"
+            ],
+            "spellDc": true,
+            "outcomes": {
+              "failure": [
+                {
+                  "kind": "modify",
+                  "fact": "speed",
+                  "key": "all",
+                  "type": "circumstance",
+                  "value": -10
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "modify",
+                  "fact": "speed",
+                  "key": "all",
+                  "type": "circumstance",
+                  "value": -10
+                },
+                {
+                  "kind": "applyCondition",
+                  "condition": "immobilized",
+                  "duration": {
+                    "kind": "rounds",
+                    "amount": 1
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "duration": {
+          "kind": "minutes",
+          "amount": 1
+        }
+      },
+      {
+        "id": "grease-area",
+        "kind": "terrain",
+        "area": {
+          "kind": "burst",
+          "sizeFeet": 5
+        },
+        "zoneTriggers": [
+          {
+            "when": [
+              "placed",
+              "enter"
+            ],
+            "respondsWith": [
+              "reflex",
+              "acrobatics"
+            ],
+            "spellDc": true,
+            "skipsStepAndCrawl": true,
+            "outcomes": {
+              "failure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "prone"
+                }
+              ],
+              "criticalFailure": [
+                {
+                  "kind": "applyCondition",
+                  "condition": "prone"
+                }
+              ]
+            }
+          }
+        ],
         "duration": {
           "kind": "minutes",
           "amount": 1

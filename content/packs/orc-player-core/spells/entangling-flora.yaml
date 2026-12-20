@@ -1,5 +1,6 @@
-# Player Core p. 329. Carried for spell lists, builds, and its stat-block text: the cast reports `entangling-flora` to
-# the host, which runs the spell.
+# Player Core p. 329. A 20-foot burst of difficult terrain for a minute: a creature that starts its turn in it attempts
+# a Reflex save against the spell DC; a failure takes a 10-foot circumstance penalty to its Speeds until it leaves the
+# area and a critical failure is also immobilized for 1 round. Not declared: Escape removing the penalty.
 id: entangling-flora
 rank: 2
 traditions:
@@ -18,8 +19,10 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: entangling-flora
+- kind: createManifestation
+  manifestation: entangling-flora-area
+  anchor: caller
+  rangeFeet: 120
 presentation:
   name: Entangling Flora
   slug: entangling-flora

@@ -1,0 +1,42 @@
+# Player Core p. 329. Entangling flora: a 20-foot burst of difficult terrain for 1 minute. A creature that starts its turn in it
+# attempts a Reflex save against the casting's spell DC. The penalty to its Speeds lasts until it leaves the area.
+id: entangling-flora-area
+kind: terrain
+area:
+  kind: burst
+  sizeFeet: 20
+movementCost:
+  extraFeet: 5
+effectsEndOnLeaving: true
+zoneTriggers:
+- when:
+  - startTurn
+  respondsWith:
+  - reflex
+  spellDc: true
+  outcomes:
+    failure:
+    - kind: modify
+      fact: speed
+      key: all
+      type: circumstance
+      value: -10
+    criticalFailure:
+    - kind: modify
+      fact: speed
+      key: all
+      type: circumstance
+      value: -10
+    - kind: applyCondition
+      condition: immobilized
+      duration:
+        kind: rounds
+        amount: 1
+duration:
+  kind: minutes
+  amount: 1
+presentation:
+  name: Entangling Flora
+  slug: entangling-flora-area
+  description: |-
+    Plants and fungi burst out or quickly grow, entangling creatures. All surfaces in the area are difficult terrain.

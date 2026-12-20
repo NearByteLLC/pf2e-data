@@ -1,5 +1,6 @@
-# Player Core p. 333. Carried for spell lists, builds, and its stat-block text: the cast reports `grease` to the host,
-# which runs the spell.
+# Player Core p. 333. A 2x2 patch of greasy ground for a minute: a creature on it when it is cast, and one that moves
+# onto it with an action other than a Step or Crawl, must succeed at a Reflex save or an Acrobatics check against the
+# spell DC or fall prone. Not declared: the object target.
 id: grease
 rank: 1
 traditions:
@@ -16,8 +17,10 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: grease
+- kind: createManifestation
+  manifestation: grease-area
+  anchor: caller
+  rangeFeet: 30
 presentation:
   name: Grease
   slug: grease

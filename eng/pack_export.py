@@ -418,6 +418,8 @@ DEFINITION_FIELDS = {
         "effectArea",
         "movementCost",
         "entryCheck",
+        "zoneTriggers",
+        "effectsEndOnLeaving",
         "movementChecks",
         "material",
         "surface",

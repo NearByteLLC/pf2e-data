@@ -1,0 +1,32 @@
+# Player Core p. 333. Grease: a patch of greasy ground for 1 minute. A creature standing on it when it is cast, and one that
+# moves onto it with an action other than a Step or Crawl, attempts a Reflex save or an Acrobatics check against the casting's
+# spell DC and falls prone on a failure.
+id: grease-area
+kind: terrain
+area:
+  kind: burst
+  sizeFeet: 5
+zoneTriggers:
+- when:
+  - placed
+  - enter
+  respondsWith:
+  - reflex
+  - acrobatics
+  spellDc: true
+  skipsStepAndCrawl: true
+  outcomes:
+    failure:
+    - kind: applyCondition
+      condition: prone
+    criticalFailure:
+    - kind: applyCondition
+      condition: prone
+duration:
+  kind: minutes
+  amount: 1
+presentation:
+  name: Grease
+  slug: grease-area
+  description: |-
+    All solid ground in the area is covered with grease.
