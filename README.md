@@ -58,6 +58,7 @@ content/
 eng/
   preflight.py                # the single gate: policy and export drift
   export.py                   # regenerate export/ only
+  package-release.py          # build the files a release publishes into dist/
   check-policy.py             # policy checks only
   pack_export.py              # shared loading, policy, and serialization logic
   test_pack_export.py         # local exporter tests, including every schema kind
@@ -65,9 +66,10 @@ eng/
   license-allowlist.txt       # reviewed license identifiers, one exact value per line
   reserved-terms.txt          # names the reserved-material scan refuses in every ORC pack
   setting-terms.yaml          # setting names a stat block refers to, each mapped to a neutral slot
-export/                       # generated JSON; committed so consumers can diff it
+export/                       # generated JSON; built locally, ignored by git
   packs/<pack-id>.json
   indexes/presentation.json
+.github/workflows/packs.yml   # builds on every push; publishes a release on a release tag
 LICENSE                       # ORC for game content and exports; MIT for everything else
 NOTICE.md                     # ORC notice, attribution, and the pack license block to copy
 ```
@@ -97,11 +99,12 @@ NOTICE.md                     # ORC notice, attribution, and the pack license bl
 
 ```bash
 ./eng/preflight.py --fix       # regenerate export/
-./eng/preflight.py             # policy and export drift
+./eng/preflight.py             # policy, and that the local export/ is current
 ```
 
-Commit the YAML and the regenerated JSON together. Editing `export/` by hand is a mistake the drift check
-will catch.
+Commit the YAML only. `export/` is generated and ignored by git: a fresh clone has none until
+`./eng/preflight.py --fix` builds it, and the built packs are published as release assets (see *Releases*).
+Editing `export/` by hand is a mistake the second command will catch.
 
 Run the focused exporter tests with `uv run --script --locked eng/test_pack_export.py`.
 
@@ -118,6 +121,37 @@ dotnet run --project FourDegrees.Content.Validate -c Release -- <this repository
 
 The first confirms the engine accepts the pinned schema. The second loads every pack as one set and exits
 non-zero on any issue. Run both before committing a pack change.
+
+## Releases
+
+The built packs are not kept in git. The `packs` workflow (`.github/workflows/packs.yml`) builds them from
+the authored YAML on every push to `main` and every pull request, and publishes them when a release tag is
+pushed. Releases are at <https://github.com/NearByteLLC/pf2e-data/releases>.
+
+- **Tag.** `<packVersion>.<build>`: the `packVersion` every ORC pack declares, a dot, and a build number
+  counted from 1, such as `draft-1.1`, then `draft-1.2`. The packs are released together as one set, because
+  they depend on each other and share one presentation index. The build fails when the tag does not name the
+  packs' `packVersion`, or when the tagged commit is not on `main`. A tag is never moved or reused; a fix is
+  the next build number. A release whose tag begins `draft-` is marked as a pre-release.
+- **Assets.** One file per ORC pack, named `<pack-id>.json` (`orc-player-core.json`, `orc-gm-core.json`,
+  `orc-player-core-2.json`, `orc-monster-core.json`); `presentation.json`, the presentation index;
+  `LICENSE` and `NOTICE.md`, copied unchanged from the tagged commit; and `SHA256SUMS`. The synthetic
+  `test-pack` is not published as a pack; its entries are in the presentation index, as they are in a local
+  build.
+- **Checksums.** `SHA256SUMS` has one line per other asset, sorted by name: the lowercase hex SHA-256, two
+  spaces, the file name. `sha256sum --check SHA256SUMS` (or `shasum -a 256 -c SHA256SUMS`) verifies a download.
+- **Download.** `https://github.com/NearByteLLC/pf2e-data/releases/download/<tag>/<asset>`. A consumer pins a
+  tag and the hashes it expects, and does not follow the latest release.
+
+The files are the same bytes a local build writes: `export/packs/<pack-id>.json` and
+`export/indexes/presentation.json`. To build the release files locally, without publishing anything:
+
+```bash
+./eng/package-release.py --tag draft-1.1    # writes dist/; --tag is optional and only checked
+```
+
+To release, push the commit to `main`, wait for the `packs` workflow to pass, then tag that commit and push
+the tag. The owner decides when to release.
 
 ## Content policy
 
@@ -170,10 +204,11 @@ must travel with it. That is the opposite posture from the engine repository, wh
 ## Commands
 
 ```bash
-./eng/preflight.py --fix                      # regenerate committed export
-./eng/preflight.py                            # verify policy and export drift
+./eng/preflight.py --fix                      # regenerate the local export/
+./eng/preflight.py                            # verify policy and that export/ is current
 ./eng/export.py                               # regenerate export after local policy checks
 ./eng/check-policy.py                         # policy checks only
+./eng/package-release.py                      # build the release files into dist/
 uv run --script --locked eng/test_pack_export.py  # focused exporter tests
 ```
 

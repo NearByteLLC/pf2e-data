@@ -5,7 +5,7 @@
 # ///
 """Regenerate the engine JSON export from the authored YAML packs.
 
-Run with ``--check`` to verify the committed export without writing it. The
+Run with ``--check`` to verify the local export without writing it. The
 preflight gate uses the same functions.
 """
 
@@ -28,7 +28,7 @@ def main(argv: list[str]) -> int:
     parser.add_argument(
         "--check",
         action="store_true",
-        help="verify the committed export instead of writing it",
+        help="verify the local export instead of writing it",
     )
     args = parser.parse_args(argv)
     root = (

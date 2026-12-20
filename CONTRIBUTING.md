@@ -51,8 +51,10 @@ uv run --script --locked eng/test_pack_export.py
 Then check that the export loads in the engine with the engine's pack-set validator; see `README.md`,
 "Checking that packs load in the engine". Preflight does not call the engine.
 
-Commit the YAML and the regenerated `export/` together. Loading in the engine is the authority; the
-exporter performs only the checks it needs to produce a stable corpus.
+Commit the YAML only. `export/` is generated and ignored by git; the `packs` workflow rebuilds it on every
+push and pull request, and the built packs are published as release assets (see `README.md`, "Releases").
+Loading in the engine is the authority; the exporter performs only the checks it needs to produce a stable
+corpus.
 
 ## The synthetic pack
 

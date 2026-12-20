@@ -7,6 +7,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import tempfile
 import unittest
@@ -930,6 +931,74 @@ class PackExportTests(unittest.TestCase):
                 for problem in problems
             )
         )
+
+
+def _write_release_root(root: Path, pack_version: str = "draft-1") -> None:
+    """A fixture and one ORC pack, with the files a release copies."""
+    _write_pack(root, {"items": [{"id": "test-item", "presentation": {"name": "Test Item"}}]})
+    directory = _write_pack(
+        root,
+        {"items": [{"id": "other-item", "presentation": {"name": "Other Item"}}]},
+        pack_id="orc-fixture",
+    )
+    pack_path = directory / "pack.yaml"
+    pack = yaml.safe_load(pack_path.read_text(encoding="utf-8"))
+    pack["packVersion"] = pack_version
+    pack_path.write_text(yaml.safe_dump(pack, sort_keys=False), encoding="utf-8")
+    _make_orc(directory)
+    _write_policy(root)
+    (root / "LICENSE").write_text("Fixture license.\n", encoding="utf-8")
+    (root / "NOTICE.md").write_text("Fixture notice.\n", encoding="utf-8")
+
+
+class ReleaseTests(unittest.TestCase):
+    def test_release_holds_orc_packs_index_notices_and_checksums(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            _write_release_root(root)
+            export = pack_export.build_export(root)
+            assets = pack_export.build_release(root, "draft-1.3")
+
+            self.assertEqual(
+                sorted(assets),
+                ["LICENSE", "NOTICE.md", "SHA256SUMS", "orc-fixture.json", "presentation.json"],
+            )
+            self.assertEqual(assets["orc-fixture.json"], export["export/packs/orc-fixture.json"])
+            self.assertEqual(
+                assets["presentation.json"], export["export/indexes/presentation.json"]
+            )
+            self.assertEqual(assets["NOTICE.md"], b"Fixture notice.\n")
+            lines = assets["SHA256SUMS"].decode("utf-8").splitlines()
+            self.assertEqual(
+                [line.split("  ", 1)[1] for line in lines],
+                ["LICENSE", "NOTICE.md", "orc-fixture.json", "presentation.json"],
+            )
+
+            for line in lines:
+                digest, name = line.split("  ", 1)
+                self.assertEqual(digest, hashlib.sha256(assets[name]).hexdigest())
+
+    def test_release_refuses_a_tag_that_does_not_name_the_pack_version(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            _write_release_root(root)
+
+            for tag in ("draft-2.1", "draft-1", "draft-1.0", "draft-1.x"):
+                with self.assertRaisesRegex(pack_export.PackError, "release tag"):
+                    pack_export.build_release(root, tag)
+
+            self.assertIn("orc-fixture.json", pack_export.build_release(root))
+
+    def test_release_is_written_only_into_an_empty_directory(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            _write_release_root(root)
+            output = root / "dist"
+            written = pack_export.write_release(root, output, "draft-1.1")
+
+            self.assertEqual(sorted(written), sorted(path.name for path in output.iterdir()))
+            with self.assertRaisesRegex(pack_export.PackError, "empty or absent"):
+                pack_export.write_release(root, output, "draft-1.1")
 
 
 if __name__ == "__main__":

@@ -9,7 +9,7 @@ Stages, in order:
 
   1. policy        provenance, kind allowlists, reserved-material scan, counts,
                    dependencies, pinned schema/ruleset, and license allowlist
-  2. export        regenerate with --fix, otherwise verify the committed JSON is current
+  2. export        regenerate with --fix, otherwise verify the local export/ is current
 
 Neither stage loads the export in the engine; that check is run outside this repository.
 """

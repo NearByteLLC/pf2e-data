@@ -217,7 +217,7 @@ deity content to this repository.
 
 Before considering a change complete:
 
-- [ ] `./eng/preflight.py` passes: policy, reserved-material scan, and export drift
+- [ ] `./eng/preflight.py` passes: policy, reserved-material scan, and a current local export
 - [ ] The export loads in the engine with no issues, checked with the engine's pack-set validator
       (run outside this repository)
 - [ ] The pack's provenance manifest is current: pages reviewed, exclusions, and counts
@@ -227,15 +227,19 @@ Before considering a change complete:
       stat block
 - [ ] Stat-block text checked against the printed block and the book's current errata
 - [ ] No game-specific content; it belongs to the game designer's pack
-- [ ] `export/` regenerated from the authored YAML and committed with it
+- [ ] `export/` regenerated locally from the authored YAML (it is ignored by git and never committed;
+      the `packs` workflow builds it and publishes release assets, see `README.md`, "Releases")
 - [ ] No engine code added, and no field the engine does not define
 
 ## Commands
 
 ```bash
-./eng/preflight.py --fix       # regenerate export/, then verify
-./eng/preflight.py             # policy, scan, export drift
+./eng/preflight.py --fix       # regenerate the local export/
+./eng/preflight.py             # policy, scan, and that export/ is current
 ```
+
+`export/` and `dist/` are generated and ignored by git. Do not commit them, and do not push a tag or
+publish a release without the owner's say: a release tag publishes the packs.
 
 Preflight never calls the engine. The content schema is documented by the engine.
 

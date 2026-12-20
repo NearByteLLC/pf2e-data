@@ -6,6 +6,7 @@ and content policy, then preserves nested values for the engine to validate when
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from dataclasses import dataclass
@@ -1302,9 +1303,9 @@ def check_export(root: Path) -> list[str]:
         path = root / relative
 
         if not path.is_file():
-            problems.append(f"{relative}: missing from export; run --fix.")
+            problems.append(f"{relative}: missing from export/; run preflight with --fix.")
         elif path.read_bytes() != content:
-            problems.append(f"{relative}: stale; run --fix.")
+            problems.append(f"{relative}: stale; run preflight with --fix.")
 
     expected = set(files)
     export_directory = root / "export"
@@ -1317,6 +1318,97 @@ def check_export(root: Path) -> list[str]:
                 problems.append(f"{relative}: no authored pack produces this file.")
 
     return problems
+
+
+# A release tag is the ORC packs' shared packVersion, a dot, and a build number counted from 1.
+RELEASE_TAG = re.compile(r"^(?P<version>.+)\.(?P<build>[1-9][0-9]*)$")
+RELEASE_CHECKSUMS = "SHA256SUMS"
+RELEASE_PRESENTATION = "presentation.json"
+# Copied into a release unchanged, so the license and the ORC notice travel with the packs.
+RELEASE_NOTICE_FILES = ("LICENSE", "NOTICE.md")
+
+
+def build_release(root: Path, tag: str | None = None) -> dict[str, bytes]:
+    """Build the files published with a release, keyed by asset name.
+
+    The assets are every ORC pack, the presentation index, the license and notice files, and a
+    checksums file that lists the others. The synthetic fixture is not published. With a tag, the
+    tag must name the packVersion that every ORC pack declares.
+    """
+    policy_problems = check_policy(root)
+
+    if policy_problems:
+        raise PackError("policy checks failed:\n" + "\n".join(policy_problems))
+
+    packs, problems = collect(root)
+
+    if problems:
+        raise PackError("\n".join(problems))
+
+    published = [pack for pack in packs if pack.provenance.get("role") == "orc"]
+
+    if not published:
+        raise PackError("no ORC pack to release.")
+
+    if tag is not None:
+        match = RELEASE_TAG.match(tag)
+
+        if match is None:
+            raise PackError(
+                f"release tag '{tag}' is not <packVersion>.<build>, such as draft-1.1."
+            )
+
+        mismatched = [
+            f"{pack.pack_id} declares packVersion '{pack.envelope.get('packVersion')}'"
+            for pack in published
+            if pack.envelope.get("packVersion") != match["version"]
+        ]
+
+        if mismatched:
+            raise PackError(
+                f"release tag '{tag}' names packVersion '{match['version']}', but "
+                + "; ".join(mismatched)
+                + "."
+            )
+
+    files = build_export(root)
+    assets: dict[str, bytes] = {
+        f"{pack.pack_id}.json": files[f"export/packs/{pack.pack_id}.json"] for pack in published
+    }
+    reserved = {RELEASE_PRESENTATION, RELEASE_CHECKSUMS, *RELEASE_NOTICE_FILES}
+    clashes = sorted(reserved.intersection(assets))
+
+    if clashes:
+        raise PackError(f"a pack's file name collides with a release asset: {', '.join(clashes)}.")
+
+    assets[RELEASE_PRESENTATION] = files["export/indexes/presentation.json"]
+
+    for name in RELEASE_NOTICE_FILES:
+        try:
+            assets[name] = (root / name).read_bytes()
+        except OSError as error:
+            raise PackError(f"{name}: cannot be read for the release ({error}).") from error
+
+    # The format sha256sum writes and `sha256sum --check` reads: digest, two spaces, file name.
+    assets[RELEASE_CHECKSUMS] = "".join(
+        f"{hashlib.sha256(content).hexdigest()}  {name}\n" for name, content in sorted(assets.items())
+    ).encode("utf-8")
+    return assets
+
+
+def write_release(root: Path, output: Path, tag: str | None = None) -> list[str]:
+    """Write the release assets into an empty or absent directory and return their names."""
+    assets = build_release(root, tag)
+
+    if output.exists() and (not output.is_dir() or any(output.iterdir())):
+        raise PackError(f"{output}: must be an empty or absent directory.")
+
+    output.mkdir(parents=True, exist_ok=True)
+
+    for name, content in assets.items():
+        (output / name).write_bytes(content)
+
+    return list(assets)
 
 
 def load_policy(root: Path) -> dict[str, Any]:
