@@ -1,0 +1,126 @@
+# generated
+# NPC Core p. 176. Printed statistics; what no member carries is in the description as the printed line.
+id: dwarf-general
+level: 8
+traits:
+- dwarf
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 0
+  constitution: 4
+  intelligence: 2
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 18
+  reflex: 14
+  will: 16
+  athletics: 19
+  diplomacy: 12
+  intimidation: 14
+  medicine: 15
+  society: 13
+  survival: 15
+  lore:
+  - subject: Warfare
+    value: 15
+speedFeet: 20
+maximumHitPoints: 150
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: dwarven
+startingItems:
+- key: arbalest
+  definition:
+    packId: orc-player-core
+    id: arbalest
+  placement:
+    kind: stowed
+- key: clan-dagger
+  definition:
+    packId: orc-player-core
+    id: clan-dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: full-plate
+  definition:
+    packId: orc-player-core
+    id: full-plate
+  placement:
+    kind: worn
+- key: steel-shield
+  definition:
+    packId: orc-player-core
+    id: steel-shield
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: warhammer
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+  - shove
+- key: clan-dagger
+  weapon: clan-dagger
+  attackModifier: 19
+  damageModifier: 11
+- key: fist
+  attackModifier: 19
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - unarmed
+- key: arbalest
+  weapon: arbalest
+  attackModifier: 15
+  damageModifier: 6
+grants:
+- kind: action
+  value: dwarf-general-opening-orders
+- kind: feature
+  value: dwarf-battalion-dwarven-doughtiness
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: dwarf-general-advancing-orders
+- kind: feature
+  value: dwarf-general-hammer-critical-specialization
+- kind: action
+  value: dwarf-general-sudden-charge
+presentation:
+  name: Dwarf General
+  slug: dwarf-general
+  description: |-
+    **Items** +1 striking warhammer
+
+    **Reactive Strike** [reaction]  The dwarf general gains an additional reaction at the beginning of each of their turns that they can use only for a Reactive Strike.

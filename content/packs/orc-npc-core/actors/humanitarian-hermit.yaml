@@ -1,0 +1,182 @@
+# generated
+# NPC Core p. 63. Printed statistics; what no member carries is in the description as the printed line.
+id: humanitarian-hermit
+level: 9
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: 1
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 17
+  armorClass: 26
+  fortitude: 18
+  reflex: 16
+  will: 19
+  athletics: 19
+  diplomacy: 14
+  medicine: 21
+  nature: 19
+  society: 14
+  survival: 17
+speedFeet: 25
+maximumHitPoints: 150
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: druid-language
+startingItems:
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: expanded-healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: expanded-healers-toolkit
+  placement:
+    kind: stowed
+- key: primal-symbol
+  definition:
+    packId: orc-player-core
+    id: primal-symbol
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: vitality
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - parry
+  - trip
+  - two-hand: d8
+- key: fist
+  attackModifier: 19
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: humanitarian-hermit-plant-empathy
+- kind: action
+  value: humanitarian-hermit-cleansing-earth
+- kind: feature
+  value: humanitarian-hermit-primal-staff
+- kind: feature
+  value: humanitarian-hermit-steady-spellcasting
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 27
+  attack: 19
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    count: 4
+  - spell:
+      packId: orc-player-core
+      id: vital-beacon
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 4
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: mountain-resilience
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: safe-passage
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: create-food
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: environmental-endurance
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: peaceful-rest
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: cleanse-cuisine
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: vanishing-tracks
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+presentation:
+  name: Humanitarian Hermit
+  slug: humanitarian-hermit
+  description: |-
+    **Skills** Athletics +19 (+20 using their staff)
+
+    **Items** +1 striking staff of healing
+
+    **Rituals** DC 27; reincarnate

@@ -1,0 +1,46 @@
+# generated
+# NPC Core p. 187. Goblin Get Gang: the 2-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: goblin-get-gang-goblins-slash-and-goblins-scar-2
+cost:
+  kind: actions
+  amount: 2
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 20
+  basic: true
+  damage:
+  - damageType: slashing
+    damage:
+      count: 1
+      sides: 6
+      flat: 6
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+presentation:
+  name: Goblins Slash and Goblins Scar! (2 actions)
+  slug: goblin-get-gang-goblins-slash-and-goblins-scar-2
+  description: |-
+    **Frequency** once per round; **Effect** The goblin get gang uses dogslicers, horsechoppers, and burning torches to attack each enemy in a 5-foot emanation, with a DC 20 basic Reflex save. The damage depends on the number of actions.
+
+    [one-action] 1d6 slashing damage and 1d6 fire damage
+
+    [two-actions] 1d6+6 slashing damage and 1d6 fire damage
+
+    [three-actions] 1d6+9 slashing damage and 1d6 fire damage

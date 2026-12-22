@@ -1,0 +1,101 @@
+# generated
+# NPC Core p. 205. Printed statistics; what no member carries is in the description as the printed line.
+id: iruxi-masked-mummer
+level: 9
+traits:
+- uncommon
+- humanoid
+- lizardfolk
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 0
+  intelligence: 1
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 18
+  armorClass: 27
+  fortitude: 15
+  reflex: 19
+  will: 18
+  acrobatics: 17
+  athletics: 17
+  intimidation: 19
+  nature: 18
+  performance: 20
+  society: 16
+  survival: 18
+  lore:
+  - subject: Iruxi
+    value: 20
+speedFeet: 25
+speeds:
+  swim: 20
+maximumHitPoints: 155
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core-2
+  id: iruxi-language
+- settingSlot: water-elemental-language
+startingItems:
+- key: 1-striking-handwraps-of-mighty-blows
+  definition:
+    packId: orc-gm-core
+    id: plus-1-striking-handwraps-of-mighty-blows
+  placement:
+    kind: worn
+    slot: gloves
+strikes:
+- key: tail
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - finesse
+  - sweep
+- key: claws
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - piercing
+- key: spectral-roar
+  attackModifier: 19
+  effectTraits:
+  - primal
+  - sonic
+  rangeIncrementFeet: 30
+  damage:
+    count: 3
+    sides: 10
+  damageType: sonic
+  damageModifier: 0
+grants:
+- kind: feature
+  value: tidewater-guard-deep-breath
+- kind: action
+  value: iruxi-masked-mummer-don-mask
+- kind: feature
+  value: iruxi-masked-mummer-boon
+- kind: action
+  value: iruxi-masked-mummer-starry-presence
+presentation:
+  name: Iruxi Masked Mummer
+  slug: iruxi-masked-mummer
+  description: |-
+    **Items** ceremonial skull mask, mummer’s costume, lesser maestro instrument (hand drum)
+
+    **Ranged** [two-actions] spectral roar +19 (primal, range 30 feet, sonic), **Damage** 3d10 sonic

@@ -1,0 +1,81 @@
+# generated
+# NPC Core p. 99. Printed statistics; what no member carries is in the description as the printed line.
+id: necromancer
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 2
+  intelligence: 4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 10
+  armorClass: 20
+  fortitude: 11
+  reflex: 12
+  will: 11
+  arcana: 11
+  intimidation: 8
+  occultism: 13
+speedFeet: 25
+maximumHitPoints: 65
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: light-mace
+  definition:
+    packId: orc-player-core
+    id: light-mace
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: light-mace
+  weapon: light-mace
+  attackModifier: 14
+  damageModifier: 8
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: necromancer-stench-of-decay
+- kind: action
+  value: necromancer-undead-arise
+- kind: action
+  value: necromancer-undead-attack
+- kind: action
+  value: necromancer-wave-of-death
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 23
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Necromancer
+  slug: necromancer
+  description: |-
+    **Items** hooded robe

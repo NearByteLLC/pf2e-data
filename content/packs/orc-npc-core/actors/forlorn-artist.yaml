@@ -1,0 +1,112 @@
+# generated
+# NPC Core p. 178. Printed statistics; what no member carries is in the description as the printed line.
+id: forlorn-artist
+level: 2
+traits:
+- elf
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: -1
+  intelligence: 4
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 3
+  reflex: 9
+  will: 9
+  crafting: 11
+  diplomacy: 9
+  society: 8
+  lore:
+  - subject: Art
+    value: 11
+speedFeet: 25
+maximumHitPoints: 26
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: rapier
+  weapon: rapier
+  attackModifier: 9
+  damageModifier: 4
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: forlorn-artist-art-specialist
+- kind: action
+  value: forlorn-artist-flick-ink
+- kind: action
+  value: forlorn-artist-cry-of-ages
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 18
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+    uses: atWill
+presentation:
+  name: Forlorn Artist
+  slug: forlorn-artist
+  description: |-
+    **Languages** one regional language
+
+    **Perception** +9 to notice unusual artwork
+
+    **Skills** Art Lore +11 (+13 for visual arts)
+
+    **Skills** Crafting +11 (+13 to create or evaluate visual art)
+
+    **Saves** +1 circumstance vs. emotion effects
+
+    **Items** art supplies

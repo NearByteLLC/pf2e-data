@@ -1,0 +1,89 @@
+# generated
+# NPC Core p. 186. Printed statistics; what no member carries is in the description as the printed line.
+id: goblin-chef
+level: 1
+size: small
+traits:
+- goblin
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 1
+  constitution: 3
+  intelligence: 2
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 10
+  reflex: 6
+  will: 5
+  nature: 7
+  society: 4
+  stealth: 6
+  survival: 7
+  lore:
+  - subject: Cooking
+    value: 10
+speedFeet: 25
+maximumHitPoints: 24
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: cleaver
+  definition:
+    packId: orc-player-core
+    id: dogslicer
+  placement:
+    kind: stowed
+- key: leather-apron
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+immunities:
+- condition: sickened
+strikes:
+- key: jaws
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - finesse
+  - unarmed
+- key: cleaver
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - agile
+  - backstabber
+  - finesse
+grants:
+- kind: feature
+  value: goblin-chef-good-enough-to-eat
+- kind: feature
+  value: goblin-chef-kitchen-specialist
+- kind: action
+  value: goblin-chef-eat-a-pickle
+presentation:
+  name: Goblin Chef
+  slug: goblin-chef
+  description: |-
+    **Saves** +2 circumstance bonus against ingested poisons
+
+    **Items** cleaver (functions as dogslicer), leather apron (functions as leather armor), pickles (6)

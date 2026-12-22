@@ -1,0 +1,156 @@
+# generated
+# NPC Core p. 191. Printed statistics; what no member carries is in the description as the printed line.
+id: halfling-smuggler
+level: 6
+size: small
+traits:
+- halfling
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 13
+  armorClass: 23
+  fortitude: 12
+  reflex: 16
+  will: 13
+  acrobatics: 14
+  athletics: 11
+  deception: 14
+  intimidation: 14
+  society: 10
+  stealth: 15
+  thievery: 16
+  lore:
+  - subject: Underworld
+    value: 14
+speedFeet: 25
+maximumHitPoints: 95
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: halfling-language
+startingItems:
+- key: arsenic
+  definition:
+    packId: orc-player-core-2
+    id: arsenic
+  placement:
+    kind: stowed
+- key: disguise-kit
+  definition:
+    packId: orc-player-core
+    id: disguise-kit
+  placement:
+    kind: stowed
+- key: lesser-elixir-of-life
+  definition:
+    packId: orc-player-core-2
+    id: lesser-elixir-of-life
+  placement:
+    kind: stowed
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+- key: lesser-smoke-ball
+  definition:
+    packId: orc-player-core
+    id: lesser-smoke-ball
+  placement:
+    kind: stowed
+- key: thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: thieves-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: filchers-fork
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - agile
+  - backstabber
+  - deadly: d6
+  - finesse
+  - magical
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: filchers-fork-ranged
+  attackModifier: 17
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - agile
+  - backstabber
+  - deadly: d6
+  - magical
+  - thrown
+- key: sling
+  attackModifier: 16
+  rangeIncrementFeet: 50
+  reload: 1
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - propulsive
+grants:
+- kind: feature
+  value: halfling-smuggler-grease-some-palms
+- kind: feature
+  value: halfling-head-chef-keen-eyes
+- kind: action
+  value: halfling-smuggler-distracting-escape
+- kind: action
+  value: halfling-smuggler-hidden-pockets
+- kind: feature
+  value: sneak-attack-2d6
+presentation:
+  name: Halfling Smuggler
+  slug: halfling-smuggler
+  description: |-
+    **Items** +1 filcher’s fork
+
+    **Ranged** [one-action] sling +16 (propulsive, range increment 50 feet, reload 1), **Damage** 1d4+7 bludgeoning

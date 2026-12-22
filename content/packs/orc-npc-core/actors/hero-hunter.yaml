@@ -1,0 +1,95 @@
+# generated
+# NPC Core p. 162. Printed statistics; what no member carries is in the description as the printed line.
+id: hero-hunter
+level: 13
+traits:
+- human
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 3
+  intelligence: 3
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 25
+  armorClass: 33
+  fortitude: 22
+  reflex: 25
+  will: 21
+  acrobatics: 23
+  athletics: 26
+  crafting: 24
+  deception: 19
+  nature: 21
+  stealth: 27
+  survival: 25
+speedFeet: 25
+speeds:
+  climb: 10
+maximumHitPoints: 230
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: greataxe
+  attackModifier: 27
+  damage:
+    count: 2
+    sides: 12
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - magical
+  - sweep
+  riders:
+  - hero-hunter-hunters-precision
+- key: fist
+  attackModifier: 26
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+  - unarmed
+  riders:
+  - hero-hunter-hunters-precision
+- key: hand-crossbow
+  attackModifier: 26
+  rangeIncrementFeet: 60
+  reload: 1
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+  riders:
+  - hero-hunter-hunters-precision
+grants:
+- kind: feature
+  value: hero-hunter-prepared-trapper
+- kind: action
+  value: hero-hunter-nimble-dodge
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: hero-hunter-deadly-snares
+- kind: action
+  value: hero-hunter-felling-shot
+- kind: action
+  value: hero-hunter-hunters-precision
+presentation:
+  name: Hero Hunter
+  slug: hero-hunter
+  description: |-
+    **Skills** Survival +25 (+29 to Track)
+
+    **Items** +1 striking greataxe, +1 striking hand crossbow (20 bolts), +1 resilient studded leather
+
+    **Ranged** [one-action] *hand crossbow* +26 (magical, range increment 60 feet, reload 1), **Damage** 2d6+8 piercing plus hunter’s precision

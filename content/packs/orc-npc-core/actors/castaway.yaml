@@ -1,0 +1,93 @@
+# generated
+# NPC Core p. 148. Printed statistics; what no member carries is in the description as the printed line.
+id: castaway
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 0
+  wisdom: 4
+  charisma: -1
+statistics:
+  perception: 13
+  armorClass: 21
+  fortitude: 14
+  reflex: 13
+  will: 11
+  athletics: 13
+  crafting: 12
+  nature: 11
+  survival: 15
+  stealth: 11
+speedFeet: 30
+maximumHitPoints: 80
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: blowgun
+  definition:
+    packId: orc-player-core
+    id: blowgun
+  placement:
+    kind: stowed
+- key: hatchet
+  definition:
+    packId: orc-player-core
+    id: hatchet
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: blowgun-darts
+  definition:
+    packId: orc-player-core
+    id: blowgun-darts
+  placement:
+    kind: stowed
+strikes:
+- key: hatchet
+  weapon: hatchet
+  attackModifier: 15
+  damageModifier: 7
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: blowgun
+  attackModifier: 15
+  rangeIncrementFeet: 20
+  reload: 1
+  traits:
+  - agile
+  damage:
+    flat: 1
+  damageType: piercing
+  damageModifier: 0
+  damageCategory: nonlethal
+grants:
+- kind: action
+  value: castaway-skittish
+- kind: action
+  value: castaway-cockamamie-rant
+- kind: action
+  value: castaway-snare-master
+- kind: feature
+  value: sneak-attack-1d6
+presentation:
+  name: Castaway
+  slug: castaway
+  description: |-
+    **Ranged** [one-action] blowgun +15 (agile, nonlethal, reload 1), **Damage** 1 piercing plus 2d6 poison and 1d6 persistent poison

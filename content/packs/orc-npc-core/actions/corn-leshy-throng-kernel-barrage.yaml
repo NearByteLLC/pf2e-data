@@ -1,0 +1,25 @@
+# generated
+# NPC Core p. 201. Corn Leshy Throng: the area at full strength, the damage, and the basic save are declared; the smaller area once
+# the troop has lost segments is left to the host.
+id: corn-leshy-throng-kernel-barrage
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: cone
+  sizeFeet: 30
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 18
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Kernel Barrage
+  slug: corn-leshy-throng-kernel-barrage
+  description: |-
+    The throng’s members fling a bombardment of corn kernels. Each creature in a 30-foot cone takes 2d6 bludgeoning damage with a DC 18 basic Reflex save. When the throng is reduced to 2 or fewer segments, this area decreases to a 15-foot cone.

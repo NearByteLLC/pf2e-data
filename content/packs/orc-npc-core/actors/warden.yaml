@@ -1,0 +1,115 @@
+# generated
+# NPC Core p. 117. Printed statistics; what no member carries is in the description as the printed line.
+id: warden
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 17
+  armorClass: 24
+  fortitude: 15
+  reflex: 15
+  will: 11
+  athletics: 15
+  nature: 11
+  stealth: 13
+  survival: 13
+speedFeet: 25
+maximumHitPoints: 100
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: backpack
+  definition:
+    packId: orc-player-core
+    id: backpack
+  placement:
+    kind: worn
+- key: bastard-sword
+  definition:
+    packId: orc-player-core
+    id: bastard-sword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bedroll
+  definition:
+    packId: orc-player-core
+    id: bedroll
+  placement:
+    kind: worn
+- key: compass
+  definition:
+    packId: orc-player-core
+    id: compass
+  placement:
+    kind: stowed
+- key: flint-and-steel
+  definition:
+    packId: orc-player-core
+    id: flint-and-steel
+  placement:
+    kind: stowed
+- key: pup-tent
+  definition:
+    packId: orc-player-core
+    id: pup-tent
+  placement:
+    kind: stowed
+- key: scale-mail
+  definition:
+    packId: orc-player-core
+    id: scale-mail
+  placement:
+    kind: worn
+strikes:
+- key: bastard-sword
+  weapon: bastard-sword
+  attackModifier: 16
+  damageModifier: 10
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+- key: composite-longbow
+  attackModifier: 17
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: action
+  value: warden-warding-strike
+- kind: feature
+  value: warden-wardens-protection
+presentation:
+  name: Warden
+  slug: warden
+  description: |-
+    **Items** +1 composite longbow (10 arrows), maps
+
+    **Ranged** [one-action] *composite longbow* +17 (deadly d10, magical, propulsive, range increment 100 feet, reload 0, volley 30 feet), **Damage** 1d8+8 piercing

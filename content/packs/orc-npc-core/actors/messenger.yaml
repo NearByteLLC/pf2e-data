@@ -1,0 +1,98 @@
+# generated
+# NPC Core p. 70. Printed statistics; what no member carries is in the description as the printed line.
+id: messenger
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 4
+  intelligence: 0
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 7
+  reflex: 10
+  will: 4
+  acrobatics: 8
+  athletics: 5
+  diplomacy: 6
+  society: 7
+  survival: 4
+speedFeet: 30
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 8
+  damageModifier: 2
+- key: fist
+  attackModifier: 8
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 8
+  damageModifier: 2
+- key: sling
+  attackModifier: 8
+  rangeIncrementFeet: 50
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - propulsive
+grants:
+- kind: feature
+  value: messenger-dont-shoot-the-messenger
+- kind: feature
+  value: messenger-road-runner
+- kind: feature
+  value: messenger-express-messenger
+- kind: action
+  value: messenger-special-delivery
+presentation:
+  name: Messenger
+  slug: messenger
+  description: |-
+    **Items** satchel of mail
+
+    **Ranged** [one-action] sling +8 (range increment 50 feet, propulsive), **Damage** 1d6+2 bludgeoning

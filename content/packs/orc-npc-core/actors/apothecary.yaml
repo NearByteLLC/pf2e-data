@@ -1,0 +1,117 @@
+# generated
+# NPC Core p. 60. Printed statistics; what no member carries is in the description as the printed line.
+id: apothecary
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 1
+  intelligence: 3
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 8
+  reflex: 3
+  will: 5
+  crafting: 5
+  medicine: 10
+  nature: 8
+speedFeet: 25
+maximumHitPoints: 8
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: lesser-acid-flask
+  definition:
+    packId: orc-player-core
+    id: lesser-acid-flask
+  placement:
+    kind: stowed
+- key: lesser-acid-flask-2
+  definition:
+    packId: orc-player-core
+    id: lesser-acid-flask
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: minor-elixir-of-life
+  definition:
+    packId: orc-player-core
+    id: minor-elixir-of-life
+  placement:
+    kind: stowed
+- key: minor-elixir-of-life-2
+  definition:
+    packId: orc-player-core
+    id: minor-elixir-of-life
+  placement:
+    kind: stowed
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: leather-apron
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+resistances:
+- type: poison
+  value: 2
+strikes:
+- key: stone-pestle
+  attackModifier: 4
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: acid-flask
+  attackModifier: 5
+  rangeIncrementFeet: 20
+  damage:
+    flat: 1
+  damageType: acid
+  damageModifier: 0
+grants:
+- kind: feature
+  value: apothecary-medical-specialist
+- kind: feature
+  value: apothecary-medical-wisdom
+presentation:
+  name: Apothecary
+  slug: apothecary
+  description: |-
+    **Skills** Crafting +5 (+8 for alchemy and medication)
+
+    **Saves** +1 circumstance to all saves vs. poisons
+
+    **Items** leather apron (functions as padded armor), mortar and pestle
+
+    **Ranged** [one-action] acid flask +5 (range increment 20 feet, splash), **Damage** 1 acid plus 1d6 persistent acid and 1 splash acid

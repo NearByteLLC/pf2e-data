@@ -1,0 +1,195 @@
+# generated
+# NPC Core p. 125. Printed statistics; what no member carries is in the description as the printed line.
+id: juggler
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 9
+  armorClass: 17
+  fortitude: 6
+  reflex: 11
+  will: 7
+  acrobatics: 8
+  athletics: 8
+  performance: 11
+  lore:
+  - subject: Circus
+    value: 8
+speedFeet: 25
+maximumHitPoints: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: juggling-club
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+- key: juggling-club-2
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+- key: juggling-club-3
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+- key: dart
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dart-2
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-3
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-4
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-5
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-6
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-7
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-8
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-9
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-10
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: torch
+  definition:
+    packId: orc-player-core
+    id: torch
+  placement:
+    kind: stowed
+- key: torch-2
+  definition:
+    packId: orc-player-core
+    id: torch
+  placement:
+    kind: stowed
+- key: torch-3
+  definition:
+    packId: orc-player-core
+    id: torch
+  placement:
+    kind: stowed
+strikes:
+- key: juggling-club
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dart
+  weapon: dart
+  attackModifier: 10
+  damageModifier: 4
+- key: juggling-club-ranged
+  attackModifier: 10
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - thrown
+- key: torch
+  attackModifier: 10
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: juggler-juggling-specialist
+- kind: action
+  value: juggler-return-throw
+- kind: action
+  value: juggler-juggle
+- kind: action
+  value: juggler-juggling-bounce
+presentation:
+  name: Juggler
+  slug: juggler
+  description: |-
+    **Skills** Performance +11 (+13 when juggling)
+
+    **Items** juggling club (3, functions as a light hammer)
+
+    **Ranged** [one-action] torch +10 (thrown 10 feet), **Damage** 1d4+4 bludgeoning plus 1 fire

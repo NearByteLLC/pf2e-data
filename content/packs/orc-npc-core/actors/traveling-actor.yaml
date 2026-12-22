@@ -1,0 +1,80 @@
+# generated
+# NPC Core p. 127. Printed statistics; what no member carries is in the description as the printed line.
+id: traveling-actor
+level: 3
+traits:
+- human
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 0
+  intelligence: 1
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 12
+  armorClass: 18
+  fortitude: 6
+  reflex: 12
+  will: 9
+  acrobatics: 7
+  athletics: 7
+  deception: 10
+  performance: 10
+  society: 9
+  lore:
+  - subject: Theater
+    value: 9
+speedFeet: 25
+maximumHitPoints: 35
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: padded-armor
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+- key: wooden-sword
+  definition:
+    packId: orc-player-core
+    id: light-mace
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: wooden-sword
+  weapon: wooden-sword
+  attackModifier: 12
+  damageModifier: 6
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: action
+  value: traveling-actor-dramatic-death
+- kind: feature
+  value: traveling-actor-versatile-performance
+- kind: action
+  value: traveling-actor-overacted-strike
+presentation:
+  name: Traveling Actor
+  slug: traveling-actor
+  description: |-
+    **Languages** up to 4 other languages
+
+    **Items** wooden sword (functions as a light mace)
+
+    **Melee** [one-action] wooden sword +12 (agile, finesse, shove), **Damage** 1d4+6 bludgeoning

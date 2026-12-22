@@ -1,0 +1,104 @@
+# generated
+# NPC Core p. 160. Printed statistics; what no member carries is in the description as the printed line.
+id: wealthy-vigilante
+level: 8
+traits:
+- rare
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 1
+  intelligence: 3
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 15
+  armorClass: 27
+  fortitude: 12
+  reflex: 17
+  will: 15
+  acrobatics: 16
+  athletics: 16
+  deception: 17
+  intimidation: 17
+  society: 16
+  stealth: 17
+speedFeet: 25
+maximumHitPoints: 120
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: lifting-belt
+  definition:
+    packId: orc-gm-core
+    id: lifting-belt
+  placement:
+    kind: worn
+    slot: belt
+- key: moderate-healing-potion
+  definition:
+    packId: orc-gm-core
+    id: moderate-healing-potion
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: longsword
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 18
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: flintlock-musket
+  attackModifier: 17
+  rangeIncrementFeet: 70
+  reload: 1
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - fatal: d10
+  - magical
+grants:
+- kind: feature
+  value: wealthy-vigilante-custom-gear
+- kind: feature
+  value: wealthy-vigilante-talisman-prepper
+- kind: action
+  value: wealthy-vigilante-quick-replace
+- kind: action
+  value: wealthy-vigilante-calculated-strike
+presentation:
+  name: Wealthy Vigilante
+  slug: wealthy-vigilante
+  description: |-
+    **Items** crimefighting pouches (function as sleeves of storage), +1 striking flintlock musket (10 rounds), +1 striking longsword
+
+    **Ranged** [one-action] *flintlock musket* +17 (concussive, fatal d10, magical, range increment 70 feet, reload 1), **Damage** 2d6+6 piercing

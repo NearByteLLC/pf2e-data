@@ -1,0 +1,94 @@
+# generated
+# NPC Core p. 97. Printed statistics; what no member carries is in the description as the printed line.
+id: cultist
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: 1
+  wisdom: -1
+  charisma: 0
+statistics:
+  perception: 4
+  armorClass: 17
+  fortitude: 7
+  reflex: 8
+  will: 4
+  deception: 3
+  intimidation: 3
+  occultism: 4
+  society: 4
+  stealth: 6
+  lore:
+  - subject: Cult
+    value: 8
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: cultist-garb
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 6
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: cultist-fanatical-frenzy
+presentation:
+  name: Cultist
+  slug: cultist
+  description: |-
+    **Skills** Cult Lore (for the cultist’s own cult) +8
+
+    **Will** or +2 vs. higher-ranking members of the cult
+
+    **Items** cultist garb (functions as leather armor), occult text

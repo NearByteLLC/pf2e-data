@@ -1,0 +1,156 @@
+# generated
+# NPC Core p. 100. Printed statistics; what no member carries is in the description as the printed line.
+id: demonologist
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 2
+  intelligence: 4
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 15
+  armorClass: 22
+  fortitude: 13
+  reflex: 12
+  will: 15
+  arcana: 16
+  diplomacy: 11
+  religion: 15
+  lore:
+  - subject: Academia
+    value: 14
+  - subject: Demon
+    value: 18
+speedFeet: 25
+maximumHitPoints: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+strikes:
+- key: longspear
+  attackModifier: 17
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - magical
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: demonologist-demonic-temptation
+- kind: action
+  value: demonologist-breach-the-demon-plane
+- kind: feature
+  value: demonologist-demon-summoning
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 25
+  attack: 17
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: dispelling-globe
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: acid-grip
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: environmental-endurance
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: mending
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+presentation:
+  name: Demonologist
+  slug: demonologist
+  description: |-
+    **Skills** Diplomacy +11 (+13 with demons)
+
+    **Items** +1 longspear, robes, book of fiend lore (spellbook)

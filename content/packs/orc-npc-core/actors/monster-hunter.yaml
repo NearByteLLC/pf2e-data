@@ -1,0 +1,95 @@
+# generated
+# NPC Core p. 83. Printed statistics; what no member carries is in the description as the printed line.
+id: monster-hunter
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 3
+  intelligence: 1
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 13
+  armorClass: 22
+  fortitude: 15
+  reflex: 11
+  will: 13
+  athletics: 15
+  stealth: 13
+  survival: 11
+  lore:
+  - subject: Monster
+    value: 13
+speedFeet: 20
+maximumHitPoints: 105
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: composite-longbow
+  definition:
+    packId: orc-player-core
+    id: composite-longbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: greataxe
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 12
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - magical
+  - sweep
+  riders:
+  - monster-hunter-primal-fear
+- key: composite-longbow
+  weapon: composite-longbow
+  attackModifier: 14
+  damageModifier: 6
+  riders:
+  - monster-hunter-primal-fear
+grants:
+- kind: feature
+  value: monster-hunter-favored-game
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: monster-hunter-hunters-onslaught
+- kind: action
+  value: monster-hunter-primal-fear
+- kind: action
+  value: monster-hunter-sudden-charge
+presentation:
+  name: Monster Hunter
+  slug: monster-hunter
+  description: |-
+    **Items** +1 greataxe
+
+    **Ranged** [one-action] composite longbow +14 (deadly d10, propulsive, range increment 100 feet, reload 0, volley 30 feet), **Damage** 1d8+6 piercing plus primal fear

@@ -1,0 +1,229 @@
+# generated
+# NPC Core p. 37. Printed statistics; what no member carries is in the description as the printed line.
+id: deific-vessel-of-undeath
+level: 15
+traits:
+- rare
+- divine
+- human
+- humanoid
+- unholy
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 6
+  intelligence: 2
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 27
+  armorClass: 35
+  fortitude: 28
+  reflex: 24
+  will: 26
+  athletics: 26
+  deception: 27
+  intimidation: 29
+  religion: 31
+  lore:
+  - subject: Undead
+    value: 33
+speedFeet: 25
+speeds:
+  fly: 25
+maximumHitPoints: 300
+senses:
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: scythe
+  definition:
+    packId: orc-player-core
+    id: scythe
+  placement:
+    kind: stowed
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- condition: unconscious
+resistances:
+- type: void
+  value: 15
+weaknesses:
+- trait: holy
+  value: 15
+strikes:
+- key: decaying-frost-scythe
+  attackModifier: 28
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 11
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  - damageType: void
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - deadly: d10
+  - magical
+  - trip
+- key: decaying-frost-fist
+  attackModifier: 28
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  - damageType: void
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - agile
+  - magical
+  - unarmed
+- key: grave-pulse
+  attackModifier: 27
+  effectTraits:
+  - cold
+  - unholy
+  - void
+  rangeIncrementFeet: 120
+  damage:
+    count: 3
+    sides: 6
+  damageType: cold
+  damageModifier: 0
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 8
+grants:
+- kind: feature
+  value: deific-vessel-of-undeath-mark-of-fate
+- kind: feature
+  value: deific-vessel-of-undeath-void-tendrils
+- kind: feature
+  value: deific-vessel-of-undeath-limited-lifespan
+- kind: feature
+  value: deific-vessel-of-undeath-shattered-vessel
+- kind: action
+  value: deific-vessel-of-undeath-borrow-time
+- kind: feature
+  value: deific-vessel-of-undeath-grave-chill
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 39
+  attack: 31
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 8
+    uses: 4
+  - spell:
+      packId: orc-player-core
+      id: mask-of-terror
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-decree
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: eclipse-burst
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vampiric-exsanguination
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: zealous-conviction
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Deific Vessel of {{slot:undeathDeity}}
+  slug: deific-vessel-of-undeath
+  slots:
+    undeathDeity:
+      id: undeath-deity
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** +2 resilient explorer’s clothing
+
+    **Melee** [one-action] *decaying frost scythe* +28 (deadly d10, death, magical, trip, unholy), **Damage** 3d10+11 slashing plus 1d6 cold and 1d4 void
+
+    **Melee** [one-action] *decaying frost fist* +28 (agile, death, magical, unarmed, unholy), **Damage** 3d4+11 bludgeoning plus 1d6 cold and 1d4 void
+
+    **Ranged** [one-action] grave pulse +27 (cold, death, ranged 120 feet, unholy, void) **Damage** 3d6 cold plus 2d8 void

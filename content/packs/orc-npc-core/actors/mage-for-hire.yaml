@@ -1,0 +1,128 @@
+# generated
+# NPC Core p. 82. Printed statistics; what no member carries is in the description as the printed line.
+id: mage-for-hire
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 1
+  intelligence: 4
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 8
+  reflex: 9
+  will: 10
+  arcana: 11
+  society: 9
+  stealth: 7
+  thievery: 9
+speedFeet: 25
+maximumHitPoints: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: invisibility-potion
+  definition:
+    packId: orc-gm-core
+    id: invisibility-potion
+  placement:
+    kind: stowed
+- key: spellbook
+  definition:
+    packId: orc-player-core
+    id: spellbook
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: thieves-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 7
+  damageModifier: 0
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: floating-flame
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: knock
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: mystic-armor
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+presentation:
+  name: Mage for Hire
+  slug: mage-for-hire

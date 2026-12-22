@@ -1,0 +1,138 @@
+# generated
+# NPC Core p. 30. Printed statistics; what no member carries is in the description as the printed line.
+id: prophet
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 0
+  intelligence: 1
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 10
+  armorClass: 17
+  fortitude: 8
+  reflex: 7
+  will: 11
+  diplomacy: 8
+  performance: 8
+  religion: 7
+  survival: 7
+speedFeet: 25
+maximumHitPoints: 25
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: flail
+  definition:
+    packId: orc-player-core
+    id: flail
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: manifesto
+  definition:
+    packId: orc-player-core
+    id: religious-text
+  placement:
+    kind: stowed
+strikes:
+- key: flail
+  weapon: flail
+  attackModifier: 8
+  damageModifier: 2
+- key: fist
+  attackModifier: 8
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+- key: rock
+  attackModifier: 7
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - thrown
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 18
+  attack: 10
+  cantripRank: 1
+  slots:
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+- key: cleric-domain
+  tradition: divine
+  type: focus
+  dc: 18
+  rank: 1
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-fate
+presentation:
+  name: Prophet
+  slug: prophet
+  description: |-
+    **Skills** Performance +8 (+10 to spout prophecy)
+
+    **Items** manifesto (functions as a religious text), pouch of rocks (10), robes

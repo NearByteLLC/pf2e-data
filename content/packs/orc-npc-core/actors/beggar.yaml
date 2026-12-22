@@ -1,0 +1,60 @@
+# generated
+# NPC Core p. 40. Printed statistics; what no member carries is in the description as the printed line.
+id: beggar
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 3
+  armorClass: 14
+  fortitude: 4
+  reflex: 7
+  will: 3
+  athletics: 3
+  deception: 3
+  diplomacy: 3
+  stealth: 5
+  lore:
+  - subject: Underworld
+    value: 2
+speedFeet: 25
+maximumHitPoints: 10
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - unarmed
+- key: rock
+  attackModifier: 5
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - thrown
+grants:
+- kind: action
+  value: beggar-beat-a-retreat
+presentation:
+  name: Beggar
+  slug: beggar

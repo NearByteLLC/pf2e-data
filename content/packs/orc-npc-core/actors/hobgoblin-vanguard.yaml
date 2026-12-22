@@ -1,0 +1,84 @@
+# generated
+# NPC Core p. 195. Printed statistics; what no member carries is in the description as the printed line.
+id: hobgoblin-vanguard
+level: 8
+traits:
+- hobgoblin
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 3
+  intelligence: 2
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 19
+  reflex: 13
+  will: 16
+  athletics: 18
+  crafting: 17
+  intimidation: 16
+  survival: 16
+speedFeet: 20
+maximumHitPoints: 150
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: alchemists-toolkit
+  definition:
+    packId: orc-player-core
+    id: alchemists-toolkit
+  placement:
+    kind: stowed
+- key: full-plate
+  definition:
+    packId: orc-player-core
+    id: full-plate
+  placement:
+    kind: worn
+strikes:
+- key: maul
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - magical
+  - shove
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+- key: fist
+  attackModifier: 19
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: action
+  value: hobgoblin-vanguard-shock-and-awe
+- kind: action
+  value: knockdown
+presentation:
+  name: Hobgoblin Vanguard
+  slug: hobgoblin-vanguard
+  description: |-
+    **Items** alchemical grenades (4), +1 striking maul
+
+    **Ranged** [one-action] alchemical grenade +16 (range increment 20 feet, splash), **Damage** 2d8 acid, cold, electricity, or fire plus 2 persistent damage and 2 splash damage of the same type

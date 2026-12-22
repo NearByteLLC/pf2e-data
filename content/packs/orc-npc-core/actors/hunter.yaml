@@ -1,0 +1,102 @@
+# generated
+# NPC Core p. 57. Printed statistics; what no member carries is in the description as the printed line.
+id: hunter
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 17
+  armorClass: 25
+  fortitude: 12
+  reflex: 17
+  will: 15
+  medicine: 15
+  nature: 17
+  stealth: 17
+  survival: 17
+  lore:
+  - subject: Forest
+    value: 13
+speedFeet: 25
+maximumHitPoints: 115
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 1
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 17
+  damageModifier: 10
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 17
+  damageModifier: 10
+- key: fist
+  attackModifier: 17
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+- key: composite-longbow
+  attackModifier: 18
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: feature
+  value: hunter-expert-subsistence
+- kind: feature
+  value: hunter-forest-walker
+- kind: action
+  value: hunter-on-the-hunt
+presentation:
+  name: Hunter
+  slug: hunter
+  description: |-
+    **Items** +1 composite longbow
+
+    **Ranged** [one-action] *composite longbow* +18 (deadly d10, magical, propulsive, range increment 100 feet, reload 0, volley 30 feet), **Damage** 1d8+8 piercing

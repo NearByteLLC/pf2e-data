@@ -1,0 +1,48 @@
+# NPC Core p. 50. A firearm from the weapons table, with the firearm critical specialization the page prints. Not declared: the firearm
+# traits (concussive, kickback), which are carried as labels and described in the text.
+id: arquebus
+category: weapon
+level: 0
+price:
+  gold: 8
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 150
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+traits:
+- fatal: d12
+labels:
+- uncommon
+- concussive
+- kickback
+presentation:
+  name: Arquebus
+  slug: arquebus
+  description: |-
+    **Concussive** When determining a creature’s resistance or immunity to damage from this weapon, use the weaker of the target’s resistance or immunity to piercing or to bludgeoning. Resistance or immunity to all physical damage, or all damage, applies as normal.
+
+    **Kickback** This weapon deals 1 additional damage with all attacks. Firing it gives a –2 circumstance penalty to the attack roll, but characters with +2 or more Strength ignore the penalty. Attaching it to a deployed bipod, tripod, or other stabilizer can lower or negate this penalty.

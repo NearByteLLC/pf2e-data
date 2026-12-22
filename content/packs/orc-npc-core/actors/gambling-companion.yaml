@@ -1,0 +1,94 @@
+# generated
+# NPC Core p. 212. Printed statistics; what no member carries is in the description as the printed line.
+id: gambling-companion
+level: 3
+traits:
+- humanoid
+- tengu
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 0
+  intelligence: 2
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 12
+  armorClass: 18
+  fortitude: 6
+  reflex: 12
+  will: 9
+  deception: 11
+  diplomacy: 11
+  society: 9
+  thievery: 9
+  lore:
+  - subject: Games
+    value: 16
+speedFeet: 25
+maximumHitPoints: 46
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: tengu-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-3
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: beak
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - finesse
+- key: dagger
+  weapon: dagger
+  attackModifier: 10
+  damageModifier: 2
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 10
+  damageModifier: 2
+grants:
+- kind: feature
+  value: gambling-companion-social-specialist
+- kind: feature
+  value: gambling-companion-gamers-guidance
+- kind: action
+  value: gambling-companion-distracting-trick
+presentation:
+  name: Gambling Companion
+  slug: gambling-companion
+  description: |-
+    **Languages** three others
+
+    **Perception** +14 to Sense Motive
+
+    **Skills** Thievery +9 (+11 for sleight of hand)
+
+    **Items** cards, dice

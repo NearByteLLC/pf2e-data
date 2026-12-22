@@ -1,0 +1,104 @@
+# generated
+# NPC Core p. 188. Printed statistics; what no member carries is in the description as the printed line.
+id: big-boss-goblin
+level: 6
+size: small
+traits:
+- goblin
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 3
+  intelligence: 1
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 16
+  armorClass: 22
+  fortitude: 17
+  reflex: 11
+  will: 14
+  athletics: 15
+  diplomacy: 13
+  intimidation: 15
+  stealth: 11
+speedFeet: 25
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: horsechopper
+  attackModifier: 17
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - magical
+  - trip
+  - versatile:
+    - piercing
+- key: jaws
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - finesse
+  - unarmed
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 14
+  damageModifier: 2
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: big-boss-goblin-not-me
+- kind: feature
+  value: big-boss-goblin-no-fight-fair
+- kind: action
+  value: big-boss-goblin-stab-it-stab-it-stab-it
+presentation:
+  name: Big Boss Goblin
+  slug: big-boss-goblin
+  description: |-
+    **Items** battered crown (or other symbol of authority), +1 horsechopper

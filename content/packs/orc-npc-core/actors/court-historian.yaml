@@ -1,0 +1,83 @@
+# generated
+# NPC Core p. 12. Printed statistics; what no member carries is in the description as the printed line.
+id: court-historian
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: -1
+  intelligence: 5
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 7
+  armorClass: 13
+  fortitude: 3
+  reflex: 5
+  will: 9
+  society: 9
+  lore:
+  - subject: Genealogy
+    value: 13
+  - subject: Scribing
+    value: 13
+speedFeet: 25
+maximumHitPoints: 7
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: inkwell
+  attackModifier: 5
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: court-historian-historical-specialist
+- kind: feature
+  value: court-historian-records-dont-lie
+- kind: action
+  value: court-historian-distracting-diatribe
+presentation:
+  name: Court Historian
+  slug: court-historian
+  description: |-
+    **Skills** Lore (their noble court) +13
+
+    **Skills** Lore (their settlement) +13
+
+    **Items** court record, inkwell

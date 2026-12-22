@@ -1,0 +1,81 @@
+# generated
+# NPC Core p. 219. Printed statistics; what no member carries is in the description as the printed line.
+id: beast-eidolon
+level: 10
+traits:
+- beast
+- eidolon
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: -1
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 21
+  armorClass: 29
+  fortitude: 19
+  reflex: 18
+  will: 19
+  acrobatics: 16
+  athletics: 21
+  intimidation: 22
+  nature: 15
+speedFeet: 25
+maximumHitPoints: 180
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: cold
+  value: 10
+strikes:
+- key: horn
+  attackModifier: 22
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: hoof
+  attackModifier: 22
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+grants:
+- kind: action
+  value: beast-eidolon-furious-charge
+- kind: action
+  value: beast-eidolon-primal-roar
+- kind: action
+  value: beast-eidolon-rend
+- kind: action
+  value: beast-eidolon-scent-of-blood
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Beast Eidolon
+  slug: beast-eidolon

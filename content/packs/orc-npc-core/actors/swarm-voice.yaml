@@ -1,0 +1,127 @@
+# generated
+# NPC Core p. 210. Printed statistics; what no member carries is in the description as the printed line.
+id: swarm-voice
+level: 3
+size: small
+traits:
+- humanoid
+- ratfolk
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 0
+  intelligence: 3
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 7
+  reflex: 8
+  will: 11
+  acrobatics: 8
+  athletics: 9
+  diplomacy: 17
+  intimidation: 15
+  performance: 15
+  society: 16
+  survival: 10
+  lore:
+  - subject: Legal
+    value: 16
+speedFeet: 25
+maximumHitPoints: 45
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: ratfolk-language
+startingItems:
+- key: lesser-acid-flask
+  definition:
+    packId: orc-player-core
+    id: lesser-acid-flask
+  placement:
+    kind: stowed
+- key: lesser-acid-flask-2
+  definition:
+    packId: orc-player-core
+    id: lesser-acid-flask
+  placement:
+    kind: stowed
+- key: lesser-acid-flask-3
+  definition:
+    packId: orc-player-core
+    id: lesser-acid-flask
+  placement:
+    kind: stowed
+- key: lesser-acid-flask-4
+  definition:
+    packId: orc-player-core
+    id: lesser-acid-flask
+  placement:
+    kind: stowed
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: longspear
+  definition:
+    packId: orc-player-core
+    id: longspear
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: longspear
+  weapon: longspear
+  attackModifier: 11
+  damageModifier: 5
+- key: jaws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - agile
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 10
+  damageModifier: 3
+grants:
+- kind: feature
+  value: swarm-voice-voice-of-the-swarm
+- kind: action
+  value: swarm-voice-advise-swarm
+- kind: action
+  value: swarm-voice-chittering-terror
+- kind: feature
+  value: tunnel-viper-swarming
+presentation:
+  name: Swarm Voice
+  slug: swarm-voice
+  description: |-
+    **Perception** +18 to Sense Motive
+
+    **Ranged** [one-action] alchemical bomb +10 (range increment 20 feet, splash), **Damage** 1d6 persistent acid plus 1 acid splash damage

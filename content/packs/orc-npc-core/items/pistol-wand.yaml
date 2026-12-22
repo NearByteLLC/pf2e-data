@@ -1,0 +1,52 @@
+# NPC Core p. 81. A +1 flintlock pistol that also holds a spell as a wand does. Not declared: the wand activation and its overcharge, and Strikes with
+# its stock.
+id: pistol-wand
+category: weapon
+level: 4
+price:
+  gold: 100
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 40
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+  etchedRunes:
+  - weapon-potency-1
+traits:
+- fatal: d8
+labels:
+- rare
+- concussive
+- magical
+- wand
+undeclaredActivations: 1
+presentation:
+  name: Pistol Wand
+  slug: pistol-wand
+  description: |-
+    This *+1 flintlock pistol* has a reinforced stock permanently attached to it, and the pistol’s *potency rune* (and any other runes) applies to Strikes with the stock as well.
+
+    **Activate** Cast a Spell; **Frequency** once per day, plus overcharge; **Effect** You cast *enfeeble*.

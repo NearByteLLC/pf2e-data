@@ -1,0 +1,90 @@
+# generated
+# NPC Core p. 204. Printed statistics; what no member carries is in the description as the printed line.
+id: tidewater-guard
+level: 4
+traits:
+- humanoid
+- lizardfolk
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 1
+  intelligence: -1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 11
+  reflex: 11
+  will: 10
+  acrobatics: 11
+  athletics: 12
+  nature: 10
+  stealth: 11
+  survival: 10
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: iruxi-language
+startingItems:
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: trident
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+- key: claw
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - agile
+- key: trident-ranged
+  attackModifier: 13
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: tidewater-guard-deep-breath
+- kind: feature
+  value: tidewater-guard-tethered-tridents
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: tidewater-guard-reel-in
+- kind: feature
+  value: tidewater-guard-terrain-advantage
+presentation:
+  name: Tidewater Guard
+  slug: tidewater-guard
+  description: |-
+    **Skills** Stealth +11 (+12 while underwater)
+
+    **Items** trident with 50 feet of line (2)
+
+    **Melee** [one-action] trident +14 (tethered), **Damage** 1d8+7 piercing
+
+    **Ranged** [one-action] trident +13 (tethered, thrown 20 feet), **Damage** 1d8+7 piercing

@@ -1,0 +1,76 @@
+# generated
+# NPC Core p. 108. Printed statistics; what no member carries is in the description as the printed line.
+id: barrister
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 1
+  intelligence: 3
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 6
+  armorClass: 13
+  fortitude: 3
+  reflex: 3
+  will: 12
+  deception: 10
+  diplomacy: 12
+  performance: 10
+  society: 9
+  lore:
+  - subject: Legal
+    value: 13
+speedFeet: 25
+maximumHitPoints: 8
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: court-garb
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: law-book
+  definition:
+    packId: orc-player-core
+    id: scholarly-journal
+  placement:
+    kind: stowed
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 4
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: barrister-legal-specialist
+- kind: feature
+  value: barrister-sway-the-judge-and-jury
+- kind: action
+  value: barrister-cite-precedent
+presentation:
+  name: Barrister
+  slug: barrister
+  description: |-
+    **Items** court garb (functions as fine clothing), law book (functions as scholarly journal)

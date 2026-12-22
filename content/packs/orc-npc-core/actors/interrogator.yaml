@@ -1,0 +1,119 @@
+# generated
+# NPC Core p. 158. Printed statistics; what no member carries is in the description as the printed line.
+id: interrogator
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 13
+  armorClass: 22
+  fortitude: 12
+  reflex: 12
+  will: 11
+  athletics: 15
+  intimidation: 13
+  medicine: 13
+speedFeet: 25
+maximumHitPoints: 90
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dart
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dart-2
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-3
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-4
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-5
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: leather-apron
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: war-razor
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - backstabber
+  - deadly: d8
+  - magical
+  riders:
+  - interrogator-torment
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+  riders:
+  - interrogator-torment
+- key: dart
+  weapon: dart
+  attackModifier: 15
+  damageModifier: 7
+  riders:
+  - interrogator-torment
+grants:
+- kind: action
+  value: interrogator-blood-and-fear
+- kind: action
+  value: interrogator-hobble
+- kind: action
+  value: interrogator-torment
+presentation:
+  name: Interrogator
+  slug: interrogator
+  description: |-
+    **Items** leather apron (functions as leather armor), +1 war razor

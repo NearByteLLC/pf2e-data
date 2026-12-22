@@ -1,0 +1,101 @@
+# generated
+# NPC Core p. 29. Printed statistics; what no member carries is in the description as the printed line.
+id: abbot-of-wealth
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 1
+  constitution: -2
+  intelligence: 2
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 7
+  armorClass: 14
+  fortitude: 3
+  reflex: 4
+  will: 11
+  deception: 6
+  diplomacy: 8
+  religion: 21
+  society: 7
+speedFeet: 25
+maximumHitPoints: 15
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: utopian
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: griffon-cane
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: griffon-cane
+  weapon: griffon-cane
+  attackModifier: 6
+  damageModifier: 3
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: crossbow
+  attackModifier: 6
+  rangeIncrementFeet: 120
+  reload: 1
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 2
+grants:
+- kind: feature
+  value: abbot-of-wealth-religious-specialist
+- kind: feature
+  value: abbot-of-wealth-true-faith
+- kind: action
+  value: abbot-of-wealth-divine-protection
+presentation:
+  name: Abbot of {{slot:wealthDeity}}
+  slug: abbot-of-wealth
+  slots:
+    wealthDeity:
+      id: wealth-deity
+  description: |-
+    **Skills** Diplomacy +8 (+10 with members of own faith)
+
+    **Items** griffon cane (functions as a staff), religious symbol of {{slot:wealthDeity}}
+
+    **Melee** [one-action] griffon cane +6 (two-hand d8), **Damage** 1d4+3 bludgeoning
+
+    **Melee** [one-action] crossbow +6 (range increment 120 feet, reload 1), **Damage** 1d8+2 piercing

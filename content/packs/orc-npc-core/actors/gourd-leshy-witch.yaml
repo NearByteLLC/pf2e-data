@@ -1,0 +1,217 @@
+# generated
+# NPC Core p. 202. Printed statistics; what no member carries is in the description as the printed line.
+id: gourd-leshy-witch
+level: 6
+size: small
+traits:
+- leshy
+- plant
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 1
+  intelligence: 4
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 12
+  armorClass: 22
+  fortitude: 11
+  reflex: 14
+  will: 14
+  acrobatics: 12
+  intimidation: 13
+  nature: 14
+  occultism: 16
+  survival: 12
+speedFeet: 25
+maximumHitPoints: 80
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: 1-broom
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: broom
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - two-hand: d8
+- key: dagger
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 12
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: gourd-leshy-witch-verdant-burst
+- kind: action
+  value: gourd-leshy-witch-change-shape
+- kind: action
+  value: gourd-leshy-witch-short-flight
+- kind: action
+  value: gourd-leshy-witch-sweeping-spell
+spellcasting:
+- key: occult-prepared
+  tradition: occult
+  type: prepared
+  dc: 24
+  attack: 16
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: vampiric-feast
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: ill-omen
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 3
+    uses: constant
+- key: witch-hex
+  tradition: occult
+  type: focus
+  dc: 24
+  rank: 3
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: wilding-word
+presentation:
+  name: Gourd Leshy Witch
+  slug: gourd-leshy-witch
+  description: |-
+    **Languages** *speak with plants* (gourds only)
+
+    **Items** +1 broom (functions as a staff)
+
+    **Primal Innate Spells** *speak with plants* (gourds only)

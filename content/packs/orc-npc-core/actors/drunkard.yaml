@@ -1,0 +1,69 @@
+# generated
+# NPC Core p. 41. Printed statistics; what no member carries is in the description as the printed line.
+id: drunkard
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 4
+  intelligence: -1
+  wisdom: 0
+  charisma: 2
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 10
+  reflex: 8
+  will: 6
+  athletics: 7
+  intimidation: 8
+  lore:
+  - subject: Alcohol
+    value: 3
+speedFeet: 25
+maximumHitPoints: 40
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: drunkards-outfit
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+strikes:
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+- key: pewter-mug
+  attackModifier: 8
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - thrown
+grants:
+- kind: action
+  value: drunkard-drunken-flailing
+- kind: action
+  value: drunkard-drunken-rage
+presentation:
+  name: Drunkard
+  slug: drunkard
+  description: |-
+    **Items** drunkard’s outfit (functions as padded armor), pewter mug

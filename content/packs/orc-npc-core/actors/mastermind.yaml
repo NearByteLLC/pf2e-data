@@ -1,0 +1,191 @@
+# generated
+# NPC Core p. 156. Printed statistics; what no member carries is in the description as the printed line.
+id: mastermind
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 0
+  intelligence: 4
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 10
+  armorClass: 20
+  fortitude: 6
+  reflex: 11
+  will: 16
+  arcana: 13
+  deception: 15
+  diplomacy: 15
+  intimidation: 15
+  occultism: 15
+  performance: 17
+  religion: 11
+  society: 17
+  stealth: 11
+  thievery: 9
+  lore:
+  - subject: Underworld
+    value: 17
+speedFeet: 25
+maximumHitPoints: 55
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: disguise-kit
+  definition:
+    packId: orc-player-core
+    id: disguise-kit
+  placement:
+    kind: stowed
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 13
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 13
+  damageModifier: 6
+grants:
+- kind: feature
+  value: mastermind-manipulation-specialist
+- kind: feature
+  value: mastermind-versatile-performance
+- kind: feature
+  value: mastermind-scoundrels-feint
+- kind: feature
+  value: sneak-attack-1d6
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 22
+  attack: 14
+  cantripRank: 2
+  slots:
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+- key: bard-composition
+  tradition: occult
+  type: focus
+  dc: 22
+  cantripRank: 2
+  focusPoints: 1
+  rank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: courageous-anthem
+  - spell:
+      packId: orc-player-core
+      id: uplifting-overture-spell
+presentation:
+  name: Mastermind
+  slug: mastermind
+  description: |-
+    **Languages** two additional languages
+
+    **Perception** +17 to Sense Motive

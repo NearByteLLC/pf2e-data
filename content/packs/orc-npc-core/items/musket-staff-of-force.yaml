@@ -1,0 +1,60 @@
+# NPC Core p. 81. A +1 flintlock musket that is also a staff; its spell list is declared as the `staff` member. Not declared: Strikes with its stock
+# (a separate melee attack that shares the musket’s runes).
+id: musket-staff-of-force
+category: weapon
+level: 4
+price:
+  gold: 100
+bulk: '1'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 70
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+  etchedRunes:
+  - weapon-potency-1
+traits:
+- fatal: d10
+labels:
+- rare
+- concussive
+- force
+- magical
+- staff
+staff:
+  cantrips:
+  - shield
+  ranks:
+  - rank: 1
+    spells:
+    - force-barrage
+presentation:
+  name: Musket Staff of Force
+  slug: musket-staff-of-force
+  description: |-
+    This *+1 flintlock musket* has a reinforced stock permanently attached to it, and the musket’s *weapon potency rune* (and any other runes) applies to Strikes with the stock as well. The *musket staff* also contains spells and can be prepared following the same rules as a staff.
+
+    - **Cantrip** *shield*
+    - **1st** *force barrage*

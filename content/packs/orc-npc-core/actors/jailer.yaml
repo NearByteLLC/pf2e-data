@@ -1,0 +1,123 @@
+# generated
+# NPC Core p. 112. Printed statistics; what no member carries is in the description as the printed line.
+id: jailer
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 8
+  reflex: 10
+  will: 7
+  athletics: 11
+  diplomacy: 5
+  intimidation: 7
+speedFeet: 25
+maximumHitPoints: 45
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: stowed
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: simple-manacles
+  definition:
+    packId: orc-player-core
+    id: simple-manacles
+  placement:
+    kind: stowed
+- key: signal-whistle
+  definition:
+    packId: orc-player-core
+    id: signal-whistle
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: club
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 10
+  damageModifier: 4
+- key: club-ranged
+  attackModifier: 10
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - thrown
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: jailer-efficient-capture
+- kind: action
+  value: jailer-intimidating-strike
+- kind: feature
+  value: jailer-subdue-prisoners
+presentation:
+  name: Jailer
+  slug: jailer
+  description: |-
+    **Perception** +10 to find concealed objects
+
+    **Items** keyring

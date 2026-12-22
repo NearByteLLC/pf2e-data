@@ -1,0 +1,187 @@
+# generated
+# NPC Core p. 94. Printed statistics; what no member carries is in the description as the printed line.
+id: mage-knight
+level: 10
+traits:
+- human
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 1
+  constitution: 2
+  intelligence: 4
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 17
+  armorClass: 29
+  fortitude: 18
+  reflex: 13
+  will: 21
+  arcana: 22
+  athletics: 21
+  lore:
+  - subject: Warfare
+    value: 20
+speedFeet: 20
+maximumHitPoints: 140
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: spellbook
+  definition:
+    packId: orc-player-core
+    id: spellbook
+  placement:
+    kind: stowed
+- key: steel-shield
+  definition:
+    packId: orc-player-core
+    id: steel-shield
+  placement:
+    kind: held
+    hands:
+    - 1
+strikes:
+- key: mace
+  attackModifier: 22
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+  - shove
+- key: fist
+  attackModifier: 21
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: shield-block
+- kind: action
+  value: mage-knight-bespell-strikes
+- kind: action
+  value: mage-knight-drain-bonded-item
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 28
+  attack: 20
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: impaling-spike
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: toxic-cloud
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: weapon-storm
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: vampiric-feast
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: wall-of-thorns
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+- key: wizard-school
+  tradition: arcane
+  type: focus
+  dc: 28
+  rank: 5
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: energy-absorption
+  - spell:
+      packId: orc-player-core
+      id: force-bolt
+presentation:
+  name: Mage Knight
+  slug: mage-knight
+  description: |-
+    **Ref** +16 against damaging effects
+
+    **Items** +1 full plate, +1 striking mace

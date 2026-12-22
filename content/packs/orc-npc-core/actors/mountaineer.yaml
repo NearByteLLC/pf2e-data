@@ -1,0 +1,147 @@
+# generated
+# NPC Core p. 55. Printed statistics; what no member carries is in the description as the printed line.
+id: mountaineer
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 15
+  armorClass: 21
+  fortitude: 14
+  reflex: 12
+  will: 9
+  acrobatics: 13
+  athletics: 13
+  nature: 12
+  survival: 12
+  lore:
+  - subject: Mountain
+    value: 15
+speedFeet: 25
+maximumHitPoints: 80
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: earth-elemental-language
+- settingSlot: fire-elemental-language
+startingItems:
+- key: extreme-climbing-kit
+  definition:
+    packId: orc-player-core
+    id: extreme-climbing-kit
+  placement:
+    kind: stowed
+- key: compass
+  definition:
+    packId: orc-player-core
+    id: compass
+  placement:
+    kind: stowed
+- key: hatchet
+  definition:
+    packId: orc-player-core
+    id: hatchet
+  placement:
+    kind: stowed
+- key: hatchet-2
+  definition:
+    packId: orc-player-core
+    id: hatchet
+  placement:
+    kind: stowed
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: pick
+  definition:
+    packId: orc-player-core
+    id: pick
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: spyglass
+  definition:
+    packId: orc-player-core
+    id: spyglass
+  placement:
+    kind: stowed
+- key: survey-map
+  definition:
+    packId: orc-player-core
+    id: survey-map
+  placement:
+    kind: stowed
+strikes:
+- key: pick
+  weapon: pick
+  attackModifier: 14
+  damageModifier: 10
+- key: hatchet
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - sweep
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hatchet-ranged
+  attackModifier: 13
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - thrown
+grants:
+- kind: feature
+  value: mountaineer-experienced-steps
+- kind: feature
+  value: mountaineer-professional-climber
+- kind: action
+  value: mountaineer-lost-my-footing
+- kind: feature
+  value: mountaineer-tuck-and-roll
+- kind: feature
+  value: mountaineer-arctic-passage
+- kind: action
+  value: mountaineer-team-awareness
+- kind: action
+  value: mountaineer-chasm-crossing
+- kind: action
+  value: mountaineer-quick-draw
+presentation:
+  name: Mountaineer
+  slug: mountaineer
+  description: |-
+    **Skills** Acrobatics +13 (+15 to Balance on slippery ice)
+
+    **Items** chalk (10)

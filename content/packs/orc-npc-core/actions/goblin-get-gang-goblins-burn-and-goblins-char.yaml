@@ -1,0 +1,26 @@
+# generated
+# NPC Core p. 187. Goblin Get Gang: the area at full strength, the damage, and the basic save are declared; the smaller area once
+# the troop has lost segments is left to the host.
+id: goblin-get-gang-goblins-burn-and-goblins-char
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: burst
+  sizeFeet: 10
+rangeFeet: 30
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 20
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 8
+presentation:
+  name: Goblins Burn and Goblins Char!
+  slug: goblin-get-gang-goblins-burn-and-goblins-char
+  description: |-
+    The troop’s members throw a barrage of burning torches. Each creature in a 10-foot burst within 30 feet of the troop takes 2d8 fire damage with a DC 20 basic Reflex save. When the troop is reduced to 2 or fewer segments, this area decreases to a 5-foot burst.

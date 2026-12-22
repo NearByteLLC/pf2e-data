@@ -1,0 +1,102 @@
+# generated
+# NPC Core p. 56. Printed statistics; what no member carries is in the description as the printed line.
+id: tomb-raider
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: 2
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 13
+  armorClass: 21
+  fortitude: 10
+  reflex: 15
+  will: 11
+  acrobatics: 13
+  athletics: 13
+  deception: 7
+  society: 9
+  stealth: 11
+  thievery: 13
+  lore:
+  - subject: Architecture
+    value: 11
+  - subject: Engineering
+    value: 11
+speedFeet: 25
+speeds:
+  climb: 15
+maximumHitPoints: 75
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: climbing-kit
+  definition:
+    packId: orc-player-core
+    id: climbing-kit
+  placement:
+    kind: stowed
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: kukri
+  definition:
+    packId: orc-player-core
+    id: kukri
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: kukri
+  weapon: kukri
+  attackModifier: 15
+  damageModifier: 9
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 15
+  damageModifier: 6
+grants:
+- kind: feature
+  value: tomb-raider-hazard-spotter
+- kind: action
+  value: tomb-raider-trick-attack
+presentation:
+  name: Tomb Raider
+  slug: tomb-raider

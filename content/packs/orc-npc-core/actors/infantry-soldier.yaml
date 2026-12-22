@@ -1,0 +1,97 @@
+# generated
+# NPC Core p. 88. Printed statistics; what no member carries is in the description as the printed line.
+id: infantry-soldier
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 0
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 9
+  reflex: 6
+  will: 6
+  athletics: 10
+  intimidation: 7
+  lore:
+  - subject: Warfare
+    value: 6
+speedFeet: 25
+maximumHitPoints: 28
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: chain-mail
+  definition:
+    packId: orc-player-core
+    id: chain-mail
+  placement:
+    kind: worn
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: wooden-shield
+  definition:
+    packId: orc-player-core
+    id: wooden-shield
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 10
+  damageModifier: 6
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 6
+  damageModifier: 2
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: infantry-soldier-guardian-shield
+presentation:
+  name: Infantry Soldier
+  slug: infantry-soldier
+  description: |-
+    **AC** 20 with shield raised

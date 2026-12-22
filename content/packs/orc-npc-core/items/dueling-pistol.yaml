@@ -1,0 +1,46 @@
+# NPC Core p. 50. A firearm from the weapons table, with the firearm critical specialization the page prints. Not declared: the firearm
+# traits (concussive), which are carried as labels and described in the text.
+id: dueling-pistol
+category: weapon
+level: 1
+price:
+  gold: 12
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 60
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+traits:
+- fatal: d10
+labels:
+- uncommon
+- concealable
+- concussive
+presentation:
+  name: Dueling Pistol
+  slug: dueling-pistol
+  description: |-
+    **Concussive** When determining a creature’s resistance or immunity to damage from this weapon, use the weaker of the target’s resistance or immunity to piercing or to bludgeoning. Resistance or immunity to all physical damage, or all damage, applies as normal.

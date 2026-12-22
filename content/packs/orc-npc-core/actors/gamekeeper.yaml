@@ -1,0 +1,86 @@
+# generated
+# NPC Core p. 56. Printed statistics; what no member carries is in the description as the printed line.
+id: gamekeeper
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 17
+  reflex: 13
+  will: 12
+  athletics: 13
+  diplomacy: 11
+  intimidation: 13
+  nature: 15
+  survival: 15
+  lore:
+  - subject: Hunting
+    value: 11
+speedFeet: 25
+maximumHitPoints: 95
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: club
+  weapon: club
+  attackModifier: 15
+  damageModifier: 9
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: arbalest
+  attackModifier: 17
+  rangeIncrementFeet: 110
+  reload: 1
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: gamekeeper-move-it
+- kind: action
+  value: gamekeeper-sic-em
+- kind: feature
+  value: gamekeeper-keepers-revenge
+- kind: feature
+  value: gamekeeper-leader-of-the-pack
+presentation:
+  name: Gamekeeper
+  slug: gamekeeper
+  description: |-
+    **Items** animal treats, +1 arbalest (40 bolts)
+
+    **Ranged** [one-action] *arbalest* +17 (backstabber 1, magical, range increment 110 feet, reload 1), **Damage** 1d10+6 piercing

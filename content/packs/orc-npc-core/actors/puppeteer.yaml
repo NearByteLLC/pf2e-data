@@ -1,0 +1,77 @@
+# generated
+# NPC Core p. 129. Printed statistics; what no member carries is in the description as the printed line.
+id: puppeteer
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: 1
+  intelligence: 4
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 11
+  reflex: 14
+  will: 15
+  crafting: 15
+  occultism: 13
+  performance: 13
+  thievery: 9
+speedFeet: 25
+maximumHitPoints: 95
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+strikes:
+- key: dagger
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 14
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: puppeteer-puppets
+- kind: action
+  value: puppeteer-manipulate-puppets
+presentation:
+  name: Puppeteer
+  slug: puppeteer
+  description: |-
+    **Items** +1 dagger, puppets (3)

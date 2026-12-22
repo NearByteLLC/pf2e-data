@@ -1,0 +1,117 @@
+# generated
+# NPC Core p. 76. Printed statistics; what no member carries is in the description as the printed line.
+id: arms-dealer
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 0
+  intelligence: 1
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 9
+  armorClass: 17
+  fortitude: 6
+  reflex: 7
+  will: 9
+  crafting: 7
+  deception: 7
+  diplomacy: 7
+  intimidation: 9
+  society: 9
+  lore:
+  - subject: Firearm
+    value: 14
+  - subject: Underworld
+    value: 9
+speedFeet: 25
+maximumHitPoints: 28
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: flintlock-musket
+  definition:
+    packId: orc-npc-core
+    id: flintlock-musket
+  placement:
+    kind: stowed
+- key: hand-cannon
+  definition:
+    packId: orc-npc-core
+    id: hand-cannon
+  placement:
+    kind: stowed
+- key: sword-cane
+  definition:
+    packId: orc-player-core
+    id: sword-cane
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: firearm-rounds
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+- key: firearm-rounds-2
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+- key: firearm-rounds-3
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+- key: firearm-rounds-4
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+strikes:
+- key: sword-cane
+  weapon: sword-cane
+  attackModifier: 9
+  damageModifier: 2
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: flintlock-musket
+  weapon: flintlock-musket
+  attackModifier: 11
+  damageModifier: 3
+grants:
+- kind: feature
+  value: arms-dealer-arms-dealing-specialist
+- kind: feature
+  value: arms-dealer-you-call-that-a-gun
+- kind: action
+  value: arms-dealer-take-stock
+presentation:
+  name: Arms Dealer
+  slug: arms-dealer
+  description: |-
+    **Perception** +11 to Sense Motive
+
+    **Skills** Crafting +7 (+14 for firearms)
+
+    **Ranged** [one-action] hand cannon +11 (modular B, P, or S; range increment 30 feet; reload 1), **Damage** 1d6+3 modular

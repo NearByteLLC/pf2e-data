@@ -1,0 +1,31 @@
+# generated
+# NPC Core p. 44. Artillerist: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: artillerist-bombard
+cost:
+  kind: actions
+  amount: 2
+traits:
+- manipulate
+area:
+  kind: burst
+  sizeFeet: 10
+rangeFeet: 120
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 19
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 2
+      sides: 6
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Bombard
+  slug: artillerist-bombard
+  description: |-
+    The artillerist activates a shoulder-mounted artillery piece to launch an explosive shell up to 120 feet away that explodes in 10-foot burst. Creatures within the burst take 2d6 piercing damage and 2d6 fire damage with a DC 19 basic Reflex save. A creature that fails its save is also knocked prone. The artillerist can’t use Bombard again until they reload the artillery with 2 Interact actions; these actions don’t have to be consecutive.

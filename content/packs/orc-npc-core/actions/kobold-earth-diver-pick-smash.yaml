@@ -1,0 +1,28 @@
+# generated
+# NPC Core p. 199. Kobold Earth Diver: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: kobold-earth-diver-pick-smash
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: emanation
+  sizeFeet: 5
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 20
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 3
+      sides: 6
+  - damageType: bludgeoning
+    damage:
+      count: 1
+      sides: 6
+presentation:
+  name: Pick Smash
+  slug: kobold-earth-diver-pick-smash
+  description: |-
+    The kobold earth diver smashes their pick into the ground, sending debris exploding in a 5-foot emanation. All creatures and unattended objects in range take 3d6 bludgeoning damage with a DC 20 basic Reflex save. A creature that is restrained by an earth diver’s Sinkhole takes an additional 1d6 bludgeoning damage.

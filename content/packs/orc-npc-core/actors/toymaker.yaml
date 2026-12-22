@@ -1,0 +1,86 @@
+# generated
+# NPC Core p. 45. Printed statistics; what no member carries is in the description as the printed line.
+id: toymaker
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 1
+  intelligence: 3
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 6
+  reflex: 10
+  will: 10
+  crafting: 10
+  diplomacy: 9
+  performance: 9
+  society: 8
+  lore:
+  - subject: Toys
+    value: 12
+speedFeet: 25
+maximumHitPoints: 45
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hand-crossbow
+  attackModifier: 12
+  rangeIncrementFeet: 60
+  reload: 1
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  riders:
+  - toymaker-punchout-bolts
+grants:
+- kind: action
+  value: toymaker-punchout-bolts
+- kind: action
+  value: toymaker-scatter-blocks
+- kind: action
+  value: toymaker-wind-up-soldier
+presentation:
+  name: Toymaker
+  slug: toymaker
+  description: |-
+    **Skills** Crafting +10 (+12 for toys)
+
+    **Items** artisan’s toolkit (toymaking), hand crossbow (10 punchout bolts)
+
+    **Ranged** [one-action] hand crossbow +12 (nonlethal, range increment 60 feet, reload 1), **Damage** 1d6+5 bludgeoning plus punchout bolts

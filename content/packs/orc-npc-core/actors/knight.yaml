@@ -1,0 +1,119 @@
+# generated
+# NPC Core p. 16. Printed statistics; what no member carries is in the description as the printed line.
+id: knight
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 13
+  armorClass: 25
+  fortitude: 14
+  reflex: 14
+  will: 13
+  athletics: 17
+  diplomacy: 12
+  intimidation: 16
+  society: 13
+  lore:
+  - subject: Warfare
+    value: 15
+speedFeet: 25
+maximumHitPoints: 110
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: full-plate
+  definition:
+    packId: orc-player-core
+    id: full-plate
+  placement:
+    kind: worn
+- key: spear
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: spear-2
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: stowed
+- key: spear-3
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: stowed
+- key: steel-shield
+  definition:
+    packId: orc-player-core
+    id: steel-shield
+  placement:
+    kind: held
+    hands:
+    - 1
+strikes:
+- key: bastard-sword
+  attackModifier: 18
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - magical
+  - two-hand: d12
+- key: spear
+  weapon: spear
+  attackModifier: 17
+  damageModifier: 10
+- key: gauntlet
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+- key: spear-ranged
+  weapon: spear
+  attackModifier: 17
+  damageModifier: 10
+grants:
+- kind: feature
+  value: knight-knights-courage
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: knight-intimidating-strike
+- kind: action
+  value: knight-rearming-advance
+- kind: action
+  value: knight-warding-shift
+presentation:
+  name: Knight
+  slug: knight
+  description: |-
+    **AC** 27 with shield raised
+
+    **Items** +1 bastard sword
+
+    **Shield Block** [reaction]  The knight can Shield Block for an adjacent ally, preventing that ally from taking damage instead of themself.
+
+    **Melee** [one-action] gauntlet +17 (agile, free-hand), **Damage** 1d4+10 bludgeoning

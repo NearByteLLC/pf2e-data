@@ -1,0 +1,122 @@
+# generated
+# NPC Core p. 159. Printed statistics; what no member carries is in the description as the printed line.
+id: fleshwarper
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: 4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 13
+  armorClass: 24
+  fortitude: 15
+  reflex: 15
+  will: 15
+  crafting: 17
+  medicine: 16
+  occultism: 15
+  stealth: 15
+  lore:
+  - subject: Aberration
+    value: 15
+  - subject: Fleshwarping
+    value: 17
+speedFeet: 25
+maximumHitPoints: 110
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+startingItems:
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: 1-scalpel
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: scalpel
+  attackModifier: 18
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 17
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: fleshwarping-concoction
+  attackModifier: 17
+  effectTraits:
+  - poison
+  rangeIncrementFeet: 20
+  damage:
+    count: 4
+    sides: 6
+  damageType: poison
+  damageModifier: 0
+  riders:
+  - fleshwarper-flesh-mutation
+- key: scalpel-ranged
+  attackModifier: 18
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - agile
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: fleshwarper-conduct-the-experiment
+- kind: action
+  value: fleshwarper-flesh-mutation
+- kind: feature
+  value: fleshwarper-1-spongy-flesh
+- kind: feature
+  value: fleshwarper-2-caustic-blood
+- kind: feature
+  value: fleshwarper-3-sprouting-eyes
+- kind: feature
+  value: fleshwarper-4-mutated-mind
+- kind: action
+  value: fleshwarper-restore-my-masterpiece
+presentation:
+  name: Fleshwarper
+  slug: fleshwarper
+  description: |-
+    **Items** fleshwarping concoction (5), +1 scalpel (functions as a dagger)
+
+    **Ranged** [one-action] fleshwarping concoction +17 (alchemical, poison, range increment 20 feet), **Damage** 4d6 poison plus flesh mutation

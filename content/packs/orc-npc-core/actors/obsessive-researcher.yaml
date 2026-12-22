@@ -1,0 +1,80 @@
+# generated
+# NPC Core p. 138. Printed statistics; what no member carries is in the description as the printed line.
+id: obsessive-researcher
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 2
+  intelligence: 5
+  wisdom: 0
+  charisma: -1
+statistics:
+  perception: 3
+  armorClass: 14
+  fortitude: 3
+  reflex: 2
+  will: 7
+  stealth: 5
+  lore:
+  - subject: Academia
+    value: 19
+  - subject: Library
+    value: 23
+  - subject: Narrow
+    value: 25
+speedFeet: 25
+maximumHitPoints: 7
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: pen
+  attackModifier: 4
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: obsessive-researcher-monomania
+- kind: feature
+  value: obsessive-researcher-world-class-authority
+- kind: feature
+  value: obsessive-researcher-idee-fixe
+- kind: action
+  value: obsessive-researcher-furious-harangue
+presentation:
+  name: Obsessive Researcher
+  slug: obsessive-researcher
+  description: |-
+    **Languages** up to 3 additional uncommon languages
+
+    **Items** entirely too many books

@@ -1,0 +1,102 @@
+# generated
+# NPC Core p. 197. Printed statistics; what no member carries is in the description as the printed line.
+id: kholo-outrider
+level: 7
+traits:
+- humanoid
+- kholo
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: 1
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 18
+  armorClass: 25
+  fortitude: 14
+  reflex: 18
+  will: 13
+  acrobatics: 13
+  athletics: 18
+  intimidation: 13
+  stealth: 15
+  survival: 18
+speedFeet: 30
+maximumHitPoints: 120
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: kholo-language
+startingItems:
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+strikes:
+- key: hatchet
+  attackModifier: 19
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - magical
+  - sweep
+- key: jaws
+  attackModifier: 18
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+- key: hatchet-ranged
+  attackModifier: 17
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - magical
+  - sweep
+  - thrown
+- key: composite-shortbow
+  attackModifier: 17
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: kholo-outrider-bloody-flurry
+- kind: feature
+  value: bone-scavenger-rugged-travel
+- kind: feature
+  value: kholo-outrider-solo-hunter
+presentation:
+  name: Kholo Outrider
+  slug: kholo-outrider
+  description: |-
+    **Items** +1 composite shortbow (20 arrows), +1 hatchet (2)
+
+    **Ranged** [one-action] *composite shortbow* +17 (deadly d10, magical, propulsive, range increment 60 feet, reload 0), **Damage** 1d6+5 piercing

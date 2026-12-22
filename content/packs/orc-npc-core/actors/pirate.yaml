@@ -1,0 +1,94 @@
+# generated
+# NPC Core p. 147. Printed statistics; what no member carries is in the description as the printed line.
+id: pirate
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 7
+  reflex: 8
+  will: 6
+  acrobatics: 7
+  athletics: 8
+  deception: 6
+  intimidation: 6
+  lore:
+  - subject: Sailing
+    value: 8
+speedFeet: 25
+maximumHitPoints: 32
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: cutlass
+  definition:
+    packId: orc-player-core
+    id: scimitar
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: padded-armor
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+strikes:
+- key: cutlass
+  weapon: cutlass
+  attackModifier: 10
+  damageModifier: 5
+- key: dagger
+  weapon: dagger
+  attackModifier: 11
+  damageModifier: 5
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 11
+  damageModifier: 5
+grants:
+- kind: feature
+  value: pirate-bravery
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: pirate-boarding-action
+presentation:
+  name: Pirate
+  slug: pirate
+  description: |-
+    **Items** cutlass (functions as a scimitar)
+
+    **Melee** [one-action] cutlass +10 (forceful, sweep), **Damage** 1d6+5 slashing

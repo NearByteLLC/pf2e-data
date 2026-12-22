@@ -1,0 +1,129 @@
+# generated
+# NPC Core p. 36. Printed statistics; what no member carries is in the description as the printed line.
+id: deific-champion-of-honor
+level: 12
+traits:
+- rare
+- holy
+- human
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 2
+  intelligence: 0
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 19
+  armorClass: 33
+  fortitude: 23
+  reflex: 19
+  will: 22
+  athletics: 25
+  diplomacy: 22
+  intimidation: 26
+  religion: 23
+speedFeet: 20
+maximumHitPoints: 220
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+startingItems:
+- key: potion-of-flying
+  definition:
+    packId: orc-gm-core
+    id: potion-of-flying
+  placement:
+    kind: stowed
+- key: steel-shield
+  definition:
+    packId: orc-player-core
+    id: steel-shield
+  placement:
+    kind: held
+    hands:
+    - 1
+strikes:
+- key: longsword
+  attackModifier: 26
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 25
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  attackModifier: 23
+  rangeIncrementFeet: 120
+  reload: 1
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: deific-champion-of-honor-blessed-shield
+- kind: feature
+  value: deific-champion-of-honor-deific-reactions
+- kind: feature
+  value: deific-champion-of-honor-champions-aura
+- kind: feature
+  value: champion-of-art-champions-courage
+- kind: action
+  value: deific-champion-of-honor-exalted-retributive-strike
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: deific-champion-of-honor-will-not-fall
+- kind: action
+  value: deific-champion-of-honor-will-not-falter
+spellcasting:
+- key: champion-devotion
+  tradition: divine
+  type: focus
+  dc: 30
+  rank: 6
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: champions-sacrifice-spell
+  - spell:
+      packId: orc-player-core-2
+      id: lay-on-hands
+presentation:
+  name: Deific Champion of {{slot:honorDeity}}
+  slug: deific-champion-of-honor
+  slots:
+    honorDeity:
+      id: honor-deity
+    sunDeity:
+      id: sun-deity
+  description: |-
+    **AC** 35 with shield raised
+
+    **Items** +1 striking crossbow (20 bolts), +1 resilient full plate, +1 striking longsword, religious symbol of {{slot:sunDeity}}
+
+    **Ranged** [one-action] *crossbow* +23 (magical, range 120 feet, reload 1), **Damage** 2d8+5 piercing

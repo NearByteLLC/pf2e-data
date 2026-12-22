@@ -1,5 +1,5 @@
-# Player Core p. 52. The printed name and text name a plane that is Reserved Material, so the feat carries a generic name
-# and the text reads the plane through the setting slot `fey-plane` (eng/setting-terms.yaml). One primal cantrip as an at-will innate spell, heightened like any cantrip.
+# Player Core p. 52. The printed name and text name a plane that is Reserved Material, so both read it through the setting
+# slot `fey-plane` (eng/setting-terms.yaml); the id is generic. One primal cantrip as an at-will innate spell, heightened like any cantrip.
 # Wellspring Gnome's change of this spell's tradition is not declared.
 id: gnome-primal-magic
 level: 1
@@ -20,7 +20,7 @@ innateSpells:
   uses: atWill
 category: ancestry
 presentation:
-  name: Gnome Primal Magic
+  name: '{{slot:realm.adjective}} Magic'
   slug: gnome-primal-magic
   slots:
     realm:

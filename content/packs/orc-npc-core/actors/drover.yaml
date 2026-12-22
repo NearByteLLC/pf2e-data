@@ -1,0 +1,111 @@
+# generated
+# NPC Core p. 67. Printed statistics; what no member carries is in the description as the printed line.
+id: drover
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 5
+  armorClass: 15
+  fortitude: 6
+  reflex: 6
+  will: 5
+  athletics: 7
+  nature: 5
+  survival: 5
+  lore:
+  - subject: Livestock
+    value: 6
+speedFeet: 25
+maximumHitPoints: 18
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: overalls
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: signal-whistle
+  definition:
+    packId: orc-player-core
+    id: signal-whistle
+  placement:
+    kind: stowed
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+- key: whip
+  definition:
+    packId: orc-player-core
+    id: whip
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+- key: sling-bullets-2
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: whip
+  weapon: whip
+  attackModifier: 7
+  damageModifier: 3
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+- key: sling
+  attackModifier: 6
+  rangeIncrementFeet: 50
+  reload: 1
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - propulsive
+grants:
+- kind: feature
+  value: drover-whistling
+- kind: action
+  value: drover-hogtie
+- kind: action
+  value: drover-lasso
+presentation:
+  name: Drover
+  slug: drover
+  description: |-
+    **Items** lasso, overalls (function as leather armor)
+
+    **Ranged** [one-action] sling +6 (propulsive, range increment 50 feet, reload 1), **Damage** 1d6+1 piercing

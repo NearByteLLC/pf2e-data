@@ -1,0 +1,42 @@
+# generated
+# NPC Core p. 89. Conscript Squad: the 2-action form, against each creature in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: conscript-squad-indiscriminate-assault-2
+cost:
+  kind: actions
+  amount: 2
+frequency:
+  period: round
+target:
+  kind: creature
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 17
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 1
+      sides: 8
+      flat: 4
+presentation:
+  name: Indiscriminate Assault (2 actions)
+  slug: conscript-squad-indiscriminate-assault-2
+  description: |-
+    **Frequency** once per round; **Effect** The conscript squad lashes out at each other creature in a 5-foot emanation, friend and foe, with a DC 17 basic Reflex save. The damage depends on the number of actions.
+
+    [one-action] 1d8 piercing damage
+
+    [two-actions] 1d8+4 piercing damage
+
+    [three-actions] 2d8+4 piercing damage

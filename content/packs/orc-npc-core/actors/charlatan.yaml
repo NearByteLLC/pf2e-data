@@ -1,0 +1,167 @@
+# generated
+# NPC Core p. 20. Printed statistics; what no member carries is in the description as the printed line.
+id: charlatan
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 0
+  intelligence: 2
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 6
+  armorClass: 18
+  fortitude: 5
+  reflex: 8
+  will: 10
+  acrobatics: 8
+  deception: 11
+  diplomacy: 9
+  occultism: 7
+  performance: 11
+  society: 7
+  stealth: 8
+  thievery: 8
+  lore:
+  - subject: Underworld
+    value: 9
+speedFeet: 25
+maximumHitPoints: 40
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: disguise-kit
+  definition:
+    packId: orc-player-core
+    id: disguise-kit
+  placement:
+    kind: stowed
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: thieves-toolkit
+  placement:
+    kind: stowed
+- key: whip
+  definition:
+    packId: orc-player-core
+    id: whip
+  placement:
+    kind: held
+    hands:
+    - 1
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 10
+  damageModifier: 2
+- key: whip
+  weapon: whip
+  attackModifier: 10
+  damageModifier: 2
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: charlatan-versatile-performance
+- kind: feature
+  value: sneak-attack-1d6
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  slots:
+  - rank: 2
+    count: 2
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: disguise-magic
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+- key: bard-composition
+  tradition: occult
+  type: focus
+  dc: 19
+  rank: 1
+  cantripRank: 1
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: counter-performance
+  - spell:
+      packId: orc-player-core
+      id: courageous-anthem
+presentation:
+  name: Charlatan
+  slug: charlatan
+  description: |-
+    **Items** lute

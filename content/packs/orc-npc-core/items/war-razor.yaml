@@ -1,0 +1,35 @@
+# NPC Core p. 158. A weapon whose statistics the page prints in a sidebar.
+id: war-razor
+category: weapon
+level: 0
+price:
+  silver: 3
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: knife
+  criticalSpecialization:
+    group: knife
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+traits:
+- agile
+- backstabber
+- deadly: d8
+- finesse
+presentation:
+  name: War Razor
+  slug: war-razor

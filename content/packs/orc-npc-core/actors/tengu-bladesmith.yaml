@@ -1,0 +1,92 @@
+# generated
+# NPC Core p. 213. Printed statistics; what no member carries is in the description as the printed line.
+id: tengu-bladesmith
+level: 6
+traits:
+- humanoid
+- tengu
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: 1
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 15
+  reflex: 16
+  will: 11
+  acrobatics: 14
+  athletics: 16
+  crafting: 16
+  deception: 14
+  intimidation: 16
+  lore:
+  - subject: Tengu
+    value: 14
+speedFeet: 25
+maximumHitPoints: 100
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: tengu-language
+strikes:
+- key: katana
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - deadly: d8
+  - magical
+  - two-hand: d10
+  - versatile:
+    - piercing
+- key: cold-iron-wakizashi
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - deadly: d8
+  - versatile:
+    - piercing
+- key: beak
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: tengu-bladesmith-feinting-failure
+- kind: action
+  value: tengu-bladesmith-swirling-blade
+presentation:
+  name: Tengu Bladesmith
+  slug: tengu-bladesmith
+  description: |-
+    **Languages** two others
+
+    **Skills** Crafting +16 (+18 for blacksmithing)
+
+    **Items** cold iron wakizashi, +1 katana

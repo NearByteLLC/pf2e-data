@@ -1,0 +1,76 @@
+# generated
+# NPC Core p. 93. Printed statistics; what no member carries is in the description as the printed line.
+id: knightly-order-cavalry-brigade
+level: 8
+size: gargantuan
+traits:
+- animal
+- human
+- humanoid
+- troop
+attributes:
+  strength: 7
+  dexterity: 1
+  constitution: 4
+  intelligence: 2
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 18
+  reflex: 13
+  will: 16
+  acrobatics: 13
+  athletics: 18
+  intimidation: 17
+  religion: 12
+  society: 12
+  lore:
+  - settingSlot: devil-plane
+    value: 12
+speedFeet: 40
+maximumHitPoints: 135
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+resistances:
+- type: mental
+  value: 5
+- type: slashing
+  value: 5
+weaknesses:
+- category: area
+  value: 8
+- category: splash
+  value: 8
+strikes: []
+grants:
+- kind: feature
+  value: heavy-cavalry-mounted-troop
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: knightly-order-cavalry-brigade-arrow-volley
+- kind: action
+  value: knightly-order-cavalry-brigade-lance-charge
+- kind: action
+  value: knightly-order-cavalry-brigade-stab-from-the-saddle-1
+- kind: feature
+  value: knightly-order-cavalry-brigade-trailblazing-stride
+- kind: action
+  value: knightly-order-cavalry-brigade-stab-from-the-saddle-2
+- kind: action
+  value: knightly-order-cavalry-brigade-stab-from-the-saddle-3
+- kind: feature
+  value: troop-movement
+presentation:
+  name: '{{slot:knightlyOrder.adjective}} Cavalry Brigade'
+  slug: knightly-order-cavalry-brigade
+  slots:
+    knightlyOrder:
+      id: knightly-order
+  description: |-
+    **HP** 135 (4 segments); **Thresholds** 90 (3 segments), 45 (2 segments)

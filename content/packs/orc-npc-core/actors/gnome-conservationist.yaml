@@ -1,0 +1,165 @@
+# generated
+# NPC Core p. 184. Printed statistics; what no member carries is in the description as the printed line.
+id: gnome-conservationist
+level: 6
+size: small
+traits:
+- gnome
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 1
+  intelligence: 2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 17
+  armorClass: 23
+  fortitude: 17
+  reflex: 11
+  will: 14
+  athletics: 13
+  crafting: 11
+  nature: 15
+  survival: 15
+speedFeet: 25
+maximumHitPoints: 100
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: gnomish
+startingItems:
+- key: seeds
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+- key: trowel
+  definition:
+    packId: orc-player-core
+    id: sickle
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: trowel
+  weapon: trowel
+  attackModifier: 14
+  damageModifier: 8
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: sling
+  attackModifier: 16
+  rangeIncrementFeet: 60
+  reload: 1
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - magical
+  - propulsive
+grants:
+- kind: feature
+  value: gnome-conservationist-animal-elocutionist
+- kind: action
+  value: gnome-conservationist-wild-leadership
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 24
+  attack: 17
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: mad-monkeys
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: safe-passage
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: darkvision-spell
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: oaken-resilience
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-body
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: spider-sting
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: gouging-claw
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: Gnome Conservationist
+  slug: gnome-conservationist
+  description: |-
+    **Items** seeds (functions as sling bullets), +1 sling, trowel (functions as a sickle)
+
+    **Melee** [one-action] trowel +14 (agile, finesse, trip), **Damage** 1d4+8 slashing
+
+    **Ranged** [one-action] *sling* +16 (magical, propulsive, range increment 60 feet, reload 1), **Damage** 1d6+7 bludgeoning

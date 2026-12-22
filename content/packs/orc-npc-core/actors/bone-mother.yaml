@@ -1,0 +1,188 @@
+# generated
+# NPC Core p. 211. Printed statistics; what no member carries is in the description as the printed line.
+id: bone-mother
+level: 6
+size: small
+traits:
+- humanoid
+- ratfolk
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 0
+  intelligence: 2
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 13
+  armorClass: 23
+  fortitude: 12
+  reflex: 13
+  will: 15
+  deception: 14
+  intimidation: 14
+  medicine: 13
+  occultism: 16
+  performance: 14
+  religion: 13
+  society: 12
+  lore:
+  - subject: Fortune-Telling
+    value: 16
+speedFeet: 25
+maximumHitPoints: 80
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: requian
+- settingSlot: underground-common-language
+- packId: orc-player-core-2
+  id: ratfolk-language
+strikes:
+- key: dagger
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: jaws
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - finesse
+- key: dagger-ranged
+  attackModifier: 16
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: bone-mother-rattling-bones
+- kind: feature
+  value: tunnel-viper-swarming
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 24
+  attack: 16
+  cantripRank: 3
+  slots:
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: translate
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+presentation:
+  name: Bone Mother
+  slug: bone-mother
+  description: |-
+    **Items** bones for fortune telling, +1 dagger

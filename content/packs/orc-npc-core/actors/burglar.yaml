@@ -1,0 +1,124 @@
+# generated
+# NPC Core p. 20. Printed statistics; what no member carries is in the description as the printed line.
+id: burglar
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 7
+  reflex: 12
+  will: 10
+  acrobatics: 10
+  athletics: 8
+  deception: 7
+  society: 7
+  stealth: 12
+  thievery: 12
+  lore:
+  - subject: Underworld
+    value: 7
+speedFeet: 30
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: climbing-kit
+  definition:
+    packId: orc-player-core
+    id: climbing-kit
+  placement:
+    kind: stowed
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: lesser-darkvision-elixir
+  definition:
+    packId: orc-player-core-2
+    id: lesser-darkvision-elixir
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: thieves-toolkit
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 14
+  damageModifier: 5
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: composite-shortbow
+  weapon: composite-shortbow
+  attackModifier: 14
+  damageModifier: 4
+grants:
+- kind: feature
+  value: burglar-deny-advantage
+- kind: action
+  value: burglar-nimble-dodge
+- kind: feature
+  value: burglar-mobility
+- kind: feature
+  value: sneak-attack-1d6
+- kind: feature
+  value: burglar-surprise-attack
+presentation:
+  name: Burglar
+  slug: burglar
+  description: |-
+    **Perception** +11 to find traps
+
+    **Skills** Thievery +12 (can Disable traps that require master proficiency)
+
+    **AC** 22 vs. traps
+
+    **Saves** +1 circumstance to all saves vs. traps

@@ -1,0 +1,161 @@
+# generated
+# NPC Core p. 52. Printed statistics; what no member carries is in the description as the printed line.
+id: torchbearer
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 5
+  armorClass: 15
+  fortitude: 5
+  reflex: 9
+  will: 4
+  acrobatics: 5
+  athletics: 4
+  stealth: 5
+  survival: 3
+  lore:
+  - subject: Architecture
+    value: 2
+speedFeet: 25
+maximumHitPoints: 15
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: climbing-kit
+  definition:
+    packId: orc-player-core
+    id: climbing-kit
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: matchstick
+  definition:
+    packId: orc-player-core
+    id: matchstick
+  placement:
+    kind: stowed
+- key: matchstick-2
+  definition:
+    packId: orc-player-core
+    id: matchstick
+  placement:
+    kind: stowed
+- key: matchstick-3
+  definition:
+    packId: orc-player-core
+    id: matchstick
+  placement:
+    kind: stowed
+- key: matchstick-4
+  definition:
+    packId: orc-player-core
+    id: matchstick
+  placement:
+    kind: stowed
+- key: matchstick-5
+  definition:
+    packId: orc-player-core
+    id: matchstick
+  placement:
+    kind: stowed
+- key: torch
+  definition:
+    packId: orc-player-core
+    id: torch
+  placement:
+    kind: stowed
+- key: torch-2
+  definition:
+    packId: orc-player-core
+    id: torch
+  placement:
+    kind: stowed
+- key: torch-3
+  definition:
+    packId: orc-player-core
+    id: torch
+  placement:
+    kind: stowed
+- key: torch-4
+  definition:
+    packId: orc-player-core
+    id: torch
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: torch
+  attackModifier: 5
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+- key: dagger
+  weapon: dagger
+  attackModifier: 6
+  damageModifier: 2
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 6
+  damageModifier: 2
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 6
+  damageModifier: 0
+grants:
+- kind: feature
+  value: torchbearer-torch-combatant
+presentation:
+  name: Torchbearer
+  slug: torchbearer
+  description: |-
+    **Melee** [one-action] torch +5, **Damage** 1d6+2 bludgeoning plus 1 fire

@@ -1,0 +1,118 @@
+# generated
+# NPC Core p. 160. Printed statistics; what no member carries is in the description as the printed line.
+id: gang-leader
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 2
+  intelligence: 2
+  wisdom: -1
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 13
+  reflex: 17
+  will: 12
+  acrobatics: 15
+  athletics: 17
+  deception: 15
+  intimidation: 17
+  society: 11
+  stealth: 17
+  thievery: 15
+  lore:
+  - subject: Underworld
+    value: 15
+speedFeet: 30
+maximumHitPoints: 110
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: moderate-glue-bomb
+  definition:
+    packId: orc-player-core-2
+    id: moderate-glue-bomb
+  placement:
+    kind: stowed
+- key: lesser-healing-potion
+  definition:
+    packId: orc-gm-core
+    id: lesser-healing-potion
+  placement:
+    kind: stowed
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 17
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+- key: shortsword
+  attackModifier: 18
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  - versatile:
+    - slashing
+- key: sling
+  weapon: sling
+  attackModifier: 17
+  damageModifier: 8
+grants:
+- kind: feature
+  value: gang-leader-deny-advantage
+- kind: feature
+  value: gang-leader-evasive-reflexes
+- kind: action
+  value: gang-leader-nimble-dodge
+- kind: action
+  value: gang-leader-brutal-rally
+- kind: feature
+  value: gang-leader-gang-up
+- kind: action
+  value: gang-leader-quick-draw
+- kind: feature
+  value: sneak-attack-2d6
+- kind: feature
+  value: gang-leader-surprise-attacker
+presentation:
+  name: Gang Leader
+  slug: gang-leader
+  description: |-
+    **Items** +1 shortsword

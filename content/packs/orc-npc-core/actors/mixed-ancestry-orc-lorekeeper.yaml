@@ -1,0 +1,175 @@
+# generated
+# NPC Core p. 207. Printed statistics; what no member carries is in the description as the printed line.
+id: mixed-ancestry-orc-lorekeeper
+level: 5
+traits:
+- human
+- humanoid
+- orc
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 0
+  intelligence: 2
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 9
+  reflex: 12
+  will: 13
+  diplomacy: 12
+  occultism: 11
+  performance: 12
+  society: 13
+  lore:
+  - subject: Orc
+    value: 15
+speedFeet: 25
+maximumHitPoints: 70
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: orcish
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: sonic
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: sonic
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 14
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: sonic
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: mixed-ancestry-orc-lorekeeper-spotlight-ready
+- kind: feature
+  value: mixed-ancestry-orc-lorekeeper-final-tale
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 22
+  attack: 14
+  cantripRank: 3
+  slots:
+  - rank: 3
+    count: 2
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: translate
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-minion
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: summon-instrument
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+presentation:
+  name: Mixed-ancestry Orc Lorekeeper
+  slug: mixed-ancestry-orc-lorekeeper
+  description: |-
+    **Items** lute (handheld musical instrument)

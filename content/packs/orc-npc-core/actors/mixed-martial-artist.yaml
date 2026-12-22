@@ -1,0 +1,61 @@
+# generated
+# NPC Core p. 73. Printed statistics; what no member carries is in the description as the printed line.
+id: mixed-martial-artist
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 18
+  reflex: 15
+  will: 12
+  acrobatics: 15
+  athletics: 17
+  lore:
+  - subject: Martial Arts
+    value: 17
+speedFeet: 35
+maximumHitPoints: 130
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: 1-handwraps-of-mighty-blows
+  definition:
+    packId: orc-gm-core
+    id: plus-1-handwraps-of-mighty-blows
+  placement:
+    kind: worn
+    slot: gloves
+strikes:
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - magical
+  - unarmed
+grants:
+- kind: feature
+  value: martial-student-powerful-fists
+- kind: action
+  value: mixed-martial-artist-stance-shift
+- kind: action
+  value: mixed-martial-artist-takedown-fluidity
+presentation:
+  name: Mixed Martial Artist
+  slug: mixed-martial-artist

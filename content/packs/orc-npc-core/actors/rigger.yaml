@@ -1,0 +1,80 @@
+# generated
+# NPC Core p. 146. Printed statistics; what no member carries is in the description as the printed line.
+id: rigger
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 15
+  fortitude: 7
+  reflex: 10
+  will: 5
+  acrobatics: 6
+  athletics: 7
+  lore:
+  - subject: Sailing
+    value: 6
+speedFeet: 30
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 3
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 3
+grants:
+- kind: feature
+  value: rigger-death-from-above
+- kind: feature
+  value: rigger-practiced-climber
+- kind: action
+  value: rigger-rope-tension-spring
+presentation:
+  name: Rigger
+  slug: rigger
+  description: |-
+    **Skills** Athletics +7 (+10 to Climb)
+
+    **Items** rope (50 feet)

@@ -1,0 +1,157 @@
+# generated
+# NPC Core p. 140. Printed statistics; what no member carries is in the description as the printed line.
+id: avuncular-professor
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 0
+  constitution: 1
+  intelligence: 4
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 12
+  reflex: 11
+  will: 15
+  deception: 18
+  diplomacy: 18
+  occultism: 12
+  performance: 18
+  society: 16
+  lore:
+  - subject: Academia
+    value: 16
+speedFeet: 25
+maximumHitPoints: 75
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: sword-cane
+  definition:
+    packId: orc-player-core
+    id: sword-cane
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: sword-cane
+  weapon: sword-cane
+  attackModifier: 11
+  damageModifier: 6
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: avuncular-professor-academic-politics-specialist
+- kind: feature
+  value: avuncular-professor-duelist-of-wits
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 22
+  attack: 14
+  cantripRank: 3
+  slots:
+  - rank: 3
+    count: 2
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: hypnotize
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: translate
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+- key: bard-composition
+  tradition: occult
+  type: focus
+  dc: 22
+  cantripRank: 3
+  focusPoints: 1
+  rank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: uplifting-overture-spell
+presentation:
+  name: Avuncular Professor
+  slug: avuncular-professor
+  description: |-
+    **Languages** up to 4 additional languages, at least one obscure or long-dead language that the avuncular professor likes to quote
+
+    **Skills** one additional Lore +18
+
+    **Items** copy of a book that they wrote, writing kit

@@ -1,0 +1,171 @@
+# generated
+# NPC Core p. 31. Printed statistics; what no member carries is in the description as the printed line.
+id: zealot-of-the-devil-lord
+level: 4
+traits:
+- human
+- humanoid
+- unholy
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 9
+  armorClass: 22
+  fortitude: 9
+  reflex: 7
+  will: 11
+  athletics: 9
+  deception: 10
+  intimidation: 10
+  religion: 12
+  society: 7
+speedFeet: 20
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: half-plate
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+- key: mace
+  definition:
+    packId: orc-player-core
+    id: mace
+  placement:
+    kind: stowed
+- key: steel-shield
+  definition:
+    packId: orc-player-core
+    id: steel-shield
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: mace
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - shove
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - unarmed
+- key: composite-shortbow
+  weapon: composite-shortbow
+  attackModifier: 9
+  damageModifier: 2
+grants:
+- kind: feature
+  value: shield-block
+- kind: action
+  value: zealot-of-the-devil-lord-swear-vengeance
+- kind: action
+  value: zealot-of-the-devil-lord-channel-smite
+- kind: feature
+  value: zealot-of-the-devil-lord-deadly-simplicity
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 19
+  attack: 11
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 2
+    count: 4
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: share-life
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-weapon
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: spirit-link
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: forbidding-ward
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+presentation:
+  name: Zealot of {{slot:contractDevilDeity}}
+  slug: zealot-of-the-devil-lord
+  slots:
+    contractDevilDeity:
+      id: contract-devil-deity
+  description: |-
+    **AC** 24 with shield raised

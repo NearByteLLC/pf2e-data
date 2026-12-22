@@ -1,0 +1,91 @@
+# generated
+# NPC Core p. 57. Printed statistics; what no member carries is in the description as the printed line.
+id: woolly-wrangler
+level: 8
+traits:
+- human
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 0
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 19
+  reflex: 12
+  will: 16
+  athletics: 14
+  intimidation: 14
+  nature: 16
+  survival: 18
+  lore:
+  - subject: Mountain
+    value: 18
+speedFeet: 25
+maximumHitPoints: 125
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: whip
+  definition:
+    packId: orc-player-core
+    id: whip
+  placement:
+    kind: held
+    hands:
+    - 0
+resistances:
+- type: cold
+  value: 10
+strikes:
+- key: greatclub
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - backswing
+  - magical
+  - shove
+- key: whip
+  weapon: whip
+  attackModifier: 19
+  damageModifier: 12
+- key: fist
+  attackModifier: 19
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: woolly-wrangler-in-balance
+- kind: feature
+  value: woolly-wrangler-uneven-footing
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: woolly-wrangler-wrangling-whip
+presentation:
+  name: Woolly Wrangler
+  slug: woolly-wrangler
+  description: |-
+    **Items** animal treats, +1 striking greatclub

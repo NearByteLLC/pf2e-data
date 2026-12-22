@@ -1,0 +1,160 @@
+# generated
+# NPC Core p. 54. Printed statistics; what no member carries is in the description as the printed line.
+id: chronicler
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 1
+  intelligence: 3
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 12
+  armorClass: 18
+  fortitude: 8
+  reflex: 9
+  will: 10
+  nature: 10
+  society: 9
+  survival: 7
+  lore:
+  - subject: Scribing
+    value: 13
+speedFeet: 25
+maximumHitPoints: 45
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 8
+  damageModifier: 5
+- key: staff
+  weapon: staff
+  attackModifier: 8
+  damageModifier: 5
+- key: fist
+  attackModifier: 8
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 7
+  damageModifier: 3
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 8
+  damageModifier: 5
+grants:
+- kind: action
+  value: chronicler-live-to-tell-the-tale
+- kind: feature
+  value: chronicler-scroll-mastery
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: floating-flame
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: tailwind
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: vanishing-tracks
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: Chronicler
+  slug: chronicler
+  description: |-
+    **Skills** one additional Lore +10
+
+    **Items** journal, maps, scroll of acid grip, scroll of heal

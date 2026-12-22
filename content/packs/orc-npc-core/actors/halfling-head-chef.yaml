@@ -1,0 +1,112 @@
+# generated
+# NPC Core p. 190. Printed statistics; what no member carries is in the description as the printed line.
+id: halfling-head-chef
+level: 2
+size: small
+traits:
+- halfling
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 2
+  intelligence: 2
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 8
+  reflex: 7
+  will: 7
+  acrobatics: 7
+  intimidation: 7
+  society: 6
+  lore:
+  - subject: Baking
+    value: 15
+  - subject: Cooking
+    value: 17
+speedFeet: 25
+maximumHitPoints: 36
+senses:
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: halfling-language
+startingItems:
+- key: filchers-fork
+  definition:
+    packId: orc-player-core
+    id: filchers-fork
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: frying-pan
+  definition:
+    packId: orc-npc-core
+    id: frying-pan
+  placement:
+    kind: stowed
+strikes:
+- key: hot-frying-pan
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - fatal: d8
+- key: filchers-fork
+  weapon: filchers-fork
+  attackModifier: 9
+  damageModifier: 3
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: filchers-fork-ranged
+  weapon: filchers-fork
+  attackModifier: 9
+  damageModifier: 3
+grants:
+- kind: feature
+  value: halfling-head-chef-culinary-specialist
+- kind: feature
+  value: halfling-head-chef-keen-eyes
+- kind: action
+  value: halfling-head-chef-dash-of-spice
+- kind: action
+  value: halfling-head-chef-angry-rant
+- kind: feature
+  value: halfling-head-chef-ally
+- kind: feature
+  value: halfling-head-chef-enemy
+- kind: action
+  value: halfling-head-chef-spice-mix
+presentation:
+  name: Halfling Head Chef
+  slug: halfling-head-chef
+  description: |-
+    **Perception** +15 to smell and taste
+
+    **Items** chef’s hat, herbs and spices (3)

@@ -1,0 +1,92 @@
+# generated
+# NPC Core p. 200. Printed statistics; what no member carries is in the description as the printed line.
+id: root-leshy-groundskeeper
+level: -1
+size: small
+traits:
+- leshy
+- plant
+attributes:
+  strength: 3
+  dexterity: 0
+  constitution: 3
+  intelligence: -1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 8
+  reflex: 2
+  will: 5
+  athletics: 5
+  nature: 5
+  stealth: 4
+  survival: 5
+  lore:
+  - subject: Labor
+    value: 2
+speedFeet: 25
+maximumHitPoints: 9
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: shovel
+  definition:
+    packId: orc-player-core
+    id: pick
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: shovel
+  weapon: shovel
+  attackModifier: 5
+  damageModifier: 3
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: root-leshy-groundskeeper-verdant-burst
+- kind: action
+  value: root-leshy-groundskeeper-change-shape
+- kind: action
+  value: root-leshy-groundskeeper-root-in-place
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 13
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 3
+    uses: constant
+presentation:
+  name: Root Leshy Groundskeeper
+  slug: root-leshy-groundskeeper
+  description: |-
+    **Languages** *speak with plants* (root vegetables only)
+
+    **Items** shovel (functions as pick)
+
+    **Melee** [one-action] shovel +5 (fatal d10), **Damage** 1d6+3 piercing
+
+    **Primal Innate Spells** *speak with plants* (root vegetables only)

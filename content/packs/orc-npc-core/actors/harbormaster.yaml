@@ -1,0 +1,105 @@
+# generated
+# NPC Core p. 111. Printed statistics; what no member carries is in the description as the printed line.
+id: harbormaster
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 2
+  intelligence: 2
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 18
+  fortitude: 8
+  reflex: 10
+  will: 8
+  acrobatics: 9
+  athletics: 9
+  diplomacy: 5
+  intimidation: 5
+  lore:
+  - subject: Fishing
+    value: 8
+  - subject: Sailing
+    value: 10
+speedFeet: 25
+maximumHitPoints: 45
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: fishing-tackle
+  definition:
+    packId: orc-player-core
+    id: fishing-tackle
+  placement:
+    kind: stowed
+- key: hatchet
+  definition:
+    packId: orc-player-core
+    id: hatchet
+  placement:
+    kind: stowed
+- key: hatchet-2
+  definition:
+    packId: orc-player-core
+    id: hatchet
+  placement:
+    kind: stowed
+- key: spyglass
+  definition:
+    packId: orc-player-core
+    id: spyglass
+  placement:
+    kind: stowed
+strikes:
+- key: hatchet
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - sweep
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - unarmed
+- key: hatchet-ranged
+  attackModifier: 10
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - sweep
+  - thrown
+grants:
+- kind: feature
+  value: harbormaster-steady-balance
+- kind: feature
+  value: harbormaster-experienced-hand
+presentation:
+  name: Harbormaster
+  slug: harbormaster
+  description: |-
+    **Languages** up to 2 additional languages
+
+    **Items** ledger, manacles

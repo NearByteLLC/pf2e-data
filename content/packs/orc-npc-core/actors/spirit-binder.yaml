@@ -1,0 +1,211 @@
+# generated
+# NPC Core p. 103. Printed statistics; what no member carries is in the description as the printed line.
+id: spirit-binder
+level: 11
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 3
+  intelligence: 5
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 20
+  armorClass: 28
+  fortitude: 19
+  reflex: 19
+  will: 24
+  diplomacy: 21
+  intimidation: 21
+  occultism: 22
+  lore:
+  - subject: Spirits
+    value: 24
+speedFeet: 25
+maximumHitPoints: 175
+senses:
+- kind: spiritsense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+- settingSlot: shadow-language
+resistances:
+- type: spirit
+  value: 10
+strikes:
+- key: ghost-claw
+  attackModifier: 19
+  effectTraits:
+  - spirit
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - finesse
+  - magical
+  - unarmed
+- key: spirit-pitch
+  attackModifier: 19
+  rangeIncrementFeet: 60
+  effectTraits:
+  - spirit
+  damage:
+    count: 3
+    sides: 6
+  damageType: spirit
+  damageModifier: 0
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+    persistent: true
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: spirit-binder-spiritsense
+- kind: feature
+  value: spirit-binder-haunting-spirits
+- kind: feature
+  value: spirit-binder-spirit-scrying
+- kind: action
+  value: spirit-binder-succumb-to-the-void
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 31
+  attack: 23
+  cantripRank: 6
+  slots:
+  - rank: 7
+    count: 3
+  - rank: 6
+    count: 2
+  - rank: 5
+    count: 3
+  - rank: 4
+    count: 3
+  - rank: 3
+    count: 3
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: spirit-blast
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: invoke-spirits
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: spiritual-guardian
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: ghostly-weapon
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: levitate
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: ghostly-carrier
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: peaceful-rest
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bane
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+presentation:
+  name: Spirit Binder
+  slug: spirit-binder
+  description: |-
+    **Skills** Diplomacy +21 (+25 with spirits)
+
+    **Ranged** [two-actions] spirit pitch +19 (magical, range increment 60 feet, spirit), **Damage** 3d6 spirit plus 2d6 persistent spirit
+
+    **Occult Spontaneous Spells** *interplanar teleport* (to or from the Ethereal Plane only)

@@ -1,0 +1,94 @@
+# generated
+# NPC Core p. 9. Printed statistics; what no member carries is in the description as the printed line.
+id: guildmaster
+level: 8
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 2
+  intelligence: 4
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 14
+  reflex: 14
+  will: 17
+  athletics: 13
+  crafting: 25
+  diplomacy: 24
+  intimidation: 22
+  society: 21
+  lore:
+  - subject: Architecture
+    value: 25
+  - subject: Bureaucracy
+    value: 19
+speedFeet: 25
+maximumHitPoints: 135
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: guildmasters-uniform
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+strikes:
+- key: light-hammer
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - magical
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - unarmed
+- key: light-hammer-ranged
+  attackModifier: 14
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: guildmaster-craft-specialist
+- kind: action
+  value: guildmaster-call-to-action
+- kind: feature
+  value: guildmaster-sworn-duty
+presentation:
+  name: Guildmaster
+  slug: guildmaster
+  description: |-
+    **Items** construction schematics, guildmaster’s uniform (functions as hide armor), +1 striking light hammer, tax ledgers

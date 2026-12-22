@@ -1,0 +1,100 @@
+# generated
+# NPC Core p. 90. Printed statistics; what no member carries is in the description as the printed line.
+id: sniper
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 15
+  armorClass: 21
+  fortitude: 10
+  reflex: 15
+  will: 11
+  acrobatics: 11
+  athletics: 11
+  medicine: 11
+  stealth: 15
+  survival: 11
+speedFeet: 25
+maximumHitPoints: 65
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: arquebus
+  definition:
+    packId: orc-npc-core
+    id: arquebus
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: firearm-rounds
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+- key: firearm-rounds-2
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+strikes:
+- key: dagger-agile-finesse-versatile-s
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+- key: fist-agile-finesse-nonlethal-unarmed
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+- key: arquebus
+  weapon: arquebus
+  attackModifier: 15
+  damageModifier: 6
+- key: dagger-agile-thrown-10-feet-versatile-s
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+grants:
+- kind: feature
+  value: sniper-silencer
+- kind: action
+  value: sniper-concussive-shot
+- kind: action
+  value: sniper-full-bore
+- kind: feature
+  value: sniper-snipers-edge
+- kind: feature
+  value: sniper-surprise-attack
+presentation:
+  name: Sniper
+  slug: sniper
+  description: |-
+    **Items** silencer (4)

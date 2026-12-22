@@ -1,0 +1,71 @@
+# generated
+# NPC Core p. 96. Printed statistics; what no member carries is in the description as the printed line.
+id: adept
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 0
+  intelligence: 3
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 4
+  armorClass: 14
+  fortitude: 2
+  reflex: 4
+  will: 6
+  arcana: 5
+  diplomacy: 3
+  occultism: 5
+  society: 5
+  lore:
+  - subject: Scribing
+    value: 5
+speedFeet: 25
+maximumHitPoints: 8
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+- key: journal
+  attackModifier: 6
+  rangeIncrementFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: adept-occult-spells-known
+- kind: action
+  value: adept-focused-thinker
+presentation:
+  name: Adept
+  slug: adept
+  description: |-
+    **Items** journal, robes, scroll case

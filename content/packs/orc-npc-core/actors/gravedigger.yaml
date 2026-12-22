@@ -1,0 +1,77 @@
+# generated
+# NPC Core p. 69. Printed statistics; what no member carries is in the description as the printed line.
+id: gravedigger
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 15
+  fortitude: 8
+  reflex: 4
+  will: 7
+  athletics: 7
+  religion: 5
+  stealth: 4
+  lore:
+  - subject: Graveyard
+    value: 7
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: bulls-eye-lantern
+  definition:
+    packId: orc-player-core
+    id: bulls-eye-lantern
+  placement:
+    kind: stowed
+- key: gravediggers-garb
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+resistances:
+- type: void
+  value: 2
+strikes:
+- key: shovel
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: action
+  value: gravedigger-light-in-the-dark
+presentation:
+  name: Gravedigger
+  slug: gravedigger
+  slots:
+    deathDeity:
+      id: death-deity
+  description: |-
+    **Items** bull’s-eye lantern (2 oils), gravedigger’s garb (functions as leather armor), religious symbol of {{slot:deathDeity}}, shovel

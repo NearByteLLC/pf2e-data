@@ -1,0 +1,97 @@
+# generated
+# NPC Core p. 196. Printed statistics; what no member carries is in the description as the printed line.
+id: kholo-pragmatist
+level: 1
+traits:
+- humanoid
+- kholo
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 1
+  intelligence: 2
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 4
+  reflex: 6
+  will: 8
+  acrobatics: 6
+  athletics: 6
+  society: 4
+  stealth: 7
+  survival: 7
+speedFeet: 25
+maximumHitPoints: 22
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: kholo-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: longspear
+  definition:
+    packId: orc-player-core
+    id: longspear
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+- key: sling-bullets-2
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: longspear
+  weapon: longspear
+  attackModifier: 7
+  damageModifier: 2
+- key: jaws
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+- key: sling
+  weapon: sling
+  attackModifier: 7
+  damageModifier: 1
+grants:
+- kind: feature
+  value: kholo-pragmatist-pack-attack
+- kind: action
+  value: kholo-pragmatist-pragmatic-aid
+- kind: feature
+  value: bone-scavenger-rugged-travel
+- kind: action
+  value: kholo-pragmatist-spear-parry
+presentation:
+  name: Kholo Pragmatist
+  slug: kholo-pragmatist

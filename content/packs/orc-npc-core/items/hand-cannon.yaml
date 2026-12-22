@@ -1,0 +1,43 @@
+# NPC Core p. 50. A firearm from the weapons table, with the firearm critical specialization the page prints. Not declared: the modular
+# configurations (bludgeoning, piercing, or slashing; the damage type carried is piercing) and the Interact action that switches them.
+id: hand-cannon
+category: weapon
+level: 0
+price:
+  gold: 3
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 30
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+labels:
+- uncommon
+- modular
+presentation:
+  name: Hand Cannon
+  slug: hand-cannon
+  description: |-
+    **Modular B, P, or S** The weapon has multiple configurations that you can switch between using an Interact action. Switching allows it to deal bludgeoning, piercing, or slashing damage.

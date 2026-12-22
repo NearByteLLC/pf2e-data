@@ -1,0 +1,100 @@
+# generated
+# NPC Core p. 19. Printed statistics; what no member carries is in the description as the printed line.
+id: ruffian
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 3
+  intelligence: -1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 9
+  reflex: 8
+  will: 6
+  athletics: 7
+  intimidation: 6
+  stealth: 6
+speedFeet: 25
+maximumHitPoints: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: stowed
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: club
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - unarmed
+- key: sling
+  weapon: sling
+  attackModifier: 8
+  damageModifier: 5
+- key: club-ranged
+  attackModifier: 8
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - thrown
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: ruffian-brutal-beating
+- kind: action
+  value: ruffian-combat-grab
+- kind: feature
+  value: sneak-attack-1d6
+presentation:
+  name: Ruffian
+  slug: ruffian

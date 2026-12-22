@@ -1,0 +1,48 @@
+# NPC Core p. 50. A firearm from the weapons table, with the firearm critical specialization the page prints. Not declared: the firearm
+# traits (concussive, capacity), which are carried as labels and described in the text.
+id: slide-pistol
+category: weapon
+level: 1
+price:
+  gold: 16
+bulk: '2'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 30
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+traits:
+- fatal: d10
+labels:
+- uncommon
+- capacity
+- concussive
+presentation:
+  name: Slide Pistol
+  slug: slide-pistol
+  description: |-
+    **Concussive** When determining a creature’s resistance or immunity to damage from this weapon, use the weaker of the target’s resistance or immunity to piercing or to bludgeoning. Resistance or immunity to all physical damage, or all damage, applies as normal.
+
+    **Capacity 5** The weapon has five barrels or chambers, each holding a round of ammunition. After it’s fired, you can select the next loaded barrel or chamber as an Interact action that doesn’t require a free hand. Each barrel or chamber can be individually reloaded after it’s fired as a separate Interact action.

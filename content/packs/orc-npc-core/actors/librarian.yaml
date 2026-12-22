@@ -1,0 +1,94 @@
+# generated
+# NPC Core p. 138. Printed statistics; what no member carries is in the description as the printed line.
+id: librarian
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 0
+  intelligence: 3
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 13
+  fortitude: 2
+  reflex: 3
+  will: 7
+  arcana: 9
+  nature: 8
+  religion: 8
+  lore:
+  - subject: Academia
+    value: 11
+  - subject: Library
+    value: 13
+speedFeet: 25
+maximumHitPoints: 6
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: elven
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: book
+  attackModifier: 4
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: book-ranged
+  attackModifier: 5
+  rangeIncrementFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: librarian-research-specialist
+- kind: feature
+  value: librarian-methodical-research
+presentation:
+  name: Librarian
+  slug: librarian
+  description: |-
+    **Languages** up to 4 additional languages
+
+    **Items** books (3)

@@ -1,0 +1,83 @@
+# generated
+# NPC Core p. 149. Printed statistics; what no member carries is in the description as the printed line.
+id: subaquatic-marauder
+level: 5
+traits:
+- uncommon
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 4
+  intelligence: 2
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 12
+  armorClass: 23
+  fortitude: 15
+  reflex: 7
+  will: 12
+  athletics: 13
+  crafting: 13
+  lore:
+  - subject: Ocean
+    value: 12
+speedFeet: 20
+speeds:
+  swim: 20
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: diving-suit
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+- key: gauntlet
+  definition:
+    packId: orc-player-core
+    id: gauntlet
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+strikes:
+- key: gauntlet
+  weapon: gauntlet
+  attackModifier: 15
+  damageModifier: 8
+- key: javelin
+  attackModifier: 15
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+grants:
+- kind: feature
+  value: subaquatic-marauder-sealed-diving-suit
+- kind: action
+  value: subaquatic-marauder-depth-charge
+- kind: action
+  value: subaquatic-marauder-retract
+presentation:
+  name: Subaquatic Marauder
+  slug: subaquatic-marauder
+  description: |-
+    **Items** chain (30 feet), diving suit (functions as half plate)
+
+    **Immunities** gases and other inhaled effects
+
+    **Ranged** [one-action] javelin +15 (range 30 feet, tethered), **Damage** 1d6+8 piercing

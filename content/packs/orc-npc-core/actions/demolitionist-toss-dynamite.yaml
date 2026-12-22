@@ -1,0 +1,28 @@
+# generated
+# NPC Core p. 45. Demolitionist: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: demolitionist-toss-dynamite
+cost:
+  kind: actions
+  amount: 2
+traits:
+- fire
+- manipulate
+area:
+  kind: burst
+  sizeFeet: 5
+rangeFeet: 20
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 21
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 4
+      sides: 4
+presentation:
+  name: Toss Dynamite
+  slug: demolitionist-toss-dynamite
+  description: |-
+    The demolitionist quickly throws a stick of dynamite up to 20 feet away that explodes in 5-foot burst. Creatures within the burst take 4d4 fire damage with a DC 21 basic Reflex save.

@@ -1,0 +1,120 @@
+# generated
+# NPC Core p. 44. Printed statistics; what no member carries is in the description as the printed line.
+id: artillerist
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 1
+  intelligence: 2
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 8
+  reflex: 12
+  will: 6
+  crafting: 9
+  diplomacy: 9
+  society: 9
+  thievery: 8
+  lore:
+  - subject: Engineering
+    value: 11
+  - subject: Explosive
+    value: 9
+speedFeet: 25
+maximumHitPoints: 45
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: dueling-pistol
+  definition:
+    packId: orc-npc-core
+    id: dueling-pistol
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: light-hammer
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: repair-toolkit
+  definition:
+    packId: orc-player-core
+    id: repair-toolkit
+  placement:
+    kind: stowed
+- key: firearm-rounds
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+- key: firearm-rounds-2
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+strikes:
+- key: light-hammer
+  weapon: light-hammer
+  attackModifier: 10
+  damageModifier: 5
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dueling-pistol
+  weapon: dueling-pistol
+  attackModifier: 10
+  damageModifier: 3
+- key: light-hammer-ranged
+  weapon: light-hammer
+  attackModifier: 10
+  damageModifier: 5
+grants:
+- kind: feature
+  value: artillerist-siege-acumen
+- kind: feature
+  value: artillerist-siege-shield
+- kind: action
+  value: artillerist-bombard
+presentation:
+  name: Artillerist
+  slug: artillerist
+  description: |-
+    **Perception** +10 if the artillerist is crewing a siege weapon
+
+    **Skills** Crafting +9 (+11 for siege weapons)
+
+    **Skills** Engineering Lore +11 (+13 for siege weapons)
+
+    **Skills** Explosive Lore +9 (+11 for siege weapons)
+
+    **Items** artisan’s toolkit (siege weaponry)

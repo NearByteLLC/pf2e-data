@@ -1,0 +1,92 @@
+# generated
+# NPC Core p. 161. Printed statistics; what no member carries is in the description as the printed line.
+id: warmonger
+level: 10
+traits:
+- human
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 5
+  intelligence: 1
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 29
+  fortitude: 21
+  reflex: 20
+  will: 16
+  athletics: 24
+  intimidation: 20
+  stealth: 19
+  survival: 14
+  lore:
+  - subject: Warfare
+    value: 21
+speedFeet: 30
+speeds:
+  climb: 10
+  swim: 20
+maximumHitPoints: 200
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: battle-axe
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - magical
+  - sweep
+- key: fist
+  attackModifier: 22
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+  - unarmed
+- key: composite-longbow
+  attackModifier: 21
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: feature
+  value: warmonger-war-ready
+- kind: feature
+  value: warmonger-pain-training
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: warmonger-patch-and-set
+- kind: action
+  value: warmonger-power-through
+- kind: action
+  value: warmonger-sight-prey
+- kind: action
+  value: warmonger-war-cry
+presentation:
+  name: Warmonger
+  slug: warmonger
+  description: |-
+    **Items** +1 striking battle axe (2), +1 composite longbow (10 arrows), +1 hide armor
+
+    **Ranged** [one-action] *composite longbow* +21 (deadly d10, magical, propulsive, range increment 100 feet, reload 0, volley 30 feet), **Damage** 1d8+9 piercing

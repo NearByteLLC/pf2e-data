@@ -1,0 +1,106 @@
+# generated
+# NPC Core p. 61. Printed statistics; what no member carries is in the description as the printed line.
+id: surgeon
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: 2
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 17
+  fortitude: 7
+  reflex: 7
+  will: 10
+  crafting: 10
+  diplomacy: 8
+  medicine: 16
+speedFeet: 25
+maximumHitPoints: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: bonesaw
+  definition:
+    packId: orc-player-core
+    id: temple-sword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: scalpel
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: scalpel-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: scalpel-3
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: bonesaw
+  weapon: bonesaw
+  attackModifier: 9
+  damageModifier: 1
+- key: scalpel
+  weapon: scalpel
+  attackModifier: 11
+  damageModifier: 1
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: scalpel-ranged
+  weapon: scalpel
+  attackModifier: 11
+  damageModifier: 1
+grants:
+- kind: feature
+  value: surgeon-medical-specialist
+- kind: feature
+  value: physician-doctors-hand
+- kind: action
+  value: surgeon-medical-malpractice
+presentation:
+  name: Surgeon
+  slug: surgeon
+  description: |-
+    **Items** bonesaw (functions as a temple sword), scalpel (3, functions as a dagger)
+
+    **Melee** [one-action] bonesaw +9 (trip), **Damage** 1d8+1 slashing
+
+    **Melee** [one-action] scalpel +11 (agile, finesse, versatile S), **Damage** 1d4+1 piercing
+
+    **Ranged** [one-action] scalpel +11 (agile, finesse, thrown 10 feet, versatile S), **Damage** 1d4+1 piercing

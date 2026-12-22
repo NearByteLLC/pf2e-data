@@ -1,0 +1,203 @@
+# generated
+# NPC Core p. 34. Printed statistics; what no member carries is in the description as the printed line.
+id: traveling-priest-of-luck
+level: 9
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 19
+  armorClass: 27
+  fortitude: 16
+  reflex: 19
+  will: 19
+  acrobatics: 17
+  diplomacy: 17
+  religion: 21
+  society: 16
+  survival: 19
+speedFeet: 30
+maximumHitPoints: 140
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: elven
+startingItems:
+- key: shining-symbol
+  definition:
+    packId: orc-gm-core
+    id: shining-symbol
+  placement:
+    kind: worn
+strikes:
+- key: starknife
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - deadly: d6
+  - magical
+  - finesse
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 19
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: starknife-2
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - deadly: d6
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: traveling-priest-of-luck-path-of-the-faithful
+- kind: feature
+  value: traveling-priest-of-luck-travelers-lesson
+- kind: feature
+  value: traveling-priest-of-luck-messengers-amnesty
+- kind: feature
+  value: traveling-priest-of-luck-blessing-of-travel
+- kind: action
+  value: traveling-priest-of-luck-zealous-rush
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 27
+  attack: 19
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    count: 5
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: spiritual-armament
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: dream-message
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: safe-passage
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: create-food
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: environmental-endurance
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: silence
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: alarm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+- key: cleric-domain
+  tradition: divine
+  type: focus
+  dc: 27
+  rank: 5
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: agile-feet
+  - spell:
+      packId: orc-player-core
+      id: travelers-transit
+presentation:
+  name: Traveling Priest of {{slot:luckDeity}}
+  slug: traveling-priest-of-luck
+  slots:
+    luckDeity:
+      id: luck-deity
+  description: |-
+    **Items** +1 striking starknife

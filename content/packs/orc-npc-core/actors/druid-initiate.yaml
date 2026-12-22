@@ -1,0 +1,111 @@
+# generated
+# NPC Core p. 132. Printed statistics; what no member carries is in the description as the printed line.
+id: druid-initiate
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 2
+  intelligence: 0
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 15
+  fortitude: 5
+  reflex: 4
+  will: 9
+  diplomacy: 3
+  medicine: 7
+  nature: 7
+  stealth: 4
+  survival: 7
+speedFeet: 25
+maximumHitPoints: 18
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: druid-language
+startingItems:
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: primal-symbol
+  definition:
+    packId: orc-player-core
+    id: primal-symbol
+  placement:
+    kind: stowed
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 7
+  damageModifier: 2
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+- key: sling
+  weapon: sling
+  attackModifier: 6
+  damageModifier: 1
+grants:
+- kind: feature
+  value: druid-initiate-plant-empathy
+- kind: feature
+  value: druid-initiate-spells-primal-spellcasting
+spellcasting:
+- key: druid-order
+  tradition: primal
+  type: focus
+  dc: 17
+  rank: 1
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cornucopia
+presentation:
+  name: Druid Initiate
+  slug: druid-initiate

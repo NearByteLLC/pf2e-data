@@ -1,0 +1,101 @@
+# generated
+# NPC Core p. 79. Printed statistics; what no member carries is in the description as the printed line.
+id: high-roller
+level: 11
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 5
+  constitution: 0
+  intelligence: 2
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 22
+  armorClass: 30
+  fortitude: 17
+  reflex: 24
+  will: 22
+  deception: 24
+  intimidation: 22
+  society: 21
+  thievery: 22
+  lore:
+  - subject: Games
+    value: 26
+speedFeet: 25
+maximumHitPoints: 150
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: predictable-silver-piece
+  definition:
+    packId: orc-player-core-2
+    id: predictable-silver-piece
+  placement:
+    kind: stowed
+strikes:
+- key: rapier
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  - magical
+- key: fist
+  attackModifier: 22
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: card
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+- key: card-ranged
+  attackModifier: 23
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - agile
+  - thrown
+grants:
+- kind: feature
+  value: high-roller-gaming-arsenal
+- kind: action
+  value: high-roller-tip-the-scales
+- kind: action
+  value: high-roller-lucky-momentum
+- kind: action
+  value: high-roller-royal-flush-flurry
+presentation:
+  name: High Roller
+  slug: high-roller
+  description: |-
+    **Perception** +26 for Sense Motive
+
+    **Items** playing cards (54-card deck), +1 striking rapier

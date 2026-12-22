@@ -1,0 +1,87 @@
+# generated
+# NPC Core p. 53. Printed statistics; what no member carries is in the description as the printed line.
+id: natural-scientist
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 1
+  constitution: 2
+  intelligence: 2
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 11
+  armorClass: 16
+  fortitude: 8
+  reflex: 5
+  will: 11
+  diplomacy: 5
+  nature: 8
+  stealth: 5
+  survival: 8
+  lore:
+  - subject: Scouting
+    value: 10
+speedFeet: 25
+maximumHitPoints: 25
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: explorers-clothing
+  definition:
+    packId: orc-player-core
+    id: explorers-clothing
+  placement:
+    kind: worn
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 7
+  damageModifier: 3
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+- key: rock
+  attackModifier: 7
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: natural-scientist-never-lost
+- kind: feature
+  value: natural-scientist-trained-observer
+presentation:
+  name: Natural Scientist
+  slug: natural-scientist

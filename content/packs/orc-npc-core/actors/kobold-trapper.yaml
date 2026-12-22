@@ -1,0 +1,123 @@
+# generated
+# NPC Core p. 198. Printed statistics; what no member carries is in the description as the printed line.
+id: kobold-trapper
+level: 2
+size: small
+traits:
+- humanoid
+- kobold
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: 3
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 5
+  reflex: 11
+  will: 8
+  acrobatics: 5
+  crafting: 8
+  stealth: 7
+  survival: 7
+speedFeet: 25
+maximumHitPoints: 32
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+startingItems:
+- key: backpack
+  definition:
+    packId: orc-player-core
+    id: backpack
+  placement:
+    kind: worn
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: light-hammer
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: light-hammer
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+- key: claw
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 9
+  damageModifier: 0
+- key: light-hammer-ranged
+  attackModifier: 9
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - thrown
+grants:
+- kind: feature
+  value: kobold-trapper-booby-trapped
+- kind: action
+  value: kobold-trapper-construct-trap
+presentation:
+  name: Kobold Trapper
+  slug: kobold-trapper
+  description: |-
+    **Perception** +9 to Seek for traps
+
+    **Saves** +1 circumstance to all defenses vs. traps
+
+    **Items** formula book (containing formulas for three 1st- or 2nd-level snares)

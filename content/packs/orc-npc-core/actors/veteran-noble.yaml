@@ -1,0 +1,92 @@
+# generated
+# NPC Core p. 15. Printed statistics; what no member carries is in the description as the printed line.
+id: veteran-noble
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 0
+  intelligence: 2
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 12
+  reflex: 14
+  will: 16
+  athletics: 13
+  deception: 12
+  diplomacy: 12
+  intimidation: 14
+  lore:
+  - subject: Heraldry
+    value: 14
+  - subject: Warfare
+    value: 14
+speedFeet: 20
+maximumHitPoints: 85
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: half-plate
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+strikes:
+- key: longsword
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: dagger
+  weapon: dagger
+  attackModifier: 15
+  damageModifier: 11
+- key: gauntlet
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 15
+  damageModifier: 11
+grants:
+- kind: feature
+  value: veteran-noble-battle-scarred
+- kind: action
+  value: veteran-noble-noble-pride
+- kind: action
+  value: veteran-noble-tactical-command
+presentation:
+  name: Veteran Noble
+  slug: veteran-noble
+  description: |-
+    **Items** +1 longsword, signet ring
+
+    **Melee** [one-action] gauntlet +15 (agile, free-hand), **Damage** 1d4+11 bludgeoning

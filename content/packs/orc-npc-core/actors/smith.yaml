@@ -1,0 +1,97 @@
+# generated
+# NPC Core p. 9. Printed statistics; what no member carries is in the description as the printed line.
+id: smith
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 2
+  intelligence: 3
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 5
+  armorClass: 17
+  fortitude: 9
+  reflex: 8
+  will: 5
+  athletics: 8
+  crafting: 15
+  diplomacy: 5
+  society: 8
+  lore:
+  - subject: Smithy
+    value: 15
+speedFeet: 25
+maximumHitPoints: 50
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: leather-apron
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+- key: light-hammer
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+strikes:
+- key: light-hammer
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  riders:
+  - smith-smiths-fury
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+- key: light-hammer-ranged
+  attackModifier: 8
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - thrown
+  riders:
+  - smith-smiths-fury
+grants:
+- kind: feature
+  value: smith-smithing-specialist
+- kind: action
+  value: smith-smiths-fury
+presentation:
+  name: Smith
+  slug: smith
+  description: |-
+    **Items** leather apron (functions as padded armor)

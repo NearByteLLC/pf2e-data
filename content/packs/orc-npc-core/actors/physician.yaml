@@ -1,0 +1,85 @@
+# generated
+# NPC Core p. 60. Printed statistics; what no member carries is in the description as the printed line.
+id: physician
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: -1
+  dexterity: 1
+  constitution: 1
+  intelligence: 4
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 6
+  armorClass: 13
+  fortitude: 9
+  reflex: 3
+  will: 8
+  diplomacy: 6
+  medicine: 12
+  society: 5
+speedFeet: 25
+maximumHitPoints: 8
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: minor-elixir-of-life
+  definition:
+    packId: orc-player-core
+    id: minor-elixir-of-life
+  placement:
+    kind: stowed
+- key: minor-elixir-of-life-2
+  definition:
+    packId: orc-player-core
+    id: minor-elixir-of-life
+  placement:
+    kind: stowed
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: -1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: medical-textbook
+  attackModifier: 5
+  rangeIncrementFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: -1
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: physician-medical-specialist
+- kind: feature
+  value: physician-bedside-manner
+- kind: feature
+  value: physician-doctors-hand
+presentation:
+  name: Physician
+  slug: physician
+  description: |-
+    **Perception** +8 to notice ailments
+
+    **Items** medical textbook

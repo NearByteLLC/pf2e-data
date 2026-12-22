@@ -1,0 +1,168 @@
+# generated
+# NPC Core p. 157. Printed statistics; what no member carries is in the description as the printed line.
+id: despot
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 0
+  intelligence: 4
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 11
+  armorClass: 21
+  fortitude: 9
+  reflex: 9
+  will: 13
+  athletics: 11
+  deception: 13
+  diplomacy: 11
+  intimidation: 13
+  performance: 13
+  religion: 11
+  society: 13
+  lore:
+  - subject: Warfare
+    value: 13
+speedFeet: 25
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+startingItems:
+- key: lesser-darkvision-elixir
+  definition:
+    packId: orc-player-core-2
+    id: lesser-darkvision-elixir
+  placement:
+    kind: stowed
+- key: lesser-healing-potion
+  definition:
+    packId: orc-gm-core
+    id: lesser-healing-potion
+  placement:
+    kind: stowed
+- key: lesser-healing-potion-2
+  definition:
+    packId: orc-gm-core
+    id: lesser-healing-potion
+  placement:
+    kind: stowed
+- key: spiked-gauntlet
+  definition:
+    packId: orc-player-core
+    id: spiked-gauntlet
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: spiked-gauntlet
+  weapon: spiked-gauntlet
+  attackModifier: 11
+  damageModifier: 6
+grants:
+- kind: feature
+  value: despot-persistent-lies
+- kind: feature
+  value: despot-sorcerous-potency
+- kind: feature
+  value: despot-tongue-of-flame
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 23
+  attack: 14
+  cantripRank: 3
+  slots:
+  - rank: 3
+    count: 3
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: chilling-darkness
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: blood-vendetta
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: floating-flame
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bane
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: sorcerer-bloodline
+  tradition: divine
+  type: focus
+  dc: 23
+  rank: 3
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: diabolic-edict
+presentation:
+  name: Despot
+  slug: despot

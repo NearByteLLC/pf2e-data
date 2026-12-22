@@ -1,0 +1,106 @@
+# generated
+# NPC Core p. 28. Printed statistics; what no member carries is in the description as the printed line.
+id: penitent-of-revenge
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 4
+  armorClass: 15
+  fortitude: 6
+  reflex: 5
+  will: 6
+  athletics: 6
+  deception: 5
+  intimidation: 3
+  religion: 4
+  lore:
+  - settingSlot: revenge-deity
+    value: 6
+speedFeet: 25
+maximumHitPoints: 18
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: explorers-clothing
+  definition:
+    packId: orc-player-core
+    id: explorers-clothing
+  placement:
+    kind: worn
+- key: whip
+  definition:
+    packId: orc-player-core
+    id: whip
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: whip
+  weapon: whip
+  attackModifier: 6
+  damageModifier: 2
+- key: dagger
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 5
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: penitent-of-revenge-agonizing-drive
+- kind: action
+  value: penitent-of-revenge-repentant-defiance
+presentation:
+  name: Penitent of {{slot:revengeDeity}}
+  slug: penitent-of-revenge
+  slots:
+    revengeDeity:
+      id: revenge-deity
+  description: |-
+    **Items** religious symbol of {{slot:revengeDeity}}

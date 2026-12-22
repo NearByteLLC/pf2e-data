@@ -1,0 +1,87 @@
+# generated
+# NPC Core p. 112. Printed statistics; what no member carries is in the description as the printed line.
+id: inspector
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 0
+  intelligence: 4
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 12
+  armorClass: 19
+  fortitude: 5
+  reflex: 10
+  will: 12
+  athletics: 9
+  diplomacy: 12
+  intimidation: 13
+  medicine: 8
+  society: 12
+  lore:
+  - subject: Legal
+    value: 13
+speedFeet: 25
+maximumHitPoints: 40
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: inspector-investigation-specialist
+- kind: feature
+  value: inspector-sense-demise
+- kind: action
+  value: inspector-unavoidable-question
+presentation:
+  name: Inspector
+  slug: inspector
+  description: |-
+    **Languages** up to 3 additional languages
+
+    **Perception** +15 to Sense Motive, Seek, or Search
+
+    **Skills** Medicine +8 (+13 to Recall Knowledge)

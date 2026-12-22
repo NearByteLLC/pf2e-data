@@ -1,0 +1,80 @@
+# generated
+# NPC Core p. 19. Printed statistics; what no member carries is in the description as the printed line.
+id: loan-shark
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 0
+  constitution: 1
+  intelligence: 2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 7
+  reflex: 6
+  will: 10
+  athletics: 9
+  deception: 8
+  diplomacy: 8
+  intimidation: 8
+  society: 15
+  lore:
+  - subject: Accounting
+    value: 17
+speedFeet: 25
+maximumHitPoints: 25
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+- key: dragon-headed-cane
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: dragon-headed-cane
+  weapon: dragon-headed-cane
+  attackModifier: 9
+  damageModifier: 5
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: loan-shark-business-savvy
+- kind: feature
+  value: loan-shark-loan-specialist
+- kind: feature
+  value: loan-shark-never-off-the-hook
+- kind: action
+  value: loan-shark-interest-is-due
+presentation:
+  name: Loan Shark
+  slug: loan-shark
+  description: |-
+    **Items** dragon-headed cane (functions as a staff)
+
+    **Melee** [one-action] dragon-headed cane +9 (two-hand d8), **Damage** 1d4+5 bludgeoning

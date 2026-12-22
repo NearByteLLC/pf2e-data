@@ -1,0 +1,99 @@
+# generated
+# NPC Core p. 215. Printed statistics; what no member carries is in the description as the printed line.
+id: tripkee-fiend-keeper
+level: 7
+size: small
+traits:
+- humanoid
+- tripkee
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 2
+  intelligence: 1
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 18
+  armorClass: 25
+  fortitude: 12
+  reflex: 15
+  will: 18
+  acrobatics: 17
+  athletics: 13
+  nature: 16
+  religion: 16
+  stealth: 17
+  survival: 16
+speedFeet: 25
+speeds:
+  climb: 20
+maximumHitPoints: 125
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core-2
+  id: tripkee-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: cruuk
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - magical
+  - shove
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+- key: cruuk-ranged
+  attackModifier: 17
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: action
+  value: tripkee-fiend-keeper-bounce-cruuk
+- kind: action
+  value: tripkee-fiend-keeper-harness-wickedness
+- kind: feature
+  value: tripkee-fiend-keeper-hunter-of-virtue
+- kind: feature
+  value: tripkee-scout-forest-passage
+presentation:
+  name: Tripkee Fiend Keeper
+  slug: tripkee-fiend-keeper
+  description: |-
+    **Skills** Stealth +17 (+19 in forests)
+
+    **Items** +1 cruuk

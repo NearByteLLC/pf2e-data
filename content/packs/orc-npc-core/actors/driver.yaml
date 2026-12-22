@@ -1,0 +1,107 @@
+# generated
+# NPC Core p. 43. Printed statistics; what no member carries is in the description as the printed line.
+id: driver
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 0
+  intelligence: 2
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 6
+  reflex: 8
+  will: 6
+  acrobatics: 8
+  athletics: 7
+  deception: 7
+  intimidation: 7
+  stealth: 8
+  lore:
+  - subject: Driving
+    value: 8
+  - subject: Engineering
+    value: 8
+  - subject: Piloting
+    value: 8
+speedFeet: 25
+maximumHitPoints: 28
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crowbar
+  definition:
+    packId: orc-player-core
+    id: pick
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: crowbar
+  weapon: crowbar
+  attackModifier: 7
+  damageModifier: 3
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 10
+  damageModifier: 2
+grants:
+- kind: feature
+  value: driver-driving-specialist
+- kind: feature
+  value: driver-express-driver
+- kind: feature
+  value: driver-skilled-driver
+- kind: action
+  value: driver-vehicle-block
+- kind: action
+  value: driver-sideswipe
+presentation:
+  name: Driver
+  slug: driver
+  description: |-
+    **Saves** +6 status to all defenses while driving
+
+    **Items** crowbar (functions as a pick)
+
+    **Melee** [one-action] crowbar +7 (fatal d10), **Damage** 1d6+3 piercing

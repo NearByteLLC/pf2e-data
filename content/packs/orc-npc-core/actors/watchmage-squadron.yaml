@@ -1,0 +1,106 @@
+# generated
+# NPC Core p. 120. Printed statistics; what no member carries is in the description as the printed line.
+id: watchmage-squadron
+level: 10
+size: gargantuan
+traits:
+- human
+- humanoid
+- troop
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 3
+  intelligence: 5
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 22
+  armorClass: 30
+  fortitude: 22
+  reflex: 16
+  will: 19
+  arcana: 21
+  athletics: 19
+  intimidation: 20
+  society: 19
+  lore:
+  - subject: Legal
+    value: 21
+speedFeet: 25
+maximumHitPoints: 180
+languages:
+- packId: orc-player-core
+  id: common
+weaknesses:
+- category: area
+  value: 10
+- category: splash
+  value: 10
+strikes: []
+grants:
+- kind: feature
+  value: watchmage-squadron-invisibility-scan
+- kind: feature
+  value: troop-defenses
+- kind: feature
+  value: watchmage-squadron-troop-spellcasting
+- kind: action
+  value: watchmage-squadron-bash-heads
+- kind: action
+  value: watchmage-squadron-fire-shortbows
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 26
+  attack: 18
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: slither
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: Watchmage Squadron
+  slug: watchmage-squadron
+  description: |-
+    **HP** 180 (4 segments); **Thresholds** 120 (3 segments), 60 (2 segments)

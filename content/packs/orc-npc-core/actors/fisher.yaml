@@ -1,0 +1,96 @@
+# generated
+# NPC Core p. 68. Printed statistics; what no member carries is in the description as the printed line.
+id: fisher
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 14
+  fortitude: 7
+  reflex: 6
+  will: 4
+  athletics: 7
+  nature: 4
+  survival: 4
+  lore:
+  - subject: Fishing
+    value: 8
+  - subject: Sailing
+    value: 6
+speedFeet: 25
+maximumHitPoints: 15
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: net
+  definition:
+    packId: orc-player-core
+    id: net
+  placement:
+    kind: stowed
+- key: spear
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: stowed
+strikes:
+- key: spear
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+- key: fishing-line
+  attackModifier: 6
+  rangeIncrementFeet: 20
+  riders:
+  - fisher-fishhooked
+  damage:
+    flat: 1
+  damageType: piercing
+  damageModifier: 0
+- key: spear-ranged
+  attackModifier: 6
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - thrown
+grants:
+- kind: action
+  value: fisher-fishhooked
+presentation:
+  name: Fisher
+  slug: fisher
+  description: |-
+    **Perception** +8 to spot fish
+
+    **Items** assorted knives, fishing rod, rope (50 feet), tackle box
+
+    **Ranged** [one-action] fishing line +6 (range increment 20 feet), **Damage** 1 piercing plus 1 persistent bleed and fishhooked

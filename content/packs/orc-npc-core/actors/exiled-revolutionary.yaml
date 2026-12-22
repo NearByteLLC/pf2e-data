@@ -1,0 +1,119 @@
+# generated
+# NPC Core p. 85. Printed statistics; what no member carries is in the description as the printed line.
+id: exiled-revolutionary
+level: 10
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 0
+  intelligence: 3
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 17
+  armorClass: 28
+  fortitude: 17
+  reflex: 20
+  will: 17
+  acrobatics: 18
+  athletics: 15
+  deception: 19
+  diplomacy: 19
+  intimidation: 17
+  society: 20
+  stealth: 20
+  thievery: 18
+speedFeet: 25
+maximumHitPoints: 140
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: thieves-toolkit
+  placement:
+    kind: stowed
+- key: wyvern-poison
+  definition:
+    packId: orc-player-core-2
+    id: wyvern-poison
+  placement:
+    kind: stowed
+- key: wyvern-poison-2
+  definition:
+    packId: orc-player-core-2
+    id: wyvern-poison
+  placement:
+    kind: stowed
+strikes:
+- key: longsword
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 20
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: composite-longbow
+  attackModifier: 21
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - deadly: d10
+  - propulsive
+  - magical
+grants:
+- kind: feature
+  value: exiled-revolutionary-former-courtier
+- kind: feature
+  value: exiled-revolutionary-follow-me
+- kind: feature
+  value: exiled-revolutionary-its-you
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: exiled-revolutionary-darting-feint
+- kind: feature
+  value: sneak-attack-2d6
+presentation:
+  name: Exiled Revolutionary
+  slug: exiled-revolutionary
+  description: |-
+    **Perception** +20 to Sense Motive
+
+    **Skills** Lore (home region or settlement) +22
+
+    **Items** +1 composite longbow (20 arrows), +1 striking longsword, signet ring
+
+    **Ranged** [one-action] *composite longbow* +21 (deadly d10, propulsive, magical, range increment 100 feet, reload 0, volley 30 feet), **Damage** 1d8+8 piercing

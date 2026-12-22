@@ -1,0 +1,69 @@
+# generated
+# NPC Core p. 218. Printed statistics; what no member carries is in the description as the printed line.
+id: trained-bat
+level: 4
+traits:
+- animal
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 11
+  reflex: 12
+  will: 10
+  acrobatics: 10
+  athletics: 9
+  intimidation: 6
+  stealth: 12
+  survival: 8
+speedFeet: 15
+speeds:
+  fly: 30
+maximumHitPoints: 50
+senses:
+- kind: echolocation
+  acuity: precise
+  rangeFeet: 20
+- kind: lowLightVision
+  acuity: precise
+startingItems:
+- key: light-barding
+  definition:
+    packId: orc-player-core
+    id: light-barding
+  placement:
+    kind: worn
+strikes:
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - finesse
+- key: wing
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: trained-bat-echolocation
+- kind: action
+  value: trained-bat-wing-thrash
+presentation:
+  name: Trained Bat
+  slug: trained-bat

@@ -1,0 +1,238 @@
+# generated
+# NPC Core p. 143. Printed statistics; what no member carries is in the description as the printed line.
+id: eldritch-emeritus
+level: 17
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 4
+  intelligence: 8
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 32
+  armorClass: 39
+  fortitude: 27
+  reflex: 27
+  will: 32
+  arcana: 36
+  intimidation: 30
+  nature: 33
+  occultism: 33
+  religion: 33
+  lore:
+  - subject: Academia
+    value: 30
+speedFeet: 25
+maximumHitPoints: 290
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+startingItems:
+- key: spellbook
+  definition:
+    packId: orc-player-core
+    id: spellbook
+  placement:
+    kind: stowed
+resistances:
+- type: acid
+  value: 10
+- type: cold
+  value: 10
+- type: electricity
+  value: 10
+- type: fire
+  value: 10
+- type: force
+  value: 10
+- type: sonic
+  value: 10
+- type: vitality
+  value: 10
+- type: void
+  value: 10
+strikes:
+- key: staff
+  attackModifier: 31
+  damage:
+    count: 3
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - magical
+  - two-hand: d8
+- key: fist
+  attackModifier: 30
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - agile
+  - unarmed
+- key: arcane-beam
+  attackModifier: 31
+  effectTraits:
+  - arcane
+  - fire
+  damage:
+    count: 6
+    sides: 6
+  damageType: fire
+  damageModifier: 10
+  traits:
+  - magical
+grants:
+- kind: action
+  value: eldritch-emeritus-counterspell
+- kind: action
+  value: eldritch-emeritus-third-contingent-sequencer
+- kind: action
+  value: eldritch-emeritus-didactic-arcanism
+- kind: feature
+  value: eldritch-emeritus-steady-spellcasting
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 38
+  attack: 30
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: detonate-magic
+    rank: 9
+  - spell:
+      packId: orc-player-core
+      id: falling-stars
+    rank: 9
+  - spell:
+      packId: orc-player-core
+      id: earthquake
+    rank: 8
+  - spell:
+      packId: orc-player-core
+      id: quandary
+    rank: 8
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 7
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: project-image
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: disintegrate
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: wall-of-force
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: banishment
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: slither
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: creation
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: gecko-grip
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: translate
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: water-walk
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: energy-aegis
+    rank: 9
+presentation:
+  name: Eldritch Emeritus
+  slug: eldritch-emeritus
+  description: |-
+    **Languages** up to 6 additional languages
+
+    **Items** somewhat disheveled accolade robe, +2 greater striking major staff of fire
+
+    **Speed** teleport 50 feet

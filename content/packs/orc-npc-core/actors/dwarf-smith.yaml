@@ -1,0 +1,113 @@
+# generated
+# NPC Core p. 174. Printed statistics; what no member carries is in the description as the printed line.
+id: dwarf-smith
+level: 0
+traits:
+- dwarf
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 2
+  intelligence: 3
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 6
+  reflex: 3
+  will: 5
+  athletics: 6
+  crafting: 12
+  society: 6
+speedFeet: 20
+maximumHitPoints: 12
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: dwarven
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: clan-dagger
+  definition:
+    packId: orc-player-core
+    id: clan-dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-apron
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+- key: light-hammer
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+resistances:
+- type: fire
+  value: 1
+strikes:
+- key: light-hammer
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+- key: clan-dagger
+  weapon: clan-dagger
+  attackModifier: 6
+  damageModifier: 2
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+- key: light-hammer-ranged
+  attackModifier: 4
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - thrown
+grants:
+- kind: feature
+  value: dwarf-smith-blacksmithing-specialist
+- kind: feature
+  value: dwarf-smith-temper-armament
+- kind: action
+  value: dwarf-smith-crack-the-shell
+presentation:
+  name: Dwarf Smith
+  slug: dwarf-smith
+  description: |-
+    **Skills** Crafting +12 (+13 blacksmithing)
+
+    **Items** artisan’s toolkit (blacksmithing), leather apron (functions as padded armor)

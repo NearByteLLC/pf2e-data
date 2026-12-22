@@ -1,0 +1,89 @@
+# generated
+# NPC Core p. 28. Printed statistics; what no member carries is in the description as the printed line.
+id: pilgrim-of-self-perfection
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 0
+  constitution: 2
+  intelligence: 0
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 4
+  reflex: 4
+  will: 7
+  athletics: 5
+  religion: 5
+  society: 4
+  survival: 5
+  lore:
+  - settingSlot: self-perfection-deity
+    value: 6
+speedFeet: 25
+maximumHitPoints: 9
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: explorers-clothing
+  definition:
+    packId: orc-player-core
+    id: explorers-clothing
+  placement:
+    kind: worn
+- key: walking-stick
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  attackModifier: 5
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - two-hand: d8
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - unarmed
+- key: rock
+  attackModifier: 4
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: pilgrim-of-self-perfection-ambulatory-oration
+- kind: feature
+  value: pilgrim-of-self-perfection-path-of-the-faithful
+presentation:
+  name: Pilgrim of {{slot:selfPerfectionDeity}}
+  slug: pilgrim-of-self-perfection
+  slots:
+    selfPerfectionDeity:
+      id: self-perfection-deity
+  description: |-
+    **Items** religious symbol of {{slot:selfPerfectionDeity}}, walking stick (functions as a staff)

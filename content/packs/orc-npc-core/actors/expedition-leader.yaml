@@ -1,0 +1,152 @@
+# generated
+# NPC Core p. 58. Printed statistics; what no member carries is in the description as the printed line.
+id: expedition-leader
+level: 9
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 4
+  intelligence: 2
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 21
+  armorClass: 27
+  fortitude: 21
+  reflex: 18
+  will: 15
+  acrobatics: 20
+  athletics: 20
+  diplomacy: 18
+  nature: 19
+  survival: 18
+  lore:
+  - subject: Scouting
+    value: 21
+speedFeet: 25
+maximumHitPoints: 160
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: arctic-people-language
+- settingSlot: northern-coast-language
+- settingSlot: distant-continent-language
+- settingSlot: tundra-people-language
+startingItems:
+- key: compass
+  definition:
+    packId: orc-player-core
+    id: compass
+  placement:
+    kind: stowed
+- key: four-person-tent
+  definition:
+    packId: orc-player-core
+    id: four-person-tent
+  placement:
+    kind: stowed
+- key: hooded-lantern
+  definition:
+    packId: orc-player-core
+    id: hooded-lantern
+  placement:
+    kind: stowed
+- key: repair-toolkit
+  definition:
+    packId: orc-player-core
+    id: repair-toolkit
+  placement:
+    kind: stowed
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+- key: spyglass
+  definition:
+    packId: orc-player-core
+    id: spyglass
+  placement:
+    kind: stowed
+- key: sun-goggles
+  definition:
+    packId: orc-npc-core
+    id: sun-goggles
+  placement:
+    kind: worn
+    slot: eyepiece
+- key: survey-map
+  definition:
+    packId: orc-player-core
+    id: survey-map
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: machete
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - deadly: d8
+  - magical
+  - sweep
+- key: fist
+  attackModifier: 20
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+- key: shortbow
+  attackModifier: 19
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - deadly: d10
+grants:
+- kind: feature
+  value: expedition-leader-familiarity-with-the-land
+- kind: feature
+  value: expedition-leader-on-guard
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: expedition-leader-memories-of-expeditions-past
+- kind: action
+  value: expedition-leader-quick-draw
+- kind: action
+  value: expedition-leader-think-fast
+presentation:
+  name: Expedition Leader
+  slug: expedition-leader
+  description: |-
+    **Items** +1 hide armor, +1 striking machete
+
+    **Ranged** [one-action] shortbow +19 (deadly d10, range increment 60 feet), **Damage** 1d6+6 piercing

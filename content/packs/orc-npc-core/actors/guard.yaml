@@ -1,0 +1,97 @@
+# generated
+# NPC Core p. 110. Printed statistics; what no member carries is in the description as the printed line.
+id: guard
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 7
+  reflex: 5
+  will: 5
+  athletics: 7
+  intimidation: 5
+  lore:
+  - subject: Legal
+    value: 3
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: sap
+  definition:
+    packId: orc-player-core
+    id: sap
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: scale-mail
+  definition:
+    packId: orc-player-core
+    id: scale-mail
+  placement:
+    kind: worn
+- key: signal-whistle
+  definition:
+    packId: orc-player-core
+    id: signal-whistle
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: sap
+  weapon: sap
+  attackModifier: 7
+  damageModifier: 3
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 6
+  damageModifier: 0
+grants:
+- kind: action
+  value: reactive-strike
+presentation:
+  name: Guard
+  slug: guard
+  description: |-
+    **Perception** +8 to find concealed objects

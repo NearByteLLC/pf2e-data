@@ -1,0 +1,93 @@
+# generated
+# NPC Core p. 80. Printed statistics; what no member carries is in the description as the printed line.
+id: peerless-duelist
+level: 12
+traits:
+- uncommon
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 3
+  intelligence: 0
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 24
+  armorClass: 33
+  fortitude: 21
+  reflex: 25
+  will: 21
+  acrobatics: 25
+  athletics: 23
+  crafting: 22
+  deception: 24
+  intimidation: 26
+  lore:
+  - subject: Dueling
+    value: 25
+speedFeet: 25
+maximumHitPoints: 200
+senses:
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: obsidian-goggles
+  definition:
+    packId: orc-gm-core
+    id: obsidian-goggles
+  placement:
+    kind: worn
+    slot: eyepiece
+strikes:
+- key: fist
+  attackModifier: 25
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dueling-pistol
+  attackModifier: 26
+  rangeIncrementFeet: 60
+  reload: 1
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - fatal: d10
+  - magical
+grants:
+- kind: feature
+  value: peerless-duelist-i-see-you
+- kind: feature
+  value: peerless-duelist-threatening-aura
+- kind: action
+  value: peerless-duelist-shoot-first
+- kind: feature
+  value: peerless-duelist-ace-shooter
+- kind: action
+  value: peerless-duelist-disarming-shot
+- kind: action
+  value: peerless-duelist-double-reload
+presentation:
+  name: Peerless Duelist
+  slug: peerless-duelist
+  description: |-
+    **Perception** +27 for initiative
+
+    **Items** +1 striking dueling pistol (2, 40 rounds)
+
+    **Ranged** [one-action] *dueling pistol* +26 (concealable, concussive, fatal d10, magical, range increment 60 feet, reload 1), **Damage** 3d6+13 piercing

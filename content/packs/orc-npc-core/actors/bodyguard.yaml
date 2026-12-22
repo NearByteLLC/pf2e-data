@@ -1,0 +1,97 @@
+# generated
+# NPC Core p. 82. Printed statistics; what no member carries is in the description as the printed line.
+id: bodyguard
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 16
+  fortitude: 8
+  reflex: 7
+  will: 4
+  athletics: 7
+  intimidation: 6
+  society: 2
+speedFeet: 25
+maximumHitPoints: 25
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: greatclub
+  definition:
+    packId: orc-player-core
+    id: greatclub
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: sap
+  definition:
+    packId: orc-player-core
+    id: sap
+  placement:
+    kind: stowed
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: greatclub
+  weapon: greatclub
+  attackModifier: 7
+  damageModifier: 4
+- key: sap
+  weapon: sap
+  attackModifier: 7
+  damageModifier: 4
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - unarmed
+- key: sling
+  attackModifier: 5
+  rangeIncrementFeet: 50
+  reload: 1
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - propulsive
+grants:
+- kind: action
+  value: bodyguard-bodyguards-reprisal
+- kind: action
+  value: bodyguard-bodyguards-defense
+presentation:
+  name: Bodyguard
+  slug: bodyguard
+  description: |-
+    **Melee** [one-action] sling +5 (propulsive, range increment 50 feet, reload 1), **Damage** 1d6+2 bludgeoning

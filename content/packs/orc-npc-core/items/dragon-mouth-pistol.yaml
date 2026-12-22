@@ -1,0 +1,46 @@
+# NPC Core p. 50. A firearm from the weapons table, with the firearm critical specialization the page prints. Not declared: the firearm
+# traits (concussive, scatter), which are carried as labels and described in the text.
+id: dragon-mouth-pistol
+category: weapon
+level: 0
+price:
+  gold: 7
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 20
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+labels:
+- uncommon
+- concussive
+- scatter
+presentation:
+  name: Dragon-Mouth Pistol
+  slug: dragon-mouth-pistol
+  description: |-
+    **Concussive** When determining a creature’s resistance or immunity to damage from this weapon, use the weaker of the target’s resistance or immunity to piercing or to bludgeoning. Resistance or immunity to all physical damage, or all damage, applies as normal.
+
+    **Scatter 5 feet** On a hit, the primary target takes the listed damage, and the target and all other creatures within 5 feet of it take 1 point of splash damage per weapon damage die, of the same type as the initial attack.

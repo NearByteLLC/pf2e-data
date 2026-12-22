@@ -1,0 +1,79 @@
+# generated
+# NPC Core p. 139. Printed statistics; what no member carries is in the description as the printed line.
+id: teacher
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 0
+  constitution: -1
+  intelligence: 4
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 4
+  armorClass: 12
+  fortitude: 1
+  reflex: 2
+  will: 6
+  diplomacy: 5
+  intimidation: 5
+  lore:
+  - subject: Academia
+    value: 14
+speedFeet: 25
+maximumHitPoints: 5
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: cane
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: cane
+  weapon: cane
+  attackModifier: 4
+  damageModifier: 0
+- key: fist
+  attackModifier: 4
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: teacher-academic-specialist
+- kind: feature
+  value: teacher-font-of-knowledge
+- kind: feature
+  value: teacher-inspirational-presence
+presentation:
+  name: Teacher
+  slug: teacher
+  description: |-
+    **Languages** up to 3 additional languages
+
+    **Skills** one additional Lore +14
+
+    **Items** cane (functions as staff), textbook
+
+    **Melee** [one-action] cane +4 (two-hand d8), **Damage** 1d4 bludgeoning

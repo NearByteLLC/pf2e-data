@@ -1,0 +1,92 @@
+# generated
+# NPC Core p. 71. Printed statistics; what no member carries is in the description as the printed line.
+id: construction-worker
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 0
+  constitution: 3
+  intelligence: 2
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 5
+  armorClass: 17
+  fortitude: 11
+  reflex: 6
+  will: 7
+  athletics: 10
+  crafting: 13
+  society: 6
+  lore:
+  - subject: Architecture
+    value: 15
+speedFeet: 25
+maximumHitPoints: 35
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: safety-gear
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: sledgehammer
+  definition:
+    packId: orc-player-core
+    id: maul
+  placement:
+    kind: stowed
+strikes:
+- key: maul
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - shove
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - unarmed
+- key: brick
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: construction-worker-specialty-contractor
+- kind: feature
+  value: construction-worker-by-design
+- kind: action
+  value: construction-worker-demolishing-swing
+presentation:
+  name: Construction Worker
+  slug: construction-worker
+  description: |-
+    **Items** bricks (4), chalk, safety gear (functions as leather armor), sledgehammer (functions as a maul)

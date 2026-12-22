@@ -1,0 +1,155 @@
+# generated
+# NPC Core p. 132. Printed statistics; what no member carries is in the description as the printed line.
+id: pack-leader
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 12
+  armorClass: 20
+  fortitude: 9
+  reflex: 9
+  will: 12
+  athletics: 6
+  diplomacy: 9
+  nature: 12
+  stealth: 9
+  survival: 10
+speedFeet: 25
+maximumHitPoints: 55
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: druid-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: sickle
+  definition:
+    packId: orc-player-core
+    id: sickle
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: sickle
+  weapon: sickle
+  attackModifier: 11
+  damageModifier: 4
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: sling
+  weapon: sling
+  attackModifier: 11
+  damageModifier: 4
+grants:
+- kind: feature
+  value: pack-leader-animal-empathy
+- kind: action
+  value: pack-leader-stay-strong
+- kind: action
+  value: pack-leader-timely-trick
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: enlarge
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: summon-animal
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: pet-cache
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gouging-claw
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+- key: druid-order-focus
+  tradition: primal
+  type: focus
+  dc: 20
+  rank: 2
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal-animal
+presentation:
+  name: Pack Leader
+  slug: pack-leader
+  description: |-
+    **Skills** Diplomacy +9 (+12 against animals)

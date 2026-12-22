@@ -1,0 +1,93 @@
+# generated
+# NPC Core p. 46. Printed statistics; what no member carries is in the description as the printed line.
+id: gadgeteer
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 11
+  reflex: 16
+  will: 14
+  crafting: 16
+  society: 12
+  thievery: 14
+  lore:
+  - subject: Engineering
+    value: 18
+speedFeet: 25
+maximumHitPoints: 95
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: heavy-wrench
+  definition:
+    packId: orc-player-core
+    id: mace
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: heavy-wrench
+  weapon: heavy-wrench
+  attackModifier: 13
+  damageModifier: 7
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 16
+  damageModifier: 6
+grants:
+- kind: feature
+  value: gadgeteer-gadget-specialist
+- kind: action
+  value: gadgeteer-create-gadget
+presentation:
+  name: Gadgeteer
+  slug: gadgeteer
+  description: |-
+    **Skills** Crafting +16 (+20 when Crafting gadgets)
+
+    **Items** bag of junk, heavy wrench (functions as a mace)
+
+    **Melee** [one-action] heavy wrench +13 (shove), **Damage** 1d6+7 bludgeoning

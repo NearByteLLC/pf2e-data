@@ -1,0 +1,177 @@
+# generated
+# NPC Core p. 134. Printed statistics; what no member carries is in the description as the printed line.
+id: dedicated-druid
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 1
+  intelligence: 1
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 12
+  reflex: 13
+  will: 15
+  diplomacy: 14
+  intimidation: 12
+  nature: 17
+  religion: 15
+  stealth: 13
+  survival: 17
+speedFeet: 25
+maximumHitPoints: 100
+senses:
+- kind: lifesense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: druid-language
+startingItems:
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: wooden-shield
+  definition:
+    packId: orc-player-core
+    id: wooden-shield
+  placement:
+    kind: held
+    hands:
+    - 1
+strikes:
+- key: spear
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - unarmed
+- key: spear-ranged
+  attackModifier: 14
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: druid-initiate-plant-empathy
+- kind: feature
+  value: shield-block
+- kind: action
+  value: dedicated-druid-natures-patient-healing
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 25
+  attack: 17
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: wall-of-thorns
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: one-with-plants
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: air-bubble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+- key: druid-order
+  tradition: primal
+  type: focus
+  dc: 25
+  rank: 4
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cornucopia
+presentation:
+  name: Dedicated Druid
+  slug: dedicated-druid
+  description: |-
+    **Items** scroll of revealing light (2), +1 spear

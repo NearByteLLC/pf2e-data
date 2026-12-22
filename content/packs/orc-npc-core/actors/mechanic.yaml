@@ -1,0 +1,97 @@
+# generated
+# NPC Core p. 42. Printed statistics; what no member carries is in the description as the printed line.
+id: mechanic
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 1
+  intelligence: 3
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 8
+  reflex: 6
+  will: 3
+  athletics: 7
+  crafting: 16
+  thievery: 6
+  lore:
+  - subject: Engineering
+    value: 16
+speedFeet: 25
+maximumHitPoints: 22
+startingItems:
+- key: arbalest
+  definition:
+    packId: orc-player-core
+    id: arbalest
+  placement:
+    kind: stowed
+- key: heavy-wrench
+  definition:
+    packId: orc-player-core
+    id: mace
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: repair-toolkit
+  definition:
+    packId: orc-player-core
+    id: repair-toolkit
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: heavy-wrench
+  weapon: heavy-wrench
+  attackModifier: 7
+  damageModifier: 4
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - unarmed
+- key: arbalest
+  weapon: arbalest
+  attackModifier: 8
+  damageModifier: 0
+grants:
+- kind: feature
+  value: mechanic-mechanical-repair
+- kind: feature
+  value: mechanic-mechanical-specialist
+- kind: action
+  value: mechanic-risky-upgrade
+presentation:
+  name: Mechanic
+  slug: mechanic
+  description: |-
+    **Skills** Crafting +16 (+18 when repairing mechanical devices)
+
+    **Items** heavy wrench (functions as a mace)
+
+    **Melee** [one-action] heavy wrench +7 (shove), **Damage** 1d6+4 bludgeoning

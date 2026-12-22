@@ -1,0 +1,106 @@
+# generated
+# NPC Core p. 179. Printed statistics; what no member carries is in the description as the printed line.
+id: demonbane-warrior
+level: 5
+traits:
+- elf
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 13
+  armorClass: 22
+  fortitude: 11
+  reflex: 13
+  will: 11
+  acrobatics: 13
+  religion: 11
+  stealth: 10
+  survival: 11
+  lore:
+  - subject: Demon
+    value: 12
+speedFeet: 30
+maximumHitPoints: 76
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+startingItems:
+- key: chain-shirt
+  definition:
+    packId: orc-player-core
+    id: chain-shirt
+  placement:
+    kind: worn
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: cold-iron-elven-branched-spear
+  attackModifier: 15
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - deadly: d8
+  - finesse
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: composite-shortbow
+  weapon: composite-shortbow
+  attackModifier: 15
+  damageModifier: 7
+grants:
+- kind: feature
+  value: demonbane-warrior-sin-sense
+- kind: feature
+  value: demonbane-warrior-demonbane
+- kind: action
+  value: demonbane-warrior-imbue-righteousness
+presentation:
+  name: Demonbane Warrior
+  slug: demonbane-warrior
+  description: |-
+    **Items** cold iron elven branched spear

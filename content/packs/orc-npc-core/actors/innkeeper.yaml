@@ -1,0 +1,90 @@
+# generated
+# NPC Core p. 69. Printed statistics; what no member carries is in the description as the printed line.
+id: innkeeper
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 0
+  constitution: 0
+  intelligence: 2
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 7
+  armorClass: 14
+  fortitude: 7
+  reflex: 3
+  will: 9
+  deception: 6
+  diplomacy: 6
+  society: 7
+  lore:
+  - subject: Accounting
+    value: 5
+  - subject: Alcohol
+    value: 7
+  - subject: Cooking
+    value: 5
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: broom
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: innkeepers-apron
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: broom
+  weapon: broom
+  attackModifier: 7
+  damageModifier: 2
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+- key: pewter-mug
+  attackModifier: 5
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: innkeeper-font-of-gossip
+- kind: feature
+  value: innkeeper-home-base-brawler
+- kind: action
+  value: innkeeper-innkeepers-advice
+presentation:
+  name: Innkeeper
+  slug: innkeeper
+  description: |-
+    **Items** broom (functions as a staff), innkeeper’s apron (functions as leather armor), ledger, pewter mug
+
+    **Melee** [one-action] broom +7 (two-hand d8), **Damage** 1d4+2 bludgeoning

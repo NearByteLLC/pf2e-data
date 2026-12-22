@@ -1,0 +1,63 @@
+# generated
+# NPC Core p. 41. Printed statistics; what no member carries is in the description as the printed line.
+id: prisoner
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 4
+  reflex: 9
+  will: 6
+  acrobatics: 7
+  athletics: 6
+  intimidation: 3
+  stealth: 7
+  thievery: 7
+speedFeet: 25
+maximumHitPoints: 17
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: shiv
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - agile
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: sneak-attack-1d6
+- kind: feature
+  value: prisoner-surprise-attack
+- kind: action
+  value: prisoner-youre-next
+presentation:
+  name: Prisoner
+  slug: prisoner
+  description: |-
+    **Items** shiv

@@ -1,0 +1,196 @@
+# generated
+# NPC Core p. 14. Printed statistics; what no member carries is in the description as the printed line.
+id: advisor
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: -1
+  intelligence: 3
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 14
+  armorClass: 21
+  fortitude: 8
+  reflex: 11
+  will: 14
+  deception: 14
+  diplomacy: 14
+  occultism: 10
+  performance: 12
+  society: 12
+  lore:
+  - subject: Legal
+    value: 12
+speedFeet: 25
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: minor-healing-potion
+  definition:
+    packId: orc-gm-core
+    id: minor-healing-potion
+  placement:
+    kind: stowed
+- key: whip
+  definition:
+    packId: orc-player-core
+    id: whip
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: whip
+  weapon: whip
+  attackModifier: 11
+  damageModifier: 4
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger
+  weapon: dagger
+  attackModifier: 11
+  damageModifier: 4
+grants:
+- kind: feature
+  value: advisor-placate
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 22
+  attack: 14
+  cantripRank: 3
+  slots:
+  - rank: 3
+    count: 2
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: stupefy
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: protection
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: bard-composition
+  tradition: occult
+  type: focus
+  dc: 22
+  rank: 3
+  cantripRank: 3
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: counter-performance
+  - spell:
+      packId: orc-player-core
+      id: courageous-anthem
+  - spell:
+      packId: orc-player-core
+      id: rallying-anthem-spell
+  - spell:
+      packId: orc-player-core
+      id: uplifting-overture-spell
+presentation:
+  name: Advisor
+  slug: advisor
+  description: |-
+    **Items** small harp (handheld musical instrument)

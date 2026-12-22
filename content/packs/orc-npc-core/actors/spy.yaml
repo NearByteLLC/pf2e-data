@@ -1,0 +1,131 @@
+# generated
+# NPC Core p. 15. Printed statistics; what no member carries is in the description as the printed line.
+id: spy
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 0
+  intelligence: 2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 12
+  reflex: 16
+  will: 14
+  acrobatics: 14
+  deception: 16
+  diplomacy: 14
+  intimidation: 14
+  society: 14
+  stealth: 16
+  thievery: 14
+  lore:
+  - subject: Local Court
+    value: 16
+speedFeet: 25
+maximumHitPoints: 90
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-3
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-4
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: disguise-kit
+  definition:
+    packId: orc-player-core
+    id: disguise-kit
+  placement:
+    kind: stowed
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: thieves-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: rapier
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  - magical
+- key: dagger
+  weapon: dagger
+  attackModifier: 16
+  damageModifier: 7
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 16
+  damageModifier: 7
+grants:
+- kind: feature
+  value: spy-nobles-ally
+- kind: action
+  value: spy-hidden-blade
+- kind: feature
+  value: sneak-attack-2d6
+presentation:
+  name: Spy
+  slug: spy
+  description: |-
+    **Items** +1 rapier

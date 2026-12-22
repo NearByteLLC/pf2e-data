@@ -1,0 +1,148 @@
+# generated
+# NPC Core p. 142. Printed statistics; what no member carries is in the description as the printed line.
+id: globetrotting-scholar
+level: 13
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 3
+  intelligence: 3
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 26
+  armorClass: 33
+  fortitude: 23
+  reflex: 26
+  will: 20
+  acrobatics: 24
+  athletics: 27
+  crafting: 22
+  nature: 27
+  stealth: 24
+  survival: 27
+speedFeet: 25
+maximumHitPoints: 235
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: climbing-kit
+  definition:
+    packId: orc-player-core
+    id: climbing-kit
+  placement:
+    kind: stowed
+strikes:
+- key: frost-dagger
+  attackModifier: 25
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 24
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: flintlock-pistol
+  attackModifier: 25
+  rangeIncrementFeet: 40
+  reload: 1
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - fatal: d8
+  - magical
+grants:
+- kind: action
+  value: globetrotting-scholar-following-spell
+- kind: action
+  value: globetrotting-scholar-magnificent
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 30
+  attack: 22
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: disintegrate
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: project-image
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: mislead
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: thunderstrike
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: gouging-claw
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: Globetrotting Scholar
+  slug: globetrotting-scholar
+  description: |-
+    **Languages** up to 5 additional languages
+
+    **Items** +1 striking frost dagger, +1 striking flintlock pistol, +1 resilient leather armor, notebook filled with sketches of wild animals and ancient ruins, writing kit
+
+    **Ranged** [one-action] *flintlock pistol* +25 (concussive, fatal d8, magical, range increment 40 feet, reload 1), **Damage** 2d4+8 piercing plus 1d6 electricity

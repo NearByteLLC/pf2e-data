@@ -1,0 +1,116 @@
+# generated
+# NPC Core p. 93. Printed statistics; what no member carries is in the description as the printed line.
+id: drill-sergeant
+level: 8
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: 2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 14
+  reflex: 15
+  will: 20
+  athletics: 18
+  intimidation: 20
+  lore:
+  - subject: Warfare
+    value: 18
+speedFeet: 25
+maximumHitPoints: 120
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: chain-shirt
+  definition:
+    packId: orc-player-core
+    id: chain-shirt
+  placement:
+    kind: worn
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: javelin-2
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+- key: javelin-3
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+- key: javelin-4
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+- key: javelin-5
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+- key: javelin-6
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+strikes:
+- key: longsword
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 20
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+  - unarmed
+- key: javelin
+  weapon: javelin
+  attackModifier: 19
+  damageModifier: 12
+grants:
+- kind: feature
+  value: drill-sergeant-commanding-aura
+- kind: action
+  value: drill-sergeant-you-dont-have-my-permission-to-die
+- kind: action
+  value: drill-sergeant-chastising-enforcement
+- kind: action
+  value: drill-sergeant-keep-up-with-me
+presentation:
+  name: Drill Sergeant
+  slug: drill-sergeant
+  description: |-
+    **Items** +1 striking longsword

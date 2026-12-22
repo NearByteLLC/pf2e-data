@@ -1,0 +1,83 @@
+# generated
+# NPC Core p. 49. Printed statistics; what no member carries is in the description as the printed line.
+id: juggernaut
+level: 13
+size: large
+traits:
+- rare
+- human
+- humanoid
+attributes:
+  strength: 8
+  dexterity: 3
+  constitution: 4
+  intelligence: 2
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 21
+  armorClass: 33
+  fortitude: 25
+  reflex: 19
+  will: 21
+  athletics: 27
+  crafting: 26
+  intimidation: 26
+  lore:
+  - subject: Engineering
+    value: 24
+speedFeet: 20
+maximumHitPoints: 250
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: repair-toolkit
+  definition:
+    packId: orc-player-core
+    id: repair-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: plated-fist
+  attackModifier: 27
+  damage:
+    count: 3
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 14
+grants:
+- kind: feature
+  value: juggernaut-integrated-weapon
+- kind: feature
+  value: juggernaut-power-source
+- kind: feature
+  value: juggernaut-galvanized-plating
+- kind: action
+  value: juggernaut-self-destruct
+- kind: action
+  value: juggernaut-energy-projector
+- kind: action
+  value: juggernaut-jump-jets
+- kind: action
+  value: trample
+presentation:
+  name: Juggernaut
+  slug: juggernaut
+  description: |-
+    **Items** artisan’s toolkit (blacksmithing), juggernaut armor
+
+    **Resistances** galvanized plating
+
+    **Trample** [three-actions] Medium or smaller, plated fist, DC 33
+
+    **Melee** [one-action] integrated weapon +27, **Damage** 3d8+12 and see integrated weapon

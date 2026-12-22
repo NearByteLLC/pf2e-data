@@ -1,0 +1,174 @@
+# generated
+# NPC Core p. 100. Printed statistics; what no member carries is in the description as the printed line.
+id: cult-leader
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 1
+  intelligence: 4
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 12
+  reflex: 15
+  will: 18
+  arcana: 13
+  deception: 16
+  diplomacy: 14
+  intimidation: 16
+  occultism: 17
+  society: 13
+  lore:
+  - subject: Cult
+    value: 19
+speedFeet: 25
+maximumHitPoints: 95
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: shortsword
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: action
+  value: cult-leader-protect-the-master
+- kind: action
+  value: cult-leader-gather-converts
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 26
+  attack: 18
+  cantripRank: 4
+  slots:
+  - rank: 4
+    count: 3
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: honeyed-words
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: outcasts-curse
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: stupefy
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: lock
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-minion
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+presentation:
+  name: Cult Leader
+  slug: cult-leader
+  description: |-
+    **Skills** Cult Lore (applies to the leader’s own cult) +19
+
+    **Items** ceremonial robes, indecipherable book of sigils (spellbook), +1 shortsword

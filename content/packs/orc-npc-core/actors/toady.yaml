@@ -1,0 +1,75 @@
+# generated
+# NPC Core p. 152. Printed statistics; what no member carries is in the description as the printed line.
+id: toady
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 3
+  intelligence: -1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 3
+  armorClass: 14
+  fortitude: 9
+  reflex: 6
+  will: 3
+  athletics: 4
+  deception: 2
+  stealth: 6
+  thievery: 4
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: sap
+  definition:
+    packId: orc-player-core
+    id: sap
+  placement:
+    kind: held
+    hands:
+    - 0
+weaknesses:
+- type: mental
+  value: 2
+strikes:
+- key: sap
+  weapon: sap
+  attackModifier: 6
+  damageModifier: 2
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: toady-master-sends-their-regards
+- kind: action
+  value: toady-human-shield
+- kind: action
+  value: toady-scurry
+- kind: action
+  value: toady-throw-cargo
+presentation:
+  name: Toady
+  slug: toady
+  description: |-
+    **Languages** one additional language spoken by their boss
+
+    **Perception** +9 to eavesdrop
+
+    **Items** supplies for the boss

@@ -1,0 +1,86 @@
+# generated
+# NPC Core p. 83. Printed statistics; what no member carries is in the description as the printed line.
+id: bounty-hunter
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 13
+  armorClass: 21
+  fortitude: 9
+  reflex: 12
+  will: 11
+  athletics: 9
+  deception: 10
+  diplomacy: 8
+  intimidation: 8
+  stealth: 12
+  survival: 9
+speedFeet: 25
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: falchion
+  definition:
+    packId: orc-player-core
+    id: falchion
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: simple-manacles
+  definition:
+    packId: orc-player-core
+    id: simple-manacles
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: falchion
+  weapon: falchion
+  attackModifier: 13
+  damageModifier: 6
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 14
+  damageModifier: 3
+grants:
+- kind: action
+  value: bounty-hunter-hunt-prey
+- kind: action
+  value: bounty-hunter-running-reload
+- kind: feature
+  value: bounty-hunter-precision-edge
+- kind: feature
+  value: bounty-hunter-posses-edge
+presentation:
+  name: Bounty Hunter
+  slug: bounty-hunter

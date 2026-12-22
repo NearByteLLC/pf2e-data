@@ -1,0 +1,126 @@
+# generated
+# NPC Core p. 23. Printed statistics; what no member carries is in the description as the printed line.
+id: master-of-disguise
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 0
+  intelligence: 2
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 17
+  armorClass: 25
+  fortitude: 11
+  reflex: 17
+  will: 16
+  deception: 18
+  diplomacy: 16
+  performance: 16
+  society: 17
+  stealth: 17
+  thievery: 15
+  lore:
+  - subject: Underworld
+    value: 15
+speedFeet: 25
+maximumHitPoints: 110
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: dwarven
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: gnomish
+- packId: orc-player-core
+  id: halfling-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-3
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-4
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-5
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: elite-disguise-kit
+  definition:
+    packId: orc-player-core
+    id: elite-disguise-kit
+  placement:
+    kind: stowed
+- key: masquerade-scarf
+  definition:
+    packId: orc-gm-core
+    id: masquerade-scarf
+  placement:
+    kind: worn
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 16
+  damageModifier: 6
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 16
+  damageModifier: 6
+grants:
+- kind: feature
+  value: master-of-disguise-deep-cover
+- kind: feature
+  value: master-of-disguise-disguise-specialist
+- kind: feature
+  value: master-of-disguise-double-take
+- kind: action
+  value: master-of-disguise-impeccable-disguise
+- kind: action
+  value: master-of-disguise-shocking-reveal
+- kind: feature
+  value: sneak-attack-3d6
+presentation:
+  name: Master of Disguise
+  slug: master-of-disguise
+  description: |-
+    **Perception** +21 to Sense Motive

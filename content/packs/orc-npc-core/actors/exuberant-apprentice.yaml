@@ -1,0 +1,128 @@
+# generated
+# NPC Core p. 140. Printed statistics; what no member carries is in the description as the printed line.
+id: exuberant-apprentice
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: 2
+  intelligence: 4
+  wisdom: -2
+  charisma: 4
+statistics:
+  perception: 11
+  armorClass: 20
+  fortitude: 10
+  reflex: 10
+  will: 8
+  arcana: 12
+  lore:
+  - subject: Academia
+    value: 10
+  - subject: Library
+    value: 12
+speedFeet: 25
+maximumHitPoints: 65
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: spellbook
+  definition:
+    packId: orc-player-core
+    id: spellbook
+  placement:
+    kind: stowed
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: textbook
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+- key: fist
+  attackModifier: 13
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: action
+  value: exuberant-apprentice-overambitious-spell
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 21
+  attack: 13
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: acid-grip
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: darkvision-spell
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-minion
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+presentation:
+  name: Exuberant Apprentice
+  slug: exuberant-apprentice
+  description: |-
+    **Items** late homework assignment, textbooks

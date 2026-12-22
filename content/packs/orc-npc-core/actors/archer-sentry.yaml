@@ -1,0 +1,147 @@
+# generated
+# NPC Core p. 111. Printed statistics; what no member carries is in the description as the printed line.
+id: archer-sentry
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 11
+  armorClass: 17
+  fortitude: 7
+  reflex: 10
+  will: 7
+  acrobatics: 8
+  athletics: 6
+  intimidation: 4
+  lore:
+  - subject: Legal
+    value: 4
+speedFeet: 25
+maximumHitPoints: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: composite-longbow
+  definition:
+    packId: orc-player-core
+    id: composite-longbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: signal-whistle
+  definition:
+    packId: orc-player-core
+    id: signal-whistle
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-3
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-4
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-5
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-6
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-7
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-8
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-9
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-10
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 10
+  damageModifier: 4
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: composite-longbow
+  weapon: composite-longbow
+  attackModifier: 10
+  damageModifier: 3
+grants:
+- kind: action
+  value: archer-sentry-sentrys-aim
+presentation:
+  name: Archer Sentry
+  slug: archer-sentry

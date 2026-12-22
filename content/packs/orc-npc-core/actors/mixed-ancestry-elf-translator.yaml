@@ -1,0 +1,96 @@
+# generated
+# NPC Core p. 178. Printed statistics; what no member carries is in the description as the printed line.
+id: mixed-ancestry-elf-translator
+level: 0
+traits:
+- human
+- elf
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 0
+  intelligence: 3
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 2
+  reflex: 6
+  will: 9
+  arcana: 7
+  diplomacy: 8
+  occultism: 7
+  performance: 6
+  religion: 5
+  society: 7
+speedFeet: 25
+maximumHitPoints: 12
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+startingItems:
+- key: quill-pen
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 4
+  damageModifier: 2
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: quill-pen
+  weapon: quill-pen
+  attackModifier: 6
+  damageModifier: 2
+grants:
+- kind: feature
+  value: mixed-ancestry-elf-translator-linguistic-mastery
+- kind: feature
+  value: mixed-ancestry-elf-translator-translation-specialist
+- kind: action
+  value: mixed-ancestry-elf-translator-crosstalk
+presentation:
+  name: Mixed-ancestry Elf Translator
+  slug: mixed-ancestry-elf-translator
+  description: |-
+    **Languages** two other common or uncommon languages
+
+    **Items** book of translations, quill pen (functions as a dart)
+
+    **Ranged** [one-action] quill pen +6 (agile, thrown 20 feet), **Damage** 1d4+2 piercing

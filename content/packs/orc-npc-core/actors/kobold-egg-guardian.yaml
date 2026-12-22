@@ -1,0 +1,95 @@
+# generated
+# NPC Core p. 198. Printed statistics; what no member carries is in the description as the printed line.
+id: kobold-egg-guardian
+level: 3
+size: small
+traits:
+- humanoid
+- kobold
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 0
+  charisma: 3
+statistics:
+  perception: 9
+  armorClass: 19
+  fortitude: 9
+  reflex: 12
+  will: 6
+  acrobatics: 9
+  athletics: 11
+  deception: 9
+  diplomacy: 9
+speedFeet: 25
+maximumHitPoints: 48
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: longspear
+  definition:
+    packId: orc-player-core
+    id: longspear
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: longspear
+  weapon: longspear
+  attackModifier: 12
+  damageModifier: 5
+- key: claw
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 12
+  damageModifier: 2
+grants:
+- kind: action
+  value: kobold-egg-guardian-immobilizing-thrust
+- kind: action
+  value: kobold-egg-guardian-luring-retreat
+presentation:
+  name: Kobold Egg Guardian
+  slug: kobold-egg-guardian

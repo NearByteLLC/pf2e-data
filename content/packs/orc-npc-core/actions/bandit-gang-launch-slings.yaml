@@ -1,0 +1,27 @@
+# generated
+# NPC Core p. 22. Bandit Gang: the area at full strength, the damage, and the basic save are declared; the smaller area once
+# the troop has lost segments is left to the host.
+id: bandit-gang-launch-slings
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: burst
+  sizeFeet: 10
+rangeFeet: 50
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 22
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 2
+      sides: 6
+      flat: 4
+presentation:
+  name: Launch Slings!
+  slug: bandit-gang-launch-slings
+  description: |-
+    The bandits draw or reload their slings, then launch a volley of sling bullets. This is a 10-foot burst within 50 feet that deals 2d6+4 bludgeoning damage with a DC 22 basic Reflex save. When the troop is reduced to 2 or fewer segments, this area decreases to a 5-foot burst.

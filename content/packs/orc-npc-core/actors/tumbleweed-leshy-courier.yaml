@@ -1,0 +1,114 @@
+# generated
+# NPC Core p. 200. Printed statistics; what no member carries is in the description as the printed line.
+id: tumbleweed-leshy-courier
+level: 3
+size: small
+traits:
+- leshy
+- plant
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 12
+  armorClass: 19
+  fortitude: 6
+  reflex: 12
+  will: 9
+  acrobatics: 11
+  diplomacy: 8
+  nature: 10
+  society: 7
+  stealth: 9
+  survival: 10
+speedFeet: 30
+maximumHitPoints: 35
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 11
+  damageModifier: 5
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 12
+  damageModifier: 2
+grants:
+- kind: feature
+  value: tumbleweed-leshy-courier-tumbling-traveler
+- kind: feature
+  value: tumbleweed-leshy-courier-spiny-burst
+- kind: action
+  value: tumbleweed-leshy-courier-nimble-dodge
+- kind: action
+  value: tumbleweed-leshy-courier-change-shape
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 3
+    uses: constant
+presentation:
+  name: Tumbleweed Leshy Courier
+  slug: tumbleweed-leshy-courier
+  description: |-
+    **Languages** *speak with plants* (tumbleweeds and scrubland brush only)
+
+    **Skills** Acrobatics +11 (+13 when Tumbling Through)
+
+    **Primal Innate Spells** *speak with plants* (tumbleweeds and scrubland brush only)

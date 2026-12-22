@@ -1,0 +1,205 @@
+# generated
+# NPC Core p. 192. Printed statistics; what no member carries is in the description as the printed line.
+id: halfling-yarnspinner
+level: 7
+size: small
+traits:
+- halfling
+- humanoid
+attributes:
+  strength: -1
+  dexterity: 4
+  constitution: 0
+  intelligence: 4
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 11
+  reflex: 15
+  will: 18
+  arcana: 16
+  deception: 16
+  diplomacy: 16
+  intimidation: 14
+  occultism: 17
+  performance: 19
+  religion: 15
+  society: 15
+  lore:
+  - subject: History
+    value: 19
+speedFeet: 25
+maximumHitPoints: 110
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: halfling-language
+startingItems:
+- key: chain-shirt
+  definition:
+    packId: orc-player-core
+    id: chain-shirt
+  placement:
+    kind: worn
+strikes:
+- key: shortsword
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+  riders:
+  - halfling-yarnspinner-resonant-weapons
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: halfling-sling-staff
+  attackModifier: 16
+  rangeIncrementFeet: 30
+  reload: 1
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - magical
+  - propulsive
+  riders:
+  - halfling-yarnspinner-resonant-weapons
+grants:
+- kind: feature
+  value: halfling-head-chef-keen-eyes
+- kind: feature
+  value: halfling-yarnspinner-tale-specialist
+- kind: action
+  value: halfling-yarnspinner-guidance-through-tales
+- kind: action
+  value: halfling-yarnspinner-mesmerizing-tale
+- kind: action
+  value: halfling-yarnspinner-resonant-weapons
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 26
+  attack: 18
+  cantripRank: 4
+  slots:
+  - rank: 4
+    count: 3
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: honeyed-words
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+presentation:
+  name: Halfling Yarnspinner
+  slug: halfling-yarnspinner
+  description: |-
+    **Skills** Performance +19 (+21 for oratory)
+
+    **Items** book of fables, +1 halfling sling staff (20 bullets), +1 shortsword
+
+    **Ranged** [one-action] *halfling sling staff* +16 (magical, propulsive, range increment 30 feet, reload 1), **Damage** 1d10+3 bludgeoning plus resonant weapons

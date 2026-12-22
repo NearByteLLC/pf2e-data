@@ -1,0 +1,125 @@
+# generated
+# NPC Core p. 125. Printed statistics; what no member carries is in the description as the printed line.
+id: street-musician
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 9
+  armorClass: 17
+  fortitude: 8
+  reflex: 8
+  will: 9
+  athletics: 6
+  crafting: 5
+  deception: 8
+  diplomacy: 8
+  performance: 8
+  society: 6
+speedFeet: 25
+maximumHitPoints: 32
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 8
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: street-musician-distracting-drone
+- kind: feature
+  value: street-musician-sneak-attack
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 18
+  attack: 10
+  cantripRank: 1
+  slots:
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: summon-instrument
+    rank: 0
+presentation:
+  name: Street Musician
+  slug: street-musician
+  description: |-
+    **Skills** Performance +8 (+11 when playing an instrument)
+
+    **Items** musical instrument (handheld)

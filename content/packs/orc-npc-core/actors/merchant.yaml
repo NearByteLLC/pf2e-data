@@ -1,0 +1,75 @@
+# generated
+# NPC Core p. 8. Printed statistics; what no member carries is in the description as the printed line.
+id: merchant
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 0
+  constitution: -1
+  intelligence: 2
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 6
+  armorClass: 13
+  fortitude: 1
+  reflex: 2
+  will: 10
+  deception: 10
+  diplomacy: 12
+  performance: 8
+  society: 8
+  lore:
+  - subject: Mercantile
+    value: 12
+speedFeet: 25
+maximumHitPoints: 7
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: padded-armor
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+strikes:
+- key: club
+  weapon: club
+  attackModifier: 4
+  damageModifier: 2
+- key: fist
+  attackModifier: 4
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+- key: club-ranged
+  weapon: club
+  attackModifier: 4
+  damageModifier: 2
+grants:
+- kind: feature
+  value: merchant-sales-specialist
+- kind: feature
+  value: merchant-appraising-eye
+presentation:
+  name: Merchant
+  slug: merchant

@@ -1,0 +1,42 @@
+# generated
+# NPC Core p. 91. Phalanx Formation: the 1-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: phalanx-formation-spears-out-1
+cost:
+  kind: actions
+  amount: 1
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 10
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 21
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 1
+      sides: 8
+      flat: 2
+presentation:
+  name: Spears Out! (1 action)
+  slug: phalanx-formation-spears-out-1
+  description: |-
+    **Frequency** once per round; **Effect** The phalanx formation thrusts their longspears out in all directions, striking all unfortunate enough to be near them. Each enemy in a 10-foot emanation must attempt a DC 21 basic Reflex save. The damage depends on the number of actions.
+
+    [one-action] 1d8+2 piercing damage
+
+    [two-actions] 2d8+5 piercing damage
+
+    [three-actions] 3d8+5 piercing damage

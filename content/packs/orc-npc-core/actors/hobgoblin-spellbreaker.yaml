@@ -1,0 +1,108 @@
+# generated
+# NPC Core p. 194. Printed statistics; what no member carries is in the description as the printed line.
+id: hobgoblin-spellbreaker
+level: 3
+traits:
+- hobgoblin
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 1
+  intelligence: 3
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 12
+  reflex: 6
+  will: 9
+  acrobatics: 9
+  arcana: 10
+  athletics: 10
+  intimidation: 9
+  stealth: 9
+speedFeet: 25
+maximumHitPoints: 50
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: arcaneMagicSense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: breaching-pike
+  definition:
+    packId: orc-player-core-2
+    id: breaching-pike
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: scale-mail
+  definition:
+    packId: orc-player-core
+    id: scale-mail
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: breaching-pike
+  weapon: breaching-pike
+  attackModifier: 12
+  damageModifier: 6
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 12
+  damageModifier: 6
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 10
+  damageModifier: 3
+grants:
+- kind: feature
+  value: hobgoblin-spellbreaker-arcane-magic-sense
+- kind: action
+  value: hobgoblin-spellbreaker-spellbreaking-reactive-strike
+- kind: action
+  value: hobgoblin-spellbreaker-shatter-spell
+presentation:
+  name: Hobgoblin Spellbreaker
+  slug: hobgoblin-spellbreaker

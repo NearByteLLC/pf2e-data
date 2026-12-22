@@ -1,0 +1,169 @@
+# generated
+# NPC Core p. 31. Printed statistics; what no member carries is in the description as the printed line.
+id: sibyl
+level: 3
+traits:
+- uncommon
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: -1
+  intelligence: 2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 6
+  reflex: 8
+  will: 12
+  diplomacy: 9
+  occultism: 9
+  performance: 9
+  religion: 11
+speedFeet: 25
+maximumHitPoints: 40
+senses:
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 10
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: sibyl-induce-awe
+- kind: action
+  value: sibyl-foresight
+- kind: action
+  value: sibyl-divine-frenzy
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 19
+  attack: 11
+  cantripRank: 2
+  slots:
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+  - spell:
+      packId: orc-player-core-2
+      id: sudden-blight
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core-2
+      id: concordant-choir
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core-2
+      id: haunting-hymn
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+presentation:
+  name: Sibyl
+  slug: sibyl
+  description: |-
+    **Items** bundles of herbs
+
+    **Oracle Focus Spells** 1 Focus Point, DC 19; **2nd** brain drain

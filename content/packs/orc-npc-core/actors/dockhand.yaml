@@ -1,0 +1,71 @@
+# generated
+# NPC Core p. 66. Printed statistics; what no member carries is in the description as the printed line.
+id: dockhand
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 3
+  intelligence: 0
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 3
+  armorClass: 14
+  fortitude: 7
+  reflex: 5
+  will: 3
+  acrobatics: 3
+  athletics: 7
+  intimidation: 4
+  lore:
+  - subject: Labor
+    value: 4
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: work-clothes
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+- key: bottle
+  attackModifier: 5
+  rangeIncrementFeet: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - thrown
+grants:
+- kind: action
+  value: dockhand-heft-crate
+- kind: action
+  value: dockhand-swig
+presentation:
+  name: Dockhand
+  slug: dockhand
+  description: |-
+    **Items** empty bottle (3), whiskey (1 bottle), work clothes (functions as leather armor)

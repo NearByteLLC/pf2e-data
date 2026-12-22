@@ -1,0 +1,29 @@
+# NPC Core p. 26. The cast reports `burglars-blind` to the host, which runs both spells. Not declared: the 5th-rank targets.
+id: burglars-blind
+rank: 3
+traditions:
+- occult
+traits:
+- rare
+- illusion
+- manipulate
+- subtle
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: ally
+  count: 1
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: burglars-blind
+presentation:
+  name: Burglar’s Blind
+  slug: burglars-blind
+  description: |-
+    You mask the target with multiple illusions combined in a perfect mix, affecting them with both the *invisibility* and *silence* spells. If the target takes a hostile action, *burglar’s blind* and both the spells it grants end after the hostile action is completed.
+
+    **Heightened (5th)** You can target up to 5 willing creatures. The spells end for all targets if any one of them takes a hostile action.

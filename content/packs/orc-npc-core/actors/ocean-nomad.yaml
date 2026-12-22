@@ -1,0 +1,92 @@
+# generated
+# NPC Core p. 150. Printed statistics; what no member carries is in the description as the printed line.
+id: ocean-nomad
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 24
+  fortitude: 14
+  reflex: 17
+  will: 11
+  athletics: 15
+  nature: 10
+  survival: 13
+  lore:
+  - subject: Sailing
+    value: 18
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 100
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: water-elemental-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: net
+  definition:
+    packId: orc-player-core
+    id: net
+  placement:
+    kind: stowed
+strikes:
+- key: trident
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+- key: trident-ranged
+  attackModifier: 17
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - thrown
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: ocean-nomad-master-sailor
+- kind: feature
+  value: ocean-nomad-practiced-swimmer
+- kind: feature
+  value: ocean-nomad-strong-lungs
+- kind: action
+  value: ocean-nomad-tidal-pressure
+- kind: action
+  value: ocean-nomad-stab-and-twist
+presentation:
+  name: Ocean Nomad
+  slug: ocean-nomad
+  description: |-
+    **Items** +1 trident

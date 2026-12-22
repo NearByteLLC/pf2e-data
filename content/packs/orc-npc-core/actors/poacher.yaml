@@ -1,0 +1,105 @@
+# generated
+# NPC Core p. 53. Printed statistics; what no member carries is in the description as the printed line.
+id: poacher
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 7
+  reflex: 10
+  will: 7
+  crafting: 4
+  deception: 4
+  nature: 7
+  stealth: 8
+  survival: 7
+speedFeet: 25
+maximumHitPoints: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: light-mace
+  definition:
+    packId: orc-player-core
+    id: light-mace
+  placement:
+    kind: stowed
+- key: padded-armor
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+- key: snare-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: light-mace
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: composite-shortbow
+  weapon: composite-shortbow
+  attackModifier: 11
+  damageModifier: 3
+grants:
+- kind: feature
+  value: forager-expert-subsistence
+- kind: feature
+  value: poacher-snare-crafting
+- kind: action
+  value: poacher-on-the-hunt
+presentation:
+  name: Poacher
+  slug: poacher
+  description: |-
+    **Items** snare toolkit (functions as artisan’s toolkit)

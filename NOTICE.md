@@ -47,6 +47,17 @@ This product is based on the following Licensed Material:
   Stephen Radney-MacFarland, Mikhail Rekun, Patrick Renie, Alex Riggs, David N. Ross, Michael Sayre,
   Mark Seifter, Chris S. Sims, Amber Stewart, Jeffrey Swank, William Thompson, Jason Tondro, Clark
   Valentine, Landon Winkler, Tonya Woldridge, and Linda Zayas-Palmer.
+- Pathfinder NPC Core © 2025 Paizo Inc., Authors: Raychael Allor, Alexander Augunas, Rigby Bendele,
+  Jesse Benner, John Bennett, Joshua Birdsong, Chris Bissette, Jeremy Blum, Logan Bonner, Clinton J.
+  Boomer, Dan Cascone, Jessica Catalan, Paris Crenshaw, Katina Davis, Rue Dickey, Robert N. Emerson,
+  Chris Eng, Eleanor Ferron, Josh Foster, Matthew Fu, Andrew D. Geels, T.H. Gulliver, Sen H.H.S.,
+  Kev Hamilton, Sasha Laranoa Harving, Katrina Hennessy, BJ Hensley, Vanessa Hoskins, Patrick
+  Hurley, Sara Jeffers, Michelle Jones, Erik Keith, Michelle Y. Kim, Jason LeMaitre, Christiana
+  Lewis, Luis Loza, Colm Lundberg, Maryssa Mari, Jacob W. Michaels, Zac Moran, Matt Morris, Patchen
+  Mortimer, K. Tessa Newton, Stephen Radney- MacFarland, Jessica Redekop, Mikhail Rekun, Alistair
+  Rigg, David N. Ross, Tony Saunders, Shay Snow, Joel Southall, Kendra Leigh Speedling, Levi
+  Steadman, Christina Stiles, Kyle Tam, Jamie Trollope, Ruvaid Virk, Grady Wang, Andrew White,
+  Jackson Wood, Isis Wozniakowska, and Basil Wright.
 
 If you use our Licensed Material in your own published works, please credit us as follows:
 

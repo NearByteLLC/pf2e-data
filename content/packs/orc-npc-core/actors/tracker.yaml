@@ -1,0 +1,125 @@
+# generated
+# NPC Core p. 54. Printed statistics; what no member carries is in the description as the printed line.
+id: tracker
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 12
+  armorClass: 19
+  fortitude: 7
+  reflex: 11
+  will: 9
+  nature: 11
+  stealth: 9
+  survival: 13
+  lore:
+  - subject: Forest
+    value: 5
+speedFeet: 25
+maximumHitPoints: 40
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: composite-longbow
+  definition:
+    packId: orc-player-core
+    id: composite-longbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-3
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-4
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-5
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-6
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 11
+  damageModifier: 6
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 11
+  damageModifier: 6
+- key: composite-longbow
+  weapon: composite-longbow
+  attackModifier: 11
+  damageModifier: 5
+grants:
+- kind: feature
+  value: tracker-expert-subsistence
+- kind: feature
+  value: tracker-master-tracker
+- kind: action
+  value: poacher-on-the-hunt
+presentation:
+  name: Tracker
+  slug: tracker

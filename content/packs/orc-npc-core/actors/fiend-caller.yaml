@@ -1,0 +1,173 @@
+# generated
+# NPC Core p. 153. Printed statistics; what no member carries is in the description as the printed line.
+id: fiend-caller
+level: 3
+traits:
+- rare
+- human
+- humanoid
+- unholy
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 0
+  intelligence: 4
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 7
+  reflex: 9
+  will: 8
+  deception: 10
+  diplomacy: 15
+  intimidation: 10
+  occultism: 16
+  religion: 13
+  society: 12
+  lore:
+  - subject: Fiend
+    value: 18
+  - subject: Legal
+    value: 18
+speedFeet: 25
+maximumHitPoints: 35
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-monster-core
+  id: requian
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 9
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: fiend-caller-legal-specialist
+- kind: feature
+  value: fiend-caller-fiendish-contract
+- kind: feature
+  value: fiend-caller-fiendish-ritualist
+- kind: feature
+  value: fiend-caller-planar-communique
+spellcasting:
+- key: occult-prepared
+  tradition: occult
+  type: prepared
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: spiritual-armament
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+presentation:
+  name: Fiend Caller
+  slug: fiend-caller
+  description: |-
+    **Items** ritual materials (candles, chalk, ink, parchment, quill, vial of blood)
+
+    **Rituals** DC 20; **6th** binding circle, commune

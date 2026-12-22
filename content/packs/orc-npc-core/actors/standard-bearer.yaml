@@ -1,0 +1,91 @@
+# generated
+# NPC Core p. 89. Printed statistics; what no member carries is in the description as the printed line.
+id: standard-bearer
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 12
+  armorClass: 20
+  fortitude: 10
+  reflex: 8
+  will: 14
+  diplomacy: 11
+  medicine: 10
+  society: 8
+  lore:
+  - subject: Warfare
+    value: 10
+speedFeet: 25
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: chain-shirt
+  definition:
+    packId: orc-player-core
+    id: chain-shirt
+  placement:
+    kind: worn
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: ranseur
+  definition:
+    packId: orc-player-core
+    id: ranseur
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: stowed
+strikes:
+- key: ranseur
+  weapon: ranseur
+  attackModifier: 12
+  damageModifier: 8
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 12
+  damageModifier: 8
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: standard-bearer-inspiring-aura
+- kind: action
+  value: standard-bearer-signal-the-advance
+- kind: action
+  value: standard-bearer-stay-in-the-fight
+presentation:
+  name: Standard Bearer
+  slug: standard-bearer
+  description: |-
+    **Items** battle standard (attached to ranseur)

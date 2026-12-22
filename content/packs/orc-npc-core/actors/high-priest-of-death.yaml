@@ -1,0 +1,277 @@
+# generated
+# NPC Core p. 33. Printed statistics; what no member carries is in the description as the printed line.
+id: high-priest-of-death
+level: 9
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: -1
+  intelligence: 3
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 20
+  armorClass: 26
+  fortitude: 16
+  reflex: 17
+  will: 21
+  diplomacy: 25
+  intimidation: 17
+  medicine: 18
+  performance: 17
+  religion: 26
+  lore:
+  - settingSlot: realm-of-the-dead
+    value: 27
+speedFeet: 25
+maximumHitPoints: 150
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: requian
+startingItems:
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: stowed
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: holy-water
+  definition:
+    packId: orc-gm-core
+    id: holy-water
+  placement:
+    kind: stowed
+- key: holy-water-2
+  definition:
+    packId: orc-gm-core
+    id: holy-water
+  placement:
+    kind: stowed
+- key: holy-water-3
+  definition:
+    packId: orc-gm-core
+    id: holy-water
+  placement:
+    kind: stowed
+- key: holy-water-4
+  definition:
+    packId: orc-gm-core
+    id: holy-water
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+resistances:
+- type: void
+  value: 5
+strikes:
+- key: dagger
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 17
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hand-crossbow
+  attackModifier: 17
+  rangeIncrementFeet: 60
+  reload: 1
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 10
+- key: dagger-2
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: high-priest-of-death-religious-specialist
+- kind: feature
+  value: high-priest-of-death-steward-of-the-faithful
+- kind: feature
+  value: high-priest-of-death-unshakable-faith
+- kind: feature
+  value: high-priest-of-death-healing-hands
+- kind: feature
+  value: high-priest-of-death-restorative-channel
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 28
+  attack: 20
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: breath-of-life
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    count: 5
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 4
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: vital-beacon
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: ghostly-weapon
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: darkvision-spell
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: status
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: spirit-link
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+- key: cleric-domain
+  tradition: divine
+  type: focus
+  dc: 28
+  rank: 4
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: deaths-call
+  - spell:
+      packId: orc-player-core
+      id: eradicate-undeath
+presentation:
+  name: High Priest of {{slot:deathDeity}}
+  slug: high-priest-of-death
+  slots:
+    deathDeity:
+      id: death-deity
+  description: |-
+    **Items** +1 striking dagger, religious symbol of {{slot:deathDeity}}, religious text of {{slot:deathDeity}}, scroll of cleanse affliction (4th rank)
+
+    **Ranged** [one-action] hand crossbow +17 (range increment 60 feet, reload 1), **Damage** 1d6+7 piercing plus 1d10 spirit
+
+    **Rituals** DC 28; *atone*, *consecrate*, *heartbond*, *rest eternal*, *resurrect*

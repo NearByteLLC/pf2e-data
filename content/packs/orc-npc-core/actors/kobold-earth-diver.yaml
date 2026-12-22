@@ -1,0 +1,107 @@
+# generated
+# NPC Core p. 199. Printed statistics; what no member carries is in the description as the printed line.
+id: kobold-earth-diver
+level: 4
+size: small
+traits:
+- uncommon
+- humanoid
+- kobold
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 0
+  intelligence: 1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 13
+  armorClass: 20
+  fortitude: 8
+  reflex: 14
+  will: 11
+  acrobatics: 10
+  athletics: 12
+  nature: 10
+  stealth: 10
+  survival: 8
+  lore:
+  - subject: Geology
+    value: 11
+speedFeet: 25
+speeds:
+  burrow: 10
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 10
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: earth-elemental-language
+- settingSlot: underground-common-language
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: pick
+  definition:
+    packId: orc-player-core
+    id: pick
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: pick
+  weapon: pick
+  attackModifier: 14
+  damageModifier: 10
+- key: claw
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 13
+  damageModifier: 6
+grants:
+- kind: action
+  value: kobold-earth-diver-pick-smash
+- kind: action
+  value: kobold-earth-diver-sinkhole
+presentation:
+  name: Kobold Earth Diver
+  slug: kobold-earth-diver
+  description: |-
+    **Items** map (depicting landmarks above and below ground in 1 square mile)

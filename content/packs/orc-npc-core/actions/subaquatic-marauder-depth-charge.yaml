@@ -1,0 +1,37 @@
+# generated
+# NPC Core p. 149. Subaquatic Marauder: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: subaquatic-marauder-depth-charge
+cost:
+  kind: actions
+  amount: 2
+traits:
+- air
+- manipulate
+- sonic
+area:
+  kind: emanation
+  sizeFeet: 10
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 22
+  basic: true
+  damage:
+  - damageType: sonic
+    damage:
+      count: 3
+      sides: 6
+  - damageType: bludgeoning
+    damage:
+      count: 3
+      sides: 6
+presentation:
+  name: Depth Charge
+  slug: subaquatic-marauder-depth-charge
+  description: |-
+    The marauder pulls a release valve on their suit, expelling a pressure wave that deals 3d6 sonic and 3d6 bludgeoning damage (DC 22 basic Fortitude save) to all creatures in a 10-foot emanation. Creatures that fail the save take a –2 circumstance penalty to Acrobatics checks to Balance and Athletics checks to Swim for 1 minute as their inner ear is impaired. Creatures that critically fail the save are also deafened for 1 minute. The marauder can’t use Depth Charge again for 1d4 rounds.

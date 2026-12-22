@@ -20,6 +20,8 @@ engine consumes.
 > story items that need rules the engine does not model. The pack's counts are in its `provenance.yaml`. Monster Core and Player Core 2 depend on it, so a game that loads either needs `orc-gm-core`
 > too (Player Core 2's specific items etch the potency and striking runes that only GM Core prints, and its monk (Metal Strikes, Adamantine Strikes), barbarian (dragon instinct) and
 > Precious Ammunition feats name silver, cold iron and adamantine, whose rows only GM Core prints; the engine refuses the pack without it). It depends on `orc-player-core` for the spells its staves name.
+> `orc-npc-core` is a first draft of NPC Core: its 270 stat blocks, generated from the book, with the firearms, weapons, items, and rare spells printed beside them.
+> It depends on the four packs above, so a game that loads it needs all of them.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 
 The repository names a game system; it is not affiliated with or endorsed by the publisher of that system.
@@ -134,7 +136,7 @@ pushed. Releases are at <https://github.com/NearByteLLC/pf2e-data/releases>.
   packs' `packVersion`, or when the tagged commit is not on `main`. A tag is never moved or reused; a fix is
   the next build number. A release whose tag begins `draft-` is marked as a pre-release.
 - **Assets.** One file per ORC pack, named `<pack-id>.json` (`orc-player-core.json`, `orc-gm-core.json`,
-  `orc-player-core-2.json`, `orc-monster-core.json`); `presentation.json`, the presentation index;
+  `orc-player-core-2.json`, `orc-monster-core.json`, `orc-npc-core.json`); `presentation.json`, the presentation index;
   `LICENSE` and `NOTICE.md`, copied unchanged from the tagged commit; and `SHA256SUMS`. The synthetic
   `test-pack` is not published as a pack; its entries are in the presentation index, as they are in a local
   build.

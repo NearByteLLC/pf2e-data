@@ -1,0 +1,83 @@
+# generated
+# NPC Core p. 148. Printed statistics; what no member carries is in the description as the printed line.
+id: diver
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 17
+  fortitude: 9
+  reflex: 12
+  will: 6
+  acrobatics: 10
+  athletics: 10
+  nature: 9
+  thievery: 9
+  lore:
+  - subject: Ocean
+    value: 11
+speedFeet: 25
+speeds:
+  swim: 30
+maximumHitPoints: 50
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: water-elemental-language
+startingItems:
+- key: trident
+  definition:
+    packId: orc-player-core
+    id: trident
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: trident
+  weapon: trident
+  attackModifier: 12
+  damageModifier: 5
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: trident-ranged
+  weapon: trident
+  attackModifier: 12
+  damageModifier: 5
+grants:
+- kind: feature
+  value: diver-adjusted-eyes
+- kind: feature
+  value: diver-diving-specialist
+- kind: feature
+  value: diver-skilled-diver
+- kind: feature
+  value: diver-strong-lungs
+- kind: feature
+  value: diver-underwater-fighter
+- kind: action
+  value: diver-underwater-awareness
+- kind: action
+  value: diver-dive
+presentation:
+  name: Diver
+  slug: diver

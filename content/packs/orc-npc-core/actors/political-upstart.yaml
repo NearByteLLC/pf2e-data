@@ -1,0 +1,74 @@
+# generated
+# NPC Core p. 76. Printed statistics; what no member carries is in the description as the printed line.
+id: political-upstart
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 0
+  intelligence: 2
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 8
+  armorClass: 14
+  fortitude: 4
+  reflex: 7
+  will: 10
+  deception: 8
+  diplomacy: 10
+  performance: 10
+  society: 11
+  lore:
+  - subject: Legal
+    value: 11
+speedFeet: 25
+maximumHitPoints: 15
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: long-coat
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: political-upstart-rhetoric-specialist
+- kind: action
+  value: political-upstart-retort
+- kind: action
+  value: political-upstart-fiery-rhetoric
+- kind: action
+  value: political-upstart-fascinating-speech
+presentation:
+  name: Political Upstart
+  slug: political-upstart
+  description: |-
+    **Perception** +11 to Sense Motive
+
+    **Items** long coat (functions as leather armor), political pamphlets, soapbox

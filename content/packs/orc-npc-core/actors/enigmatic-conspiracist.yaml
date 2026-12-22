@@ -1,0 +1,126 @@
+# generated
+# NPC Core p. 98. Printed statistics; what no member carries is in the description as the printed line.
+id: enigmatic-conspiracist
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 0
+  intelligence: 2
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 8
+  reflex: 12
+  will: 12
+  acrobatics: 12
+  deception: 9
+  intimidation: 11
+  occultism: 12
+  society: 12
+  stealth: 10
+  lore:
+  - subject: Secret Society
+    value: 14
+speedFeet: 25
+maximumHitPoints: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- settingSlot: underground-common-language
+startingItems:
+- key: everlight-crystal
+  definition:
+    packId: orc-gm-core
+    id: everlight-crystal
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: stowed
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+resistances:
+- type: mental
+  value: 5
+strikes:
+- key: rapier
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  riders:
+  - enigmatic-conspiracist-spill-secrets
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: shortbow
+  weapon: shortbow
+  attackModifier: 14
+  damageModifier: 6
+  riders:
+  - enigmatic-conspiracist-spill-secrets
+grants:
+- kind: action
+  value: enigmatic-conspiracist-knowing-glance
+- kind: action
+  value: enigmatic-conspiracist-spill-secrets
+- kind: action
+  value: enigmatic-conspiracist-unbelievable-connection
+presentation:
+  name: Enigmatic Conspiracist
+  slug: enigmatic-conspiracist
+  description: |-
+    **Perception** +12 to Sense Motive
+
+    **Ranged** [one-action] shortbow +14 (deadly d10, range increment 60 feet, reload 0), **Damage** 1d6+6 piercing plus spill secrets

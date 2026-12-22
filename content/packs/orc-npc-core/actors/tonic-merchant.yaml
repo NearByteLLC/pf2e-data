@@ -1,0 +1,132 @@
+# generated
+# NPC Core p. 62. Printed statistics; what no member carries is in the description as the printed line.
+id: tonic-merchant
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 1
+  intelligence: 4
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 10
+  reflex: 9
+  will: 8
+  crafting: 11
+  diplomacy: 9
+  medicine: 10
+  society: 9
+  lore:
+  - subject: Mercantile
+    value: 9
+speedFeet: 25
+maximumHitPoints: 50
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: moderate-acid-flask
+  definition:
+    packId: orc-player-core-2
+    id: moderate-acid-flask
+  placement:
+    kind: stowed
+- key: moderate-acid-flask-2
+  definition:
+    packId: orc-player-core-2
+    id: moderate-acid-flask
+  placement:
+    kind: stowed
+- key: moderate-acid-flask-3
+  definition:
+    packId: orc-player-core-2
+    id: moderate-acid-flask
+  placement:
+    kind: stowed
+- key: moderate-acid-flask-4
+  definition:
+    packId: orc-player-core-2
+    id: moderate-acid-flask
+  placement:
+    kind: stowed
+- key: moderate-acid-flask-5
+  definition:
+    packId: orc-player-core-2
+    id: moderate-acid-flask
+  placement:
+    kind: stowed
+- key: moderate-acid-flask-6
+  definition:
+    packId: orc-player-core-2
+    id: moderate-acid-flask
+  placement:
+    kind: stowed
+- key: moderate-acid-flask-7
+  definition:
+    packId: orc-player-core-2
+    id: moderate-acid-flask
+  placement:
+    kind: stowed
+- key: moderate-acid-flask-8
+  definition:
+    packId: orc-player-core-2
+    id: moderate-acid-flask
+  placement:
+    kind: stowed
+- key: alchemists-toolkit
+  definition:
+    packId: orc-player-core
+    id: alchemists-toolkit
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 10
+  damageModifier: 4
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 10
+  damageModifier: 4
+grants:
+- kind: action
+  value: tonic-merchant-healing-bomb
+presentation:
+  name: Tonic Merchant
+  slug: tonic-merchant
+  description: |-
+    **Items** formula book
+
+    **Ranged** [one-action] acid flask +10 (splash, thrown 30 feet), **Damage** 2d6 persistent acid damage plus 2 acid splash damage

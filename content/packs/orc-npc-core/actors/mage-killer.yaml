@@ -1,0 +1,141 @@
+# generated
+# NPC Core p. 84. Printed statistics; what no member carries is in the description as the printed line.
+id: mage-killer
+level: 8
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 2
+  intelligence: 1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 16
+  reflex: 17
+  will: 16
+  acrobatics: 17
+  arcana: 13
+  athletics: 16
+  stealth: 18
+speedFeet: 25
+maximumHitPoints: 145
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-3
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-4
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+resistances:
+- type: cold
+  value: 10
+strikes:
+- key: rapier
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  - magical
+  riders:
+  - mage-killer-magical-static
+- key: dagger
+  attackModifier: 19
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  - thrown
+  - versatile:
+    - slashing
+  riders:
+  - mage-killer-magical-static
+- key: fist
+  attackModifier: 19
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  riders:
+  - mage-killer-magical-static
+- key: dagger-ranged
+  attackModifier: 19
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  - thrown
+  - versatile:
+    - slashing
+  riders:
+  - mage-killer-magical-static
+grants:
+- kind: action
+  value: mage-killer-spell-dodge
+- kind: action
+  value: mage-killer-spell-interception
+- kind: action
+  value: mage-killer-magical-static
+- kind: action
+  value: mage-killer-shift-energy-runes
+- kind: action
+  value: mage-killer-sudden-charge
+presentation:
+  name: Mage Killer
+  slug: mage-killer
+  description: |-
+    **Skills** Athletics +16 (+18 to disarm magic staves and wands)
+
+    **Items** +1 striking rapier

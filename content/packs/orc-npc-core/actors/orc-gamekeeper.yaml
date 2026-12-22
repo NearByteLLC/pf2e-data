@@ -1,0 +1,119 @@
+# generated
+# NPC Core p. 206. Printed statistics; what no member carries is in the description as the printed line.
+id: orc-gamekeeper
+level: 4
+traits:
+- humanoid
+- orc
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 0
+  intelligence: 0
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 13
+  armorClass: 20
+  fortitude: 10
+  reflex: 12
+  will: 9
+  athletics: 13
+  diplomacy: 9
+  nature: 13
+  stealth: 12
+  survival: 11
+speedFeet: 25
+maximumHitPoints: 65
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: orcish
+startingItems:
+- key: bola
+  definition:
+    packId: orc-player-core
+    id: bola
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: bola-2
+  definition:
+    packId: orc-player-core
+    id: bola
+  placement:
+    kind: stowed
+- key: bola-3
+  definition:
+    packId: orc-player-core
+    id: bola
+  placement:
+    kind: stowed
+- key: bola-4
+  definition:
+    packId: orc-player-core
+    id: bola
+  placement:
+    kind: stowed
+- key: hampering-snare
+  definition:
+    packId: orc-player-core-2
+    id: hampering-snare
+  placement:
+    kind: stowed
+- key: hampering-snare-2
+  definition:
+    packId: orc-player-core-2
+    id: hampering-snare
+  placement:
+    kind: stowed
+- key: net
+  definition:
+    packId: orc-player-core
+    id: net
+  placement:
+    kind: stowed
+- key: whip
+  definition:
+    packId: orc-player-core
+    id: whip
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: whip
+  weapon: whip
+  attackModifier: 14
+  damageModifier: 9
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: bola
+  weapon: bola
+  attackModifier: 14
+  damageModifier: 9
+grants:
+- kind: feature
+  value: orc-gamekeeper-insistent-command
+- kind: action
+  value: orc-gamekeeper-play-chicken
+- kind: action
+  value: orc-gamekeeper-animal-tandem
+presentation:
+  name: Orc Gamekeeper
+  slug: orc-gamekeeper

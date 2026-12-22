@@ -1,0 +1,126 @@
+# generated
+# NPC Core p. 214. Printed statistics; what no member carries is in the description as the printed line.
+id: tripkee-camoufleur
+level: 2
+size: small
+traits:
+- humanoid
+- tripkee
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 18
+  fortitude: 5
+  reflex: 11
+  will: 8
+  acrobatics: 8
+  athletics: 5
+  crafting: 7
+  nature: 7
+  stealth: 11
+  survival: 7
+speedFeet: 25
+speeds:
+  climb: 20
+maximumHitPoints: 30
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: tripkee-language
+startingItems:
+- key: dart
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: dart-2
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-3
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-4
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-5
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: disguise-kit
+  definition:
+    packId: orc-player-core
+    id: disguise-kit
+  placement:
+    kind: stowed
+- key: hand-adze
+  definition:
+    packId: orc-player-core-2
+    id: hand-adze
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: hand-adze
+  weapon: hand-adze
+  attackModifier: 10
+  damageModifier: 3
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+- key: dart
+  weapon: dart
+  attackModifier: 10
+  damageModifier: 3
+- key: hand-adze-ranged
+  weapon: hand-adze
+  attackModifier: 10
+  damageModifier: 3
+grants:
+- kind: feature
+  value: tripkee-camoufleur-camouflage-specialist
+- kind: feature
+  value: tripkee-camoufleur-natural-disguise
+- kind: feature
+  value: tripkee-scout-forest-passage
+presentation:
+  name: Tripkee Camoufleur
+  slug: tripkee-camoufleur

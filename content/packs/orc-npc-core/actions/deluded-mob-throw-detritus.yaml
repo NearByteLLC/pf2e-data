@@ -1,0 +1,26 @@
+# generated
+# NPC Core p. 155. Deluded Mob: the area at full strength, the damage, and the basic save are declared; the smaller area once
+# the troop has lost segments is left to the host.
+id: deluded-mob-throw-detritus
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: burst
+  sizeFeet: 10
+rangeFeet: 30
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 18
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 2
+      sides: 8
+presentation:
+  name: Throw Detritus
+  slug: deluded-mob-throw-detritus
+  description: |-
+    The deluded mob hurls detritus in a 10-foot burst within 30 feet that deals 2d8 bludgeoning damage with a DC 18 basic Reflex save. When the mob is reduced to 2 or fewer segments, this area decreases to a 5-foot burst.

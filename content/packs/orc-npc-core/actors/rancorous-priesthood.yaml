@@ -1,0 +1,109 @@
+# generated
+# NPC Core p. 35. Printed statistics; what no member carries is in the description as the printed line.
+id: rancorous-priesthood
+level: 11
+size: gargantuan
+traits:
+- uncommon
+- human
+- humanoid
+- troop
+- unholy
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 6
+  intelligence: 2
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 21
+  armorClass: 31
+  fortitude: 23
+  reflex: 17
+  will: 22
+  athletics: 22
+  intimidation: 21
+  religion: 22
+speedFeet: 25
+maximumHitPoints: 195
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+weaknesses:
+- category: area
+  value: 10
+- category: splash
+  value: 10
+strikes: []
+grants:
+- kind: feature
+  value: troop-defenses
+- kind: feature
+  value: rancorous-priesthood-troop-spellcasting
+- kind: action
+  value: rancorous-priesthood-wild-swing-1
+- kind: action
+  value: rancorous-priesthood-wild-swing-2
+- kind: action
+  value: rancorous-priesthood-wild-swing-3
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 30
+  attack: 22
+  cantripRank: 6
+  slots:
+  - rank: 5
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+- key: cleric-domain
+  tradition: divine
+  type: focus
+  dc: 30
+  attack: 22
+  rank: 6
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cry-of-destruction
+  - spell:
+      packId: orc-player-core
+      id: destructive-aura
+presentation:
+  name: Rancorous Priesthood
+  slug: rancorous-priesthood
+  description: |-
+    **HP** 195 (4 segments); **Thresholds** 130 (3 segments), 65 (2 segments)
+
+    **Rituals** DC 30; *blight* (doesn’t require secondary casters)

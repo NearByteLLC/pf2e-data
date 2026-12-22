@@ -1,0 +1,70 @@
+# generated
+# NPC Core p. 66. Printed statistics; what no member carries is in the description as the printed line.
+id: commoner
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 3
+  armorClass: 13
+  fortitude: 6
+  reflex: 3
+  will: 3
+  athletics: 5
+  society: 2
+speedFeet: 25
+maximumHitPoints: 10
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: sickle
+  definition:
+    packId: orc-player-core
+    id: sickle
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: sickle
+  weapon: sickle
+  attackModifier: 5
+  damageModifier: 2
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+- key: rock
+  attackModifier: 3
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: commoner-power-of-the-mob
+presentation:
+  name: Commoner
+  slug: commoner
+  description: |-
+    **Skills** Lore (any one related to their trade) +6

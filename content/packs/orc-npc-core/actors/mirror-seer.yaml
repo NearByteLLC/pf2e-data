@@ -1,0 +1,206 @@
+# generated
+# NPC Core p. 101. Printed statistics; what no member carries is in the description as the printed line.
+id: mirror-seer
+level: 9
+traits:
+- rare
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: -1
+  intelligence: 4
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 14
+  reflex: 17
+  will: 20
+  deception: 21
+  diplomacy: 17
+  occultism: 19
+  performance: 17
+  society: 17
+  stealth: 17
+speedFeet: 25
+maximumHitPoints: 140
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: fey
+- settingSlot: shadow-language
+strikes:
+- key: staff
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - magical
+  - two-hand: d8
+- key: dagger
+  attackModifier: 19
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - magical
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 18
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 19
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: mirror-seer-looking-glass-magic
+- kind: action
+  value: mirror-seer-rightfully-mine
+- kind: action
+  value: mirror-seer-a-fairer-face
+- kind: action
+  value: mirror-seer-hall-of-mirrors
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 29
+  attack: 21
+  cantripRank: 7
+  slots:
+  - rank: 7
+    count: 2
+  - rank: 5
+    count: 2
+  - rank: 4
+    count: 3
+  - rank: 3
+    count: 3
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: scrying
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: detect-scrying
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: peaceful-bubble
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: hypnotize
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: status
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: alarm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: item-facade
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+presentation:
+  name: Mirror Seer
+  slug: mirror-seer
+  description: |-
+    **Items** +1 dagger, enchanted hand mirror, scroll of false vision, +1 striking staff
+
+    **Occult Spontaneous Spells** *illusory disguise* (self only)

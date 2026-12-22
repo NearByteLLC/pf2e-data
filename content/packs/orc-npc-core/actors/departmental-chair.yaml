@@ -1,0 +1,121 @@
+# generated
+# NPC Core p. 141. Printed statistics; what no member carries is in the description as the printed line.
+id: departmental-chair
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 0
+  intelligence: 5
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 16
+  armorClass: 24
+  fortitude: 13
+  reflex: 14
+  will: 18
+  arcana: 22
+  diplomacy: 15
+  occultism: 22
+  society: 17
+  lore:
+  - subject: Academia
+    value: 25
+speedFeet: 25
+maximumHitPoints: 115
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: spellbook
+  definition:
+    packId: orc-player-core
+    id: spellbook
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - magical
+  - two-hand: d8
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: departmental-chair-veteran-researcher
+- kind: action
+  value: departmental-chair-paper-pusher
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 25
+  attack: 17
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mountain-resilience
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 3
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+presentation:
+  name: Departmental Chair
+  slug: departmental-chair
+  description: |-
+    **Languages** up to 4 additional languages
+
+    **Skills** one additional Lore +22
+
+    **Items** +1 staff, writing kit

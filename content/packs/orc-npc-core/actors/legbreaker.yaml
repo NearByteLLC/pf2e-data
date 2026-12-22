@@ -1,0 +1,74 @@
+# generated
+# NPC Core p. 21. Printed statistics; what no member carries is in the description as the printed line.
+id: legbreaker
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 3
+  intelligence: -1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 15
+  reflex: 15
+  will: 12
+  athletics: 16
+  intimidation: 15
+  stealth: 15
+  thievery: 13
+speedFeet: 30
+maximumHitPoints: 110
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: maul
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - magical
+  - shove
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: legbreaker-break-legs
+- kind: action
+  value: legbreaker-rushing-strike
+- kind: action
+  value: legbreaker-stampeding-shove
+presentation:
+  name: Legbreaker
+  slug: legbreaker
+  description: |-
+    **Skills** Athletics +16 (+17 when Shoving with their maul)
+
+    **Items** +1 maul

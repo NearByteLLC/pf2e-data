@@ -1,0 +1,82 @@
+# generated
+# NPC Core p. 108. Printed statistics; what no member carries is in the description as the printed line.
+id: judge
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: -1
+  constitution: 1
+  intelligence: 3
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 8
+  armorClass: 13
+  fortitude: 5
+  reflex: 1
+  will: 12
+  deception: 8
+  diplomacy: 12
+  intimidation: 12
+  society: 14
+  lore:
+  - subject: Legal
+    value: 16
+speedFeet: 25
+maximumHitPoints: 5
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: gavel
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: stowed
+strikes:
+- key: gavel
+  attackModifier: 4
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+- key: fist
+  attackModifier: 4
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - unarmed
+- key: gavel-ranged
+  attackModifier: 3
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: judge-group-impression
+- kind: feature
+  value: judge-legal-specialist
+- kind: action
+  value: judge-remember-youre-under-oath
+presentation:
+  name: Judge
+  slug: judge
+  description: |-
+    **Perception** +15 to Sense Motive
+
+    **Items** gavel (functions as a club), judge’s robes, law book (worth 3 gp)

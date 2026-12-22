@@ -1,0 +1,83 @@
+# generated
+# NPC Core p. 45. Printed statistics; what no member carries is in the description as the printed line.
+id: demolitionist
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 3
+  intelligence: 4
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 20
+  fortitude: 11
+  reflex: 13
+  will: 6
+  athletics: 9
+  crafting: 12
+  intimidation: 10
+  thievery: 11
+  lore:
+  - subject: Explosive
+    value: 14
+speedFeet: 25
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: light-mace
+  definition:
+    packId: orc-player-core
+    id: light-mace
+  placement:
+    kind: held
+    hands:
+    - 0
+resistances:
+- type: fire
+  value: 5
+strikes:
+- key: light-mace
+  weapon: light-mace
+  attackModifier: 13
+  damageModifier: 7
+- key: fist
+  attackModifier: 13
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: demolitionist-explosive-demise
+- kind: feature
+  value: demolitionist-replenish-explosives
+- kind: action
+  value: demolitionist-plant-mine
+- kind: action
+  value: demolitionist-toss-dynamite
+- kind: action
+  value: demolitionist-wall-charge
+presentation:
+  name: Demolitionist
+  slug: demolitionist
+  description: |-
+    **Items** bag of explosives (10 dynamite, 5 mines, 1 wall charge)

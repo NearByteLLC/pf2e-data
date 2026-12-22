@@ -1,0 +1,136 @@
+# generated
+# NPC Core p. 25. Printed statistics; what no member carries is in the description as the printed line.
+id: flamboyant-thief
+level: 15
+traits:
+- rare
+- human
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 6
+  constitution: 1
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 27
+  armorClass: 37
+  fortitude: 23
+  reflex: 30
+  will: 26
+  acrobatics: 29
+  athletics: 26
+  deception: 28
+  intimidation: 26
+  performance: 28
+  society: 24
+  stealth: 31
+  thievery: 31
+  lore:
+  - subject: Underworld
+    value: 28
+speedFeet: 30
+maximumHitPoints: 225
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: elite-disguise-kit
+  definition:
+    packId: orc-player-core
+    id: elite-disguise-kit
+  placement:
+    kind: stowed
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: potion-of-flying
+  definition:
+    packId: orc-gm-core
+    id: potion-of-flying
+  placement:
+    kind: stowed
+- key: greater-smoke-ball
+  definition:
+    packId: orc-player-core-2
+    id: greater-smoke-ball
+  placement:
+    kind: stowed
+- key: infiltrator-thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: infiltrator-thieves-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 29
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+  riders:
+  - flamboyant-thief-spectacular-attack
+- key: fist
+  attackModifier: 27
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  riders:
+  - flamboyant-thief-spectacular-attack
+- key: dagger-ranged
+  attackModifier: 29
+  rangeIncrementFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - agile
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+  riders:
+  - flamboyant-thief-spectacular-attack
+grants:
+- kind: feature
+  value: flamboyant-thief-flamboyant-performance
+- kind: feature
+  value: flamboyant-thief-vanishing-act
+- kind: action
+  value: flamboyant-thief-dramatic-entrance
+- kind: feature
+  value: flamboyant-thief-i-say-when-im-here
+- kind: action
+  value: burglar-nimble-dodge
+- kind: action
+  value: flamboyant-thief-dancing-dagger
+- kind: action
+  value: flamboyant-thief-dramatic-exit
+- kind: action
+  value: flamboyant-thief-spectacular-attack
+presentation:
+  name: Flamboyant Thief
+  slug: flamboyant-thief
+  description: |-
+    **Items** +2 striking returning dagger, +1 resilient leather armor

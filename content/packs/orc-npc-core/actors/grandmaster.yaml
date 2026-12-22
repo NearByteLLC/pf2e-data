@@ -1,0 +1,125 @@
+# generated
+# NPC Core p. 74. Printed statistics; what no member carries is in the description as the printed line.
+id: grandmaster
+level: 17
+traits:
+- uncommon
+- human
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 3
+  intelligence: 1
+  wisdom: 5
+  charisma: 1
+statistics:
+  perception: 35
+  armorClass: 40
+  fortitude: 28
+  reflex: 32
+  will: 27
+  acrobatics: 33
+  athletics: 33
+  diplomacy: 25
+  intimidation: 25
+  medicine: 25
+  stealth: 25
+  lore:
+  - subject: Martial Arts
+    value: 30
+speedFeet: 50
+maximumHitPoints: 310
+senses:
+- kind: lifesense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: 2-greater-striking-handwraps-of-mighty-blows
+  definition:
+    packId: orc-gm-core
+    id: plus-2-greater-striking-handwraps-of-mighty-blows
+  placement:
+    kind: worn
+    slot: gloves
+- key: bands-of-force
+  definition:
+    packId: orc-gm-core
+    id: bands-of-force
+  placement:
+    kind: worn
+    slot: armbands
+strikes:
+- key: temple-sword
+  attackModifier: 33
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 14
+  traits:
+  - magical
+  - trip
+- key: fist
+  attackModifier: 33
+  damageCategory: nonlethal
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - agile
+  - magical
+  - unarmed
+- key: shuriken
+  attackModifier: 31
+  rangeIncrementFeet: 20
+  damage:
+    count: 3
+    sides: 4
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: action
+  value: grandmaster-disrupt-qi
+- kind: action
+  value: grandmaster-flurry-of-blows
+- kind: action
+  value: grandmaster-forbidden-palm
+- kind: action
+  value: grandmaster-one-millimeter-punch
+- kind: feature
+  value: grandmaster-powerful-fists
+spellcasting:
+- key: monk-focus
+  tradition: occult
+  type: focus
+  dc: 38
+  attack: 34
+  rank: 8
+  focusPoints: 3
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: harmonize-self-spell
+  - spell:
+      packId: orc-player-core-2
+      id: qi-blast
+  - spell:
+      packId: orc-player-core-2
+      id: touch-of-death
+  - spell:
+      packId: orc-player-core-2
+      id: wind-jump-spell
+presentation:
+  name: Grandmaster
+  slug: grandmaster
+  description: |-
+    **Items** +2 greater striking returning shuriken, +2 greater striking temple sword

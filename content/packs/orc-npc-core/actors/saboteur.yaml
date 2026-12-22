@@ -1,0 +1,126 @@
+# generated
+# NPC Core p. 153. Printed statistics; what no member carries is in the description as the printed line.
+id: saboteur
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: 2
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 5
+  reflex: 9
+  will: 8
+  acrobatics: 7
+  athletics: 5
+  crafting: 6
+  deception: 7
+  diplomacy: 5
+  intimidation: 5
+  society: 6
+  stealth: 9
+  survival: 6
+  thievery: 9
+  lore:
+  - subject: Engineering
+    value: 8
+  - subject: Underworld
+    value: 6
+speedFeet: 25
+maximumHitPoints: 28
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: crowbar
+  definition:
+    packId: orc-player-core
+    id: crowbar
+  placement:
+    kind: stowed
+- key: disguise-kit
+  definition:
+    packId: orc-player-core
+    id: disguise-kit
+  placement:
+    kind: stowed
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: sap
+  definition:
+    packId: orc-player-core
+    id: sap
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: thieves-toolkit
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: sap
+  weapon: sap
+  attackModifier: 7
+  damageModifier: 3
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 9
+  damageModifier: 2
+grants:
+- kind: feature
+  value: saboteur-snare-crafting
+- kind: feature
+  value: sneak-attack-1d6
+presentation:
+  name: Saboteur
+  slug: saboteur
+  description: |-
+    **Perception** +10 to find traps
+
+    **Skills** Crafting +6 (+8 to Craft snares)
+
+    **AC** 19 vs. traps
+
+    **Ref** +11 vs. traps
+
+    **Items** artisan’s toolkit (snare toolkit)

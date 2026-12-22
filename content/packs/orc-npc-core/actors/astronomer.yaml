@@ -1,0 +1,116 @@
+# generated
+# NPC Core p. 139. Printed statistics; what no member carries is in the description as the printed line.
+id: astronomer
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 2
+  intelligence: 4
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 15
+  fortitude: 6
+  reflex: 5
+  will: 9
+  arcana: 8
+  occultism: 8
+  lore:
+  - subject: Astronomy
+    value: 12
+speedFeet: 25
+maximumHitPoints: 23
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: spellbook
+  definition:
+    packId: orc-player-core
+    id: spellbook
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: fist
+  attackModifier: 8
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: staff
+  weapon: staff
+  attackModifier: 7
+  damageModifier: 4
+grants:
+- kind: feature
+  value: astronomer-living-sextant
+- kind: action
+  value: astronomer-reject-myth
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 17
+  attack: 9
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: alarm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-minion
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+presentation:
+  name: Astronomer
+  slug: astronomer
+  description: |-
+    **Items** astrolabe

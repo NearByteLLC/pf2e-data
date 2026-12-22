@@ -1,0 +1,106 @@
+# generated
+# NPC Core p. 55. Printed statistics; what no member carries is in the description as the printed line.
+id: guide
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 2
+  intelligence: 1
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 20
+  fortitude: 14
+  reflex: 8
+  will: 11
+  athletics: 12
+  nature: 8
+  stealth: 10
+  survival: 12
+  lore:
+  - subject: Scouting
+    value: 12
+speedFeet: 25
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: stowed
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: scale-mail
+  definition:
+    packId: orc-player-core
+    id: scale-mail
+  placement:
+    kind: worn
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-3
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-4
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: greataxe
+  weapon: greataxe
+  attackModifier: 12
+  damageModifier: 8
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - unarmed
+- key: composite-shortbow
+  weapon: composite-shortbow
+  attackModifier: 9
+  damageModifier: 6
+grants:
+- kind: action
+  value: guide-guides-warning
+- kind: action
+  value: guide-guiding-words
+presentation:
+  name: Guide
+  slug: guide

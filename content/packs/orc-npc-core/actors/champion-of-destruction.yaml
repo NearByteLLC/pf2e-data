@@ -1,0 +1,116 @@
+# generated
+# NPC Core p. 156. Printed statistics; what no member carries is in the description as the printed line.
+id: champion-of-destruction
+level: 5
+traits:
+- human
+- humanoid
+- unholy
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: 0
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 25
+  fortitude: 12
+  reflex: 8
+  will: 10
+  athletics: 13
+  deception: 10
+  intimidation: 12
+  religion: 8
+  survival: 8
+speedFeet: 20
+maximumHitPoints: 70
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: stowed
+- key: half-plate
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: javelin-2
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+- key: javelin-3
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+strikes:
+- key: fearsome-greataxe
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 12
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - magical
+  - sweep
+- key: gauntlet
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+- key: javelin
+  weapon: javelin
+  attackModifier: 10
+  damageModifier: 8
+grants:
+- kind: feature
+  value: champion-of-destruction-champions-aura
+- kind: action
+  value: champion-of-destruction-destructive-vengeance
+- kind: action
+  value: champion-of-destruction-axe-swipe
+- kind: feature
+  value: champion-of-destruction-fearsome-armament
+spellcasting:
+- key: champion-devotion
+  tradition: divine
+  type: focus
+  dc: 20
+  rank: 3
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: touch-of-the-void
+presentation:
+  name: Champion of {{slot:destructionDeity}}
+  slug: champion-of-destruction
+  slots:
+    destructionDeity:
+      id: destruction-deity
+  description: |-
+    **Melee** [one-action] gauntlet +13 (agile, free-hand), **Damage** 1d4+8 bludgeoning

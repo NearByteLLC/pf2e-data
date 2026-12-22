@@ -1,0 +1,87 @@
+# generated
+# NPC Core p. 29. Printed statistics; what no member carries is in the description as the printed line.
+id: blasphemer-of-pain
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 0
+  intelligence: 1
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 6
+  reflex: 7
+  will: 10
+  deception: 9
+  intimidation: 7
+  performance: 7
+  religion: 6
+  society: 7
+speedFeet: 25
+maximumHitPoints: 35
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: shadow-language
+startingItems:
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: stowed
+- key: spiked-chain
+  definition:
+    packId: orc-player-core
+    id: spiked-chain
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+strikes:
+- key: spiked-chain
+  weapon: spiked-chain
+  attackModifier: 9
+  damageModifier: 5
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - unarmed
+- key: hand-crossbow
+  attackModifier: 7
+  rangeIncrementFeet: 60
+  reload: 1
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+grants:
+- kind: feature
+  value: blasphemer-of-pain-twisted-faith
+- kind: action
+  value: blasphemer-of-pain-false-blessing
+presentation:
+  name: Blasphemer of {{slot:painDeity}}
+  slug: blasphemer-of-pain
+  slots:
+    painDeity:
+      id: pain-deity
+  description: |-
+    **Items** religious symbol of {{slot:painDeity}}
+
+    **Ranged** [one-action] hand crossbow +7 (range increment 60 feet, reload 1), **Damage** 1d6+2 piercing

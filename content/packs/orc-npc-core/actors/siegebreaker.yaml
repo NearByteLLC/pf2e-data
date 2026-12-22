@@ -1,0 +1,89 @@
+# generated
+# NPC Core p. 86. Printed statistics; what no member carries is in the description as the printed line.
+id: siegebreaker
+level: 14
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 4
+  intelligence: 5
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 24
+  armorClass: 34
+  fortitude: 25
+  reflex: 28
+  will: 23
+  acrobatics: 25
+  athletics: 23
+  crafting: 27
+  stealth: 25
+  thievery: 23
+  lore:
+  - subject: Engineering
+    value: 29
+  - subject: Siege
+    value: 29
+speedFeet: 25
+maximumHitPoints: 300
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: alchemists-toolkit
+  definition:
+    packId: orc-player-core
+    id: alchemists-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: light-mace
+  attackModifier: 27
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - agile
+  - finesse
+  - magical
+  - shove
+- key: fist
+  attackModifier: 25
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: siegebreaker-alchemical-grenades
+- kind: feature
+  value: siegebreaker-explosive-compounds
+- kind: feature
+  value: siegebreaker-expanded-splash
+- kind: action
+  value: siegebreaker-quick-grenadier
+- kind: feature
+  value: siegebreaker-the-wall-must-fall
+presentation:
+  name: Siegebreaker
+  slug: siegebreaker
+  description: |-
+    **Skills** Crafting +27 (+31 to Craft alchemical items)
+
+    **Items** formula book, +2 striking light mace, +1 resilient leather armor
+
+    **Resistances** alchemical items 10
+
+    **Ranged** [one-action] alchemical grenade +27 (range increment 60 feet, splash), **Damage** 3d6 acid, cold, or fire plus 10 persistent damage and 10 splash damage of the same type

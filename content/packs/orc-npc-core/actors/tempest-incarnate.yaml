@@ -1,0 +1,219 @@
+# generated
+# NPC Core p. 136. Printed statistics; what no member carries is in the description as the printed line.
+id: tempest-incarnate
+level: 19
+traits:
+- rare
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 3
+  intelligence: 1
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 29
+  armorClass: 40
+  fortitude: 30
+  reflex: 34
+  will: 31
+  acrobatics: 35
+  intimidation: 37
+  nature: 34
+  stealth: 35
+  survival: 31
+speedFeet: 25
+speeds:
+  fly: 60
+maximumHitPoints: 360
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: air-elemental-language
+- settingSlot: water-elemental-language
+startingItems:
+- key: 2-greater-striking-handwraps-of-mighty-blows
+  definition:
+    packId: orc-gm-core
+    id: plus-2-greater-striking-handwraps-of-mighty-blows
+  placement:
+    kind: worn
+    slot: gloves
+resistances:
+- type: cold
+  value: 15
+- type: electricity
+  value: 20
+strikes:
+- key: fist
+  attackModifier: 32
+  damageCategory: nonlethal
+  damage:
+    count: 3
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - magical
+  - unarmed
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 3
+      sides: 12
+  riders:
+  - packId: orc-monster-core
+    id: push
+grants:
+- kind: feature
+  value: tempest-incarnate-wind-rider
+- kind: feature
+  value: tempest-incarnate-hurricane-cloak
+- kind: feature
+  value: tempest-incarnate-earthbound-vulnerability
+- kind: action
+  value: tempest-incarnate-intimidating-storm
+- kind: feature
+  value: tempest-incarnate-swiftness
+- kind: action
+  value: push
+  parameters:
+    distance: 10
+spellcasting:
+- key: primal-spontaneous
+  tradition: primal
+  type: spontaneous
+  dc: 44
+  attack: 37
+  cantripRank: 10
+  slots:
+  - rank: 10
+    count: 1
+  - rank: 9
+    count: 4
+  - rank: 8
+    count: 4
+  - rank: 7
+    count: 4
+  - rank: 6
+    count: 4
+  - rank: 5
+    count: 4
+  - rank: 4
+    count: 4
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cataclysm
+    rank: 10
+  - spell:
+      packId: orc-player-core
+      id: detonate-magic
+    rank: 9
+  - spell:
+      packId: orc-player-core
+      id: wrathful-storm
+    rank: 9
+  - spell:
+      packId: orc-player-core
+      id: arctic-rift
+    rank: 8
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 8
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: unfettered-pack
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: field-of-life
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: environmental-endurance
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-torrent
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: wall-of-wind
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: water-breathing
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: air-bubble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+presentation:
+  name: Tempest Incarnate
+  slug: tempest-incarnate
+  description: |-
+    **Items** +2 greater resilient explorer’s clothing
+
+    **Weaknesses** earthbound vulnerability
+
+    **Primal Spontaneous Spells** *detonate magic* (items that grant flight only)

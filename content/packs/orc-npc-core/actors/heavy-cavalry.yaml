@@ -1,0 +1,65 @@
+# generated
+# NPC Core p. 92. Printed statistics; what no member carries is in the description as the printed line.
+id: heavy-cavalry
+level: 7
+size: gargantuan
+traits:
+- animal
+- human
+- humanoid
+- troop
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 4
+  intelligence: 0
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 14
+  armorClass: 25
+  fortitude: 17
+  reflex: 13
+  will: 14
+  acrobatics: 13
+  athletics: 17
+  intimidation: 15
+  nature: 12
+  lore:
+  - subject: Warfare
+    value: 15
+speedFeet: 40
+maximumHitPoints: 105
+languages:
+- packId: orc-player-core
+  id: common
+weaknesses:
+- category: area
+  value: 8
+- category: splash
+  value: 8
+strikes: []
+grants:
+- kind: feature
+  value: heavy-cavalry-mounted-troop
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: heavy-cavalry-join-the-fray-1
+- kind: action
+  value: heavy-cavalry-thunder-of-hooves
+- kind: action
+  value: trample
+- kind: action
+  value: heavy-cavalry-join-the-fray-2
+- kind: action
+  value: heavy-cavalry-join-the-fray-3
+- kind: feature
+  value: troop-movement
+presentation:
+  name: Heavy Cavalry
+  slug: heavy-cavalry
+  description: |-
+    **HP** 105 (4 segments); **Thresholds** 70 (3 segments), 35 (2 segments)
+
+    **Trample** [three-actions] Medium or smaller, 2d8+7 bludgeoning, DC 22; creatures that fail the save are also knocked prone.

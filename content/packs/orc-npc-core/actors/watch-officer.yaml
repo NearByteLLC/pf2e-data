@@ -1,0 +1,123 @@
+# generated
+# NPC Core p. 113. Printed statistics; what no member carries is in the description as the printed line.
+id: watch-officer
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: 0
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 19
+  fortitude: 10
+  reflex: 6
+  will: 8
+  athletics: 11
+  diplomacy: 6
+  intimidation: 9
+  society: 5
+  lore:
+  - subject: Legal
+    value: 7
+speedFeet: 25
+maximumHitPoints: 45
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: signal-whistle
+  definition:
+    packId: orc-player-core
+    id: signal-whistle
+  placement:
+    kind: stowed
+- key: steel-shield
+  definition:
+    packId: orc-player-core
+    id: steel-shield
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: warhammer
+  definition:
+    packId: orc-player-core
+    id: warhammer
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: warhammer
+  weapon: warhammer
+  attackModifier: 13
+  damageModifier: 7
+- key: fist
+  attackModifier: 13
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 10
+  damageModifier: 3
+grants:
+- kind: feature
+  value: watch-officer-air-of-authority
+- kind: feature
+  value: watch-officer-bravery
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: watch-officer-sudden-charge
+presentation:
+  name: Watch Officer
+  slug: watch-officer
+  description: |-
+    **Perception** +9 to Sense Motive
+
+    **AC** 21 with shield raised

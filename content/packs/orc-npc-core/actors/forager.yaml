@@ -1,0 +1,86 @@
+# generated
+# NPC Core p. 52. Printed statistics; what no member carries is in the description as the printed line.
+id: forager
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 15
+  fortitude: 5
+  reflex: 8
+  will: 8
+  medicine: 6
+  nature: 10
+  stealth: 3
+  survival: 10
+  lore:
+  - subject: Local
+    value: 5
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 7
+  damageModifier: 1
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 7
+  damageModifier: 1
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: fruit-or-vegetable
+  attackModifier: 7
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: forager-expert-subsistence
+- kind: feature
+  value: forager-natural-specialist
+- kind: action
+  value: forager-local-poison
+presentation:
+  name: Forager
+  slug: forager
+  description: |-
+    **Perception** +11 to notice flora and fauna
+
+    **Items** pouches, wicker baskets

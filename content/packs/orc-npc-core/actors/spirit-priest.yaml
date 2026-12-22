@@ -1,0 +1,157 @@
+# generated
+# NPC Core p. 174. Printed statistics; what no member carries is in the description as the printed line.
+id: spirit-priest
+level: 5
+traits:
+- dwarf
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 0
+  constitution: 3
+  intelligence: 0
+  wisdom: 5
+  charisma: 2
+statistics:
+  perception: 12
+  armorClass: 19
+  fortitude: 12
+  reflex: 9
+  will: 14
+  athletics: 12
+  diplomacy: 12
+  occultism: 10
+  religion: 14
+  lore:
+  - subject: Dwarf
+    value: 10
+speedFeet: 20
+maximumHitPoints: 78
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: dwarven
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+- settingSlot: earth-elemental-language
+- settingSlot: fire-elemental-language
+startingItems:
+- key: clan-dagger
+  definition:
+    packId: orc-player-core
+    id: clan-dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: clan-dagger
+  weapon: clan-dagger
+  attackModifier: 11
+  damageModifier: 6
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: action
+  value: spirit-priest-spirits-interference
+- kind: action
+  value: spirit-priest-spiritual-edge
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 22
+  attack: 14
+  cantripRank: 2
+  slots:
+  - rank: 3
+    count: 3
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: safe-passage
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: spiritual-armament
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: infuse-vitality
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: spirit-link
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+presentation:
+  name: Spirit Priest
+  slug: spirit-priest
+  description: |-
+    **Skills** Diplomacy +12 (+14 with spirits and haunts)

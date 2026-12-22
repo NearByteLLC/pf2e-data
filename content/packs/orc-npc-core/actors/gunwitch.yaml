@@ -1,0 +1,200 @@
+# generated
+# NPC Core p. 78. Printed statistics; what no member carries is in the description as the printed line.
+id: gunwitch
+level: 7
+traits:
+- rare
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 1
+  intelligence: 4
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 13
+  armorClass: 23
+  fortitude: 12
+  reflex: 15
+  will: 15
+  acrobatics: 17
+  crafting: 15
+  intimidation: 15
+  occultism: 17
+  lore:
+  - subject: Patron
+    value: 15
+speedFeet: 25
+maximumHitPoints: 90
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: musket-staff-of-force
+  definition:
+    packId: orc-npc-core
+    id: musket-staff-of-force
+  placement:
+    kind: stowed
+- key: firearm-rounds
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+- key: firearm-rounds-2
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+strikes:
+- key: musket-staff
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - finesse
+  - magical
+  - two-hand: d6
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: musket-staff-ranged
+  attackModifier: 18
+  rangeIncrementFeet: 70
+  reload: 1
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - fatal: d10
+  - magical
+grants:
+- kind: feature
+  value: gunwitch-firearm-familiar
+- kind: action
+  value: gunwitch-acrobatic-dodge
+- kind: action
+  value: gunwitch-bewitched-shot
+- kind: action
+  value: gunwitch-bullet-storm
+- kind: action
+  value: gunwitch-hex-bullet
+- kind: action
+  value: gunwitch-recall-firearm
+spellcasting:
+- key: occult-prepared
+  tradition: occult
+  type: prepared
+  dc: 25
+  attack: 17
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: flicker
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-maneuver
+    rank: 2
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+- key: witch-hex
+  tradition: occult
+  type: focus
+  dc: 25
+  rank: 4
+  cantripRank: 4
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: needle-of-vengeance
+  - spell:
+      packId: orc-player-core
+      id: nudge-fate
+presentation:
+  name: Gunwitch
+  slug: gunwitch
+  description: |-
+    **Ranged** [one-action] *musket staff* +18 (concussive, fatal d10, magical, range increment 70 feet, reload 1), **Damage** 1d6+6 piercing plus 1d6 force

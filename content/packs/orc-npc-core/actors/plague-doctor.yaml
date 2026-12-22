@@ -1,0 +1,184 @@
+# generated
+# NPC Core p. 62. Printed statistics; what no member carries is in the description as the printed line.
+id: plague-doctor
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 4
+  intelligence: 2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 13
+  armorClass: 20
+  fortitude: 13
+  reflex: 8
+  will: 13
+  intimidation: 9
+  medicine: 13
+  religion: 13
+  lore:
+  - subject: Plague
+    value: 13
+speedFeet: 25
+maximumHitPoints: 70
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: minor-healing-potion
+  definition:
+    packId: orc-gm-core
+    id: minor-healing-potion
+  placement:
+    kind: stowed
+- key: minor-healing-potion-2
+  definition:
+    packId: orc-gm-core
+    id: minor-healing-potion
+  placement:
+    kind: stowed
+- key: minor-healing-potion-3
+  definition:
+    packId: orc-gm-core
+    id: minor-healing-potion
+  placement:
+    kind: stowed
+- key: minor-healing-potion-4
+  definition:
+    packId: orc-gm-core
+    id: minor-healing-potion
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 9
+  damageModifier: 0
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 10
+  damageModifier: 0
+grants:
+- kind: feature
+  value: plague-doctor-healing-hands
+- kind: feature
+  value: plague-doctor-improved-communal-healing
+- kind: feature
+  value: saves-vs-disease-circumstance-2
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 23
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 3
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 3
+    count: 3
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 2
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: peaceful-rest
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: detect-poison
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-cuisine
+    rank: 1
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+- key: cleric-domain
+  tradition: divine
+  type: focus
+  dc: 23
+  rank: 3
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: healers-blessing
+presentation:
+  name: Plague Doctor
+  slug: plague-doctor

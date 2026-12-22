@@ -1,0 +1,176 @@
+# generated
+# NPC Core p. 21. Printed statistics; what no member carries is in the description as the printed line.
+id: fence
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 0
+  intelligence: 4
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 11
+  armorClass: 20
+  fortitude: 9
+  reflex: 12
+  will: 15
+  acrobatics: 10
+  crafting: 13
+  deception: 13
+  diplomacy: 11
+  intimidation: 11
+  society: 11
+  stealth: 10
+  thievery: 10
+  lore:
+  - subject: Accounting
+    value: 13
+  - subject: Underworld
+    value: 15
+speedFeet: 25
+maximumHitPoints: 70
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-3
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-4
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-5
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-6
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-7
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-8
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-9
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-10
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: lesser-darkvision-elixir
+  definition:
+    packId: orc-player-core-2
+    id: lesser-darkvision-elixir
+  placement:
+    kind: stowed
+- key: disguise-kit
+  definition:
+    packId: orc-player-core
+    id: disguise-kit
+  placement:
+    kind: stowed
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: lesser-smoke-ball
+  definition:
+    packId: orc-player-core
+    id: lesser-smoke-ball
+  placement:
+    kind: stowed
+- key: lesser-smoke-ball-2
+  definition:
+    packId: orc-player-core
+    id: lesser-smoke-ball
+  placement:
+    kind: stowed
+- key: thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: thieves-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 14
+  damageModifier: 6
+- key: dagger
+  weapon: dagger
+  attackModifier: 14
+  damageModifier: 6
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 14
+  damageModifier: 6
+grants:
+- kind: feature
+  value: fence-fences-eye
+- kind: action
+  value: fence-fences-feint
+- kind: action
+  value: fence-quick-rummage
+- kind: feature
+  value: sneak-attack-2d6
+presentation:
+  name: Fence
+  slug: fence

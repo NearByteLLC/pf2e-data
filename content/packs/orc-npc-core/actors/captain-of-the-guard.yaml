@@ -1,0 +1,121 @@
+# generated
+# NPC Core p. 115. Printed statistics; what no member carries is in the description as the printed line.
+id: captain-of-the-guard
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 0
+  constitution: 2
+  intelligence: 0
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 14
+  reflex: 12
+  will: 15
+  athletics: 15
+  diplomacy: 11
+  intimidation: 13
+  society: 10
+  lore:
+  - subject: Legal
+    value: 12
+  - subject: Warfare
+    value: 8
+speedFeet: 20
+maximumHitPoints: 95
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: full-plate
+  definition:
+    packId: orc-player-core
+    id: full-plate
+  placement:
+    kind: worn
+- key: steel-shield
+  definition:
+    packId: orc-player-core
+    id: steel-shield
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: longsword
+  attackModifier: 18
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 17
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 12
+  damageModifier: 6
+grants:
+- kind: feature
+  value: captain-of-the-guard-aura-of-command
+- kind: feature
+  value: watch-officer-bravery
+- kind: feature
+  value: captain-of-the-guard-shield-warden
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: captain-of-the-guard-shielded-advance
+presentation:
+  name: Captain of the Guard
+  slug: captain-of-the-guard
+  description: |-
+    **AC** 26 with shield raised
+
+    **Items** +1 longsword

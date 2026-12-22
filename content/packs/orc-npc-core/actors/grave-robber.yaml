@@ -1,0 +1,80 @@
+# generated
+# NPC Core p. 18. Printed statistics; what no member carries is in the description as the printed line.
+id: grave-robber
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: 2
+  intelligence: 3
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 5
+  armorClass: 15
+  fortitude: 7
+  reflex: 7
+  will: 5
+  crafting: 6
+  deception: 2
+  intimidation: 2
+  society: 6
+  stealth: 5
+  lore:
+  - subject: Underworld
+    value: 6
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: holy-water
+  definition:
+    packId: orc-gm-core
+    id: holy-water
+  placement:
+    kind: stowed
+strikes:
+- key: shovel
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 1
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: embalming-flask
+  attackModifier: 7
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 4
+  damageType: acid
+  damageModifier: 0
+  riders:
+  - grave-robber-alchemical-embalming
+grants:
+- kind: action
+  value: grave-robber-alchemical-embalming
+presentation:
+  name: Grave Robber
+  slug: grave-robber
+  description: |-
+    **Items** embalming flask (4), shovel
+
+    **Ranged** [one-action] embalming flask +7 (alchemical, range increment 20 feet, splash), **Damage** 1d4 acid plus 1 acid splash damage and alchemical embalming

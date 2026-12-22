@@ -1,0 +1,95 @@
+# generated
+# NPC Core p. 42. Printed statistics; what no member carries is in the description as the printed line.
+id: gunsmith
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 0
+  intelligence: 2
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 5
+  reflex: 8
+  will: 6
+  athletics: 4
+  crafting: 13
+  society: 5
+  lore:
+  - subject: Firearm
+    value: 13
+speedFeet: 25
+maximumHitPoints: 16
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: dueling-pistol
+  definition:
+    packId: orc-npc-core
+    id: dueling-pistol
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dueling-pistol-2
+  definition:
+    packId: orc-npc-core
+    id: dueling-pistol
+  placement:
+    kind: stowed
+- key: firearm-rounds
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+- key: firearm-rounds-2
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 8
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dueling-pistol
+  weapon: dueling-pistol
+  attackModifier: 8
+  damageModifier: 2
+grants:
+- kind: feature
+  value: gunsmith-firearm-specialist
+- kind: feature
+  value: gunsmith-crafty-reload
+- kind: action
+  value: gunsmith-firearm-sabotage
+presentation:
+  name: Gunsmith
+  slug: gunsmith
+  description: |-
+    **Skills** Crafting +13 (+15 for firearms)
+
+    **Items** artisan’s toolkit (gunsmithing)

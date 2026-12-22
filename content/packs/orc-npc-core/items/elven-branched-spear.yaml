@@ -1,0 +1,36 @@
+# NPC Core p. 181. A weapon whose statistics the page prints in a sidebar.
+id: elven-branched-spear
+category: weapon
+level: 0
+price:
+  gold: 3
+bulk: '1'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: spear
+  criticalSpecialization:
+    group: spear
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+      duration:
+        kind: untilStartOfTurn
+traits:
+- deadly: d8
+- finesse
+- reach
+labels:
+- uncommon
+- elf
+presentation:
+  name: Elven Branched Spear
+  slug: elven-branched-spear

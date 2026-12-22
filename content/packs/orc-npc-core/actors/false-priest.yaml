@@ -1,0 +1,113 @@
+# generated
+# NPC Core p. 98. Printed statistics; what no member carries is in the description as the printed line.
+id: false-priest
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 11
+  reflex: 12
+  will: 10
+  acrobatics: 10
+  athletics: 8
+  deception: 12
+  performance: 12
+  religion: 8
+  society: 6
+speedFeet: 25
+maximumHitPoints: 50
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: backpack
+  definition:
+    packId: orc-player-core
+    id: backpack
+  placement:
+    kind: worn
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: wooden-religious-symbol
+  definition:
+    packId: orc-player-core
+    id: wooden-religious-symbol
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: rapier
+  weapon: rapier
+  attackModifier: 12
+  damageModifier: 8
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hand-crossbow
+  weapon: hand-crossbow
+  attackModifier: 12
+  damageModifier: 4
+grants:
+- kind: feature
+  value: false-priest-deceivers-surprise
+- kind: action
+  value: false-priest-fickle-prophecy
+- kind: action
+  value: false-priest-the-jig-is-up
+- kind: feature
+  value: false-priest-sneak-attack
+presentation:
+  name: False Priest
+  slug: false-priest
+  description: |-
+    **Items** alchemical tools (used as “blessed items” to fool marks), cloak, collection of fake relics

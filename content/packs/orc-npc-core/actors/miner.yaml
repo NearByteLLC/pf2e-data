@@ -1,0 +1,106 @@
+# generated
+# NPC Core p. 68. Printed statistics; what no member carries is in the description as the printed line.
+id: miner
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 14
+  fortitude: 7
+  reflex: 5
+  will: 4
+  acrobatics: 3
+  athletics: 6
+  survival: 4
+  lore:
+  - subject: Mining
+    value: 4
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: hammer
+  definition:
+    packId: orc-player-core
+    id: hammer
+  placement:
+    kind: stowed
+- key: miners-harness
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: pick
+  definition:
+    packId: orc-player-core
+    id: pick
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: piton
+  definition:
+    packId: orc-player-core
+    id: piton
+  placement:
+    kind: stowed
+- key: piton-2
+  definition:
+    packId: orc-player-core
+    id: piton
+  placement:
+    kind: stowed
+- key: piton-3
+  definition:
+    packId: orc-player-core
+    id: piton
+  placement:
+    kind: stowed
+- key: piton-4
+  definition:
+    packId: orc-player-core
+    id: piton
+  placement:
+    kind: stowed
+- key: piton-5
+  definition:
+    packId: orc-player-core
+    id: piton
+  placement:
+    kind: stowed
+strikes:
+- key: pick
+  weapon: pick
+  attackModifier: 6
+  damageModifier: 2
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: action
+  value: miner-piton-pin
+presentation:
+  name: Miner
+  slug: miner
+  description: |-
+    **Items** lantern, miner’s harness (functions as leather armor), rope (100 feet)

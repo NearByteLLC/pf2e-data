@@ -1,0 +1,94 @@
+# generated
+# NPC Core p. 61. Printed statistics; what no member carries is in the description as the printed line.
+id: local-herbalist
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 0
+  constitution: 1
+  intelligence: 1
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 13
+  fortitude: 8
+  reflex: 5
+  will: 9
+  crafting: 6
+  diplomacy: 4
+  nature: 7
+  survival: 7
+speedFeet: 25
+maximumHitPoints: 24
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: medicine-bag
+  definition:
+    packId: orc-player-core
+    id: healers-toolkit
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 5
+  damageModifier: 2
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+- key: fungal-spores
+  attackModifier: 7
+  effectTraits:
+  - poison
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: poison
+  damageModifier: 0
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 1
+      sides: 4
+    persistent: true
+grants:
+- kind: feature
+  value: local-herbalist-herbalism-specialist
+- kind: feature
+  value: local-herbalist-natural-medicine
+- kind: action
+  value: local-herbalist-saving-touch
+- kind: action
+  value: local-herbalist-prompt-poultice
+presentation:
+  name: Local Herbalist
+  slug: local-herbalist
+  description: |-
+    **Skills** Crafting +6 (+7 for items with the healing trait)
+
+    **Items** cooking pot, medicine bag (functions as a healer’s toolkit)
+
+    **Ranged** [one-action] fungal spores +7 (fungus, poison, range increment 10 feet), **Damage** 1d4 poison plus 1d4 persistent poison

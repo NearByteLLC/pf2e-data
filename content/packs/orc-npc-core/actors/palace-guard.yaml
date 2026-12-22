@@ -1,0 +1,78 @@
+# generated
+# NPC Core p. 14. Printed statistics; what no member carries is in the description as the printed line.
+id: palace-guard
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 12
+  reflex: 10
+  will: 10
+  athletics: 14
+  diplomacy: 8
+  intimidation: 8
+speedFeet: 25
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: chain-mail
+  definition:
+    packId: orc-player-core
+    id: chain-mail
+  placement:
+    kind: worn
+- key: halberd
+  definition:
+    packId: orc-player-core
+    id: halberd
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: simple-manacles
+  definition:
+    packId: orc-player-core
+    id: simple-manacles
+  placement:
+    kind: stowed
+strikes:
+- key: halberd
+  weapon: halberd
+  attackModifier: 14
+  damageModifier: 7
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: action
+  value: palace-guard-guards-parry
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: palace-guard-crowd-control
+presentation:
+  name: Palace Guard
+  slug: palace-guard
+  description: |-
+    **Perception** +14 when rolling initiative

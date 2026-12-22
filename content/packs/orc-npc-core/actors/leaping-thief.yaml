@@ -1,0 +1,86 @@
+# generated
+# NPC Core p. 172. Printed statistics; what no member carries is in the description as the printed line.
+id: leaping-thief
+level: 3
+traits:
+- catfolk
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 0
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 20
+  fortitude: 7
+  reflex: 11
+  will: 7
+  acrobatics: 11
+  athletics: 7
+  deception: 10
+  society: 9
+  stealth: 11
+  thievery: 9
+speedFeet: 25
+speeds:
+  climb: 10
+maximumHitPoints: 38
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: catfolk-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: claw-blade
+  definition:
+    packId: orc-player-core-2
+    id: claw-blade
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: thieves-toolkit
+  definition:
+    packId: orc-player-core
+    id: thieves-toolkit
+  placement:
+    kind: stowed
+strikes:
+- key: claw-blade
+  weapon: claw-blade
+  attackModifier: 11
+  damageModifier: 6
+- key: claw
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: action
+  value: leaping-thief-coiled-leap
+- kind: feature
+  value: sneak-attack-1d6
+- kind: action
+  value: leaping-thief-stealthy-pad
+- kind: feature
+  value: leaping-thief-unexpected-angle
+presentation:
+  name: Leaping Thief
+  slug: leaping-thief

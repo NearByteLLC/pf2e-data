@@ -1,0 +1,156 @@
+# generated
+# NPC Core p. 23. Printed statistics; what no member carries is in the description as the printed line.
+id: assassin
+level: 8
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 2
+  intelligence: 2
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 12
+  reflex: 19
+  will: 14
+  acrobatics: 17
+  athletics: 13
+  deception: 12
+  diplomacy: 10
+  intimidation: 10
+  medicine: 14
+  society: 12
+  stealth: 19
+  thievery: 15
+  lore:
+  - subject: Underworld
+    value: 14
+speedFeet: 25
+maximumHitPoints: 130
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: lesser-darkvision-elixir
+  definition:
+    packId: orc-player-core-2
+    id: lesser-darkvision-elixir
+  placement:
+    kind: stowed
+- key: giant-centipede-venom
+  definition:
+    packId: orc-player-core-2
+    id: giant-centipede-venom
+  placement:
+    kind: stowed
+- key: giant-centipede-venom-2
+  definition:
+    packId: orc-player-core-2
+    id: giant-centipede-venom
+  placement:
+    kind: stowed
+- key: giant-centipede-venom-3
+  definition:
+    packId: orc-player-core-2
+    id: giant-centipede-venom
+  placement:
+    kind: stowed
+- key: giant-centipede-venom-4
+  definition:
+    packId: orc-player-core-2
+    id: giant-centipede-venom
+  placement:
+    kind: stowed
+- key: invisibility-potion
+  definition:
+    packId: orc-gm-core
+    id: invisibility-potion
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: lethargy-poison
+  definition:
+    packId: orc-player-core-2
+    id: lethargy-poison
+  placement:
+    kind: stowed
+- key: lethargy-poison-2
+  definition:
+    packId: orc-player-core-2
+    id: lethargy-poison
+  placement:
+    kind: stowed
+- key: lethargy-poison-3
+  definition:
+    packId: orc-player-core-2
+    id: lethargy-poison
+  placement:
+    kind: stowed
+strikes:
+- key: rapier
+  attackModifier: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  - magical
+- key: fist
+  attackModifier: 19
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: composite-shortbow
+  attackModifier: 20
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - magical
+  - propulsive
+grants:
+- kind: feature
+  value: assassin-deny-advantage
+- kind: action
+  value: burglar-nimble-dodge
+- kind: action
+  value: assassin-assassins-poison
+- kind: action
+  value: assassin-quick-draw
+- kind: feature
+  value: sneak-attack-2d6
+- kind: feature
+  value: burglar-surprise-attack
+- kind: feature
+  value: assassin-swift-sneak
+presentation:
+  name: Assassin
+  slug: assassin
+  description: |-
+    **Items** +1 striking composite shortbow (20 arrows), +1 rapier
+
+    **Ranged** [one-action] *composite shortbow* +20 (deadly 2d10, magical, propulsive, range increment 60 feet, reload 0), **Damage** 2d6+7 piercing

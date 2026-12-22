@@ -1,0 +1,86 @@
+# generated
+# NPC Core p. 124. Printed statistics; what no member carries is in the description as the printed line.
+id: dancer
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 0
+  charisma: 4
+statistics:
+  perception: 4
+  armorClass: 16
+  fortitude: 6
+  reflex: 8
+  will: 3
+  acrobatics: 7
+  athletics: 7
+  diplomacy: 6
+  performance: 13
+  stealth: 6
+  lore:
+  - subject: Theater
+    value: 5
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-3
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 7
+  damageModifier: 3
+- key: foot
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 7
+  damageModifier: 3
+grants:
+- kind: feature
+  value: dancer-dance-specialist
+- kind: action
+  value: dancer-fascinating-dance
+presentation:
+  name: Dancer
+  slug: dancer
+  description: |-
+    **Skills** Performance +13 (+15 when dancing)
+
+    **Items** jewelry and clothes (worth 10 gp)

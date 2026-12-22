@@ -1,0 +1,121 @@
+# generated
+# NPC Core p. 102. Printed statistics; what no member carries is in the description as the printed line.
+id: god-caller
+level: 10
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 19
+  armorClass: 29
+  fortitude: 18
+  reflex: 16
+  will: 19
+  athletics: 20
+  intimidation: 21
+  nature: 19
+  religion: 15
+  survival: 15
+speedFeet: 25
+maximumHitPoints: 150
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+strikes:
+- key: war-flail
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - disarm
+  - magical
+  - sweep
+  - trip
+- key: fist
+  attackModifier: 20
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: god-caller-bonded-eidolon
+- kind: action
+  value: god-caller-beseech-the-spirits
+- kind: action
+  value: god-caller-manifest-eidolon
+- kind: feature
+  value: god-caller-tandem-trick
+spellcasting:
+- key: primal-spontaneous
+  tradition: primal
+  type: spontaneous
+  dc: 29
+  attack: 21
+  cantripRank: 5
+  slots:
+  - rank: 5
+    count: 2
+  - rank: 4
+    count: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: impaling-spike
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: weapon-storm
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: gouging-claw
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: God Caller
+  slug: god-caller
+  description: |-
+    **Languages** telepathy 100 feet (with eidolon only)
+
+    **Items** +1 explorer’s clothing, +1 striking war flail, wand of environmental endurance

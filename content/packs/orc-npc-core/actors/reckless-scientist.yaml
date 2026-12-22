@@ -1,0 +1,94 @@
+# generated
+# NPC Core p. 158. Printed statistics; what no member carries is in the description as the printed line.
+id: reckless-scientist
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 4
+  intelligence: 4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 12
+  armorClass: 23
+  fortitude: 16
+  reflex: 14
+  will: 10
+  acrobatics: 12
+  crafting: 16
+  deception: 9
+  medicine: 10
+  stealth: 14
+  lore:
+  - subject: Engineering
+    value: 14
+  - subject: Underworld
+    value: 14
+speedFeet: 25
+maximumHitPoints: 95
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: alchemists-toolkit
+  definition:
+    packId: orc-player-core
+    id: alchemists-toolkit
+  placement:
+    kind: stowed
+- key: work-coat
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+resistances:
+- type: poison
+  value: 5
+strikes:
+- key: sickle
+  attackModifier: 17
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - magical
+  - trip
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: reckless-scientist-unstable-collection
+- kind: feature
+  value: reckless-scientist-unstable-explosion
+- kind: action
+  value: reckless-scientist-quick-grenadier
+- kind: action
+  value: reckless-scientist-reckless-alchemy
+- kind: feature
+  value: saves-vs-poison-status-1
+presentation:
+  name: Reckless Scientist
+  slug: reckless-scientist
+  description: |-
+    **Items** +1 sickle, work coat (functions as leather armor)
+
+    **Ranged** [one-action] alchemical grenade +16 (range increment 20 feet, splash), **Damage** 2d6 acid, cold, or fire plus 2 persistent damage and 2 splash damage of the same type

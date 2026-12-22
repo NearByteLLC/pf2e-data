@@ -1,0 +1,105 @@
+# generated
+# NPC Core p. 117. Printed statistics; what no member carries is in the description as the printed line.
+id: gendarme
+level: 8
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 4
+  intelligence: 0
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 19
+  armorClass: 26
+  fortitude: 19
+  reflex: 14
+  will: 17
+  athletics: 18
+  intimidation: 16
+  lore:
+  - subject: Legal
+    value: 14
+speedFeet: 25
+maximumHitPoints: 120
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: half-plate
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+strikes:
+- key: flail
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - disarm
+  - magical
+  - sweep
+  - trip
+  riders:
+  - packId: orc-monster-core
+    id: improved-knockdown
+- key: gauntlet
+  attackModifier: 19
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: composite-longbow
+  attackModifier: 16
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: feature
+  value: gendarme-nerves-of-steel
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: gendarme-stop-in-the-name-of-the-law
+- kind: action
+  value: gendarme-shoot-down
+- kind: action
+  value: improved-knockdown
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Gendarme
+  slug: gendarme
+  description: |-
+    **Items** +1 composite longbow (20 arrows), +1 striking flail, +1 gauntlet
+
+    **Reactive Strike** [reaction] The gendarme can Disarm instead of Striking.
+
+    **Melee** [one-action] *gauntlet* +19 (agile, free-hand, magical), **Damage** 1d4+10 bludgeoning plus Improved Grab
+
+    **Ranged** [one-action] *composite longbow* +16 (deadly d10, magical, propulsive, range increment 100 feet, volley 30 feet), **Damage** 1d8+8 piercing

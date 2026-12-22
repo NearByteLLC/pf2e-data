@@ -1,0 +1,84 @@
+# generated
+# NPC Core p. 146. Printed statistics; what no member carries is in the description as the printed line.
+id: navigator
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 1
+  intelligence: 4
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 17
+  fortitude: 7
+  reflex: 8
+  will: 9
+  acrobatics: 6
+  nature: 11
+  society: 8
+  survival: 9
+  lore:
+  - subject: Sailing
+    value: 14
+speedFeet: 25
+maximumHitPoints: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 4
+  riders:
+  - navigator-navigators-edge
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 4
+  riders:
+  - navigator-navigators-edge
+grants:
+- kind: feature
+  value: navigator-chart-a-course
+- kind: feature
+  value: navigator-sailing-specialist
+- kind: action
+  value: navigator-navigators-edge
+presentation:
+  name: Navigator
+  slug: navigator
+  description: |-
+    **Items** scroll case with ship’s charts

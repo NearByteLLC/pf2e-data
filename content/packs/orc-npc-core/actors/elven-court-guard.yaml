@@ -1,0 +1,98 @@
+# generated
+# NPC Core p. 180. Printed statistics; what no member carries is in the description as the printed line.
+id: elven-court-guard
+level: 13
+traits:
+- elf
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 2
+  intelligence: 2
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 24
+  armorClass: 35
+  fortitude: 20
+  reflex: 27
+  will: 23
+  acrobatics: 26
+  athletics: 23
+  intimidation: 24
+  society: 19
+  lore:
+  - subject: Heraldry
+    value: 21
+speedFeet: 30
+maximumHitPoints: 225
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+strikes:
+- key: elven-curve-blade
+  attackModifier: 27
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - finesse
+  - forceful
+  - magical
+- key: fist
+  attackModifier: 26
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: composite-longbow
+  attackModifier: 27
+  volleyFeet: 30
+  rangeIncrementFeet: 100
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: feature
+  value: elven-court-guard-vigilance
+- kind: action
+  value: elven-court-guard-interposition
+- kind: action
+  value: elven-court-guard-avenge-the-fallen
+- kind: action
+  value: elven-court-guard-dancing-blade
+presentation:
+  name: Elven Court Guard
+  slug: elven-court-guard
+  description: |-
+    **Languages** one regional language
+
+    **Perception** plus vigilance
+
+    **Saves** +1 status vs. mental effects
+
+    **Items** +1 resilient chain shirt, +1 striking low-grade cold iron elven curve blade, +1 striking composite longbow
+
+    **Ranged** [one-action] *composite longbow* +27 (deadly d10, magical, propulsive, volley 30 feet), **Damage** 2d8+10 piercing

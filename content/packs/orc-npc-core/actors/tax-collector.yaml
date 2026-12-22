@@ -1,0 +1,101 @@
+# generated
+# NPC Core p. 109. Printed statistics; what no member carries is in the description as the printed line.
+id: tax-collector
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 0
+  intelligence: 3
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 6
+  armorClass: 14
+  fortitude: 2
+  reflex: 3
+  will: 8
+  deception: 8
+  diplomacy: 8
+  intimidation: 8
+  society: 9
+  thievery: 6
+  lore:
+  - subject: Legal
+    value: 9
+  - subject: Mercantile
+    value: 10
+speedFeet: 25
+maximumHitPoints: 6
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: merchants-scale
+  definition:
+    packId: orc-player-core
+    id: merchants-scale
+  placement:
+    kind: stowed
+- key: padded-armor
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 5
+  damageModifier: 0
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 5
+  damageModifier: 0
+grants:
+- kind: feature
+  value: tax-collector-financial-specialist
+- kind: action
+  value: tax-collector-glittering-distraction
+presentation:
+  name: Tax Collector
+  slug: tax-collector
+  description: |-
+    **Perception** DC 19 against Stealing
+
+    **Items** collection of expired documents with intact seals, tax documents in scroll case

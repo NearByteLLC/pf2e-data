@@ -1,0 +1,79 @@
+# generated
+# NPC Core p. 48. Printed statistics; what no member carries is in the description as the printed line.
+id: dynamo
+level: 8
+traits:
+- uncommon
+- human
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 2
+  intelligence: 3
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 14
+  reflex: 17
+  will: 14
+  acrobatics: 17
+  athletics: 18
+  crafting: 17
+  medicine: 16
+  thievery: 17
+  lore:
+  - subject: Engineering
+    value: 17
+speedFeet: 20
+maximumHitPoints: 145
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: repair-toolkit
+  definition:
+    packId: orc-player-core
+    id: repair-toolkit
+  placement:
+    kind: stowed
+- key: steel-plating
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+strikes:
+- key: dragon-mouth-pistol
+  attackModifier: 18
+  rangeIncrementFeet: 20
+  reload: 1
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+grants:
+- kind: action
+  value: dynamo-extend-arms
+- kind: action
+  value: dynamo-extend-legs
+- kind: action
+  value: dynamo-modular-prostheses
+presentation:
+  name: Dynamo
+  slug: dynamo
+  description: |-
+    **Items** artisan’s toolkit (blacksmithing), +1 dragon mouth pistol (10 rounds), steel plating (functions as half plate)
+
+    **Melee** [one-action] modular prosthesis +20 (see below), **Damage** 2d8+12 and see Modular Prostheses
+
+    **Ranged** [one-action] *dragon mouth pistol* +18 (concussive, range increment 20 feet, reload 1, scatter 5 feet), **Damage** 1d6+6 piercing

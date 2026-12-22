@@ -1,0 +1,262 @@
+# generated
+# NPC Core p. 64. Printed statistics; what no member carries is in the description as the printed line.
+id: peerless-healer
+level: 15
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 3
+  intelligence: 2
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 25
+  armorClass: 35
+  fortitude: 26
+  reflex: 24
+  will: 27
+  diplomacy: 26
+  medicine: 33
+  nature: 27
+  religion: 25
+  society: 23
+speedFeet: 25
+maximumHitPoints: 200
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+startingItems:
+- key: expanded-healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: expanded-healers-toolkit
+  placement:
+    kind: stowed
+resistances:
+- type: poison
+  value: 15
+strikes:
+- key: staff
+  attackModifier: 25
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: vitality
+    damage:
+      count: 4
+      sides: 8
+  traits:
+  - two-hand: d8
+- key: fist
+  attackModifier: 24
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: vitality
+    damage:
+      count: 4
+      sides: 8
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: physician-doctors-hand
+- kind: feature
+  value: peerless-healer-medical-specialist
+- kind: feature
+  value: peerless-healer-rituals-8th
+- kind: feature
+  value: peerless-healer-community-healer
+- kind: action
+  value: peerless-healer-healing-echo
+- kind: feature
+  value: peerless-healer-healing-hands
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 37
+  attack: 29
+  cantripRank: 5
+  slots:
+  - rank: 8
+    count: 3
+  - rank: 7
+    count: 4
+  - rank: 6
+    count: 4
+  - rank: 5
+    count: 4
+  - rank: 4
+    count: 4
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 8
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 8
+  - spell:
+      packId: orc-player-core
+      id: moment-of-renewal
+    rank: 8
+  - spell:
+      packId: orc-player-core
+      id: breath-of-life
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: regenerate
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: vital-beacon
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: field-of-life
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: sound-body
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: sure-footing
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: creation
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: resist-energy
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: safe-passage
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: everlight
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: share-life
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: water-breathing
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: air-bubble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-cuisine
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+presentation:
+  name: Peerless Healer
+  slug: peerless-healer
+  description: |-
+    **Saves** +2 status vs. poison and disease
+
+    **Items** +1 resilient breastplate, +1 striking greater staff of healing

@@ -1,0 +1,74 @@
+# generated
+# NPC Core p. 109. Printed statistics; what no member carries is in the description as the printed line.
+id: mayor
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 1
+  intelligence: 1
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 9
+  armorClass: 14
+  fortitude: 6
+  reflex: 3
+  will: 14
+  deception: 15
+  diplomacy: 15
+  intimidation: 15
+  society: 13
+  lore:
+  - subject: Guild
+    value: 11
+speedFeet: 25
+maximumHitPoints: 16
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: decorative-sword-of-station
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: decorative-sword-of-station
+  weapon: decorative-sword-of-station
+  attackModifier: 6
+  damageModifier: 0
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: mayor-political-specialist
+- kind: feature
+  value: mayor-pulse-of-the-electorate
+- kind: action
+  value: mayor-but-will-it-lose-me-votes
+presentation:
+  name: Mayor
+  slug: mayor
+  description: |-
+    **Languages** up to 2 additional languages spoken in their settlement
+
+    **Items** decorative sword of station (functions as shortsword)
+
+    **Melee** [one-action] decorative sword of station +6 (agile, finesse, versatile S), **Damage** 1d6 piercing

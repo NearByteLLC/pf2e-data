@@ -1,0 +1,84 @@
+# generated
+# NPC Core p. 13. Printed statistics; what no member carries is in the description as the printed line.
+id: courtesan
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: -1
+  dexterity: 3
+  constitution: 0
+  intelligence: 2
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 9
+  armorClass: 17
+  fortitude: 6
+  reflex: 7
+  will: 11
+  deception: 12
+  diplomacy: 12
+  performance: 13
+  society: 10
+  lore:
+  - subject: Art
+    value: 12
+speedFeet: 25
+maximumHitPoints: 25
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: sword-cane
+  definition:
+    packId: orc-player-core
+    id: sword-cane
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: sword-cane
+  weapon: sword-cane
+  attackModifier: 9
+  damageModifier: 3
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: courtesan-group-impression
+- kind: feature
+  value: courtesan-social-specialist
+- kind: feature
+  value: courtesan-beguiling-presence
+- kind: action
+  value: courtesan-cutting-remarks
+- kind: action
+  value: courtesan-words-of-encouragement
+presentation:
+  name: Courtesan
+  slug: courtesan
+  description: |-
+    **Languages** two additional languages
+
+    **Perception** +13 to Sense Motive
+
+    **Items** flute (or other handheld musical instrument), jewelry (worth 5 gp)

@@ -1,0 +1,91 @@
+# generated
+# NPC Core p. 71. Printed statistics; what no member carries is in the description as the printed line.
+id: vermin-catcher
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 4
+  intelligence: 1
+  wisdom: 0
+  charisma: -2
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 10
+  reflex: 8
+  will: 6
+  athletics: 9
+  nature: 6
+  stealth: 8
+  survival: 6
+  lore:
+  - subject: Vermin
+    value: 9
+speedFeet: 25
+maximumHitPoints: 35
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: arsenic
+  definition:
+    packId: orc-player-core-2
+    id: arsenic
+  placement:
+    kind: stowed
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: club
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: club-ranged
+  attackModifier: 8
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - thrown
+grants:
+- kind: action
+  value: vermin-catcher-giant-rat-trap
+- kind: feature
+  value: sneak-attack-1d6
+presentation:
+  name: Vermin Catcher
+  slug: vermin-catcher
+  description: |-
+    **Items** rat traps (4)

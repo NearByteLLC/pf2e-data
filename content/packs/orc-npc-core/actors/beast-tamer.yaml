@@ -1,0 +1,138 @@
+# generated
+# NPC Core p. 128. Printed statistics; what no member carries is in the description as the printed line.
+id: beast-tamer
+level: 4
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 2
+  intelligence: 0
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 12
+  armorClass: 20
+  fortitude: 10
+  reflex: 7
+  will: 12
+  athletics: 8
+  diplomacy: 8
+  intimidation: 8
+  nature: 12
+  performance: 8
+  survival: 10
+  lore:
+  - subject: Circus
+    value: 6
+speedFeet: 25
+maximumHitPoints: 55
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: druid-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: whip
+  definition:
+    packId: orc-player-core
+    id: whip
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - unarmed
+- key: whip
+  weapon: whip
+  attackModifier: 12
+  damageModifier: 6
+grants:
+- kind: feature
+  value: beast-tamer-wild-empathy
+- kind: action
+  value: beast-tamer-animal-trick
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 22
+  attack: 13
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: animal-form
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: jump
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-body
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+- key: druid-order
+  tradition: primal
+  type: focus
+  dc: 22
+  rank: 1
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal-animal
+presentation:
+  name: Beast Tamer
+  slug: beast-tamer
+  description: |-
+    **Items** animal claw necklace (primal symbol), rope (50 feet)

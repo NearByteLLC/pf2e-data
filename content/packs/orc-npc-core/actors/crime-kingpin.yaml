@@ -1,0 +1,116 @@
+# generated
+# NPC Core p. 24. Printed statistics; what no member carries is in the description as the printed line.
+id: crime-kingpin
+level: 12
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 3
+  intelligence: 2
+  wisdom: 2
+  charisma: 6
+statistics:
+  perception: 22
+  armorClass: 32
+  fortitude: 23
+  reflex: 23
+  will: 22
+  athletics: 25
+  deception: 24
+  diplomacy: 22
+  intimidation: 28
+  society: 24
+  stealth: 23
+  thievery: 24
+  lore:
+  - subject: Underworld
+    value: 24
+speedFeet: 25
+maximumHitPoints: 250
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: potion-of-flying
+  definition:
+    packId: orc-gm-core
+    id: potion-of-flying
+  placement:
+    kind: stowed
+- key: moderate-healing-potion
+  definition:
+    packId: orc-gm-core
+    id: moderate-healing-potion
+  placement:
+    kind: stowed
+- key: moderate-healing-potion-2
+  definition:
+    packId: orc-gm-core
+    id: moderate-healing-potion
+  placement:
+    kind: stowed
+strikes:
+- key: rapier
+  attackModifier: 26
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  - magical
+- key: fist
+  attackModifier: 26
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hand-crossbow
+  attackModifier: 26
+  rangeIncrementFeet: 60
+  reload: 1
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: crime-kingpin-kingpins-presence
+- kind: feature
+  value: crime-kingpin-deny-advantage
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: crime-kingpin-youll-pay-for-that
+- kind: action
+  value: crime-kingpin-fencing-brawl
+- kind: action
+  value: crime-kingpin-kick-away
+- kind: action
+  value: crime-kingpin-kingpins-command
+- kind: feature
+  value: sneak-attack-3d6
+presentation:
+  name: Crime Kingpin
+  slug: crime-kingpin
+  description: |-
+    **Perception** +24 to Sense Motive
+
+    **Items** +1 striking hand crossbow (10 bolts), +1 leather armor, +1 striking rapier
+
+    **Ranged** [one-action] *hand crossbow* +26 (magical, range increment 60 feet, reload 1), **Damage** 2d6+8 piercing

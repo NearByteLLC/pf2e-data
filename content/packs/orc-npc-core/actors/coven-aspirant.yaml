@@ -1,0 +1,158 @@
+# generated
+# NPC Core p. 97. Printed statistics; what no member carries is in the description as the printed line.
+id: coven-aspirant
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 1
+  intelligence: 4
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 15
+  fortitude: 7
+  reflex: 7
+  will: 9
+  deception: 7
+  intimidation: 5
+  medicine: 5
+  occultism: 8
+  stealth: 7
+  survival: 5
+speedFeet: 25
+maximumHitPoints: 35
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dart
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dart-2
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-3
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-4
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 8
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - unarmed
+- key: dart
+  weapon: dart
+  attackModifier: 7
+  damageModifier: 4
+grants:
+- kind: feature
+  value: coven-aspirant-shared-confidence
+- kind: action
+  value: coven-aspirant-forge-pact
+spellcasting:
+- key: occult-prepared
+  tradition: occult
+  type: prepared
+  dc: 18
+  attack: 10
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ill-omen
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: witch-hex
+  tradition: occult
+  type: focus
+  dc: 18
+  rank: 1
+  cantripRank: 1
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: needle-of-vengeance
+  - spell:
+      packId: orc-player-core
+      id: shroud-of-night
+presentation:
+  name: Coven Aspirant
+  slug: coven-aspirant
+  description: |-
+    **Items** cauldron

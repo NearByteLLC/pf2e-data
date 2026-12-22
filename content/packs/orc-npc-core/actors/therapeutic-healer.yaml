@@ -1,0 +1,182 @@
+# generated
+# NPC Core p. 63. Printed statistics; what no member carries is in the description as the printed line.
+id: therapeutic-healer
+level: 7
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 0
+  intelligence: 3
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 15
+  reflex: 12
+  will: 18
+  diplomacy: 17
+  medicine: 17
+  occultism: 16
+  performance: 15
+  society: 14
+speedFeet: 25
+maximumHitPoints: 110
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: chain-shirt
+  definition:
+    packId: orc-player-core
+    id: chain-shirt
+  placement:
+    kind: worn
+- key: expanded-healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: expanded-healers-toolkit
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: stowed
+resistances:
+- type: mental
+  value: 5
+strikes:
+- key: staff
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - two-hand: d8
+- key: fist
+  attackModifier: 13
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: physician-doctors-hand
+- kind: feature
+  value: therapeutic-healer-emotionally-invested
+- kind: feature
+  value: therapeutic-healer-therapeutic-care
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 25
+  attack: 17
+  cantripRank: 4
+  slots:
+  - rank: 4
+    count: 3
+  - rank: 3
+    count: 3
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: veil-of-privacy
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: status
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: translate
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: protection
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+- key: bard-composition
+  tradition: occult
+  type: focus
+  dc: 25
+  rank: 4
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: hymn-of-healing-spell
+presentation:
+  name: Therapeutic Healer
+  slug: therapeutic-healer
+  description: |-
+    **Languages** two additional humanoid languages
+
+    **Perception** +16 to Sense Motive

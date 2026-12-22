@@ -1,0 +1,107 @@
+# generated
+# NPC Core p. 18. Printed statistics; what no member carries is in the description as the printed line.
+id: bandit
+level: 2
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 19
+  fortitude: 7
+  reflex: 9
+  will: 6
+  athletics: 6
+  deception: 5
+  intimidation: 6
+  stealth: 8
+  survival: 6
+  thievery: 8
+  lore:
+  - subject: Forest
+    value: 4
+speedFeet: 25
+maximumHitPoints: 30
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: machete
+  definition:
+    packId: orc-npc-core
+    id: machete
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: machete
+  weapon: machete
+  attackModifier: 9
+  damageModifier: 5
+- key: dagger
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 5
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - unarmed
+- key: sling
+  weapon: sling
+  attackModifier: 9
+  damageModifier: 3
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 5
+grants:
+- kind: feature
+  value: bandit-bandits-ambush
+- kind: feature
+  value: bandit-dread-striker
+- kind: feature
+  value: bandit-forest-passage
+presentation:
+  name: Bandit
+  slug: bandit

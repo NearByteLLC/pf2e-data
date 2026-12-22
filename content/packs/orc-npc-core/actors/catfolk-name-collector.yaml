@@ -1,0 +1,132 @@
+# generated
+# NPC Core p. 172. Printed statistics; what no member carries is in the description as the printed line.
+id: catfolk-name-collector
+level: 6
+traits:
+- catfolk
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 1
+  intelligence: 2
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 13
+  armorClass: 24
+  fortitude: 11
+  reflex: 14
+  will: 13
+  occultism: 12
+  performance: 14
+  society: 12
+  lore:
+  - subject: Catfolk
+    value: 15
+speedFeet: 25
+maximumHitPoints: 70
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: spiritsense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: catfolk-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: sickle
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - magical
+  - trip
+- key: claw
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: catfolk-name-collector-spiritsense
+- kind: action
+  value: catfolk-name-collector-name-the-worthy
+spellcasting:
+- key: occult-prepared
+  tradition: occult
+  type: prepared
+  dc: 24
+  attack: 16
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: illusory-creature
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: spirit-link
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+presentation:
+  name: Catfolk Name Collector
+  slug: catfolk-name-collector
+  description: |-
+    **Items** +1 sickle, scroll of command, scroll of protection

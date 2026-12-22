@@ -1,0 +1,104 @@
+# generated
+# NPC Core p. 173. Printed statistics; what no member carries is in the description as the printed line.
+id: lucky-courser
+level: 8
+traits:
+- catfolk
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 3
+  intelligence: 1
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 18
+  armorClass: 27
+  fortitude: 17
+  reflex: 18
+  will: 14
+  acrobatics: 16
+  athletics: 14
+  deception: 14
+  nature: 16
+  stealth: 18
+  survival: 16
+speedFeet: 25
+maximumHitPoints: 140
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: catfolk-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: whip
+  attackModifier: 20
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - disarm
+  - finesse
+  - trip
+- key: claw
+  attackModifier: 19
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: arbalest
+  attackModifier: 20
+  rangeIncrementFeet: 110
+  reload: 1
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - backstabber
+  - magical
+grants:
+- kind: action
+  value: lucky-courser-warning-ears
+- kind: action
+  value: lucky-courser-guide-to-fortune
+- kind: feature
+  value: lucky-courser-elusive-hunter
+- kind: action
+  value: lucky-courser-feline-skirmish
+- kind: action
+  value: lucky-courser-head-shot
+presentation:
+  name: Lucky Courser
+  slug: lucky-courser
+  description: |-
+    **Skills** Lore about a magical creature type (such as Demon Lore or Kaiju Lore) +16
+
+    **Items** +1 striking arbalest (20 cold iron bolts, 20 dawnsilver bolts), +1 whip
+
+    **Ranged** [one-action] *arbalest* +20 (backstabber, magical, range increment 110 feet, reload 1), **Damage** 2d10+6 piercing

@@ -1,0 +1,45 @@
+# NPC Core p. 50. A firearm from the weapons table, with the firearm critical specialization the page prints. Not declared: the firearm
+# traits (concussive), which are carried as labels and described in the text.
+id: flintlock-pistol
+category: weapon
+level: 0
+price:
+  gold: 4
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 40
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+traits:
+- fatal: d8
+labels:
+- uncommon
+- concussive
+presentation:
+  name: Flintlock Pistol
+  slug: flintlock-pistol
+  description: |-
+    **Concussive** When determining a creature’s resistance or immunity to damage from this weapon, use the weaker of the target’s resistance or immunity to piercing or to bludgeoning. Resistance or immunity to all physical damage, or all damage, applies as normal.

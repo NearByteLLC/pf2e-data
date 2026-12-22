@@ -1,0 +1,106 @@
+# generated
+# NPC Core p. 134. Printed statistics; what no member carries is in the description as the printed line.
+id: skin-shifter
+level: 8
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 0
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 15
+  reflex: 14
+  will: 16
+  acrobatics: 12
+  athletics: 14
+  diplomacy: 13
+  intimidation: 11
+  nature: 18
+  stealth: 12
+  survival: 18
+speedFeet: 25
+maximumHitPoints: 140
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: druid-language
+startingItems:
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: spiked-gauntlet
+  definition:
+    packId: orc-player-core
+    id: spiked-gauntlet
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: spiked-gauntlet
+  weapon: spiked-gauntlet
+  attackModifier: 18
+  damageModifier: 10
+- key: longbow
+  attackModifier: 17
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - deadly: d10
+  - magical
+grants:
+- kind: feature
+  value: pack-leader-animal-empathy
+- kind: action
+  value: skin-shifter-gift-of-the-wild-spirits
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 26
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: gouging-claw
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+presentation:
+  name: Skin Shifter
+  slug: skin-shifter
+  description: |-
+    **Perception** +18 in animal form
+
+    **Skills** Acrobatics +12 (+16 in animal form)
+
+    **Skills** Athletics +14 (+18 in animal form or –4 in pest form)
+
+    **Skills** Intimidation +11 (+15 in animal form)
+
+    **Skills** Stealth +12 (+16 in animal form)
+
+    **AC** 26 in animal form
+
+    **Items** +1 striking longbow (20 arrows)
+
+    **Ranged** [one-action] *longbow* +17 (deadly d10, magical, range increment 100 feet, reload 0, volley 30 feet), **Damage** 2d8+6 piercing

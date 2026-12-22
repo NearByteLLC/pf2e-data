@@ -91,12 +91,18 @@ no pack and no export, and licenses nothing.
   stat block refers to it.
 - The engine reads slots. A slot a pack uses is a `settingSlots` definition: its `id` and `kind` are the
   entry’s in `setting-terms.yaml`, and its presentation name is the entry’s fallback phrase. A description
-  that needs the name declares the slot under an alias in `presentation.slots` and writes `{{slot:<alias>}}`
+  or a name that needs it declares the slot under an alias in `presentation.slots` and writes `{{slot:<alias>}}`
   where the name goes (or `{{slot:<alias>.<form>}}` for a declared form); a session fills it from the game’s
   binding, and the fallback reads when a game supplies none. A prerequisite on a slot is a `settingTie`
   requirement, and access through one is a slot entry in `access`. Bindings belong to a game pack, never to
-  a pack here. The export refuses an alias no description uses, a placeholder with no alias, and a slot that
+  a pack here. The export refuses an alias no name or description uses, a placeholder with no alias, and a slot that
   `setting-terms.yaml` does not list with the same kind and fallback.
+- **A definition's own name follows the same rule** (owner's rule, 2026-12-22). A creature, feat, action, or item whose
+  printed name holds a setting name keeps the rest of the name and puts the slot where the setting name was:
+  `name: 'Priest of {{slot:sunDeity}}'`, or a form such as `{{slot:knightlyOrder.adjective}} Cavalry Brigade`. Do not
+  replace the setting name with a generic word in the name: the scan accepts that, and a game can then never put its own
+  name there. The `id` and `slug` cannot hold a placeholder, so they take the generic words (`priest-of-the-sun`). A
+  name the book coins for a rule and not for a setting element is not slotted; it is held or renamed as the owner clears it.
 - A deity that a carried entry names takes a slot of kind `deity` (owner's rule, 2026-12-12), as a place or an
   organization does, so a game can put a deity of its own where the name was. Only a deity a carried entry names is
   listed: the publisher's setting has far more than a game needs, and the rest stay in `reserved-terms.txt`. A
@@ -223,6 +229,7 @@ Before considering a change complete:
 - [ ] The pack's provenance manifest is current: pages reviewed, exclusions, and counts
 - [ ] Reserved names met while reading the source are added to `eng/reserved-terms.txt`, or to
       `eng/setting-terms.yaml` with a slot when a stat block refers to them
+- [ ] No setting name was replaced by a generic word where a slot belongs, in descriptions and in names
 - [ ] No Reserved Material: no deities, setting lore, proper nouns, artwork, or prose from outside a
       stat block
 - [ ] Stat-block text checked against the printed block and the book's current errata

@@ -1,0 +1,93 @@
+# generated
+# NPC Core p. 88. Printed statistics; what no member carries is in the description as the printed line.
+id: combat-engineer
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 1
+  intelligence: 4
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 15
+  fortitude: 8
+  reflex: 5
+  will: 7
+  athletics: 8
+  crafting: 13
+  lore:
+  - subject: Engineering
+    value: 15
+  - subject: Warfare
+    value: 13
+speedFeet: 25
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: entrenching-tool
+  definition:
+    packId: orc-player-core
+    id: pick
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: heavy-crossbow
+  definition:
+    packId: orc-player-core
+    id: heavy-crossbow
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: entrenching-tool
+  weapon: entrenching-tool
+  attackModifier: 8
+  damageModifier: 3
+- key: fist
+  attackModifier: 8
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - unarmed
+- key: heavy-crossbow
+  weapon: heavy-crossbow
+  attackModifier: 7
+  damageModifier: 0
+grants:
+- kind: feature
+  value: combat-engineer-logistics-specialist
+- kind: feature
+  value: combat-engineer-fortify
+- kind: action
+  value: combat-engineer-improvised-barricade
+presentation:
+  name: Combat Engineer
+  slug: combat-engineer
+  description: |-
+    **Items** entrenching tool (functions as a pick)
+
+    **Melee** [one-action] entrenching tool +8 (fatal d10), **Damage** 1d6+3 piercing

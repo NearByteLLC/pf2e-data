@@ -1,0 +1,102 @@
+# generated
+# NPC Core p. 182. Printed statistics; what no member carries is in the description as the printed line.
+id: bleachling-survivor
+level: 2
+size: small
+traits:
+- uncommon
+- gnome
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 1
+  constitution: 3
+  intelligence: 1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 5
+  reflex: 8
+  will: 12
+  intimidation: 7
+  medicine: 8
+  occultism: 7
+  survival: 8
+speedFeet: 25
+maximumHitPoints: 34
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- packId: orc-player-core
+  id: gnomish
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: longbow
+  definition:
+    packId: orc-player-core
+    id: longbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 1
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: longbow
+  weapon: longbow
+  attackModifier: 9
+  damageModifier: 0
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 1
+grants:
+- kind: feature
+  value: bleachling-survivor-unflappable
+- kind: action
+  value: bleachling-survivor-flinch-back
+- kind: feature
+  value: sneak-attack-1d6
+presentation:
+  name: Bleachling Survivor
+  slug: bleachling-survivor

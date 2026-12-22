@@ -1,0 +1,27 @@
+# generated
+# NPC Core p. 91. Phalanx Formation: the area at full strength, the damage, and the basic save are declared; the smaller area once
+# the troop has lost segments is left to the host.
+id: phalanx-formation-hurl-javelins
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: burst
+  sizeFeet: 10
+rangeFeet: 30
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 21
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 2
+      sides: 6
+      flat: 5
+presentation:
+  name: Hurl Javelins
+  slug: phalanx-formation-hurl-javelins
+  description: |-
+    The troop’s members throw a volley of spears. Each creature in a 10-foot burst within 30 feet of the troop takes 2d6+5 piercing damage with a DC 21 basic Reflex save. When the phalanx formation is reduced to 2 or fewer segments, this area decreases to a 5-foot burst.

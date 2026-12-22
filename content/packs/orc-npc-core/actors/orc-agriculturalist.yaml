@@ -1,0 +1,111 @@
+# generated
+# NPC Core p. 206. Printed statistics; what no member carries is in the description as the printed line.
+id: orc-agriculturalist
+level: 1
+traits:
+- humanoid
+- orc
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 2
+  intelligence: 0
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 14
+  fortitude: 9
+  reflex: 6
+  will: 7
+  athletics: 5
+  crafting: 3
+  nature: 11
+  survival: 7
+  lore:
+  - subject: Farming
+    value: 13
+speedFeet: 25
+maximumHitPoints: 25
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: orcish
+startingItems:
+- key: blowgun
+  definition:
+    packId: orc-player-core
+    id: blowgun
+  placement:
+    kind: stowed
+- key: sickle
+  definition:
+    packId: orc-player-core
+    id: sickle
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: blowgun-darts
+  definition:
+    packId: orc-player-core
+    id: blowgun-darts
+  placement:
+    kind: stowed
+- key: blowgun-darts-2
+  definition:
+    packId: orc-player-core
+    id: blowgun-darts
+  placement:
+    kind: stowed
+strikes:
+- key: pitchfork
+  attackModifier: 7
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 2
+- key: sickle
+  weapon: sickle
+  attackModifier: 7
+  damageModifier: 2
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - unarmed
+- key: blowgun
+  attackModifier: 6
+  rangeIncrementFeet: 20
+  reload: 1
+  traits:
+  - agile
+  damage:
+    flat: 1
+  damageType: piercing
+  damageModifier: 0
+  damageCategory: nonlethal
+grants:
+- kind: feature
+  value: orc-agriculturalist-farming-specialist
+- kind: action
+  value: orc-agriculturalist-herbal-poison
+- kind: action
+  value: orc-agriculturalist-poison-detector
+presentation:
+  name: Orc Agriculturalist
+  slug: orc-agriculturalist
+  description: |-
+    **Items** pitchfork (as longspear), poisonous herb (5)

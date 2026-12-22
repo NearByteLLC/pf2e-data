@@ -1,0 +1,75 @@
+# generated
+# NPC Core p. 196. Printed statistics; what no member carries is in the description as the printed line.
+id: bone-scavenger
+level: 0
+size: small
+traits:
+- humanoid
+- kholo
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 1
+  intelligence: -1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 3
+  reflex: 6
+  will: 3
+  acrobatics: 5
+  athletics: 2
+  deception: 4
+  stealth: 6
+  survival: 4
+speedFeet: 25
+maximumHitPoints: 16
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: kholo-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 6
+  damageModifier: 2
+- key: jaws
+  attackModifier: 5
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 6
+  damageModifier: 2
+grants:
+- kind: action
+  value: bone-scavenger-bone-armor
+- kind: feature
+  value: bone-scavenger-rugged-travel
+presentation:
+  name: Bone Scavenger
+  slug: bone-scavenger

@@ -1,0 +1,207 @@
+# generated
+# NPC Core p. 135. Printed statistics; what no member carries is in the description as the printed line.
+id: tree-singer
+level: 13
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 1
+  intelligence: 2
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 22
+  armorClass: 32
+  fortitude: 23
+  reflex: 21
+  will: 25
+  athletics: 23
+  diplomacy: 25
+  intimidation: 23
+  nature: 26
+  performance: 27
+  survival: 22
+speedFeet: 25
+maximumHitPoints: 220
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: druid-language
+strikes:
+- key: longspear
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: sonic
+    damage:
+      count: 2
+      sides: 10
+  traits:
+  - magical
+- key: fist
+  attackModifier: 23
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: sonic
+    damage:
+      count: 2
+      sides: 10
+  traits:
+  - agile
+  - unarmed
+- key: composite-longbow
+  attackModifier: 23
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  extraDamage:
+  - damageType: sonic
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: action
+  value: tree-singer-bloodthirsty-plants
+- kind: feature
+  value: druid-initiate-plant-empathy
+- kind: action
+  value: tree-singer-verdant-aria
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 33
+  attack: 25
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: regenerate
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: tree-of-seasons
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: plant-form
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: tangling-creepers
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: wall-of-thorns
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: elemental-form
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: plant-form
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: oaken-resilience
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: resist-energy
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: vapor-form
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: one-with-plants
+    rank: 2
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+- key: druid-order
+  tradition: primal
+  type: focus
+  dc: 33
+  rank: 7
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cornucopia
+presentation:
+  name: Tree Singer
+  slug: tree-singer
+  description: |-
+    **Items** +1 resilient leather armor, +1 striking longspear, +1 striking composite longbow
+
+    **Ranged** [one-action] *composite longbow* +23 (deadly d10, magical, propulsive, range increment 100 feet, reload 0, volley 30 feet), **Damage** 2d8+8 piercing plus 1d10 sonic
+
+    **Primal Prepared Spells** *elemental form* (wood only)

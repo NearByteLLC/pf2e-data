@@ -1,0 +1,73 @@
+# generated
+# NPC Core p. 40. Printed statistics; what no member carries is in the description as the printed line.
+id: urchin
+level: -1
+size: small
+traits:
+- human
+- humanoid
+attributes:
+  strength: -1
+  dexterity: 3
+  constitution: 0
+  intelligence: 1
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 3
+  armorClass: 15
+  fortitude: 2
+  reflex: 7
+  will: 3
+  acrobatics: 5
+  deception: 4
+  society: 3
+  stealth: 5
+  survival: 3
+  thievery: 7
+speedFeet: 25
+maximumHitPoints: 8
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: shiv
+  attackModifier: 5
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: -1
+  traits:
+  - agile
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: -1
+  traits:
+  - agile
+  - unarmed
+- key: rock
+  attackModifier: 5
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: -1
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: urchin-collaborative-thievery
+- kind: feature
+  value: urchin-pickpocket
+presentation:
+  name: Urchin
+  slug: urchin
+  description: |-
+    **Items** shiv

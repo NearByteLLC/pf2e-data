@@ -1,0 +1,54 @@
+# generated
+# NPC Core p. 219. Printed statistics; what no member carries is in the description as the printed line.
+id: experienced-hound
+level: 7
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 5
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 24
+  fortitude: 15
+  reflex: 14
+  will: 12
+  acrobatics: 15
+  athletics: 17
+  stealth: 15
+  survival: 12
+speedFeet: 35
+maximumHitPoints: 115
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: jaws
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: action
+  value: experienced-hound-drag
+- kind: feature
+  value: experienced-hound-humane-bite
+- kind: feature
+  value: experienced-hound-pack-attack
+- kind: action
+  value: knockdown
+presentation:
+  name: Experienced Hound
+  slug: experienced-hound

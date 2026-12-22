@@ -1,0 +1,176 @@
+# generated
+# NPC Core p. 154. Printed statistics; what no member carries is in the description as the printed line.
+id: propagandist
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 1
+  intelligence: 1
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 10
+  armorClass: 17
+  fortitude: 6
+  reflex: 9
+  will: 12
+  diplomacy: 11
+  performance: 10
+  society: 10
+  lore:
+  - subject: Legal
+    value: 8
+speedFeet: 25
+maximumHitPoints: 40
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-3
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 9
+  damageModifier: 4
+- key: dagger
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 4
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 4
+grants:
+- kind: feature
+  value: propagandist-nuanced-spin
+- kind: action
+  value: propagandist-no-hard-feelings
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 21
+  attack: 13
+  cantripRank: 2
+  slots:
+  - rank: 2
+    count: 2
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: blistering-invective
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+  - spell:
+      packId: orc-player-core-2
+      id: concordant-choir
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+  - spell:
+      packId: orc-player-core-2
+      id: bullhorn
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core-2
+      id: haunting-hymn
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: summon-instrument
+    rank: 0
+- key: bard-composition
+  tradition: occult
+  type: focus
+  dc: 21
+  rank: 2
+  cantripRank: 2
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: hymn-of-healing-spell
+  - spell:
+      packId: orc-player-core
+      id: lingering-composition-spell
+  - spell:
+      packId: orc-player-core
+      id: courageous-anthem
+  - spell:
+      packId: orc-player-core
+      id: rallying-anthem-spell
+presentation:
+  name: Propagandist
+  slug: propagandist
+  description: |-
+    **Perception** +12 to Sense Motive
+
+    **Items** lute

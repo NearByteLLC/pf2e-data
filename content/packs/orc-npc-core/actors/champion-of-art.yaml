@@ -1,0 +1,120 @@
+# generated
+# NPC Core p. 33. Printed statistics; what no member carries is in the description as the printed line.
+id: champion-of-art
+level: 7
+traits:
+- holy
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 2
+  intelligence: 1
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 15
+  reflex: 12
+  will: 15
+  athletics: 17
+  diplomacy: 16
+  performance: 14
+  religion: 15
+  society: 12
+speedFeet: 20
+maximumHitPoints: 120
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: half-plate
+  definition:
+    packId: orc-player-core
+    id: half-plate
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: glaive
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  extraDamage:
+  - damageType: vitality
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  traits:
+  - deadly: d8
+  - forceful
+  - magical
+- key: fist
+  attackModifier: 17
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 14
+  damageModifier: 6
+grants:
+- kind: feature
+  value: champion-of-art-champions-aura
+- kind: feature
+  value: champion-of-art-champions-courage
+- kind: action
+  value: champion-of-art-liberating-step
+- kind: feature
+  value: champion-of-art-blessed-weapon
+- kind: action
+  value: champion-of-art-smite
+spellcasting:
+- key: champion-devotion
+  tradition: divine
+  type: focus
+  dc: 22
+  rank: 4
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: lay-on-hands
+  - spell:
+      packId: orc-player-core
+      id: protectors-sacrifice
+presentation:
+  name: Champion of {{slot:artDeity}}
+  slug: champion-of-art
+  slots:
+    artDeity:
+      id: art-deity
+  description: |-
+    **Items** +1 glaive, religious symbol of {{slot:artDeity}}

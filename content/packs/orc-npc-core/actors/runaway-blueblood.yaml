@@ -1,0 +1,92 @@
+# generated
+# NPC Core p. 77. Printed statistics; what no member carries is in the description as the printed line.
+id: runaway-blueblood
+level: 3
+traits:
+- uncommon
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 0
+  intelligence: 2
+  wisdom: 0
+  charisma: 4
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 7
+  reflex: 10
+  will: 9
+  deception: 9
+  diplomacy: 9
+  society: 11
+  lore:
+  - subject: Genealogy
+    value: 9
+speedFeet: 25
+maximumHitPoints: 45
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dueling-pistol
+  definition:
+    packId: orc-npc-core
+    id: dueling-pistol
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: firearm-rounds
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 10
+  damageModifier: 5
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dueling-pistol
+  weapon: dueling-pistol
+  attackModifier: 10
+  damageModifier: 4
+grants:
+- kind: action
+  value: runaway-blueblood-courageous-retreat
+- kind: feature
+  value: sneak-attack-1d6
+presentation:
+  name: Runaway Blueblood
+  slug: runaway-blueblood
+  description: |-
+    **Items** signet ring

@@ -1,0 +1,105 @@
+# generated
+# NPC Core p. 121. Printed statistics; what no member carries is in the description as the printed line.
+id: grand-inquisitor
+level: 15
+traits:
+- human
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 2
+  intelligence: 3
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 28
+  armorClass: 38
+  fortitude: 26
+  reflex: 20
+  will: 28
+  athletics: 25
+  deception: 27
+  diplomacy: 30
+  intimidation: 30
+  society: 28
+speedFeet: 25
+maximumHitPoints: 215
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: scimitar
+  attackModifier: 30
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - forceful
+  - magical
+  - sweep
+- key: starknife
+  attackModifier: 30
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - agile
+  - deadly: d6
+  - magical
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 30
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 15
+  traits:
+  - agile
+  - unarmed
+- key: starknife-ranged
+  attackModifier: 27
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - agile
+  - deadly: d6
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: grand-inquisitor-searching-gaze
+- kind: feature
+  value: grand-inquisitor-symbol-of-loyalty
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: grand-inquisitor-condemn
+- kind: action
+  value: grand-inquisitor-i-am-the-law
+- kind: feature
+  value: grand-inquisitor-twisting-fear
+presentation:
+  name: Grand Inquisitor
+  slug: grand-inquisitor
+  description: |-
+    **Perception** +31 to Sense Motive
+
+    **Ref** +23 vs. damaging effects
+
+    **Items** +2 resilient full plate, +2 striking scimitar, +2 striking starknife
+
+    **Reactive Strike** [reaction] If the grand inquisitor’s attack hits and this reaction was triggered by a frightened creature, the triggering action is disrupted.

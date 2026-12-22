@@ -1,0 +1,158 @@
+# generated
+# NPC Core p. 119. Printed statistics; what no member carries is in the description as the printed line.
+id: infernal-registrar
+level: 10
+traits:
+- rare
+- human
+- humanoid
+- unholy
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 2
+  intelligence: 5
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 19
+  armorClass: 27
+  fortitude: 19
+  reflex: 16
+  will: 33
+  deception: 22
+  diplomacy: 33
+  religion: 30
+  society: 33
+  lore:
+  - subject: Legal
+    value: 33
+  - subject: Scribe
+    value: 30
+speedFeet: 25
+maximumHitPoints: 180
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+resistances:
+- type: fire
+  value: 10
+strikes:
+- key: staff-of-office
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - two-hand: d8
+- key: fist
+  attackModifier: 18
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: infernal-registrar-contract-specialist
+- kind: feature
+  value: infernal-registrar-death-is-a-promotion
+- kind: feature
+  value: infernal-registrar-friends-in-low-places
+- kind: feature
+  value: infernal-registrar-technically-correct
+- kind: action
+  value: infernal-registrar-a-favor-for-a-favor
+- kind: action
+  value: infernal-registrar-request-document
+- kind: feature
+  value: saves-vs-fear-circumstance-2
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  attack: 21
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: banishment
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-scrying
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: chilling-darkness
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translate
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+presentation:
+  name: Infernal Registrar
+  slug: infernal-registrar
+  description: |-
+    **Perception** +33 to Sense Motive
+
+    **Items** staff of office (functions as +1 flaming striking staff)

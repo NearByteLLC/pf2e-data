@@ -1,0 +1,79 @@
+# generated
+# NPC Core p. 12. Printed statistics; what no member carries is in the description as the printed line.
+id: envoy
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 0
+  intelligence: 4
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 7
+  armorClass: 13
+  fortitude: 2
+  reflex: 3
+  will: 11
+  deception: 13
+  diplomacy: 15
+  intimidation: 7
+  society: 15
+speedFeet: 25
+maximumHitPoints: 12
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 5
+  damageModifier: 2
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 5
+  damageModifier: 2
+grants:
+- kind: feature
+  value: envoy-diplomatic-specialist
+- kind: action
+  value: envoy-diplomatic-immunity
+presentation:
+  name: Envoy
+  slug: envoy
+  description: |-
+    **Languages** two additional languages
+
+    **Perception** +13 to Sense Motive
+
+    **Items** letter of diplomatic status, signet ring

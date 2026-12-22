@@ -1,0 +1,324 @@
+# generated
+# NPC Core p. 105. Printed statistics; what no member carries is in the description as the printed line.
+id: enchanting-ritualist
+level: 18
+traits:
+- uncommon
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 1
+  intelligence: 6
+  wisdom: 6
+  charisma: 8
+statistics:
+  perception: 31
+  armorClass: 40
+  fortitude: 27
+  reflex: 28
+  will: 33
+  arcana: 34
+  diplomacy: 31
+  deception: 35
+  nature: 34
+  occultism: 36
+  religion: 34
+speedFeet: 25
+maximumHitPoints: 320
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: greater-bands-of-force
+  definition:
+    packId: orc-gm-core
+    id: greater-bands-of-force
+  placement:
+    kind: worn
+    slot: armbands
+resistances:
+- type: mental
+  value: 20
+strikes:
+- key: club
+  attackModifier: 30
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - magical
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - enchanting-ritualist-fools-feast
+- key: fist
+  attackModifier: 28
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+  - unarmed
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - enchanting-ritualist-fools-feast
+- key: enchanting-wisps
+  attackModifier: 30
+  effectTraits:
+  - mental
+  rangeIncrementFeet: 100
+  damage:
+    count: 9
+    sides: 6
+  damageType: mental
+  damageModifier: 0
+  traits:
+  - magical
+  riders:
+  - enchanting-ritualist-fools-feast
+- key: club-ranged
+  attackModifier: 28
+  rangeIncrementFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - magical
+  - thrown
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - enchanting-ritualist-fools-feast
+grants:
+- kind: feature
+  value: enchanting-ritualist-aura-of-contentment
+- kind: action
+  value: enchanting-ritualist-fools-feast
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 42
+  attack: 34
+  cantripRank: 9
+  slots:
+  - rank: 9
+    count: 4
+  - rank: 8
+    count: 4
+  - rank: 7
+    count: 4
+  - rank: 6
+    count: 4
+  - rank: 5
+    count: 4
+  - rank: 4
+    count: 4
+  - rank: 3
+    count: 4
+  - rank: 2
+    count: 4
+  - rank: 1
+    count: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: foresight
+    rank: 9
+  - spell:
+      packId: orc-player-core
+      id: overwhelming-presence
+    rank: 9
+  - spell:
+      packId: orc-player-core-2
+      id: synesthesia
+    rank: 9
+  - spell:
+      packId: orc-player-core-2
+      id: telepathic-demand
+    rank: 9
+  - spell:
+      packId: orc-player-core
+      id: canticle-of-everlasting-grief
+    rank: 8
+  - spell:
+      packId: orc-player-core
+      id: quandary
+    rank: 8
+  - spell:
+      packId: orc-player-core-2
+      id: spirit-song
+    rank: 8
+  - spell:
+      packId: orc-player-core
+      id: uncontrollable-dance
+    rank: 8
+  - spell:
+      packId: orc-player-core
+      id: mask-of-terror
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: project-image
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: mislead
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: repulsion
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: zealous-conviction
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: dreaming-potential
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: hallucination
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: scouting-eye
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: honeyed-words
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: dream-message
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: hypnotize
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: levitate
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: darkvision-spell
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: status
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: alarm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ill-omen
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+presentation:
+  name: Enchanting Ritualist
+  slug: enchanting-ritualist
+  description: |-
+    **Skills** Religion +34; +2 circumstance to skill checks for rituals
+
+    **Items** +2 greater striking club, ornate ritual book
+
+    **Ranged** [one-action] enchanting wisps +30 (magical, mental, range 100 feet), **Damage** 9d6 mental plus fool’s feast
+
+    **Rituals** DC 44; astral projection, fantastic facade, fortifying brew, geas, heartbond, atone, call spirit, planar servitor, resurrect, binding circle, commune, collective memories, planar displacement, rest eternal

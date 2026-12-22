@@ -1,0 +1,74 @@
+# generated
+# NPC Core p. 110. Printed statistics; what no member carries is in the description as the printed line.
+id: prime-minister
+level: 0
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 1
+  intelligence: 3
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 9
+  armorClass: 14
+  fortitude: 6
+  reflex: 3
+  will: 19
+  deception: 22
+  diplomacy: 22
+  intimidation: 19
+  society: 22
+  lore:
+  - subject: Guild
+    value: 17
+  - subject: Legal
+    value: 19
+speedFeet: 25
+maximumHitPoints: 15
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: rapier
+  weapon: rapier
+  attackModifier: 5
+  damageModifier: 0
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: prime-minister-political-specialist
+- kind: feature
+  value: prime-minister-unshakable-confidence
+- kind: action
+  value: prime-minister-cutting-counterpoint
+presentation:
+  name: Prime Minister
+  slug: prime-minister
+  description: |-
+    **Languages** up to 3 additional languages spoken in their nation
+
+    **Perception** +19 to Sense Motive

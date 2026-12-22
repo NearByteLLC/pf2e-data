@@ -1,0 +1,105 @@
+# generated
+# NPC Core p. 78. Printed statistics; what no member carries is in the description as the printed line.
+id: unsanctioned-sheriff
+level: 5
+traits:
+- human
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 13
+  armorClass: 22
+  fortitude: 11
+  reflex: 11
+  will: 13
+  athletics: 13
+  deception: 11
+  diplomacy: 11
+  intimidation: 13
+  society: 13
+speedFeet: 25
+maximumHitPoints: 75
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dueling-pistol
+  definition:
+    packId: orc-npc-core
+    id: dueling-pistol
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: dueling-pistol-2
+  definition:
+    packId: orc-npc-core
+    id: dueling-pistol
+  placement:
+    kind: stowed
+- key: sap
+  definition:
+    packId: orc-player-core
+    id: sap
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: scale-mail
+  definition:
+    packId: orc-player-core
+    id: scale-mail
+  placement:
+    kind: worn
+- key: firearm-rounds
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+- key: firearm-rounds-2
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+strikes:
+- key: sap
+  weapon: sap
+  attackModifier: 15
+  damageModifier: 7
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - unarmed
+- key: dueling-pistol
+  weapon: dueling-pistol
+  attackModifier: 13
+  damageModifier: 5
+grants:
+- kind: feature
+  value: unsanctioned-sheriff-greased-palms
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: unsanctioned-sheriff-lay-down-the-law
+presentation:
+  name: Unsanctioned Sheriff
+  slug: unsanctioned-sheriff
+  description: |-
+    **Perception** +15 to Sense Motive
+
+    **Items** badge

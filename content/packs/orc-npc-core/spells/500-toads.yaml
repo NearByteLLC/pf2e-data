@@ -1,0 +1,30 @@
+# NPC Core p. 26. A 15-foot burst of difficult terrain for 1 round. Not declared: triggering the traps in the area.
+id: 500-toads
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- rare
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+area:
+  kind: burst
+  sizeFeet: 15
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: createManifestation
+  manifestation: 500-toads-area
+  anchor: caller
+  rangeFeet: 30
+presentation:
+  name: 500 Toads
+  slug: 500-toads
+  description: |-
+    You conjure hundreds of magical toads to fill the area and hop around. The vast quantity of hopping toads provides enough weight and height for the creatures to trigger any potential trap in the area that could be triggered by the weight, movement, or position of a Medium creature. The area is difficult terrain, and the magic reconstructs any toads destroyed by traps to keep the area full of toads for the duration of the spell.

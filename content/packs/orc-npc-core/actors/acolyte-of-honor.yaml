@@ -1,0 +1,130 @@
+# generated
+# NPC Core p. 29. Printed statistics; what no member carries is in the description as the printed line.
+id: acolyte-of-honor
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: -1
+  intelligence: 1
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 7
+  armorClass: 15
+  fortitude: 2
+  reflex: 5
+  will: 9
+  diplomacy: 5
+  intimidation: 5
+  religion: 7
+  society: 4
+speedFeet: 25
+maximumHitPoints: 15
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: longsword
+  definition:
+    packId: orc-player-core
+    id: longsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: longsword
+  weapon: longsword
+  attackModifier: 6
+  damageModifier: 1
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 7
+  damageModifier: 0
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 17
+  attack: 9
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+    count: 4
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: cleric-domain
+  tradition: divine
+  type: focus
+  dc: 17
+  rank: 1
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: weapon-surge
+presentation:
+  name: Acolyte of {{slot:honorDeity}}
+  slug: acolyte-of-honor
+  slots:
+    honorDeity:
+      id: honor-deity
+  description: |-
+    **Items** religious symbol of {{slot:honorDeity}}, religious text of {{slot:honorDeity}}

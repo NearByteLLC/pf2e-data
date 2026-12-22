@@ -1,0 +1,100 @@
+# generated
+# NPC Core p. 73. Printed statistics; what no member carries is in the description as the printed line.
+id: black-belt
+level: 12
+traits:
+- human
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 3
+  intelligence: 1
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 25
+  armorClass: 32
+  fortitude: 23
+  reflex: 23
+  will: 20
+  acrobatics: 25
+  athletics: 25
+  stealth: 20
+  lore:
+  - subject: Martial Arts
+    value: 22
+speedFeet: 40
+maximumHitPoints: 220
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: 1-striking-handwraps-of-mighty-blows
+  definition:
+    packId: orc-gm-core
+    id: plus-1-striking-handwraps-of-mighty-blows
+  placement:
+    kind: worn
+    slot: gloves
+- key: bands-of-force
+  definition:
+    packId: orc-gm-core
+    id: bands-of-force
+  placement:
+    kind: worn
+    slot: armbands
+strikes:
+- key: bo-staff
+  attackModifier: 25
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - magical
+  - parry
+  - trip
+- key: fist
+  attackModifier: 25
+  damageCategory: nonlethal
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - magical
+  - unarmed
+grants:
+- kind: action
+  value: black-belt-blocking-counterattack
+- kind: action
+  value: black-belt-flurry-of-blows
+- kind: feature
+  value: black-belt-powerful-fists
+- kind: action
+  value: black-belt-rapid-barrage
+spellcasting:
+- key: monk-focus
+  tradition: occult
+  type: focus
+  dc: 32
+  attack: 23
+  rank: 6
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: inner-upheaval
+  - spell:
+      packId: orc-player-core-2
+      id: qi-rush
+presentation:
+  name: Black Belt
+  slug: black-belt
+  description: |-
+    **Items** +1 striking bo staff

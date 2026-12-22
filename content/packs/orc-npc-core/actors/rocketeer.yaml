@@ -1,0 +1,127 @@
+# generated
+# NPC Core p. 47. Printed statistics; what no member carries is in the description as the printed line.
+id: rocketeer
+level: 6
+traits:
+- uncommon
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 2
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 12
+  reflex: 16
+  will: 14
+  acrobatics: 13
+  crafting: 14
+  performance: 12
+  lore:
+  - subject: Engineering
+    value: 14
+speedFeet: 25
+speeds:
+  fly: 30
+maximumHitPoints: 85
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: flight-suit
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: heavy-wrench
+  definition:
+    packId: orc-player-core
+    id: mace
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: moderate-alchemists-fire
+  definition:
+    packId: orc-player-core-2
+    id: moderate-alchemists-fire
+  placement:
+    kind: stowed
+- key: moderate-alchemists-fire-2
+  definition:
+    packId: orc-player-core-2
+    id: moderate-alchemists-fire
+  placement:
+    kind: stowed
+- key: moderate-alchemists-fire-3
+  definition:
+    packId: orc-player-core-2
+    id: moderate-alchemists-fire
+  placement:
+    kind: stowed
+- key: moderate-alchemists-fire-4
+  definition:
+    packId: orc-player-core-2
+    id: moderate-alchemists-fire
+  placement:
+    kind: stowed
+strikes:
+- key: heavy-wrench
+  weapon: heavy-wrench
+  attackModifier: 14
+  damageModifier: 8
+- key: fist
+  attackModifier: 16
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: slide-pistol
+  attackModifier: 17
+  rangeIncrementFeet: 30
+  reload: 1
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - fatal: d10
+grants:
+- kind: feature
+  value: rocketeer-fuel-tank-vulnerability
+- kind: action
+  value: rocketeer-explosive-liftoff
+- kind: action
+  value: rocketeer-mid-air-collision
+- kind: action
+  value: rocketeer-rocketing-strafe
+presentation:
+  name: Rocketeer
+  slug: rocketeer
+  description: |-
+    **Skills** Acrobatics +13 (+17 to Maneuver in Flight)
+
+    **Items** artisan’s toolkit (rocketry), flight suit (functions as leather armor), heavy wrench (functions as a mace), +1 slide pistol (20 rounds)
+
+    **Melee** [one-action] heavy wrench +14 (shove), **Damage** 1d6+8 bludgeoning
+
+    **Ranged** [one-action] *slide pistol* +17 (capacity 5, concussive, fatal d10, range increment 30 feet, reload 1), **Damage** 1d6+6 piercing

@@ -1,0 +1,31 @@
+# generated
+# NPC Core p. 133. Mountain Guardian: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: mountain-guardian-tremor
+cost:
+  kind: actions
+  amount: 2
+traits:
+- concentrate
+- earth
+- impulse
+- overflow
+- primal
+area:
+  kind: burst
+  sizeFeet: 10
+rangeFeet: 30
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 24
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 3
+      sides: 10
+presentation:
+  name: Tremor
+  slug: mountain-guardian-tremor
+  description: |-
+    The mountain guardian stomps on natural earth or stone, causing a localized tremor. All creatures in a 10-foot burst within 30 feet take 3d10 bludgeoning damage with a DC 24 basic Fortitude save. A creature that critically fails is knocked prone. Earth and stone in the area is difficult terrain until the start of the mountain guardian’s next turn.

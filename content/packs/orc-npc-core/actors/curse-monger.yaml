@@ -1,0 +1,209 @@
+# generated
+# NPC Core p. 104. Printed statistics; what no member carries is in the description as the printed line.
+id: curse-monger
+level: 14
+traits:
+- rare
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 5
+  constitution: 3
+  intelligence: 8
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 23
+  armorClass: 35
+  fortitude: 23
+  reflex: 25
+  will: 26
+  arcana: 25
+  deception: 25
+  intimidation: 23
+  occultism: 29
+  stealth: 24
+speedFeet: 25
+maximumHitPoints: 230
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+- packId: orc-player-core
+  id: fey
+strikes:
+- key: sickle
+  attackModifier: 25
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 13
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  - trip
+- key: fist
+  attackModifier: 24
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: curse-monger-incurable-curse
+- kind: feature
+  value: curse-monger-cursed-aura
+- kind: action
+  value: curse-monger-share-burden
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 37
+  attack: 29
+  cantripRank: 7
+  slots:
+  - rank: 7
+    count: 3
+  - rank: 6
+    count: 3
+  - rank: 5
+    count: 3
+  - rank: 4
+    count: 3
+  - rank: 3
+    count: 3
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cursed-metamorphosis
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: possession
+    rank: 7
+  - spell:
+      packId: orc-player-core
+      id: never-mind
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-calamity
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: spellwrack
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: false-vision
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: mariners-curse
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: blood-vendetta
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: outcasts-curse
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: hypercognition
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: bane
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ill-omen
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+presentation:
+  name: Curse Monger
+  slug: curse-monger
+  description: |-
+    **Saves** –2 to all saves vs. curses
+
+    **Items** +1 resilient explorer’s clothing, +1 striking wounding sickle, scroll of fly

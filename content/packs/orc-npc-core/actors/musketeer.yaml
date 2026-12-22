@@ -1,0 +1,91 @@
+# generated
+# NPC Core p. 77. Printed statistics; what no member carries is in the description as the printed line.
+id: musketeer
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 20
+  fortitude: 8
+  reflex: 11
+  will: 6
+  acrobatics: 11
+  athletics: 8
+  deception: 8
+  intimidation: 10
+  stealth: 11
+  thievery: 9
+speedFeet: 25
+maximumHitPoints: 40
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: flintlock-musket
+  definition:
+    packId: orc-npc-core
+    id: flintlock-musket
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: firearm-rounds
+  definition:
+    packId: orc-npc-core
+    id: firearm-rounds
+  placement:
+    kind: stowed
+strikes:
+- key: rapier
+  weapon: rapier
+  attackModifier: 11
+  damageModifier: 5
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: flintlock-musket
+  weapon: flintlock-musket
+  attackModifier: 11
+  damageModifier: 4
+grants:
+- kind: action
+  value: musketeer-musketeers-advance
+- kind: action
+  value: musketeer-one-for-all
+- kind: feature
+  value: sneak-attack-1d6
+presentation:
+  name: Musketeer
+  slug: musketeer
+  description: |-
+    **Skills** Deception +8 (+10 to Feint)

@@ -1,0 +1,155 @@
+# generated
+# NPC Core p. 127. Printed statistics; what no member carries is in the description as the printed line.
+id: troubadour
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 0
+  intelligence: 2
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 6
+  reflex: 11
+  will: 9
+  acrobatics: 8
+  deception: 9
+  diplomacy: 9
+  performance: 13
+  occultism: 7
+  society: 7
+  stealth: 8
+  lore:
+  - subject: Storytelling
+    value: 9
+speedFeet: 25
+maximumHitPoints: 40
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: rapier
+  weapon: rapier
+  attackModifier: 11
+  damageModifier: 4
+grants:
+- kind: feature
+  value: troubadour-bardic-lore
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  slots:
+  - rank: 2
+    count: 2
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: embed-message
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+- key: bard-composition
+  tradition: occult
+  type: focus
+  dc: 20
+  rank: 2
+  cantripRank: 2
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: counter-performance
+  - spell:
+      packId: orc-player-core
+      id: lingering-composition-spell
+  - spell:
+      packId: orc-player-core
+      id: courageous-anthem
+presentation:
+  name: Troubadour
+  slug: troubadour
+  description: |-
+    **Skills** Performance +13 (+14 when playing the lute)
+
+    **Items** lute (handheld musical instrument), poetry book

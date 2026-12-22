@@ -1,0 +1,26 @@
+# generated
+# NPC Core p. 91. Line Infantry: the area at full strength, the damage, and the basic save are declared; the smaller area once
+# the troop has lost segments is left to the host.
+id: line-infantry-bolt-salvo
+cost:
+  kind: actions
+  amount: 3
+area:
+  kind: burst
+  sizeFeet: 10
+rangeFeet: 120
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 21
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 2
+      sides: 8
+presentation:
+  name: Bolt Salvo
+  slug: line-infantry-bolt-salvo
+  description: |-
+    The line infantry draws, loads, and shoots a salvo from their crossbows. The salvo is a 10-foot burst within 120 feet that deals 2d8 piercing damage (DC 21 basic Reflex save). When the line infantry is reduced to 2 or fewer segments, this area decreases to a 5-foot burst.

@@ -1,0 +1,106 @@
+# generated
+# NPC Core p. 182. Printed statistics; what no member carries is in the description as the printed line.
+id: gnome-philomath
+level: -1
+size: small
+traits:
+- gnome
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 1
+  constitution: 0
+  intelligence: 3
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 5
+  armorClass: 12
+  fortitude: 2
+  reflex: 5
+  will: 8
+  athletics: 3
+  crafting: 1
+  society: 4
+  thievery: 3
+  lore:
+  - subject: History
+    value: 5
+speedFeet: 25
+maximumHitPoints: 7
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- packId: orc-player-core
+  id: gnomish
+startingItems:
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 4
+  damageModifier: 0
+- key: fist
+  attackModifier: 5
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: gnome-philomath-local-records-specialist
+- kind: feature
+  value: gnome-philomath-helpful-hoard
+- kind: action
+  value: gnome-philomath-mind-if-i-borrow-that
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 13
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Gnome Philomath
+  slug: gnome-philomath
+  description: |-
+    **Skills** one additional Lore +5

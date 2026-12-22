@@ -1,0 +1,75 @@
+# generated
+# NPC Core p. 96. Printed statistics; what no member carries is in the description as the printed line.
+id: fortune-card-reader
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: 1
+  intelligence: 2
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 7
+  armorClass: 14
+  fortitude: 3
+  reflex: 6
+  will: 10
+  diplomacy: 10
+  occultism: 5
+  performance: 5
+  society: 5
+  lore:
+  - subject: Fortune-Telling
+    value: 11
+speedFeet: 25
+maximumHitPoints: 8
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: sickle
+  definition:
+    packId: orc-player-core
+    id: sickle
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: sickle
+  weapon: sickle
+  attackModifier: 6
+  damageModifier: 1
+- key: fist
+  attackModifier: 6
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: fortune-card-reader-cold-reading-specialist
+- kind: feature
+  value: fortune-card-reader-fated-doom
+- kind: feature
+  value: fortune-card-reader-read-the-cards
+presentation:
+  name: '{{slot:fortuneCards.adjective}} Reader'
+  slug: fortune-card-reader
+  slots:
+    fortuneCards:
+      id: fortune-cards
+  description: |-
+    **Skills** Performance +5 (+11 when fortune-telling)
+
+    **Items** {{slot:fortuneCards}}

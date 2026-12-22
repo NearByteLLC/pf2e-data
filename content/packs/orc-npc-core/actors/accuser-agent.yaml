@@ -1,0 +1,119 @@
+# generated
+# NPC Core p. 118. Printed statistics; what no member carries is in the description as the printed line.
+id: accuser-agent
+level: 9
+traits:
+- human
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 0
+  intelligence: 3
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 19
+  armorClass: 28
+  fortitude: 15
+  reflex: 19
+  will: 19
+  deception: 20
+  diplomacy: 18
+  intimidation: 18
+  stealth: 17
+  society: 18
+  thievery: 19
+  lore:
+  - subject: Legal
+    value: 20
+speedFeet: 25
+maximumHitPoints: 115
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: scholarly-journal
+  definition:
+    packId: orc-player-core
+    id: scholarly-journal
+  placement:
+    kind: stowed
+- key: writing-set
+  definition:
+    packId: orc-player-core
+    id: writing-set
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - deadly: d6
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+- key: sword-cane
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: fist
+  attackModifier: 20
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 20
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - deadly: d6
+  - finesse
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: accuser-agent-insightful
+- kind: action
+  value: accuser-agent-objection
+- kind: feature
+  value: accuser-agent-debilitating-sneak-attack
+presentation:
+  name: Accuser Agent
+  slug: accuser-agent
+  description: |-
+    **Languages** up to 3 additional languages
+
+    **Perception** +21 to Sense Motive
+
+    **Items** +1 striking dagger, +1 striking sword cane
+
+    **Melee** [one-action] *sword cane* +20 (agile, concealable, finesse, magical), **Damage** 2d8+8 piercing

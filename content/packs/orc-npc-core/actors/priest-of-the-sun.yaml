@@ -1,0 +1,145 @@
+# generated
+# NPC Core p. 32. Printed statistics; what no member carries is in the description as the printed line.
+id: priest-of-the-sun
+level: 6
+traits:
+- holy
+- human
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 14
+  armorClass: 21
+  fortitude: 11
+  reflex: 13
+  will: 16
+  diplomacy: 12
+  medicine: 14
+  religion: 14
+  society: 11
+  survival: 12
+speedFeet: 25
+maximumHitPoints: 80
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: scimitar
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - forceful
+  - magical
+  - sweep
+- key: fist
+  attackModifier: 13
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: priest-of-the-sun-healing-hands
+- kind: feature
+  value: priest-of-the-sun-steady-spellcasting
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 24
+  attack: 16
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 3
+    count: 5
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 3
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: resist-energy
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: spiritual-armament
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: infuse-vitality
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: breathe-fire
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: spirit-link
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+- key: cleric-domain
+  tradition: divine
+  type: focus
+  dc: 24
+  rank: 3
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dazzling-flash
+presentation:
+  name: Priest of {{slot:sunDeity}}
+  slug: priest-of-the-sun
+  slots:
+    sunDeity:
+      id: sun-deity
+  description: |-
+    **Items** +1 scimitar, religious symbol of {{slot:sunDeity}}
+
+    **Divine Rituals** DC 24; consecrate

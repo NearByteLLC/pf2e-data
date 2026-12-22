@@ -1,0 +1,82 @@
+# generated
+# NPC Core p. 13. Printed statistics; what no member carries is in the description as the printed line.
+id: noble
+level: 3
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 1
+  intelligence: 1
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 11
+  armorClass: 18
+  fortitude: 6
+  reflex: 10
+  will: 11
+  deception: 10
+  diplomacy: 10
+  intimidation: 9
+  society: 10
+  lore:
+  - subject: Games
+    value: 8
+speedFeet: 25
+maximumHitPoints: 50
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: fine-clothing
+  definition:
+    packId: orc-player-core
+    id: fine-clothing
+  placement:
+    kind: worn
+- key: loaded-dice
+  definition:
+    packId: orc-npc-core
+    id: loaded-dice
+  placement:
+    kind: stowed
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: rapier
+  weapon: rapier
+  attackModifier: 10
+  damageModifier: 6
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: noble-lip-reader
+- kind: action
+  value: noble-nobles-ruse
+- kind: feature
+  value: sneak-attack-1d6
+presentation:
+  name: Noble
+  slug: noble
+  description: |-
+    **Items** silver flask, signet ring

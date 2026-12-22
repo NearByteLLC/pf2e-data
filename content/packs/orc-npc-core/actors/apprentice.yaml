@@ -1,0 +1,80 @@
+# generated
+# NPC Core p. 8. Printed statistics; what no member carries is in the description as the printed line.
+id: apprentice
+level: -1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: 1
+  intelligence: 3
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 2
+  armorClass: 14
+  fortitude: 5
+  reflex: 6
+  will: 2
+  athletics: 3
+  crafting: 5
+  lore:
+  - subject: Geography
+    value: 5
+speedFeet: 25
+maximumHitPoints: 8
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: rugged-clothes-with-tool-belt
+  definition:
+    packId: orc-player-core
+    id: padded-armor
+  placement:
+    kind: worn
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 4
+  damageModifier: 1
+- key: fist
+  attackModifier: 4
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 4
+  damageModifier: 1
+grants:
+- kind: action
+  value: apprentice-apprentices-ambition
+presentation:
+  name: Apprentice
+  slug: apprentice
+  description: |-
+    **Items** assorted maps, rugged clothes with tool belt (functions as padded armor)

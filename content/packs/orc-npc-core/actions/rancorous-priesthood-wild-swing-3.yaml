@@ -1,0 +1,42 @@
+# generated
+# NPC Core p. 35. Rancorous Priesthood: the 3-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: rancorous-priesthood-wild-swing-3
+cost:
+  kind: actions
+  amount: 3
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 25
+  basic: true
+  damage:
+  - damageType: slashing
+    damage:
+      count: 3
+      sides: 12
+      flat: 9
+presentation:
+  name: Wild Swing (3 actions)
+  slug: rancorous-priesthood-wild-swing-3
+  description: |-
+    **Frequency** once per round; **Effect** The members of the mob wildly swing their weapons in a chaotic attack at each enemy in a 5-foot emanation with a DC 25 basic Reflex save. The damage depends on the number of actions.
+
+    [one-action] 1d12+2 slashing damage
+
+    [two-actions] 2d12+9 slashing damage
+
+    [three-actions] 3d12+9 slashing damage

@@ -1,0 +1,96 @@
+# generated
+# NPC Core p. 183. Printed statistics; what no member carries is in the description as the printed line.
+id: gnome-daredevil
+level: 2
+size: small
+traits:
+- gnome
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 5
+  armorClass: 18
+  fortitude: 8
+  reflex: 12
+  will: 5
+  acrobatics: 8
+  athletics: 7
+  performance: 8
+  thievery: 7
+speedFeet: 25
+maximumHitPoints: 30
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: gnomish
+startingItems:
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: gnome-flickmace
+  definition:
+    packId: orc-player-core
+    id: gnome-flickmace
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: gnome-flickmace
+  weapon: gnome-flickmace
+  attackModifier: 11
+  damageModifier: 3
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+- key: fist
+  attackModifier: 11
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: composite-shortbow
+  weapon: composite-shortbow
+  attackModifier: 9
+  damageModifier: 3
+grants:
+- kind: action
+  value: gnome-daredevil-daredevil-strike
+- kind: action
+  value: knockdown
+presentation:
+  name: Gnome Daredevil
+  slug: gnome-daredevil

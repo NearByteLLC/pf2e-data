@@ -1,0 +1,125 @@
+# generated
+# NPC Core p. 214. Printed statistics; what no member carries is in the description as the printed line.
+id: tripkee-scout
+level: 1
+size: small
+traits:
+- humanoid
+- tripkee
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 7
+  reflex: 9
+  will: 6
+  acrobatics: 7
+  athletics: 4
+  nature: 6
+  stealth: 7
+  survival: 6
+speedFeet: 25
+speeds:
+  climb: 20
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: tripkee-language
+startingItems:
+- key: dart
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: dart-2
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-3
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-4
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-5
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: hand-adze
+  definition:
+    packId: orc-player-core-2
+    id: hand-adze
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: net
+  definition:
+    packId: orc-player-core
+    id: net
+  placement:
+    kind: stowed
+strikes:
+- key: hand-adze
+  weapon: hand-adze
+  attackModifier: 9
+  damageModifier: 1
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+- key: dart
+  weapon: dart
+  attackModifier: 9
+  damageModifier: 1
+- key: hand-adze-ranged
+  weapon: hand-adze
+  attackModifier: 9
+  damageModifier: 1
+grants:
+- kind: action
+  value: tripkee-scout-hurl-net
+- kind: feature
+  value: tripkee-scout-forest-passage
+presentation:
+  name: Tripkee Scout
+  slug: tripkee-scout
+  description: |-
+    **Skills** Stealth +7 (+9 in forests)

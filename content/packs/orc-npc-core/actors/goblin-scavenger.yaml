@@ -1,0 +1,86 @@
+# generated
+# NPC Core p. 186. Printed statistics; what no member carries is in the description as the printed line.
+id: goblin-scavenger
+level: 4
+size: small
+traits:
+- goblin
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 2
+  intelligence: 2
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 21
+  fortitude: 9
+  reflex: 11
+  will: 13
+  crafting: 12
+  society: 8
+  stealth: 11
+  survival: 10
+  thievery: 9
+speedFeet: 25
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+startingItems:
+- key: dogslicer
+  definition:
+    packId: orc-player-core
+    id: dogslicer
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: dogslicer
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 3
+  traits:
+  - agile
+  - backstabber
+  - finesse
+- key: jaws
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - unarmed
+grants:
+- kind: feature
+  value: goblin-scavenger-big-boom-gun
+- kind: action
+  value: goblin-scavenger-finders-keepers
+- kind: action
+  value: goblin-scavenger-fireworks-barrage
+- kind: feature
+  value: goblin-scavenger-one-persons-junk
+presentation:
+  name: Goblin Scavenger
+  slug: goblin-scavenger
+  description: |-
+    **Items** big boom gun (10 rounds), bundle of fireworks (2)
+
+    **Ranged** [one-action] big boom gun +14 (cobbled; fatal d12; modular B, P, or S; range 20 feet; reload 1), **Damage** 2d6+2 modular

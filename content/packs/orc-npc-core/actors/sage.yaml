@@ -1,0 +1,67 @@
+# generated
+# NPC Core p. 141. Printed statistics; what no member carries is in the description as the printed line.
+id: sage
+level: 6
+traits:
+- human
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 1
+  intelligence: 4
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 22
+  fortitude: 10
+  reflex: 12
+  will: 16
+  arcana: 12
+  diplomacy: 13
+  medicine: 12
+  nature: 14
+  occultism: 12
+  religion: 12
+  society: 14
+speedFeet: 25
+maximumHitPoints: 86
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: staff
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - magical
+  - two-hand: d8
+- key: fist
+  attackModifier: 12
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - unarmed
+grants:
+- kind: action
+  value: sage-timely-advice
+- kind: action
+  value: sage-sages-analysis
+presentation:
+  name: Sage
+  slug: sage
+  description: |-
+    **Languages** up to 4 additional languages
+
+    **Items** religious symbol, +1 staff
