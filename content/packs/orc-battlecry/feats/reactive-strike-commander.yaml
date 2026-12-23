@@ -1,16 +1,15 @@
-# Battlecry! p. 31. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action is
-# not declared.
-id: reactive-strike
+# Battlecry! p. 31. Grants the Reactive Strike reaction through the feature that grants it.
+id: reactive-strike-commander
 level: 6
 traits:
 - commander
-prerequisites:
-- kind: class
-  class: commander
+grants:
+- kind: feature
+  value: reactive-strike-feature
 category: class
 presentation:
   name: Reactive Strike
-  slug: reactive-strike
+  slug: reactive-strike-commander
   description: |-
     **Trigger** A creature within your reach uses a manipulate action or a move action, makes a ranged attack, or leaves a square during a move action it’s using.
 
