@@ -1,0 +1,40 @@
+# generated
+# Battlecry! p. 194. Wolf Pack: the 3-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host. So is what the attack does beside its damage.
+id: wolf-pack-pack-hunt-3
+cost:
+  kind: actions
+  amount: 3
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 21
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 2
+      sides: 6
+      flat: 11
+presentation:
+  name: Pack Hunt (3 actions)
+  slug: wolf-pack-pack-hunt-3
+  description: |-
+    The wolves work together to fell their opponents. Each enemy within a 5-foot emanation attempts a DC 21 basic Reflex save. A creature who is prone is clumsy 2 for this attack. The damage depends on the number of actions.
+
+    [one-action] 1d6+1 piercing damage
+
+    [two-actions] 2d6+7 piercing damage
+
+    [three-actions] 2d6+11 piercing damage

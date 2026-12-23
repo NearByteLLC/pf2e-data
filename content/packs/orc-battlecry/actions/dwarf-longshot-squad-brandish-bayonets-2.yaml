@@ -1,0 +1,42 @@
+# generated
+# Battlecry! p. 179. Dwarf Longshot Squad: the 2-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host. So is what the attack does beside its damage.
+id: dwarf-longshot-squad-brandish-bayonets-2
+cost:
+  kind: actions
+  amount: 2
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 26
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 2
+      sides: 8
+      flat: 11
+presentation:
+  name: Brandish Bayonets! (2 actions)
+  slug: dwarf-longshot-squad-brandish-bayonets-2
+  description: |-
+    **Frequency** once per round; **Effect** Using blades attached to their crossbows, the dwarven longshots engages in a coordinated melee attack against enemies in a 5-foot emanation, with a DC 26 basic Reflex save. The damage depends on the number of actions.
+
+    [one-action] 1d8+2 piercing damage
+
+    [two-actions] 2d8+11 piercing damage
+
+    [three-actions] 3d8+13 piercing damage

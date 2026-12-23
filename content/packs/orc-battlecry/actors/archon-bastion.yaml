@@ -1,0 +1,115 @@
+# generated
+# Battlecry! p. 174. Printed statistics; what no member carries is in the description as the printed line.
+id: archon-bastion
+level: 16
+size: gargantuan
+traits:
+- uncommon
+- archon
+- celestial
+- holy
+- troop
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 9
+  intelligence: 3
+  wisdom: 5
+  charisma: 5
+statistics:
+  perception: 30
+  armorClass: 37
+  fortitude: 30
+  reflex: 25
+  will: 28
+  athletics: 32
+  diplomacy: 28
+  intimidation: 28
+  religion: 28
+  survival: 26
+speedFeet: 30
+speeds:
+  fly: 60
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: utopian
+immunities:
+- effectTrait: fear
+weaknesses:
+- category: area
+  value: 15
+- category: splash
+  value: 15
+- trait: unholy
+  value: 15
+strikes: []
+grants:
+- kind: action
+  value: archon-bastion-archons-aegis
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: archon-bastion-fearless-switch
+- kind: action
+  value: archon-bastion-living-shields
+- kind: action
+  value: archon-bastion-smiting-lances-1
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: archon-bastion-smiting-lances-2
+- kind: action
+  value: archon-bastion-smiting-lances-3
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 34
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: share-life
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Archon Bastion
+  slug: archon-bastion
+  description: |-
+    **Languages** *truespeech*
+
+    **HP** 300 (4 segments); **Thresholds** 200 (3 segments), 100 (2 segments)

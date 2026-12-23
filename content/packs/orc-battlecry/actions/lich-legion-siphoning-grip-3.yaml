@@ -1,0 +1,42 @@
+# generated
+# Battlecry! p. 185. Lich Legion: the 3-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host. So is what the attack does beside its damage.
+id: lich-legion-siphoning-grip-3
+cost:
+  kind: actions
+  amount: 3
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 37
+  basic: true
+  damage:
+  - damageType: void
+    damage:
+      count: 6
+      sides: 8
+      flat: 13
+presentation:
+  name: Siphoning Grip (3 actions)
+  slug: lich-legion-siphoning-grip-3
+  description: |-
+    **Frequency** once per round; **Effect** The lich legion touches all enemies within a 5-foot emanation to drain their life (DC 37 basic Reflex save). The damage depends on the number of actions. For each action the lich legion uses, the legion gains 10 temporary Hit Points that last 1 minute.
+
+    [one-action] 2d8 void damage
+
+    [two-actions] 4d8+11 void damage
+
+    [three-actions] 6d8+13 void damage

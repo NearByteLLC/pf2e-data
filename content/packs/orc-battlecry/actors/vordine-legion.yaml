@@ -1,0 +1,102 @@
+# generated
+# Battlecry! p. 193. Printed statistics; what no member carries is in the description as the printed line.
+id: vordine-legion
+level: 10
+size: gargantuan
+traits:
+- devil
+- fiend
+- troop
+- unholy
+attributes:
+  strength: 5
+  dexterity: 5
+  constitution: 7
+  intelligence: 2
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 19
+  armorClass: 29
+  fortitude: 22
+  reflex: 19
+  will: 16
+  acrobatics: 22
+  athletics: 24
+  intimidation: 22
+  religion: 19
+  lore:
+  - subject: Warfare
+    value: 22
+speedFeet: 25
+maximumHitPoints: 180
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - silver
+- type: piercing
+  value: 10
+  except:
+  - silver
+- type: slashing
+  value: 10
+  except:
+  - silver
+- type: poison
+  value: 10
+weaknesses:
+- category: area
+  value: 10
+- trait: holy
+  value: 10
+- category: splash
+  value: 10
+strikes: []
+grants:
+- kind: action
+  value: vordine-legion-reactive-attack
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: vordine-legion-burning-march
+- kind: action
+  value: vordine-legion-impaling-barrage
+- kind: action
+  value: vordine-legion-tines-of-the-infernal-city-1
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: vordine-legion-tines-of-the-infernal-city-2
+- kind: action
+  value: vordine-legion-tines-of-the-infernal-city-3
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 26
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+presentation:
+  name: Vordine Legion
+  slug: vordine-legion
+  description: |-
+    **HP** 180 (4 segments); **Thresholds** 120 (3 segments), 60 (2 segments)

@@ -1,0 +1,118 @@
+# generated
+# Battlecry! p. 179. Printed statistics; what no member carries is in the description as the printed line.
+id: druid-circle
+level: 12
+size: gargantuan
+traits:
+- human
+- humanoid
+- troop
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 2
+  wisdom: 7
+  charisma: 4
+statistics:
+  perception: 22
+  armorClass: 32
+  fortitude: 19
+  reflex: 22
+  will: 25
+  diplomacy: 20
+  medicine: 25
+  nature: 25
+  survival: 25
+speedFeet: 25
+maximumHitPoints: 210
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: druid-language
+weaknesses:
+- category: area
+  value: 10
+- category: splash
+  value: 10
+strikes: []
+grants:
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: druid-circle-call-down-the-storm
+- kind: action
+  value: druid-circle-sickle-and-staff
+- kind: feature
+  value: druid-circle-troop-spellcasting
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 32
+  attack: 26
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: tangling-creepers
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: toxic-cloud
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-torrent
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: Druid Circle
+  slug: druid-circle
+  description: |-
+    **HP** 210 (4 segments); **Thresholds** 140 (3 segments), 70 (2 segments)

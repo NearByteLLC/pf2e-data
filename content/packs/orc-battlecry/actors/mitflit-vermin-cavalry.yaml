@@ -1,0 +1,93 @@
+# generated
+# Battlecry! p. 185. Printed statistics; what no member carries is in the description as the printed line.
+id: mitflit-vermin-cavalry
+level: 4
+size: gargantuan
+traits:
+- animal
+- fey
+- gremlin
+- troop
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 1
+  intelligence: -1
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 14
+  armorClass: 20
+  fortitude: 8
+  reflex: 14
+  will: 11
+  acrobatics: 10
+  diplomacy: 8
+  nature: 10
+  stealth: 12
+speedFeet: 15
+speeds:
+  climb: 15
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: underground-common-language
+weaknesses:
+- category: area
+  value: 5
+- category: splash
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 4
+strikes: []
+grants:
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: mitflit-vermin-cavalry-crawling-stabs-1
+- kind: action
+  value: mitflit-vermin-cavalry-leaping-charge
+- kind: feature
+  value: mitflit-vermin-cavalry-mounted-troop
+- kind: feature
+  value: mitflit-vermin-cavalry-vengeful-wrath
+- kind: action
+  value: mitflit-vermin-cavalry-crawling-stabs-2
+- kind: action
+  value: mitflit-vermin-cavalry-crawling-stabs-3
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 18
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: vanishing-tracks
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Mitflit Vermin Cavalry
+  slug: mitflit-vermin-cavalry
+  description: |-
+    **Skills** Diplomacy +8 (+14 vs. arthropods)
+
+    **HP** 60 (4 segments); **Thresholds** 40 (3 segments), 20 (2 segments)
+
+    **Primal Innate Spells** *speak with animals* (arthropods only); *prestidigitation* (up to 10 objects at once)

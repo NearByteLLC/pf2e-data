@@ -1,0 +1,45 @@
+# generated
+# Battlecry! p. 193. Vordine Legion: the 1-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: vordine-legion-tines-of-the-infernal-city-1
+cost:
+  kind: actions
+  amount: 1
+traits:
+- magical
+- unholy
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 26
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 1
+      sides: 8
+      flat: 2
+presentation:
+  name: Tines of the Infernal City (1 action)
+  slug: vordine-legion-tines-of-the-infernal-city-1
+  description: |-
+    **Frequency** once per round; **Effect** The vordines of the legion make coordinated melee attacks with their tridents. Each enemy within a 5-foot emanation must attempt a DC 26 basic Reflex save. The damage depends on the number of actions.
+
+    [one-action] 1d8+2 piercing damage
+
+    [two-actions] 2d8+11 piercing damage
+
+    [three-actions] 3d8+14 piercing damage

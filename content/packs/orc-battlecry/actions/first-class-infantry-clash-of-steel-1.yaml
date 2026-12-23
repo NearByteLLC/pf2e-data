@@ -1,0 +1,42 @@
+# generated
+# Battlecry! p. 180. First-class Infantry: the 1-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: first-class-infantry-clash-of-steel-1
+cost:
+  kind: actions
+  amount: 1
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 29
+  basic: true
+  damage:
+  - damageType: slashing
+    damage:
+      count: 2
+      sides: 6
+      flat: 1
+presentation:
+  name: Clash of Steel (1 action)
+  slug: first-class-infantry-clash-of-steel-1
+  description: |-
+    **Frequency** once per round; **Effect** The first-class infantry attacks each enemy in a 5-foot emanation, with a DC 29 basic Reflex save. The damage depends on the number of actions.
+
+    [one-action] 2d6+1 slashing damage
+
+    [two-actions] 4d6+10 slashing damage
+
+    [three-actions] 4d6+18 slashing damage

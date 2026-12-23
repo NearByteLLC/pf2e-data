@@ -1,0 +1,73 @@
+# generated
+# Battlecry! p. 191. Printed statistics; what no member carries is in the description as the printed line.
+id: skeleton-mob
+level: 6
+size: gargantuan
+traits:
+- mindless
+- skeleton
+- troop
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 1
+  intelligence: -5
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 11
+  armorClass: 23
+  fortitude: 17
+  reflex: 14
+  will: 11
+  athletics: 13
+speedFeet: 25
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 7
+- type: electricity
+  value: 7
+- type: fire
+  value: 7
+- type: piercing
+  value: 7
+- type: slashing
+  value: 7
+weaknesses:
+- category: area
+  value: 7
+- category: splash
+  value: 7
+strikes: []
+grants:
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: skeleton-mob-ossuary-storm
+- kind: action
+  value: skeleton-mob-rattling-bones
+- kind: feature
+  value: troop-movement
+presentation:
+  name: Skeleton Mob
+  slug: skeleton-mob
+  description: |-
+    **HP** 90 (4 segments); **Thresholds** 60 (3 segments), 30 (2 segments)

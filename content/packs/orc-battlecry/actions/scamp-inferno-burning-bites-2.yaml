@@ -1,0 +1,44 @@
+# generated
+# Battlecry! p. 190. Scamp Inferno: the 2-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: scamp-inferno-burning-bites-2
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 21
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 2
+      sides: 6
+      flat: 2
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 4
+presentation:
+  name: Burning Bites (2 actions)
+  slug: scamp-inferno-burning-bites-2
+  description: |-
+    The scamp inferno attacks with a flurry of tiny teeth and flickering flames. Each enemy in a 5-foot emanation must attempt a DC 21 basic Reflex save. The damage depends on the number of actions.
+
+    [one-action] 1d6 piercing damage and 1d4 fire damage
+
+    [two-actions] 2d6+2 piercing damage and 2d4 fire damage
+
+    [three-actions] 2d6+4 piercing damage and 3d4 fire damage

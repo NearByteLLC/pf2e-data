@@ -1,0 +1,45 @@
+# generated
+# Battlecry! p. 173. Apprentice Magician Clique: the 2-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: apprentice-magician-clique-sparking-wands-2
+cost:
+  kind: actions
+  amount: 2
+traits:
+- arcane
+- electricity
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 19
+  basic: true
+  damage:
+  - damageType: electricity
+    damage:
+      count: 2
+      sides: 8
+      flat: 3
+presentation:
+  name: Sparking Wands (2 actions)
+  slug: apprentice-magician-clique-sparking-wands-2
+  description: |-
+    **Frequency** once per round; **Effect** The apprentice magicians wave wands that shoot out minor bolts of electricity at short range. Each enemy in a 5-foot emanation must attempt a DC 19 basic Reflex save. The damage dealt depends on the number of actions.
+
+    [one-action] 1d8 electricity damage
+
+    [two-actions] 2d8+3 electricity damage
+
+    [three-actions] 2d8+7 electricity damage

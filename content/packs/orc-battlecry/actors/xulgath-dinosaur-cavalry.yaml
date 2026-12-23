@@ -1,0 +1,78 @@
+# generated
+# Battlecry! p. 195. Printed statistics; what no member carries is in the description as the printed line.
+id: xulgath-dinosaur-cavalry
+level: 13
+size: gargantuan
+traits:
+- animal
+- dinosaur
+- humanoid
+- troop
+- xulgath
+attributes:
+  strength: 8
+  dexterity: 2
+  constitution: 5
+  intelligence: -1
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 23
+  armorClass: 33
+  fortitude: 29
+  reflex: 20
+  will: 23
+  athletics: 27
+  intimidation: 24
+  lore:
+  - subject: Dinosaur
+    value: 24
+speedFeet: 30
+maximumHitPoints: 240
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: draconic
+- settingSlot: underground-common-language
+weaknesses:
+- category: area
+  value: 15
+- category: splash
+  value: 15
+strikes: []
+grants:
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 33
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: xulgath-dinosaur-cavalry-javelin-barrage
+- kind: feature
+  value: xulgath-dinosaur-cavalry-mounted-troop
+- kind: action
+  value: xulgath-dinosaur-cavalry-spears-teeth-and-horns-1
+- kind: action
+  value: trample
+- kind: action
+  value: xulgath-dinosaur-cavalry-spears-teeth-and-horns-2
+- kind: action
+  value: xulgath-dinosaur-cavalry-spears-teeth-and-horns-3
+- kind: feature
+  value: troop-movement
+presentation:
+  name: Xulgath Dinosaur Cavalry
+  slug: xulgath-dinosaur-cavalry
+  description: |-
+    **HP** 240 (4 segments); **Thresholds** 160 (3 segments), 80 (2 segments)
+
+    **Stench** 30 feet, DC 33
+
+    **Trample** [three-actions] The cavalry Strides up to double its Speed and can move through the spaces of Large or smaller creatures, Trampling each creature whose space it enters. The cavalry can attempt to Trample the same creature only once in a single use of Trample. Each Trampled creature takes 2d6+2 bludgeoning damage (DC 30 basic Reflex save).

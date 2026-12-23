@@ -1,0 +1,42 @@
+# generated
+# Battlecry! p. 195. Xulgath Dinosaur Cavalry: the 1-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host. So is what the attack does beside its damage.
+id: xulgath-dinosaur-cavalry-spears-teeth-and-horns-1
+cost:
+  kind: actions
+  amount: 1
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 10
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 30
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 2
+      sides: 6
+      flat: 2
+presentation:
+  name: Spears, Teeth, and Horns (1 action)
+  slug: xulgath-dinosaur-cavalry-spears-teeth-and-horns-1
+  description: |-
+    **Frequency** once per round; **Effect** The cavalry makes a coordinated melee attack against each enemy in 10-foot emanation, with a DC 30 basic Reflex save. The damage dealt depends on the number of actions.
+
+    [one-action] 2d6+2 piercing damage
+
+    [two-actions] 4d6+10 piercing damage
+
+    [three-actions] 5d6+15 piercing damage
