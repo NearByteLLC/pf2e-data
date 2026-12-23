@@ -1,0 +1,52 @@
+# Battlecry! p. 11. Rare. The printed languages include the language of giants, which every jotunborn knows, and two
+# setting languages to choose from: each is a setting language with a slot (eng/setting-terms.yaml), and an ancestry
+# takes language definitions, so the host adds it. Iivlar Weaving is the feature the ancestry grants.
+id: jotunborn
+traits:
+- jotunborn
+- giant
+- humanoid
+- rare
+creatureTraits:
+- jotunborn
+- giant
+- humanoid
+hitPoints: 10
+size: large
+speedFeet: 25
+boosts:
+- strength
+- wisdom
+flaws:
+- charisma
+languages:
+- common
+choices:
+- name: jotunbornFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: jotunbornLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - cyclops-language
+  - dwarven
+  - empyrean
+  - fey
+  - orcish
+grants:
+- kind: feature
+  value: iivlar-weaving
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Jotunborn
+  slug: jotunborn

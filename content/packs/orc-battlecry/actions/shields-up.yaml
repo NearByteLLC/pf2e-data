@@ -1,0 +1,19 @@
+# Battlecry! p. 26. An offensive tactic, carried for its stat-block text: the action reports `shields-up` to the host,
+# which runs it. A tactic is offered once it is in the folio; preparing it and drilling the squadmates are the host’s.
+id: shields-up
+cost:
+  kind: actions
+  amount: 1
+traits:
+- commander
+- tactic
+effects:
+- kind: reportInformation
+  topic: shields-up
+presentation:
+  name: Shields Up!
+  slug: shields-up
+  description: |-
+    You signal your allies to ready their defenses. Signal all squadmates within the aura of your commander’s banner; each can immediately Raise a Shield as a reaction. Squadmates who are wielding a parry weapon can instead position that weapon defensively as a reaction.
+
+    **Special** If one of your squadmates knows or has prepared the *shield* cantrip, they can cast it as a reaction instead of taking the actions normally granted by this tactic.

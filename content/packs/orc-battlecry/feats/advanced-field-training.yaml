@@ -1,0 +1,26 @@
+# Battlecry! p. 52. Grants a commander feat of at most half the level at which this feat is taken; each selection grants
+# another.
+id: advanced-field-training
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-field-training
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - commander
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Field Training
+  slug: advanced-field-training
+  description: |-
+    You gain a commander feat. For the purpose of meeting its prerequisites, your commander level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another commander feat.

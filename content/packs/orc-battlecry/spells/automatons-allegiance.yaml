@@ -1,0 +1,37 @@
+# Battlecry! p. 88. Carried for spell lists, builds, and its stat-block text: the cast reports `automatons-allegiance`
+# to the host, which runs the spell. The city whose language the caster speaks is dropped (Battlecry! p. 88). Other slot
+# `ancient-automaton` stands for a name the printed text gives (eng/setting-terms.yaml). People slot `artificer-empire`
+# stands for a name the printed text gives (eng/setting-terms.yaml).
+id: automatons-allegiance
+rank: 10
+traditions:
+- arcane
+- occult
+traits:
+- rare
+- concentrate
+- incarnate
+- manipulate
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 500
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: automatons-allegiance
+presentation:
+  name: 'Allegiance of {{slot:ancientAutomaton}}'
+  slug: automatons-allegiance
+  slots:
+    ancientAutomaton:
+      id: ancient-automaton
+    artificerEmpire:
+      id: artificer-empire
+  description: |-
+    You bartered for this spell in some strange market or perhaps gained it while wandering the desert, hopelessly lost and surrounded by nothing but the remnants of time and fallen empires. With a gesture and words of a dead language, you summon {{slot:ancientAutomaton}}. {{slot:ancientAutomaton}}, a true automaton of {{slot:artificerEmpire}}, occupies the space of a Gargantuan creature and has a Speed of 60 feet.
+
+    **Arrive** (fire) *Eyes of Fire* {{slot:ancientAutomaton}} emerges from the ground and glares at your enemies, a fearsome look forming on a face of ancient metal and glass. He shoots an energy beam in a 60-foot line, dealing 5d12 fire damage and 5d12 piercing damage (basic Reflex save). Enemies that critically fail are drained 2.
+
+    **Depart** (metal) *Heart of Rust* {{slot:ancientAutomaton}} takes a metal piece from his chest and holds it out, crushing it in his fist and allowing the powder to spread across a 60-foot emanation. These particles deal 10d6 slashing damage to all creatures and unattended objects within the area (basic Fortitude save). A metal creature that fails its save also takes 2d8 persistent slashing damage. A non-metal creature that fails this save is also sickened 2.

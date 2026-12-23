@@ -1,0 +1,45 @@
+# War of Immortals p. 155. Carried for spell lists, builds, and its stat-block text: the cast reports `final-fate-of-
+# the-locust-host` to the host, which runs the spell. Deity slot `locust-demon-lord` stands for a name the printed text
+# gives (eng/setting-terms.yaml).
+id: final-fate-of-the-locust-host
+rank: 7
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- rare
+- concentrate
+- incarnate
+- manipulate
+- mythic
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 500
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: final-fate-of-the-locust-host
+presentation:
+  name: Final Fate of the Locust Host
+  slug: final-fate-of-the-locust-host
+  slots:
+    locustDemonLord:
+      id: locust-demon-lord
+  description: |-
+    You conjure the rotting corpse of {{slot:locustDemonLord}} to the battlefield. The corpse of {{slot:locustDemonLord}} occupies the space of a Gargantuan creature. The corpse is riddled with vermin, including countless locusts, whose collective movement grants the corpse a Speed of 60 feet and a fly Speed of 60 feet.
+
+    **Arrive** *Behold the Rotten Lord* The corpse of {{slot:locustDemonLord}} is unspeakably foul, emitting a putrid stench, and constantly twitches thanks to the movement of the millions of insects and vermin that consume it. A loud, persistent buzzing is created by the clouds of locusts surrounding it like a haze. Each living enemy creature within a 60-foot emanation must attempt a Fortitude save with the following effects.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is sickened 2.
+
+    **Failure** The creature is sickened 3 and deafened for the duration.
+
+    **Critical Failure** The creature is sickened 4, stunned 1, and deafened for the duration.
+
+    **Depart** (poison) *Feast of the Locust Host* The millions of insects and vermin feasting on {{slot:locustDemonLord}} pour out of its corpse and surge across the battlefield, consuming your enemies. This swarm deals 5d8 piercing damage and 5d8 poison damage to enemy creatures in a 60-foot emanation with a basic Reflex save. A creature that critically fails is additionally drained 2.

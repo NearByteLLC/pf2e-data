@@ -1,0 +1,18 @@
+# Battlecry! p. 26. An offensive tactic, carried for its stat-block text: the action reports `tactical-takedown` to the
+# host, which runs it. A tactic is offered once it is in the folio; preparing it and drilling the squadmates are the
+# host’s.
+id: tactical-takedown
+cost:
+  kind: actions
+  amount: 2
+traits:
+- commander
+- tactic
+effects:
+- kind: reportInformation
+  topic: tactical-takedown
+presentation:
+  name: Tactical Takedown
+  slug: tactical-takedown
+  description: |-
+    You direct a coordinated maneuver that sends an enemy tumbling down. Signal up to two squadmates within the aura of your commander’s banner. Each of those allies can Stride up to half their Speed as a reaction. If they both end this movement adjacent to an enemy, that enemy must succeed at a Reflex save against your class DC or fall prone.

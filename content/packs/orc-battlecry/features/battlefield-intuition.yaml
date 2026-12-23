@@ -1,0 +1,25 @@
+# Battlecry! p. 24. The proficiency increase is the class’s row.
+id: battlefield-intuition
+level: 15
+traits:
+- commander
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - reflex
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Battlefield Intuition
+  slug: battlefield-intuition
+  description: |-
+    Your experience across a wide array of battlefields gives you a preternatural ability to predict and avoid damaging effects. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.

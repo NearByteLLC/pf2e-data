@@ -1,0 +1,30 @@
+# Battlecry! p. 90. Carried for spell lists, builds, and its stat-block text: the cast reports `skeleton-army` to the
+# host, which runs the spell.
+id: skeleton-army
+rank: 6
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- incarnate
+- manipulate
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 100
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: skeleton-army
+presentation:
+  name: Skeleton Army
+  slug: skeleton-army
+  description: |-
+    With a fistful of compressed bones, you summon a legion of skeletal hulks to fight in your war, refusing to let them rest until they’ve given up their last inches of usefulness to your cause. The undead army occupies the space of a Huge creature and has a Speed of 40 feet.
+
+    **Arrive** *Bone March* The skeletal hulks rise from the dirt, slashing through your enemies and attacking with their dirt-encrusted, bony hands. Enemies within a 20-foot emanation take 4d8 slashing damage (basic Reflex save). On a critical failure, a creature also take 2d8 persistent bleed damage.
+
+    **Depart** *Tossed Heads* Before crumpling into a pile of bones, the skeleton army removes their skulls and throws them at the enemy lines, chattering and howling, dealing 6d6 piercing damage to enemies in a 20-foot burst (basic Reflex save) within 30 feet. On a critical failure, a creature is also frightened 2.

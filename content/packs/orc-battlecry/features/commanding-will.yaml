@@ -1,0 +1,25 @@
+# Battlecry! p. 24. The proficiency increase is the class’s row.
+id: commanding-will
+level: 11
+traits:
+- commander
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Commanding Will
+  slug: commanding-will
+  description: |-
+    You know that if you break, so too will those who follow you, and so you have cultivated a will that bends to no outside force. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.

@@ -1,0 +1,28 @@
+# Battlecry! pp. 21-25. The commander’s Warfare Lore: trained at 1st level, expert at 3rd, master at 7th, and legendary
+# at 15th. A class row cannot name a Lore subject, so this feature holds the ranks and the tactics feature grants it
+# with the subject fixed.
+id: warfare-lore-training
+level: 1
+traits:
+- commander
+choices:
+- name: warfareLoreTraining
+  kind: lore
+  applies: lore
+  options:
+  - Warfare
+proficiencyIncreases:
+- level: 3
+  choice: warfareLoreTraining
+  rank: expert
+- level: 7
+  choice: warfareLoreTraining
+  rank: master
+- level: 15
+  choice: warfareLoreTraining
+  rank: legendary
+presentation:
+  name: Warfare Lore
+  slug: warfare-lore-training
+  description: |-
+    You are trained in Warfare Lore. Your proficiency rank increases to expert at 3rd level, to master at 7th level, and to legendary at 15th level.

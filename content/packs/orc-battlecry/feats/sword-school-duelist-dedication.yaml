@@ -1,0 +1,25 @@
+# Battlecry! p. 54. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not declared:
+# the prerequisite trained in martial weapons; Organization slot `sword-school` stands for a name the printed text gives
+# (eng/setting-terms.yaml). Region slot `sword-school-region` stands for a name the printed text gives
+# (eng/setting-terms.yaml).
+id: sword-school-duelist-dedication
+level: 2
+traits:
+- uncommon
+- archetype
+- dedication
+category: archetype
+presentation:
+  name: '{{slot:swordSchool.adjective}} Duelist Dedication'
+  slug: sword-school-duelist-dedication
+  slots:
+    swordSchool:
+      id: sword-school
+    swordSchoolRegion:
+      id: sword-school-region
+  description: |-
+    **Access** You are from {{slot:swordSchoolRegion}}.
+
+    Your {{slot:swordSchool.adjective}} duelist training teaches you martial techniques and increases your dedication to the {{slot:swordSchool.adjective}} dueling sword. You become trained in your choice of Acrobatics or Athletics; if you were already trained in that skill, you become an expert instead. You gain the Additional Lore feat for Dueling Lore; if you were already trained in Dueling Lore, you also become trained in a Lore skill of your choice.
+
+    You have familiarity with {{slot:swordSchool.adjective}} dueling swords, treating them as martial weapons for the purposes of proficiency. You gain access to {{slot:swordSchool.adjective}} dueling swords.

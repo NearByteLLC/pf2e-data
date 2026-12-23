@@ -1,0 +1,40 @@
+# War of Immortals p. 154. Carried for spell lists, builds, and its stat-block text: the cast reports `beseech-the-
+# magic-herald` to the host, which runs the spell. Deity slot `magic-deity` stands for a name the printed text gives
+# (eng/setting-terms.yaml). Other slot `magic-deity-herald` stands for a name the printed text gives (eng/setting-
+# terms.yaml).
+id: beseech-the-magic-herald
+rank: 9
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- rare
+- concentrate
+- incarnate
+- manipulate
+- mythic
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 100
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: beseech-the-magic-herald
+presentation:
+  name: 'Beseech {{slot:magicDeityHerald}}'
+  slug: beseech-the-magic-herald
+  slots:
+    magicDeity:
+      id: magic-deity
+    magicDeityHerald:
+      id: magic-deity-herald
+  description: |-
+    With a whispered prayer or arcane sending, you conjure {{slot:magicDeityHerald}}, herald of {{slot:magicDeity}}. She’s a storm of magic, half white and half black, roiling in a vaguely humanoid shape. She occupies the space of a Medium creature and has a Speed of 40 feet and a fly Speed of 60 feet.
+
+    **Arrive** (sonic) *Storm’s Unbridled Destruction* {{slot:magicDeityHerald}} arrives with a flash of light and a cacophonous crash of colliding magic. All enemies in a 60-foot emanation take 8d12 sonic damage with a basic Reflex save. A creature that critically fails is additionally deafened for 10 minutes.
+
+    **Depart** (electricity, healing) *Flash of Brilliance* {{slot:magicDeityHerald}} fires a powerful arcane blast at one target within 100 feet, dealing 5d12 electricity damage with a basic Reflex save, and a powerful divine blast at one ally, healing 5d12 Hit Points. Then, {{slot:magicDeityHerald}} asks for payment in the form of a fond memory. If you pay this cost, you lose this memory, {{slot:magicDeityHerald}} gains this memory, and {{slot:magicDeityHerald}} whispers a secret into your mind; you can immediately Recall Knowledge on any subject at mythic proficiency.

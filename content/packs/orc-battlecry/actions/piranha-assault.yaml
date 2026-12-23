@@ -1,0 +1,21 @@
+# Battlecry! p. 27. A master tactic, carried for its stat-block text: the action reports `piranha-assault` to the host,
+# which runs it. A tactic is offered once it is in the folio; preparing it and drilling the squadmates are the host’s.
+id: piranha-assault
+cost:
+  kind: actions
+  amount: 1
+traits:
+- commander
+- tactic
+frequency:
+  period: tenMinutes
+effects:
+- kind: reportInformation
+  topic: piranha-assault
+presentation:
+  name: Piranha Assault
+  slug: piranha-assault
+  description: |-
+    **Frequency** once per 10 minutes
+
+    You know that a thousand small bites can fell a large foe just as surely a single well-placed hit. Designate a creature within the aura of your commander’s banner and signal all squadmates; for 1 minute, each time they attack that creature and deal damage to it of a type the creature resists, they ignore an amount of that creature’s resistance equal to your level.

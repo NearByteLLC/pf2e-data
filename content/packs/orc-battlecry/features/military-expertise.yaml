@@ -1,0 +1,18 @@
+# Battlecry! p. 24. The proficiency increases are the class’s 5th-level rows. A critical hit with a weapon the commander
+# is an expert in applies its critical specialization.
+id: military-expertise
+level: 5
+traits:
+- commander
+grants:
+- kind: criticalSpecialization
+  value: military-expertise
+  minimumRank: expert
+  where:
+    kind: strikeSource
+    is: weapon
+presentation:
+  name: Military Expertise
+  slug: military-expertise
+  description: |-
+    You’ve studied in a wide variety of weapons and learned to apply their principles in combat. Your proficiency rank for martial weapons, simple weapons, and unarmed attacks increases to expert. When you critically succeed at an attack roll with a weapon you are at least an expert with, you apply the weapon’s critical specialization effect.

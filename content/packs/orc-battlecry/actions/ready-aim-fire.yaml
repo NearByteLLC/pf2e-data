@@ -1,0 +1,24 @@
+# Battlecry! p. 28. A master tactic, carried for its stat-block text: the action reports `ready-aim-fire` to the host,
+# which runs it. A tactic is offered once it is in the folio; preparing it and drilling the squadmates are the host’s.
+id: ready-aim-fire
+cost:
+  kind: actions
+  amount: 2
+traits:
+- brandish
+- commander
+- tactic
+frequency:
+  period: tenMinutes
+effects:
+- kind: reportInformation
+  topic: ready-aim-fire
+presentation:
+  name: Ready, Aim, Fire!
+  slug: ready-aim-fire
+  description: |-
+    **Frequency** once per 10 minutes
+
+    You signal a volley of ranged attacks from your allies. Choose an enemy and signal up to three squadmates within the aura of your commander’s banner; your squadmates can Interact to reload as a free action and attempt a ranged Strike against the enemy as a reaction
+
+    **Special** If one of your squadmates knows or has prepared a cantrip with a range of 30 feet or more that deals damage and requires 2 or fewer actions to cast, they can cast it targeting the enemy instead of taking the other actions normally granted by this tactic.

@@ -1,0 +1,26 @@
+# War of Immortals p. 56. Grants a animist feat of at most half the level at which this feat is taken; each selection
+# grants another. Not declared: the refusal of an animist feat with the wandering trait.
+id: animists-power
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: spiritual-awakening
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - animist
+repeatable: true
+category: archetype
+presentation:
+  name: Animist’s Power
+  slug: animists-power
+  description: |-
+    You gain one animist feat. For the purpose of meeting its prerequisites, your animist level is equal to half your character level. You can’t use this feat to gain animist feats with the wandering trait.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another animist feat.

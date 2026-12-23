@@ -1,0 +1,24 @@
+# Battlecry! p. 55. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not declared:
+# the prerequisite you have taken the last name of Sword-School; the prerequisite sworn to the Sword-School swordpact,
+# and demonstrated skill at swordplay by winning a duel using only a sword in the presence of a Sword-School swordlord;
+# Organization slot `sword-school` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: sword-school-swordlord
+level: 20
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: sword-school-duelist-dedication
+category: archetype
+presentation:
+  name: '{{slot:swordSchool.adjective}} Swordlord'
+  slug: sword-school-swordlord
+  slots:
+    swordSchool:
+      id: sword-school
+  description: |-
+    You are a {{slot:swordSchool.adjective}} swordlord. You can always obtain free room and board at the {{slot:swordSchool.adjective}} Academy for yourself and your allies. You can use Dueling Lore instead of Diplomacy to Make an Impression or Request provided that the target you are Making an Impression on would be aware of the {{slot:swordSchool.adjective}} swordlords or your Request is related to your standing as a swordlord.
+
+    Whenever you successfully Strike a creature with a {{slot:swordSchool.adjective}} dueling sword, you gain 5 temporary Hit Points (or 10 temporary Hit Point on a critical success) that last for 1 round.
+
+    **Special** You can’t take both this feat and Swordlord Exile.

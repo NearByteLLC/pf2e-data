@@ -1,0 +1,33 @@
+# Battlecry! p. 86. Carried for spell lists, builds, and its stat-block text: the cast reports `fallen-soldiers-lament`
+# to the host, which runs the spell.
+id: fallen-soldiers-lament
+rank: 4
+traditions:
+- divine
+- occult
+traits:
+- rare
+- concentrate
+- illusion
+- manipulate
+- mental
+- visual
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 100
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: fallen-soldiers-lament
+presentation:
+  name: Fallen Soldier’s Lament
+  slug: fallen-soldiers-lament
+  description: |-
+    **Targets** 1 corpse of a Medium or smaller creature that has died within the past 8 hours; **Duration** sustained for up to 1 minute
+
+    You raise an illusion in the space of a fallen foe, crafting it to resemble a ghost of your target before parading it across the battlefield. Whenever you Cast this Spell or Sustain this spell, you move the illusion up to 30 feet and cause each enemy in a 30-foot emanation of the spirit to attempt a Will save against your spell DC. Enemies who fail become frightened 1 (or frightened 2 on a critical failure).
+
+    **Heightened (6th)** You can target a corpse of any size that has died within the past 8 hours.

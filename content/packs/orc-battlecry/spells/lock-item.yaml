@@ -1,0 +1,37 @@
+# Battlecry! p. 88. Carried for spell lists, builds, and its stat-block text: the cast reports `lock-item` to the host,
+# which runs the spell.
+id: lock-item
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: lock-item
+presentation:
+  name: Lock Item
+  slug: lock-item
+  description: |-
+    **Targets** one object held by one creature and the creature holding it; **Duration** varies
+
+    One object held by a creature becomes fused to that creature’s hand and can’t be put down. To Disarm or Steal the item, the result of the skill check must exceed the spell’s DC or the normal DC, whichever is higher. To voluntarily drop the weapon, the target must spend an Interact action rather than a free action, and then succeed at a Reflex save; the target must also attempt a Reflex save to Interact to put away or swap the object. On a failed save, the action is wasted, but on a success, they drop the item and the spell ends. An unwilling creature must attempt an initial Reflex save against *lock item*. A willing creature can choose to critically fail the saving throw.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is affected for 1 round.
+
+    **Failure** The creature is affected for 4 rounds.
+
+    **Critical Failure** The creature is affected for 1 minute.
+
+    **Heightened (+2)** You can target either one additional object held by the same creature or one additional object held by one additional creature.
