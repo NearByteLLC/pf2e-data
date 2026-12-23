@@ -1,0 +1,33 @@
+# generated
+# Treasure Vault p. 68. Clown Monarch: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: in the affliction, in stage 1, “must succeed at a DC 5 flat check when attempting a Stand action or the
+# action fails, is lost”; in stage 2, “as stage 1 but the DC is 10”; in stage 3, “as stage 1 but the DC is 15”.
+id: clown-monarch-affliction
+level: 5
+traits:
+- injury
+- poison
+save: fortitude
+dc: 22
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: applyCondition
+    condition: prone
+  duration:
+    kind: rounds
+    amount: 1
+- effects: []
+  duration:
+    kind: rounds
+    amount: 1
+- effects: []
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Clown Monarch
+  slug: clown-monarch-affliction

@@ -1,0 +1,36 @@
+# generated
+# Treasure Vault p. 123. A tattoo, level 3; its traits are carried as labels.
+# A printed sentence, or part of one, on where in the setting the item is found or who made it is dropped. Language slot
+# `seven-clans-language` stands for a name the printed text gives (eng/setting-terms.yaml). People slot `skull-clan`
+# stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: its printed usage, “tattooed on the body”, which is carried as worn.
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: skull-clan-unifying-emblem
+category: gear
+level: 3
+price:
+  gold: 60
+bulk: '-'
+usage:
+  kind: worn
+labels:
+- invested
+- magical
+- tattoo
+undeclaredActivations: 1
+presentation:
+  name: '{{slot:skullClan.adjective}} Unifying Emblem'
+  slug: skull-clan-unifying-emblem
+  slots:
+    sevenClansLanguage:
+      id: seven-clans-language
+    skullClan:
+      id: skull-clan
+  description: |-
+    These tattoos were first created using designs and techniques from the seven clans of one people. Each clan is known for one tattoo in particular. The clans would seal alliances in ancient days by tattooing their emblems on members of other clans to symbolically share their gifts. Though these tattoos are respected, the clans reserve their most prestigious symbols for true members of the clan.
+
+    The tattoo allows you to understand and speak {{slot:sevenClansLanguage}}. If you already know that language, you instead gain a +1 item bonus on Diplomacy checks you make when speaking {{slot:sevenClansLanguage}} to someone who understands it.
+
+    **Activate** The actions required to Activate the tattoo are the same as those needed to cast its spell; **Frequency** once per day; **Effect** The tattoo casts its spell.
+
+    The tattoo of the Skull clan depicts a broken maxilla and mandible. It can cast *ventriloquism*.

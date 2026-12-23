@@ -1,0 +1,72 @@
+# generated
+# Treasure Vault p. 70. Pummel-Growth Toxin: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+# Not declared: in the affliction, in stage 1, “must succeed at a DC 5 flat check to perform an action with the
+# manipulate trait or the action fails, is lost”.
+id: pummel-growth-toxin-affliction
+level: 13
+traits:
+- injury
+- morph
+- poison
+save: fortitude
+dc: 32
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: bludgeoning
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+  - kind: applyCondition
+    condition: slowed
+    value: 2
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: bludgeoning
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Pummel-Growth Toxin
+  slug: pummel-growth-toxin-affliction

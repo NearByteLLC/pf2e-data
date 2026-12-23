@@ -1,0 +1,44 @@
+# generated
+# Treasure Vault p. 68. Execution Powder: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: execution-powder-affliction
+level: 14
+traits:
+- injury
+- poison
+save: fortitude
+dc: 34
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 7
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 9
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 12
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Execution Powder
+  slug: execution-powder-affliction

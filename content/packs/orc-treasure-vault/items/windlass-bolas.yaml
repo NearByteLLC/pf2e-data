@@ -1,0 +1,56 @@
+# generated
+# Treasure Vault p. 34. A specific magic weapon, level 6: bola, with the base item's profile and its runes
+# (weapon-potency-1, striking, returning).
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: windlass-bolas
+category: weapon
+level: 6
+price:
+  gold: 200
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  nonlethal: true
+  knockoutCondition: unconscious
+  group: sling
+  rangeIncrementFeet: 20
+  criticalSpecialization:
+    group: sling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - returning
+traits:
+- rangedTrip
+- thrown
+labels:
+- clockwork
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Windlass Bolas
+  slug: windlass-bolas
+  description: |-
+    Clockwork mechanisms tick away inside the weights of these *+1 striking returning bolas*, spooling out more cord in midair.
+
+    **Activate** [one-action] (manipulate) **Frequency** once per day; **Effect** The cord of the bola snakes out as you throw it, allowing the weapon to wrap around a group of enemies. You use the bolas to attempt a ranged Trip against all creatures in a 5-foot radius burst within the weapon’s first range increment. Roll a separate Athletics check for each target. Each attempt counts toward your multiple attack penalty, but don’t increase your penalty until you have made all the attempts.

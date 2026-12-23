@@ -1,0 +1,50 @@
+# generated
+# Treasure Vault p. 30. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (scatter), which are labels and stand in the text.
+id: spraysling
+category: weapon
+level: 0
+price:
+  gold: 1
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: sling
+  rangeIncrementFeet: 20
+  reload: 1
+  ammunition: sprayPellet
+  criticalSpecialization:
+    group: sling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+traits:
+- propulsive
+labels:
+- uncommon
+- halfling
+- scatter
+presentation:
+  name: Spraysling
+  slug: spraysling
+  description: |-
+    **Scatter 5 feet** This weapon fires a cluster of pellets in a wide spray. Scatter always has an area listed with it, indicating the radius of the spray. On a hit, the primary target of attacks with a scatter weapon takes the listed damage, and the target and all other creatures within the listed radius around it take 1 point of splash damage per weapon damage die, of the same type as the initial attack.
+
+    A spraysling is similar to a standard sling but with a wider cup fitted with a thin blade affixed to the cup’s edges. When used to make an attack with a specially prepared packet of spray pellets, the razor slices open the packet and the weapon launches a cluster of stinging pellets.

@@ -1,0 +1,44 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+id: bladed-scarf
+category: weapon
+level: 0
+price:
+  gold: 3
+bulk: '1'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+traits:
+- disarm
+- finesse
+- reach
+- sweep
+- trip
+labels:
+- uncommon
+presentation:
+  name: Bladed Scarf
+  slug: bladed-scarf
+  description: |-
+    The thin metal plates interwoven throughout this long scarf turn a fashion accessory into a deadly weapon.

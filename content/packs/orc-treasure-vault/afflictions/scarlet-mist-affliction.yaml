@@ -1,0 +1,61 @@
+# generated
+# Treasure Vault p. 70. Scarlet Mist: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: in the affliction, in stage 1, “1 poison splash damage”; in stage 2, “2 poison splash damage”; in stage
+# 3, “3 poison splash damage”.
+id: scarlet-mist-affliction
+level: 8
+traits:
+- injury
+- poison
+save: fortitude
+dc: 25
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  - kind: persistentDamage
+    damage:
+      count: 1
+      sides: 4
+    damageType: bleed
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  - kind: persistentDamage
+    damage:
+      count: 2
+      sides: 4
+    damageType: bleed
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  - kind: persistentDamage
+    damage:
+      count: 3
+      sides: 4
+    damageType: bleed
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Scarlet Mist
+  slug: scarlet-mist-affliction

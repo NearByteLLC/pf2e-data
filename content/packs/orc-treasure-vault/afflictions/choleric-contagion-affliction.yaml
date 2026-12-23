@@ -1,0 +1,44 @@
+# generated
+# Treasure Vault p. 67. Choleric Contagion: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+id: choleric-contagion-affliction
+level: 18
+traits:
+- injury
+- poison
+save: fortitude
+dc: 40
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 6
+      sides: 10
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 8
+      sides: 10
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 10
+      sides: 10
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Choleric Contagion
+  slug: choleric-contagion-affliction

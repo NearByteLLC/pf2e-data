@@ -1,0 +1,71 @@
+# generated
+# Treasure Vault p. 68. Curare: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: in the affliction, in stage 3, “If the victim fails the saving throw while at Stage 3, the poison ends
+# and the victim is paralyzed for 2d6 minutes.”.
+id: curare-affliction
+level: 8
+traits:
+- incapacitation
+- injury
+- poison
+save: fortitude
+dc: 25
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Curare
+  slug: curare-affliction

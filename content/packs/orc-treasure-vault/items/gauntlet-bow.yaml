@@ -1,0 +1,41 @@
+# generated
+# Treasure Vault p. 30. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (capacity), which are labels and stand in the text.
+id: gauntlet-bow
+category: weapon
+level: 0
+price:
+  gold: 9
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+freeHandTrait: true
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 60
+  reload: 1
+  ammunition: bolt
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+traits:
+- parry
+labels:
+- capacity
+presentation:
+  name: Gauntlet Bow
+  slug: gauntlet-bow
+  description: |-
+    **Capacity 4** Weapons that have the capacity trait typically have multiple barrels or chambers capable of containing a bolt or round of ammunition. Capacity is always accompanied by a number indicating the number of barrels or chambers. After firing a capacity weapon, you can select the next loaded barrel or chamber as an Interact action that doesn’t require a free hand. You can use abilities that let or require you to Interact to reload to switch barrels or chambers of a capacity weapon instead. Each barrel or chamber can be individually reloaded after it’s fired as a separate Interact action.
+
+    The gauntlet bow is a heavy metal glove with a built-in crossbow and rotating chamber mechanism for easy reloading. A gauntlet bow can be used to make melee attacks like a standard gauntlet. You can’t reload a gauntlet bow with the hand wielding it.

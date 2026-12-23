@@ -1,0 +1,47 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (brace), which are labels and stand in the text.
+id: long-hammer
+category: weapon
+level: 0
+price:
+  gold: 5
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  group: hammer
+  criticalSpecialization:
+    group: hammer
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+traits:
+- reach
+- trip
+- versatile:
+  - piercing
+labels:
+- brace
+- dwarf
+presentation:
+  name: Long Hammer
+  slug: long-hammer
+  description: |-
+    **Brace** A brace weapon is effective at damaging moving opponents. When you Ready to Strike an opponent that moves within your reach, until the start of your next turn Strikes with the brace weapon deal an additional 2 precision damage for each weapon damage die it has.
+
+    The long hammer features a pronged hammer head designed for damaging knees and ankles, counterbalanced by a stout spike and affixed to a reinforced shaft between 5 and 7 feet long.

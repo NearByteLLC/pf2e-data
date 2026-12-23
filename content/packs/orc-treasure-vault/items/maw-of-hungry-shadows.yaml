@@ -1,0 +1,39 @@
+# generated
+# Treasure Vault p. 112. A grimoire, level 18; its traits are carried as labels.
+# Plane slot `shadow-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: its usage, which the book does not print, so it is held in one hand.
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: maw-of-hungry-shadows
+category: gear
+level: 18
+price:
+  gold: 21000
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- grimoire
+- incapacitation
+- magical
+- shadow
+- teleportation
+undeclaredActivations: 1
+presentation:
+  name: Maw of Hungry Shadows
+  slug: maw-of-hungry-shadows
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    Shadows swirl around this soot-black tome, swallowing up any light that touches them. A faint whispering emanates from the grimoire’s pages when opened.
+
+    **Activate** [one-action] (concentrate) **Frequency** once per day; **Trigger** Your last action was to cast a spell prepared from this grimoire that has the shadow trait; **Effect** Your shadow, and that of the tome, elongates and reaches hungrily for one foe within 30 feet, who must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is blinded for 1 round and drained 1 as the shadows scrape across it.
+
+    **Failure** The creature is blinded for 1 minute and drained 2 as the shadows seize it.
+
+    **Critical Failure** As failure, but the shadows also pull the creature into the tome, teleporting it to {{slot:shadowPlane}}.

@@ -1,0 +1,51 @@
+# generated
+# Treasure Vault p. 44. An alchemical bomb, level 18: a martial thrown weapon with a range increment of 20 feet that
+# adds no Strength modifier to damage and is used up by the Strike. Its traits are carried as labels.
+# Not declared: what the bomb does beyond its attack bonus and damage, which is carried as text.
+id: greater-boulder-seed
+category: weapon
+level: 18
+price:
+  gold: 3600
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- alchemical
+- bomb
+- consumable
+- splash
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 4
+    sides: 4
+  damageType: bludgeoning
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      flat: 4
+    damageType: bludgeoning
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 3
+  criticalSpecialization:
+    group: bomb
+    effects:
+    - kind: widenSplash
+      radiusFeet: 10
+traits:
+- thrown
+undeclaredActivations: 1
+presentation:
+  name: Greater Boulder Seed
+  slug: greater-boulder-seed
+  description: |-
+    **Activate** [one-action] Strike This bomb is made of volatile fluids that rapidly expand and harden when exposed to air. A boulder seed grants an item bonus to attack rolls and deals bludgeoning damage and bludgeoning splash damage, according to the bomb’s type. When activated, the bomb fills a 5-foot cube with hardened foam, which has stats according to the bomb’s type and which pushes a primary target of a certain size or smaller occupying that space 5 feet away from you. On a critical hit, the target also falls prone. The splash zone fills with rubble, creating difficult terrain. The “boulder” the bomb creates fails all saving throws and loses 1 Hardness per round, disintegrating into fine powder when the boulder’s Hardness is reduced to 0. At that time, the difficult terrain the bomb created also disappears.
+
+    You gain a +3 item bonus to attack rolls, and the bomb deals 4d4 bludgeoning damage plus 4 bludgeoning splash damage. It creates a boulder as hard as stone (Hardness 10, HP 40) that pushes Large or smaller targets.

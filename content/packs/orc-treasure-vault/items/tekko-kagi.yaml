@@ -1,0 +1,51 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+id: tekko-kagi
+category: weapon
+level: 0
+price:
+  silver: 2
+bulk: L
+usage:
+  kind: held
+  hands: 1
+freeHandTrait: true
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: brawling
+  criticalSpecialization:
+    group: brawling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: untilEndOfNextTurn
+      criticalFailure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: untilEndOfNextTurn
+traits:
+- agile
+- disarm
+- finesse
+- parry
+labels:
+- uncommon
+- monk
+presentation:
+  name: Tekko-Kagi
+  slug: tekko-kagi
+  description: |-
+    Four curved blades attached to a sturdy handlebar give the wielder of this close-combat weapon the illusion of having claws that extend from their fist.

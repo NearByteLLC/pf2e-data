@@ -1,0 +1,40 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (modular), which are labels and stand in the text.
+# Not declared: the choice of damage type; the profile deals slashing.
+id: polytool
+category: weapon
+level: 1
+price:
+  gold: 10
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+traits:
+- agile
+labels:
+- uncommon
+- modular
+presentation:
+  name: Polytool
+  slug: polytool
+  description: |-
+    **Modular (B, P, or S)** The weapon has multiple configurations that you can switch between using an Interact action. Typically, switching between configurations of a modular weapon enables it to deal different types of damage (listed in the trait, such as “modular B, P, or S”), though it’s possible for a modular weapon’s description to list more complicated configurations.
+
+    The polytool is a small metal rod with a number of simple tools folded inside. The user can extend a long ceramic blade, as well as an awl, chisel, file, flint and steel, hook, inkpen, magnifying glass, pliers, scissors, and a small saw. The flint and steel can be used up to 10 times before needing to be replaced.

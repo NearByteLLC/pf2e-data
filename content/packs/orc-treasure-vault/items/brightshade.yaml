@@ -1,0 +1,35 @@
+# generated
+# Treasure Vault p. 67. A poison, level 4; its traits are carried as labels.
+# Plane slot `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the poison’s affliction: the engine has no operation for what its stages do.
+# Not declared: applying the poison.
+id: brightshade
+category: gear
+level: 4
+price:
+  gold: 18
+bulk: L
+usage:
+  kind: held
+  hands: 2
+labels:
+- alchemical
+- consumable
+- injury
+- poison
+- vitality
+undeclaredActivations: 1
+presentation:
+  name: Brightshade
+  slug: brightshade
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    **Activate** [two-actions] (manipulate)
+
+    Brewed from a plant native to {{slot:feyPlane}}, brightshade destroys tissue, living or dead. Victims of this poison take poison damage if they’re alive and vitality damage if they’re undead.
+
+    **Saving Throw** DC 21 Fortitude; **Maximum Duration** 6 rounds;
+
+    **Stage 1** 1d6 poison or vitality damage (1 round); **Stage 2** 2d6 poison or vitality damage (1 round)

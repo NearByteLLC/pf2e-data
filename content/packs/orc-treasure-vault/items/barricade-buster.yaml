@@ -1,0 +1,58 @@
+# generated
+# Treasure Vault p. 30. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (kickback, razing, repeating), which are labels and stand in the
+# text.
+id: barricade-buster
+category: weapon
+level: 1
+price:
+  gold: 9
+bulk: '3'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: ranged
+  category: advanced
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  group: firearm
+  rangeIncrementFeet: 40
+  reload: 0
+  ammunition: barricadeBusterRound
+  volleyFeet: 20
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+labels:
+- uncommon
+- kickback
+- orc
+- razing
+- repeating
+presentation:
+  name: Barricade Buster
+  slug: barricade-buster
+  description: |-
+    **Kickback** A kickback weapon is extra powerful and difficult to use. A kickback weapon deals 1 additional damage with all attacks. Firing a kickback weapon gives a –2 circumstance penalty to the attack roll, but characters with a +2 or greater Strength modifier ignore the penalty. Attaching a kickback weapon to stabilizers can lower or negate this penalty.
+
+    **Razing** Razing weapons are particularly good at damaging objects, structures, and vehicles. Whenever you deal damage to an object (including shields and animated objects), structure, or vehicle with a razing weapon, the object takes an amount of additional damage equal to double the number of weapon damage dice.
+
+    **Repeating** A repeating weapon is a type of ranged weapon with a shorter reload time. These weapons can’t be loaded with individual arrows, bolts, or rounds; instead, they require a magazine of specialized ammunition to be loaded into a special slot. Once that magazine is in place, the weapon automatically loads the ammunition each time it is cocked to fire, reducing its reload to the value in its reload entry (typically 0). When the ammunition runs out, a new magazine must be loaded, which requires a free hand and 3 Interact actions (to remove the old magazine, retrieve the new magazine, and slot the new magazine in place). These actions don’t need to be consecutive and are the same as Interacting to reload.
+
+    The barricade buster features eight barrels fixed around a central pivot attached to a handle and firing mechanism. A barricade buster fires spheres of metal with extreme velocity and very little accuracy.
+
+    **Firearm Critical Specialization** The target must succeed at a Fortitude save against your class DC or be stunned 1.

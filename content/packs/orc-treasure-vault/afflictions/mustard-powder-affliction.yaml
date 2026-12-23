@@ -1,0 +1,57 @@
+# generated
+# Treasure Vault p. 70. Mustard Powder: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: in the affliction, in stage 2, “unable to smell”; in stage 3, “unable to smell”.
+id: mustard-powder-affliction
+level: 5
+traits:
+- inhaled
+- poison
+save: fortitude
+dc: 22
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: dazzled
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 4
+    damageType: poison
+  - kind: applyCondition
+    condition: dazzled
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: dazzled
+  - kind: applyCondition
+    condition: sickened
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Mustard Powder
+  slug: mustard-powder-affliction

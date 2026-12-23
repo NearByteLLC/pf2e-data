@@ -1,0 +1,63 @@
+# generated
+# Treasure Vault p. 35. A specific magic weapon, level 7: whip, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: alghollthu-whip
+category: weapon
+level: 7
+price:
+  gold: 350
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  nonlethal: true
+  knockoutCondition: unconscious
+  group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- disarm
+- finesse
+- reach
+- trip
+labels:
+- uncommon
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Alghollthu Whip
+  slug: alghollthu-whip
+  description: |-
+    This fleshy *+1 striking whip* is obviously crafted from the tentacle of some fearsome beast, likely an aqudel, and constantly strobes with small patterns of light.
+
+    **Activate** [one-action] (concentrate, occult, visual) **Frequency** once per day; **Requirements** Your last action was a successful Strike, Grapple, or Trip with the *alghollthu whip*; **Effect** Patterns on the skin of the whip strobe in a rapid pulse. The creature your attack succeeded against must attempt a DC 23 Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is dazzled until the end of your next turn.
+
+    **Failure** The target is dazzled until the end of your next turn and stunned 1.
+
+    **Critical Failure** The target is dazzled until the end of your next turn and stunned 2.
+
+    **Craft Requirements** The initial raw materials must include a tentacle from an aqudel.

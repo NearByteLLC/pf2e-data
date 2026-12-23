@@ -1,0 +1,41 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+id: meteor-hammer
+category: weapon
+level: 0
+price:
+  gold: 3
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+traits:
+- backswing
+- disarm
+- reach
+- trip
+presentation:
+  name: Meteor Hammer
+  slug: meteor-hammer
+  description: |-
+    This weapon consists of a long chain connected to a heavy weight at each end. When a wielder swings the weights by the chain, they build momentum and can serve as deadly bludgeons with incredible reach.

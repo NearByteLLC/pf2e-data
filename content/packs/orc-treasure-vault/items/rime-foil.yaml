@@ -1,0 +1,48 @@
+# generated
+# Treasure Vault p. 34. A specific magic weapon, level 11: rapier, with the base item's profile and its runes
+# (weapon-potency-2, striking, frost).
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: rime-foil
+category: weapon
+level: 11
+price:
+  gold: 1400
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-2
+  - striking
+  - frost
+traits:
+- deadly: d8
+- disarm
+- finesse
+labels:
+- uncommon
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Rime Foil
+  slug: rime-foil
+  description: |-
+    The steely blue blade of this *+2 striking frost rapier* emerges from a hilt wrapped in thick leather and trimmed in fur to protect the wielder’s hand.
+
+    **Activate** [two-actions] (concentrate, manipulate) **Frequency** once per day; **Requirements** You hit a creature using the *rime foil* as your last action; **Effect** You cast 5th-rank *phantom prison* on the target (DC 22 Will to disbelieve). If the target has been damaged by a *shattered plan* in the last round, the DC is instead 24.
+
+    **Special** The *rime foil* pairs with the *shattered plan*.

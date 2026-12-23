@@ -1,0 +1,52 @@
+# generated
+# Treasure Vault p. 69. Gorgon’s Breath: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: the duration of stage 4, which the book does not print, so it is one round, as the maximum duration is
+# counted.
+# Not declared: in the affliction, in stage 4, “petrified permanently”.
+id: gorgons-breath-affliction
+level: 13
+traits:
+- inhaled
+- poison
+save: fortitude
+dc: 32
+onset:
+  kind: rounds
+  amount: 1
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: bludgeoning
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: petrified
+  duration:
+    kind: rounds
+    amount: 1
+- effects: []
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Gorgon’s Breath
+  slug: gorgons-breath-affliction

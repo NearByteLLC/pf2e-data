@@ -31,6 +31,9 @@ engine consumes.
 > `orc-howl-of-the-wild` is a first draft of Howl of the Wild: six ancestries, four class options, seven archetypes, 270 feats, 33 spells, 112 items,
 > 76 creatures, and 19 animal companions, with the errata applied. It depends on the packs above other than `orc-npc-core`, `orc-battlecry`, and `orc-war-of-immortals`. Its siege weapons
 > and creature adjustments are held.
+> `orc-treasure-vault` is a first draft of Treasure Vault (Remastered): 1,034 items (base armor, shields, and weapons, runes, specific items, bombs, poisons, other
+> consumables, tattoos, spellhearts, staves, and wands) and three general feats. It depends on the packs above other than `orc-npc-core`, `orc-battlecry`,
+> `orc-war-of-immortals`, and `orc-howl-of-the-wild`. Its artifacts, cursed items, intelligent items, and relics are held.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 
 The repository names a game system; it is not affiliated with or endorsed by the publisher of that system.

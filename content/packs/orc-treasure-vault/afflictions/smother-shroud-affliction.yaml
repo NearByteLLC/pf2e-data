@@ -1,0 +1,57 @@
+# generated
+# Treasure Vault p. 70. Smother Shroud: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: the duration of stage 3, which the book does not print, so it is one round, as the maximum duration is
+# counted.
+# Not declared: in the affliction, in stage 2, “a –4 status penalty to Perception checks to hear, smell, must succeed at
+# a DC 10 flat check to take actions with the auditory trait or the action is lost”; in stage 3, “unable to smell,
+# unable to take actions with the auditory trait, unable to breathe”.
+id: smother-shroud-affliction
+level: 7
+traits:
+- injury
+- poison
+save: fortitude
+dc: 22
+maximumDuration:
+  kind: rounds
+  amount: 10
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 4
+    damageType: poison
+  - kind: applyCondition
+    condition: dazzled
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 4
+    damageType: poison
+  - kind: applyCondition
+    condition: dazzled
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 4
+    damageType: poison
+  - kind: applyCondition
+    condition: blinded
+  - kind: applyCondition
+    condition: deafened
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Smother Shroud
+  slug: smother-shroud-affliction

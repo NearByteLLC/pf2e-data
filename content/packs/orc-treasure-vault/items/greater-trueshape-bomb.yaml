@@ -1,0 +1,57 @@
+# generated
+# Treasure Vault p. 45. An alchemical bomb, level 18: a martial thrown weapon with a range increment of 20 feet that
+# adds no Strength modifier to damage and is used up by the Strike. Its traits are carried as labels.
+# Not declared: what the bomb does beyond its attack bonus and damage, which is carried as text.
+id: greater-trueshape-bomb
+category: weapon
+level: 18
+price:
+  gold: 3750
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- alchemical
+- bomb
+- consumable
+- poison
+- splash
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 4
+    sides: 6
+  damageType: poison
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 4
+      sides: 4
+    damageType: poison
+    persistent: true
+  - damage:
+      flat: 4
+    damageType: poison
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 3
+  criticalSpecialization:
+    group: bomb
+    effects:
+    - kind: widenSplash
+      radiusFeet: 10
+traits:
+- thrown
+undeclaredActivations: 1
+presentation:
+  name: Greater Trueshape Bomb
+  slug: greater-trueshape-bomb
+  description: |-
+    **Activate** [one-action] Strike Concentrated wolfsbane and other anti-shapechanger reagents fill trueshape bombs. These bombs grant an item bonus to attack rolls and deal poison damage, persistent poison damage, and poison splash damage, according to their type. If the primary target is under the effects of a morph or polymorph effect, it must succeed at a Fortitude saving throw at the bomb’s listed DC, or else the effects end and the creature returns to its normal form. Targets taking persistent poison damage from this bomb must succeed at another Fortitude saving throw at the same DC to change shape using a morph or polymorph effect. The persistent damage can last up to 1 minute.
+
+    You gain a +3 item bonus to attack rolls, and the bomb deals 4d6 poison damage, 4d4 persistent poison damage, and 4 poison splash damage. The Fortitude DC is 40.
