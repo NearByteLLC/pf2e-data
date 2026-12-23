@@ -1,0 +1,40 @@
+# Dark Archive p. 35. The class DC’s increase is the class’s row. The additional skill increase, limited to four skills,
+# is a choice of the rank it raises from and then of the skill.
+id: thaumaturgic-expertise
+level: 9
+traits:
+- thaumaturge
+choices:
+- name: thaumaturgicExpertiseIncrease
+  kind: option
+  count: 1
+  options:
+  - thaumaturgic-expertise-untrained-to-trained
+  - thaumaturgic-expertise-trained-to-expert
+  - thaumaturgic-expertise-expert-to-master
+grants:
+- kind: feature
+  value: thaumaturgic-expertise-untrained-to-trained
+  when:
+    kind: choice
+    name: thaumaturgicExpertiseIncrease
+    is: thaumaturgic-expertise-untrained-to-trained
+- kind: feature
+  value: thaumaturgic-expertise-trained-to-expert
+  when:
+    kind: choice
+    name: thaumaturgicExpertiseIncrease
+    is: thaumaturgic-expertise-trained-to-expert
+- kind: feature
+  value: thaumaturgic-expertise-expert-to-master
+  when:
+    kind: choice
+    name: thaumaturgicExpertiseIncrease
+    is: thaumaturgic-expertise-expert-to-master
+presentation:
+  name: Thaumaturgic Expertise
+  slug: thaumaturgic-expertise
+  description: |-
+    You’ve learned deeper secrets of the supernatural, and your abilities are harder to resist. Your proficiency rank for your thaumaturge class DC increases to expert.
+
+    You also gain an additional skill increase, which you can apply only to Arcana, Nature, Occultism, or Religion.

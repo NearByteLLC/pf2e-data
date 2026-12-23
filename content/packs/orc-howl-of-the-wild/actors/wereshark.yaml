@@ -1,0 +1,105 @@
+# generated
+# Howl of the Wild p. 197. Printed statistics; what no member carries is in the description as the printed line.
+id: wereshark
+level: 4
+size: large
+traits:
+- amphibious
+- beast
+- human
+- humanoid
+- werecreature
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 4
+  intelligence: -1
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 12
+  reflex: 11
+  will: 8
+  athletics: 12
+  stealth: 9
+  survival: 8
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 75
+senses:
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: trident
+  definition:
+    packId: orc-player-core
+    id: trident
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: silver
+  amount: 5
+strikes:
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 12
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - wereshark-curse-of-the-wereshark
+- key: trident
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - wereshark-fish-fork
+- key: trident-ranged
+  attackModifier: 13
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: wereshark-blood-scent
+- kind: feature
+  value: wereshark-shark-empathy
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: wereshark-change-shape
+- kind: action
+  value: wereshark-curse-of-the-wereshark
+- kind: action
+  value: wereshark-fish-fork
+- kind: feature
+  value: wereshark-moon-frenzy
+presentation:
+  name: Wereshark
+  slug: wereshark
+  description: |-
+    **Languages** shark empathy
+
+    **Skills** Stealth +9 (+11 in water)

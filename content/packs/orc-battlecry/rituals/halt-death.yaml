@@ -1,0 +1,72 @@
+# Battlecry! p. 93. A rank-10 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the Lore subject of the primary check,
+# Warfare Lore, which a primary caster’s skill cannot name; the subject of the third secondary check, the Lore of the
+# deity who judges the dead; the protection against death. Deity slot `death-deity` stands for a name the printed text
+# gives (eng/setting-terms.yaml).
+id: halt-death
+rank: 10
+traits:
+- rare
+- vitality
+castTimeMinutes: 480
+cost:
+  kind: material
+  amount: 10000
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: legendary
+  skills:
+  - lore
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - medicine
+- skills:
+  - occultism
+- skills:
+  - lore
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 5280
+duration:
+  kind: days
+  amount: 1
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Halt Death
+  slug: halt-death
+  slots:
+    deathDeity:
+      id: death-deity
+  description: |-
+    **Cast** 8 hours; **Cost** an hourglass filled with ebon sand, worth at least 10,000 gp; **Secondary Casters** 3
+
+    **Primary Check** Warfare Lore (legendary); **Secondary Checks** Medicine, Occultism, Lore about {{slot:deathDeity}}
+
+    **Area** 1-mile-radius emanation centered on you; **Targets** all living creatures
+
+    **Duration** 1 day
+
+    While death may be war’s stock and trade, you attempt to momentarily delay the inevitable. Upon the successful completion of the ritual, the sands of the hourglass begin to slowly float upward into the upper bulb over the course of the next 24 hours. The hourglass shatters at the end of the ritual’s duration, ending the protective magic.
+
+    **Critical Success** All living creatures within the area are guarded against death, gaining a +4 status bonus to saving throws against death effects. In addition, when a living creature in the area succeeds at a recovery check, they get a critical success instead. Finally, the first time during the duration that a living creature would be reduced to dying 2 or higher, that creature remains at dying 1 instead.
+
+    **Success** All living creatures within the area are guarded against death, gaining a +2 status bonus to saving throws against death effects. In addition, the first time during the duration that a living creature would be reduced to dying 3 or higher, that creature remains at dying 2 instead.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** Attempting to stave off death earns the ire of {{slot:deathDeity}}. You and all the secondary casters become doomed 2. This condition can’t be reduced or removed for 1 week.

@@ -1,0 +1,45 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (razing), which are labels and stand in the text.
+id: dwarven-dorn-dergar
+category: weapon
+level: 0
+price:
+  gold: 8
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: melee
+  category: advanced
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+traits:
+- reach
+labels:
+- uncommon
+- dwarf
+- razing
+presentation:
+  name: Dwarven Dorn-Dergar
+  slug: dwarven-dorn-dergar
+  description: |-
+    **Razing** Razing weapons are particularly good at damaging objects, structures, and vehicles. Whenever you deal damage to an object (including shields and animated objects), structure, or vehicle with a razing weapon, the object takes an amount of additional damage equal to double the number of weapon damage dice.
+
+    A heavy, weighted cube of metal at the end of a long chain, the dorn-dergar is used by dwarven berserkers and sappers who specialize in breaking through lines of shielded opponents or disabling enemy siege weapons.

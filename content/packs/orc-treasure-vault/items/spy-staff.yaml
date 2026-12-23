@@ -1,0 +1,48 @@
+# generated
+# Treasure Vault p. 134. A staff, level 7; its spell list is declared as the `staff` member, each type listing the lower
+# types' spells again.
+# A printed sentence, or part of one, on where in the setting the item is found or who made it is dropped.
+# Not declared: what its list takes from books no pack carries (message rune), left out of the declared list.
+# Not declared: the effects its text describes beside the spell list, which are carried as text.
+id: spy-staff
+category: gear
+level: 7
+price:
+  gold: 340
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+labels:
+- uncommon
+- magical
+- staff
+staff:
+  cantrips:
+  - message
+  ranks:
+  - rank: 1
+    spells:
+    - illusory-disguise
+    - invisible-item
+  - rank: 2
+    spells:
+    - disguise-magic
+    - humanoid-form
+    - illusory-disguise
+undeclaredActivations: 1
+presentation:
+  name: Spy Staff
+  slug: spy-staff
+  description: |-
+    In its normal form, a *spy staff* is a slim rod of burnished wood with subtle etchings of eyes upon its sides. 
+
+    **Activate** [one-action] (concentrate) **Effect** You change the shape and appearance of this staff to that of an ordinary handheld accessory of your choosing of the same Bulk. The staff’s statistics don’t change. Only a creature benefiting from *truesight* or a similar effect can attempt to disbelieve this illusion, with a DC of 27.
+
+    **Activate** Cast a Spell; **Effect** You expend a number of charges from the staff to cast a spell from its list.
+
+    - **Cantrip** *message*
+    - **1st** *illusory disguise*, *invisible item* , *message rune*
+    - **2nd** *disguise magic*, *humanoid form*, *illusory disguise*
+
+    **Craft Requirements** Supply one casting of all listed ranks of all listed spells.

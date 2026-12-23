@@ -1,0 +1,32 @@
+# generated
+# Feybound p. 131. Nornhound: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: nornhound-temporal-wave
+cost:
+  kind: actions
+  amount: 2
+traits:
+- mental
+- primal
+area:
+  kind: cone
+  sizeFeet: 30
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: will
+  dc: 40
+  basic: true
+  damage:
+  - damageType: mental
+    damage:
+      count: 15
+      sides: 8
+presentation:
+  name: Temporal Wave
+  slug: nornhound-temporal-wave
+  description: |-
+    The nornhound unleashes a blast of temporal energy in a 30-foot cone that deals 15d8 mental damage (DC 40 basic Will save). Creatures that fail their save become confused for 1 round. The nornhound can’t use Temporal Wave again for 1d4 rounds.

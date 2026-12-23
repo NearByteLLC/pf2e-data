@@ -1,0 +1,21 @@
+# Battlecry! p. 54. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action is
+# not declared. Not declared: Organization slot `sword-school` stands for a name the printed text gives
+# (eng/setting-terms.yaml).
+id: duelists-edge
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: sword-school-duelist-dedication
+category: archetype
+presentation:
+  name: Duelist’s Edge
+  slug: duelists-edge
+  slots:
+    swordSchool:
+      id: sword-school
+  description: |-
+    **Trigger** You roll initiative, and you are observing at least one opponent.
+
+    You hone your reaction time through duels and learn to draw your weapon seamlessly as you begin a fight. You gain a +2 circumstance bonus to the triggering initiative roll, and you can immediately Interact to draw a {{slot:swordSchool.adjective}} dueling sword.

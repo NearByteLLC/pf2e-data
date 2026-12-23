@@ -1,0 +1,24 @@
+# Feybound p. 73. An innate spell twice per day. Not declared: that it targets only the caster.
+id: tricky-gremlin
+level: 13
+traits:
+- gremlin
+prerequisites:
+- kind: trait
+  trait: gremlin
+- kind: not
+  requirement:
+    kind: heritage
+    heritage: mitflit-gremlin
+innateSpells:
+- spell: invisibility
+  tradition: occult
+  uses: 2
+  heighten:
+    spellRank: 4
+category: ancestry
+presentation:
+  name: Tricky Gremlin
+  slug: tricky-gremlin
+  description: |-
+    Hiding is second nature to a gremlin, and you’re astonishingly good at it. Twice per day, you can cast *invisibility* as a 4th-rank occult innate spell targeting only yourself.

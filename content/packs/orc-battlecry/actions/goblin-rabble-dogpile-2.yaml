@@ -1,0 +1,40 @@
+# generated
+# Battlecry! p. 182. Goblin Rabble: the 2-action form, against each enemy in the emanation.
+# The block prints no limit on how often it is used. Left to the host: what the attack does beside its damage.
+id: goblin-rabble-dogpile-2
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 18
+  basic: true
+  damage:
+  - damageType: slashing
+    damage:
+      count: 2
+      sides: 6
+      flat: 4
+presentation:
+  name: Dogpile (2 actions)
+  slug: goblin-rabble-dogpile-2
+  description: |-
+    The goblin rabble engage in as coordinated an attack as they can with their dogslicers, attacking each enemy in a 5-foot emanation (DC 18 basic Reflex save). The damage depends on the number of actions. A creature who critically fails their save is also knocked prone.
+
+    [one-action] 1d6 slashing damage
+
+    [two-actions] 2d6+4 slashing damage
+
+    [three-actions] 2d6+7 slashing damage

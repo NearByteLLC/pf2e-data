@@ -1,0 +1,93 @@
+# Dark Archive p. 20. Grants the spells, each at the level that gives its rank, and the psi cantrips. The introductory
+# paragraph is left out. Not declared: the benefits its standard psi cantrips gain and their amps, which the text
+# carries.
+id: silent-whisper
+class: psychic
+choice: consciousMind
+grants:
+- kind: spell
+  value: mindlink
+- kind: spell
+  value: stupefy
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: heroism
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: telepathy
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: synaptic-pulse
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: sending
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: visions-of-danger
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: uncontrollable-dance
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: telepathic-demand
+  when:
+    kind: level
+    minimum: 17
+- kind: feature
+  value: silent-whisper-psi-cantrips
+  answers:
+    silentWhisperPsiCantrips:
+    - daze
+    - message
+    - forbidden-thought
+- kind: feature
+  value: silent-whisper-deeper-cantrip
+  answers:
+    silentWhisperDeeperCantrip:
+    - shatter-mind
+  when:
+    kind: level
+    minimum: 6
+- kind: feature
+  value: silent-whisper-deepest-cantrip
+  answers:
+    silentWhisperDeepestCantrip:
+    - contagious-idea
+  when:
+    kind: level
+    minimum: 10
+presentation:
+  name: The Silent Whisper
+  slug: silent-whisper
+  description: |-
+    **Granted Spells** 1st: *mindlink*; 2nd: *stupefy*; 3rd: *heroism*; 4th: *telepathy*; 5th: *synaptic pulse*; 6th: *sending*; 7th: *visions of danger*; 8th: *uncontrollable dance*; 9th: *telepathic demand*
+
+    **Standard Psi Cantrips** *daze* and *message*
+
+    **Unique Psi Cantrips** surface: *forbidden thought*; deeper: *shatter mind*; deepest: *contagious idea*
+
+    **Daze** You can daze from a great distance, your thoughts resounding like a siren in your foes’ minds. The range increases to 120 feet. Your daze also gains the following amp.
+
+    **Amp** Your spell cracks the target’s mental defenses, leaving it susceptible to further psychic attack. The spell’s damage changes to 1d10. If the target fails its Will save, until the end of its next turn, it gains weakness 1 to mental damage and takes a –1 status penalty to Will saves. On a critical failure, the weakness is 3 (in addition to the target being stunned 1). The weakness applies before *daze* deals damage.
+
+    **Amp Heightened (+2)** The spell’s damage increases by 2d10, and the weakness on a failure or critical failure increases by 1.
+
+    **Message** Your message spell can travel up to 120 feet to reach the target, bending around walls and obstacles; this means you don’t need a straight line of effect or line of sight to cast message as long as you know the target’s space and there is an unblocked path of 120 feet or less that can reach them. You can cast message in a purely telepathic manner, causing the spell to lose the auditory trait. It also gains the following amp.
+
+    **Amp** Your telepathic message allows you to coordinate your actions while you pass on information. The target of the message can immediately spend its reaction to Step or Stride.
+
+    **Amp Heightened (4th)** The target of the message can choose to Shove, Strike, or Trip with its reaction instead.

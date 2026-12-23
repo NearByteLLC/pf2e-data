@@ -1,0 +1,40 @@
+# Battlecry! p. 118. A base weapon from the weapons table. Not declared: the three Interact actions that change the
+# magazine.
+id: repeating-hand-crossbow
+category: weapon
+level: 1
+price:
+  gold: 10
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: advanced
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: crossbow
+  rangeIncrementFeet: 60
+  reload: 0
+  ammunition: repeatingHandCrossbowBolt
+  criticalSpecialization:
+    group: crossbow
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 8
+      damageType: bleed
+      itemBonus: true
+labels:
+- uncommon
+- repeating
+presentation:
+  name: Repeating Hand Crossbow
+  slug: repeating-hand-crossbow
+  description: |-
+    **Repeating** The weapon can’t be loaded with individual bolts; it requires a magazine of specialized ammunition. Once the magazine is in place, the ammunition is automatically loaded each time the weapon is cocked to fire. When the ammunition runs out, a new magazine must be loaded, which requires a free hand and 3 Interact actions (to remove the old magazine, retrieve the new magazine, and slot the new magazine in place). These actions don’t need to be consecutive and are the same as Interacting to reload.
+
+    This handheld crossbow features an ingeniously designed catch mechanism at the top of the flight groove, just in front of the latch, which automatically loads a bolt from a magazine and resets the string each time the weapon is fired. A typical repeating hand crossbow magazine holds five bolts.

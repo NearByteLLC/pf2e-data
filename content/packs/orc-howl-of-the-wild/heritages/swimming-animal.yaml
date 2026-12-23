@@ -1,0 +1,145 @@
+# Howl of the Wild p. 24. The unarmed attack is a choice among the 11 of the sidebar on p. 27 (`unarmed` is the fist).
+# The swim Speed is the 20 feet of a water-dwelling animal. Not declared: the choice between aquatic (the trait, a swim
+# Speed of 30 feet, and breathing water and not air) and water-dwelling (holding the breath for 10 minutes). Not
+# declared: that the attack replaces the fist.
+id: swimming-animal
+prerequisites:
+- kind: ancestry
+  ancestry: awakened-animal
+choices:
+- name: swimmingAnimalAttack
+  kind: strike
+  applies: strike
+  count: 1
+strikes:
+- key: antler
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: beak
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: claw
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: fangs
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: unarmed
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  damageCategory: nonlethal
+  replace: true
+- key: horn
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: jaws
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: tail
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - trip
+  - unarmed
+- key: talon
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: tongue
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: wing
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: replace
+  value: 20
+presentation:
+  name: Swimming Animal
+  slug: swimming-animal
+  description: |-
+    You are an aquatic animal who is most comfortable in the water. You may spend much of your time in the water like an alligator, seal, whale, or dolphin, or you may require the water to breathe like a fish or some crustaceans. You have one animal attack of your choice (typically claw, jaws, or tail; see the sidebar). Choose if you are aquatic or water-dwelling.
+
+    - **Aquatic** You gain the aquatic trait and you have a swim Speed of 30 feet. The aquatic trait means you breathe water but not air, and your bludgeoning and slashing unarmed Strikes don’t take the usual –2 penalty for being underwater.
+    - **Water-dwelling** You can hold your breath underwater for 10 minutes before needing air. You have a swim Speed of 20 feet, and if you can move on land, you have base Speed of 20 feet.

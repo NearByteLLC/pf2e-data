@@ -1,0 +1,28 @@
+# Dark Archive p. 32. Trained in Esoteric Lore, expert at 3rd level, master at 7th, and legendary at 15th. Not declared:
+# that its checks use Charisma, and the topics it covers.
+id: esoteric-lore-skill
+level: 1
+traits:
+- thaumaturge
+choices:
+- name: esotericLore
+  kind: lore
+  count: 1
+  applies: lore
+  options:
+  - Esoteric
+proficiencyIncreases:
+- level: 3
+  choice: esotericLore
+  rank: expert
+- level: 7
+  choice: esotericLore
+  rank: master
+- level: 15
+  choice: esotericLore
+  rank: legendary
+presentation:
+  name: Esoteric Lore Skill
+  slug: esoteric-lore-skill
+  description: |-
+    You are trained in Esoteric Lore. Your proficiency rank in it increases to expert at 3rd level, to master at 7th level, and to legendary at 15th level.

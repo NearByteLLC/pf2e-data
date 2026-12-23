@@ -1,0 +1,84 @@
+# Dark Archive p. 49. Grants the implement chosen, with its initiate benefit. Not declared: that it is the dedication’s
+# implement, and its Intensify Vulnerability benefit, which its text also carries.
+id: implement-initiate
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: thaumaturge-dedication
+choices:
+- name: initiateImplement
+  kind: option
+  count: 1
+  options:
+  - amulet-implement
+  - bell-implement
+  - chalice-implement
+  - lantern-implement
+  - mirror-implement
+  - regalia-implement
+  - tome-implement
+  - wand-implement
+  - weapon-implement
+grants:
+- kind: feature
+  value: amulet-implement
+  when:
+    kind: choice
+    name: initiateImplement
+    is: amulet-implement
+- kind: feature
+  value: bell-implement
+  when:
+    kind: choice
+    name: initiateImplement
+    is: bell-implement
+- kind: feature
+  value: chalice-implement
+  when:
+    kind: choice
+    name: initiateImplement
+    is: chalice-implement
+- kind: feature
+  value: lantern-implement
+  when:
+    kind: choice
+    name: initiateImplement
+    is: lantern-implement
+- kind: feature
+  value: mirror-implement
+  when:
+    kind: choice
+    name: initiateImplement
+    is: mirror-implement
+- kind: feature
+  value: regalia-implement
+  when:
+    kind: choice
+    name: initiateImplement
+    is: regalia-implement
+- kind: feature
+  value: tome-implement
+  when:
+    kind: choice
+    name: initiateImplement
+    is: tome-implement
+- kind: feature
+  value: wand-implement
+  when:
+    kind: choice
+    name: initiateImplement
+    is: wand-implement
+- kind: feature
+  value: weapon-implement
+  when:
+    kind: choice
+    name: initiateImplement
+    is: weapon-implement
+category: archetype
+presentation:
+  name: Implement Initiate
+  slug: implement-initiate
+  description: |-
+    Mastery of an implement is the sign of a studied thaumaturge. You gain your implement’s initiate benefit. If the benefit affects the target of Exploit Vulnerability, for you it affects the target of Glimpse Vulnerability instead.

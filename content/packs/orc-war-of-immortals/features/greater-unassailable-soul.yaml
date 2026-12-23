@@ -1,0 +1,26 @@
+# War of Immortals p. 34. The proficiency increase is the class’s row, and the better success is Unassailable Soul’s.
+# Not declared: half damage on a failure.
+id: greater-unassailable-soul
+level: 13
+traits:
+- exemplar
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Greater Unassailable Soul
+  slug: greater-unassailable-soul
+  description: |-
+    A wall of confidence blunts every arrow seeking to pierce your mind. Your proficiency rank for Will saves increases to legendary. When you roll a success at a Will save, you get a critical success. When you roll a critical failure at a Will save, you get a failure instead. When you fail a Will save against a damaging effect, you take half damage.

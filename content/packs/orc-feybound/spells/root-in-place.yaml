@@ -1,0 +1,41 @@
+# Feybound p. 45. Carried for spell lists, builds, and its stat-block text: the cast reports `root-in-place` to the
+# host, which runs the spell.
+id: root-in-place
+rank: 5
+traditions:
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- curse
+- incapacitation
+- manipulate
+- polymorph
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: root-in-place
+presentation:
+  name: Root in Place
+  slug: root-in-place
+  description: |-
+    **Range** touch; **Duration** varies
+
+    You know exactly how to handle a stick-in-the-mud. The target must attempt a Fortitude save as you transform it into a tree. There must be enough room to turn the target into a Large tree, or the spell fails.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is slowed 1 and immobilized until the end of its next turn.
+
+    **Failure** The target’s body stiffens, becoming a Large adult tree (as *one with plants*) for 1 minute. The target can attempt another save at the end of each of its turns.
+
+    **Critical Failure** As failure, except the target is a tree for 1 hour and can’t attempt additional saves.

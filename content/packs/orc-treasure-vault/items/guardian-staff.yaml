@@ -1,0 +1,44 @@
+# generated
+# Treasure Vault p. 132. A staff, level 6; its spell list is declared as the `staff` member, each type listing the lower
+# types' spells again.
+# Not declared: the effects its text describes beside the spell list, which are carried as text.
+id: guardian-staff
+category: gear
+level: 6
+price:
+  gold: 250
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+labels:
+- magical
+- staff
+staff:
+  cantrips:
+  - forbidding-ward
+  ranks:
+  - rank: 1
+    spells:
+    - sanctuary
+    - spirit-link
+  - rank: 2
+    spells:
+    - share-life
+    - spirit-link
+undeclaredActivations: 1
+presentation:
+  name: Guardian Staff
+  slug: guardian-staff
+  description: |-
+    A *guardian staff* is formed from ivory strands woven in a diamond pattern and capped with a glowing ruby. Those charged with protecting others value this staff’s spells.
+
+    **Activate** [one-action] (concentrate) **Effect** You raise the staff and choose an ally within 10 feet. A ruby-colored plane of force appears like a shield near the ally, granting them a +1 circumstance bonus to AC until the start of your next turn. If you use this action again, any creature you previously granted this bonus to loses it.
+
+    **Activate** Cast a Spell; **Effect** You expend a number of charges from the staff to cast a spell from its list.
+
+    - **Cantrip** *forbidding ward*
+    - **1st** *sanctuary*, *spirit link*
+    - **2nd** *share life*, *spirit link*
+
+    **Craft Requirements** Supply one casting of all listed ranks of all listed spells.

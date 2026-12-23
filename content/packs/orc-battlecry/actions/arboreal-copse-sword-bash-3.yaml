@@ -1,0 +1,40 @@
+# generated
+# Battlecry! p. 173. Arboreal Copse: the 3-action form, against each enemy in the emanation.
+# The block prints no limit on how often it is used.
+id: arboreal-copse-sword-bash-3
+cost:
+  kind: actions
+  amount: 3
+target:
+  kind: enemy
+  count: all
+  withinFeet: 10
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 25
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 3
+      sides: 8
+      flat: 10
+presentation:
+  name: Sword Bash (3 actions)
+  slug: arboreal-copse-sword-bash-3
+  description: |-
+    The arboreal copse uses their blunt stone longswords to pummel its foes. Each enemy in a 10-foot emanation must attempt a DC 25 basic Reflex save. The damage depends on the number of actions.
+
+    [one-action] 1d8+1 bludgeoning damage
+
+    [two-actions] 2d8+9 bludgeoning damage
+
+    [three-actions] 3d8+10 bludgeoning damage

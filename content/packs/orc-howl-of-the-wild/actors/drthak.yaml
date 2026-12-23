@@ -1,0 +1,84 @@
+# generated
+# Howl of the Wild p. 140. Printed statistics; what no member carries is in the description as the printed line.
+id: drthak
+level: 6
+size: large
+traits:
+- beast
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 4
+  intelligence: -3
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 15
+  armorClass: 23
+  fortitude: 14
+  reflex: 17
+  will: 11
+  athletics: 16
+  stealth: 17
+  survival: 13
+speedFeet: 20
+speeds:
+  swim: 40
+maximumHitPoints: 110
+senses:
+- kind: sensitiveEcholocation
+  channel: other
+  acuity: precise
+  rangeFeet: 120
+immunities:
+- effectTrait: visual
+resistances:
+- type: sonic
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: screech
+  attackModifier: 17
+  rangeIncrementFeet: 60
+  effectTraits:
+  - sonic
+  damage:
+    count: 4
+    sides: 6
+  damageType: sonic
+  damageModifier: 0
+  riders:
+  - drthak-resonant-jaws
+grants:
+- kind: feature
+  value: drthak-deep-breath
+- kind: feature
+  value: morthak-sensitive-echolocation
+- kind: action
+  value: drthak-auditory-hunter
+- kind: action
+  value: drthak-bubble-burst
+- kind: feature
+  value: drthak-pull-under
+- kind: action
+  value: drthak-resonant-jaws
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Drthak
+  slug: drthak
+  description: |-
+    **Perception** no vision
+
+    **Ranged** [one-action] screech +17 (range 60 feet, sonic), **Damage** 4d6 sonic plus resonant jaws

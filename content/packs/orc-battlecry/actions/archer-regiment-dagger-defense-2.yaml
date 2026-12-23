@@ -1,0 +1,40 @@
+# generated
+# Battlecry! p. 174. Archer Regiment: the 2-action form, against each enemy in the emanation.
+# The block prints no limit on how often it is used. Left to the host: what the attack does beside its damage.
+id: archer-regiment-dagger-defense-2
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 29
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 4
+      sides: 4
+      flat: 12
+presentation:
+  name: Dagger Defense (2 actions)
+  slug: archer-regiment-dagger-defense-2
+  description: |-
+    The archer regiment draws daggers to attack close-range enemies. Each enemy in a 5-foot emanation must attempt a DC 29 basic Reflex save. The damage depends on the number of actions. The archer regiment gains a +1 circumstance bonus to AC until the beginning of their next turn.
+
+    [one-action] 2d4+2 piercing damage
+
+    [two-actions] 4d4+12 piercing damage
+
+    [three-actions] 4d4+15 piercing damage

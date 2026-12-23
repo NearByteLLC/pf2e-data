@@ -1,0 +1,64 @@
+# generated
+# Battlecry! p. 127. A specific magic weapon, level 12: glaive, with the base item's profile and its runes
+# (weapon-potency-2, striking, decaying).
+id: gravediggers-call
+category: weapon
+level: 12
+price:
+  gold: 1700
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  group: polearm
+  criticalSpecialization:
+    group: polearm
+    effects:
+    - kind: move
+      distanceFeet: 5
+      direction: chosen
+  etchedRunes:
+  - weapon-potency-2
+  - striking
+  - decaying
+traits:
+- deadly: d8
+- forceful
+- reach
+labels:
+- magical
+- occult
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  name: Call the Fallen
+  casts:
+    spells:
+    - rouse-skeletons
+    rank: 5
+    dc: 30
+    tradition: occult
+presentation:
+  name: Gravedigger’s Call
+  slug: gravediggers-call
+  description: |-
+    This rusted shovel functions as a *+2 striking decaying glaive* when wielded as a weapon, but it more closely resembles a neglected tool. Its haft was carved from the trunk of a long-dead tree that once grew among the broken stones of an abandoned cemetery, and its blade was forged from shattered remnants of the armor that failed to protect those buried there. When you carry or wield a *gravedigger’s call*, you gain a +1 item bonus to Perception checks to Seek haunts and to skill checks to determine the reasons for a haunt or spirit’s existence.
+
+    **Activate—Call the Fallen** [two-actions] (concentrate, manipulate)
+
+    **Frequency** once per day; **Effect** You cast *rouse skeletons* as a 5th-rank occult spell. The DC is 30.
+
+    **Craft Requirements** Supply one casting of *rouse skeletons* (5th rank).

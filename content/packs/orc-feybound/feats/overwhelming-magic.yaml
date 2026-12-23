@@ -1,0 +1,26 @@
+# Feybound p. 67. One innate spell once per day. The spell is chosen when the feat is taken, where the printed feat lets
+# it be chosen at each casting.
+id: overwhelming-magic
+level: 9
+traits:
+- faun
+prerequisites:
+- kind: trait
+  trait: faun
+choices:
+- name: overwhelmingMagicSpell
+  kind: spell
+  options:
+  - calm
+  - laughing-fit
+  - stupefy
+innateSpells:
+- choice: overwhelmingMagicSpell
+  tradition: occult
+  uses: 1
+category: ancestry
+presentation:
+  name: Overwhelming Magic
+  slug: overwhelming-magic
+  description: |-
+    You can tap deeper into the natural music of the world and use its magic to turn your performances from mere artistry to overwhelming power. This magic can turn against those who watch you, allowing you better control of their emotions. Once per day, you can cast *calm*, *laughing fit*, or *stupefy* as an occult innate spell. You choose which spell you cast each time you use this ability.

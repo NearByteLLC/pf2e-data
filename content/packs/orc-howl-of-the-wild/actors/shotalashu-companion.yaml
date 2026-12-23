@@ -1,0 +1,364 @@
+# Howl of the Wild p. 92. An animal companion (uncommon, medium or large), with its mature, nimble, savage, and
+# specialized advancements (Player Core p. 211). The Support benefit is declared. Not declared: the telepathic bond; the
+# text-only benefits of the ambusher, daredevil, tracker, and wrecker. A build cannot select it yet: the feats that
+# grant a companion list Player Core’s companions, and a list takes no additions from another pack.
+id: shotalashu-companion
+levelFrom: owner
+minion: true
+size: medium
+traits:
+- beast
+- uncommon
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 2
+  intelligence: -3
+  wisdom: 1
+  charisma: 2
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: survival
+  rank: trained
+speedFeet: 40
+hitPoints:
+  base: 8
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: claw
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - unarmed
+forms:
+- key: large
+  battleForm: false
+  size: large
+support:
+  range: reach
+  riders:
+  - kind: damage
+    components:
+    - damage:
+        count: 1
+        sides: 6
+      damageType: mental
+advancement:
+- key: starts-large
+  level: 1
+  changes:
+  - kind: size
+    size: large
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: trained
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: trained
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: damageDice
+    strike: claw
+    damage:
+      count: 2
+      sides: 6
+  form: large
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: supportDamage
+    components: &id001
+    - damage:
+        count: 2
+        sides: 6
+      damageType: mental
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: telepathic-pounce
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: supportDamage
+    components: *id001
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: telepathic-pounce
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: claw
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: claw
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    mode: land
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: master
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+mountAbility: true
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Shotalashu
+  slug: shotalashu-companion
+  description: |-
+    Your companion is a shotalashu, a telepathic creature. Acquiring a shotalashu typically requires that the prospective rider bond with it first by spending a week of time with it and succeeding on a DC 21 Occultism check to establish a telepathic link. A rider who fails the check can attempt it again after another week with the shotalashu for each attempt. Any creature with telepathic capabilities, such as telepathy, touch telepathy, empathic sense, or the ability to cast spells such as *telepathy*, gains a +4 circumstance bonus to this check. The GM is the final arbiter of whether a given ability counts as telepathy for the purposes of forming a link. This link remains, and neither can form a new link until one member dies. The shock of a bonded partner dying leaves the survivor stupefied 2 for 24 hours and prevents them from forming a new link for at least a month. A shotalashu has the beast trait instead of the animal trait but otherwise functions normally as an animal companion.
+
+    **Size** Medium or Large
+
+    **Melee** [one-action] claw (agile), **Damage** 1d6 slashing
+
+    **Str** +2, **Dex** +3, **Con** +2, **Int** –3, **Wis** +1, **Cha** +2
+
+    **Hit Points** 8
+
+    **Skill** Survival
+
+    **Senses** darkvision
+
+    **Speed** 40 feet
+
+    **Special** mount
+
+    **Support Benefit** The shotalashu telepathically assails your enemies when you create an opening. Until the start of your next turn, each time you hit a creature in the shotalashu’s reach with a Strike, the creature takes 1d6 mental damage from the shotalashu. If your shotalashu is nimble or savage, the mental damage increases to 2d6.
+
+    **Advanced Maneuver** Telepathic Pounce

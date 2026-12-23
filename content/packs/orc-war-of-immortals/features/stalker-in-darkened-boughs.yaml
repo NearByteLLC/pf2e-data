@@ -1,0 +1,79 @@
+# War of Immortals p. 20. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the avatar form.
+id: stalker-in-darkened-boughs
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: stalker-in-darkened-boughs-lore
+  answers:
+    stalkerInDarkenedBoughsLore:
+    - Forest
+    - Hunting
+- kind: spell
+  value: gouging-claw
+  source: apparition-spellcasting
+- kind: spell
+  value: runic-body
+  source: apparition-spellcasting
+- kind: spell
+  value: vomit-swarm
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: wall-of-thorns
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: bestial-curse
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: moon-frenzy
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: tangling-creepers
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: unfettered-pack
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: monstrosity-form
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: wrathful-storm
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Stalker in Darkened Boughs
+  slug: stalker-in-darkened-boughs
+  description: |-
+    **Apparition Skills** Forest Lore, Hunting Lore
+
+    **Apparition Spells Cantrip** *gouging claw*; **1st** *runic body*; **2nd** *vomit swarm*; **3rd** *wall of thorns*; **4th** *bestial curse*; **5th** *moon frenzy*; **6th** *tangling creepers*; **7th** *unfettered pack*; **8th** *monstrosity form*; **9th** *wrathful storm*
+
+    **Vessel Spell** *darkened forest form*
+
+    **Avatar** *Beast of the Boughs* Speed 70 feet, fly Speed 70 feet*; **Melee** [one-action] devouring jaws (deadly 3d10, reach 15 feet), **Damage** 6d10+6 piercing

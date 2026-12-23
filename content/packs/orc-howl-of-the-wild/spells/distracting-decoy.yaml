@@ -1,0 +1,37 @@
+# Howl of the Wild p. 59. Carried for spell lists, builds, and its stat-block text: the cast reports `distracting-decoy`
+# to the host, which runs the spell.
+id: distracting-decoy
+rank: 1
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- ranger
+- visual
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 10
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: distracting-decoy
+presentation:
+  name: Distracting Decoy
+  slug: distracting-decoy
+  description: |-
+    You conjure a colorful, fast-moving shape, such as a small bird or other animal that draws your target’s eye. They must attempt a Will save.
+
+    **Success** The creature is unaffected.
+
+    **Failure** The creature is off-guard until the start of your next turn.
+
+    **Critical Failure** As failure, but the creature also takes a –2 circumstance penalty to attacks while it’s off-guard.

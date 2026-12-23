@@ -1,0 +1,29 @@
+# Dark Archive p. 182. Carried for spell lists, builds, and its stat-block text: the cast reports `loose-times-arrow` to
+# the host, which runs the spell.
+id: loose-times-arrow
+rank: 2
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  minimum: 1
+  maximum: 6
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: loose-times-arrow
+presentation:
+  name: Loose Time’s Arrow
+  slug: loose-times-arrow
+  description: |-
+    You pluck the time stream like a bow—pull one string back, release, and watch a creature fly. All affected targets are quickened. They can use the extra action only to Step or Stride.

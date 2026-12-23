@@ -1,0 +1,35 @@
+# War of Immortals p. 147. A base weapon from the weapons table.
+id: gladius
+category: weapon
+level: 0
+price:
+  gold: 1
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+traits:
+- deadly: d10
+- versatile:
+  - slashing
+labels:
+- uncommon
+presentation:
+  name: Gladius
+  slug: gladius
+  description: |-
+    Similar to a shortsword, a gladius is designed to inflict deadly stabbing wounds while still being useful as a slashing weapon.

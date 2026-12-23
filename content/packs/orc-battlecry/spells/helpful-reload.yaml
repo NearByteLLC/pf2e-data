@@ -1,0 +1,52 @@
+# Battlecry! p. 87. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `helpful-reload` to the host, which runs the spell. Not declared: the weapon’s reload of 1 or
+# less and the ally’s remaining ammunition.
+id: helpful-reload
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: attack
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventAttack
+        mode: ranged
+        strike: true
+      - kind: eventSource
+        is: ally
+      - kind: not
+        requirement:
+          kind: eventSource
+          is: self
+rangeFeet: 30
+target:
+  kind: ally
+  count: 1
+effects:
+- kind: reportInformation
+  topic: helpful-reload
+presentation:
+  name: Helpful Reload
+  slug: helpful-reload
+  description: |-
+    **Targets** the triggering creature
+
+    **Trigger** One of your allies makes a ranged Strike with a weapon with a reload of 1 or less; **Requirements** Your ally has more ammunition for their ranged weapon available.
+
+    With a quick gesture, you reload your ally’s weapon, allowing them to focus on fighting the enemy. You reload their weapon with a piece of mundane ammunition from the triggering creature’s inventory.
+
+    **Heightened (4th)** You reload your ally’s weapon and grant them a +1 status bonus to their next Strike with this weapon.
+
+    **Heightened (6th)** You reload your ally’s weapon with the ammunition of their choice from their inventory. Your ally gains a +1 status bonus to their next Strike with this weapon.
+
+    **Heightened (8th)** The spell no longer requires your ally to have appropriate ammunition available. You summon a single piece of common magical ammunition of 10th level or lower to reload your ally’s weapon with. Your ally gains a +1 status bonus to their next Strike with this weapon.

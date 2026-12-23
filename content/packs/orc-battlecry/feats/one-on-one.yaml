@@ -1,0 +1,24 @@
+# Battlecry! p. 55. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action is
+# not declared. Not declared: Organization slot `sword-school` stands for a name the printed text gives
+# (eng/setting-terms.yaml).
+id: one-on-one
+level: 12
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: sword-school-duelist-dedication
+- kind: training
+  statistic: deception
+  rank: trained
+category: archetype
+presentation:
+  name: One-On-One
+  slug: one-on-one
+  slots:
+    swordSchool:
+      id: sword-school
+  description: |-
+    **Frequency** once per round
+
+    Your true skill can be seen in a one-on-one fight where you have room to dance around your opponent. You attempt to Feint and then Strike an adjacent creature with a {{slot:swordSchool.adjective}} dueling sword. The Feint attempt must be against the same target as your Strike.

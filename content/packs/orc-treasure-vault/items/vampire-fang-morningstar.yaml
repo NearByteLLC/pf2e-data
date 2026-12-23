@@ -1,0 +1,46 @@
+# generated
+# Treasure Vault p. 38. A specific magic weapon, level 8: morningstar, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: its wounding rune, which the engine etches only onto a weapon that deals piercing or slashing damage,
+# and a morningstar deals bludgeoning by default.
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: vampire-fang-morningstar
+category: weapon
+level: 8
+price:
+  gold: 500
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- versatile:
+  - piercing
+labels:
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Vampire-Fang Morningstar
+  slug: vampire-fang-morningstar
+  description: |-
+    This *+1 striking wounding morningstar* is studded with teeth pulled from a vampire, which usually requires an animate donor, given vampires’ tendency to turn to dust when destroyed.
+
+    **Activate** [one-action] (manipulate) **Frequency** once per minute; **Requirements** Your last action was a successful Strike with this weapon and you’re not in direct sunlight; **Effect** The *vampire-fang morningstar* absorbs blood from the target, healing the wielder for 10 Hit Points.
+
+    **Craft Requirements** The initial raw materials must include teeth from a vampire.

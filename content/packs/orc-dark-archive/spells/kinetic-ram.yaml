@@ -1,0 +1,36 @@
+# Dark Archive p. 105. Carried for spell lists, builds, and its stat-block text: the cast reports `kinetic-ram` to the
+# host, which runs the spell.
+id: kinetic-ram
+rank: 1
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- force
+cast:
+  variants:
+  - actions: 1
+  - actions: 2
+  - actions: 3
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: kinetic-ram
+presentation:
+  name: Kinetic Ram
+  slug: kinetic-ram
+  description: |-
+    **Range** varies; **Targets** 1 or more creatures
+
+    Gathering kinetic energy, you either focus it in a straight line or disperse it as an encircling ripple. Any creature targeted by this spell must succeed at a Fortitude saving throw or be pushed 10 feet away from you (or 20 feet on a critical failure).
+
+    The spell’s area or range and how many creatures it affects is based on how many actions you spend when Casting the Spell.
+
+    [one-action] The spell targets one creature within 15 feet.
+
+    [two-actions] The spell targets one creature within 30 feet. The distance the target is pushed if it fails is doubled, and on a critical failure, the target is also knocked prone and takes 1d6 bludgeoning damage.
+
+    [three-actions] The spell targets all creatures in a 5-foot emanation.

@@ -1,0 +1,106 @@
+# generated
+# Feybound p. 153. Printed statistics; what no member carries is in the description as the printed line.
+id: sporgout
+level: 14
+traits:
+- uncommon
+- fey
+- fungus
+attributes:
+  strength: 6
+  dexterity: 8
+  constitution: 6
+  intelligence: 5
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 28
+  armorClass: 33
+  fortitude: 25
+  reflex: 28
+  will: 22
+  acrobatics: 25
+  athletics: 23
+  nature: 28
+  stealth: 31
+  survival: 25
+speedFeet: 20
+maximumHitPoints: 255
+senses:
+- kind: sporesense
+  channel: other
+  acuity: precise
+  rangeFeet: 120
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: fey
+speaks: false
+immunities:
+- bleed
+resistances:
+- type: poison
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: fungal-fist
+  attackModifier: 29
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+  riders:
+  - sporgout-mycosomes
+grants:
+- kind: feature
+  value: sporgout-sporesense
+- kind: feature
+  value: sporgout-shimmer-spores
+- kind: action
+  value: sporgout-hidden-roots
+- kind: action
+  value: sporgout-fungal-decomposition
+- kind: action
+  value: sporgout-mycosomes
+- kind: feature
+  value: sneak-attack-2d6
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 34
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: vanishing-tracks
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: one-with-plants
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 3
+    uses: constant
+presentation:
+  name: Sporgout
+  slug: sporgout
+  description: |-
+    **Perception** no vision
+
+    **Languages** *speak with plants*, telepathy 100 feet (infected creatures only)
+
+    **Primal Innate Spells** *dominate* (mycosome-infected creatures only); *lignify* (6)

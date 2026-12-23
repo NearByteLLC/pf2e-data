@@ -1,0 +1,39 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+id: hook-sword
+category: weapon
+level: 0
+price:
+  gold: 3
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: melee
+  category: advanced
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+traits:
+- disarm
+- parry
+- trip
+- twin
+labels:
+- uncommon
+- monk
+presentation:
+  name: Hook Sword
+  slug: hook-sword
+  description: |-
+    This long sword has a hook near the tip, making it easy to snag an opponent or their weapons.

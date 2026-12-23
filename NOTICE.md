@@ -58,6 +58,37 @@ This product is based on the following Licensed Material:
   Rigg, David N. Ross, Tony Saunders, Shay Snow, Joel Southall, Kendra Leigh Speedling, Levi
   Steadman, Christina Stiles, Kyle Tam, Jamie Trollope, Ruvaid Virk, Grady Wang, Andrew White,
   Jackson Wood, Isis Wozniakowska, and Basil Wright.
+- Pathfinder Howl of the Wild © 2024 Paizo Inc. Authors: Kate Baker, Joshua Birdsong, Rigby Bendele, Chris Bissette,
+  Jeremy Blum, Logan Bonner, Dan Cascone, James Case, Jessica Catalan, Brite Cheney, Rue Dickey, Caryn DiMarco, Matthew
+  Fu, Leo Glass, Steven Hammond, Patrick Hurley, Michelle Y. Kim, Dustin Knight, Kendra Leigh Speedling, Christiana
+  Lewis, Jessie “Aki” Lo, Luis Loza, Letterio Mammoliti, Jonathan “Ryomasa” Mendoza, Quinn Murphy, Dave Nelson, Mikhail
+  Rekun, Kai Revius, Ember Rose, Simone D. Sallé, Michael Sayre, Shay Snow, Levi Steadman, Kyle Tam, Ruvaid Virk, and
+  Andrew White.
+- Pathfinder Treasure Vault (Remastered) © 2025, Paizo Inc.; Authors: Michael Sayre, Mark Seifter, and Kendra Leigh
+  Speedling, with Logan Bonner, Dan Cascone, Jessica Catalan, Kim Frandsen, Andrew Geels, Sen H.H.S., Steven
+  Hammond, Joshua Kim, Dustin Knight, Luis Loza, Jacob W. Michaels, Matt Morris, Dave Nelson, Stephen
+  Radney-McFarland, Jessica Redekop, Andrew Stoeckle, Mari Tokuda, and Andrew White.
+- Pathfinder Dark Archive (Remastered) © 2026, Paizo Inc. Authors: James Case, Mikhail Rekun, and Mark Seifter, with Rigby
+  Bendele, Logan Bonner, Dan Cascone, Jessica Catalan, Banana Chan, Ivis K. Flanagan, Sen H.H.S., Kay Hashimoto, Patrick
+  Hurley, Jason Keeley, Joshua Kim, Avi Kool, Daniel Kwan, Luis Loza, Ron Lundeen, Liane Merciel, Jacob W. Michaels,
+  Andrew Mullen, Quinn Murphy, K. Tessa Newton, Patrick Renie, Ember Rose, Solomon St. John, Michael Sayre, Shay Snow,
+  Kendra Leigh Speedling, Alex Speidel, Ruvaid Virk, Jabari Weathers, and Isis Wozniakowska.
+- Pathfinder Feybound © 2026, Paizo Inc. Authors: Alexander Augunas, Rigby Bendele, Logan Bonner, Matt Byrd, Felix
+  Dritz, Eleanor Ferron, Ivis K. Flanagan, Josh Foster, Stephen Glicker, Steven Hammond, Logan Harper, BJ Hensley,
+  Vanessa Hoskins, Patrick Hurley, James Jacobs, Michelle Jones, Virginia Jordan, Jason Keeley, Priscilla N. Lagares,
+  Luis Loza, Ron Lundeen, Jacob W. Michaels, Ianara Natividad, K. Tessa Newton, Randy Price, Danita Rambo, Jessica
+  Redekop, Mikhail Rekun, Alistair Rigg, Alex Riggs, David N. Ross, Solomon St. John, Simone D. Sallé, David Schwartz,
+  Mark Seifter, Shay Snow, Kendra Leigh Speedling, Tan Shao Han, Jason Tondro, Andrew White, Costin Wilken-Schelling,
+  Scott D. Young, and Linda Zayas-Palmer.
+- Pathfinder Battlecry! © 2025 Paizo Inc., Authors: Logan Bonner, Jason Keeley, and Michael Sayre, with Saif
+  Ansari, Kate Baker, Rigby Bendele, Tineke Bolleman, Jessica Catalan, Jeremy Corff, Rue Dickey, John Godek
+  III, Alastor Guzman, Luis Loza, Dennis Muldoon, Ianara Natividad, Collette Quach, Stephen Radney-
+  MacFarland, Mikhail Rekun, Mark Seifter, Shay Snow, Kendra Leigh Speedling, Andrew White, and Linda Zayas-
+  Palmer.
+- Pathfinder War of Immortals © 2024 Paizo Inc., Authors: James Case, Liane Merciel, and Michael Sayre.
+  Additional writing by Jessica Catalan, Matt Chapmond, Steven Hammond, Steven T. Helt, Brent Holtsberry,
+  Jason Keeley, Michelle Y. Kim, Luis Loza, Erik Mona, AJ Neuro, Joaquin Kyle “Makapatag” Saavedra, Tony
+  Saunders, Andrew Stoeckle, Greg A. Vaughan, and Ruvaid Virk.
 - Pathfinder Monster Core 2 © 2025 Paizo Inc., Authors: Alexander Augunas, Jesse Benner, Joshua
   Birdsong, Logan Bonner, Jason Bulmahn, James Case, Jessica Catalan, John Compton, Paris Crenshaw,
   Adam Daigle, Katina Davis, Jesse Decker, Darrin Drader, Felix Dritz, Brian Duckwitz, Robert N.

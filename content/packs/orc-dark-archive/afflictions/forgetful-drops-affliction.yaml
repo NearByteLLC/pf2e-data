@@ -1,0 +1,49 @@
+# generated
+# Dark Archive p. 82. Forgetful Drops: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: forgetful-drops-affliction
+level: 3
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 18
+onset:
+  kind: minutes
+  amount: 5
+maximumDuration:
+  kind: hours
+  amount: 1
+stages:
+- effects:
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+  duration:
+    kind: minutes
+    amount: 10
+- effects:
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+  duration:
+    kind: minutes
+    amount: 20
+- effects:
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+  - kind: applyCondition
+    condition: confused
+  duration:
+    kind: minutes
+    amount: 30
+presentation:
+  name: Forgetful Drops
+  slug: forgetful-drops-affliction

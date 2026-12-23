@@ -1,0 +1,90 @@
+# generated
+# Feybound p. 126. Printed statistics; what no member carries is in the description as the printed line.
+id: kishi
+level: 8
+traits:
+- fey
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 14
+  armorClass: 25
+  fortitude: 13
+  reflex: 18
+  will: 17
+  athletics: 18
+  deception: 20
+  diplomacy: 19
+  society: 15
+  stealth: 18
+speedFeet: 25
+maximumHitPoints: 138
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: piercing
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: jaws
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+  riders:
+  - packId: orc-monster-core
+    id: grab
+  - kishi-viselike-jaws
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+grants:
+- kind: action
+  value: kishi-constrict
+- kind: action
+  value: kishi-head-spin
+- kind: action
+  value: kishi-sudden-charge
+- kind: action
+  value: kishi-viselike-jaws
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 27
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: atWill
+presentation:
+  name: Kishi
+  slug: kishi
+  description: |-
+    **Constrict** [one-action] 1d10+9 piercing, DC 26 (grabbed by jaws only)

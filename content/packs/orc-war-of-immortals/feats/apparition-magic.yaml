@@ -1,0 +1,21 @@
+# War of Immortals p. 56. Adds a slot to the animist archetype’s source at every rank but its two highest. Not declared:
+# that the slot holds only an apparition spell.
+id: apparition-magic
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-animist-spellcasting
+spellcasting:
+  extend:
+    source: animist-dedication
+    slots:
+    - ranksBelowHighest: 2
+      count: 1
+category: archetype
+presentation:
+  name: Apparition Magic
+  slug: apparition-magic
+  description: |-
+    You can cast more divine spells each day. You gain 1 additional spell slot from animist archetype feats for each spell rank other than your two highest animist spell slots. These additional slots can only be used to prepare spells from your apparition’s apparition spells.

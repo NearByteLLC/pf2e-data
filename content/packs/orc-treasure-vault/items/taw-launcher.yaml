@@ -1,0 +1,43 @@
+# generated
+# Treasure Vault p. 30. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (modular), which are labels and stand in the text.
+# Not declared: the choice of damage type; the profile deals bludgeoning.
+id: taw-launcher
+category: weapon
+level: 0
+price:
+  gold: 10
+bulk: '1'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: ranged
+  category: advanced
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  group: bow
+  rangeIncrementFeet: 100
+  reload: 1
+  ammunition: woodenTaw
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+traits:
+- deadly: d10
+labels:
+- uncommon
+- conrasu
+- modular
+presentation:
+  name: Taw Launcher
+  slug: taw-launcher
+  description: |-
+    **Modular (B, P, or S)** The weapon has multiple configurations that you can switch between using an Interact action. Typically, switching between configurations of a modular weapon enables it to deal different types of damage (listed in the trait, such as “modular B, P, or S”), though it’s possible for a modular weapon’s description to list more complicated configurations.
+
+    This complex device is a crossbow and fires small wooden bullets known as taws. A system of blades within the launcher can rapidly reshape a taw as it’s loaded, allowing the launcher to fire taws of different shapes, such as fléchettes.

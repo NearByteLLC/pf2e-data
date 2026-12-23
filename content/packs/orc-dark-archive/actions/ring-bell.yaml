@@ -1,0 +1,43 @@
+# Dark Archive p. 37. Offered when the character or an ally is attacked or an enemy casts a spell, and reported to the
+# host. Not declared: that the spell would affect the character or an ally. Not declared: that an implement is held and
+# which creature’s vulnerability is exploited; the host keeps both.
+id: ring-bell
+cost:
+  kind: reaction
+traits:
+- auditory
+- magical
+- manipulate
+- sonic
+- thaumaturge
+trigger:
+  anyOf:
+  - event: attack
+    timing: before
+    filter:
+      kind: any
+      requirements:
+      - kind: eventTarget
+        is: self
+      - kind: eventTarget
+        is: ally
+  - event: spellCast
+    timing: before
+    filter:
+      kind: eventSource
+      is: enemy
+effects:
+- kind: reportInformation
+  topic: ring-bell
+presentation:
+  name: Ring Bell
+  slug: ring-bell
+  description: |-
+    **Trigger** The target of your Exploit Vulnerability makes a Strike or Casts a Spell that would affect you or one of your allies.
+
+    **Requirements** You are holding your bell implement, and the triggering creature is within 30 feet of you.
+
+    Your implement sings out abruptly, disrupting your foe. The piece played depends on whether the trigger was a Strike or Spell, and it applies to the triggering Strike or Spell, except where noted otherwise.
+
+    - **Distracting Cacophony** The trigger is a spell. You create a musical crash of sonic energy that assails the target and breaks its concentration. The target must succeed at a Fortitude save against your class DC or become stupefied 1 until the end of your next turn (stupefied 2 on a critical failure). The target doesn’t have to attempt a flat check to avoid losing the triggering spell, but the discordant ring does lower the spell attack modifier or spell DC of the triggering spell from stupefied.
+    - **Disrupting Harmony** The trigger is a Strike. You create a strangely discordant harmony that sinks into your foe’s body and throws its movements off. The target must succeed at a Will save against your class DC or become your choice of enfeebled 1 or clumsy 1 until the end of your next turn (enfeebled 2 or clumsy 2 on a critical failure).

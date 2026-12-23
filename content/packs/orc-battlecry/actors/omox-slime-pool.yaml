@@ -1,0 +1,117 @@
+# generated
+# Battlecry! p. 187. Printed statistics; what no member carries is in the description as the printed line.
+id: omox-slime-pool
+level: 17
+size: gargantuan
+traits:
+- demon
+- fiend
+- ooze
+- troop
+- unholy
+attributes:
+  strength: 9
+  dexterity: 6
+  constitution: 9
+  intelligence: 2
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 29
+  armorClass: 39
+  fortitude: 32
+  reflex: 29
+  will: 26
+  acrobatics: 30
+  athletics: 33
+  religion: 28
+  stealth: 36
+speedFeet: 40
+speeds:
+  climb: 20
+  swim: 80
+maximumHitPoints: 315
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- acid
+- criticalHits
+- effectTrait: disease
+- poison
+- effectTrait: poison
+- precision
+weaknesses:
+- category: area
+  value: 15
+- trait: holy
+  value: 15
+- category: splash
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes: []
+grants:
+- kind: feature
+  value: omox-slime-pool-clean-vulnerability
+- kind: action
+  value: omox-slime-pool-absorb-weapon
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: omox-slime-pool-slime-barrage
+- kind: action
+  value: omox-slime-pool-smothering-grasp
+- kind: action
+  value: omox-slime-pool-waves-of-sludge-1
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: omox-slime-pool-waves-of-sludge-2
+- kind: action
+  value: omox-slime-pool-waves-of-sludge-3
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: toxic-cloud
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: atWill
+presentation:
+  name: Omox Slime Pool
+  slug: omox-slime-pool
+  description: |-
+    **HP** 315 (4 segments); **Thresholds** 210 (3 segments), 105 (2 segments)
+
+    **Rituals** DC 38; demonic pact

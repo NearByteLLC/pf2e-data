@@ -1,0 +1,80 @@
+# Dark Archive p. 34. The adept benefit is chosen here and grants its feature. Not declared: that it is one of the
+# character’s implements.
+id: implement-adept
+level: 7
+traits:
+- thaumaturge
+choices:
+- name: implementAdept
+  kind: option
+  count: 1
+  options:
+  - amulet-adept
+  - bell-adept
+  - chalice-adept
+  - lantern-adept
+  - mirror-adept
+  - regalia-adept
+  - tome-adept
+  - wand-adept
+  - weapon-adept
+grants:
+- kind: feature
+  value: amulet-adept
+  when:
+    kind: choice
+    name: implementAdept
+    is: amulet-adept
+- kind: feature
+  value: bell-adept
+  when:
+    kind: choice
+    name: implementAdept
+    is: bell-adept
+- kind: feature
+  value: chalice-adept
+  when:
+    kind: choice
+    name: implementAdept
+    is: chalice-adept
+- kind: feature
+  value: lantern-adept
+  when:
+    kind: choice
+    name: implementAdept
+    is: lantern-adept
+- kind: feature
+  value: mirror-adept
+  when:
+    kind: choice
+    name: implementAdept
+    is: mirror-adept
+- kind: feature
+  value: regalia-adept
+  when:
+    kind: choice
+    name: implementAdept
+    is: regalia-adept
+- kind: feature
+  value: tome-adept
+  when:
+    kind: choice
+    name: implementAdept
+    is: tome-adept
+- kind: feature
+  value: wand-adept
+  when:
+    kind: choice
+    name: implementAdept
+    is: wand-adept
+- kind: feature
+  value: weapon-adept
+  when:
+    kind: choice
+    name: implementAdept
+    is: weapon-adept
+presentation:
+  name: Implement Adept
+  slug: implement-adept
+  description: |-
+    You have deepened your connection to one of your implements, unlocking its adept power. Choose one of your implements and gain the adept benefit for that implement.

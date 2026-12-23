@@ -1,0 +1,191 @@
+# War of Immortals p. 57. Trains martial weapons and the exemplar class DC, and grants the ikon chosen and Shift
+# Immanence. Refused to an exemplar. Not declared: where the divine spark rests.
+id: exemplar-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+- rare
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: exemplar
+- kind: any
+  requirements:
+  - kind: attribute
+    attribute: strength
+    minimum: 2
+  - kind: attribute
+    attribute: dexterity
+    minimum: 2
+choices:
+- name: dedicationIkon
+  kind: option
+  count: 1
+  options:
+  - bands-of-imprisonment
+  - barrows-edge
+  - fetching-bangles
+  - eye-catching-spot
+  - gaze-sharp-as-steel
+  - gleaming-blade
+  - hands-of-the-wildling
+  - horn-of-plenty
+  - mirrored-aegis
+  - mortal-harvest
+  - noble-branch
+  - pelt-of-the-beast
+  - scar-of-the-survivor
+  - shadow-sheath
+  - skin-hard-as-horn
+  - skybearers-belt
+  - starshot
+  - thousand-league-sandals
+  - titans-breaker
+  - unfailing-bow
+  - victors-wreath
+grants:
+- kind: action
+  value: shift-immanence
+- kind: feature
+  value: bands-of-imprisonment
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: bands-of-imprisonment
+- kind: feature
+  value: barrows-edge
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: barrows-edge
+- kind: feature
+  value: fetching-bangles
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: fetching-bangles
+- kind: feature
+  value: eye-catching-spot
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: eye-catching-spot
+- kind: feature
+  value: gaze-sharp-as-steel
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: gaze-sharp-as-steel
+- kind: feature
+  value: gleaming-blade
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: gleaming-blade
+- kind: feature
+  value: hands-of-the-wildling
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: hands-of-the-wildling
+- kind: feature
+  value: horn-of-plenty
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: horn-of-plenty
+- kind: feature
+  value: mirrored-aegis
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: mirrored-aegis
+- kind: feature
+  value: mortal-harvest
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: mortal-harvest
+- kind: feature
+  value: noble-branch
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: noble-branch
+- kind: feature
+  value: pelt-of-the-beast
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: pelt-of-the-beast
+- kind: feature
+  value: scar-of-the-survivor
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: scar-of-the-survivor
+- kind: feature
+  value: shadow-sheath
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: shadow-sheath
+- kind: feature
+  value: skin-hard-as-horn
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: skin-hard-as-horn
+- kind: feature
+  value: skybearers-belt
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: skybearers-belt
+- kind: feature
+  value: starshot
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: starshot
+- kind: feature
+  value: thousand-league-sandals
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: thousand-league-sandals
+- kind: feature
+  value: titans-breaker
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: titans-breaker
+- kind: feature
+  value: unfailing-bow
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: unfailing-bow
+- kind: feature
+  value: victors-wreath
+  when:
+    kind: choice
+    name: dedicationIkon
+    is: victors-wreath
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: exemplar
+  rank: trained
+- level: 2
+  weaponCategory: martial
+  rank: trained
+category: archetype
+presentation:
+  name: Exemplar Dedication
+  slug: exemplar-dedication
+  description: |-
+    A spark of inherent divine power has lit itself within you. You become trained in martial weapons. You gain one ikon, the ability to use the ikon’s immanence and transcendence actions and effects, and the Shift Immanence action. Because you have only a single ikon, when you Spark Transcendence, your divine spark recedes back to the depths of your soul and must be recalled with Shift Immanence to re-empower your ikon. You become trained in exemplar class DC.

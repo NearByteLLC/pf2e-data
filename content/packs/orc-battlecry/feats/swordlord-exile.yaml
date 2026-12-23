@@ -1,0 +1,23 @@
+# Battlecry! p. 55. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not declared:
+# the prerequisite you have broken or forsaken the Sword-School swordpact; Organization slot `sword-school` stands for a
+# name the printed text gives (eng/setting-terms.yaml).
+id: swordlord-exile
+level: 20
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: sword-school-duelist-dedication
+category: archetype
+presentation:
+  name: Swordlord Exile
+  slug: swordlord-exile
+  slots:
+    swordSchool:
+      id: sword-school
+  description: |-
+    You are a swordlord exile. You have abandoned or been abandoned by the {{slot:swordSchool.adjective}} Academy. {{slot:swordSchool.adjective}} swordlords are honor-bound to challenge you on sight. Additionally, your unbridled skill strikes terror in those around you. You can use Dueling Lore instead of Intimidation to Coerce and Demoralize while your {{slot:swordSchool.adjective}} dueling sword is visible to the target of your attempt.
+
+    With broken pride, your blade is now a disgraced tool used to remove obstacles between you and your goals, whatever they may be. The first time you hit a creature with a {{slot:swordSchool.adjective}} dueling sword each round, you deal 5 additional precision damage.
+
+    **Special** You can’t take both this feat and {{slot:swordSchool.adjective}} Swordlord.

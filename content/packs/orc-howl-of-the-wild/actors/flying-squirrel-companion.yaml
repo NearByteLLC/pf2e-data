@@ -1,0 +1,391 @@
+# Howl of the Wild p. 91. An animal companion (small), with its mature, nimble, savage, and specialized advancements
+# (Player Core p. 211). The Support benefit is declared. Not declared: the glide; the text-only benefits of the
+# ambusher, daredevil, tracker, and wrecker. A build cannot select it yet: the feats that grant a companion list Player
+# Core’s companions, and a list takes no additions from another pack.
+id: flying-squirrel-companion
+levelFrom: owner
+minion: true
+size: small
+traits:
+- animal
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 1
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: stealth
+  rank: trained
+speedFeet: 25
+speeds:
+  climb: 25
+hitPoints:
+  base: 6
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: jaws
+  attackAttribute: dexterity
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: claw
+  attackAttribute: dexterity
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+forms:
+- key: medium
+  battleForm: false
+  size: medium
+- key: large
+  battleForm: false
+  size: large
+support:
+  range: reach
+  riders:
+  - kind: effects
+    effects:
+    - kind: modify
+      fact: speed
+      key: all
+      type: circumstance
+      value: -10
+    duration:
+      kind: rounds
+      amount: 1
+advancement:
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: trained
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: proficiencyRank
+    statistic: survival
+    rank: trained
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 2
+      sides: 6
+  - kind: damageDice
+    strike: claw
+    damage:
+      count: 2
+      sides: 4
+  form: medium
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: death-from-above
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: death-from-above
+  form: large
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 6
+  - kind: damageDice
+    strike: claw
+    damage:
+      count: 3
+      sides: 4
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 6
+  - kind: damageDice
+    strike: claw
+    damage:
+      count: 3
+      sides: 4
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    mode: land
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+presentation:
+  name: Flying Squirrel
+  slug: flying-squirrel-companion
+  description: |-
+    Your companion is a giant flying squirrel or sugar glider.
+
+    **Size** Small
+
+    **Melee** [one-action] jaws (finesse), **Damage** 1d6 piercing
+
+    **Melee** [one-action] claw (agile, finesse), **Damage** 1d4 slashing
+
+    **Str** +2, **Dex** +3, **Con** +1, **Int** –4, **Wis** +2, **Cha** +0
+
+    **Hit Points** 6
+
+    **Skill** Stealth
+
+    **Senses** low-light vision, scent (imprecise) 30 feet
+
+    **Speed** 25 feet, climb 25 feet
+
+    **Special** When your flying squirrel falls, it can glide, falling only 5 feet at the beginning of your turn and moving up to 25 feet horizontally. It cannot glide if it’s unable to act.
+
+    **Support Benefit** Your flying squirrel wraps your foes in its skin flaps, hampering their movement. Until the end of your next turn, if your Strike damages a creature in your giant flying squirrel’s reach, that creature takes a –10-foot circumstance penalty to its Speeds for 1 round.
+
+    **Advanced Maneuver** Death from Above

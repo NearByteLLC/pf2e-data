@@ -1,0 +1,140 @@
+# Howl of the Wild p. 24. The unarmed attack is a choice among the 11 of the sidebar on p. 27 (`unarmed` is the fist). A
+# climb Speed of 20 feet. Not declared: that the attack replaces the fist.
+id: climbing-animal
+prerequisites:
+- kind: ancestry
+  ancestry: awakened-animal
+choices:
+- name: climbingAnimalAttack
+  kind: strike
+  applies: strike
+  count: 1
+strikes:
+- key: antler
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: beak
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: claw
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: fangs
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: unarmed
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  damageCategory: nonlethal
+  replace: true
+- key: horn
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: jaws
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: tail
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - trip
+  - unarmed
+- key: talon
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: tongue
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: wing
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+effects:
+- kind: modify
+  fact: speed
+  key: climb
+  mode: replace
+  value: 20
+presentation:
+  name: Climbing Animal
+  slug: climbing-animal
+  description: |-
+    You are an animal whose limbs are adapted to grab, climb, and brachiate. You might be dexterous and ready to use tools like a chimpanzee or otter, or you may simply be a quick climber like a bear, raccoon, or sloth. You have a land Speed of 20 feet, a climb Speed of 20 feet, and one animal attack of your choice (typically claw, fist, or jaws; see the sidebar).

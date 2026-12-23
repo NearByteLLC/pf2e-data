@@ -1,0 +1,350 @@
+# Feybound p. 24. An advanced animal companion (large, offered from level 10), with its mature, nimble, savage, and
+# specialized advancements (Player Core p. 211). The Support benefit is declared. Not declared: the Grab of the jaws;
+# that it understands Fey and Demoralizes without sharing a language; the level it asks of its owner; the text-only
+# benefits of the ambusher, daredevil, tracker, and wrecker. A build cannot select it yet: the feats that grant a
+# companion list Player Core’s companions, and a list takes no additions from another pack.
+id: cu-sith-companion
+levelFrom: owner
+minion: true
+size: large
+traits:
+- fey
+- uncommon
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 2
+  intelligence: -3
+  wisdom: 0
+  charisma: 1
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: intimidation
+  rank: trained
+speedFeet: 40
+hitPoints:
+  base: 6
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: jaws
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+support:
+  range: reach
+  riders:
+  - kind: effects
+    effects:
+    - kind: applyCondition
+      condition: stupefied
+      value: 1
+    duration:
+      kind: rounds
+      amount: 1
+advancement:
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: trained
+  - kind: proficiencyRank
+    statistic: survival
+    rank: trained
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 2
+      sides: 8
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: worrying-doom
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: worrying-doom
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 8
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: jaws
+    damage:
+      count: 3
+      sides: 8
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    mode: land
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+presentation:
+  name: Cu Sith
+  slug: cu-sith-companion
+  description: |-
+    Despite their canine appearance, a cu sith is no simple hound but a terrifying guardian of fey crossings whose baying howl portends mortality’s collapse.
+
+    **Size** Large
+
+    **Melee** [one-action] jaws, **Damage** 1d8 piercing plus Grab
+
+    **Str** +3, **Dex** +2, **Con** +2, **Int** –3, **Wis** +0, **Cha** +1
+
+    **Hit Points** 6
+
+    **Skill** Intimidation
+
+    **Senses** low-light vision, scent (imprecise) 30 feet
+
+    **Speed** 40 feet
+
+    **Special** The cu sith can understand Fey but does not speak any languages. They also don’t take a –4 circumstance penalty to Demoralize targets due to not speaking or sharing languages.
+
+    **Support Benefit** Your cu sith barks fearsomely, robbing your foe of their wits. Until the start of your next turn, when you hit and deal damage to a creature within your cu sith’s reach, the target is stupefied 1.
+
+    **Advanced Maneuver** Worrying Doom

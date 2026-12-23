@@ -1,0 +1,199 @@
+# Battlecry! p. 25. The class DC increase is the class’s row and the Lore rank the warfare-lore-training feature’s. The
+# two added tactics are chosen here. Not declared: the number of tactics prepared, which the host keeps.
+id: master-tactician
+level: 15
+traits:
+- commander
+choices:
+- name: masterTactician
+  kind: option
+  count: 2
+  options:
+  - defensive-retreat
+  - gather-to-me
+  - mountaineering-training
+  - naval-training
+  - passage-of-lines
+  - protective-screen
+  - coordinating-maneuvers
+  - double-team
+  - end-it
+  - pincer-attack
+  - reload
+  - shields-up
+  - strike-hard
+  - tactical-takedown
+  - alley-oop
+  - buckle-cut-blitz
+  - demoralizing-charge
+  - slip-and-sizzle
+  - stupefying-raid
+  - take-the-high-ground
+  - the-bigger-they-are
+  - mirrored-wall
+  - piranha-assault
+  - pop-drop-and-lock
+  - ready-aim-fire
+  - roaring-charge
+grants:
+- kind: action
+  value: defensive-retreat
+  when:
+    kind: choice
+    name: masterTactician
+    is: defensive-retreat
+- kind: action
+  value: gather-to-me
+  when:
+    kind: choice
+    name: masterTactician
+    is: gather-to-me
+- kind: action
+  value: mountaineering-training
+  when:
+    kind: choice
+    name: masterTactician
+    is: mountaineering-training
+- kind: action
+  value: naval-training
+  when:
+    kind: choice
+    name: masterTactician
+    is: naval-training
+- kind: action
+  value: passage-of-lines
+  when:
+    kind: choice
+    name: masterTactician
+    is: passage-of-lines
+- kind: action
+  value: protective-screen
+  when:
+    kind: choice
+    name: masterTactician
+    is: protective-screen
+- kind: action
+  value: coordinating-maneuvers
+  when:
+    kind: choice
+    name: masterTactician
+    is: coordinating-maneuvers
+- kind: action
+  value: double-team
+  when:
+    kind: choice
+    name: masterTactician
+    is: double-team
+- kind: action
+  value: end-it
+  when:
+    kind: choice
+    name: masterTactician
+    is: end-it
+- kind: action
+  value: pincer-attack
+  when:
+    kind: choice
+    name: masterTactician
+    is: pincer-attack
+- kind: action
+  value: reload
+  when:
+    kind: choice
+    name: masterTactician
+    is: reload
+- kind: action
+  value: shields-up
+  when:
+    kind: choice
+    name: masterTactician
+    is: shields-up
+- kind: action
+  value: strike-hard
+  when:
+    kind: choice
+    name: masterTactician
+    is: strike-hard
+- kind: action
+  value: tactical-takedown
+  when:
+    kind: choice
+    name: masterTactician
+    is: tactical-takedown
+- kind: action
+  value: alley-oop
+  when:
+    kind: choice
+    name: masterTactician
+    is: alley-oop
+- kind: action
+  value: buckle-cut-blitz
+  when:
+    kind: choice
+    name: masterTactician
+    is: buckle-cut-blitz
+- kind: action
+  value: demoralizing-charge
+  when:
+    kind: choice
+    name: masterTactician
+    is: demoralizing-charge
+- kind: action
+  value: slip-and-sizzle
+  when:
+    kind: choice
+    name: masterTactician
+    is: slip-and-sizzle
+- kind: action
+  value: stupefying-raid
+  when:
+    kind: choice
+    name: masterTactician
+    is: stupefying-raid
+- kind: action
+  value: take-the-high-ground
+  when:
+    kind: choice
+    name: masterTactician
+    is: take-the-high-ground
+- kind: action
+  value: the-bigger-they-are
+  when:
+    kind: choice
+    name: masterTactician
+    is: the-bigger-they-are
+- kind: action
+  value: mirrored-wall
+  when:
+    kind: choice
+    name: masterTactician
+    is: mirrored-wall
+- kind: action
+  value: piranha-assault
+  when:
+    kind: choice
+    name: masterTactician
+    is: piranha-assault
+- kind: action
+  value: pop-drop-and-lock
+  when:
+    kind: choice
+    name: masterTactician
+    is: pop-drop-and-lock
+- kind: action
+  value: ready-aim-fire
+  when:
+    kind: choice
+    name: masterTactician
+    is: ready-aim-fire
+- kind: action
+  value: roaring-charge
+  when:
+    kind: choice
+    name: masterTactician
+    is: roaring-charge
+presentation:
+  name: Master Tactician
+  slug: master-tactician
+  description: |-
+    You are among the greatest tacticians to have ever led forces on the field of battle. Your proficiency rank for commander class DC increases to master, and you add two new tactics to your folio; these can be any mobility or offensive tactics you don’t already have in your folio, or you can choose from expert tactics or master tactics you have access to. The total number of tactics you can have prepared increases to five. In addition, you gain legendary proficiency in Warfare Lore.

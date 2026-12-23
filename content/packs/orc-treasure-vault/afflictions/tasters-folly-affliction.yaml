@@ -1,0 +1,53 @@
+# generated
+# Treasure Vault p. 71. Taster’s Folly: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: tasters-folly-affliction
+level: 4
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 21
+onset:
+  kind: minutes
+  amount: 10
+maximumDuration:
+  kind: minutes
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 4
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 4
+    damageType: poison
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 4
+    damageType: poison
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Taster’s Folly
+  slug: tasters-folly-affliction

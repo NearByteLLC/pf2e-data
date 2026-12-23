@@ -1,0 +1,31 @@
+# Howl of the Wild p. 36. A swim Speed of 30 feet and +1 circumstance bonuses to High Jump and Long Jump checks. Not
+# declared: that the merfolk can Swim before the jump.
+id: sailfish-merfolk
+prerequisites:
+- kind: ancestry
+  ancestry: merfolk
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: replace
+  value: 30
+- kind: modify
+  fact: check
+  type: circumstance
+  when:
+    kind: useCheckTag
+    is: highJump
+  value: 1
+- kind: modify
+  fact: check
+  type: circumstance
+  when:
+    kind: useCheckTag
+    is: longJump
+  value: 1
+presentation:
+  name: Sailfish Merfolk
+  slug: sailfish-merfolk
+  description: |-
+    The lower half of your body resembles a powerful sailfish, complete with a large dorsal fin. Using this fin, you can move through the water faster and leap farther. Your swim Speed increases to 30 feet. When you attempt a High Jump or Long Jump, you gain a +1 circumstance bonus to the Athletics check, and you can Swim instead of Striding before attempting the jump.

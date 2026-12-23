@@ -1,0 +1,79 @@
+# War of Immortals p. 21. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the avatar form.
+id: witness-to-ancient-battles
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: witness-to-ancient-battles-lore
+  answers:
+    witnessToAncientBattlesLore:
+    - Battlegrounds
+    - Heraldry
+- kind: spell
+  value: shield
+  source: apparition-spellcasting
+- kind: spell
+  value: sure-strike
+  source: apparition-spellcasting
+- kind: spell
+  value: enlarge
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: ghostly-weapon
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: weapon-storm
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: invoke-spirits
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: phantasmal-calamity
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: true-target
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: canticle-of-everlasting-grief
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: weapon-of-judgment
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Witness to Ancient Battles
+  slug: witness-to-ancient-battles
+  description: |-
+    **Apparition Skill** Battlegrounds Lore, Heraldry Lore
+
+    **Apparition Spells Cantrip** *shield*; **1st** *sure strike*; **2nd** *enlarge*; **3rd** *ghostly weapon*; **4th** *weapon storm*; **5th** *invoke spirits*; **6th** *phantasmal calamity*; **7th** *true target*; **8th** *canticle of everlasting grief*; **9th** *weapon of judgement
+
+    **Vessel Spell** *embodiment of battle*
+
+    **Avatar** *General of Endless Battle* Speed 70 feet, immune to immobilized*; **Melee** [one-action] final strike (agile, fatal d12, reach 15 feet), **Damage** 6d8+6 slashing

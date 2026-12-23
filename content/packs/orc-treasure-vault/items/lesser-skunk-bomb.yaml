@@ -1,0 +1,60 @@
+# generated
+# Treasure Vault p. 45. An alchemical bomb, level 1: a martial thrown weapon with a range increment of 20 feet that adds
+# no Strength modifier to damage and is used up by the Strike. Its traits are carried as labels.
+# Not declared: what the bomb does beyond its attack bonus and damage, which is carried as text.
+id: lesser-skunk-bomb
+category: weapon
+level: 1
+price:
+  gold: 4
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- alchemical
+- bomb
+- consumable
+- olfactory
+- poison
+- splash
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: poison
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      flat: 1
+    damageType: poison
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  criticalSpecialization:
+    group: bomb
+    effects:
+    - kind: widenSplash
+      radiusFeet: 10
+traits:
+- thrown
+undeclaredActivations: 1
+presentation:
+  name: Lesser Skunk Bomb
+  slug: lesser-skunk-bomb
+  description: |-
+    **Activate** [one-action] Strike Skunk bombs are made from the concentrated odors of xulgaths, hezrous, and other creatures with natural or supernatural stench. The bomb grants an item bonus to attack rolls and deals poison damage and poison splash damage. Any creature hit by the bomb or in its splash area must attempt a Fortitude saving throw with a DC based on the bomb’s type. Creatures in the splash area treat the results of their saving throw as one step better.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is sickened 1.
+
+    **Failure** The target is sickened 1 and slowed 1 while sickened.
+
+    **Critical Failure** The target is blinded for 1 round, sickened 2, and slowed 1 while sickened. Creatures sickened by the bomb emit an odor that lasts 10 minutes after the sickened condition ends (or 1 hour if they were also blinded). The odor can be removed or neutralized by using *prestidigitation* or similar magic or by spending 10 minutes scrubbing with ample soap and water. While the odor lasts, creatures within 30 feet can smell the target, enabling even those with a weak sense of smell to detect its presence, and all creatures gain a +1 item bonus to Track the affected creature for as long as it has the odor. A creature that has imprecise or precise scent doubles the range at which it can detect the target using this scent.
+
+    The bomb deals 1d4 poison damage and 1 poison splash damage. The Fortitude DC is 15.

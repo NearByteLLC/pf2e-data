@@ -1,0 +1,213 @@
+# generated
+# Feybound p. 147. Printed statistics; what no member carries is in the description as the printed line.
+id: seilenos
+level: 19
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 6
+  dexterity: 9
+  constitution: 7
+  intelligence: 5
+  wisdom: 4
+  charisma: 10
+statistics:
+  perception: 32
+  armorClass: 42
+  fortitude: 36
+  reflex: 30
+  will: 32
+  athletics: 32
+  deception: 38
+  diplomacy: 38
+  intimidation: 36
+  nature: 32
+  performance: 38
+  stealth: 34
+  survival: 28
+speedFeet: 35
+maximumHitPoints: 440
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: poison
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: dagger
+  attackModifier: 36
+  damage:
+    count: 3
+    sides: 4
+  damageType: piercing
+  damageModifier: 21
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+- key: hoof
+  attackModifier: 34
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 21
+  traits:
+  - magical
+- key: fist
+  attackModifier: 34
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 21
+  traits:
+  - magical
+- key: dagger-ranged
+  attackModifier: 36
+  rangeIncrementFeet: 10
+  damage:
+    count: 4
+    sides: 4
+  damageType: piercing
+  damageModifier: 21
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: seilenos-been-a-long-time
+- kind: feature
+  value: seilenos-thats-new
+- kind: feature
+  value: seilenos-dancing-figments
+- kind: action
+  value: seilenos-strum-the-lyre
+- kind: feature
+  value: saves-vs-fear-status-2
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 42
+  attack: 34
+  cantripRank: 10
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: uncontrollable-dance
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfathomable-song
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: warp-mind
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: laughing-fit
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core-2
+      id: haunting-hymn
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: summon-instrument
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 10
+    uses: constant
+presentation:
+  name: Seilenos
+  slug: seilenos
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** +2 greater striking returning wounding dagger, tortoiseshell lyre (as a greater maestro’s instrument)
+
+    **Primal Innate Spells** *curse of verse* (6); *heroism* (other creatures only)

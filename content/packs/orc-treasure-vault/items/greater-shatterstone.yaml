@@ -1,0 +1,52 @@
+# generated
+# Treasure Vault p. 44. An alchemical bomb, level 18: a martial thrown weapon with a range increment of 20 feet that
+# adds no Strength modifier to damage and is used up by the Strike. Its traits are carried as labels.
+# Not declared: what the bomb does beyond its attack bonus and damage, which is carried as text.
+id: greater-shatterstone
+category: weapon
+level: 18
+price:
+  gold: 3800
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- alchemical
+- bomb
+- consumable
+- sonic
+- splash
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 4
+    sides: 6
+  damageType: sonic
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      flat: 4
+    damageType: sonic
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 3
+  criticalSpecialization:
+    group: bomb
+    effects:
+    - kind: widenSplash
+      radiusFeet: 10
+traits:
+- thrown
+undeclaredActivations: 1
+presentation:
+  name: Greater Shatterstone
+  slug: greater-shatterstone
+  description: |-
+    **Activate** [one-action] Strike A shatterstone is a small ceramic orb. Inside are reactive agents that set up an intense field of sonic vibration when the stone breaks. The bomb grants an item bonus to attack rolls and deals sonic damage and sonic splash damage, according to the bomb’s type. Much of the sound is ultrasonic, and creatures with sonic weakness that take damage from the bomb must succeed at a Fortitude saving throw at the listed DC or be deafened until the end of their next turn.
+
+    You gain a +3 item bonus to attack rolls, and the bomb deals 4d6 sonic damage and 4 sonic splash damage. The Fortitude DC is 40.

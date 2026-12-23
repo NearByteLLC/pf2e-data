@@ -1,0 +1,51 @@
+# Feybound p. 81. Rare. The printed list also offers languages of the setting, each a setting language with a slot
+# (eng/setting-terms.yaml) and left out, since a language choice takes language definitions. Magical Strikes is the
+# feature the ancestry grants.
+id: sprite
+traits:
+- sprite
+- fey
+- rare
+creatureTraits:
+- sprite
+- fey
+hitPoints: 6
+size: tiny
+speedFeet: 20
+boosts:
+- dexterity
+- intelligence
+flaws:
+- strength
+languages:
+- common
+- fey
+choices:
+- name: spriteFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: spriteLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - elven
+  - empyrean
+  - gnomish
+  - goblin-language
+grants:
+- kind: feature
+  value: magical-strikes
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Sprite
+  slug: sprite

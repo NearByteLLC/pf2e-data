@@ -1,0 +1,41 @@
+# generated
+# Treasure Vault p. 30. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (tethered), which are labels and stand in the text.
+id: harpoon
+category: weapon
+level: 0
+price:
+  gold: 1
+bulk: '1'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: dart
+  rangeIncrementFeet: 30
+  criticalSpecialization:
+    group: dart
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+traits:
+- thrown
+labels:
+- tethered
+presentation:
+  name: Harpoon
+  slug: harpoon
+  description: |-
+    **Tethered** This weapon is attached to a length of rope or chain that allows you to retrieve it after it has left your hand. If you have a free hand while wielding this weapon (including just after you’ve thrown it), you can use an Interact action to pull the weapon back into your grasp after you have thrown it as a ranged attack or after it has been disarmed (unless it is being held by another creature).
+
+    Often used for hunting exceptionally large aquatic creatures, the harpoon is similar to a javelin but features a barbed head and rope tether so it (or the corpse it’s attached to) can be easily retrieved.

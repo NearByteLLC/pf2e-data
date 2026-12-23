@@ -1,0 +1,139 @@
+# generated
+# Howl of the Wild p. 182. Printed statistics; what no member carries is in the description as the printed line.
+id: sunscale-serpent
+level: 14
+size: huge
+traits:
+- uncommon
+- beast
+- incorporeal
+- spirit
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 3
+  intelligence: 1
+  wisdom: 6
+  charisma: -1
+statistics:
+  perception: 25
+  armorClass: 36
+  fortitude: 25
+  reflex: 26
+  will: 28
+  acrobatics: 25
+  athletics: 25
+  stealth: 33
+  survival: 28
+speedFeet: 40
+speeds:
+  fly: 40
+maximumHitPoints: 251
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+resistances:
+- type: all
+  value: 14
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - vitality
+  nonMagicalMultiplier: 2
+strikes:
+- key: jaws
+  attackModifier: 28
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: force
+  damageModifier: 11
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: tail
+  attackModifier: 28
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 6
+  damageType: force
+  damageModifier: 11
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: push
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: sunscale-serpent-bond-with-mortal
+- kind: action
+  value: sunscale-serpent-bonded-strike
+- kind: action
+  value: sunscale-serpent-suns-heat
+- kind: feature
+  value: sunscale-serpent-suns-touch
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: force
+      damage:
+        count: 2
+        sides: 10
+        flat: 9
+    - damageType: fire
+      damage:
+        count: 2
+        sides: 10
+- kind: action
+  value: sunscale-serpent-unleash-the-sun
+- kind: action
+  value: improved-grab
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 31
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Sunscale Serpent
+  slug: sunscale-serpent
+  description: |-
+    **Languages** *truespeech*
+
+    **Reactive Strike** [reaction] tail only
+
+    **Swallow Whole** [one-action] Large, 2d10+9 force and 2d10 fire, Rupture 32

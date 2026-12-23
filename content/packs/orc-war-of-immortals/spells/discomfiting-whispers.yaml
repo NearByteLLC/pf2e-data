@@ -1,0 +1,35 @@
+# War of Immortals p. 18. Carried for spell lists, builds, and its stat-block text: the cast reports
+# `discomfiting-whispers` to the host, which runs the spell.
+id: discomfiting-whispers
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- animist
+- aura
+- focus
+- misfortune
+- void
+cast:
+  variants:
+  - actions: 1
+area:
+  kind: emanation
+  sizeFeet: 5
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: discomfiting-whispers
+presentation:
+  name: Discomfiting Whispers
+  slug: discomfiting-whispers
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You are surrounded by an aura of spiteful murmurings that incite bad luck and punish failure. Each creature that starts their turn within the area of this spell must succeed at a Will save or roll twice on their first attack roll that round and take the lower result. If an attack roll modified in this way results in a failure, the creature that rolled the failed attack takes 1d6 void damage.

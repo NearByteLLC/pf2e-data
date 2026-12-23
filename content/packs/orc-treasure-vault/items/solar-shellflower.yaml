@@ -1,0 +1,54 @@
+# generated
+# Treasure Vault p. 39. A specific magic weapon, level 5: flintlock musket, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: solar-shellflower
+category: weapon
+level: 5
+price:
+  gold: 160
+bulk: L
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 70
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- fatal: d10
+labels:
+- uncommon
+- arcane
+- fire
+undeclaredActivations: 1
+presentation:
+  name: Solar Shellflower
+  slug: solar-shellflower
+  description: |-
+    This *+1 striking flintlock musket*  features multiple triangular panels that can be folded out of the stock, like the petals of a tigridia flower, that collect sunlight and feed it into the spark gun’s core. All damage dealt by a *solar shellflower* is fire damage.
+
+    **Activate** [one-action] (manipulate) **Frequency** once per day (but see below); **Effect** One of the panels from the *solar shellflower* detaches and unfurls into a tigridia-shaped construct of flame. For the next 1 minute, whenever you Strike an enemy with the *solar shellflower*, the construct fires a smaller jet of fire that automatically hits the target, dealing 3d4 additional persistent fire damage or twice that on a critical hit. The *solar shellflower* usually requires a full day to replenish enough solar energy to recharge this Activation, but if used in an environment with especially strong sunlight, such as in a desert, on a cliff above the clouds, or near the summer solstice, it can recharge in 1 hour instead.

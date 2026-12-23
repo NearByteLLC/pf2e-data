@@ -1,0 +1,57 @@
+# generated
+# Treasure Vault p. 44. An alchemical bomb, level 18: a martial thrown weapon with a range increment of 20 feet that
+# adds no Strength modifier to damage and is used up by the Strike. Its traits are carried as labels.
+# Not declared: what the bomb does beyond its attack bonus and damage, which is carried as text.
+id: greater-lodestone-bomb
+category: weapon
+level: 18
+price:
+  gold: 4500
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- alchemical
+- bomb
+- consumable
+- force
+- splash
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 4
+    sides: 4
+  damageType: force
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 3
+      sides: 4
+    damageType: force
+    persistent: true
+  - damage:
+      flat: 3
+    damageType: force
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 3
+  criticalSpecialization:
+    group: bomb
+    effects:
+    - kind: widenSplash
+      radiusFeet: 10
+traits:
+- thrown
+undeclaredActivations: 1
+presentation:
+  name: Greater Lodestone Bomb
+  slug: greater-lodestone-bomb
+  description: |-
+    **Activate** [one-action] Strike Lodestone bombs hold reactive ionized minerals preserved in a dormant state until broken. The bomb grants an item bonus to attack rolls and deals force damage and force splash damage, according to the bomb’s type. In addition, a target made of metal, wearing metal armor, or using metal weapons takes persistent force damage and is clumsy 1 and enfeebled 1 while taking the persistent damage. The persistent damage can last up to 1 minute.
+
+    You gain a +3 item bonus to attack rolls, and the bomb deals 4d4 force damage plus 3 force splash damage. The bomb deals 3d4 persistent force damage to applicable targets.

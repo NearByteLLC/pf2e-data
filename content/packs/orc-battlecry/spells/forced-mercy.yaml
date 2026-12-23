@@ -1,0 +1,42 @@
+# Battlecry! p. 86. Carried for spell lists, builds, and its stat-block text: the cast reports `forced-mercy` to the
+# host, which runs the spell.
+id: forced-mercy
+rank: 1
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- emotion
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: forced-mercy
+presentation:
+  name: Forced Mercy
+  slug: forced-mercy
+  description: |-
+    **Duration** varies
+
+    You soften the target’s blows, ensuring they avoid vital areas and cause no lasting harm. All physical damage dealt by the target to living creatures becomes nonlethal and all persistent bleed damage dealt by the target is reduced to 0. This effect doesn’t incur the typical –2 circumstance penalty for nonlethal attacks with a lethal weapon or attack. An unwilling target must attempt a Will save. A willing target can choose to critically fail their saving throw.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is affected for 1 round.
+
+    **Failure** The creature is affected for 1d4 rounds.
+
+    **Critical Failure** The creature is affected for 1 minute.
+
+    **Heightened (4th)** The range increases to 100 feet, and you can target up to 8 creatures.

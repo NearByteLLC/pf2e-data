@@ -1,0 +1,43 @@
+# generated
+# Treasure Vault p. 14. A specific magic armor, level 12: bastion plate, with the base item's profile and its runes
+# (armor-potency-2, resilient).
+# Deity slot `honor-deity` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: bastion-of-the-honor-deity
+category: armor
+level: 12
+price:
+  gold: 1750
+bulk: '5'
+usage:
+  kind: worn
+armor:
+  category: heavy
+  armorClassBonus: 6
+  dexterityCap: 0
+  checkPenalty: 3
+  strengthThreshold: 4
+  speedPenaltyFeet: 10
+  group: plate
+  etchedRunes:
+  - armor-potency-2
+  - resilient
+traits:
+- bulwark: 3
+labels:
+- uncommon
+- invested
+- magical
+undeclaredActivations: 1
+presentation:
+  name: 'Bastion of {{slot:honorDeity}}'
+  slug: bastion-of-the-honor-deity
+  slots:
+    honorDeity:
+      id: honor-deity
+  description: |-
+    Worn by {{slot:honorDeity}}’s prestigious knights, this *+2 resilient bastion plate* is emblazoned with that deity’s religious symbol and sports a white cloak. While the cloak is white, this armor grants you a +2 item bonus to Diplomacy checks to Make an Impression, provided your target has no enmity toward {{slot:honorDeity}}.
+
+    **Activate** [one-action] (concentrate) **Effect** The armor’s cloak becomes red for 1 minute. As long as the cloak is red, you gain the benefits of the armor’s entrench melee trait without needing to spend an additional action to activate it during each turn.
+
+    **Craft Requirements** You worship {{slot:honorDeity}}.

@@ -1,0 +1,94 @@
+# generated
+# Battlecry! p. 184. Printed statistics; what no member carries is in the description as the printed line.
+id: leukodaemon-plague
+level: 14
+size: gargantuan
+traits:
+- daemon
+- fiend
+- troop
+- unholy
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 1
+  intelligence: 3
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 25
+  armorClass: 35
+  fortitude: 22
+  reflex: 25
+  will: 28
+  acrobatics: 25
+  intimidation: 25
+  medicine: 28
+  religion: 28
+  stealth: 25
+  survival: 23
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 255
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: plaguesense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-monster-core
+  id: daemonic
+immunities:
+- effectTrait: death
+- effectTrait: disease
+weaknesses:
+- category: area
+  value: 15
+- trait: holy
+  value: 15
+- category: splash
+  value: 15
+strikes: []
+grants:
+- kind: feature
+  value: leukodaemon-plague-plaguesense
+- kind: feature
+  value: leukodaemon-plague-infectious-aura
+- kind: feature
+  value: troop-defenses
+- kind: feature
+  value: leukodaemon-plague-daemonic-pestilence
+- kind: action
+  value: leukodaemon-plague-infected-jaws-and-claws
+- kind: action
+  value: leukodaemon-plague-pestilent-wheeze
+- kind: action
+  value: leukodaemon-plague-quicken-pestilence
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 34
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: atWill
+presentation:
+  name: Leukodaemon Plague
+  slug: leukodaemon-plague
+  description: |-
+    **HP** 255 (4 segments); **Thresholds** 170 (3 segments), 85 (2 segments)

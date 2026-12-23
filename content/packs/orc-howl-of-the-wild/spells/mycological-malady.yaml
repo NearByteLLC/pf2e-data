@@ -1,0 +1,51 @@
+# Howl of the Wild p. 63. Carried for spell lists, builds, and its stat-block text: the cast reports
+# `mycological-malady` to the host, which runs the spell.
+id: mycological-malady
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- disease
+- focus
+- hex
+- manipulate
+- witch
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: mycological-malady
+presentation:
+  name: Mycological Malady
+  slug: mycological-malady
+  description: |-
+    **Range** touch; **Duration** sustained up to 1 minute
+
+    **Lesson** decay
+
+    You infect your target with fungal spores to hasten the cycle of decay. The target must attempt a Fortitude saving throw. Undead that aren’t incorporeal, such as skeletons and zombies, don’t have their normal immunity to this disease, as the spores can still colonize their remaining flesh and bone. This might also apply to other non-living creatures made of organic material at the GM’s discretion.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target sprouts mushrooms and is enfeebled 2 for 1 round.
+
+    **Failure** The target is afflicted with voidcap spores at stage 1.
+
+    **Critical Failure** The target is afflicted with voidcap spores at stage 2.
+
+    **Voidcap Spores** (disease) This disease ends when the spell ends; **Stage 1** enfeebled 2 (1 round)**; Stage 2** enfeebled 2 and slowed 1 (1 round); **Stage 3** enfeebled 2, slowed 1, and stupefied 2 (1 round)

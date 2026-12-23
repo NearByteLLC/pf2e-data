@@ -1,0 +1,107 @@
+# generated
+# Feybound p. 102. Printed statistics; what no member carries is in the description as the printed line.
+id: faun-instigator
+level: 2
+traits:
+- fey
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 1
+  intelligence: 2
+  wisdom: -1
+  charisma: 4
+statistics:
+  perception: 11
+  armorClass: 17
+  fortitude: 9
+  reflex: 9
+  will: 6
+  athletics: 7
+  intimidation: 8
+  performance: 8
+speedFeet: 30
+maximumHitPoints: 30
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- packId: orc-player-core
+  id: gnomish
+startingItems:
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+- key: sling-bullets-2
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 10
+  damageModifier: 4
+- key: horns
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+  riders:
+  - packId: orc-monster-core
+    id: push
+- key: sling
+  weapon: sling
+  attackModifier: 9
+  damageModifier: 3
+grants:
+- kind: action
+  value: faun-instigator-keep-the-party-going
+- kind: action
+  value: faun-instigator-bash-back
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+presentation:
+  name: Faun Instigator
+  slug: faun-instigator
+  description: |-
+    **Items** sling (with 20 bullets)

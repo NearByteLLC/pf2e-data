@@ -1,0 +1,133 @@
+# generated
+# Feybound p. 95. Printed statistics; what no member carries is in the description as the printed line.
+id: bogeyman
+level: 10
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 5
+  dexterity: 7
+  constitution: 4
+  intelligence: 0
+  wisdom: 3
+  charisma: 6
+statistics:
+  perception: 19
+  armorClass: 30
+  fortitude: 16
+  reflex: 22
+  will: 19
+  acrobatics: 23
+  athletics: 19
+  deception: 22
+  intimidation: 22
+  society: 16
+  stealth: 23
+  thievery: 21
+speedFeet: 30
+maximumHitPoints: 170
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- effectTrait: fear
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+fastHealing: 10
+strikes:
+- key: claw
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 12
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - bogeyman-striking-fear
+grants:
+- kind: feature
+  value: bogeyman-deepest-fear
+- kind: action
+  value: bogeyman-devour-soul
+- kind: feature
+  value: bugaboo-eerie-mobility
+- kind: feature
+  value: sneak-attack-1d6
+- kind: action
+  value: bogeyman-striking-fear
+- kind: feature
+  value: bogey-surprise-attack
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 27
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: nightmare
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vapor-form
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: knock
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Bogeyman
+  slug: bogeyman
+  description: |-
+    **Languages** *truespeech*

@@ -1,0 +1,54 @@
+# generated
+# Battlecry! p. 122. A specific magic armor, level 8: chain mail, with the base item's profile and its runes
+# (armor-potency-1).
+id: message-mail
+category: armor
+level: 8
+price:
+  gold: 430
+bulk: '2'
+usage:
+  kind: worn
+armor:
+  category: medium
+  armorClassBonus: 4
+  dexterityCap: 1
+  checkPenalty: 2
+  strengthThreshold: 3
+  speedPenaltyFeet: 5
+  group: chain
+  etchedRunes:
+  - armor-potency-1
+traits:
+- flexible
+- noisy
+labels:
+- invested
+- magical
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - concentrate
+  - manipulate
+  - occult
+  frequency:
+    period: hour
+    count: 1
+  name: Mail Delivery
+  casts:
+    spells:
+    - message
+    rank: 3
+presentation:
+  name: Message Mail
+  slug: message-mail
+  description: |-
+    This *+1 chain mail* is most commonly worn by mid-level leaders in charge of squads or platoons of soldiers and was designed to enable them to relay and receive tactical information from their commanders.
+
+    **Activate—Mail Delivery** [one-action] (concentrate, manipulate, occult)
+
+    **Frequency** once per hour; **Effect** You cast *message* as a 3rd- rank spell.
+
+    **Craft Requirements** Supply a casting of *message* (3rd rank).

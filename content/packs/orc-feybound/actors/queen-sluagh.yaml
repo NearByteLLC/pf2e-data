@@ -1,0 +1,155 @@
+# generated
+# Feybound p. 151. Printed statistics; what no member carries is in the description as the printed line.
+id: queen-sluagh
+level: 18
+size: huge
+traits:
+- rare
+- fey
+- undead
+living: false
+voidHealing: true
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 9
+  intelligence: 7
+  wisdom: 7
+  charisma: 4
+statistics:
+  perception: 31
+  armorClass: 41
+  fortitude: 35
+  reflex: 27
+  will: 33
+  acrobatics: 29
+  athletics: 35
+  deception: 30
+  intimidation: 32
+  stealth: 29
+  survival: 31
+speedFeet: 30
+speeds:
+  fly: 80
+maximumHitPoints: 417
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: soulscent
+  channel: other
+  acuity: imprecise
+  rangeFeet: 200
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: vitality
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: proboscis
+  attackModifier: 35
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 17
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: claw
+  attackModifier: 35
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+- key: void-ray
+  attackModifier: 31
+  rangeIncrementFeet: 100
+  effectTraits:
+  - void
+  damage:
+    count: 7
+    sides: 8
+  damageType: void
+  damageModifier: 0
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: sluagh-reaper-soulscent
+- kind: feature
+  value: queen-sluagh-voice-of-the-soul
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 120
+    dc: 37
+- kind: action
+  value: queen-sluagh-call-of-the-damned
+- kind: action
+  value: queen-sluagh-eat-soul
+- kind: action
+  value: sluagh-reaper-ghostly-swoop
+- kind: action
+  value: queen-sluagh-soul-theft
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 41
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: overwhelming-presence
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: visions-of-danger
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+presentation:
+  name: Queen Sluagh
+  slug: queen-sluagh
+  description: |-
+    **Languages** voice of the soul
+
+    **Frightful Presence** 120 feet, DC 37.
+
+    **Ranged** [one-action] void ray +31 (magical, range 100 feet, void), **Damage** 7d8 void
+
+    **Primal Innate Spells** *visions of danger* (a swarm of sluagh reapers)

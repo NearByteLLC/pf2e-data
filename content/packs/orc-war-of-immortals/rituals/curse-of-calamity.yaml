@@ -1,0 +1,68 @@
+# War of Immortals p. 160. A rank-9 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the misfortune.
+id: curse-of-calamity
+rank: 9
+traits:
+- rare
+- curse
+- misfortune
+- mythic
+castTimeMinutes: 4320
+mythic:
+  resource: mythic-points
+primaryCaster:
+  proficiency: trained
+  skills:
+  - occultism
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - arcana
+- skills:
+  - nature
+- skills:
+  - religion
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 5280
+target:
+  kind: settlement
+  count: 1
+duration:
+  kind: days
+  amount: 365
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Curse of Calamity
+  slug: curse-of-calamity
+  description: |-
+    **Cast** 3 days; **Secondary Casters** 3
+
+    **Primary Check** Occultism (mythic); **Secondary Checks** Arcana, Nature, Religion
+
+    **Range** 1 mile; **Targets** 1 community, group, or settlement
+
+    **Duration** 1 year
+
+    You condemn your targets to violent misfortune. At the GM’s discretion, you can target a group of individuals within range who serve the same cause, such as a nation’s army, or who have a shared identity, such as members of a single faith. You can also choose to target a settlement that’s a village or town, or a neighborhood community within a larger settlement.
+
+    **Critical Success** As success, and the targets experience extreme accidents that threaten life, limb, or other loss.
+
+    The GM adjudicates these occurrences on a case-by-case basis, but in general, the population experiences a disturbing rise in unfortunate casualties.
+
+    **Success** The targets experience misfortune during even routine tasks that result in minor injuries. This bad luck increases when you’re close; the first time each round a target within 15 feet of you attempts an attack roll or skill check, they must roll twice and use the worse result.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** You unwittingly curse yourself. For the next 24 hours, each caster must roll all attack rolls and skill checks twice and use the worse result.

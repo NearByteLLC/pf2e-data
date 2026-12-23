@@ -1,0 +1,52 @@
+# generated
+# Battlecry! p. 126. A specific magic weapon, level 18: morningstar, with the base item's profile and its runes
+# (weapon-potency-3, greater-striking, ghost-touch, greater-vitalizing).
+# The sentence’s setting names are dropped with the clause that holds them (Battlecry! p. 126). Region slot
+# `orc-hold-region` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the Untouchable Spirit activation and the effects its text describes, which are carried as text.
+id: greater-orc-hold-deadsmasher
+category: weapon
+level: 18
+price:
+  gold: 22000
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+  etchedRunes:
+  - weapon-potency-3
+  - greater-striking
+  - ghost-touch
+  - greater-vitalizing
+traits:
+- versatile:
+  - piercing
+labels:
+- uncommon
+- magical
+undeclaredActivations: 1
+presentation:
+  name: 'Greater {{slot:orcHoldRegion.adjective}} Deadsmasher'
+  slug: greater-orc-hold-deadsmasher
+  slots:
+    orcHoldRegion:
+      id: orc-hold-region
+  description: |-
+    The head of this imposing steel *+2 greater striking vitalizing morningstar* is shaped to resemble a cluster of snarling orc faces, their sharpened tusks serving as the spikes. This brutal weapon grants void resistance 5 to any living creature who wields it.
+
+    **Activate—Untouchable Spirit** [reaction] (fortune) **Frequency** once per day; **Trigger** You fail or critically fail a saving throw against an effect originating from an undead creature that would inflict void damage; **Effect** Reroll the saving throw and take the better result.
+
+    This *+3 greater striking ghost touch greater vitalizing morningstar* grants its wielder void resistance 10.

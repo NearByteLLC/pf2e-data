@@ -1,0 +1,43 @@
+# Feybound p. 18. Raises Performance to expert and grants the Stellar Dance Stance action. Not declared: the training
+# gained instead by a character who is already an expert.
+id: stellar-dancer-dedication
+level: 2
+traits:
+- uncommon
+- archetype
+- dedication
+prerequisites:
+- kind: training
+  statistic: performance
+  rank: trained
+- kind: any
+  requirements:
+  - kind: training
+    statistic: nature
+    rank: trained
+  - kind: training
+    statistic: lore
+    subject: Fey
+    rank: trained
+grants:
+- kind: action
+  value: stellar-dance-stance
+proficiencyIncreases:
+- level: 2
+  statistic: performance
+  rank: expert
+category: archetype
+presentation:
+  name: Stellar Dancer Dedication
+  slug: stellar-dancer-dedication
+  slots:
+    stellarFeyCourt:
+      id: stellar-fey-court
+  description: |-
+    **Access** You were granted permission to learn it by a member of {{slot:stellarFeyCourt}}.
+
+    You’ve begun learning the stellar dance, a storied fey art that celebrates the celestial bodies. You become an expert in Performance. If you were already an expert, you instead become trained in your choice of Nature or Fey Lore. You also gain the Stellar Dance Stance action. The stance trait is.
+
+    **Stellar Dance Stance** [one-action] (primal, stance) **Requirements** You aren’t encumbered or wearing medium or heavy armor; **Effect** You dance as freely as the stars above. While in this stance, you can attempt a Performance check instead of an Acrobatics check to Escape or Tumble Through. When you succeed at such a check, your stance reaches its zenith. While your dance is at its zenith, your Strikes with agile or finesse weapons and unarmed attacks deal additional force damage equal to the number of weapon damage dice.
+
+    Your stance stays at its zenith until the start of your next turn or until you leave the stance, whichever comes first, and you can’t bring your stance to its zenith if it’s already at its zenith. If you gain more ways to reach the zenith through other feats, these restrictions apply to those methods, too.

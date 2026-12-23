@@ -1,0 +1,60 @@
+# generated
+# Treasure Vault p. 69. Fraudslayer Oil: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: in the affliction, in stage 1, “3d6 mental damage for lying”; in stage 2, “4d6 mental damage for lying”;
+# in stage 3, “5d6 mental damage for lying, the damage becomes a death effect. If it reduces the victim to 0 Hit Points,
+# the victim’s head explodes, causing death”.
+id: fraudslayer-oil-affliction
+level: 14
+traits:
+- contact
+- mental
+- poison
+save: fortitude
+dc: 34
+onset:
+  kind: minutes
+  amount: 1
+maximumDuration:
+  kind: minutes
+  amount: 6
+stages:
+- effects:
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: stupefied
+    value: 2
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: stupefied
+    value: 3
+  - kind: damage
+    damage:
+      count: 5
+      sides: 6
+    damageType: poison
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Fraudslayer Oil
+  slug: fraudslayer-oil-affliction

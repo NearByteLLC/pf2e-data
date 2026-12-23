@@ -1,0 +1,72 @@
+# generated
+# Howl of the Wild p. 152. Printed statistics; what no member carries is in the description as the printed line.
+id: magnetic-gecko
+level: 1
+size: small
+traits:
+- animal
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 10
+  armorClass: 15
+  fortitude: 10
+  reflex: 7
+  will: 4
+  acrobatics: 6
+  athletics: 6
+  stealth: 6
+speedFeet: 30
+speeds:
+  climb: 30
+maximumHitPoints: 20
+senses:
+- kind: lowLightVision
+  acuity: precise
+immunities:
+- electricity
+strikes:
+- key: jaws
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+- key: tongue
+  attackModifier: 7
+  effectTraits:
+  - electricity
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: electricity
+  damageModifier: 0
+  traits:
+  - finesse
+  riders:
+  - magnetic-gecko-static-cling
+grants:
+- kind: feature
+  value: magnetic-gecko-greater-electrolocation
+- kind: feature
+  value: magnetic-gecko-uncanny-climber
+- kind: action
+  value: magnetic-gecko-launch-metal
+- kind: action
+  value: magnetic-gecko-repel
+- kind: action
+  value: magnetic-gecko-static-cling
+presentation:
+  name: Magnetic Gecko
+  slug: magnetic-gecko
+  description: |-
+    **Perception** greater electrolocation 20 feet
+
+    **Skills** Athletics +6 (+8 to Climb)

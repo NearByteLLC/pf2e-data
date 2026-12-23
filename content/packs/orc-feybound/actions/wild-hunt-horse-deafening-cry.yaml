@@ -1,0 +1,33 @@
+# generated
+# Feybound p. 167. Wild Hunt Horse: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: wild-hunt-horse-deafening-cry
+cost:
+  kind: actions
+  amount: 1
+traits:
+- auditory
+- primal
+- sonic
+area:
+  kind: cone
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 36
+  basic: true
+  damage:
+  - damageType: sonic
+    damage:
+      count: 16
+      sides: 6
+presentation:
+  name: Deafening Cry
+  slug: wild-hunt-horse-deafening-cry
+  description: |-
+    The wild hunt horse releases a thunderous cry. Creatures in a 15-foot cone take 16d6 sonic damage (DC 36 basic Fortitude save; deafened for 1 minute on a critical failure). The wild hunt horse can’t use Deafening Cry again for 1d4 rounds.

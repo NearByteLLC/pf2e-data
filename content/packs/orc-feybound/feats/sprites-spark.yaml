@@ -1,0 +1,80 @@
+# Feybound p. 83. A ranged unarmed attack whose damage type is chosen, as the player’s heritage gives it. Not declared:
+# the tie of the type to the heritage, and that the 20 feet are the maximum range, declared as the range increment.
+id: sprites-spark
+level: 1
+traits:
+- sprite
+prerequisites:
+- kind: trait
+  trait: sprite
+choices:
+- name: spritesSpark
+  kind: strike
+  applies: strike
+  count: 1
+strikes:
+- key: sparkFire
+  damage:
+    count: 1
+    sides: 4
+  damageType: fire
+  group: sling
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+  rangeIncrementFeet: 20
+- key: sparkMental
+  damage:
+    count: 1
+    sides: 4
+  damageType: mental
+  group: sling
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+  rangeIncrementFeet: 20
+- key: sparkPiercing
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: sling
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+  rangeIncrementFeet: 20
+- key: sparkPoison
+  damage:
+    count: 1
+    sides: 4
+  damageType: poison
+  group: sling
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+  rangeIncrementFeet: 20
+- key: sparkSonic
+  damage:
+    count: 1
+    sides: 4
+  damageType: sonic
+  group: sling
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+  rangeIncrementFeet: 20
+category: ancestry
+presentation:
+  name: Sprite’s Spark
+  slug: sprites-spark
+  description: |-
+    You can fling a portion of your magic at foes. You gain a ranged unarmed attack in the sling weapon group with a maximum range of 20 feet that deals 1d4 damage. The damage type and name of the unarmed attack depend on your heritage, described below; most sprite heritages not presented in this book also use luminous spark.
+
+    - **Draxie** euphoric spark (mental)
+    - **Firefly or Murxie** luminous spark (fire)
+    - **Kaztili** cruel word (sonic)
+    - **Kirakor** sour note (sonic)
+    - **Melixie** sting shot (poison)
+    - **Nyktera** ultrasonic pulse (sonic)
+    - **Pixie** pixie dust (mental)
+    - **Veredram** thorny barb (piercing)

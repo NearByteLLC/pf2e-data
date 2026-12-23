@@ -1,0 +1,99 @@
+# generated
+# Battlecry! p. 190. Printed statistics; what no member carries is in the description as the printed line.
+id: scamp-inferno
+level: 6
+size: gargantuan
+traits:
+- uncommon
+- elemental
+- fire
+- troop
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 2
+  intelligence: 0
+  wisdom: 0
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 11
+  reflex: 17
+  will: 14
+  acrobatics: 15
+  deception: 13
+speedFeet: 20
+speeds:
+  fly: 25
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: fire-elemental-language
+immunities:
+- bleed
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- category: area
+  value: 8
+- type: cold
+  value: 8
+- category: splash
+  value: 8
+strikes: []
+grants:
+- kind: feature
+  value: scamp-inferno-smoke-vision
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: scamp-inferno-burning-bites-1
+- kind: action
+  value: scamp-inferno-flame-breath
+- kind: action
+  value: scamp-inferno-burning-bites-2
+- kind: action
+  value: scamp-inferno-burning-bites-3
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 21
+  attack: 15
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Scamp Inferno
+  slug: scamp-inferno
+  description: |-
+    **HP** 90 (4 segments); **Thresholds** 60 (3 segments), 30 (2 segments)
+
+    **HP** fast healing 6 (while touching fire)

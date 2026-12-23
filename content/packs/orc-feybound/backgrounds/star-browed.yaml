@@ -1,0 +1,41 @@
+# Feybound p. 89. Rare. An innate spell once per day. A printed example that names a group of fey lords is made generic
+# (Feybound p. 89). Plane slot `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Organization slot `stellar-fey-court` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: star-browed
+traits:
+- rare
+choices:
+- name: starBrowedBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - wisdom
+  - charisma
+- name: starBrowedFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+innateSpells:
+- spell: revealing-light
+  tradition: occult
+  uses: 1
+boosts: []
+skills:
+- occultism
+lore:
+- Fey
+presentation:
+  name: Star-Browed
+  slug: star-browed
+  slots:
+    feyPlane:
+      id: fey-plane
+    stellarFeyCourt:
+      id: stellar-fey-court
+  description: |-
+    Perhaps your parents or a distant ancestor performed a great service for a mighty fey lord. Perhaps you resemble a powerful fey noble’s long-lost love. Whatever the occasion, you’ve been blessed from a young age by {{slot:stellarFeyCourt}} of {{slot:feyPlane}}. They’ve bestowed upon you a sign that serves as a passport and protection when you wander into {{slot:feyPlane}}. In the Universe, when you’re excited, your eyes shine like stars, your skin seems to glow like evening moonlight, or your hair or scales shine golden as the sun. When walking {{slot:feyPlane}}, your inner light protects you and informs would-be predators that you have a powerful patron. But one day, whoever bestowed this blessing upon you might call upon you for a favor.
+
+    Choose two attribute boosts. One must be to Wisdom or Charisma, and one is a free attribute boost.
+
+    You’re trained in the Occultism skill and the Fey Lore skill. Once per day, you can cast *revealing light* as an occult innate spell.

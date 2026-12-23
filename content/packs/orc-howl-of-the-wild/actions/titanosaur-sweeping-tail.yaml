@@ -1,0 +1,24 @@
+# generated
+# Howl of the Wild p. 138. Titanosaur: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: titanosaur-sweeping-tail
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: cone
+  sizeFeet: 30
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 38
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 8
+      sides: 10
+presentation:
+  name: Sweeping Tail
+  slug: titanosaur-sweeping-tail
+  description: |-
+    The titanosaur lashes its tail in a 30-foot cone. Creatures in the area take 8d10 bludgeoning damage (DC 38 basic Reflex save). The momentum of the titanosaur’s swing then makes it off-guard until the beginning of its next turn.

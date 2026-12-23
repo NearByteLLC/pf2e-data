@@ -1,0 +1,32 @@
+# generated
+# Howl of the Wild p. 154. Stony Bat: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: stony-bat-petrify-vapor
+cost:
+  kind: actions
+  amount: 2
+traits:
+- earth
+- primal
+area:
+  kind: cone
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 20
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 4
+      sides: 6
+presentation:
+  name: Petrify Vapor
+  slug: stony-bat-petrify-vapor
+  description: |-
+    The stony bat breathes petrifying gas in a 15‑foot cone, too thin to harm creatures in the area. However, it petrifies ambient moisture, raining down a cascade of tiny stones onto any creatures in the space directly below the cone. The falling rocks deal 4d6 bludgeoning damage (DC 20 basic Reflex save). The stony bat can’t use Petrify Vapor again for 1d4 rounds.

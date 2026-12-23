@@ -1,0 +1,37 @@
+# Dark Archive p. 189. Carried for spell lists, builds, and its stat-block text: the cast reports `temporal-distortion`
+# to the host, which runs the spell.
+id: temporal-distortion
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- concentrate
+- oracle
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: temporal-distortion
+presentation:
+  name: Temporal Distortion
+  slug: temporal-distortion
+  description: |-
+    You share some of your own temporal distortions with a foe, altering their mind and body unpredictably as they’re thrown backward or forward in time. Roll 1d4. On a 1, the foe becomes clumsy; on a 2, it becomes enfeebled; on a 3, it becomes stupefied; and on a 4, you choose which condition applies.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is either clumsy 1, enfeebled 1, or stupefied 1 for 1 round, depending on the result of the d4.
+
+    **Failure** The target is either clumsy 1, enfeebled 1, or stupefied 1 for 4 rounds, depending on the result of the d4.
+
+    **Critical Failure** As failure, but the time warp is stronger, increasing the condition’s effects but making it run its course faster. The condition’s value is 3, and the condition lasts for 2 rounds.

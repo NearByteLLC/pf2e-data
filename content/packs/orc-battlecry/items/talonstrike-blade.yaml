@@ -1,0 +1,58 @@
+# generated
+# Battlecry! p. 130. A specific magic weapon, level 12: bastard sword, with the base item's profile and its runes
+# (weapon-potency-2, striking).
+# Organization slot `liberation-order` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the Defense of Liberty activation and the effects its text describes, which are carried as text.
+id: talonstrike-blade
+category: weapon
+level: 12
+price:
+  gold: 2000
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-2
+  - striking
+traits:
+- two-hand: d12
+material:
+  id: silver
+  grade: standard
+labels:
+- uncommon
+- magical
+access:
+- slot:
+    id: liberation-order
+  tie: member
+undeclaredActivations: 1
+presentation:
+  name: Talonstrike Blade
+  slug: talonstrike-blade
+  slots:
+    liberationOrder:
+      id: liberation-order
+  description: |-
+    **Access** A character who is a member of {{slot:liberationOrder}} has access to this weapon.
+
+    This large *+2 striking standard-grade silver bastard sword* is the signature weapon of many veteran members of {{slot:liberationOrder}}. It’s easily recognized by its distinctively notched blade and the stylized wings adorning its cross guard. These blades are sometimes passed down from generation to generation.
+
+    **Activate—Defense of Liberty** [reaction] **Frequency** once per hour; **Trigger** You or your mount are targeted by a physical melee or ranged attack; **Requirements** You are aware of the attack and are not off-guard against it; **Effect** You or your mount gain a +2 circumstance bonus to AC against the triggering attack.
+
+    **Craft Requirements** For a *greater talonstrike blade*, supply one casting of *planar tether*.

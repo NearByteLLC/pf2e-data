@@ -1,0 +1,145 @@
+# generated
+# Feybound p. 162. Printed statistics; what no member carries is in the description as the printed line.
+id: svartalfar-killer
+level: 8
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 1
+  dexterity: 6
+  constitution: 2
+  intelligence: 4
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 12
+  reflex: 20
+  will: 16
+  acrobatics: 18
+  arcana: 16
+  deception: 18
+  intimidation: 18
+  stealth: 18
+  thievery: 14
+speedFeet: 25
+maximumHitPoints: 145
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: shadow-language
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: graveroot
+  definition:
+    packId: orc-player-core-2
+    id: graveroot
+  placement:
+    kind: stowed
+- key: graveroot-2
+  definition:
+    packId: orc-player-core-2
+    id: graveroot
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: elven-curve-blade
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - finesse
+  - forceful
+  - magical
+- key: crossbow
+  attackModifier: 19
+  rangeIncrementFeet: 120
+  reload: 1
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+grants:
+- kind: action
+  value: svartalfar-killer-magical-flurry
+- kind: action
+  value: svartalfar-killer-shadow-step
+- kind: feature
+  value: sneak-attack-2d6
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 26
+  attack: 18
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: gouging-claw
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+presentation:
+  name: Svartalfar Killer
+  slug: svartalfar-killer
+  description: |-
+    **Items** +1 striking elven curve blade
+
+    **Ranged** [one-action] crossbow +19 (range increment 120 feet, reload 1), **Damage** 2d8+4 piercing
+
+    **Arcane Innate Spells** *invisibility* (self only)

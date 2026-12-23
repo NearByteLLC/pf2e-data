@@ -1,0 +1,79 @@
+# generated
+# Battlecry! p. 121. A specific magic armor, level 14: hide armor, with the base item's profile and its runes
+# (armor-potency-2, greater-resilient).
+# The printed name of a region of the setting is made generic (Battlecry! p. 121).
+# Not declared: its cold-resistant rune (an energy-resistant rune’s type is chosen when it is etched, which a definition
+# cannot do).
+id: frost-furs
+category: armor
+level: 14
+price:
+  gold: 4500
+bulk: '2'
+usage:
+  kind: worn
+armor:
+  category: medium
+  armorClassBonus: 3
+  dexterityCap: 2
+  checkPenalty: 2
+  strengthThreshold: 2
+  speedPenaltyFeet: 5
+  group: leather
+  etchedRunes:
+  - armor-potency-2
+  - greater-resilient
+labels:
+- uncommon
+- cold
+- invested
+- magical
+activations:
+- cost:
+    kind: actions
+    amount: 3
+  traits:
+  - concentrate
+  - manipulate
+  - primal
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: day
+    count: 1
+  name: Endure
+  casts:
+    spells:
+    - environmental-endurance
+    rank: 5
+- cost:
+    kind: actions
+    amount: 3
+  traits:
+  - cold
+  - concentrate
+  - manipulate
+  - primal
+  frequency:
+    period: day
+    count: 1
+  name: Freeze Enemy
+  casts:
+    spells:
+    - wall-of-ice
+presentation:
+  name: Frost Furs
+  slug: frost-furs
+  description: |-
+    This fur-lined *+2 greater resilient cold-resistant hide armor* is made for frozen lands. In addition to providing excellent protection from extreme elements, the armor also enables you to erect massive walls of ice.
+
+    **Activate—Endure** [three-actions] (concentration, manipulate, primal)
+
+    **Frequency** once per day; **Effect** You cast 5th-rank
+
+    *environmental endurance* on yourself.
+
+    **Activate—Freeze Enemy** [three-actions] (cold, concentration, manipulate, primal) **Frequency** once per day; **Effect** You cast *wall of ice*.
+
+    **Craft Requirements** Supply a casting of *environmental endurance* (5th rank) and *wall of ice*.

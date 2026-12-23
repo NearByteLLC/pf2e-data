@@ -1,0 +1,80 @@
+# Dark Archive p. 35. The adept benefit is chosen here and grants its feature. Not declared: that it is the character’s
+# other implement.
+id: second-adept
+level: 11
+traits:
+- thaumaturge
+choices:
+- name: secondAdept
+  kind: option
+  count: 1
+  options:
+  - amulet-adept
+  - bell-adept
+  - chalice-adept
+  - lantern-adept
+  - mirror-adept
+  - regalia-adept
+  - tome-adept
+  - wand-adept
+  - weapon-adept
+grants:
+- kind: feature
+  value: amulet-adept
+  when:
+    kind: choice
+    name: secondAdept
+    is: amulet-adept
+- kind: feature
+  value: bell-adept
+  when:
+    kind: choice
+    name: secondAdept
+    is: bell-adept
+- kind: feature
+  value: chalice-adept
+  when:
+    kind: choice
+    name: secondAdept
+    is: chalice-adept
+- kind: feature
+  value: lantern-adept
+  when:
+    kind: choice
+    name: secondAdept
+    is: lantern-adept
+- kind: feature
+  value: mirror-adept
+  when:
+    kind: choice
+    name: secondAdept
+    is: mirror-adept
+- kind: feature
+  value: regalia-adept
+  when:
+    kind: choice
+    name: secondAdept
+    is: regalia-adept
+- kind: feature
+  value: tome-adept
+  when:
+    kind: choice
+    name: secondAdept
+    is: tome-adept
+- kind: feature
+  value: wand-adept
+  when:
+    kind: choice
+    name: secondAdept
+    is: wand-adept
+- kind: feature
+  value: weapon-adept
+  when:
+    kind: choice
+    name: secondAdept
+    is: weapon-adept
+presentation:
+  name: Second Adept
+  slug: second-adept
+  description: |-
+    You’ve improved your link to your second implement. You gain the adept benefit of your second implement.

@@ -1,0 +1,20 @@
+# Feybound p. 87. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action is
+# not declared. Plane slot `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: veil-of-the-fey-realm
+level: 9
+traits:
+- concentrate
+- fadrim
+- primal
+prerequisites:
+- kind: trait
+  trait: fadrim
+category: ancestry
+presentation:
+  name: 'Veil of {{slot:feyPlane}}'
+  slug: veil-of-the-fey-realm
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    With a burst of movement, you partially phase into {{slot:feyPlane}} for defense. You become concealed until the end of your next turn. You remain visible while stepping into {{slot:feyPlane}} this way, so you can’t use this concealment to Hide or Sneak.

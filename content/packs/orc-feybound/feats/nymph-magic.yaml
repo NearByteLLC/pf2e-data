@@ -1,0 +1,27 @@
+# Feybound p. 78. One 1st-rank primal spell as an innate spell once per day.
+id: nymph-magic
+level: 5
+traits:
+- nymph
+prerequisites:
+- kind: trait
+  trait: nymph
+choices:
+- name: nymphMagicSpell
+  kind: spell
+  spellList:
+    tradition: primal
+    maxRank: 1
+innateSpells:
+- choice: nymphMagicSpell
+  tradition: primal
+  uses: 1
+category: ancestry
+presentation:
+  name: Nymph Magic
+  slug: nymph-magic
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    The magic of {{slot:feyPlane}} courses through you. Choose one common 1st-rank spell from the primal list. You can cast this spell once per day.

@@ -1,0 +1,73 @@
+# generated
+# Howl of the Wild p. 153. Printed statistics; what no member carries is in the description as the printed line.
+id: lightning-turtle
+level: 12
+size: large
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 1
+  constitution: 7
+  intelligence: -4
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 22
+  armorClass: 34
+  fortitude: 25
+  reflex: 19
+  will: 22
+  athletics: 25
+speedFeet: 15
+speeds:
+  swim: 30
+maximumHitPoints: 190
+senses:
+- kind: lowLightVision
+  acuity: precise
+immunities:
+- electricity
+strikes:
+- key: jaws
+  attackModifier: 24
+  effectTraits:
+  - electricity
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 5
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 2
+      sides: 6
+- key: electrical-burst
+  attackModifier: 22
+  effectTraits:
+  - electricity
+  rangeIncrementFeet: 60
+  damage:
+    count: 4
+    sides: 10
+  damageType: electricity
+  damageModifier: 0
+grants:
+- kind: feature
+  value: lightning-turtle-deep-breath
+- kind: feature
+  value: magnetic-gecko-greater-electrolocation
+- kind: action
+  value: lightning-turtle-shell-shock
+- kind: action
+  value: lightning-turtle-healing-pulse
+- kind: action
+  value: lightning-turtle-sparking-shell
+presentation:
+  name: Lightning Turtle
+  slug: lightning-turtle
+  description: |-
+    **Perception** greater electrolocation 20 feet
+
+    **Ranged** [one-action] electrical burst +22 (electricity, range 60 feet), **Damage** 4d10 electricity

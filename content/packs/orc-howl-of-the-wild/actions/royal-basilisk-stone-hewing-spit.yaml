@@ -1,0 +1,35 @@
+# generated
+# Howl of the Wild p. 127. Royal Basilisk: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: royal-basilisk-stone-hewing-spit
+cost:
+  kind: actions
+  amount: 2
+traits:
+- acid
+area:
+  kind: line
+  sizeFeet: 240
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 32
+  basic: true
+  damage:
+  - damageType: acid
+    damage:
+      count: 5
+      sides: 10
+  - damageType: piercing
+    damage:
+      count: 5
+      sides: 8
+presentation:
+  name: Stone-Hewing Spit
+  slug: royal-basilisk-stone-hewing-spit
+  description: |-
+    The royal basilisk spits its poison with immense force, dealing 5d10 acid and 5d8 piercing damage (DC 32 basic Reflex save) to creatures in a 240-foot line and exposing each creature that took damage to royal basilisk venom. The line penetrates barriers with Hardness of less than 20, ignoring any bonuses they’d provide from cover. The royal basilisk can’t use Stone-Hewing Spit again for 1d4 rounds.

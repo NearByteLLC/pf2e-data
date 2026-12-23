@@ -1,0 +1,32 @@
+# Battlecry! p. 12. The fist becomes a d6 unarmed attack and stays nonlethal; the exemption from the penalty on a lethal
+# attack is scoped to the unarmed trait, so it also covers another unarmed attack the character gains, which the printed
+# text (the fist alone) does not.
+id: warrior-jotunborn
+prerequisites:
+- kind: ancestry
+  ancestry: jotunborn
+strikes:
+- key: unarmed
+  replace: true
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  damageCategory: nonlethal
+  traits:
+  - agile
+  - finesse
+  - unarmed
+ruleExceptions:
+- key: lethal-attack-penalty
+  value: 0
+  scope:
+    kind: trait
+    name: unarmed
+presentation:
+  name: Warrior Jotunborn
+  slug: warrior-jotunborn
+  description: |-
+    Your hardier body made you a perfect recruit for combat. The damage die for your fist increases to 1d6. You don’t take a penalty when making a lethal attack with your fist.

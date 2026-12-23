@@ -1,0 +1,47 @@
+# generated
+# Battlecry! p. 126. A specific magic weapon, level 5: shortbow, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: the Show Yourself! activation and the effects its text describes, which are carried as text.
+id: dazzling-shortbow
+category: weapon
+level: 5
+price:
+  gold: 160
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 60
+  reload: 0
+  ammunition: arrow
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- deadly: d10
+labels:
+- uncommon
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Dazzling Shortbow
+  slug: dazzling-shortbow
+  description: |-
+    This *+1 striking shortbow* is a favorite of mage hunters and those who frequently fight enemies who can turn themselves invisible. A creature who is critically hit with a ranged Strike from a *dazzling shortbow* must succeed at a DC 19 Fortitude save or be dazzled for 1 minute.
+
+    **Activate—Show Yourself!** [two-actions] (concentrate) **Frequency** once per day; **Effect** You fire an arrow that glows with purple light at a spot. Each creature in a 10-foot burst within 60 feet is affected by *revealing light* (DC 19).
+
+    **Craft Requirements** Supply one casting of *revealing light*.

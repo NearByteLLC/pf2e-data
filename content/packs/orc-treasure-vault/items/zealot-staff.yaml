@@ -1,0 +1,70 @@
+# generated
+# Treasure Vault p. 135. A staff, level 17; its spell list is declared as the `staff` member, each type listing the
+# lower types' spells again.
+# A printed sentence, or part of one, on where in the setting the item is found or who made it is dropped. Deity slot
+# `sun-deity` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: what its list takes from books no pack carries (warding aggression), left out of the declared list.
+# Not declared: the effects its text describes beside the spell list, which are carried as text.
+id: zealot-staff
+category: gear
+level: 17
+price:
+  gold: 13000
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+labels:
+- divine
+- staff
+staff:
+  cantrips:
+  - divine-lance
+  ranks:
+  - rank: 1
+    spells:
+    - bane
+  - rank: 2
+    spells:
+    - augury
+  - rank: 4
+    spells:
+    - divine-wrath
+  - rank: 5
+    spells:
+    - crisis-of-faith
+    - divine-wrath
+  - rank: 6
+    spells:
+    - spiritual-armament
+    - zealous-conviction
+  - rank: 7
+    spells:
+    - crisis-of-faith
+    - divine-decree
+undeclaredActivations: 1
+presentation:
+  name: Zealot Staff
+  slug: zealot-staff
+  slots:
+    sunDeity:
+      id: sun-deity
+  description: |-
+    A *zealot staff*’s color, iconography, and materials vary depending on the faith it’s dedicated to. One staff might be forged of gold and shaped like an ornamental sword, while another could instead be made of blackened iron depicting monstrous faces. Used as a weapon, the staff is a *+3 greater striking staff*. The staff represents vehement support of the deity to whom the staff is dedicated, punishing defiance. When you prepare this staff, if you don’t worship its deity, you become drained 1 until your next daily preparations.
+
+    **Activate** [free-action] (concentrate, sanctified, spirit) **Frequency** once per 10 minutes; **Trigger** You hit with a Strike using the staff; **Effect** A vicious blast of deific power explodes as you hit.
+
+    You deal an additional 1d4 spirit damage per damage die of the staff to the target of your Strike.
+
+    **Activate** Cast a Spell; **Effect** You expend a number of charges from the staff to cast a spell from its list. Add the cleric spells granted by your deity to the list for their rank and each higher rank. For example, a *zealot staff* of {{slot:sunDeity}} would add *breathe fire* at 1st through 7th rank, *fireball* at 3rd through 7th rank, and *wall of fire* at 4th through 7th rank.
+
+    - **Cantrip** *divine lance*
+    - **1st** *bane*
+    - **2nd** *augury*
+    - **3rd** *warding aggression*
+    - **4th** *divine wrath*
+    - **5th** *crisis of faith*, *divine wrath*
+    - **6th** *spiritual armament*, *zealous conviction*
+    - **7th** *crisis of faith*, *divine decree*
+
+    **Craft Requirements** You worship the deity to which the staff is dedicated. Supply one casting of all listed spells, including your deity’s cleric spells.

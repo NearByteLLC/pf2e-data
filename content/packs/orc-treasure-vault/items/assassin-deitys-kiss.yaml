@@ -1,0 +1,43 @@
+# generated
+# Treasure Vault p. 66. An alchemical poison, level 20; its traits are carried as labels. Its affliction is
+# `assassin-deitys-kiss-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
+# trait).
+# Deity slot `assassin-deity` stands for a name the printed text gives (eng/setting-terms.yaml). Organization slot
+# `assassin-order` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: applying the poison.
+id: assassin-deitys-kiss
+category: gear
+level: 20
+price:
+  gold: 13000
+bulk: L
+usage:
+  kind: held
+  hands: 2
+labels:
+- rare
+- alchemical
+- consumable
+- injury
+- poison
+access:
+- slot:
+    id: assassin-order
+  tie: member
+undeclaredActivations: 1
+presentation:
+  name: 'Kiss of {{slot:assassinDeity}}'
+  slug: assassin-deitys-kiss
+  slots:
+    assassinDeity:
+      id: assassin-deity
+    assassinOrder:
+      id: assassin-order
+  description: |-
+    **Access** member of {{slot:assassinOrder}}
+
+    **Activate** [two-actions] (manipulate)
+
+    Kept as a closely guarded secret by {{slot:assassinOrder}}, this poison is treated with reverence for its ability to end lives. If the victim dies while affected by this poison, its body decomposes to nothing in 1 minute, leaving only its gear behind. Non-magical preservation can’t protect the tainted corpse. *Peaceful rest* works on the poisoned body only if cast as a 5th-rank spell and the caster succeeds at a counteract check against the poison’s saving throw DC when casting the spell. Even if cast successfully, *peaceful rest* only works as if it had been cast at 2nd rank.
+
+    **Saving Throw** DC 42 Fortitude; **Maximum Duration** 6 rounds; **Stage 1** 7d12 poison damage and doomed 1 (1 round); **Stage 2** 9d12 poison damage and doomed 2 (1 round) **Stage 3** 11d12 poison damage and doomed 3 (1 round)

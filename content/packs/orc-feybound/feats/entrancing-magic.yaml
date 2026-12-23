@@ -1,0 +1,46 @@
+# Feybound p. 66. One innate spell once per day, at a rank of half the level rounded up. The spell is chosen when the
+# feat is taken, where the printed feat lets it be chosen at each casting. Not declared: that the duration and the
+# targets do not grow.
+id: entrancing-magic
+level: 5
+traits:
+- faun
+prerequisites:
+- kind: trait
+  trait: faun
+choices:
+- name: entrancingMagicSpell
+  kind: spell
+  options:
+  - charm
+  - command
+  - sanctuary
+innateSpells:
+- choice: entrancingMagicSpell
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank:
+      of: level
+      steps:
+      - from: 7
+        value: 4
+      - from: 9
+        value: 5
+      - from: 11
+        value: 6
+      - from: 13
+        value: 7
+      - from: 15
+        value: 8
+      - from: 17
+        value: 9
+      - from: 19
+        value: 10
+      otherwise: 3
+category: ancestry
+presentation:
+  name: Entrancing Magic
+  slug: entrancing-magic
+  description: |-
+    Your ethereal dances can tap into the energy of natural music and borrow a bit of its power to imbue yourself with magic. Those that watch you find themselves entranced with your movements and susceptible to your requests as a result. Once per day, you can cast *charm*, *command*, or *sanctuary* as an occult innate spell. You choose which spell you cast each time you use this ability, and the spell’s rank is equal to half your level rounded up, but it doesn’t increase the spell’s duration or number of targets from being heightened.

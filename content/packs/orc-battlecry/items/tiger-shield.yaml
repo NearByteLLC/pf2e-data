@@ -1,0 +1,46 @@
+# generated
+# Battlecry! p. 125. A specific magic shield, level 5: wooden shield, with the base item's profile and its runes
+# (minor-reinforcing).
+# The place the wood is found is dropped (Battlecry! p. 125).
+# Not declared: that the shield must be raised, and that the target is within melee range.
+id: tiger-shield
+category: shield
+level: 5
+price:
+  gold: 145
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+shield:
+  armorClassBonus: 2
+  hardness: 3
+  hitPoints: 12
+  etchedRunes:
+  - minor-reinforcing
+labels:
+- uncommon
+- magical
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  name: Tiger’s Eyes
+  casts:
+    spells:
+    - ill-omen
+    dc: 20
+presentation:
+  name: Tiger Shield
+  slug: tiger-shield
+  description: |-
+    This *minor reinforcing wooden shield* (Hardness 6, HP 56, BT 28) is made with a sturdy but flexible wood. It’s painted with bold, bright colors in the style of a fiendish tiger head. In combat, the eyes of the tiger seem to follow the opponent.
+
+    **Activate—Tiger’s Eyes** [one-action] (manipulate) **Frequency** once per day; **Requirements** Your shield is raised; **Effect** The tiger’s eyes glow and animate. The shield casts *ill omen* (DC 20) on a target within your melee range.
+
+    **Craft Requirements** Supply one casting of *ill omen*.

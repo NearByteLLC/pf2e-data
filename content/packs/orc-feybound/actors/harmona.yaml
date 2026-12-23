@@ -1,0 +1,104 @@
+# generated
+# Feybound p. 117. Printed statistics; what no member carries is in the description as the printed line.
+id: harmona
+level: 11
+size: tiny
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 0
+  dexterity: 6
+  constitution: 3
+  intelligence: 5
+  wisdom: 7
+  charisma: 5
+statistics:
+  perception: 24
+  armorClass: 30
+  fortitude: 18
+  reflex: 21
+  will: 24
+  acrobatics: 23
+  arcana: 20
+  diplomacy: 22
+  nature: 24
+  performance: 22
+  stealth: 23
+speedFeet: 10
+speeds:
+  fly: 60
+maximumHitPoints: 190
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+immunities:
+- sonic
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: beak
+  attackModifier: 23
+  reachFeet: 0
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: sonic
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - finesse
+  - magical
+- key: sonic-pulse
+  attackModifier: 23
+  rangeIncrementFeet: 60
+  effectTraits:
+  - sonic
+  damage:
+    count: 2
+    sides: 12
+  damageType: sonic
+  damageModifier: 6
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: push
+grants:
+- kind: action
+  value: harmona-flit-back
+- kind: action
+  value: harmona-concussive-blow
+- kind: action
+  value: harmona-subsonic-pulse
+- kind: action
+  value: harmona-ultrasonic-thrust
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 30
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Harmona
+  slug: harmona
+  description: |-
+    **Ranged** [one-action] sonic pulse +23 (magical, range 60 feet, sonic), **Damage** 2d12+6 sonic plus Push

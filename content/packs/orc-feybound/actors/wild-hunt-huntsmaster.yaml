@@ -1,0 +1,147 @@
+# generated
+# Feybound p. 168. Printed statistics; what no member carries is in the description as the printed line.
+id: wild-hunt-huntsmaster
+level: 18
+traits:
+- rare
+- fey
+- wild-hunt
+attributes:
+  strength: 9
+  dexterity: 8
+  constitution: 6
+  intelligence: 7
+  wisdom: 6
+  charisma: 5
+statistics:
+  perception: 34
+  armorClass: 42
+  fortitude: 33
+  reflex: 30
+  will: 28
+  acrobatics: 32
+  athletics: 37
+  deception: 30
+  intimidation: 30
+  nature: 33
+  stealth: 35
+  survival: 34
+speedFeet: 35
+maximumHitPoints: 390
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: hunting-sword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 20
+strikes:
+- key: hunting-sword
+  attackModifier: 35
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 17
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: improved-knockdown
+grants:
+- kind: feature
+  value: wild-hunt-hound-greensight
+- kind: feature
+  value: wild-hunt-hound-planar-acclimation
+- kind: feature
+  value: wild-hunt-huntsmaster-wild-hunt-link
+- kind: feature
+  value: wild-hunt-hound-instinctive-cooperation
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: wild-hunt-huntsmaster-wild-gaze
+- kind: action
+  value: wild-hunt-huntsmaster-awaken-sword
+- kind: action
+  value: wild-hunt-huntsmaster-boot-on-their-neck
+- kind: action
+  value: wild-hunt-hound-focus-gaze
+- kind: feature
+  value: sneak-attack-3d6
+- kind: action
+  value: improved-knockdown
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 37
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: natures-enmity
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-pack
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: punishing-winds
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-stones
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 9
+    uses: constant
+presentation:
+  name: Wild Hunt Huntsmaster
+  slug: wild-hunt-huntsmaster
+  description: |-
+    **Languages** *speak with animals*, *speak with plants*
+
+    **Items** +2 resilient hide armor, hunting sword (functions as shortsword)

@@ -1,0 +1,151 @@
+# generated
+# Feybound p. 100. Printed statistics; what no member carries is in the description as the printed line.
+id: dream-builder
+level: 10
+size: small
+traits:
+- rare
+- fey
+attributes:
+  strength: 2
+  dexterity: 0
+  constitution: 5
+  intelligence: 7
+  wisdom: 7
+  charisma: 4
+statistics:
+  perception: 20
+  armorClass: 27
+  fortitude: 20
+  reflex: 15
+  will: 22
+  athletics: 16
+  crafting: 22
+  diplomacy: 18
+  society: 20
+  lore:
+  - subject: Engineering
+    value: 20
+  - settingSlot: fey-plane
+    value: 20
+speedFeet: 40
+speeds:
+  fly: 20
+maximumHitPoints: 180
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: slumbersight
+  channel: other
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: chisel
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - deadly: d8
+  - magical
+grants:
+- kind: feature
+  value: dream-builder-dreambuild
+- kind: feature
+  value: dream-builder-sleepwalker
+- kind: feature
+  value: dream-builder-slumbersight
+- kind: action
+  value: dream-builder-back-to-work
+- kind: action
+  value: dream-builder-dream-drop
+- kind: action
+  value: dream-builder-sleepy-time
+- kind: action
+  value: dream-builder-tear-them-down
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 29
+  attack: 21
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: creation
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: wall-of-stone
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: shape-wood
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: create-food
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+    uses: atWill
+presentation:
+  name: Dream Builder
+  slug: dream-builder

@@ -1,0 +1,78 @@
+# generated
+# Feybound p. 158. Printed statistics; what no member carries is in the description as the printed line.
+id: murxie
+level: -1
+size: tiny
+traits:
+- fey
+- sprite
+attributes:
+  strength: -2
+  dexterity: 3
+  constitution: 0
+  intelligence: 0
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 2
+  reflex: 6
+  will: 3
+  acrobatics: 4
+  diplomacy: 4
+  performance: 6
+  stealth: 4
+  thievery: 4
+speedFeet: 10
+speeds:
+  fly: 40
+maximumHitPoints: 8
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: held
+    hands:
+    - 0
+materialWeaknesses:
+- material: cold-iron
+  amount: 1
+strikes:
+- key: rapier
+  weapon: rapier
+  attackModifier: 6
+  damageModifier: -2
+- key: luminous-spark
+  attackModifier: 6
+  effectTraits:
+  - fire
+  - light
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 4
+  damageType: fire
+  damageModifier: 0
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: murxie-natural-glow
+- kind: action
+  value: murxie-hilarious-insult
+presentation:
+  name: Murxie
+  slug: murxie
+  description: |-
+    **Ranged** [one-action] luminous spark +6 (fire, light, magical, range 20 feet), **Damage** 1d4 fire

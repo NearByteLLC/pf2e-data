@@ -1,0 +1,75 @@
+# Feybound p. 45. A rank-6 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the standard
+# DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each degree
+# is declared as narrative, and a failure as no effect. Not declared: the piece of the target’s body and the heart the
+# cost also names; the duration of a year and a day, declared as 366 days; the animal the target becomes. Plane slot
+# `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: curse-of-true-form
+rank: 6
+traits:
+- uncommon
+- curse
+- polymorph
+castTimeMinutes: 4320
+cost:
+  kind: material
+  amount: 50
+  currency: gp
+  consumed: true
+  scaling:
+  - targetLevel
+primaryCaster:
+  proficiency: master
+  skills:
+  - occultism
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - nature
+- skills:
+  - performance
+- skills:
+  - society
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 79200
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: days
+  amount: 366
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Curse of True Form
+  slug: curse-of-true-form
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    **Cast** 3 days; **Cost** a piece of the target’s body (a lock of hair, a small vial of blood, etc.), herbs from {{slot:feyPlane}} worth the target’s level × 50 gp, and the heart of the creature you wish to turn the target into; **Secondary Casters** 3
+
+    **Primary Check** Occultism (master); **Secondary Checks** Nature, Performance, Society
+
+    **Range** 15 miles; **Target** 1 creature
+
+    **Duration** a year and a day
+
+    You look within the heart of the target and give it a form that reflects its true self. Over the course of the casting, the target slowly transforms into an animal representing its most recent or most heinous transgression—a bull for rage, a pig for greed and gluttony, a swan for vanity, and so on. The ritual concludes with inserting a piece of the target into the chosen animal’s heart and burying it at a crossroads. You can Dismiss this ritual.
+
+    **Critical Success** The target transforms fully into the animal and remains in that form for the duration. It keeps its mind but can’t speak or otherwise communicate in a way that an animal wouldn’t. If the ritual reaches its full duration without you Dismissing it, the target becomes the animal permanently in both body and mind.
+
+    **Success** As critical success, but the target returns to its original form at the end of the duration.
+
+    **Failure** The target partially transforms and is aware you were the primary caster. For 1 week, the target has visible animal traits and is clumsy 1 and stupefied 1.
+
+    **Critical Failure** The ritual reflects back on you, transforming you into an appropriate creature for 1 week.

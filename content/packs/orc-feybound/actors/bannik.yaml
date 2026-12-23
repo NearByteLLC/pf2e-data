@@ -1,0 +1,118 @@
+# generated
+# Feybound p. 119. Printed statistics; what no member carries is in the description as the printed line.
+id: bannik
+level: 5
+size: small
+traits:
+- fey
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 4
+  intelligence: 4
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 14
+  armorClass: 21
+  fortitude: 14
+  reflex: 11
+  will: 16
+  diplomacy: 13
+  medicine: 14
+  stealth: 11
+  lore:
+  - subject: Household
+    value: 15
+speedFeet: 20
+maximumHitPoints: 85
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+- key: steam-jet
+  attackModifier: 15
+  effectTraits:
+  - fire
+  - primal
+  - water
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: fire
+  damageModifier: 6
+grants:
+- kind: feature
+  value: bannik-master-of-the-bath
+- kind: feature
+  value: kikimora-shy
+- kind: action
+  value: bannik-boil-alive
+- kind: action
+  value: bannik-tear-off-skin
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sound-body
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+presentation:
+  name: Bannik
+  slug: bannik
+  description: |-
+    **Perception** tremorsense (imprecise) within their entire bound bath
+
+    **Skills** Stealth +11 (+13 within their bound bath)
+
+    **Ranged** [one-action] steam jet +15 (fire, primal, range 20 feet, water), **Damage** 2d6+6 fire

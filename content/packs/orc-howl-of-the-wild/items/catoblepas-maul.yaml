@@ -1,0 +1,52 @@
+# generated
+# Howl of the Wild p. 101. A specific magic weapon, level 13: maul, with the base item's profile and its runes
+# (weapon-potency-2, greater-striking).
+# Not declared: the words “greater crushing” of its printed base (a rune or a material no pack carries).
+# Not declared: the Vile Stench activation and the effects its text describes, which are carried as text.
+id: catoblepas-maul
+category: weapon
+level: 13
+price:
+  gold: 2800
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 12
+  damageType: bludgeoning
+  group: hammer
+  criticalSpecialization:
+    group: hammer
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+  etchedRunes:
+  - weapon-potency-2
+  - greater-striking
+traits:
+- shove
+labels:
+- uncommon
+- magical
+- poison
+undeclaredActivations: 1
+presentation:
+  name: Catoblepas Maul
+  slug: catoblepas-maul
+  description: |-
+    The putrid stench emanating from the catoblepas antlers adorning this *+2 greater striking greater crushing maul* interferes with your sense of smell. While wielding this weapon, you gain a +2 item bonus to saves against olfactory effects.
+
+    **Activate—Vile Stench** [one-action] (manipulate, olfactory) **Requirements** Your last action was a successful Strike with the *catoblepas maul*; **Effect** The target must succeed at a DC 30 Fortitude save or become sickened 1 (plus slowed 1 for as long as it’s sickened on a critical failure). A creature that succeeds at its save becomes temporarily immune to Vile Stench for 1 minute.
+
+    **Craft Requirements** The initial raw materials must include antlers from a catoblepas.

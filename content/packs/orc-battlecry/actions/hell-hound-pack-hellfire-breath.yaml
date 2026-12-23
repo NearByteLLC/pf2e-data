@@ -1,0 +1,33 @@
+# generated
+# Battlecry! p. 183. Hell Hound Pack: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: hell-hound-pack-hellfire-breath
+cost:
+  kind: actions
+  amount: 1
+traits:
+- divine
+- fire
+- unholy
+area:
+  kind: cone
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 25
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 10
+presentation:
+  name: Hellfire Breath
+  slug: hell-hound-pack-hellfire-breath
+  description: |-
+    The hell hounds in the pack combine their efforts to bathe the battlefield in hellish flame, dealing 2d10 fire damage to all creatures in two 15-foot cones (DC 25 basic Reflex save) that can’t overlap. The hell hound pack can’t use Hellfire Breath again for 1d4 rounds. If the pack would take fire damage or be targeted by a fire effect, its Hellfire Breath recharges.

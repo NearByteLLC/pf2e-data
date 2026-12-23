@@ -1,0 +1,18 @@
+# generated
+# Feybound p. 146. Sard: exposes a creature its Strike damages.
+id: sard-sard-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: sard-sard-venom
+effects:
+- kind: applyAffliction
+  affliction: sard-sard-venom-affliction
+  recipient: target
+presentation:
+  name: Sard Venom
+  slug: sard-sard-venom-exposure

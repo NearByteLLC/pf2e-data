@@ -1,0 +1,29 @@
+# Dark Archive p. 55. An at-will innate cantrip and resistance to cold. Not declared: the protection from severe cold.
+# Not declared: the prerequisite You’ve been brought to 0 Hit Points by an enemy that has the cold trait or an enemy’s
+# ability that has the cold trait.
+id: lingering-chill
+level: 4
+traits:
+- rare
+- aftermath
+- cold
+- primal
+innateSpells:
+- spell: frostbite
+  tradition: primal
+  uses: atWill
+effects:
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+category: archetype
+presentation:
+  name: Lingering Chill
+  slug: lingering-chill
+  description: |-
+    The chill of ice entered your veins and never left, adjusting the internal temperature of your body. Your breath comes out in puffs, and your skin is as cold and smooth as the ice in your veins. You can cast *frostbite* as a primal innate cantrip. You gain resistance to cold damage equal to half your level, and you’re protected from severe cold temperatures.

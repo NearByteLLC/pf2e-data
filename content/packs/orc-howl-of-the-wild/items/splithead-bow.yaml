@@ -1,0 +1,52 @@
+# generated
+# Howl of the Wild p. 103. A specific magic weapon, level 7: longbow, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: its hauling rune, which is printed in a book no pack carries.
+# Not declared: the Two-Headed Arrow and Five-Headed Arrow activations and the effects its text describes, which are
+# carried as text.
+id: splithead-bow
+category: weapon
+level: 7
+price:
+  gold: 360
+bulk: '2'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 100
+  reload: 0
+  ammunition: arrow
+  volleyFeet: 30
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- deadly: d10
+labels:
+- uncommon
+- magical
+undeclaredActivations: 2
+presentation:
+  name: Splithead Bow
+  slug: splithead-bow
+  description: |-
+    This *+1 striking hauling longbow* is lined with the flesh of a fallen hydra and ornate carvings on the grip that depict the hydra’s number of heads it had before it was slain. When you wield the bow in combat, you regain 2 Hit Points at the start of each of your turns.
+
+    **Activate—Two-Headed Arrow** [two-actions] (manipulate) **Effect** You imbue your arrow with the properties of a hydra, splitting it in two and sending each at a different foe. Make two ranged Strikes, each against a separate target. Both targets must be in your line of sight, and within 50 feet of you. Both Strikes count toward your multiple attack penalty, but the penalty doesn’t increase until after you’ve made both attacks. Additionally, after using this ability, you do not regain Hit Points from wielding the bow on your next turn.
+
+    **Activate—Five-Headed Arrow** [two-actions] (manipulate) **Frequency** once per day; **Effect** You make a powerful Strike propelled by the ferocity of a hydra at a target within your first range increment. If your Strike is successful, the arrow deals damage as normal and then passes through the target, splitting into four pieces. Choose four other targets within 30 feet of the original target and make a single ranged Strike with your multiple attack penalty, comparing the result to each secondary target’s AC. After using this ability, you do not regain Hit Points from wielding the bow until after your next daily preparations.
+
+    **Craft Requirements** The initial raw materials must include the flesh from a severed head of a hydra (*Monster Core 204)*.

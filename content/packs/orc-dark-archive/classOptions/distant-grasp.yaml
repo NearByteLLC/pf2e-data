@@ -1,0 +1,93 @@
+# Dark Archive p. 16. Grants the spells, each at the level that gives its rank, and the psi cantrips. The introductory
+# paragraph is left out. Not declared: the benefits its standard psi cantrips gain and their amps, which the text
+# carries.
+id: distant-grasp
+class: psychic
+choice: consciousMind
+grants:
+- kind: spell
+  value: kinetic-ram
+- kind: spell
+  value: telekinetic-maneuver
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: gravity-well
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: fly
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: telekinetic-haul
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: poltergeists-fury
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: telekinetic-bombardment
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: falling-sky
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: implosion
+  when:
+    kind: level
+    minimum: 17
+- kind: feature
+  value: distant-grasp-psi-cantrips
+  answers:
+    distantGraspPsiCantrips:
+    - telekinetic-hand
+    - telekinetic-projectile
+    - telekinetic-rend
+- kind: feature
+  value: distant-grasp-deeper-cantrip
+  answers:
+    distantGraspDeeperCantrip:
+    - vector-screen
+  when:
+    kind: level
+    minimum: 6
+- kind: feature
+  value: distant-grasp-deepest-cantrip
+  answers:
+    distantGraspDeepestCantrip:
+    - dancing-blade
+  when:
+    kind: level
+    minimum: 10
+presentation:
+  name: The Distant Grasp
+  slug: distant-grasp
+  description: |-
+    **Granted Spells** 1st: *kinetic ram*; 2nd: *telekinetic maneuver*; 3rd: *gravity well*; 4th: *fly*; 5th: *telekinetic haul*; 6th: *poltergeist’s fury*; 7th: *telekinetic bombardment*; 8th: *falling sky*; 9th: *implosion*
+
+    **Standard Psi Cantrips** *telekinetic hand* and *telekinetic projectile*
+
+    **Unique Psi Cantrips** surface: *telekinetic rend*; deeper: *vector screen*; deepest: *dancing blade*
+
+    **Telekinetic Hand** Your telekinetic hand can carry up to 1 Bulk instead of only light Bulk. If the spell is heightened to 3rd rank or higher, its maximum Bulk is 2. If the spell is heightened to 7th rank or higher, its maximum Bulk is 3. It also gains the following amp.
+
+    **Amp** You create a multitude of telekinetic hands that grip onto a creature and move it about. Target a creature of Medium size or smaller with the amped spell instead of an object. You attempt to Shove the target in a direction of your choice, rolling a spell attack roll against its Fortitude DC instead of an Athletics check. The creature takes a –10-foot circumstance penalty to its Speeds until the spell ends. Starting the round after you Cast the Spell, the first time each round you Sustain the Spell, you can attempt to Shove the creature again.
+
+    **Amp Heightened (4th)** You can attempt to Disarm the creature instead of attempting to Shove it. If you knock an item out of the creature’s grasp in this way, the *telekinetic hand* immediately grabs it. Any effect of the *telekinetic hand* on the creature ends, and the spell now carries the item, just like you had picked it up with an unamped *telekinetic hand*.
+
+    **Telekinetic Projectile** Your telekinetic projectiles can fly much further away. Increase the range of telekinetic projectile to 60 feet. It also gains the following amp.
+
+    **Amp** You fling objects with even more force, driving your opponents backwards in a hail of objects. On a success, you push the target 5 feet away from you, and on a critical success, you push the target 10 feet away from you in addition to dealing double damage.
+
+    **Amp Heightened (+1)** The damage increases by 2d6 instead of by 1d6.

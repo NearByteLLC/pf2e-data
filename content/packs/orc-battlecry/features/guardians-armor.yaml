@@ -1,0 +1,40 @@
+# Battlecry! p. 38. Resistance to physical damage equal to 1 + half the level. Deviation: it holds whatever the guardian
+# wears, because a resistance cannot read the worn armor; the host withholds it from a guardian without medium or heavy
+# armor. Not declared: resting normally in the armor.
+id: guardians-armor
+level: 1
+traits:
+- guardian
+effects:
+- kind: modify
+  fact: resistance
+  key: bludgeoning
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    plus: 1
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: piercing
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    plus: 1
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: slashing
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    plus: 1
+    minimum: 1
+presentation:
+  name: Guardian’s Armor
+  slug: guardians-armor
+  description: |-
+    Even when you are struck, your armor protects you from some harm. While wearing medium or heavy armor, you gain resistance to physical damage equal to 1 + half your level. In addition, you can rest normally while wearing medium and heavy armor.

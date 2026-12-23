@@ -1,0 +1,117 @@
+# generated
+# Howl of the Wild p. 139. Printed statistics; what no member carries is in the description as the printed line.
+id: thruneosaurus-rex
+level: 17
+size: gargantuan
+traits:
+- rare
+- beast
+- devil
+- dinosaur
+- unholy
+attributes:
+  strength: 10
+  dexterity: 3
+  constitution: 6
+  intelligence: -2
+  wisdom: 6
+  charisma: 5
+statistics:
+  perception: 29
+  armorClass: 39
+  fortitude: 31
+  reflex: 25
+  will: 29
+  acrobatics: 30
+  athletics: 35
+  intimidation: 30
+speedFeet: 40
+maximumHitPoints: 290
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+speaks: false
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 15
+  except:
+  - silver
+- type: piercing
+  value: 15
+  except:
+  - silver
+- type: slashing
+  value: 15
+  except:
+  - silver
+weaknesses:
+- trait: holy
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 33
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: foot
+  attackModifier: 33
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 38
+- kind: action
+  value: thruneosaurus-rex-instinctive-teleportation
+- kind: action
+  value: thruneosaurus-rex-hellfire-blast
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 12
+        flat: 10
+- kind: action
+  value: trample
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Thruneosaurus Rex
+  slug: thruneosaurus-rex
+  description: |-
+    **Frightful Presence** 90 feet, DC 38
+
+    **Swallow Whole** [one-action] Huge, 3d12+10 bludgeoning, Rupture 40
+
+    **Trample** [three-actions] Huge or smaller, foot, DC 38

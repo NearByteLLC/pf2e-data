@@ -1,0 +1,86 @@
+# generated
+# Feybound p. 108. Printed statistics; what no member carries is in the description as the printed line.
+id: gerbie
+level: 4
+size: small
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 14
+  armorClass: 21
+  fortitude: 6
+  reflex: 11
+  will: 14
+  acrobatics: 12
+  arcana: 10
+  crafting: 12
+  diplomacy: 15
+  medicine: 10
+  nature: 10
+  performance: 12
+  society: 10
+  stealth: 12
+speedFeet: 25
+maximumHitPoints: 45
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: jaws
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+grants:
+- kind: feature
+  value: gerbie-friendship-aura
+- kind: action
+  value: gerbie-all-my-favorite-things
+- kind: action
+  value: gerbie-forget-now
+- kind: action
+  value: gerbie-make-it-all-better
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 21
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 2
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Gerbie
+  slug: gerbie
+  description: |-
+    **Languages** *truespeech*

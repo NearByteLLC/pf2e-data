@@ -1,0 +1,49 @@
+# generated
+# Treasure Vault p. 36. A specific magic weapon, level 5: lance, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: alicorn-lance
+category: weapon
+level: 5
+price:
+  gold: 150
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: spear
+  criticalSpecialization:
+    group: spear
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- deadly: d8
+- jousting: d6
+- reach
+labels:
+- uncommon
+- holy
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Alicorn Lance
+  slug: alicorn-lance
+  description: |-
+    This white *+1 striking lance* is made from the horn of a unicorn, willingly granted at the end of its lifetime. Strikes made with this lance gain the holy trait and deal an additional 1 spirit damage. You can make the lance glow like a torch or suppress its light by using an action, which has the concentrate trait.
+
+    **Activate** [two-actions] (magical, manipulate) **Frequency** once per hour; **Effect** You evoke the spirit of the unicorn that donated the *alicorn lance*’s horn, which you ride in a shining charge. Move up to twice your Speed and make a Strike with the *alicorn lance*; you gain the effects of the lance’s jousting trait on this Strike. If you were already mounted when you Activate the horn, the unicorn spirit takes shape around your steed, granting it a +10–foot status bonus to its Speed for the charge.
+
+    **Craft Requirements** The initial raw materials must include a horn willingly gifted by a unicorn. In rare instances, an *alicorn lance* can be made with a forcibly taken horn. However, this heinous act pollutes the horn’s magic, causing it to glow with a sickly red light; remove the holy trait, add the unholy trait to Strikes instead of the holy trait, and make the unicorn spirit evoked in the charge whinny visibly in pain.

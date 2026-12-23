@@ -1,0 +1,59 @@
+# Dark Archive p. 48. Trains Occultism (another skill if already trained, by the overlap rule) and declares the
+# archetype’s spellcasting source: occult spontaneous spells keyed on the attribute that qualified, trained, with 1
+# cantrip; the spellcasting feats add its slots and repertoire. The conscious mind is chosen for membership only, so it
+# grants nothing. Refused to a psychic. Not declared: that the attribute chosen is one of +2 or higher, that the cantrip
+# is a standard psi cantrip of the mind, and the psi cantrip’s benefits.
+id: psychic-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: psychic
+- kind: any
+  requirements:
+  - kind: attribute
+    attribute: intelligence
+    minimum: 2
+  - kind: attribute
+    attribute: charisma
+    minimum: 2
+choices:
+- name: psychicKeyAttribute
+  kind: attribute
+  count: 1
+  options:
+  - intelligence
+  - charisma
+- name: consciousMind
+  kind: classOption
+  count: 1
+  applies: membership
+  classOptionList:
+    class: psychic
+    choice: consciousMind
+grants:
+- kind: proficiency
+  value: occultism
+spellcasting:
+  source:
+    tradition: occult
+    type: spontaneous
+    keyAttribute:
+      choice: psychicKeyAttribute
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 1
+category: archetype
+presentation:
+  name: Psychic Dedication
+  slug: psychic-dedication
+  description: |-
+    You feel something awaken within your mind. You become trained in Occultism; if you were already trained in Occultism, you become trained in a skill of your choice.
+
+    You cast spells like a psychic and gain the Cast a Spell activity; as you don’t have a subconscious mind class feature, your thoughtforms are simple intentions. Choose a conscious mind. You gain a spell repertoire with one standard psi cantrip of your choice from your conscious mind, which you cast as a psi cantrip. You gain the normal benefits for this psi cantrip, but not any other benefits from the conscious mind. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for psychic archetype spells is the attribute you used to qualify for the archetype, and they are occult psychic spells.

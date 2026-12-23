@@ -1,0 +1,31 @@
+# War of Immortals p. 56. Raises the animist archetype’s source to master and adds a 7th-rank slot at 18th level and an
+# 8th-rank slot at 20th.
+id: master-animist-spellcasting
+level: 18
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: expert-animist-spellcasting
+- kind: training
+  statistic: religion
+  rank: legendary
+spellcasting:
+  extend:
+    source: animist-dedication
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    proficiencyIncreases:
+    - level: 18
+      rank: master
+category: archetype
+presentation:
+  name: Master Animist Spellcasting
+  slug: master-animist-spellcasting
+  description: |-
+    You gain the master spellcasting benefits as a prepared divine caster.

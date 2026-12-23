@@ -1,0 +1,49 @@
+# generated
+# Treasure Vault p. 36. A specific magic weapon, level 5: scizore, with the base item's profile and its runes
+# (weapon-potency-1).
+# Not declared: its activations and the effects its text describes, which are carried as text.
+id: scizore-of-the-crab
+category: weapon
+level: 5
+price:
+  gold: 150
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: knife
+  criticalSpecialization:
+    group: knife
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+  etchedRunes:
+  - weapon-potency-1
+traits:
+- disarm
+- parry
+labels:
+- magical
+undeclaredActivations: 2
+presentation:
+  name: Scizore of the Crab
+  slug: scizore-of-the-crab
+  description: |-
+    A *scizore of the crab* is a *+1 scizore* that has the grapple trait in addition to its normal weapon traits.
+
+    **Activate** [one-action] (manipulate) **Requirements** Your last action was a successful Strike with this weapon, or you have a creature grabbed with this weapon; **Effect** The target is grabbed until the end of your next turn. A grabbed creature can use the Escape action to get out of the Grab, and the Grab ends for a grabbed creature if you move away from it. This functions as the Grab creature ability.
+
+    **Activate** [one-action] (manipulate) **Frequency** once per round; **Requirements** You have a creature grabbed with this weapon; **Effect** The crab claw animates and pinches open and shut, dealing slashing damage equal to the *scizore of the crab*’s number of damage dice.
+
+    **Craft Requirements** The initial raw materials must include a claw from a giant crab or similar creature.

@@ -1,0 +1,69 @@
+# War of Immortals p. 161. A rank-6 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the touch range; the structure’s size and
+# what it gains.
+id: kaiju-ward
+rank: 6
+traits:
+- rare
+- mythic
+castTimeMinutes: 480
+mythic:
+  resource: mythic-points
+primaryCaster:
+  proficiency: trained
+  skills:
+  - crafting
+secondaryCasters: 4
+secondaryChecks:
+- skills:
+  - lore
+  loreSubject: Engineering
+- skills:
+  - lore
+  loreSubject: Kaiju
+- skills:
+  - survival
+- skills:
+  - lore
+  loreSubject: Warfare
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+target:
+  kind: object
+  count: 1
+duration:
+  kind: days
+  amount: 14
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Kaiju Ward
+  slug: kaiju-ward
+  description: |-
+    **Cast** 8 hours; **Secondary Casters** 4
+
+    **Primary Check** Crafting (mythic); **Secondary Checks** Engineering Lore, Kaiju Lore, Survival, Warfare Lore
+
+    **Range** touch; **Target** 1 physical structure
+
+    **Duration** 14 days
+
+    You protect a physical structure from the devastation caused by immense creatures. This structure can be artificially constructed, like a castle or wall, or a natural subject, like a specific tree or grove. A given casting of this ritual can protect a subject as small as a single-story house and no larger than the wall surrounding a large city.
+
+    **Critical Success** As success, but the target structure also doubles its Hit Points and Broken Threshold.
+
+    **Success** The target structure gains a +4 status bonus to AC and its Hardness increases by 10. It also gains resistance 20 to acid, cold, electricity, fire, and sonic damage; this resistance applies before its Hardness. These benefits apply only to attacks made by Gargantuan creatures or siege engines.
+
+    **Failure** The ritual doesn’t succeed.
+
+    **Critical Failure** The target is considerably weakened, reducing its Hardness by 10 (minimum 0).

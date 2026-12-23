@@ -1,0 +1,49 @@
+# generated
+# Battlecry! p. 172. Angelic Chorus: the 2-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host. So is what the attack does beside its damage.
+id: angelic-chorus-righteous-clamor-2
+cost:
+  kind: actions
+  amount: 2
+traits:
+- holy
+- magical
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 29
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 2
+      sides: 8
+      flat: 7
+  - damageType: sonic
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Righteous Clamor (2 actions)
+  slug: angelic-chorus-righteous-clamor-2
+  description: |-
+    **Frequency** once per round; **Effect** With sonorous shouts, the angelic chorus lashes out with their fists in a coordinated melee attack against each enemy in a 5-foot emanation (DC 29 basic Reflex save). The damage depends on the number of actions.
+
+    [one-action] 1d8 bludgeoning damage plus 1d6 sonic damage
+
+    [two-actions] 2d8+7 bludgeoning damage plus 2d6 sonic damage
+
+    [three-actions] 3d8+10 bludgeoning damage plus 2d6 sonic damage

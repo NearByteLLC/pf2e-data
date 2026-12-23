@@ -1735,6 +1735,16 @@ def _scan_reserved_material(
         (term, re.compile(rf"(?<!\w){re.escape(term)}(?!\w)", re.IGNORECASE))
         for term in terms
     ]
+    # Most text holds no term at all: one search for any of them decides that before each is looked for by name.
+    any_term = re.compile(
+        rf"(?<!\w)(?:{'|'.join(re.escape(term) for term in terms)})(?!\w)", re.IGNORECASE
+    )
+
+    def found(text: str) -> list[str]:
+        if not any_term.search(text):
+            return []
+        return [term for term, pattern in patterns if pattern.search(text)]
+
     source_files = [pack.directory / PACK_FILE]
 
     for kind in DEFINITION_FIELDS:
@@ -1772,12 +1782,11 @@ def _scan_reserved_material(
             for value in node.value:
                 visit(value, path)
         elif isinstance(node, ScalarNode) and node.tag == "tag:yaml.org,2002:str":
-            for term, pattern in patterns:
-                if pattern.search(node.value):
-                    problems.append(
-                        f"{path}:{node.start_mark.line + 1}: reserved material "
-                        f"term '{term}' found."
-                    )
+            for term in found(node.value):
+                problems.append(
+                    f"{path}:{node.start_mark.line + 1}: reserved material "
+                    f"term '{term}' found."
+                )
 
     for path in source_files:
         try:
@@ -1798,12 +1807,11 @@ def _scan_reserved_material(
             if not isinstance(value, str):
                 continue
 
-            for term, pattern in patterns:
-                if pattern.search(value):
-                    problems.append(
-                        f"export/indexes/presentation.json: {pack.pack_id}/"
-                        f"{entry['id']}/{field}: reserved material term '{term}' found."
-                    )
+            for term in found(value):
+                problems.append(
+                    f"export/indexes/presentation.json: {pack.pack_id}/"
+                    f"{entry['id']}/{field}: reserved material term '{term}' found."
+                )
 
 
 def _check_declared_slots(

@@ -1,0 +1,68 @@
+# Battlecry! p. 95. A rank-6 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the Lore subject of the primary check,
+# Herbalism Lore, which a primary caster’s skill cannot name; that the book prints no number of secondary casters (its
+# one secondary check needs one); the area, 1 square mile; the Fortitude save and the curse.
+id: sleepless-season
+rank: 6
+traits:
+- uncommon
+- curse
+- mental
+castTimeMinutes: 240
+cost:
+  kind: material
+  amount: 75
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: master
+  skills:
+  - lore
+  - occultism
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - medicine
+  - lore
+  loreSubject: Warfare
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 26400
+duration:
+  kind: days
+  amount: 7
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Sleepless Season
+  slug: sleepless-season
+  description: |-
+    **Cast** 4 hours; **Cost** an amethyst pendant worth at least 75 gp;
+
+    **Primary Check** Herbalism Lore (master) or Occultism (master);
+
+    **Secondary Checks** Medicine or Warfare Lore
+
+    **Range** 5 miles; **Area** 1 square mile
+
+    **Duration** 1 week
+
+    You attempt to inflict a curse of sleeplessness upon individuals in the target area to weaken their resolve, possibly making it easier to conquer them. As you successfully complete the ritual, the amethyst pendant crumbles into sand that travels on an unfelt wind to drift down onto the target area. Each living creature in the target area must attempt a Fortitude saving throw against the ritual’s casting DC or become unable to gain the benefits of a full night’s rest for 1 week. The curse can be removed before that time with *cleanse affliction* or similar magic.
+
+    **Critical Success** Sleep is unattainable for anyone in the target area who fails the saving throw. As usual, a living creature who goes more than 16 hours without sleeping becomes fatigued. A target who becomes fatigued in this way is also enfeebled 1; the value of this condition can’t be reduced while they’re fatigued. For every subsequent day an affected target is fatigued, the value of their enfeebled condition increases by 1 (to a maximum of 4).
+
+    **Success** Sleep can only be caught in short bursts for anyone in the target area who fails the saving throw. As critical success, but a fatigued target doesn’t become enfeebled.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** The notion of sleep itself abandons the casters. The casters become fatigued and can’t gain the benefits of a full night’s rest for 1 month. This is a curse effect.

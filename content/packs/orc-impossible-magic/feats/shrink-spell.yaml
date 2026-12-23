@@ -1,12 +1,15 @@
-# Impossible Magic p. 109. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite Counterspell.
+# Impossible Magic p. 109. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
 id: shrink-spell
 level: 6
 traits:
 - wizard
 prerequisites:
-- kind: class
-  class: wizard
+- kind: any
+  requirements:
+  - kind: feat
+    feat: counterspell-wizard
+  - kind: feat
+    feat: counterspell
 category: class
 presentation:
   name: Shrink Spell

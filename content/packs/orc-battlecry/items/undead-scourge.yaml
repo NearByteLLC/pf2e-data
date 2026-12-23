@@ -1,0 +1,65 @@
+# generated
+# Battlecry! p. 131. A specific magic weapon, level 7: dagger, with the base item's profile and its runes
+# (weapon-potency-1, striking, vitalizing).
+# The history of the weapon’s makers is dropped (Battlecry! p. 131). Organization slot `undead-fighting-order` stands
+# for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the Sever from the Void activation and the effects its text describes, which are carried as text.
+id: undead-scourge
+category: weapon
+level: 7
+price:
+  gold: 350
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: melee
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: knife
+  rangeIncrementFeet: 10
+  criticalSpecialization:
+    group: knife
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - vitalizing
+traits:
+- agile
+- finesse
+- thrown
+- versatile:
+  - slashing
+labels:
+- uncommon
+- magical
+access:
+- slot:
+    id: undead-fighting-order
+  tie: member
+undeclaredActivations: 1
+presentation:
+  name: Undead Scourge
+  slug: undead-scourge
+  slots:
+    undeadFightingOrder:
+      id: undead-fighting-order
+  description: |-
+    **Access** A character who is a member of {{slot:undeadFightingOrder}} has access to this weapon.
+
+    An *undead scourge* is a *+1 striking vitalizing dagger* with a bluish-white metal blade that emits a faint glow.
+
+    **Activate—Sever from the Void** [free-action] (concentrate, divine, vitality)
+
+    **Frequency** once per hour; **Trigger** You hit and damage an undead creature with an *undead scourge*; **Effect** You disrupt the undead’s connection to void energy. For 1 minute, the undead damaged with the dagger can’t be healed by void energy unless the effect attempting to heal the undead first counteracts the *undead scourge*’s effect, which has a counteract rank of 4th and a DC of 25. Vitality energy still has the usual effects on the undead.

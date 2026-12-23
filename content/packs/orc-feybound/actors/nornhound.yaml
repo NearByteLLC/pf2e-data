@@ -1,0 +1,158 @@
+# generated
+# Feybound p. 131. Printed statistics; what no member carries is in the description as the printed line.
+id: nornhound
+level: 18
+size: gargantuan
+traits:
+- rare
+- fey
+attributes:
+  strength: 9
+  dexterity: 4
+  constitution: 8
+  intelligence: 4
+  wisdom: 6
+  charisma: 5
+statistics:
+  perception: 32
+  armorClass: 40
+  fortitude: 34
+  reflex: 28
+  will: 30
+  acrobatics: 30
+  athletics: 35
+  deception: 31
+  diplomacy: 31
+  intimidation: 33
+  occultism: 30
+speedFeet: 40
+speeds:
+  fly: 40
+maximumHitPoints: 421
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: precise
+  rangeFeet: 120
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+immunities:
+- void
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+regeneration:
+  amount: 15
+  deactivatedBy:
+  - cold-iron
+strikes:
+- key: jaws
+  attackModifier: 35
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: tail
+  attackModifier: 35
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+- key: temporal-blast
+  attackModifier: 33
+  effectTraits:
+  - force
+  rangeIncrementFeet: 120
+  damage:
+    count: 6
+    sides: 8
+  damageType: force
+  damageModifier: 0
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: nornhound-sense-fate
+- kind: feature
+  value: nornhound-beyond-fate
+- kind: feature
+  value: nornhound-follow-the-thread
+- kind: feature
+  value: nornhound-pack-attack
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 12
+        flat: 10
+- kind: action
+  value: nornhound-temporal-wave
+- kind: action
+  value: nornhound-time-bound
+- kind: action
+  value: improved-grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 37
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 10
+    uses: constant
+presentation:
+  name: Nornhound
+  slug: nornhound
+  description: |-
+    **Perception** detect magic, truesight
+
+    **Languages** *truespeech*
+
+    **Swallow Whole** [one-action] Huge, 3d12+10 bludgeoning, Rupture 36
+
+    **Ranged** [one-action] temporal blast +33 (force, magical, range increment 120 feet), **Damage** 6d8 force
+
+    **Occult Innate Spells** *cast into time* (9); *inevitable disaster* (8); *teleport* (self only); *detect magic* (Constant, 10)

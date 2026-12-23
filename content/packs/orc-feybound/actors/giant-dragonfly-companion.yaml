@@ -1,0 +1,347 @@
+# Feybound p. 24. An advanced animal companion (medium, offered from level 14), with its mature, nimble, savage, and
+# specialized advancements (Player Core p. 211). Not declared: the Support benefit, which lets the dragonfly Fly, and
+# carry off a creature it holds, after the owner’s hit; the Grab of the mandible; the level it asks of its owner; the
+# text-only benefits of the ambusher, daredevil, tracker, and wrecker. A build cannot select it yet: the feats that
+# grant a companion list Player Core’s companions, and a list takes no additions from another pack.
+id: giant-dragonfly-companion
+levelFrom: owner
+minion: true
+size: medium
+traits:
+- animal
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 1
+  intelligence: -4
+  wisdom: 1
+  charisma: 0
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: stealth
+  rank: trained
+speedFeet: 20
+speeds:
+  fly: 60
+hitPoints:
+  base: 4
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: mandible
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+forms:
+- key: large
+  battleForm: false
+  size: large
+advancement:
+- key: starts-large
+  level: 1
+  changes:
+  - kind: size
+    size: large
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: trained
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: proficiencyRank
+    statistic: survival
+    rank: trained
+  - kind: damageDice
+    strike: mandible
+    damage:
+      count: 2
+      sides: 6
+  form: large
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: dragonfly-swoop
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: dragonfly-swoop
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: mandible
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: mandible
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    modes:
+    - land
+    - fly
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Giant Dragonfly
+  slug: giant-dragonfly-companion
+  description: |-
+    This insect’s compound eyes and quiet yet powerful wings make it an excellent aerial hunter.
+
+    **Size** Medium
+
+    **Melee** [one-action] mandible, **Damage** 1d6 piercing plus Grab
+
+    **Str** +3, **Dex** +3, **Con** +1, **Int** –4, **Wis** +1, **Cha** +0
+
+    **Hit Points** 4
+
+    **Skill** Stealth
+
+    **Senses** darkvision
+
+    **Speed** 20 feet, fly 60 feet
+
+    **Support Benefit** Your giant dragonfly soars, potentially carrying off a foe with it. Until the start of your next turn, when you hit and deal damage to a creature within your giant dragonfly’s reach, the giant dragonfly can Fly as a free action. If your giant dragonfly has a creature grabbed or restrained, it can carry the creature with it, treating all spaces as difficult terrain.
+
+    **Advanced Maneuver** Dragonfly Swoop

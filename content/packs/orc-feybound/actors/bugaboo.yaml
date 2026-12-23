@@ -1,0 +1,106 @@
+# generated
+# Feybound p. 94. Printed statistics; what no member carries is in the description as the printed line.
+id: bugaboo
+level: 6
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 3
+  intelligence: -1
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 11
+  reflex: 17
+  will: 14
+  acrobatics: 15
+  deception: 14
+  intimidation: 14
+  stealth: 15
+  thievery: 13
+speedFeet: 30
+maximumHitPoints: 95
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- effectTrait: fear
+materialWeaknesses:
+- material: cold-iron
+  amount: 6
+strikes:
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - bugaboo-striking-fear
+grants:
+- kind: action
+  value: bugaboo-devour-soul
+- kind: feature
+  value: bugaboo-eerie-mobility
+- kind: feature
+  value: sneak-attack-1d6
+- kind: action
+  value: bugaboo-striking-fear
+- kind: feature
+  value: bogey-surprise-attack
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 22
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: knock
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+presentation:
+  name: Bugaboo
+  slug: bugaboo

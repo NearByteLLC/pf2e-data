@@ -1,0 +1,33 @@
+# Dark Archive p. 206. The spell chosen is an innate spell once per day. Not declared: Wisdom as its attribute, and the
+# trance one of the two needs.
+id: dream-magic
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: sleepwalker-dedication
+choices:
+- name: dreamMagicSpell
+  kind: spell
+  distinctAnswers: true
+  options:
+  - dream-message
+  - sleep
+innateSpells:
+- choice: dreamMagicSpell
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 4
+repeatable: true
+limits:
+  maxSelections: 2
+category: archetype
+presentation:
+  name: Dream Magic
+  slug: dream-magic
+  description: |-
+    You learn dream-related magic to aid your studies. Choose *dream message* or *sleep* upon taking this feat; you learn this spell as a 4th-rank occult innate spell that you can cast once per day. If you choose *sleep*, you can cast the spell only while in a Daydream Trance. You become trained in the spell attack modifier and spell DC statistics, and your spellcasting attribute for these spells is Wisdom.
+
+    **Special** You can take this feat twice, gaining the spell you didn’t select initially the second time.

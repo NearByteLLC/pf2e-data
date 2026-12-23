@@ -1,0 +1,59 @@
+# Battlecry! p. 94. A rank-5 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the touch range; that the targets are
+# pieces of siege weapon ammunition; siege sickness.
+id: plague-shot
+rank: 5
+traits:
+- uncommon
+- disease
+castTimeMinutes: 240
+primaryCaster:
+  proficiency: expert
+  skills:
+  - medicine
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - lore
+  loreSubject: Warfare
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+target:
+  kind: object
+  count: 10
+duration:
+  kind: hours
+  amount: 1
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Plague Shot
+  slug: plague-shot
+  description: |-
+    **Cast** 4 hours; **Secondary Casters** 1
+
+    **Primary Check** Medicine (expert); **Secondary Check** Warfare Lore
+
+    **Range** touch; **Targets** 10 pieces of siege weapon ammunition, such as a ballista bolt or catapult stone
+
+    **Duration** 1 hour
+
+    You imbue several pieces of siege weapon ammunition with an infectious disease that can bring an opposing force low over time. Once the ritual is successfully concluded, the affected pieces of ammunition glow a sickly green and must be launched within the hour or the enchantment fades. In addition to its normal damage or other effects, a successful attack with a piece of the affected ammunition exposes every creature within a 60-foot-radius emanation from the point of impact to siege sickness.
+
+    **Siege Sickness** (disease) **Level** 8; **Saving Throw** DC 24 Fortitude; **Onset** 1 day; **Stage 1** sickened 2 (1 day); **Stage 2** enfeebled 1 and sickened 2 (1 day); **Stage 3** enfeebled 2 and sickened 3 (1 day); **Stage 4** enfeebled 3, sickened 3, and a creature who comes into physical contact with the afflicted is exposed to siege sickness (1 day); **Stage 5** death, and a creature who comes into physical contact with the corpse is exposed to siege sickness **Critical Success** The siege sickness gains the virulent trait.
+
+    **Success** The siege sickness is normal.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** Instead of being imbued in the ammunition, the disease becomes airborne at the site of the ritual. Each creature within a 60-foot emanation centered on the primary caster is exposed to siege sickness at stage 2.

@@ -1,0 +1,89 @@
+# generated
+# Feybound p. 112. Printed statistics; what no member carries is in the description as the printed line.
+id: hobkins
+level: 0
+size: small
+traits:
+- fey
+- gremlin
+attributes:
+  strength: -1
+  dexterity: 4
+  constitution: 3
+  intelligence: 1
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 5
+  armorClass: 16
+  fortitude: 6
+  reflex: 9
+  will: 5
+  acrobatics: 6
+  athletics: 3
+  intimidation: 6
+  stealth: 6
+speedFeet: 25
+speeds:
+  fly: 15
+maximumHitPoints: 12
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: claw
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: action
+  value: hobkins-not-where-you-think
+- kind: feature
+  value: hobkins-floating
+- kind: action
+  value: hobkins-spooky-little-thing
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 16
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+presentation:
+  name: Hobkins
+  slug: hobkins
+  description: |-
+    **Weaknesses** Resistances physical 1 (except cold iron)

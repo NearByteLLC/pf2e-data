@@ -1,0 +1,39 @@
+# Battlecry! p. 84. Carried for spell lists, builds, and its stat-block text: the cast reports `blinding-bottle` to the
+# host, which runs the spell.
+id: blinding-bottle
+rank: 5
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- poison
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 100
+area:
+  kind: burst
+  sizeFeet: 30
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: blinding-bottle
+presentation:
+  name: Blinding Bottle
+  slug: blinding-bottle
+  description: |-
+    You conjure an exploding glass container filled with a sight-stealing poison and hurl it across enemy lines. Upon impact, the bottle bursts and exposes all creatures in the area to the toxin within. Each creature in the area must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes 3d6 poison damage.
+
+    **Failure** The creature is afflicted with blinding poison at stage 1.
+
+    **Critical Failure** The creature is afflicted with blinding poison at stage 2.
+
+    **Blinding Poison** (incapacitation, poison) **Level** 9; **Maximum** **Duration** 4 rounds; **Stage 1** 3d6 poison damage and blinded for 1 round (1 round); **Stage 2** 4d6 poison damage and blinded for 1 round (1 round); **Stage 3** 5d6 poison damage and blinded for 1 round (1 round); **Stage 4** 6d6 poison damage and blinded for 1 minute (1 round)

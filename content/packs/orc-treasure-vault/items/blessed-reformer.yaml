@@ -1,0 +1,77 @@
+# generated
+# Treasure Vault p. 35. A specific magic weapon, level 14: warhammer, with the base item's profile and its runes
+# (weapon-potency-2, greater-striking, merciful).
+# Not declared: its dawnsilver, whose grade the book does not print.
+# Not declared: its other activation, carried as text.
+# Not declared: the effects its text describes beside its declared activation, which are carried as text.
+id: blessed-reformer
+category: weapon
+level: 14
+price:
+  gold: 4500
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  group: hammer
+  criticalSpecialization:
+    group: hammer
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+  etchedRunes:
+  - weapon-potency-2
+  - greater-striking
+  - merciful
+traits:
+- shove
+labels:
+- uncommon
+- divine
+- holy
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  frequency:
+    period: hour
+    count: 1
+  casts:
+    spells:
+    - protection
+undeclaredActivations: 1
+presentation:
+  name: Blessed Reformer
+  slug: blessed-reformer
+  description: |-
+    The Empyreal word for “repent” is etched in golden lettering on the shaft of this *+2 greater striking merciful dawnsilver warhammer*. If you are unholy, you are enfeebled 2 while carrying or wielding this weapon.
+
+    **Activate** [two-actions] (concentrate, manipulate) **Frequency** once per hour; **Effect** You hold your weapon aloft, calling on righteousness to steel your resolve. You cast *protection* targeting yourself.
+
+    **Redeemer Wielder** If you’re a champion with the redemption cause, you also gain the following two benefits.
+
+    - When you critically hit an unholy creature with the *blessed reformer*, until the end of your next turn, the creature takes a –10-foot penalty to its Speeds and can’t Step.
+    - You can Activate the weapon in the following way.
+
+    **Activate** [one-action] (concentrate, manipulate) **Frequency** once per day; **Requirements** You hit a creature using the *blessed reformer* as your last action; **Effect** You cast *calm* at the same rank as your champion focus spells. It must target the creature you hit, and the creature takes a status penalty on its save against the spell equal to the *blessed reformer*’s number of weapon damage dice.
+
+    **Craft Requirements** You’re a champion with the redemption cause. The initial materials must include 140 gp of dawnsilver.

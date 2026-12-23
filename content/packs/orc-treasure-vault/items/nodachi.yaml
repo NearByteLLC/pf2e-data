@@ -1,0 +1,39 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (brace), which are labels and stand in the text.
+id: nodachi
+category: weapon
+level: 0
+price:
+  gold: 6
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: melee
+  category: advanced
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+traits:
+- deadly: d12
+- reach
+labels:
+- brace
+presentation:
+  name: Nodachi
+  slug: nodachi
+  description: |-
+    **Brace** A brace weapon is effective at damaging moving opponents. When you Ready to Strike an opponent that moves within your reach, until the start of your next turn Strikes with the brace weapon deal an additional 2 precision damage for each weapon damage die it has.
+
+    Also known as a zhanmadao, the exceptionally long blade of the nodachi is designed to neutralize enemy mounts and counter the advantages of cavalry units. Its shape and size make it somewhat impractical for close combat but highly effective against charging opponents.

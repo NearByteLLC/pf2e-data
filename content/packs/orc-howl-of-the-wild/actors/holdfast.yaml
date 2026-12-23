@@ -1,0 +1,78 @@
+# generated
+# Howl of the Wild p. 160. Printed statistics; what no member carries is in the description as the printed line.
+id: holdfast
+level: 4
+size: small
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 20
+  fortitude: 13
+  reflex: 12
+  will: 8
+  acrobatics: 10
+  athletics: 11
+  stealth: 12
+speedFeet: 30
+speeds:
+  burrow: 20
+maximumHitPoints: 55
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 5
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: talon
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: holdfast-lithe
+- kind: action
+  value: holdfast-hold-tight
+- kind: action
+  value: holdfast-burst-from-below
+- kind: action
+  value: holdfast-constrict
+- kind: feature
+  value: holdfast-crush-throat
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Holdfast
+  slug: holdfast
+  description: |-
+    **Skills** Stealth +12 (+14 in rocky or barren terrain)
+
+    **Constrict** [one-action] 2d6+2 piercing plus crush throat, DC 21

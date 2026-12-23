@@ -1,0 +1,44 @@
+# generated
+# Battlecry! p. 128. A specific magic weapon, level 6: longbow, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# The clan, its region, and its people are dropped (Battlecry! p. 128).
+# Not declared: the effects its text describes, which are carried as text.
+id: horselords-longbow
+category: weapon
+level: 6
+price:
+  gold: 250
+bulk: '2'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 100
+  reload: 0
+  ammunition: arrow
+  volleyFeet: 30
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- deadly: d10
+labels:
+- uncommon
+- magical
+presentation:
+  name: Horselord’s Longbow
+  slug: horselords-longbow
+  description: |-
+    These *+1 striking longbows*, usually decorated with intricate animal carvings and hawk feathers, are a favored weapon among the mounted warriors. While you are mounted, Strikes with this bow gain a +2 circumstance bonus to damage against unmounted creatures who are smaller than your mount.

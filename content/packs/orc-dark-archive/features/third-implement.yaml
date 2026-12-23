@@ -1,0 +1,80 @@
+# Dark Archive p. 35. The implement is chosen here and grants its feature. Not declared: that it differs from the first
+# two.
+id: third-implement
+level: 15
+traits:
+- thaumaturge
+choices:
+- name: thirdImplement
+  kind: option
+  count: 1
+  options:
+  - amulet-implement
+  - bell-implement
+  - chalice-implement
+  - lantern-implement
+  - mirror-implement
+  - regalia-implement
+  - tome-implement
+  - wand-implement
+  - weapon-implement
+grants:
+- kind: feature
+  value: amulet-implement
+  when:
+    kind: choice
+    name: thirdImplement
+    is: amulet-implement
+- kind: feature
+  value: bell-implement
+  when:
+    kind: choice
+    name: thirdImplement
+    is: bell-implement
+- kind: feature
+  value: chalice-implement
+  when:
+    kind: choice
+    name: thirdImplement
+    is: chalice-implement
+- kind: feature
+  value: lantern-implement
+  when:
+    kind: choice
+    name: thirdImplement
+    is: lantern-implement
+- kind: feature
+  value: mirror-implement
+  when:
+    kind: choice
+    name: thirdImplement
+    is: mirror-implement
+- kind: feature
+  value: regalia-implement
+  when:
+    kind: choice
+    name: thirdImplement
+    is: regalia-implement
+- kind: feature
+  value: tome-implement
+  when:
+    kind: choice
+    name: thirdImplement
+    is: tome-implement
+- kind: feature
+  value: wand-implement
+  when:
+    kind: choice
+    name: thirdImplement
+    is: wand-implement
+- kind: feature
+  value: weapon-implement
+  when:
+    kind: choice
+    name: thirdImplement
+    is: weapon-implement
+presentation:
+  name: Third Implement
+  slug: third-implement
+  description: |-
+    As you come closer to the culmination of your journey, you gain your final implement, completing your set of three. It must be a different type of implement than your first and second implements. You gain the initiate benefit and intensify vulnerability benefit of your new implement.

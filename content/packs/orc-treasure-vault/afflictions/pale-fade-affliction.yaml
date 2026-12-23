@@ -1,0 +1,54 @@
+# generated
+# Treasure Vault p. 70. Pale Fade: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: in the affliction, in stage 2, “concealed”; in stage 3, “concealed”.
+id: pale-fade-affliction
+level: 19
+traits:
+- injury
+- poison
+save: fortitude
+dc: 42
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 10
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 12
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 15
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Pale Fade
+  slug: pale-fade-affliction

@@ -1,0 +1,21 @@
+# Feybound p. 77. An at-will innate cantrip.
+id: primal-guidance
+level: 1
+traits:
+- nymph
+prerequisites:
+- kind: trait
+  trait: nymph
+innateSpells:
+- spell: guidance
+  tradition: primal
+  uses: atWill
+category: ancestry
+presentation:
+  name: Primal Guidance
+  slug: primal-guidance
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    You were born with an affinity for the magic of {{slot:feyPlane}}. You can cast the *guidance* cantrip as a primal innate spell at will. A cantrip is heightened to a spell rank of half your level rounded up.

@@ -1,0 +1,42 @@
+# Howl of the Wild p. 85. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its
+# stat-block text: the cast reports `hidebound` to the host, which runs the spell. Not declared: that the Strike deals
+# physical damage, and a target who is neither the caster nor an ally.
+id: hidebound
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: hit
+    timing: after
+    filter:
+      kind: any
+      requirements:
+      - kind: eventTarget
+        is: self
+      - kind: eventTarget
+        is: ally
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: hidebound
+presentation:
+  name: Hidebound
+  slug: hidebound
+  description: |-
+    **Targets** 1 creature
+
+    **Duration** 1 round The target’s skin erupts in thick hide or dense scales. It gains resistance 5 to physical damage, except adamantine, until the beginning of its next turn.
+
+    **Trigger** A creature within range is hit with a Strike that deals physical damage.
+
+    **Heightened (+2)** The resistance increases by 3.

@@ -1,0 +1,40 @@
+# Feybound p. 25. An innate spell once per day, at a rank of half the level rounded up. The text gives no tradition; it
+# is declared as primal, as the archetype’s other spells are. Not declared: the speech with animals.
+id: words-of-the-worthy
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: unicorn-rider-dedication
+innateSpells:
+- spell: summon-animal
+  tradition: primal
+  uses: 1
+  heighten:
+    spellRank:
+      of: level
+      steps:
+      - from: 7
+        value: 4
+      - from: 9
+        value: 5
+      - from: 11
+        value: 6
+      - from: 13
+        value: 7
+      - from: 15
+        value: 8
+      - from: 17
+        value: 9
+      - from: 19
+        value: 10
+      otherwise: 3
+category: archetype
+presentation:
+  name: Words of the Worthy
+  slug: words-of-the-worthy
+  description: |-
+    You can ask questions of, receive answers from, and use the Diplomacy skill with animals. In most cases, wild animals will give you time to make your case.
+
+    Additionally, you can cast *summon animal* once per day at a rank equal to half your level rounded up.

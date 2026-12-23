@@ -1,0 +1,93 @@
+# Dark Archive p. 18. Grants the spells, each at the level that gives its rank, and the psi cantrips. The introductory
+# paragraph is left out. Not declared: the benefits its standard psi cantrips gain and their amps, which the text
+# carries.
+id: infinite-eye
+class: psychic
+choice: consciousMind
+grants:
+- kind: spell
+  value: sure-strike
+- kind: spell
+  value: augury
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: locate
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: clairvoyance
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: scouting-eye
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: truesight
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: true-target
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: unrelenting-observation
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: foresight
+  when:
+    kind: level
+    minimum: 17
+- kind: feature
+  value: infinite-eye-psi-cantrips
+  answers:
+    infiniteEyePsiCantrips:
+    - detect-magic
+    - guidance
+    - glimpse-weakness
+- kind: feature
+  value: infinite-eye-deeper-cantrip
+  answers:
+    infiniteEyeDeeperCantrip:
+    - omnidirectional-scan
+  when:
+    kind: level
+    minimum: 6
+- kind: feature
+  value: infinite-eye-deepest-cantrip
+  answers:
+    infiniteEyeDeepestCantrip:
+    - foresee-the-path
+  when:
+    kind: level
+    minimum: 10
+presentation:
+  name: The Infinite Eye
+  slug: infinite-eye
+  description: |-
+    **Granted Spells** 1st: *sure strike*; 2nd: *augury*; 3rd: *locate*; 4th: *clairvoyance*; 5th: *scouting eye*; 6th: *truesight*; 7th: *true target*; 8th: *unrelenting observation*; 9th: *foresight*
+
+    **Standard Psi Cantrips** *detect magic* and *guidance*
+
+    **Unique Psi Cantrips** surface: *glimpse weakness*; deeper: *omnidirectional scan*; deepest: *foresee the path*
+
+    **Detect Magic** You have the kind of fine control over your magical senses that other spellcasters can only dream of. When you cast detect magic, you’re aware of any creature in the emanation affected by a spell or carrying a magic item, and you determine the main location of magic within any magical hazard in the emanation (with the normal restrictions on detecting illusions). This typically manifests as an alteration to your vision, such as seeing a soft aura around the creature or hazard. Sensing these phenomena doesn’t make it clear which spell is on a creature, nor which of its items are magical. Your detect magic also gains the following amp.
+
+    **Amp** Your pulse of detection magic helps you gain a sense of nearby magic’s strengths or weaknesses. When you detect the presence of magic on an enemy or hazard, you gain a +1 status bonus to saves against magic originating from that enemy or hazard for 3 rounds. If you find magic from multiple sources with a single casting of *detect magic*, you get the bonus against all of them.
+
+    **Amp Heightened (7th)** The status bonus to saves against magic increases to +2.
+
+    **Guidance** Your clairvoyant gaze extends further than most, allowing you to guide your allies from a greater distance. The range of guidance increases to 120 feet. It also gains the following amp.
+
+    **Amp** You can project a flash of insight to your ally in the nick of time to save them from failure. Amped *guidance* doesn’t cause a creature to become temporarily immune to *guidance*, and a creature can be targeted by amped *guidance* even if it is temporarily immune to *guidance*. You can cast an amped *guidance* spell as a reaction triggered when your ally fails or critically fails an attack roll, Perception check, saving throw, or skill check, and the bonus from *guidance* would change the failure to a success or the critical failure to a normal failure. The bonus from *guidance* applies retroactively to their check.
+
+    **Amp Heightened (6th)** The bonus from the spell increases to +2.

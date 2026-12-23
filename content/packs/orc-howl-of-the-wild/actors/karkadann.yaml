@@ -1,0 +1,106 @@
+# generated
+# Howl of the Wild p. 190. Printed statistics; what no member carries is in the description as the printed line.
+id: karkadann
+level: 7
+size: large
+traits:
+- beast
+- fey
+- holy
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 6
+  intelligence: 0
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 17
+  reflex: 14
+  will: 14
+  athletics: 17
+  diplomacy: 13
+  intimidation: 15
+  medicine: 14
+  survival: 14
+speedFeet: 45
+maximumHitPoints: 120
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- poison
+- effectTrait: poison
+strikes:
+- key: horn
+  attackModifier: 17
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+  riders:
+  - karkadann-ghost-touch
+- key: hoof
+  attackModifier: 17
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - magical
+  riders:
+  - karkadann-ghost-touch
+grants:
+- kind: action
+  value: karkadann-fearless-rush
+- kind: action
+  value: karkadann-ghost-touch
+- kind: action
+  value: karkadann-impaling-charge
+- kind: action
+  value: trample
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 25
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: cleanse-cuisine
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Karkadann
+  slug: karkadann
+  description: |-
+    **Trample** [three-actions] Medium or smaller, hoof, DC 25

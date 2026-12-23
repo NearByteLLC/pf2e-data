@@ -1,0 +1,46 @@
+# generated
+# Treasure Vault p. 68. False Hope: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: the duration of stage 3, which the book does not print, so it is one round, as the maximum duration is
+# counted.
+id: false-hope-affliction
+level: 17
+traits:
+- injury
+- poison
+save: fortitude
+dc: 37
+maximumDuration:
+  kind: rounds
+  amount: 10
+virulent: true
+stages:
+- effects: []
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 10
+      sides: 8
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects: []
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 12
+      sides: 8
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: False Hope
+  slug: false-hope-affliction

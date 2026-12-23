@@ -1,0 +1,27 @@
+# War of Immortals p. 64. The vindicator’s warden spells: a divine focus source keyed on Wisdom, trained, expert at 9th
+# level and master at 17th as the ranger’s own warden spells are. A class option cannot declare a source, so the edge
+# grants this feature. Not declared: the spells of Initiate Warden and Domain Initiate, which join their own sources.
+id: vindicator-warden-spells
+level: 1
+traits:
+- ranger
+grants:
+- kind: spell
+  value: vindicators-mark
+spellcasting:
+  source:
+    tradition: divine
+    type: focus
+    keyAttribute: wisdom
+    proficiency: trained
+  extend:
+    proficiencyIncreases:
+    - level: 9
+      rank: expert
+    - level: 17
+      rank: master
+presentation:
+  name: Vindicator Warden Spells
+  slug: vindicator-warden-spells
+  description: |-
+    You learn warden spells as divine spells instead of primal spells, and your spellcasting attribute is Wisdom. When you gain domain spells via the Domain Initiate or Advanced Domain feats, they are warden spells for the purposes of all your vindicator feats and abilities.

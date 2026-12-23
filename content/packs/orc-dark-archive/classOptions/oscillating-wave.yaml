@@ -1,0 +1,95 @@
+# Dark Archive p. 19. Grants the spells, each at the level that gives its rank, and the psi cantrips. The introductory
+# paragraph is left out. Not declared: the benefits its standard psi cantrips gain and their amps, which the text
+# carries, and Conservation of Energy.
+id: oscillating-wave
+class: psychic
+choice: consciousMind
+grants:
+- kind: spell
+  value: breathe-fire
+- kind: spell
+  value: blazing-bolt
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: fireball
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: ice-storm
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: howling-blizzard
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: frozen-fog
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: volcanic-eruption
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: arctic-rift
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: falling-stars
+  when:
+    kind: level
+    minimum: 17
+- kind: feature
+  value: oscillating-wave-psi-cantrips
+  answers:
+    oscillatingWavePsiCantrips:
+    - frostbite
+    - ignition
+    - thermal-stasis
+- kind: feature
+  value: oscillating-wave-deeper-cantrip
+  answers:
+    oscillatingWaveDeeperCantrip:
+    - entropic-wheel
+  when:
+    kind: level
+    minimum: 6
+- kind: feature
+  value: oscillating-wave-deepest-cantrip
+  answers:
+    oscillatingWaveDeepestCantrip:
+    - redistribute-potential
+  when:
+    kind: level
+    minimum: 10
+presentation:
+  name: The Oscillating Wave
+  slug: oscillating-wave
+  description: |-
+    **Granted Spells** 1st: *breathe fire*; 2nd: *blazing bolt*; 3rd: *fireball*; 4th: *ice storm*; 5th: *howling blizzard*; 6th: *frozen fog*; 7th: *volcanic eruption*; 8th: *arctic rift*; 9th: *falling stars*
+
+    **Standard Psi Cantrips** *frostbite* and *ignition*
+
+    **Unique Psi Cantrips** surface: *thermal stasis*; deeper: *entropic wheel*; deepest: *redistribute potential*
+
+    **Conservation of Energy** Energy can’t be created or destroyed, only transferred or changed—whenever you use your magic to add or remove energy, you must then balance it with the opposing force. While this allows you to invert your spells to cast a scorching *frostbite* or frozen *fireball*, it also means your spells alternate between fire and cold in equal measure. The first time in an encounter that you cast a granted spell or standard psi cantrip from your conscious mind, decide whether you’re adding energy or removing it. Once you add energy, you must remove energy the next time you cast one of these spells, and vice versa. When you Refocus, you restore yourself to a neutral state, allowing you to once again freely choose whether you add or remove energy on your next spell. damage it deals is fire damage. It loses any traits matching damage types it no longer deals. any damage it deals is cold damage. It loses any traits matching damage types it no longer deals. trait, you can choose to add or remove energy to it instead of making it mental. Alter it as normal for adding or removing energy and change any save it requires to a Reflex save.
+
+    **Frostbite** You can freeze people from even farther away. The range of your frostbite increases to 120 feet. Your frostbite also gains the following amp.
+
+    **Amp** You drain thermal energy at a distance, using what you plunder to replenish yourself. The orb deals 3d4 cold damage. You gain temporary Hit Points equal to half the damage the target takes (after applying resistances and the like). You lose any remaining temporary Hit Points after 1 minute.
+
+    **Amp Heightened (+1)** The initial damage increases by 2d4 instead of 1d4. The weakness on a critical failure increases by 1.
+
+    **Ignition** You can drastically increase the heat against targets at a distance. When using ignition as a ranged attack, increase the range to 60 feet. When using ignition as a melee attack, your reach increases by 5 feet. Your ignition also gains the following amp.
+
+    **Amp** You project pure heat that causes a target to combust. The initial damage changes to 1d10 fire damage plus 1 fire splash damage. When using amped *ignition* as a melee attack, increase the damage dice of the initial damage from d10s to d12s. You are not harmed by splash damage from amped ignition.
+
+    **Amp Heightened (+1)** Instead of using ignition’s normal heightened entry, the initial damage increases by 1d10 (1d12 for melee) and the splash damage increases by 1. The persistent fire damage on a critical hit increases by 1d4.

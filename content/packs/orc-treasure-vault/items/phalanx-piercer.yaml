@@ -1,0 +1,46 @@
+# generated
+# Treasure Vault p. 30. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (concussive, razing), which are labels and stand in the text.
+# Not declared: that firing it takes a second hand.
+id: phalanx-piercer
+category: weapon
+level: 1
+price:
+  gold: 10
+bulk: '2'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: advanced
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 80
+  reload: 1
+  ammunition: bolt
+  volleyFeet: 30
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+traits:
+- propulsive
+labels:
+- concussive
+- hobgoblin
+- razing
+presentation:
+  name: Phalanx Piercer
+  slug: phalanx-piercer
+  description: |-
+    **Concussive** These weapons smash as much as puncture. When determining a creature’s resistance or immunity to damage from this weapon, use the weaker of the target’s resistance or immunity to piercing or to bludgeoning. For instance, if the creature were immune to piercing and had no resistance or immunity to bludgeoning damage, it would take full damage from a concussive weapon. Resistance or immunity to all physical damage, or all damage, applies as normal.
+
+    **Razing** Razing weapons are particularly good at damaging objects, structures, and vehicles. Whenever you deal damage to an object (including shields and animated objects), structure, or vehicle with a razing weapon, the object takes an amount of additional damage equal to double the number of weapon damage dice.
+
+    This massive bow is made from bone or wood reinforced with flexible metal strips and strung with reinforced cord. Designed by hobgoblin engineers to take down shielded opponents, the phalanx piercer fires heavy, iron-shod bolts.

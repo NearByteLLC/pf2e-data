@@ -1,0 +1,129 @@
+# generated
+# Feybound p. 110. Printed statistics; what no member carries is in the description as the printed line.
+id: green-knight
+level: 14
+size: large
+traits:
+- rare
+- fey
+attributes:
+  strength: 8
+  dexterity: 1
+  constitution: 5
+  intelligence: 4
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 30
+  armorClass: 35
+  fortitude: 25
+  reflex: 22
+  will: 28
+  athletics: 25
+  diplomacy: 25
+  intimidation: 28
+  nature: 25
+  society: 28
+  survival: 31
+speedFeet: 30
+maximumHitPoints: 275
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: gallant-axe
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: slashing
+  damageModifier: 18
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - sweep
+- key: fist
+  attackModifier: 27
+  damage:
+    count: 3
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - agile
+  - magical
+  - unarmed
+grants:
+- kind: feature
+  value: green-knight-courtly-judgment
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 60
+    dc: 34
+- kind: feature
+  value: green-knight-decapitation-immunity
+- kind: action
+  value: green-knight-no-succor
+- kind: action
+  value: green-knight-twelvemonth-and-a-day
+- kind: action
+  value: green-knight-courtly-game
+- kind: action
+  value: green-knight-cry-of-challenge
+- kind: feature
+  value: green-knight-gallant-axe
+- kind: action
+  value: green-knight-pronounce-judgment
+- kind: action
+  value: green-knight-whirling-blow
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 34
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 7
+    uses: constant
+presentation:
+  name: Green Knight
+  slug: green-knight
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** gallant axe (as +2 striking wounding greataxe), +1 resilient hide armor
+
+    **Immunities** decapitation
+
+    **Frightful Presence** 60 feet, DC 34
+
+    **Primal Innate Spells** *interplanar teleport* (to {{slot:feyPlane}} or Universe only)

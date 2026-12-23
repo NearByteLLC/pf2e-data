@@ -1,0 +1,38 @@
+# Feybound p. 89. Uncommon. The Lore is of a plane whose name the setting supplies, so it is chosen as text. The skill
+# is any the player chooses. Not declared: the bonus to see through illusions. The printed name of a land is dropped
+# (Feybound p. 89). Plane slot `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: the-returned
+traits:
+- uncommon
+choices:
+- name: theReturnedBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - dexterity
+  - charisma
+- name: theReturnedFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: theReturnedLore
+  kind: lore
+  applies: lore
+- name: theReturnedSkill
+  kind: skill
+  applies: training
+boosts: []
+skills: []
+presentation:
+  name: The Returned
+  slug: the-returned
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    You might have stumbled into {{slot:feyPlane}} hundreds of years ago only to stumble out into a time where you no longer have any friends or family. You might have been taken by a capricious fey lord, served in a wandering fey carnival, or been part of a high lord’s entourage. Now, you’ve returned, and the world you were born into no longer seems familiar. Some incorrectly call you changeling, and others might call you cursed. All you know is that your world is no longer as you remember it, and you’d give anything to go back to the way things were. You might be searching for long-lost family or their distant descendants. Or perhaps you wish to return to that realm, for vengeance or lost wonder; you’re still not sure. You know the dangers of {{slot:feyPlane}} as well as its beauty. You can sense thin places and know why it’s wise to toss salt over your shoulder before beginning an uncertain journey.
+
+    Choose two attribute boosts. One must be to Dexterity or Charisma, and one is a free attribute boost.
+
+    You’re trained in a Lore skill about {{slot:feyPlane}} and a skill of your choice. Your time in {{slot:feyPlane}} has given you insight into magic and resistance to its lures. You have a +1 circumstance bonus to Perception checks to see through illusions; this increases to +2 if the illusion is created by a creature with the fey trait.

@@ -1,0 +1,94 @@
+# generated
+# Feybound p. 101. Printed statistics; what no member carries is in the description as the printed line.
+id: escorite
+level: 8
+size: large
+traits:
+- rare
+- fey
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 3
+  intelligence: 4
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 19
+  armorClass: 27
+  fortitude: 13
+  reflex: 19
+  will: 16
+  acrobatics: 18
+  occultism: 16
+  religion: 16
+  stealth: 16
+speedFeet: 5
+speeds:
+  fly: 40
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: tentacle
+  attackModifier: 19
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 6
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: escorite-aura-of-inevitability
+- kind: action
+  value: escorite-deteriorating-flight
+- kind: action
+  value: escorite-entropic-flurry
+- kind: action
+  value: escorite-hollow-eyes
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 26
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: whispers-of-the-void
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: sudden-blight
+    rank: 2
+    uses: atWill
+presentation:
+  name: Escorite
+  slug: escorite
+  description: |-
+    **Occult Innate Spells** *translocate* (self only)

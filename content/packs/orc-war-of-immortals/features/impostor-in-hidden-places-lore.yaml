@@ -1,0 +1,27 @@
+# War of Immortals p. 18. The two apparition skills: trained while attuned, expert from 8th level, and master from 16th.
+# The apparition’s feature grants this one with the subjects fixed.
+id: impostor-in-hidden-places-lore
+level: 1
+traits:
+- animist
+- apparition
+choices:
+- name: impostorInHiddenPlacesLore
+  kind: lore
+  count: 2
+  applies: lore
+  options:
+  - Fortune-Telling
+  - Underworld
+proficiencyIncreases:
+- level: 8
+  choice: impostorInHiddenPlacesLore
+  rank: expert
+- level: 16
+  choice: impostorInHiddenPlacesLore
+  rank: master
+presentation:
+  name: Impostor in Hidden Places Skills
+  slug: impostor-in-hidden-places-lore
+  description: |-
+    You are trained in Fortune-Telling Lore and Underworld Lore. Your proficiency rank in them increases to expert at 8th level and to master at 16th level.

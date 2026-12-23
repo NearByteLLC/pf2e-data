@@ -1,0 +1,25 @@
+# Howl of the Wild p. 35. A success on a save against a water effect is a critical success.
+id: aquatic-grace
+level: 0
+traits:
+- merfolk
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - water
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Aquatic Grace
+  slug: aquatic-grace
+  description: |-
+    When you roll a success on a saving throw against a water effect, you get a critical success instead.

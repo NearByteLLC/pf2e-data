@@ -1,0 +1,51 @@
+# generated
+# Battlecry! p. 130. A specific magic weapon, level 15: longsword, with the base item's profile and its runes
+# (weapon-potency-2, greater-striking, holy).
+# The printed examples are dropped (Battlecry! p. 130). Deity slot `vengeance-deity` stands for a name the printed text
+# gives (eng/setting-terms.yaml).
+# Not declared: the Great Vengeance activation and the effects its text describes, which are carried as text.
+id: righteous-fury
+category: weapon
+level: 15
+price:
+  gold: 6000
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-2
+  - greater-striking
+  - holy
+traits:
+- versatile:
+  - piercing
+labels:
+- uncommon
+- holy
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Righteous Fury
+  slug: righteous-fury
+  slots:
+    vengeanceDeity:
+      id: vengeance-deity
+  description: |-
+    This gold-plated *+2 greater striking holy longsword* sports an ornate hilt bearing the religious symbol of {{slot:vengeanceDeity}}. These weapons are popular among the ranks of those who hold the line against similar enemies.
+
+    **Activate—Great Vengeance** [one-action] (concentrate, divine, holy, spirit, vitality) **Frequency** once per hour; **Trigger** Your last action was a successful melee Strike with *righteous fury* against a creature with the unholy trait; **Effect** The sword emits a 20-foot-radius emanation of holy fire centered on your target, inflicting 2d8 spirit damage and 2d8 vitality damage to all enemies in the area (DC 34 basic Reflex save). Creatures that fail the save are blinded for 1 round, and those that critically fail are blinded for 1 minute.

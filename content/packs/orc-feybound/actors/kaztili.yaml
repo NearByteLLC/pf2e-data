@@ -1,0 +1,113 @@
+# generated
+# Feybound p. 160. Printed statistics; what no member carries is in the description as the printed line.
+id: kaztili
+level: 2
+size: tiny
+traits:
+- fey
+- sprite
+attributes:
+  strength: -2
+  dexterity: 3
+  constitution: 1
+  intelligence: 3
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 5
+  reflex: 8
+  will: 11
+  acrobatics: 5
+  diplomacy: 7
+  performance: 8
+speedFeet: 20
+speeds:
+  fly: 30
+maximumHitPoints: 28
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: rapier
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - finesse
+  - magical
+- key: cruel-word
+  attackModifier: 10
+  rangeIncrementFeet: 20
+  effectTraits:
+  - sonic
+  damage:
+    count: 1
+    sides: 10
+  damageType: sonic
+  damageModifier: 0
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: kaztili-comedic-versatility
+- kind: action
+  value: kaztili-witty-repartee
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 18
+  attack: 10
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: blistering-invective
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Kaztili
+  slug: kaztili
+  description: |-
+    **Ranged** [one-action] cruel word +10 (magical, range 20 feet, sonic), **Damage** 1d10 sonic
+
+    **Occult Innate Spells** *agitate* (1); *befuddle* (1)

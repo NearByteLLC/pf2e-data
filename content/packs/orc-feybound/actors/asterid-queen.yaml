@@ -1,0 +1,137 @@
+# generated
+# Feybound p. 137. Printed statistics; what no member carries is in the description as the printed line.
+id: asterid-queen
+level: 18
+traits:
+- uncommon
+- fey
+- nymph
+attributes:
+  strength: 3
+  dexterity: 8
+  constitution: 5
+  intelligence: 6
+  wisdom: 7
+  charisma: 9
+statistics:
+  perception: 30
+  armorClass: 42
+  fortitude: 27
+  reflex: 33
+  will: 35
+  acrobatics: 31
+  arcana: 30
+  athletics: 23
+  diplomacy: 36
+  nature: 34
+  performance: 32
+  society: 34
+  stealth: 31
+  lore:
+  - subject: Astrology
+    value: 35
+speedFeet: 30
+maximumHitPoints: 330
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: fire
+  value: 15
+weaknesses:
+- type: sonic
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 20
+strikes:
+- key: flashing-fist
+  attackModifier: 35
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 5
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: shooting-star-mote
+  attackModifier: 35
+  rangeIncrementFeet: 20
+  damage:
+    count: 3
+    sides: 4
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 6
+      sides: 4
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: asterid-queen-crown-of-stars
+- kind: feature
+  value: asterid-queen-tied-to-the-land
+- kind: feature
+  value: asterid-queen-nymphs-beauty
+- kind: action
+  value: summer-hora-queen-change-shape
+- kind: action
+  value: asterid-queen-court-of-night
+- kind: action
+  value: asterid-queen-focus-beauty
+- kind: action
+  value: asterid-queen-inspiration
+- kind: action
+  value: asterid-queen-knowledge-from-the-stars
+- kind: action
+  value: asterid-queen-starbeam
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 40
+  attack: 32
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: falling-stars
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: foresight
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: eclipse-burst
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: blanket-of-stars
+    rank: 6
+    uses: 1
+presentation:
+  name: Asterid Queen
+  slug: asterid-queen
+  description: |-
+    **Ranged** [one-action] shooting star mote +35 (agile, magical, range 20 feet); **Damage** 3d4+9 piercing plus 6d4 fire

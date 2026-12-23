@@ -1,0 +1,32 @@
+# Feybound p. 86. Uncommon. A versatile heritage: any ancestry may take it, and fadrim feats require the fadrim trait.
+# Low-light vision, upgraded to darkvision when the ancestry already has low-light vision, and an at-will innate
+# cantrip. Not declared: the weakness to cold iron, which a character’s weakness, keyed by damage type, cannot name, and
+# that a lineage feat’s cantrip takes the place of light. Plane slot `fey-plane` stands for a name the printed text
+# gives (eng/setting-terms.yaml).
+id: fadrim
+traits:
+- fadrim
+- uncommon
+creatureTraits:
+- fadrim
+grants:
+- kind: sense
+  value: lowLightVision
+  acuity: precise
+  upgrade:
+    when:
+      kind: sense
+      minimumLight: lowLight
+    sense: darkvision
+innateSpells:
+- spell: light
+  tradition: primal
+  uses: atWill
+presentation:
+  name: Fadrim
+  slug: fadrim
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    You’re someone with a connection to the powers of {{slot:feyPlane}}, granting you otherworldly features and abilities. You gain the fadrim trait. You gain a weakness to cold iron equal to half your level (minimum 1). You can cast light as a primal innate spell at will, though this spell might change if you select a lineage feat. A cantrip is heightened to half your level rounded up. You also gain low-light vision, or you gain darkvision if your ancestry already has low-light vision. You can select from fadrim feats and feats from your ancestry whenever you gain an ancestry feat.

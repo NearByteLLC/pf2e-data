@@ -1,0 +1,49 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (tethered, training), which are labels and stand in the text.
+id: combat-lure
+category: weapon
+level: 0
+price:
+  gold: 2
+bulk: '1'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: flail
+  rangeIncrementFeet: 20
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+traits:
+- finesse
+- thrown
+labels:
+- uncommon
+- tethered
+- training
+presentation:
+  name: Combat Lure
+  slug: combat-lure
+  description: |-
+    **Tethered** This weapon is attached to a length of rope or chain that allows you to retrieve it after it has left your hand. If you have a free hand while wielding this weapon (including just after you’ve thrown it), you can use an Interact action to pull the weapon back into your grasp after you have thrown it as a ranged attack or after it has been disarmed (unless it is being held by another creature).
+
+    **Training** A training weapon is designed to be used when training an animal to participate in combat by identifying the target for the animal to attack. Striking a creature with a training weapon gives your animal companion or your bonded animal a +1 circumstance bonus to its next attack roll against that target.
+
+    A combat lure is a weighted leather sack at the end of a length of toughened cord and can be used both to bludgeon opponents and signal directions to a trained avian or other animal.

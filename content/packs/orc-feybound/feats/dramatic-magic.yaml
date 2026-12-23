@@ -1,0 +1,24 @@
+# Feybound p. 65. One occult cantrip as an at-will innate spell, heightened like any cantrip.
+id: dramatic-magic
+level: 1
+traits:
+- faun
+prerequisites:
+- kind: trait
+  trait: faun
+choices:
+- name: dramaticMagicCantrip
+  kind: spell
+  spellList:
+    tradition: occult
+    cantripOnly: true
+innateSpells:
+- choice: dramaticMagicCantrip
+  tradition: occult
+  uses: atWill
+category: ancestry
+presentation:
+  name: Dramatic Magic
+  slug: dramatic-magic
+  description: |-
+    Your performances transform from the mundane into the magical, granting you an occult innate spell. Choose one common cantrip from the occult spell list. You can cast this spell as an occult innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.

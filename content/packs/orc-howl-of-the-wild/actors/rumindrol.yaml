@@ -1,0 +1,107 @@
+# generated
+# Howl of the Wild p. 176. Printed statistics; what no member carries is in the description as the printed line.
+id: rumindrol
+level: 15
+size: gargantuan
+traits:
+- rare
+- beast
+attributes:
+  strength: 9
+  dexterity: 6
+  constitution: 7
+  intelligence: -1
+  wisdom: 5
+  charisma: -1
+statistics:
+  perception: 28
+  armorClass: 37
+  fortitude: 30
+  reflex: 26
+  will: 23
+  athletics: 30
+  deception: 27
+  survival: 25
+speedFeet: 20
+speeds:
+  burrow: 60
+maximumHitPoints: 295
+resistances:
+- type: poison
+  value: 15
+- type: sonic
+  value: 15
+weaknesses:
+- type: cold
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 30
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 15
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: leg
+  attackModifier: 30
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - agile
+- key: focused-resonance
+  attackModifier: 30
+  rangeIncrementFeet: 120
+  damage:
+    count: 3
+    sides: 10
+  damageType: sonic
+  damageModifier: 15
+grants:
+- kind: feature
+  value: rumindrol-motion-sense
+- kind: feature
+  value: rumindrol-dreadful-resonance
+- kind: feature
+  value: rumindrol-enthralling-call
+- kind: action
+  value: rumindrol-entropic-cry
+- kind: action
+  value: rumindrol-fast-swallow
+- kind: feature
+  value: rumindrol-inexorable
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 10
+        flat: 9
+- kind: action
+  value: rumindrol-thrash
+- kind: action
+  value: trample
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Rumindrol
+  slug: rumindrol
+  description: |-
+    **Perception** motion sense 120 feet, no vision
+
+    **Swallow Whole** [one-action] Huge, 3d10+9 bludgeoning, Rupture 30
+
+    **Trample** [three-actions] Huge or smaller, leg, DC 36
+
+    **Ranged** [one-action] focused resonance +30 (range increment 120 feet), **Damage** 3d10+15 sonic

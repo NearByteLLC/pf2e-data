@@ -1,0 +1,27 @@
+# Howl of the Wild p. 37. One of the two spells as an innate spell once per day. The spell is chosen when the feat is
+# taken, where the printed feat lets it be chosen at each casting.
+id: apprentice-sea-witch
+level: 5
+traits:
+- merfolk
+prerequisites:
+- kind: trait
+  trait: merfolk
+choices:
+- name: apprenticeSeaWitchSpell
+  kind: spell
+  options:
+  - create-water
+  - hydraulic-push
+innateSpells:
+- choice: apprenticeSeaWitchSpell
+  tradition: primal
+  uses: 1
+  heighten:
+    spellRank: 1
+category: ancestry
+presentation:
+  name: Apprentice Sea Witch
+  slug: apprentice-sea-witch
+  description: |-
+    You’re familiar with the basic spells that most educated merfolk know. Once per day, you can cast either *create water* or *hydraulic push* as a 1st-rank primal innate spell. Each time you cast *create water*, you choose if you create fresh water or salt water.

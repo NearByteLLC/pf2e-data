@@ -1,0 +1,54 @@
+# generated
+# Howl of the Wild p. 103. A specific magic weapon, level 5: greatpick, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: the Ravenous Strike activation and the effects its text describes, which are carried as text.
+id: trollhound-pick
+category: weapon
+level: 5
+price:
+  gold: 140
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  group: pick
+  criticalSpecialization:
+    group: pick
+    effects:
+    - kind: damage
+      damageType: piercing
+      damage:
+        flat:
+          of: strikeDice
+          times: 2
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- fatal: d12
+labels:
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Trollhound Pick
+  slug: trollhound-pick
+  description: |-
+    This *+1 striking greatpick* bears a head studded with the tusks of a trollhound.
+
+    **Activate—Ravenous Strike** [two-actions] (magical, manipulate) **Effect** You Strike with the *trollhound pick*, transferring a portion of a trollhound’s legendary appetite to the target. A living enemy who takes damage from the attack must attempt a DC 19 Will save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature suffers hunger pangs, becoming off-guard for 1 round.
+
+    **Failure** The creature experiences gnawing hunger, becoming off-guard for 1 round and enfeebled 1 for 1 minute. If the creature consumes any amount of food or drink (including imbibing a potion), the enfeebled condition ends.
+
+    **Critical Failure** As failure, but the creature is enfeebled 2 and each instance of consuming food or drink reduces the penalty by 1.
+
+    **Craft Requirements** The initial raw materials must include the teeth and tongue from a trollhound.

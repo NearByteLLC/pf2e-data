@@ -1,0 +1,166 @@
+# generated
+# Howl of the Wild p. 205. Printed statistics; what no member carries is in the description as the printed line.
+id: warden-of-forests-and-meadows
+level: 22
+size: gargantuan
+traits:
+- unique
+- beast
+- wood
+attributes:
+  strength: 7
+  dexterity: 10
+  constitution: 8
+  intelligence: 11
+  wisdom: 8
+  charisma: 12
+statistics:
+  perception: 36
+  armorClass: 48
+  fortitude: 34
+  reflex: 42
+  will: 36
+  acrobatics: 40
+  deception: 44
+  diplomacy: 40
+  intimidation: 42
+  nature: 36
+  society: 39
+  stealth: 42
+  survival: 36
+  thievery: 40
+speedFeet: 60
+speeds:
+  climb: 30
+maximumHitPoints: 435
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+strikes:
+- key: jaws
+  attackModifier: 38
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - finesse
+  - magical
+- key: horned-crown
+  attackModifier: 40
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 2
+      sides: 6
+    persistent: true
+  traits:
+  - finesse
+  - magical
+- key: claw
+  attackModifier: 40
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 6
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: foxs-laughter
+  attackModifier: 40
+  rangeIncrementFeet: 120
+  damage:
+    count: 4
+    sides: 10
+  damageType: sonic
+  damageModifier: 0
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: voice-of-nature
+- kind: feature
+  value: wardens-crown
+- kind: action
+  value: warden-of-forests-and-meadows-wild-trickery
+- kind: action
+  value: warden-of-forests-and-meadows-change-shape
+- kind: feature
+  value: warden-of-forests-and-meadows-forest-passage
+- kind: action
+  value: warden-of-forests-and-meadows-foxs-wager
+- kind: action
+  value: warden-of-forests-and-meadows-idyllic-panorama
+- kind: action
+  value: warden-of-forests-and-meadows-magical-pounce
+- kind: feature
+  value: sneak-attack-3d6
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 45
+  attack: 41
+  cantripRank: 10
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: manifestation
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 7
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: veil-of-privacy
+    rank: 7
+    uses: constant
+presentation:
+  name: Warden of Forests and Meadows
+  slug: warden-of-forests-and-meadows
+  description: |-
+    **Perception** scent (imprecise) 1 mile
+
+    **Languages** voice of nature
+
+    **Skills** Acrobatics +40 (+44 to Escape)
+
+    **Saves** +1 to all saves vs. primal
+
+    **Ranged** [one-action] fox’s laughter +40 (magical, range 120 feet), **Damage** 4d10 sonic plus 3d6 mental
+
+    **Primal Innate Spells** *petal storm* (10)

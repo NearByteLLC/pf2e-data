@@ -1,0 +1,63 @@
+# generated
+# Howl of the Wild p. 149. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-fangtooth
+level: 4
+traits:
+- animal
+- aquatic
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 3
+  intelligence: -5
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 14
+  armorClass: 20
+  fortitude: 14
+  reflex: 11
+  will: 8
+  acrobatics: 11
+  athletics: 14
+speedFeet: 0
+speeds:
+  swim: 35
+maximumHitPoints: 75
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 120
+- kind: wavesense
+  acuity: precise
+  rangeFeet: 30
+strikes:
+- key: bite
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 5
+  riders:
+  - giant-fangtooth-deep-puncture
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: giant-fangtooth-sunless-sight
+- kind: action
+  value: giant-fangtooth-deep-puncture
+- kind: action
+  value: giant-fangtooth-constrict
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Fangtooth
+  slug: giant-fangtooth
+  description: |-
+    **Constrict** [one-action] 2d8 piercing, DC 21

@@ -1,0 +1,95 @@
+# generated
+# Howl of the Wild p. 146. Printed statistics; what no member carries is in the description as the printed line.
+id: rift-chameleon
+level: 3
+size: small
+traits:
+- uncommon
+- beast
+- ethereal
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -2
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 9
+  armorClass: 19
+  fortitude: 10
+  reflex: 9
+  will: 8
+  athletics: 9
+  stealth: 10
+  survival: 8
+speedFeet: 25
+speeds:
+  climb: 20
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+strikes:
+- key: jaws
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 4
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: tail
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+- key: tongue
+  attackModifier: 11
+  reachFeet: 10
+  riders:
+  - rift-chameleon-tongue-pull
+grants:
+- kind: feature
+  value: rift-chameleon-ethereal-camouflage
+- kind: feature
+  value: rift-chameleon-extradimensional-gullet
+- kind: action
+  value: rift-chameleon-flickering-dash
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 12
+        flat: 2
+- kind: action
+  value: rift-chameleon-tongue-pull
+- kind: feature
+  value: all-around-vision
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Rift Chameleon
+  slug: rift-chameleon
+  description: |-
+    **Languages** can’t speak any language
+
+    **Skills** Stealth +10 (+13 to Hide)
+
+    **Swallow Whole** [one-action] Large, 1d12+2 bludgeoning, Rupture 10

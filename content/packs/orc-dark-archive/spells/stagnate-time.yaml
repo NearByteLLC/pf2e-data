@@ -1,0 +1,37 @@
+# Dark Archive p. 182. Carried for spell lists, builds, and its stat-block text: the cast reports `stagnate-time` to the
+# host, which runs the spell.
+id: stagnate-time
+rank: 5
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 20
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: stagnate-time
+presentation:
+  name: Stagnate Time
+  slug: stagnate-time
+  description: |-
+    You examine the time stream in a particular area, then proceed to stick a few metaphorical pins into it, thickening and slowing down the flow of time until it rumbles along like a river of molasses. Any creature that begins its turn in the area must attempt a Will save.
+
+    **Success** The creature is unaffected.
+
+    **Failure** The creature is slowed 1 this turn.
+
+    **Critical Failure** The creature is slowed 2 this turn.

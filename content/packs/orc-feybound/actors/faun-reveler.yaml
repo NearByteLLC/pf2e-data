@@ -1,0 +1,124 @@
+# generated
+# Feybound p. 102. Printed statistics; what no member carries is in the description as the printed line.
+id: faun-reveler
+level: 0
+traits:
+- fey
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 0
+  intelligence: 0
+  wisdom: -1
+  charisma: 3
+statistics:
+  perception: 6
+  armorClass: 15
+  fortitude: 7
+  reflex: 9
+  will: 2
+  acrobatics: 5
+  athletics: 5
+  diplomacy: 6
+  performance: 6
+speedFeet: 30
+maximumHitPoints: 15
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: horns
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 2
+  riders:
+  - packId: orc-monster-core
+    id: push
+- key: sling
+  weapon: sling
+  attackModifier: 5
+  damageModifier: 1
+grants:
+- kind: action
+  value: faun-reveler-invigorating-melody
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+spellcasting:
+- key: occult-prepared
+  tradition: occult
+  type: prepared
+  dc: 16
+  attack: 8
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core-2
+      id: haunting-hymn
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: summon-instrument
+    rank: 0
+presentation:
+  name: Faun Reveler
+  slug: faun-reveler
+  description: |-
+    **Items** aulos (handheld musical instrument), cornucopia (1 ration of foraged greens)

@@ -1,0 +1,42 @@
+# Dark Archive p. 143. Carried for spell lists, builds, and its stat-block text: the cast reports `isolation` to the
+# host, which runs the spell.
+id: isolation
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- rare
+- cleric
+- concentrate
+- illusion
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: rounds
+  amount: 3
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: isolation
+presentation:
+  name: Isolation
+  slug: isolation
+  description: |-
+    **Domain** darkness (apocryphal)
+
+    You summon a tangible manifestation of loneliness to cloak the target from view as surely as if it were wreathed in darkness. The target attempts a Will saving throw.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target becomes invisible, but only to its allies. Any creature not allied with the target can see it normally. Effects such as *see the unseen* enable an ally to see the target. The target’s allies still know the target is present and can still see all the effects of the target’s actions.
+
+    **Failure** As success, except the target also becomes inaudible to its allies and imperceptible to them through any other senses.

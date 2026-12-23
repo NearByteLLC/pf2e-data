@@ -1,0 +1,47 @@
+# Howl of the Wild p. 18. The listed martial weapons count as simple.
+id: athamaru-weapon-familiarity
+level: 1
+traits:
+- athamaru
+prerequisites:
+- kind: trait
+  trait: athamaru
+grants:
+- kind: weaponAsCategory
+  value: heavy-crossbow
+  as: simple
+- kind: weaponAsCategory
+  value: longspear
+  as: simple
+- kind: weaponAsCategory
+  value: spear
+  as: simple
+- kind: weaponAsCategory
+  value: trident
+  as: simple
+- kind: criticalSpecialization
+  value: athamaru-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeLabel
+      is: athamaru
+    - kind: strikeWeapon
+      is: heavy-crossbow
+    - kind: strikeWeapon
+      is: longspear
+    - kind: strikeWeapon
+      is: spear
+    - kind: strikeWeapon
+      is: trident
+category: ancestry
+presentation:
+  name: Athamaru Weapon Familiarity
+  slug: athamaru-weapon-familiarity
+  description: |-
+    You wield weapons designed to work underwater with ease. You have familiarity with weapons with the athamaru trait and with crossbows, heavy crossbows, longspears, spears, and tridents—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons.
+
+    At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.

@@ -1,0 +1,122 @@
+# generated
+# Feybound p. 163. Printed statistics; what no member carries is in the description as the printed line.
+id: svartalfar-first-blade
+level: 12
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 3
+  dexterity: 7
+  constitution: 2
+  intelligence: 4
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 22
+  armorClass: 32
+  fortitude: 19
+  reflex: 26
+  will: 21
+  acrobatics: 24
+  athletics: 22
+  deception: 22
+  intimidation: 22
+  society: 20
+  stealth: 28
+  thievery: 24
+speedFeet: 25
+maximumHitPoints: 220
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: shadow-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: rapier
+  attackModifier: 26
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  - magical
+- key: crossbow
+  attackModifier: 26
+  rangeIncrementFeet: 120
+  reload: 1
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+grants:
+- kind: action
+  value: svartalfar-first-blade-deadly-blade
+- kind: action
+  value: svartalfar-first-blade-quick-draw
+- kind: action
+  value: svartalfar-killer-shadow-step
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 32
+  attack: 24
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: gouging-claw
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+presentation:
+  name: Svartalfar First Blade
+  slug: svartalfar-first-blade
+  description: |-
+    **Items** +1 striking crossbow with 20 bolts, +1 studded leather armor, +1 striking rapier
+
+    **Ranged** [one-action] *crossbow* +26 (magical, range increment 120 feet, reload 1), **Damage** 3d8+8 piercing
+
+    **Arcane Innate Spells** *invisibility* (self only); *invisibility* (self only)

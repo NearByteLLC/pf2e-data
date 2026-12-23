@@ -1,0 +1,29 @@
+# Feybound p. 71. One primal cantrip as an at-will innate spell, heightened like any cantrip. Not declared: that the
+# cantrip must deal damage.
+id: gremlin-cantrips
+level: 1
+traits:
+- gremlin
+prerequisites:
+- kind: trait
+  trait: gremlin
+- kind: not
+  requirement:
+    kind: heritage
+    heritage: mitflit-gremlin
+choices:
+- name: gremlinCantripsCantrip
+  kind: spell
+  spellList:
+    tradition: primal
+    cantripOnly: true
+innateSpells:
+- choice: gremlinCantripsCantrip
+  tradition: primal
+  uses: atWill
+category: ancestry
+presentation:
+  name: Gremlin Cantrips
+  slug: gremlin-cantrips
+  description: |-
+    Many gremlins know a little magic—just enough to get themselves into trouble. Choose one common cantrip from the primal spell list that deals damage. You can cast this spell as a primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.

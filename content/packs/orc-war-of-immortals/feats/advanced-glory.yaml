@@ -1,0 +1,26 @@
+# War of Immortals p. 57. Grants an exemplar feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-glory
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-glory
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - exemplar
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Glory
+  slug: advanced-glory
+  description: |-
+    You gain an exemplar feat. For the purpose of meeting its prerequisites, your exemplar level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another exemplar feat.

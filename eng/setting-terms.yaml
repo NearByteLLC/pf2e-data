@@ -27,6 +27,8 @@ slots:
   sources:
   - book: Player Core
     pages: [280]
+  - book: Treasure Vault
+    pages: [27, 66]
 - slot: fey-plane
   kind: plane
   fallback: the fey realm
@@ -37,6 +39,12 @@ slots:
     pages: [51, 52, 53]
   - book: Player Core 2
     pages: [53]
+  - book: Treasure Vault
+    pages: [67, 75]
+  - book: Dark Archive
+    pages: [56]
+  - book: Feybound
+    pages: [26, 45, 58, 73, 77, 78, 82, 85, 86, 87, 88, 89]
   - book: Impossible Magic
     pages: [75, 138, 193]
 - slot: shadow-plane
@@ -51,6 +59,8 @@ slots:
     pages: [270]
   - book: GM Core
     pages: [295]
+  - book: Treasure Vault
+    pages: [112]
   - book: Impossible Magic
     pages: [193]
 - slot: realm-of-the-dead
@@ -76,7 +86,7 @@ slots:
   fallback: the plane of vitality
   terms:
   - Creation’s Forge
-  - "Creation's Forge"
+  - Creation's Forge
   - Forge of Creation
   sources:
   - book: Player Core
@@ -110,7 +120,7 @@ slots:
   fallback: an orc hold
   terms:
   - Death’s Head
-  - "Death's Head"
+  - Death's Head
   sources:
   - book: Player Core
     pages: [72]
@@ -140,18 +150,24 @@ slots:
     pages: [89]
   - book: Monster Core
     pages: [13, 63, 73, 84, 85, 90]
+  - book: Treasure Vault
+    pages: [18]
   - book: Impossible Magic
     pages: [70]
 - slot: giant-language
   kind: language
   fallback: the language of giants
-  terms:
+  unscannedTerms:
   - Jotun
   sources:
   - book: Player Core
     pages: [89]
   - book: Monster Core
     pages: [38, 70, 71, 121, 124, 125]
+  - book: Battlecry!
+    pages: [11]
+  - book: Treasure Vault
+    pages: [113, 152]
 - slot: wood-elemental-language
   kind: language
   fallback: the language of wood elementals
@@ -270,6 +286,8 @@ slots:
     pages: [274]
   - book: NPC Core
     pages: [93, 119]
+  - book: Treasure Vault
+    pages: [132]
   - book: Monster Core 2
     pages: [282]
   - book: Impossible Magic
@@ -328,6 +346,8 @@ slots:
   sources:
   - book: Monster Core
     pages: [262]
+  - book: War of Immortals
+    pages: [42, 66, 126, 130]
   - book: Impossible Magic
     pages: [164]
 - slot: death-deity
@@ -360,6 +380,8 @@ slots:
     pages: [253]
   - book: NPC Core
     pages: [32, 36]
+  - book: Treasure Vault
+    pages: [127, 135]
   - book: Impossible Magic
     pages: [192]
 - slot: self-perfection-deity
@@ -440,6 +462,8 @@ slots:
     pages: [241]
   - book: NPC Core
     pages: [34]
+  - book: Treasure Vault
+    pages: [127]
 - slot: fate-power
   kind: other
   fallback: a power of fate
@@ -448,6 +472,8 @@ slots:
   sources:
   - book: Monster Core
     pages: [241]
+  - book: Feybound
+    pages: [52]
 - slot: serpentfolk-deity
   kind: deity
   fallback: the deity of serpentfolk
@@ -481,6 +507,8 @@ slots:
   sources:
   - book: GM Core
     pages: [299, 300]
+  - book: Treasure Vault
+    pages: [88]
 - slot: art-deity
   kind: deity
   fallback: a deity of art
@@ -491,6 +519,8 @@ slots:
     pages: [299]
   - book: NPC Core
     pages: [33]
+  - book: Treasure Vault
+    pages: [127]
   - book: Impossible Magic
     pages: [214, 220]
 - slot: contract-devil-deity
@@ -504,6 +534,8 @@ slots:
     pages: [299]
   - book: NPC Core
     pages: [31]
+  - book: Treasure Vault
+    pages: [15, 18]
   - book: Impossible Magic
     pages: [188]
 - slot: honor-deity
@@ -514,6 +546,8 @@ slots:
   sources:
   - book: NPC Core
     pages: [29, 36]
+  - book: Treasure Vault
+    pages: [14]
 - slot: pain-deity
   kind: deity
   fallback: a deity of pain
@@ -530,6 +564,8 @@ slots:
   sources:
   - book: NPC Core
     pages: [156]
+  - book: Treasure Vault
+    pages: [90]
   - book: Monster Core 2
     pages: [282]
   - book: Impossible Magic
@@ -550,6 +586,8 @@ slots:
   sources:
   - book: NPC Core
     pages: [58]
+  - book: Treasure Vault
+    pages: [113]
 - slot: distant-continent-language
   kind: language
   fallback: the language of a distant continent
@@ -575,6 +613,8 @@ slots:
   sources:
   - book: NPC Core
     pages: [93]
+  - book: Treasure Vault
+    pages: [10]
 - slot: fortune-cards
   kind: other
   fallback: fortune-telling cards
@@ -583,6 +623,515 @@ slots:
   sources:
   - book: NPC Core
     pages: [96]
+  - book: Treasure Vault
+    pages: [112]
+- slot: sword-school
+  kind: organization
+  fallback: a school of duelists
+  terms:
+  - Aldori
+  sources:
+  - book: Battlecry!
+    pages: [54, 55]
+- slot: sword-school-region
+  kind: region
+  fallback: the home region of a school of duelists
+  terms:
+  - Broken Lands
+  sources:
+  - book: Battlecry!
+    pages: [54]
+- slot: choir-order
+  kind: organization
+  fallback: an order of singing warriors
+  terms:
+  - Iridian Choir
+  - Iridian Choirmaster
+  - Iridian
+  sources:
+  - book: Battlecry!
+    pages: [62, 63]
+- slot: ancient-automaton
+  kind: other
+  fallback: an ancient automaton
+  terms:
+  - Jassim
+  - Jassim the Wanderer
+  sources:
+  - book: Battlecry!
+    pages: [88]
+- slot: artificer-empire
+  kind: people
+  fallback: the people of an ancient empire of artificers
+  terms:
+  - Jistka
+  - Jistka Imperium
+  sources:
+  - book: Battlecry!
+    pages: [88, 103, 128]
+- slot: gunsmith-city
+  kind: settlement
+  fallback: a city of gunsmiths
+  terms:
+  - Alkenstar
+  sources:
+  - book: Battlecry!
+    pages: [106, 120]
+- slot: war-deity
+  kind: deity
+  fallback: a deity of war
+  terms:
+  - Gorum
+  - Lord in Iron
+  sources:
+  - book: Battlecry!
+    pages: [125]
+  - book: Impossible Magic
+    pages: [171]
+- slot: orc-hold-region
+  kind: region
+  fallback: a land of orc holds
+  terms:
+  - Belkzen
+  sources:
+  - book: Battlecry!
+    pages: [107, 126]
+- slot: legendary-general
+  kind: other
+  fallback: a legendary general
+  terms:
+  - Draddeth
+  sources:
+  - book: Battlecry!
+    pages: [127]
+- slot: general-nation
+  kind: region
+  fallback: the nation of a legendary general
+  terms:
+  - Molthune
+  - Molthuni
+  sources:
+  - book: Battlecry!
+    pages: [127]
+- slot: undead-fighting-order
+  kind: organization
+  fallback: an order of knights that fights the undead
+  terms:
+  - Knights of Lastwall
+  sources:
+  - book: Battlecry!
+    pages: [129, 130, 131]
+- slot: liberation-order
+  kind: organization
+  fallback: an order of knights that fights for liberty
+  terms:
+  - Eagle Knights
+  - Eagle Knight
+  sources:
+  - book: Battlecry!
+    pages: [130]
+- slot: vengeance-deity
+  kind: deity
+  fallback: a deity of vengeance
+  terms:
+  - Ragathiel
+  sources:
+  - book: Battlecry!
+    pages: [130]
+- slot: northern-raider-people
+  kind: people
+  fallback: a people of northern raiders
+  terms:
+  - Ulfen
+  - Ulfens
+  sources:
+  - book: Battlecry!
+    pages: [131]
+- slot: protean-plane
+  kind: plane
+  fallback: the plane of proteans
+  unscannedTerms:
+  - Maelstrom
+  sources:
+  - book: War of Immortals
+    pages: [53]
+  - book: Monster Core 2
+    pages: [261, 282]
+  - book: Impossible Magic
+    pages: [177]
+- slot: azata-plane
+  kind: plane
+  fallback: the plane of azatas
+  terms:
+  - Elysium
+  unscannedTerms:
+  - Elysian
+  sources:
+  - book: War of Immortals
+    pages: [117]
+  - book: Treasure Vault
+    pages: [89]
+  - book: Dark Archive
+    pages: [56]
+  - book: Monster Core 2
+    pages: [53, 282, 320]
+  - book: Impossible Magic
+    pages: [71]
+- slot: agathion-plane
+  kind: plane
+  fallback: the plane of agathions
+  terms:
+  - Nirvana
+  sources:
+  - book: War of Immortals
+    pages: [117]
+  - book: Monster Core 2
+    pages: [16, 17, 18, 19, 28, 282]
+  - book: Impossible Magic
+    pages: [71]
+- slot: drum-nation
+  kind: region
+  fallback: the nation that made the drum
+  terms:
+  - Hwanggot
+  sources:
+  - book: War of Immortals
+    pages: [150]
+- slot: fire-kaiju
+  kind: other
+  fallback: a kaiju of fire
+  terms:
+  - Mogaru
+  sources:
+  - book: War of Immortals
+    pages: [151]
+- slot: storm-kaiju
+  kind: other
+  fallback: a kaiju of storms
+  terms:
+  - Agyra
+  sources:
+  - book: War of Immortals
+    pages: [151]
+- slot: hope-deity
+  kind: deity
+  fallback: a deity of hope
+  terms:
+  - Milani
+  sources:
+  - book: War of Immortals
+    pages: [151]
+- slot: magic-deity
+  kind: deity
+  fallback: a deity of magic
+  terms:
+  - Nethys
+  sources:
+  - book: War of Immortals
+    pages: [154]
+  - book: Treasure Vault
+    pages: [110]
+  - book: Impossible Magic
+    pages: [232]
+- slot: magic-deity-herald
+  kind: other
+  fallback: the herald of a deity of magic
+  terms:
+  - Arcanotheign
+  sources:
+  - book: War of Immortals
+    pages: [154]
+- slot: locust-demon-lord
+  kind: deity
+  fallback: a demon lord of locusts
+  terms:
+  - Deskari
+  sources:
+  - book: War of Immortals
+    pages: [155]
+- slot: destruction-colossus
+  kind: other
+  fallback: a colossus of destruction
+  terms:
+  - Oliphaunt of Jandelay
+  sources:
+  - book: War of Immortals
+    pages: [157]
+- slot: destruction-colossus-plane
+  kind: plane
+  fallback: the realm of a colossus of destruction
+  terms:
+  - Jandelay
+  sources:
+  - book: War of Immortals
+    pages: [157]
+- slot: time-plane
+  kind: plane
+  fallback: the plane of time
+  terms:
+  - Dimension of Time
+  sources:
+  - book: Battlecry!
+    pages: [135, 146]
+  - book: Monster Core 2
+    pages: [97, 193]
+- slot: dream-plane
+  kind: plane
+  fallback: the plane of dreams
+  terms:
+  - Dreamlands
+  sources:
+  - book: Battlecry!
+    pages: [142]
+  - book: Dark Archive
+    pages: [73]
+  - book: Monster Core 2
+    pages: [282]
+- slot: nightmare-land
+  kind: region
+  fallback: a land of nightmares
+  terms:
+  - Leng
+  sources:
+  - book: Battlecry!
+    pages: [144]
+  - book: Monster Core 2
+    pages: [96]
+- slot: unknown-watchmaker
+  kind: other
+  fallback: an unknown watchmaker
+  terms:
+  - Stethelos
+  sources:
+  - book: Battlecry!
+    pages: [146]
+- slot: desert-nation
+  kind: region
+  fallback: a desert nation
+  terms:
+  - Qadira
+  - Qadiran
+  sources:
+  - book: Battlecry!
+    pages: [189]
+- slot: infernal-city
+  kind: settlement
+  fallback: the city of devils
+  unscannedTerms:
+  - Dis
+  sources:
+  - book: Battlecry!
+    pages: [193]
+- slot: desert-empire-language
+  kind: language
+  fallback: the language of a desert empire
+  terms:
+  - Kelish
+  sources:
+  - book: Battlecry!
+    pages: [189]
+- slot: ancient-empire-language
+  kind: language
+  fallback: the language of an ancient empire
+  terms:
+  - Thassilonian
+  sources:
+  - book: Battlecry!
+    pages: [191]
+  - book: Monster Core 2
+    pages: [46]
+- slot: jungle-people-language
+  kind: language
+  fallback: the language of a jungle people
+  terms:
+  - Mwangi
+  sources:
+  - book: Battlecry!
+    pages: [175]
+  - book: Monster Core 2
+    pages: [273]
+- slot: secrets-deity
+  kind: deity
+  fallback: a deity of secrets
+  terms:
+  - Norgorber
+  sources:
+  - book: Howl of the Wild
+    pages: [86]
+  - book: Treasure Vault
+    pages: [18]
+- slot: wild-guardian
+  kind: other
+  fallback: a legendary guardian of nature
+  terms:
+  - Warden of the Wild
+  - Wardens of the Wild
+  sources:
+  - book: Howl of the Wild
+    pages: [87]
+- slot: old-empire
+  kind: region
+  fallback: an old empire
+  terms:
+  - Taldor
+  - Taldan
+  - Taldans
+  sources:
+  - book: Howl of the Wild
+    pages: [185]
+- slot: desert-kingdom-language
+  kind: language
+  fallback: the language of a desert kingdom
+  terms:
+  - Osiriani
+  sources:
+  - book: Howl of the Wild
+    pages: [171]
+- slot: telepathic-people-language
+  kind: language
+  fallback: the language of a telepathic people
+  terms:
+  - Lashunta
+  sources:
+  - book: Howl of the Wild
+    pages: [180]
+- slot: assassin-deity
+  kind: deity
+  fallback: a deity of assassins
+  terms:
+  - Achaekek
+  sources:
+  - book: Treasure Vault
+    pages: [66]
+- slot: murder-cult
+  kind: organization
+  fallback: a cult of murderers
+  terms:
+  - Skinsaw
+  sources:
+  - book: Treasure Vault
+    pages: [155]
+- slot: merchant-council
+  kind: organization
+  fallback: a ruling council of merchants
+  terms:
+  - Pactmaster
+  - Pactmasters
+  sources:
+  - book: Treasure Vault
+    pages: [153]
+- slot: merchant-nation
+  kind: region
+  fallback: a nation of merchants
+  terms:
+  - Katapesh
+  sources:
+  - book: Treasure Vault
+    pages: [153]
+- slot: liberation-network
+  kind: organization
+  fallback: a network that frees the enslaved
+  terms:
+  - Bellflower Network
+  unscannedTerms:
+  - Bellflower
+  sources:
+  - book: Treasure Vault
+    pages: [145]
+  - book: Dark Archive
+    pages: [82]
+- slot: seven-clans-language
+  kind: language
+  fallback: the language of a people of seven clans
+  terms:
+  - Shoanti
+  sources:
+  - book: Treasure Vault
+    pages: [123]
+- slot: moon-clan
+  kind: people
+  fallback: the Moon clan
+  terms:
+  - Lyrune-Quah
+  sources:
+  - book: Treasure Vault
+    pages: [123]
+- slot: axe-clan
+  kind: people
+  fallback: the Axe clan
+  terms:
+  - Shadde-Quah
+  sources:
+  - book: Treasure Vault
+    pages: [123]
+- slot: hawk-clan
+  kind: people
+  fallback: the Hawk clan
+  terms:
+  - Shriikirri-Quah
+  sources:
+  - book: Treasure Vault
+    pages: [123]
+- slot: spire-clan
+  kind: people
+  fallback: the Spire clan
+  terms:
+  - Shundar-Quah
+  sources:
+  - book: Treasure Vault
+    pages: [123]
+- slot: sun-clan
+  kind: people
+  fallback: the Sun clan
+  terms:
+  - Sklar-Quah
+  sources:
+  - book: Treasure Vault
+    pages: [123]
+- slot: skull-clan
+  kind: people
+  fallback: the Skull clan
+  terms:
+  - Skoan-Quah
+  sources:
+  - book: Treasure Vault
+    pages: [123]
+- slot: wind-clan
+  kind: people
+  fallback: the Wind clan
+  terms:
+  - Tamiir-Quah
+  sources:
+  - book: Treasure Vault
+    pages: [123]
+- slot: monster-studying-order
+  kind: organization
+  fallback: a secret order that studies the occult
+  terms:
+  - Esoteric Order of the Palatine Eye
+  unscannedTerms:
+  - Palatine Eye
+  sources:
+  - book: Dark Archive
+    pages: [82]
+- slot: underground-realm
+  kind: region
+  fallback: the realm deep underground
+  terms:
+  - Darklands
+  sources:
+  - book: Feybound
+    pages: [82, 83]
+  - book: Impossible Magic
+    pages: [176]
+- slot: stellar-fey-court
+  kind: organization
+  fallback: a fey court of the stars
+  terms:
+  - Starlit Crown
+  sources:
+  - book: Feybound
+    pages: [18, 89]
 - slot: northern-nomad-language
   kind: language
   fallback: the language of a people of northern nomads
@@ -591,14 +1140,6 @@ slots:
   sources:
   - book: Monster Core 2
     pages: [14]
-- slot: ancient-empire-language
-  kind: language
-  fallback: the language of an ancient empire
-  terms:
-  - Thassilonian
-  sources:
-  - book: Monster Core 2
-    pages: [46]
 - slot: ancient-empire
   kind: region
   fallback: an ancient empire
@@ -615,14 +1156,6 @@ slots:
   sources:
   - book: Monster Core 2
     pages: [159]
-- slot: jungle-region-language
-  kind: language
-  fallback: the language of a jungle region
-  terms:
-  - Mwangi
-  sources:
-  - book: Monster Core 2
-    pages: [273]
 - slot: artificer-empire-language
   kind: language
   fallback: the language of an empire of artificers
@@ -641,45 +1174,6 @@ slots:
     pages: [282, 367]
   - book: Impossible Magic
     pages: [130, 138]
-- slot: azata-plane
-  kind: plane
-  fallback: the plane of azatas
-  unscannedTerms:
-  - Elysium
-  - Elysian
-  sources:
-  - book: Monster Core 2
-    pages: [53, 282, 320]
-  - book: Impossible Magic
-    pages: [71]
-- slot: agathion-plane
-  kind: plane
-  fallback: the plane of agathions
-  unscannedTerms:
-  - Nirvana
-  sources:
-  - book: Monster Core 2
-    pages: [16, 17, 18, 19, 28, 282]
-  - book: Impossible Magic
-    pages: [71]
-- slot: protean-plane
-  kind: plane
-  fallback: the plane of proteans
-  unscannedTerms:
-  - Maelstrom
-  sources:
-  - book: Monster Core 2
-    pages: [261, 282]
-  - book: Impossible Magic
-    pages: [177]
-- slot: dream-plane
-  kind: plane
-  fallback: the plane of dreams
-  terms:
-  - Dreamlands
-  sources:
-  - book: Monster Core 2
-    pages: [282]
 - slot: prison-plane
   kind: plane
   fallback: a prison plane
@@ -690,22 +1184,6 @@ slots:
     pages: [282]
   - book: Impossible Magic
     pages: [61]
-- slot: time-plane
-  kind: plane
-  fallback: the plane of time
-  unscannedTerms:
-  - Dimension of Time
-  sources:
-  - book: Monster Core 2
-    pages: [97, 193]
-- slot: forbidden-plateau
-  kind: region
-  fallback: a forbidden plateau
-  terms:
-  - Leng
-  sources:
-  - book: Monster Core 2
-    pages: [96]
 - slot: paths-of-the-dead
   kind: region
   fallback: the paths of the dead
@@ -780,22 +1258,6 @@ slots:
   sources:
   - book: Impossible Magic
     pages: [167]
-- slot: war-deity
-  kind: deity
-  fallback: a deity of war
-  terms:
-  - Gorum
-  sources:
-  - book: Impossible Magic
-    pages: [171]
-- slot: underground-realm
-  kind: region
-  fallback: the realm deep underground
-  terms:
-  - Darklands
-  sources:
-  - book: Impossible Magic
-    pages: [176]
 - slot: nature-deity
   kind: deity
   fallback: a deity of nature
@@ -820,14 +1282,6 @@ slots:
   sources:
   - book: Impossible Magic
     pages: [229]
-- slot: magic-deity
-  kind: deity
-  fallback: a deity of magic
-  terms:
-  - Nethys
-  sources:
-  - book: Impossible Magic
-    pages: [232]
 - slot: dream-realm
   kind: plane
   fallback: the realm of dreams

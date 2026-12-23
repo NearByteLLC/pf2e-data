@@ -1,0 +1,23 @@
+# Battlecry! p. 54. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action is
+# not declared. Not declared: Organization slot `sword-school` stands for a name the printed text gives
+# (eng/setting-terms.yaml).
+id: sword-school-riposte
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: sword-school-parry
+category: archetype
+presentation:
+  name: '{{slot:swordSchool.adjective}} Riposte'
+  slug: sword-school-riposte
+  slots:
+    swordSchool:
+      id: sword-school
+  description: |-
+    **Trigger** An opponent within your reach critically fails a Strike against you.
+
+    **Requirements** You are using a {{slot:swordSchool.adjective}} dueling sword to parry.
+
+    You riposte with your {{slot:swordSchool.adjective}} dueling sword when your enemy leaves an opening. Make a melee Strike against or attempt to Disarm the triggering opponent using your {{slot:swordSchool.adjective}} dueling sword.

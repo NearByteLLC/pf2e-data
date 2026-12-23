@@ -1,0 +1,43 @@
+# generated
+# Treasure Vault p. 67. Blue Dragonfly Poison: its saving throw, DC, onset, maximum duration, and stages, with the
+# damage and conditions each stage applies.
+# Not declared: in the affliction, in stage 3, “confused 1”.
+id: blue-dragonfly-poison-affliction
+level: 3
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 17
+onset:
+  kind: minutes
+  amount: 10
+maximumDuration:
+  kind: minutes
+  amount: 30
+stages:
+- effects:
+  - kind: applyCondition
+    condition: dazzled
+  duration:
+    kind: minutes
+    amount: 10
+- effects:
+  - kind: applyCondition
+    condition: dazzled
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+  duration:
+    kind: minutes
+    amount: 10
+- effects:
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+  duration:
+    kind: minutes
+    amount: 1
+presentation:
+  name: Blue Dragonfly Poison
+  slug: blue-dragonfly-poison-affliction

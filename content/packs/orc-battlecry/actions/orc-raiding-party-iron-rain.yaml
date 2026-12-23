@@ -1,0 +1,26 @@
+# generated
+# Battlecry! p. 187. Orc Raiding Party: the area at full strength, the damage, and the basic save are declared; the smaller area once
+# the troop has lost segments is left to the host.
+id: orc-raiding-party-iron-rain
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: burst
+  sizeFeet: 10
+rangeFeet: 30
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 19
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 3
+      sides: 6
+presentation:
+  name: Iron Rain
+  slug: orc-raiding-party-iron-rain
+  description: |-
+    The orc raiders launch a multitude of javelins at foes in a deadly volley. This volley is a 10-foot burst within 30 feet that deals 3d6 piercing damage with a DC 19 basic Reflex save. When the orc raiding party is reduced to 2 or fewer segments, this area decreases to a 5-foot burst.

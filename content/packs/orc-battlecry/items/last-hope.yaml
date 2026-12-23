@@ -1,0 +1,56 @@
+# generated
+# Battlecry! p. 129. A specific magic weapon, level 16: longsword, with the base item's profile and its runes
+# (weapon-potency-2, greater-striking, vitalizing).
+# A power of the setting is dropped (Battlecry! p. 129). Organization slot `undead-fighting-order` stands for a name the
+# printed text gives (eng/setting-terms.yaml).
+# Not declared: the Comes the Dawn activation and the effects its text describes, which are carried as text.
+id: last-hope
+category: weapon
+level: 16
+price:
+  gold: 10000
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-2
+  - greater-striking
+  - vitalizing
+traits:
+- versatile:
+  - piercing
+labels:
+- uncommon
+- magical
+access:
+- slot:
+    id: undead-fighting-order
+  tie: member
+undeclaredActivations: 1
+presentation:
+  name: Last Hope
+  slug: last-hope
+  slots:
+    undeadFightingOrder:
+      id: undead-fighting-order
+  description: |-
+    **Access** A character who is a member of {{slot:undeadFightingOrder}} has access to this weapon.
+
+    These *+2 greater striking vitalizing longswords* are granted as special commendations to members of {{slot:undeadFightingOrder}} who perform acts of exceptional heroism.
+
+    **Activate—Comes the Dawn** [reaction] (concentrate, divine, healing, vitality) **Frequency** once per day; **Trigger** You regain Hit Points from a magical effect; **Effect** You release a wave of vital energy in a 30-foot emanation. For every 10 Hit Points you are healed, you restore 1d10 Hit Points to all other living creatures and deal that amount of vitality damage to all undead creatures in the area, with a DC 37 basic Fortitude save.

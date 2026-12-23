@@ -1,0 +1,147 @@
+# generated
+# Howl of the Wild p. 203. Printed statistics; what no member carries is in the description as the printed line.
+id: warden-of-caverns-and-burrows
+level: 22
+size: gargantuan
+traits:
+- unique
+- beast
+- earth
+attributes:
+  strength: 12
+  dexterity: 8
+  constitution: 10
+  intelligence: 6
+  wisdom: 8
+  charisma: 9
+statistics:
+  perception: 36
+  armorClass: 45
+  fortitude: 39
+  reflex: 36
+  will: 33
+  athletics: 42
+  intimidation: 37
+  stealth: 37
+  lore:
+  - subject: Subterranean
+    value: 35
+speedFeet: 40
+speeds:
+  burrow: 40
+maximumHitPoints: 500
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - adamantine
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+- type: sonic
+  value: 20
+weaknesses:
+- type: cold
+  value: 20
+strikes:
+- key: horned-crown
+  attackModifier: 41
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 22
+  traits:
+  - magical
+- key: mandible
+  attackModifier: 41
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 22
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: chirp
+  attackModifier: 33
+  rangeIncrementFeet: 60
+  damage:
+    count: 4
+    sides: 10
+  damageType: sonic
+  damageModifier: 18
+  traits:
+  - magical
+- key: magma-jet
+  attackModifier: 33
+  rangeIncrementFeet: 60
+  damage:
+    count: 4
+    sides: 8
+  damageType: fire
+  damageModifier: 13
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+    persistent: true
+  traits:
+  - magical
+  riders:
+  - warden-of-caverns-and-burrows-obsidian-cage
+grants:
+- kind: feature
+  value: voice-of-nature
+- kind: feature
+  value: wardens-crown
+- kind: action
+  value: warden-of-caverns-and-burrows-magmatic-reflex
+- kind: action
+  value: warden-of-caverns-and-burrows-bury-beneath-stone
+- kind: feature
+  value: warden-of-caverns-and-burrows-called-to-depths
+- kind: action
+  value: warden-of-caverns-and-burrows-erupting-jump
+- kind: action
+  value: warden-of-caverns-and-burrows-obsidian-cage
+- kind: action
+  value: warden-of-caverns-and-burrows-vibratory-excavation
+- kind: feature
+  value: warden-of-caverns-and-burrows-wall-cling
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Warden of Caverns and Burrows
+  slug: warden-of-caverns-and-burrows
+  description: |-
+    **Languages** voice of nature
+
+    **Skills** Athletics +42 (+45 to High Jump or Long Jump)
+
+    **Saves** +1 to all saves vs. primal
+
+    **Ranged** [one-action] chirp +33 (magical, range 60 feet), **Damage** 4d10+18 sonic
+
+    **Ranged** [one-action] magma jet +33 (magical, range increment 60 feet), **Damage** 4d8+13 fire plus 2d6 persistent fire plus Obsidian Cage

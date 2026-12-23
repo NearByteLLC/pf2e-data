@@ -1,0 +1,79 @@
+# generated
+# Feybound p. 120. Printed statistics; what no member carries is in the description as the printed line.
+id: huldra
+level: 4
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 13
+  armorClass: 20
+  fortitude: 9
+  reflex: 14
+  will: 11
+  athletics: 11
+  deception: 13
+  diplomacy: 13
+  intimidation: 11
+  nature: 10
+speedFeet: 30
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+weaknesses:
+- type: fire
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+regeneration:
+  amount: 5
+  deactivatedBy:
+  - acid
+  - fire
+strikes:
+- key: fist
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+- key: tail
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  traits:
+  - agile
+  - backswing
+  riders:
+  - huldra-befuddling-lash
+grants:
+- kind: action
+  value: huldra-befuddling-lash
+- kind: action
+  value: huldra-manipulate-luck
+presentation:
+  name: Huldra
+  slug: huldra
+  description: |-
+    **Skills** Deception +13 (+17 to Impersonate a human version of themself)

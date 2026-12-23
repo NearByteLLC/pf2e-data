@@ -1,0 +1,58 @@
+# generated
+# Howl of the Wild p. 104. A specific magic weapon, level 11: sling, with the base item's profile and its runes
+# (weapon-potency-2, striking).
+# Not declared: the Bolstering Croak and Tongue Twister activations and the effects its text describes, which are
+# carried as text.
+id: whip-tongue-sling
+category: weapon
+level: 11
+price:
+  gold: 1250
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: sling
+  rangeIncrementFeet: 50
+  reload: 1
+  ammunition: slingBullet
+  criticalSpecialization:
+    group: sling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+  etchedRunes:
+  - weapon-potency-2
+  - striking
+traits:
+- propulsive
+labels:
+- uncommon
+- magical
+undeclaredActivations: 2
+presentation:
+  name: Whip-Tongue Sling
+  slug: whip-tongue-sling
+  description: |-
+    This is a *+2 striking sling* made from the neck, jaw, and tongue of a mobogo to resemble its mouth. The tongue curls around each bullet, which is thrown with the snap of your wrist. Each throw causes a small croak to echo from the sling.
+
+    **Activate—Bolstering Croak** [two-actions] (auditory, concentrate, emotion, manipulate, mental) **Frequency** once per day; **Effect** You raise your sling and work the handle to mimic a mobogo’s croaking song. Allies within 25 feet gain a +1 status bonus to saves against fear effects for 1 round. You can Sustain this for up to 4 rounds. During this time, you can’t use the sling to Strike or activate its Tongue Twister ability. After using Bolstering Croak, you can recharge it once per day by feeding the sling a number of gallons of water equal to double the number of rounds for which the Bolstering Croak was active. For example, if you activated but didn’t sustain Bolstering Croak, you would require 2 gallons of water to recharge it. If you activated Bolstering Cloak and then Sustained for 1 round, you would require 4 gallons of water.
+
+    **Activate—Tongue Twister** [two-actions] (manipulate) **Requirements** The sling isn’t loaded; **Effect** You fully unfurl the sling’s tongue to grab hold of a creature within 20 feet, and attempt to move them. Attempt an Athletics check against the creature’s Fortitude DC. On a success, you can move the creature up to 15 feet into any space within 20 feet of you. If you target a willing ally with this ability, you automatically succeed at the Athletics check.
+
+    **Craft Requirements** The initial raw materials must include the throat, tongue, and skin from a mobogo.

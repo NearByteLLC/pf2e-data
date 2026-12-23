@@ -1,0 +1,31 @@
+# Feybound p. 67. An at-will innate spell, and one innate spell once per day. The spell is chosen when the feat is
+# taken, where the printed feat lets it be chosen at each casting. Not declared: the third spell of that choice, which
+# is printed in a book no pack carries.
+id: neighborly-graces
+level: 17
+traits:
+- faun
+prerequisites:
+- kind: trait
+  trait: faun
+choices:
+- name: neighborlyGracesSpell
+  kind: spell
+  options:
+  - speak-with-plants
+  - speak-with-stones
+innateSpells:
+- spell: speak-with-animals
+  tradition: occult
+  uses: atWill
+- choice: neighborlyGracesSpell
+  tradition: occult
+  uses: 1
+category: ancestry
+presentation:
+  name: Neighborly Graces
+  slug: neighborly-graces
+  description: |-
+    Your ability to talk with the world around you is more than just sympathetic feeling; you can have full conversations among the flowers, rocks, and birds. While you’re often expected to serve as a mediator between the river and the waterfall, you might take that role seriously, or you might shirk it. You can cast *speak with animals* as an occult innate spell at will.
+
+    In addition, once per day, you can cast *speak with plants,* *speak with stones*, or *speak with water* as an occult innate spell. You choose which spell you cast each time you use this ability.

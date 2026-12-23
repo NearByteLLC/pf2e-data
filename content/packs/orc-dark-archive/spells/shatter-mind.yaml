@@ -1,0 +1,33 @@
+# Dark Archive p. 21. Carried for spell lists, builds, and its stat-block text: the cast reports `shatter-mind` to the
+# host, which runs the spell.
+id: shatter-mind
+rank: 1
+cantrip: true
+traits:
+- uncommon
+- cantrip
+- concentrate
+- manipulate
+- mental
+- psychic
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: cone
+  sizeFeet: 15
+defense:
+  kind: will
+  basic: true
+effects:
+- kind: reportInformation
+  topic: shatter-mind
+presentation:
+  name: Shatter Mind
+  slug: shatter-mind
+  description: |-
+    You telepathically assail the minds of your foes. You deal 3d4 mental damage to all enemies in the area, with a basic Will save.
+
+    **Heightened (+1)** The damage increases by 1d4.
+
+    **Amp** You increase the area of the spell to a 30-foot cone or 60-foot cone, and the damage dice for the spell change to d10s. Creatures that fail are stupefied 1 until the start of your next turn (or stupefied 2 on a critical failure).

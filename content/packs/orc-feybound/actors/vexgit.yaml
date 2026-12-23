@@ -1,0 +1,103 @@
+# generated
+# Feybound p. 114. Printed statistics; what no member carries is in the description as the printed line.
+id: vexgit
+level: 1
+size: tiny
+traits:
+- fey
+- gremlin
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 15
+  fortitude: 5
+  reflex: 9
+  will: 6
+  acrobatics: 7
+  athletics: 6
+  crafting: 6
+  nature: 6
+  stealth: 5
+  thievery: 7
+speedFeet: 20
+speeds:
+  climb: 20
+maximumHitPoints: 24
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+- settingSlot: underground-common-language
+startingItems:
+- key: maul
+  definition:
+    packId: orc-player-core
+    id: maul
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: maul
+  weapon: maul
+  attackModifier: 8
+  damageModifier: 1
+  riders:
+  - vexgit-destructive-smash
+- key: bite
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: vexgit-clacking-exoskeleton
+- kind: action
+  value: vexgit-destructive-smash
+- kind: action
+  value: vexgit-gremlin-snare
+- kind: feature
+  value: vexgit-speedy-sabotage
+- kind: action
+  value: vexgit-touch-of-rust
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: alarm
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Vexgit
+  slug: vexgit
+  description: |-
+    **Skills** Crafting +6 (+8 to craft traps)
+
+    **Skills** Stealth +5 (see clacking exoskeleton)

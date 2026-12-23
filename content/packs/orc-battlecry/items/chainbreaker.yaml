@@ -1,0 +1,45 @@
+# generated
+# Battlecry! p. 126. A specific magic weapon, level 5: pick, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: the Liberating Strike activation and the effects its text describes, which are carried as text.
+id: chainbreaker
+category: weapon
+level: 5
+price:
+  gold: 150
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: pick
+  criticalSpecialization:
+    group: pick
+    effects:
+    - kind: damage
+      damageType: piercing
+      damage:
+        flat:
+          of: strikeDice
+          times: 2
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- fatal: d10
+labels:
+- uncommon
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Chainbreaker
+  slug: chainbreaker
+  description: |-
+    The head of this *+1 striking pick* is adorned with a detailed etching of an eagle with outstretched wings. When you use it to Strike an unattended object whose intended purpose is to restrain or confine, such as a pair of manacles or the bars of a prison cell, you ignore the first 5 points of the object’s Hardness.
+
+    **Activate—Liberating Strike** [two-actions] **Frequency** once per day; **Effect** You Strike a creature with the *chainbreaker*. If you hit and deal damage, one grabbed or restrained ally within 60 feet of the target can use a reaction to attempt to Escape.

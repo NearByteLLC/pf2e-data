@@ -1,0 +1,125 @@
+# generated
+# Feybound p. 148. Printed statistics; what no member carries is in the description as the printed line.
+id: selkie
+level: 5
+traits:
+- fey
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 3
+  intelligence: 2
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 15
+  armorClass: 21
+  fortitude: 10
+  reflex: 12
+  will: 15
+  acrobatics: 12
+  athletics: 13
+  deception: 10
+  diplomacy: 12
+  nature: 13
+  performance: 13
+speedFeet: 15
+speeds:
+  swim: 30
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+strikes:
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - finesse
+- key: dagger
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+  riders:
+  - selkie-edge-of-mourning
+- key: dagger-ranged
+  attackModifier: 14
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+  riders:
+  - selkie-edge-of-mourning
+grants:
+- kind: feature
+  value: selkie-deep-breath
+- kind: feature
+  value: selkie-sealskin-coat
+- kind: feature
+  value: selkie-seaborn-yearning
+- kind: action
+  value: selkie-change-shape
+- kind: action
+  value: selkie-edge-of-mourning
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  attack: 14
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: silence
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: water-breathing
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: haunting-hymn
+    rank: 0
+    uses: atWill
+presentation:
+  name: Selkie
+  slug: selkie
+  description: |-
+    **Languages** *sealskin coat*
+
+    **Items** sealbone dagger, sealskin coat (as hide armor)

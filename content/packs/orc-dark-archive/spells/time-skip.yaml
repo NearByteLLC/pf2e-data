@@ -1,0 +1,30 @@
+# Dark Archive p. 189. Carried for spell lists, builds, and its stat-block text: the cast reports `time-skip` to the
+# host, which runs the spell.
+id: time-skip
+rank: 3
+focus: true
+traditions:
+- divine
+traits:
+- uncommon
+- concentrate
+- oracle
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: time-skip
+presentation:
+  name: Time Skip
+  slug: time-skip
+  description: |-
+    **Targets** 1 willing creature other than yourself
+
+    You manipulate time around your ally, pushing them forward a few moments in time. The target is quickened on its next turn and can use the action only to Step, Stride, or Strike.
+
+    **Heightened (6th)** You can affect up to four willing creatures other than yourself within range.

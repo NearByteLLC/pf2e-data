@@ -1,0 +1,30 @@
+# Dark Archive p. 143. Carried for spell lists, builds, and its stat-block text: the cast reports `string-of-fate` to
+# the host, which runs the spell.
+id: string-of-fate
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- rare
+- cleric
+- fortune
+- manipulate
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 60
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: string-of-fate
+presentation:
+  name: String of Fate
+  slug: string-of-fate
+  description: |-
+    **Targets** you and 1 ally; **Duration** sustained up to 1 minute
+
+    **Domain** fate (apocryphal)
+
+    You bond yourself to a cherished friend, vowing to share their fate for good or for ill. Whenever an effect would require both you and the target to attempt a saving throw, if one of you succeeds at your saving throw and the other critically fails, you can choose to both fail instead. You and the ally must agree to fail; otherwise, use your normal save results instead.

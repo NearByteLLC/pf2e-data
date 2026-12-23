@@ -1,0 +1,387 @@
+# Howl of the Wild p. 95. An animal companion (large, offered from level 6), with its mature, nimble, savage, and
+# specialized advancements (Player Core p. 211). Not declared: the Support benefit, a flat check on concentrate actions;
+# the level it asks of its owner; the mount ability’s start at 8th level; the text-only benefits of the ambusher,
+# daredevil, tracker, and wrecker. A build cannot select it yet: the feats that grant a companion list Player Core’s
+# companions, and a list takes no additions from another pack.
+id: riding-tarantula-companion
+levelFrom: owner
+minion: true
+size: large
+traits:
+- animal
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 1
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: stealth
+  rank: trained
+speedFeet: 30
+speeds:
+  climb: 30
+hitPoints:
+  base: 4
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: fangs
+  attackAttribute: dexterity
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+  extraDamage:
+  - damage:
+      count: 1
+      sides: 4
+    damageType: poison
+- key: leg
+  attackAttribute: dexterity
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+advancement:
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: trained
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: proficiencyRank
+    statistic: survival
+    rank: trained
+  - kind: damageDice
+    strike: fangs
+    damage:
+      count: 2
+      sides: 6
+  - kind: damageDice
+    strike: leg
+    damage:
+      count: 2
+      sides: 4
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: hair-barrage
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: hair-barrage
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: extraDamage
+    strike: fangs
+    extraDamage:
+    - damage:
+        count: 2
+        sides: 4
+      damageType: poison
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: fangs
+    damage:
+      count: 3
+      sides: 6
+  - kind: damageDice
+    strike: leg
+    damage:
+      count: 3
+      sides: 4
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: extraDamage
+    strike: fangs
+    extraDamage:
+    - damage:
+        count: 2
+        sides: 4
+      damageType: poison
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: fangs
+    damage:
+      count: 3
+      sides: 6
+  - kind: damageDice
+    strike: leg
+    damage:
+      count: 3
+      sides: 4
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    mode: land
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+mountAbility: true
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Riding Tarantula
+  slug: riding-tarantula-companion
+  description: |-
+    Your companion is a massive hairy spider.
+
+    **Size** Large
+
+    **Melee** [one-action] fangs (finesse), **Damage** 1d6 piercing plus poison
+
+    **Melee** [one-action] leg (agile, finesse), **Damage** 1d4 piercing
+
+    **Str** +2, **Dex** +3, **Con** +1, **Int** –4, **Wis** +2, **Cha** +0
+
+    **Hit Points** 4
+
+    **Skill** Stealth
+
+    **Senses** darkvision
+
+    **Speed** 30 feet, climb 30 feet
+
+    **Special** mount at 8th level; your riding tarantula’s fangs attack deals an additional 1d4 poison damage or 2d4 poison damage if the riding tarantula is a specialized companion
+
+    **Support Benefit** Your riding tarantula flicks urticating hairs at your foe, disrupting their focus. Until the start of your next turn, if you hit and deal damage to a creature your riding tarantula threatens, the target must succeed at a DC 5 flat check whenever it takes a concentrate action or that action is lost.
+
+    **Advanced Maneuver** Hair Barrage

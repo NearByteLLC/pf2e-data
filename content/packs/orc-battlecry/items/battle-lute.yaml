@@ -1,0 +1,34 @@
+# Battlecry! p. 118. A base weapon from the weapons table. Not declared: the potency rune’s item bonus on Performance
+# checks.
+id: battle-lute
+category: weapon
+level: 0
+price:
+  gold: 7
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+traits:
+- shove
+- two-hand: d8
+labels:
+- uncommon
+presentation:
+  name: Battle Lute
+  slug: battle-lute
+  description: |-
+    This reinforced lute is suitable both for use as a handheld musical instrument and for bashing heads should a crowd turn sour. Its strings are finely braided wires that run along its sturdy metal neck. A battle lute adds its item bonus from weapon potency runes (if any) as an item bonus on Performance checks made while using it as an instrument.

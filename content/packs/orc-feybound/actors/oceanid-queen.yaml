@@ -1,0 +1,150 @@
+# generated
+# Feybound p. 136. Printed statistics; what no member carries is in the description as the printed line.
+id: oceanid-queen
+level: 17
+traits:
+- uncommon
+- amphibious
+- fey
+- nymph
+- water
+attributes:
+  strength: 5
+  dexterity: 8
+  constitution: 5
+  intelligence: 4
+  wisdom: 6
+  charisma: 9
+statistics:
+  perception: 30
+  armorClass: 39
+  fortitude: 31
+  reflex: 29
+  will: 27
+  acrobatics: 29
+  athletics: 31
+  diplomacy: 32
+  intimidation: 30
+  medicine: 28
+  nature: 30
+  survival: 30
+speedFeet: 25
+speeds:
+  swim: 80
+maximumHitPoints: 390
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: water-elemental-language
+immunities:
+- cold
+resistances:
+- type: acid
+  value: 15
+- type: fire
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: seaweed-whip
+  attackModifier: 33
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 15
+  traits:
+  - disarm
+  - finesse
+  - magical
+  - trip
+- key: water-spout
+  attackModifier: 33
+  rangeIncrementFeet: 50
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: oceanid-animal-empathy
+- kind: feature
+  value: oceanid-queen-tied-to-the-sea
+- kind: feature
+  value: oceanid-queen-nymphs-beauty
+- kind: feature
+  value: oceanid-queen-waveshaper
+- kind: action
+  value: summer-hora-queen-change-shape
+- kind: action
+  value: oceanid-queen-focus-beauty
+- kind: action
+  value: oceanid-queen-inspiration
+- kind: action
+  value: oceanid-queen-oceans-grasp
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 38
+  attack: 30
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: crashing-wave
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-torrent
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-torrent
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: water-breathing
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: 1
+presentation:
+  name: Oceanid Queen
+  slug: oceanid-queen
+  description: |-
+    **Skills** Athletics +31 (+33 to swim)
+
+    **Ranged** water spout +33 (magical, range 50 feet), **Damage** 4d6+10 bludgeoning
+
+    **Primal Innate Spells** *animal messenger* (sea life only)

@@ -1,0 +1,51 @@
+# generated
+# Treasure Vault p. 39. A specific magic weapon, level 8: arquebus, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: the effects its text describes, which are carried as text.
+id: mindlance
+category: weapon
+level: 8
+price:
+  gold: 500
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: firearm
+  rangeIncrementFeet: 150
+  reload: 1
+  ammunition: firearmRound
+  criticalSpecialization:
+    group: firearm
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- fatal: d12
+labels:
+- uncommon
+- arcane
+- mental
+presentation:
+  name: Mindlance
+  slug: mindlance
+  description: |-
+    This *+1 striking arquebus*  is used by caravan guards to nonlethally—though powerfully—deter large game and bandits. When fired, the spark gun deals mental damage and adds the nonlethal trait to the attack. Each *mindlance* also includes a reinforced stock that benefits from any fundamental runes on the firearm. When you critically succeed at an attack roll with a *mindlance*, the target becomes frightened 2 unless it succeeds at a DC 24 Will save.

@@ -1,0 +1,49 @@
+# generated
+# Battlecry! p. 128. A specific magic weapon, level 15: maul, with the base item's profile and its runes
+# (weapon-potency-2, greater-striking).
+# People slot `artificer-empire` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the effects its text describes, which are carried as text.
+id: ancient-colossus-crusher
+category: weapon
+level: 15
+price:
+  gold: 6250
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 12
+  damageType: bludgeoning
+  group: hammer
+  criticalSpecialization:
+    group: hammer
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+  etchedRunes:
+  - weapon-potency-2
+  - greater-striking
+traits:
+- shove
+labels:
+- rare
+- magical
+presentation:
+  name: '{{slot:artificerEmpire.adjective}} Colossus Crusher'
+  slug: ancient-colossus-crusher
+  slots:
+    artificerEmpire:
+      id: artificer-empire
+  description: |-
+    This *+2 greater striking maul* is a marvel of magical and mechanical engineering, designed thousands of years ago by the mages of {{slot:artificerEmpire}} for the express purpose of disabling any of their countless magical constructs and automatons that might turn against their creators. When you damage a construct with a Strike from the *{{slot:artificerEmpire.adjective}} colossus crusher*, you deal an additional 1d6 persistent force damage. Additionally, whenever you critically hit a construct with this weapon, the *{{slot:artificerEmpire.adjective}} colossus crusher* briefly disrupts the magical energy signature animating the construct; it must succeed a DC 35 Fortitude save or become stunned 1.

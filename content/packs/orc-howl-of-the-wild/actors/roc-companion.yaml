@@ -1,0 +1,375 @@
+# Howl of the Wild p. 95. An animal companion (uncommon, huge, offered from level 16), with its mature, nimble, savage,
+# and specialized advancements (Player Core p. 211). The Support benefit is declared. Not declared: the Grab of the
+# talon, and that the push is away from the roc; the level it asks of its owner; the text-only benefits of the ambusher,
+# daredevil, tracker, and wrecker. A build cannot select it yet: the feats that grant a companion list Player Core’s
+# companions, and a list takes no additions from another pack.
+id: roc-companion
+levelFrom: owner
+minion: true
+size: huge
+traits:
+- animal
+- uncommon
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 3
+  intelligence: -4
+  wisdom: 1
+  charisma: 0
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: intimidation
+  rank: trained
+speedFeet: 15
+speeds:
+  fly: 60
+hitPoints:
+  base: 8
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: beak
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+- key: talon
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - unarmed
+support:
+  range: reach
+  riders:
+  - kind: forcedMove
+    movement: push
+    distanceFeet: 5
+advancement:
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: trained
+  - kind: proficiencyRank
+    statistic: survival
+    rank: trained
+  - kind: damageDice
+    strike: beak
+    damage:
+      count: 2
+      sides: 10
+  - kind: damageDice
+    strike: talon
+    damage:
+      count: 2
+      sides: 8
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: snatch
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: snatch
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: beak
+    damage:
+      count: 3
+      sides: 10
+  - kind: damageDice
+    strike: talon
+    damage:
+      count: 3
+      sides: 8
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: beak
+    damage:
+      count: 3
+      sides: 10
+  - kind: damageDice
+    strike: talon
+    damage:
+      count: 3
+      sides: 8
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    modes:
+    - land
+    - fly
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+mountAbility: true
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Roc
+  slug: roc-companion
+  description: |-
+    Your companion is a younger example of the legendary bird of prey.
+
+    **Size** Huge
+
+    **Melee** [one-action] beak, **Damage** 1d10 piercing
+
+    **Melee** [one-action] talon (agile), **Damage** 1d8 slashing plus Grab
+
+    **Str** +3, **Dex** +1, **Con** +3, **Int** –4, **Wis** +1, **Cha** +0
+
+    **Hit Points** 8
+
+    **Skill** Intimidation
+
+    **Senses** low-light vision
+
+    **Speed** 15 feet, fly 60 feet
+
+    **Special** mount
+
+    **Support Benefit** Your roc beats its wings, creating a powerful downdraft. Until the start of your next turn, your Strikes that damage a creature that your roc threatens push the target 5 feet away from your roc.
+
+    **Advanced Maneuver** Snatch

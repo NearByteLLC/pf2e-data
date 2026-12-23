@@ -1,0 +1,17 @@
+# Battlecry! p. 39. The Perception increase is the class’s 7th-level row. Declares the additional reaction each turn,
+# for Intercept Attack and Shield Block. Not declared: its use on a reaction from a guardian feat (each is carried as
+# text) and the one gained when initiative is rolled.
+id: reaction-time
+level: 7
+traits:
+- guardian
+effects:
+- kind: grantReaction
+  uses:
+  - intercept-attack
+  - shield-block
+presentation:
+  name: Reaction Time
+  slug: reaction-time
+  description: |-
+    You’re always on the lookout for danger and can react to it in an instant. Your proficiency rank for Perception increases to expert. At the start of each of your turns, you gain an additional reaction that you can use only for reactions from guardian feats (including Shield Block). If you have the ever ready class feature, you also gain this additional reaction when you roll initiative for combat.

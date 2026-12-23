@@ -1,0 +1,43 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+id: sansetsukon
+category: weapon
+level: 0
+price:
+  gold: 2
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+traits:
+- backswing
+- disarm
+- parry
+labels:
+- uncommon
+- monk
+presentation:
+  name: Sansetsukon
+  slug: sansetsukon
+  description: |-
+    The sansetsukon, also known as a sanjiegun or three-section staff, is made up of three wooden staff segments, each about 14 inches in length. The staff sections are connected by short lengths of cord or chain, similar to nunchaku.

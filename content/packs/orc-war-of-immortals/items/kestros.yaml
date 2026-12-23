@@ -1,0 +1,46 @@
+# War of Immortals p. 147. A base weapon from the weapons table. Not declared: the concussive trait.
+id: kestros
+category: weapon
+level: 0
+price:
+  gold: 2
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: sling
+  rangeIncrementFeet: 40
+  reload: 1
+  ammunition: slingDart
+  criticalSpecialization:
+    group: sling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: stunned
+        value: 1
+traits:
+- propulsive
+labels:
+- uncommon
+- concussive
+presentation:
+  name: Kestros
+  slug: kestros
+  description: |-
+    **Concussive** When determining a creature’s resistance or immunity to damage from this weapon, use the weaker of the target’s resistance or immunity to piercing or bludgeoning. Resistance or immunity to all physical damage, or all damage, applies as normal.
+
+    The kestros is a type of sling that fires special ammunition with wing-shaped fins and a pointed end. The thongs of the sling are of uneven length, one shorter and one several inches longer, around an open loop to cradle the ammunition as the sling is spun.

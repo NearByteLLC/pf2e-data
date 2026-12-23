@@ -1,0 +1,203 @@
+# Battlecry! pp. 37-40.
+id: guardian
+traits:
+- guardian
+featTrait: guardian
+choices:
+- name: guardianSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 3
+    minimum: 3
+  applies: training
+hitPoints: 12
+keyAttribute:
+- strength
+proficiencies:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: expert
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: expert
+- statistic: athletics
+  rank: trained
+- statistic: classDc
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: martial
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: medium
+  rank: trained
+- armorCategory: heavy
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - guardians-armor
+  - guardian-shield-block
+  - taunt-feature
+  - guardians-techniques
+- level: 3
+  features:
+  - tough-to-kill
+- level: 5
+  features:
+  - unbreakable-expertise
+  - guardian-weapon-expertise
+- level: 7
+  features:
+  - reaction-time
+  - guardian-reflex-expertise
+- level: 9
+  features:
+  - guardian-battle-hardened
+  - guardian-expertise
+- level: 11
+  features:
+  - unbreakable-mastery
+  - guardian-weapon-specialization
+- level: 13
+  features:
+  - guardian-weapon-mastery
+- level: 15
+  features:
+  - unbreakable-legend
+- level: 17
+  features:
+  - guardian-greater-weapon-specialization
+  - unyielding-resolve
+- level: 19
+  features:
+  - guardian-mastery
+proficiencyIncreases:
+- level: 5
+  armorCategory: medium
+  rank: expert
+- level: 5
+  armorCategory: heavy
+  rank: expert
+- level: 5
+  weaponCategory: simple
+  rank: expert
+- level: 5
+  weaponCategory: martial
+  rank: expert
+- level: 5
+  weaponCategory: unarmed
+  rank: expert
+- level: 7
+  statistic: perception
+  rank: expert
+- level: 7
+  statistic: reflex
+  rank: expert
+- level: 9
+  statistic: fortitude
+  rank: master
+- level: 9
+  statistic: classDc
+  rank: expert
+- level: 11
+  armorCategory: medium
+  rank: master
+- level: 11
+  armorCategory: heavy
+  rank: master
+- level: 11
+  armorCategory: light
+  rank: expert
+- level: 11
+  armorCategory: unarmored
+  rank: expert
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 13
+  weaponCategory: martial
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 15
+  armorCategory: medium
+  rank: legendary
+- level: 15
+  armorCategory: heavy
+  rank: legendary
+- level: 15
+  armorCategory: light
+  rank: master
+- level: 15
+  armorCategory: unarmored
+  rank: master
+- level: 17
+  statistic: will
+  rank: master
+- level: 19
+  statistic: classDc
+  rank: master
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+presentation:
+  name: Guardian
+  slug: guardian

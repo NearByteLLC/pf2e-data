@@ -1,0 +1,59 @@
+# generated
+# Treasure Vault p. 44. An alchemical bomb, level 20: a martial thrown weapon with a range increment of 20 feet that
+# adds no Strength modifier to damage and is used up by the Strike. Its traits are carried as labels.
+# Not declared: what the bomb does beyond its attack bonus and damage, which is carried as text.
+id: greater-blightburn-bomb
+category: weapon
+level: 20
+price:
+  gold: 12000
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- uncommon
+- alchemical
+- bomb
+- consumable
+- disease
+- poison
+- splash
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 4
+    sides: 6
+  damageType: poison
+  group: bomb
+  rangeIncrementFeet: 20
+  extraDamage:
+  - damage:
+      count: 4
+      sides: 4
+    damageType: poison
+    persistent: true
+  - damage:
+      flat: 4
+    damageType: poison
+    category: splash
+    splashRadiusFeet: 5
+  damageAttribute: none
+  consumed: true
+  attackItemBonus: 3
+  criticalSpecialization:
+    group: bomb
+    effects:
+    - kind: widenSplash
+      radiusFeet: 10
+traits:
+- thrown
+undeclaredActivations: 1
+presentation:
+  name: Greater Blightburn Bomb
+  slug: greater-blightburn-bomb
+  description: |-
+    **Activate** [one-action] Strike Blightburn bombs have radioactive materials sealed inside flasks treated with lead. The bomb grants an item bonus to attack rolls and deals poison damage, persistent poison damage, and poison splash damage, according to the bomb’s type. A creature that takes the persistent poison damage deals the splash damage again from its current position as the radiation continues to harm nearby creatures. The persistent damage can last up to 1 minute. Blightburn bombs also expose the primary target to blightburn sickness at the listed Fortitude DC.
+
+    You gain a +3 item bonus to attack rolls, and the bomb deals 4d6 poison damage, 4d4 persistent poison damage, and 4 poison splash damage. The Fortitude DC is 43.

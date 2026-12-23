@@ -1,0 +1,68 @@
+# War of Immortals p. 159. A rank-7 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the duration of 1 month, declared as 30
+# days; the penalties.
+id: city-of-sin
+rank: 7
+traits:
+- uncommon
+- emotion
+- mental
+- mythic
+castTimeMinutes: 10080
+mythic:
+  resource: mythic-points
+primaryCaster:
+  proficiency: trained
+  skills:
+  - diplomacy
+  - society
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - intimidation
+- skills:
+  - lore
+  loreSubject: Underworld
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 36960
+duration:
+  kind: days
+  amount: 30
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: City of Sin
+  slug: city-of-sin
+  description: |-
+    **Cast** 7 days; **Secondary Casters** 2
+
+    **Primary Check** Diplomacy (mythic) or Society (mythic);
+
+    **Secondary Checks** Intimidation, Underworld Lore
+
+    **Area** 7-mile-radius circle centered on you
+
+    **Duration** 1 month
+
+    Each day during the casting of this ritual, intelligent creatures within range become increasingly prone to shed their inhibitions and give in to whatever tempts them. Exposed communities experience increases in crime, vice, and violence (however the community defines those vices). At the ritual’s culmination, chaos ensues as everyone from every walk of life chooses temptation over faithfulness to their convictions.
+
+    **Critical Success** Intelligent creatures in the ritual’s area might betray even their most closely held convictions, including behaviors anathema to their class or faith. They take a –4 circumstance penalty to saves against mental effects and to their Coerce and Request DCs.
+
+    **Success** Intelligent creatures in the ritual’s area become more likely to give in to temptation, indulging vices and violating all but the strongest convictions. They take a –2 circumstance penalty to saves against mental effects and to their Coerce and Request DCs.
+
+    **Failure** Intelligent creatures in the ritual’s radius behave normally but gain the general sense that something unnatural tried to manipulate their actions.
+
+    **Critical Failure** As failure above, except communities of intelligent creatures in the ritual’s area bond over any events they experienced during the ritual’s casting. They commit themselves to shared principles for behavior, gaining a +2 circumstance bonus to saves against mental effects and to their Coerce and Request DCs for 1 week.

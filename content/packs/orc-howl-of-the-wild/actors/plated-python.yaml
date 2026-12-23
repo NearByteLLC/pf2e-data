@@ -1,0 +1,83 @@
+# generated
+# Howl of the Wild p. 155. Printed statistics; what no member carries is in the description as the printed line.
+id: plated-python
+level: 12
+size: huge
+traits:
+- uncommon
+- beast
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 6
+  intelligence: -3
+  wisdom: 6
+  charisma: 3
+statistics:
+  perception: 24
+  armorClass: 33
+  fortitude: 24
+  reflex: 20
+  will: 22
+  athletics: 25
+speedFeet: 40
+speeds:
+  burrow: 30
+  climb: 30
+maximumHitPoints: 215
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- effectTrait: petrification
+strikes:
+- key: jaws
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: tail
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+grants:
+- kind: action
+  value: plated-python-constrict
+- kind: action
+  value: plated-python-crumbling-earth
+- kind: action
+  value: plated-python-petrify-prey
+- kind: feature
+  value: plated-python-stone-tunnel
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: acid
+      damage:
+        count: 3
+        sides: 10
+        flat: 5
+- kind: action
+  value: plated-python-towering-bite
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Plated Python
+  slug: plated-python
+  description: |-
+    **Constrict** [one-action] 2d10+10 bludgeoning, DC 32
+
+    **Swallow Whole** [one-action] Large, 3d10+5 acid, Rupture 20; this damage ignores the hardness of petrified creatures.

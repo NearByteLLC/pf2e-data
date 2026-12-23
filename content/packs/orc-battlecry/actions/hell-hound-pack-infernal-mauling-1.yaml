@@ -1,0 +1,48 @@
+# generated
+# Battlecry! p. 183. Hell Hound Pack: the 1-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: hell-hound-pack-infernal-mauling-1
+cost:
+  kind: actions
+  amount: 1
+traits:
+- magical
+- unholy
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 23
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 1
+      sides: 4
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+presentation:
+  name: Infernal Mauling (1 action)
+  slug: hell-hound-pack-infernal-mauling-1
+  description: |-
+    **Frequency** once per round; **Effect** The pack tears into each enemy in a 5-foot emanation with their flaming jaws (DC 23 basic Reflex save). The damage dealt depends on the number of actions.
+
+    [one-action] 1d4 piercing damage plus 1d6 fire damage
+
+    [two-actions] 1d8+7 piercing damage plus 2d6 fire damage
+
+    [three-actions] 2d8+7 piercing damage plus 2d6 fire damage

@@ -1,0 +1,119 @@
+# generated
+# Feybound p. 141. Printed statistics; what no member carries is in the description as the printed line.
+id: poludnica
+level: 10
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 6
+  dexterity: 5
+  constitution: 3
+  intelligence: 0
+  wisdom: 6
+  charisma: 7
+statistics:
+  perception: 19
+  armorClass: 29
+  fortitude: 16
+  reflex: 19
+  will: 22
+  acrobatics: 19
+  athletics: 20
+  deception: 19
+  intimidation: 21
+  nature: 19
+  performance: 21
+  stealth: 21
+  survival: 22
+  lore:
+  - subject: Riddle
+    value: 22
+speedFeet: 30
+maximumHitPoints: 175
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- fire
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: scythe
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - deadly: d10
+  - magical
+  - trip
+grants:
+- kind: feature
+  value: poludnica-master-of-the-fields
+- kind: feature
+  value: poludnica-riddle-lover
+- kind: feature
+  value: poludnica-noonday-demon
+- kind: feature
+  value: poludnica-sunstroke-haze
+- kind: feature
+  value: poludnica-cornfield-passage
+- kind: action
+  value: poludnica-harvest-dance
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 26
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Poludnica
+  slug: poludnica
+  description: |-
+    **Items** +1 striking scythe
+
+    **Weaknesses** noonday demon
+
+    **Primal Innate Spells** *nature’s pathway* (fields of grain instead of trees)

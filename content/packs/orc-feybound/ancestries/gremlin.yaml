@@ -1,0 +1,45 @@
+# Feybound p. 69. Rare. The printed list also offers languages of the setting, each a setting language with a slot
+# (eng/setting-terms.yaml) and left out, since a language choice takes language definitions.
+id: gremlin
+traits:
+- gremlin
+- fey
+- rare
+creatureTraits:
+- gremlin
+- fey
+hitPoints: 6
+size: tiny
+speedFeet: 20
+boosts:
+- dexterity
+- intelligence
+flaws:
+- wisdom
+languages:
+- common
+- fey
+choices:
+- name: gremlinFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: gremlinLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - gnomish
+  - goblin-language
+  - kholo-language
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Gremlin
+  slug: gremlin

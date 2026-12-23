@@ -1,0 +1,52 @@
+# Dark Archive p. 188. Trains the mystery skill, grants the cursebound oracle feat, the initial revelation spell, the
+# curse, the granted cantrip, and each granted spell as the oracle reaches the level that casts its rank (rank 1 at 1st,
+# 3 at 5th, 7 at 13th). The introductory paragraph, which names setting beings, is left out. A granted spell that is not
+# on the divine list is adopted by the class source. The granted cantrip is a one-answer cantrip choice, because a
+# granted cantrip joins the source’s known spells and not its cantrips. Declares the related domain fate-domain, which
+# Domain Acumen and Domain Fluency read. Not carried: change, nothingness, and time, which belong to a book that is not
+# packed. Paradoxical Mystery and Divine Access stay text.
+id: time-mystery
+choices:
+- name: mysteryCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - time-sense
+grants:
+- kind: proficiency
+  value: occultism
+- kind: feat
+  value: trance-of-celerity
+- kind: feature
+  value: curse-of-turbulent-moments
+- kind: spell
+  value: temporal-distortion
+- kind: spell
+  value: d-j-vu
+- kind: spell
+  value: time-pocket
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: time-beacon
+  when:
+    kind: level
+    minimum: 13
+class: oracle
+choice: mystery
+domains:
+- fate-domain
+presentation:
+  name: Time
+  slug: time-mystery
+  description: |-
+    **Granted Spells** cantrip: *time sense*; 1st: *déjà vu*; 3rd: *time pocket*; 7th: *time beacon*
+
+    **Revelation Spells** initial: *temporal distortion*; advanced: *time skip*; greater: *manifold lives*
+
+    **Related Domains** change, fate, nothingness, time
+
+    **Mystery Skill** Occultism
+
+    **Oracle Feat** Trance of Celerity

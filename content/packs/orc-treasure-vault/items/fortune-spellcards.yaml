@@ -1,0 +1,29 @@
+# generated
+# Treasure Vault p. 112. A grimoire, level 8; its traits are carried as labels.
+# Other slot `fortune-cards` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: its usage, which the book does not print, so it is held in one hand.
+# Not declared: its activation and the effects its text describes, which are carried as text.
+id: fortune-spellcards
+category: gear
+level: 8
+price:
+  gold: 425
+bulk: L
+usage:
+  kind: held
+  hands: 1
+labels:
+- uncommon
+- grimoire
+- magical
+undeclaredActivations: 1
+presentation:
+  name: '{{slot:fortuneCards.adjective}} Spellcards'
+  slug: fortune-spellcards
+  slots:
+    fortuneCards:
+      id: fortune-cards
+  description: |-
+    Crafted of sturdy paper, each card of this {{slot:fortuneCards}} showcases a beautiful watercolor illustration with space to inscribe a spell below. When shuffled, its cards seem to fly between one another of their own accord.
+
+    **Activate** [free-action] (concentrate, fortune) **Frequency** once per day; **Trigger** Your last action was to cast a spell prepared from this grimoire that has the detection, prediction, revelation, or scrying trait; **Effect** You draw forth a card to gain insight into future challenges you’ll face. Draw a card from a {{slot:fortuneCards}} or roll 1d6: 1 = hammers (Athletics), 2 = keys (Acrobatics), 3 = shields (Survival), 4 = books (any Recall Knowledge), 5 = stars (Religion), 6 = crowns (Diplomacy). The next time you attempt a check of the same type as your result, roll twice and take the better result, as the spirits of the cards guide your actions. If not used by your next daily preparations, this benefit disappears.

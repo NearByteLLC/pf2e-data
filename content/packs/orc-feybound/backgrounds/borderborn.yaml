@@ -1,0 +1,40 @@
+# Feybound p. 88. Rare. Grants the Widdershins Thrice action. The Lore is of a plane whose name the setting supplies, so
+# it is chosen as text. Plane slot `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: borderborn
+traits:
+- rare
+choices:
+- name: borderbornBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - intelligence
+  - charisma
+- name: borderbornFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: borderbornLore
+  kind: lore
+  applies: lore
+grants:
+- kind: action
+  value: widdershins-thrice
+boosts: []
+skills:
+- occultism
+presentation:
+  name: Borderborn
+  slug: borderborn
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    Whether by design or random chance, you were born in a place where the Universe and {{slot:feyPlane}} intersect. Born of two places, yet fully part of neither, all your life you’ve felt as if you had to balance on a tightrope between the mundane and the mysterious. You have an instinctive grasp of how to find thin places where it’s possible to cross over to {{slot:feyPlane}}. Yet, you avoid them and sometimes even stand guard against them, afraid that once you cross over, you’ll never want to come back.
+
+    Choose two attribute boosts. One must be to Intelligence or Charisma, and one is a free attribute boost.
+
+    You’re trained in the Occultism skill and a Lore skill about {{slot:feyPlane}}. You gain the Widdershins Thrice ability.
+
+    **Widdershins Thrice** [three-actions] (detection, occult) **Frequency** once per day; **Effect** You close your eyes and spin widdershins three times. When you open your eyes, you can sense the direction to the nearest gate to {{slot:feyPlane}} within 1 mile.

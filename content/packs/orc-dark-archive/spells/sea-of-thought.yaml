@@ -1,0 +1,33 @@
+# Dark Archive p. 106. Carried for spell lists, builds, and its stat-block text: the cast reports `sea-of-thought` to
+# the host, which runs the spell.
+id: sea-of-thought
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 15
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: sea-of-thought
+presentation:
+  name: Sea of Thought
+  slug: sea-of-thought
+  description: |-
+    You cover the area in a sloshing torrent of semi-solidified thought, roughly ankle high. The area becomes difficult terrain, similarly to a shallow bog. Each round that a creature starts its turn in the area, it must attempt a Fortitude save against the shifting waves of thought. On a failure, it takes a –10-foot circumstance penalty to its Speeds until it leaves the area, and on a critical failure, it is also knocked prone.
+
+    **Heightened (+1)** The radius of the spell’s area increases by 5 feet.

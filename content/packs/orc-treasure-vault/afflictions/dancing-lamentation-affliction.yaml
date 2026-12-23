@@ -1,0 +1,52 @@
+# generated
+# Treasure Vault p. 68. Dancing Lamentation: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+# Not declared: in the affliction, in stage 1, “1 Step of forced movement”; in stage 2, “1 Step of forced movement”; in
+# stage 3, “2 Steps of forced movement”.
+id: dancing-lamentation-affliction
+level: 11
+traits:
+- injury
+- poison
+save: fortitude
+dc: 30
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 6
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 8
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Dancing Lamentation
+  slug: dancing-lamentation-affliction

@@ -1,0 +1,103 @@
+# generated
+# Feybound p. 114. Printed statistics; what no member carries is in the description as the printed line.
+id: nuglub
+level: 2
+size: small
+traits:
+- fey
+- gremlin
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 3
+  intelligence: -1
+  wisdom: -1
+  charisma: 1
+statistics:
+  perception: 5
+  armorClass: 17
+  fortitude: 9
+  reflex: 10
+  will: 5
+  acrobatics: 8
+  crafting: 5
+  intimidation: 7
+  stealth: 8
+speedFeet: 30
+speeds:
+  climb: 20
+maximumHitPoints: 34
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+- settingSlot: underground-common-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: bite
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: action
+  value: nuglub-kneecapper
+- kind: feature
+  value: nuglub-vicious-attack
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 18
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: thunderstrike
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Nuglub
+  slug: nuglub
+  description: |-
+    **Skills** Crafting +5 (+7 to craft traps)

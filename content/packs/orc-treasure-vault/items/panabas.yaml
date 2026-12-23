@@ -1,0 +1,39 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+id: panabas
+category: weapon
+level: 0
+price:
+  gold: 1
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: axe
+  criticalSpecialization:
+    group: axe
+    effects:
+    - kind: compareAttack
+      margin: 1
+      secondaryTarget:
+        fromTargetFeet: 5
+        withinWeaponReach: true
+      effects:
+      - kind: damage
+        weaponDice: 4
+traits:
+- forceful
+- sweep
+- two-hand: d10
+presentation:
+  name: Panabas
+  slug: panabas
+  description: |-
+    This weapon has practical uses in both farming and butchering, thanks to the efficiency and brutality of its forward-curving blade. It can be wielded in one or two hands.

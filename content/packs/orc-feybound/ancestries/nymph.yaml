@@ -1,0 +1,51 @@
+# Feybound p. 75. Uncommon. The printed list also offers languages of the setting, each a setting language with a slot
+# (eng/setting-terms.yaml) and left out, since a language choice takes language definitions. Bonded Item is the feature
+# the ancestry grants.
+id: nymph
+traits:
+- nymph
+- fey
+- humanoid
+- uncommon
+creatureTraits:
+- nymph
+- fey
+- humanoid
+hitPoints: 8
+size: medium
+speedFeet: 25
+boosts:
+- dexterity
+- charisma
+flaws:
+- strength
+languages:
+- common
+- fey
+choices:
+- name: nymphFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: nymphLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - elven
+  - empyrean
+  - gnomish
+grants:
+- kind: feature
+  value: bonded-item
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Nymph
+  slug: nymph

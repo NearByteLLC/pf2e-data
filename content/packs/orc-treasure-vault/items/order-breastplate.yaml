@@ -1,0 +1,33 @@
+# generated
+# Treasure Vault p. 9. A base armor from the armor tables.
+# Organization slot `knightly-order` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: order-breastplate
+category: armor
+level: 1
+price:
+  gold: 10
+bulk: '2'
+usage:
+  kind: worn
+armor:
+  category: medium
+  armorClassBonus: 4
+  dexterityCap: 1
+  checkPenalty: 2
+  strengthThreshold: 3
+  speedPenaltyFeet: 5
+  group: plate
+access:
+- slot:
+    id: knightly-order
+  tie: member
+labels:
+- uncommon
+presentation:
+  name: '{{slot:knightlyOrder.adjective}} Breastplate'
+  slug: order-breastplate
+  slots:
+    knightlyOrder:
+      id: knightly-order
+  description: |-
+    Members of {{slot:knightlyOrder}} wear a variety of armors decorated with designs specific to the order. {{slot:knightlyOrder.adjective}} half plate is the armor of choice for the order’s signifiers, and {{slot:knightlyOrder.adjective}} breastplate serves those in the order who lack the training to wear heavy armor. A character who is a member of {{slot:knightlyOrder}} has access to these uncommon armors.

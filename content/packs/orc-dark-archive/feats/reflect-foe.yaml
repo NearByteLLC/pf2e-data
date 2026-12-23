@@ -1,0 +1,25 @@
+# Dark Archive p. 121. An innate spell once per day.
+id: reflect-foe
+level: 17
+traits:
+- reflection
+prerequisites:
+- kind: trait
+  trait: reflection
+innateSpells:
+- spell: duplicate-foe
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank:
+      of: level
+      steps:
+      - from: 20
+        value: 8
+      otherwise: 7
+category: ancestry
+presentation:
+  name: Reflect Foe
+  slug: reflect-foe
+  description: |-
+    You create a copy of a foe by calling them forth from a nearby reflection, clonally growing them in an instant from one of your hairs or otherwise creating them in a way that matches your own nature as a reflection. You can cast *duplicate foe* once per day as an innate occult spell. At 20th level, your innate *duplicate foe* is heightened to 8th rank.

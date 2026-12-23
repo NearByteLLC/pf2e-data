@@ -1,0 +1,35 @@
+# Battlecry! p. 38. Offered when an ally within 15 feet takes physical damage, and reported to the host, which runs it.
+# Not declared: the 10-foot reach when the damage is not the taunted enemy’s, the Step (or Stride) that must end
+# adjacent to the ally, and the damage moving from the ally to the guardian, which no operation does.
+id: intercept-attack
+cost:
+  kind: reaction
+traits:
+- guardian
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: ally
+    - kind: eventDamageType
+      in:
+      - physical
+target:
+  kind: ally
+  count: 1
+rangeFeet: 15
+effects:
+- kind: reportInformation
+  topic: intercept-attack
+presentation:
+  name: Intercept Attack
+  slug: intercept-attack
+  description: |-
+    **Trigger** An ally within 10 feet of you takes physical damage.
+
+    You fling yourself in the way of oncoming harm to protect an ally. You can Step, but you must end your movement adjacent to the triggering ally. You take the damage instead of the triggering ally. Apply your own immunities, weaknesses, and resistances to the damage, not the ally’s.
+
+    **Special** You can extend this ability to an ally within 15 feet of you if the damage comes from your taunted enemy. If this ally is farther than you can Step to reach, you can Stride instead of Stepping; you still must end the movement adjacent to your ally.

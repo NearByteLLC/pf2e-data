@@ -1,0 +1,120 @@
+# generated
+# Feybound p. 155. Printed statistics; what no member carries is in the description as the printed line.
+id: spriggan-warlord
+level: 7
+size: small
+traits:
+- gnome
+- humanoid
+- spriggan
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 4
+  intelligence: 1
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 13
+  reflex: 17
+  will: 14
+  acrobatics: 15
+  athletics: 17
+  intimidation: 17
+  society: 12
+  stealth: 17
+  survival: 14
+  thievery: 15
+speedFeet: 20
+maximumHitPoints: 120
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+strikes:
+- key: morningstar
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: crossbow
+  attackModifier: 17
+  rangeIncrementFeet: 120
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - magical
+grants:
+- kind: action
+  value: spriggan-warlord-enraged-growth
+- kind: action
+  value: spriggan-bully-bullys-bludgeon
+- kind: feature
+  value: sneak-attack-2d6
+- kind: feature
+  value: spriggan-warlord-warlords-training
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 25
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Spriggan Warlord
+  slug: spriggan-warlord
+  description: |-
+    **Items** +1 crossbow (10 bolts), +1 morningstar
+
+    **Ranged** [one-action] *crossbow* +17 (magical, range increment 120 feet, reload 0), **Damage** 2d8+3 piercing

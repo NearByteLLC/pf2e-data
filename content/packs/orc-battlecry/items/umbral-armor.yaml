@@ -1,0 +1,39 @@
+# generated
+# Battlecry! p. 123. A specific magic armor, level 10: studded leather armor, with the base item's profile and its runes
+# (armor-potency-1, resilient, shadow).
+# Plane slot `shadow-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the Shroud Stride activation and the effects its text describes, which are carried as text.
+id: umbral-armor
+category: armor
+level: 10
+price:
+  gold: 1000
+bulk: '1'
+usage:
+  kind: worn
+armor:
+  category: light
+  armorClassBonus: 2
+  dexterityCap: 3
+  checkPenalty: 1
+  strengthThreshold: 1
+  group: leather
+  etchedRunes:
+  - armor-potency-1
+  - resilient
+  - shadow
+labels:
+- uncommon
+- invested
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Umbral Armor
+  slug: umbral-armor
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    This dark *+1 resilient shadow studded leather armor* is frequently used to bypass enemy positions or quickly travel around battlefield obstacles as it allows you to partially transit through {{slot:shadowPlane}}.
+
+    **Activate—Shroud Stride** [one-action] (concentrate, shadow) **Frequency** once per day; **Effect** You slip into {{slot:shadowPlane}} for a moment, allowing you to Stride twice your speed. This movement doesn’t trigger reactions and ignores difficult and hazardous terrain. Shadows lingers on the armor, causing you to become concealed for 1 round afterward.

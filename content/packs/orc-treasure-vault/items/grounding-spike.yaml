@@ -1,0 +1,50 @@
+# generated
+# Treasure Vault p. 34. A specific magic weapon, level 10: dancers spear, with the base item's profile and its runes
+# (weapon-potency-1, striking, thundering).
+# Not declared: the effects its text describes, which are carried as text.
+id: grounding-spike
+category: weapon
+level: 10
+price:
+  gold: 950
+bulk: '1'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: spear
+  criticalSpecialization:
+    group: spear
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - thundering
+traits:
+- backswing
+- finesse
+- reach
+- sweep
+- versatile:
+  - bludgeoning
+labels:
+- uncommon
+- magical
+presentation:
+  name: Grounding Spike
+  slug: grounding-spike
+  description: |-
+    Metal caps the bottom of this *+1 striking thundering dancer’s spear* and its point gives off the faint smell of ozone. If you hit a target that has been struck by a *polarizing mace* within the last round, you deal additional electricity damage to the target equal to the number of *grounding spike*’s damage dice. If you critically hit such a target, the creature is off-guard until the start of your next turn.
+
+    **Special** The *grounding spike* pairs with the *polarizing mace*.

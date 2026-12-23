@@ -1,0 +1,38 @@
+# generated
+# Treasure Vault p. 69. Looter’s Lethargy: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+# Not declared: in the affliction, in stage 1, “reduce Bulk limit by 3”; in stage 2, “reduce Bulk limit by 4”; in stage
+# 3, “reduce Bulk limit by 5”.
+id: looters-lethargy-affliction
+level: 2
+traits:
+- contact
+- poison
+save: fortitude
+dc: 19
+onset:
+  kind: minutes
+  amount: 1
+maximumDuration:
+  kind: hours
+  amount: 1
+stages:
+- effects: []
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: off-guard
+  duration:
+    kind: minutes
+    amount: 10
+- effects:
+  - kind: applyCondition
+    condition: off-guard
+  duration:
+    kind: minutes
+    amount: 10
+presentation:
+  name: Looter’s Lethargy
+  slug: looters-lethargy-affliction

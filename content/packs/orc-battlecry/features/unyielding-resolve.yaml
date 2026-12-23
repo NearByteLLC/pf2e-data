@@ -1,0 +1,25 @@
+# Battlecry! p. 40. The proficiency increase is the class’s row.
+id: unyielding-resolve
+level: 17
+traits:
+- guardian
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Unyielding Resolve
+  slug: unyielding-resolve
+  description: |-
+    Stalwart as your armor, you refuse to break. Your proficiency ranks for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.

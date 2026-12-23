@@ -1,0 +1,30 @@
+# Feybound p. 82. An at-will innate cantrip, and +2 circumstance bonuses to High Jump and Long Jump checks. Not
+# declared: that the cantrip makes sounds only.
+id: kirakor-sprite
+prerequisites:
+- kind: ancestry
+  ancestry: sprite
+innateSpells:
+- spell: figment
+  tradition: primal
+  uses: atWill
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  when:
+    kind: useCheckTag
+    is: highJump
+  value: 2
+- kind: modify
+  fact: check
+  type: circumstance
+  when:
+    kind: useCheckTag
+    is: longJump
+  value: 2
+presentation:
+  name: Kirakor
+  slug: kirakor-sprite
+  description: |-
+    You have the hindquarters of a cricket and shiny skin that appears chitinous, though it might be soft to the touch. You adore art and music. Your cricket legs grant you a +2 circumstance bonus to Athletics checks to High Jump or Long Jump. You also gain figment as a primal innate cantrip, though you can use it only to create illusory sounds, not visions. A cantrip is heightened to a spell rank equal to half your level rounded up.

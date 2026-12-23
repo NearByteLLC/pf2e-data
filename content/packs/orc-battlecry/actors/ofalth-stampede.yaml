@@ -1,0 +1,77 @@
+# generated
+# Battlecry! p. 186. Printed statistics; what no member carries is in the description as the printed line.
+id: ofalth-stampede
+level: 15
+size: gargantuan
+traits:
+- uncommon
+- aberration
+- troop
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 6
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 26
+  armorClass: 36
+  fortitude: 29
+  reflex: 24
+  will: 25
+  athletics: 32
+  stealth: 28
+speedFeet: 30
+maximumHitPoints: 270
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- effectTrait: disease
+- poison
+- effectTrait: poison
+weaknesses:
+- category: area
+  value: 15
+- category: splash
+  value: 15
+strikes: []
+grants:
+- kind: feature
+  value: ofalth-stampede-refuse-pile
+- kind: feature
+  value: ofalth-stampede-filth-wallow
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 33
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: ofalth-stampede-offal-rain
+- kind: action
+  value: ofalth-stampede-putrid-pummeling-1
+- kind: feature
+  value: ofalth-stampede-wretched-weeps
+- kind: action
+  value: ofalth-stampede-putrid-pummeling-2
+- kind: action
+  value: ofalth-stampede-putrid-pummeling-3
+- kind: feature
+  value: troop-movement
+presentation:
+  name: Ofalth Stampede
+  slug: ofalth-stampede
+  description: |-
+    **Skills** Stealth +28 (+32 in trash)
+
+    **HP** 270 (4 segments); **Thresholds** 180 (3 segments), 90 (2 segments)
+
+    **HP** filth wallow
+
+    **Stench** 30 feet, DC 33

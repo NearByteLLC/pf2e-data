@@ -1,0 +1,40 @@
+# generated
+# Battlecry! p. 146. A held item, level 12; its traits are carried as labels.
+# Not declared: the Sow a Tooth activation and the effects its text describes, which are carried as text.
+id: sack-of-hydras-teeth
+category: gear
+level: 12
+price:
+  gold: 1800
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+labels:
+- magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  - occult
+  frequency:
+    period: day
+    count: 1
+  name: Fist Full of Fangs
+  casts:
+    spells:
+    - rouse-skeletons
+    rank: 5
+    dc: 30
+undeclaredActivations: 1
+presentation:
+  name: Sack of Hydra’s Teeth
+  slug: sack-of-hydras-teeth
+  description: |-
+    This soft cotton bag has a drawstring of sinew and a jagged embroidery pattern around the mouth. Inside are a seemingly endless number of needle-sharp teeth.
+
+    **Activate—Sow a Tooth** [two-actions] (manipulate, occult) **Frequency** once per hour; **Effect** You cast forth a tooth from the bag, and where it lands, a skeleton springs up from the ground. This has the effect of *phantasmal minion*, except the minion appears as a visible skeleton.
+
+    **Activate—Fist Full of Fangs** [two-actions] (manipulate, occult) **Frequency** once per day; **Effect** You draw a whole handful of teeth and cast them to the ground, casting *rouse skeletons* as a 5th-rank spell (DC 30).

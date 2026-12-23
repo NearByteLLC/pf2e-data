@@ -1,0 +1,395 @@
+# Howl of the Wild p. 90. An animal companion (medium or large), with its mature, nimble, savage, and specialized
+# advancements (Player Core p. 211). The Support benefit is declared. Not declared: the text-only benefits of the
+# ambusher, daredevil, tracker, and wrecker. A build cannot select it yet: the feats that grant a companion list Player
+# Core’s companions, and a list takes no additions from another pack.
+id: antelope-companion
+levelFrom: owner
+minion: true
+size: medium
+traits:
+- animal
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 2
+  intelligence: -4
+  wisdom: 1
+  charisma: 0
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: survival
+  rank: trained
+speedFeet: 40
+hitPoints:
+  base: 6
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: horns
+  attackAttribute: dexterity
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: hoof
+  attackAttribute: dexterity
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+forms:
+- key: large
+  battleForm: false
+  size: large
+support:
+  range: reach
+  riders:
+  - kind: damage
+    components:
+    - damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+    when:
+      kind: mounted
+      mount: supporter
+advancement:
+- key: starts-large
+  level: 1
+  changes:
+  - kind: size
+    size: large
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: trained
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: trained
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: damageDice
+    strike: horns
+    damage:
+      count: 2
+      sides: 6
+  - kind: damageDice
+    strike: hoof
+    damage:
+      count: 2
+      sides: 4
+  form: large
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: supportDamage
+    components: &id001
+    - damage:
+        count: 2
+        sides: 6
+      damageType: bleed
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: bounding-retreat
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: supportDamage
+    components: *id001
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: bounding-retreat
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: horns
+    damage:
+      count: 3
+      sides: 6
+  - kind: damageDice
+    strike: hoof
+    damage:
+      count: 3
+      sides: 4
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: horns
+    damage:
+      count: 3
+      sides: 6
+  - kind: damageDice
+    strike: hoof
+    damage:
+      count: 3
+      sides: 4
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    mode: land
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: master
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+mountAbility: true
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Antelope
+  slug: antelope-companion
+  description: |-
+    Your companion is an antelope or other similar animal, such as a dik-dik, gazelle, or wildebeest.
+
+    **Size** Medium or Large
+
+    **Melee** [one-action] horns (finesse), **Damage** 1d6 piercing
+
+    **Melee** [one-action] hoof (agile, finesse), **Damage** 1d4 bludgeoning
+
+    **Str** +2, **Dex** +3, **Con** +2, **Int** –4, **Wis** +1, **Cha** +0
+
+    **Hit Points** 6
+
+    **Skill** Survival
+
+    **Senses** low-light vision
+
+    **Speed** 40 feet
+
+    **Special** Mount
+
+    **Support Benefit** The antelope impales your distracted foes. Until the start of your next turn, while riding your antelope, your Strikes that damage a creature in your antelope’s reach also deal 1d6 persistent bleed damage. If your antelope is nimble or savage, the persistent bleed damage increases to 2d6.
+
+    **Advanced Maneuver** Bounding Retreat

@@ -1,0 +1,42 @@
+# Howl of the Wild p. 60. Carried for spell lists, builds, and its stat-block text: the cast reports
+# `threatening-mimicry` to the host, which runs the spell.
+id: threatening-mimicry
+rank: 3
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- emotion
+- fear
+- focus
+- illusion
+- manipulate
+- mental
+- ranger
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 10
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: threatening-mimicry
+presentation:
+  name: Threatening Mimicry
+  slug: threatening-mimicry
+  description: |-
+    You appear larger and stronger to nearby creatures, appearing to possess threatening features like antlers, claws, or poison to their senses. Each non-allied creature in the area must attempt a Will save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is frightened 1. This condition doesn’t decrease at the end of its turn if it damaged you during that turn.
+
+    **Failure** As success, but frightened 2.
+
+    **Critical Failure** As success, but frightened 3.

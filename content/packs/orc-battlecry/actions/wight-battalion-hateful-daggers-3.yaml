@@ -1,0 +1,40 @@
+# generated
+# Battlecry! p. 194. Wight Battalion: the 3-action form, against each enemy in the emanation.
+# The block prints no limit on how often it is used.
+id: wight-battalion-hateful-daggers-3
+cost:
+  kind: actions
+  amount: 3
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 25
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 4
+      sides: 4
+      flat: 14
+presentation:
+  name: Hateful Daggers (3 actions)
+  slug: wight-battalion-hateful-daggers-3
+  description: |-
+    The wights coordinate melee attacks with the daggers they were buried with. Each enemy within a 5-foot emanation attempts a DC 25 basic Reflex save. The damage depends on the number of actions. On a failed save, the creature is also exposed to corrupting spite.
+
+    [one-action] 2d4 piercing damage
+
+    [two-actions] 4d4+8 piercing damage
+
+    [three-actions] 4d4+14 piercing damage

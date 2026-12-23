@@ -1,0 +1,21 @@
+# Battlecry! p. 12. One occult cantrip as an at-will innate spell. Not declared: the Medium size in place of Large (a
+# heritage cannot change the creature’s size).
+id: plane-hopper-jotunborn
+prerequisites:
+- kind: ancestry
+  ancestry: jotunborn
+choices:
+- name: planeHopperCantrip
+  kind: spell
+  spellList:
+    tradition: occult
+    cantripOnly: true
+innateSpells:
+- choice: planeHopperCantrip
+  tradition: occult
+  uses: atWill
+presentation:
+  name: Plane-Hopper Jotunborn
+  slug: plane-hopper-jotunborn
+  description: |-
+    You were chosen for your smaller size that allows you to move between planar thresholds with ease. You generally serve as a messenger or scout, and planar exposure has granted you a spark of magical power. Instead of Large, your size is Medium. You gain one cantrip from the occult spell list. You can cast this spell as an occult innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.

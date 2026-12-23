@@ -1,0 +1,368 @@
+# Feybound p. 24. An advanced animal companion (large, offered from level 10), with its mature, nimble, savage, and
+# specialized advancements (Player Core p. 211). Not declared: the size, which the book does not print (it is taken as
+# Large); the Support benefit, a light that makes the owner’s Strikes holy and ghost touch; the languages it speaks; the
+# level it asks of its owner; the text-only benefits of the ambusher, daredevil, tracker, and wrecker. Unicorn Rider
+# Dedication grants it.
+id: unicorn-companion
+levelFrom: owner
+minion: true
+size: large
+traits:
+- beast
+- fey
+- holy
+- uncommon
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 1
+  intelligence: -2
+  wisdom: 2
+  charisma: 1
+training:
+- statistic: attack
+  rank: trained
+- statistic: armorClass
+  rank: trained
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- armorCategory: bardingLight
+  rank: trained
+- armorCategory: bardingHeavy
+  rank: trained
+- statistic: acrobatics
+  rank: trained
+- statistic: athletics
+  rank: trained
+- statistic: diplomacy
+  rank: trained
+speedFeet: 45
+hitPoints:
+  base: 6
+  perLevel: 6
+reachFeet: 5
+strikes:
+- key: horn
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  weaponCategory: unarmed
+  traits:
+  - unarmed
+- key: hoof
+  attackAttribute: strength
+  damageAttribute: strength
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - unarmed
+advancement:
+- key: mature
+  level: 4
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: perception
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: expert
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: expert
+  - kind: proficiencyRank
+    statistic: will
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: trained
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: trained
+  - kind: proficiencyRank
+    statistic: survival
+    rank: trained
+  - kind: damageDice
+    strike: horn
+    damage:
+      count: 2
+      sides: 8
+  - kind: damageDice
+    strike: hoof
+    damage:
+      count: 2
+      sides: 6
+- key: nimble
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: expert
+  - kind: additionalDamage
+    amount: 2
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: invigorating-nobility
+- key: savage
+  level: 8
+  requires: mature
+  exclusiveGroup: nimble-or-savage
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: additionalDamage
+    amount: 3
+  - kind: magicalAttacks
+  - kind: maneuver
+    action: invigorating-nobility
+- key: specialized-nimble
+  level: 14
+  requires: nimble
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: horn
+    damage:
+      count: 3
+      sides: 8
+  - kind: damageDice
+    strike: hoof
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 4
+- key: specialized-savage
+  level: 14
+  requires: savage
+  changes:
+  - kind: proficiencyRank
+    statistic: attack
+    rank: expert
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: master
+  - kind: proficiencyRank
+    statistic: reflex
+    rank: master
+  - kind: proficiencyRank
+    statistic: will
+    rank: master
+  - kind: proficiencyRank
+    statistic: perception
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: attributeModifier
+    attribute: intelligence
+    delta: 2
+  - kind: damageDice
+    strike: horn
+    damage:
+      count: 3
+      sides: 8
+  - kind: damageDice
+    strike: hoof
+    damage:
+      count: 3
+      sides: 6
+  - kind: additionalDamage
+    set: 6
+- key: ambusher
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: stealth
+    rank: expert
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: bully
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: expert
+  - kind: proficiencyRank
+    statistic: intimidation
+    rank: expert
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+  - kind: attributeModifier
+    attribute: charisma
+    delta: 3
+- key: daredevil
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: acrobatics
+    rank: master
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 1
+  - kind: proficiencyRank
+    statistic: armorClass
+    rank: expert
+- key: racer
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: movementSpeed
+    amount: 10
+    type: status
+    mode: land
+  - kind: proficiencyRank
+    statistic: fortitude
+    rank: legendary
+  - kind: attributeModifier
+    attribute: constitution
+    delta: 1
+- key: tracker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: survival
+    rank: expert
+  - kind: attributeModifier
+    attribute: wisdom
+    delta: 1
+- key: wrecker
+  level: 14
+  exclusiveGroup: specialization
+  requires:
+  - specialized-nimble
+  - specialized-savage
+  changes:
+  - kind: proficiencyRank
+    statistic: athletics
+    rank: master
+  - kind: attributeModifier
+    attribute: strength
+    delta: 1
+mountAbility: true
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+presentation:
+  name: Unicorn
+  slug: unicorn-companion
+  description: |-
+    Perhaps there is no surer sign of favor from the fey courts than a unicorn’s friendship. This companion deigns to serve as your steed by their own free will and does not suffer the foolish and fatuous who presume such privilege.
+
+    **Melee** [one-action] horn, **Damage** 1d8 piercing
+
+    **Melee** [one-action] hoof (agile), **Damage** 1d6 bludgeoning
+
+    **Str** +3, **Dex** +1, **Con** +1, **Int** –2, **Wis** +2, **Cha** +1
+
+    **Hit Points** 6
+
+    **Skill** Diplomacy
+
+    **Senses** darkvision, scent (imprecise) 30 feet
+
+    **Speed** 45 feet
+
+    **Special** mount; the unicorn speaks and understands Common and Fey
+
+    **Support Benefit** Your unicorn’s horn shines with a pearlescent, sacred light that chases away the darkness. Until the start of your next turn, your unicorn sheds bright light in a 10-foot radius; within this light, you and your Strikes gain the holy trait and receive the benefits of a *ghost touch* rune.
+
+    **Advanced Maneuver** Invigorating Nobility

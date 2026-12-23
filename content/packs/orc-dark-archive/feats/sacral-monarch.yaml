@@ -1,0 +1,28 @@
+# Dark Archive p. 177. An innate spell once per day. Not declared: that it works only in the territory, and the second
+# spell, which is printed in a book this pack does not depend on.
+id: sacral-monarch
+level: 14
+traits:
+- champion
+- oracle
+prerequisites:
+- kind: feat
+  feat: sacral-lord
+- kind: any
+  requirements:
+  - kind: training
+    statistic: occultism
+    rank: master
+  - kind: training
+    statistic: religion
+    rank: master
+innateSpells:
+- spell: banishment
+  tradition: divine
+  uses: 1
+category: class
+presentation:
+  name: Sacral Monarch
+  slug: sacral-monarch
+  description: |-
+    You have come into your full powers and are truly a monarch of your realm, by your own definition at least. While in your territory, you can cast *banishment* and *inevitable disaster* as innate divine spells, each once per day.

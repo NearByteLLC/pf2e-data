@@ -1,0 +1,49 @@
+# generated
+# Treasure Vault p. 31. A base weapon from the weapons tables.
+# Not declared: the traits the engine does not read (capacity, combination, critical fusion), which are labels and stand
+# in the text.
+# Not declared: the melee usage (the engine gives a weapon one form).
+id: lancer
+category: weapon
+level: 0
+price:
+  gold: 8
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 60
+  reload: 2
+  ammunition: bolt
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+labels:
+- uncommon
+- capacity
+- combination
+- critical-fusion
+presentation:
+  name: Lancer
+  slug: lancer
+  description: |-
+    **Capacity 2** Weapons that have the capacity trait typically have multiple barrels or chambers capable of containing a bolt or round of ammunition. Capacity is always accompanied by a number indicating the number of barrels or chambers. After firing a capacity weapon, you can select the next loaded barrel or chamber as an Interact action that doesn’t require a free hand. You can use abilities that let or require you to Interact to reload to switch barrels or chambers of a capacity weapon instead. Each barrel or chamber can be individually reloaded after it’s fired as a separate Interact action.
+
+    **Combination** Combination weapons combine the functionality of melee weapons and ranged weapons in unique or unusual ways. A combination weapon has a ranged form or usage and a melee weapon form or usage. The combination weapons table lists the ranged weapon statistics first and the melee weapon statistics indented beneath, just above the ammunition. Switching between the melee weapon usage and the ranged weapon usage requires an Interact action. However, if your last action was a successful melee Strike against a foe using a combination weapon, you can make a ranged Strike with the combination weapon against that foe without fully switching to the ranged weapon usage, firing the ranged weapon just as you hit with the melee attack. In this case, the combination weapon returns to its melee usage after the ranged weapon Strike. Since a combination weapon is one weapon with two usages, both usages share any fundamental runes. You can put a property rune on a combination weapon as long as it’s appropriate for either of the two usages, but if only one of the usages meets the property rune’s requirements, the effects of the property rune only apply for that usage. For instance, a vorpal axe musket only applies the vorpal property rune when you’re using it as an axe. Due to their complexity, combination weapons can’t have another weapon, such as a bayonet or reinforced stock, attached to them.
+
+    **Critical Fusion** Critical fusion is a trait for combination weapons. It grants you two additional options for the critical specialization effect when using the combination weapon’s melee version to make a melee attack while the ranged weapon is loaded. If you choose to use one of them, it replaces the melee usage’s normal critical specialization effect. First, if the ranged weapon is a firearm, you can discharge it to create a loud bang and concussion, using the critical specialization effect for firearms instead of the melee weapon group’s critical specialization effect. Second, you can choose to discharge the ranged weapon to increase the critical hit’s momentum or shoot the foe as you attack in melee, dealing 2 additional damage per weapon damage die. Both of these options discharge the ranged weapon, which typically means you have to reload it before firing it again.
+
+    This lance has a heavy grip with two parallel crossbow fixtures built into it, making it a useful weapon for combats who prefer to keep their distance at all times.
+
+    **Melee Usage** 1d6 piercing; Bulk 2; Hands 2; Group spear; Traits critical fusion, reach.

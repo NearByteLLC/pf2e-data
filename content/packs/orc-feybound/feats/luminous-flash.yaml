@@ -1,0 +1,34 @@
+# Feybound p. 84. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action is
+# not declared.
+id: luminous-flash
+level: 9
+traits:
+- light
+- primal
+- sprite
+- visual
+prerequisites:
+- kind: trait
+  trait: sprite
+- kind: any
+  requirements:
+  - kind: heritage
+    heritage: firefly-sprite
+  - kind: feat
+    feat: underground-light
+category: ancestry
+presentation:
+  name: Luminous Flash
+  slug: luminous-flash
+  description: |-
+    **Requirements** Your natural light is kindled.
+
+    You release all the light within your body in a dazzling burst. Each creature in a 15-foot emanation must attempt a Fortitude save against the higher of your class DC or spell DC. Then, your natural light is extinguished, and you can’t rekindle it again for 1 hour.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is dazzled until the start of your next turn.
+
+    **Failure** The creature is blinded until the start of your next turn and dazzled for 1 minute. The creature can spend an Interact action rubbing its eyes to end the blinded condition.
+
+    **Critical Failure** The creature is blinded for 1 minute and dazzled for 1 hour.

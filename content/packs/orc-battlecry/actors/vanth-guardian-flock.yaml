@@ -1,0 +1,124 @@
+# generated
+# Battlecry! p. 192. Printed statistics; what no member carries is in the description as the printed line.
+id: vanth-guardian-flock
+level: 13
+size: gargantuan
+traits:
+- monitor
+- psychopomp
+- troop
+attributes:
+  strength: 8
+  dexterity: 5
+  constitution: 3
+  intelligence: 3
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 23
+  armorClass: 33
+  fortitude: 23
+  reflex: 21
+  will: 25
+  acrobatics: 27
+  athletics: 27
+  intimidation: 24
+  occultism: 22
+  religion: 22
+  stealth: 27
+  lore:
+  - settingSlot: realm-of-the-dead
+    value: 24
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 240
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: death
+- effectTrait: disease
+resistances:
+- type: poison
+  value: 15
+- type: void
+  value: 15
+weaknesses:
+- category: area
+  value: 12
+- category: splash
+  value: 12
+strikes: []
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 20
+    dc: 30
+- kind: action
+  value: vanth-guardian-flock-reactive-relocation
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: vanth-guardian-flock-guardians-curse
+- kind: action
+  value: vanth-guardian-flock-harvest-the-wicked
+- kind: feature
+  value: vanth-guardian-flock-shepherds-touch
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: feature
+  value: troop-movement
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 33
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+presentation:
+  name: Vanth Guardian Flock
+  slug: vanth-guardian-flock
+  description: |-
+    **HP** 240 (4 segments); **Thresholds** 160 (3 segments), 80 (2 segments)
+
+    **Frightful Presence** 20 feet, DC 30
+
+    **Divine Innate Spells** *invisibility* (self only)

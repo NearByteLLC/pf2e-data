@@ -1,0 +1,27 @@
+# War of Immortals p. 17. The two apparition skills: trained while attuned, expert from 8th level, and master from 16th.
+# The apparition’s feature grants this one with the subjects fixed.
+id: crafter-in-the-vault-lore
+level: 1
+traits:
+- animist
+- apparition
+choices:
+- name: crafterInTheVaultLore
+  kind: lore
+  count: 2
+  applies: lore
+  options:
+  - Architecture
+  - Engineering
+proficiencyIncreases:
+- level: 8
+  choice: crafterInTheVaultLore
+  rank: expert
+- level: 16
+  choice: crafterInTheVaultLore
+  rank: master
+presentation:
+  name: Crafter in the Vault Skills
+  slug: crafter-in-the-vault-lore
+  description: |-
+    You are trained in Architecture Lore and Engineering Lore. Your proficiency rank in them increases to expert at 8th level and to master at 16th level.

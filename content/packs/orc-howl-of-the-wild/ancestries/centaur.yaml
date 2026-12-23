@@ -1,0 +1,56 @@
+# Howl of the Wild p. 29. Uncommon. The printed list also offers languages of the setting, each a setting language with
+# a slot (eng/setting-terms.yaml) and left out, since a language choice takes language definitions. The Bulk limits are
+# 2 higher. Not declared: that a character one size smaller can ride a centaur.
+id: centaur
+traits:
+- centaur
+- beast
+- humanoid
+- uncommon
+creatureTraits:
+- centaur
+- beast
+- humanoid
+hitPoints: 8
+size: large
+speedFeet: 30
+boosts:
+- strength
+- wisdom
+flaws:
+- charisma
+languages:
+- common
+- fey
+choices:
+- name: centaurFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: centaurLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - arboreal-language
+  - cyclops-language
+  - dwarven
+  - elven
+  - gnomish
+  - halfling-language
+effects:
+- kind: modify
+  fact: bulkLimit
+  type: untyped
+  value: 2
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Centaur
+  slug: centaur

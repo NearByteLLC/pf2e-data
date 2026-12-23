@@ -1,0 +1,18 @@
+# Battlecry! p. 26. An offensive tactic, carried for its stat-block text: the action reports `pincer-attack` to the
+# host, which runs it. A tactic is offered once it is in the folio; preparing it and drilling the squadmates are the
+# host’s.
+id: pincer-attack
+cost:
+  kind: actions
+  amount: 1
+traits:
+- commander
+- tactic
+effects:
+- kind: reportInformation
+  topic: pincer-attack
+presentation:
+  name: Pincer Attack
+  slug: pincer-attack
+  description: |-
+    You call for an aggressive formation designed for exploiting enemies’ vulnerabilities. Signal all squadmates; each can Step as a reaction. If any of your allies ends this movement adjacent to an opponent, that opponent is off-guard to melee attacks from you and all other squadmates who responded to Pincer Attack until the start of your next turn.

@@ -1,0 +1,56 @@
+# generated
+# Treasure Vault p. 66. Assassin Deity’s Kiss: its saving throw, DC, onset, maximum duration, and stages, with the
+# damage and conditions each stage applies.
+id: assassin-deitys-kiss-affliction
+level: 20
+traits:
+- injury
+- poison
+save: fortitude
+dc: 42
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 7
+      sides: 12
+    damageType: poison
+  - kind: applyCondition
+    condition: doomed
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 9
+      sides: 12
+    damageType: poison
+  - kind: applyCondition
+    condition: doomed
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 11
+      sides: 12
+    damageType: poison
+  - kind: applyCondition
+    condition: doomed
+    value: 3
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: 'Kiss of {{slot:assassinDeity}}'
+  slug: assassin-deitys-kiss-affliction
+  slots:
+    assassinDeity:
+      id: assassin-deity

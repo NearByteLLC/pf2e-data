@@ -1,0 +1,92 @@
+# generated
+# Howl of the Wild p. 172. Printed statistics; what no member carries is in the description as the printed line.
+id: desert-manticore
+level: 12
+size: large
+traits:
+- uncommon
+- beast
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 5
+  intelligence: -2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 22
+  armorClass: 33
+  fortitude: 25
+  reflex: 22
+  will: 22
+  acrobatics: 22
+  athletics: 25
+  deception: 22
+  intimidation: 26
+  stealth: 22
+speedFeet: 30
+speeds:
+  fly: 40
+maximumHitPoints: 270
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: desert-empire-language
+- settingSlot: desert-kingdom-language
+immunities:
+- poison
+- effectTrait: poison
+strikes:
+- key: jaws
+  attackModifier: 25
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 25
+  damage:
+    count: 4
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+- key: stinger
+  attackModifier: 25
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - desert-manticore-manticore-venom
+grants:
+- kind: action
+  value: desert-manticore-indomitable-beast
+- kind: action
+  value: desert-manticore-manticore-venom
+- kind: action
+  value: desert-manticore-scorpion-sting
+- kind: action
+  value: desert-manticore-venomous-flight
+- kind: action
+  value: grab
+- kind: feature
+  value: desert-manticore-manticore-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Desert Manticore
+  slug: desert-manticore

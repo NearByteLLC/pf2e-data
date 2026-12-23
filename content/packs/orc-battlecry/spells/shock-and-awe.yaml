@@ -1,0 +1,45 @@
+# Battlecry! p. 89. Carried for spell lists, builds, and its stat-block text: the cast reports `shock-and-awe` to the
+# host, which runs the spell.
+id: shock-and-awe
+rank: 5
+traditions:
+- arcane
+- occult
+traits:
+- auditory
+- concentrate
+- emotion
+- fear
+- illusion
+- manipulate
+- mental
+- visual
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 100
+area:
+  kind: burst
+  sizeFeet: 50
+duration:
+  kind: rounds
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: shock-and-awe
+presentation:
+  name: Shock and Awe
+  slug: shock-and-awe
+  description: |-
+    You create the illusion of cannons exploding, bullets and arrows flying, and magical ballistics firing, as an overwhelming torrent of information, both visual and auditory. Enemies in the area must attempt a Will save.
+
+    **Critical Success** The enemy is unaffected.
+
+    **Success** The target is frightened 1.
+
+    **Failure** The enemy is frightened 2 and stunned 1.
+
+    **Critical Failure** The enemy is frightened 3 and stunned 2.

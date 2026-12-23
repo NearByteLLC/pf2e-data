@@ -1,0 +1,122 @@
+# generated
+# Howl of the Wild p. 196. Printed statistics; what no member carries is in the description as the printed line.
+id: weremoose
+level: 3
+size: large
+traits:
+- beast
+- human
+- humanoid
+- werecreature
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 4
+  intelligence: -1
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 19
+  fortitude: 11
+  reflex: 8
+  will: 6
+  athletics: 9
+  intimidation: 8
+speedFeet: 30
+maximumHitPoints: 60
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: hatchet
+  definition:
+    packId: orc-player-core
+    id: hatchet
+  placement:
+    kind: stowed
+- key: hatchet-2
+  definition:
+    packId: orc-player-core
+    id: hatchet
+  placement:
+    kind: stowed
+- key: scale-mail
+  definition:
+    packId: orc-player-core
+    id: scale-mail
+  placement:
+    kind: worn
+materialWeaknesses:
+- material: silver
+  amount: 5
+strikes:
+- key: greataxe
+  weapon: greataxe
+  attackModifier: 11
+  damageModifier: 6
+- key: antler
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - weremoose-curse-of-the-weremoose
+- key: hatchet
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - sweep
+- key: hatchet-ranged
+  attackModifier: 8
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - thrown
+grants:
+- kind: feature
+  value: weremoose-deer-empathy
+- kind: feature
+  value: weremoose-cold-adaptation
+- kind: action
+  value: weremoose-change-shape
+- kind: action
+  value: weremoose-curse-of-the-weremoose
+- kind: feature
+  value: weremoose-moon-frenzy
+- kind: action
+  value: weremoose-thundering-charge
+presentation:
+  name: Weremoose
+  slug: weremoose
+  description: |-
+    **Languages** deer empathy
+
+    **Skills** Athletics +9 (+11 to Swim)

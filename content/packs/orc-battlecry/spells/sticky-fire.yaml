@@ -1,0 +1,32 @@
+# Battlecry! p. 91. Carried for spell lists, builds, and its stat-block text: the cast reports `sticky-fire` to the
+# host, which runs the spell.
+id: sticky-fire
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- concentrate
+- fire
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: sticky-fire
+presentation:
+  name: Sticky Fire
+  slug: sticky-fire
+  description: |-
+    You send a bubble of viscous liquid that sparks into flame. Make a spell attack roll against the target’s AC, dealing 1d8 fire damage and 1d8 persistent fire damage on a hit. The target is enfeebled 1 until they recover from their persistent fire damage.
+
+    **Heightened (+2)** The initial and persistent fire damage increase by 1d8.

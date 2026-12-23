@@ -1,0 +1,42 @@
+# generated
+# Battlecry! p. 187. Orc Raiding Party: the 3-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: orc-raiding-party-rip-them-up-3
+cost:
+  kind: actions
+  amount: 3
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 19
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 3
+      sides: 6
+      flat: 7
+presentation:
+  name: Rip Them Up (3 actions)
+  slug: orc-raiding-party-rip-them-up-3
+  description: |-
+    **Frequency** once per round; **Effect** The orc raiders batter all enemies in a 5-foot emanation with coordinated knuckle dagger strikes (DC 19 basic Reflex save). The damage depends on the number of actions.
+
+    [one-action] 1d6+2 piercing damage
+
+    [two-actions] 2d6+5 piercing damage
+
+    [three-actions] 3d6+7 piercing damage

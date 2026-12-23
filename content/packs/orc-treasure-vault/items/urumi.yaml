@@ -1,0 +1,41 @@
+# generated
+# Treasure Vault p. 25. A base weapon from the weapons tables.
+id: urumi
+category: weapon
+level: 0
+price:
+  gold: 2
+bulk: '2'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+traits:
+- deadly: d10
+- sweep
+labels:
+- uncommon
+presentation:
+  name: Urumi
+  slug: urumi
+  description: |-
+    A bouquet of whiplike blades extends from the hilt of this sword, enabling deadly, sweeping attacks.

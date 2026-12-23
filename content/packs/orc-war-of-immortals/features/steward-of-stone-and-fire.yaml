@@ -1,0 +1,71 @@
+# War of Immortals p. 20. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the 1st, 2nd-rank spells, printed in Rage of Elements, which no pack
+# carries. Not declared: the avatar form.
+id: steward-of-stone-and-fire
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: steward-of-stone-and-fire-lore
+  answers:
+    stewardOfStoneAndFireLore:
+    - Mountain
+    - Volcano
+- kind: spell
+  value: ignition
+  source: apparition-spellcasting
+- kind: spell
+  value: fireball
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: wall-of-fire
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: wall-of-stone
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: petrify
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: volcanic-eruption
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: earthquake
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: falling-stars
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Steward of Stone and Fire
+  slug: steward-of-stone-and-fire
+  description: |-
+    **Apparition Skills** Mountain Lore, Volcano Lore
+
+    **Apparition Spells Cantrip** *ignition*; **1st** *interposing earth*; **2nd** *exploding earth*; **3rd** *fireball*; **4th** *wall of fire*; **5th** *wall of stone*; **6th** *petrify*; **7th** *volcanic eruption*; **8th** *earthquake*; **9th** *falling stars*
+
+    **Vessel Spell** *earth’s bile*
+
+    **Avatar** *Blood of Planets* Speed 50 feet, burrow Speed 50 feet, ignore difficult terrain and greater difficult terrain*; **Melee** [one-action] avalanche of molten stone (reach 15 feet, versatile B), **Damage** 6d10+6 fire*; **Ranged** [one-action] cleansing eruption (fire, range 120 feet), **Damage** 6d6+6 fire

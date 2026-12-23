@@ -22,6 +22,24 @@ engine consumes.
 > Precious Ammunition feats name silver, cold iron and adamantine, whose rows only GM Core prints; the engine refuses the pack without it). It depends on `orc-player-core` for the spells its staves name.
 > `orc-npc-core` is a first draft of NPC Core: its 270 stat blocks, generated from the book, with the firearms, weapons, items, and rare spells printed beside them.
 > It depends on the four packs above, so a game that loads it needs all of them.
+> `orc-battlecry` is a first draft of Battlecry!: the jotunborn, 13 backgrounds, the commander and the guardian, 11 archetypes, 250 feats, a sorcerer
+> bloodline, 30 spells, 10 rituals, the base weapons and gear, 227 magic items, and 49 troops. It depends on the five packs above. Its followers, siege weapons,
+> vehicles, and skirmish rules are held: the engine has no model for them.
+> `orc-war-of-immortals` is a first draft of War of Immortals: the animist and the exemplar, 16 archetypes (with the mythic destinies), 321 feats, the mythic
+> callings, spells, 14 rituals, the storied weapons and armor, and the mythic runes as text, with the two errata releases applied. It depends on the packs above other than
+> `orc-npc-core` and `orc-battlecry`. Its mythic artifacts, monster templates, and named mythic monsters are held.
+> `orc-howl-of-the-wild` is a first draft of Howl of the Wild: six ancestries, four class options, seven archetypes, 270 feats, 33 spells, 112 items,
+> 76 creatures, and 19 animal companions, with the errata applied. It depends on the packs above other than `orc-npc-core`, `orc-battlecry`, and `orc-war-of-immortals`. Its siege weapons
+> and creature adjustments are held.
+> `orc-treasure-vault` is a first draft of Treasure Vault (Remastered): 1,034 items (base armor, shields, and weapons, runes, specific items, bombs, poisons, other
+> consumables, tattoos, spellhearts, staves, and wands) and three general feats. It depends on the packs above other than `orc-npc-core`, `orc-battlecry`,
+> `orc-war-of-immortals`, and `orc-howl-of-the-wild`. Its artifacts, cursed items, intelligent items, and relics are held.
+> `orc-dark-archive` is a first draft of Dark Archive (Remastered): the psychic and the thaumaturge, nine archetypes, 236 feats, 69 spells, seven rituals,
+> four backgrounds, a heritage, an oracle mystery, a witch patron, and 23 items, with the errata applied. It depends on the packs above other than `orc-npc-core`,
+> `orc-war-of-immortals`, `orc-howl-of-the-wild`, and `orc-treasure-vault`. Its mindscapes, hazards, curses, and case creatures are held.
+> `orc-feybound` is a first draft of Feybound: four ancestries, a versatile heritage, seven backgrounds, a bard muse, three archetypes, 134 feats, 12 spells,
+> six rituals, 50 items, 87 creatures, three animal companions, and three specific familiars. No errata had been published for the book when it was written. It depends on
+> `orc-player-core`, `orc-gm-core`, `orc-player-core-2`, and `orc-monster-core`. Its curses, oaths, one unique weapon, and creature adjustments are held.
 > `orc-monster-core-2` is a first draft of Monster Core 2: 393 of its 395 stat blocks (two named individuals are left out), generated from the book, with the two items and
 > six rituals printed beside them. It depends on `orc-monster-core` and the three packs that needs or shares names with (`orc-player-core`, `orc-gm-core`, `orc-player-core-2`).
 > `orc-impossible-magic` is a first draft of Impossible Magic: the magus, necromancer, runesmith, and summoner with their options and feats, seven more archetypes, four

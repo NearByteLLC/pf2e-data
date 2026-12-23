@@ -1,0 +1,118 @@
+# Battlecry! p. 31. Adds two tactics to the folio: a mobility or offensive tactic. Not declared: the expert, master, and
+# legendary tactics a commander qualifies for later, and that each is new to the folio.
+id: tactical-expansion
+level: 2
+traits:
+- commander
+choices:
+- name: tacticalExpansion
+  kind: option
+  count: 2
+  options:
+  - defensive-retreat
+  - gather-to-me
+  - mountaineering-training
+  - naval-training
+  - passage-of-lines
+  - protective-screen
+  - coordinating-maneuvers
+  - double-team
+  - end-it
+  - pincer-attack
+  - reload
+  - shields-up
+  - strike-hard
+  - tactical-takedown
+grants:
+- kind: action
+  value: defensive-retreat
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: defensive-retreat
+- kind: action
+  value: gather-to-me
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: gather-to-me
+- kind: action
+  value: mountaineering-training
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: mountaineering-training
+- kind: action
+  value: naval-training
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: naval-training
+- kind: action
+  value: passage-of-lines
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: passage-of-lines
+- kind: action
+  value: protective-screen
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: protective-screen
+- kind: action
+  value: coordinating-maneuvers
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: coordinating-maneuvers
+- kind: action
+  value: double-team
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: double-team
+- kind: action
+  value: end-it
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: end-it
+- kind: action
+  value: pincer-attack
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: pincer-attack
+- kind: action
+  value: reload
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: reload
+- kind: action
+  value: shields-up
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: shields-up
+- kind: action
+  value: strike-hard
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: strike-hard
+- kind: action
+  value: tactical-takedown
+  when:
+    kind: choice
+    name: tacticalExpansion
+    is: tactical-takedown
+category: class
+presentation:
+  name: Tactical Expansion
+  slug: tactical-expansion
+  description: |-
+    Your folio is filled with tactics and techniques you’ve devised based on study and experience. Add two additional tactics you qualify for to your folio.
+
+    **Special** You can take this feat multiple times, adding two new tactics to your folio each time.

@@ -1,0 +1,41 @@
+# Battlecry! p. 118. A base weapon from the weapons table.
+id: scourge
+category: weapon
+level: 0
+price:
+  silver: 1
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+traits:
+- agile
+- disarm
+- finesse
+- sweep
+labels:
+- nonlethal
+presentation:
+  name: Scourge
+  slug: scourge
+  description: |-
+    A scourge—also known as a cat-o’-nine-tails—is a set of several knotted cords made from cotton or leather and attached to a handle. While most scourges are more suitable for torture than combat, when fashioned into a weapon, a scourge can have metal barbs woven into the cords to pierce clothing and armor.

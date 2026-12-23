@@ -1,0 +1,36 @@
+# Dark Archive p. 143. Carried for spell lists, builds, and its stat-block text: the cast reports `purifying-veil` to
+# the host, which runs the spell.
+id: purifying-veil
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- rare
+- cleric
+- concentrate
+- holy
+- manipulate
+- spirit
+- water
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: purifying-veil
+presentation:
+  name: Purifying Veil
+  slug: purifying-veil
+  description: |-
+    **Targets** 1 Large or smaller creature
+
+    **Domain** water (apocryphal)
+
+    Drawing on the purifying powers of water, you call forth a veil of fine water droplets suffused with holy energy. The veil surrounds the target. Everything on each side of the veil is concealed from creatures on the opposite side, but the water doesn’t impede attacks or movement across the veil. If the target moves through the veil, it takes 4d6 spirit damage with a basic Will save. If the target leaves the veil, the spell ends.
+
+    **Heightened (+1)** The damage increases by 1d6.

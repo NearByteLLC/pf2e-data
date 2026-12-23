@@ -1,0 +1,131 @@
+# generated
+# Feybound p. 128. Printed statistics; what no member carries is in the description as the printed line.
+id: lurker-in-light
+level: 5
+size: small
+traits:
+- fey
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 2
+  intelligence: 2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 13
+  armorClass: 22
+  fortitude: 9
+  reflex: 14
+  will: 13
+  acrobatics: 14
+  nature: 11
+  occultism: 11
+  stealth: 14
+  survival: 13
+speedFeet: 25
+speeds:
+  fly: 25
+maximumHitPoints: 72
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- condition: blinded
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+- key: mote-of-light
+  attackModifier: 14
+  rangeIncrementFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: force
+  damageModifier: 2
+  traits:
+  - agile
+  - magical
+  riders:
+  - lurker-in-light-lurkers-glow
+grants:
+- kind: action
+  value: lurker-in-light-blend-with-light
+- kind: action
+  value: lurker-in-light-lurkers-glow
+- kind: action
+  value: lurker-in-light-ritual-gate
+- kind: feature
+  value: sneak-attack-2d6
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  attack: 14
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: summon-fey
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blindness
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: summon-fey
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Lurker in Light
+  slug: lurker-in-light
+  description: |-
+    **Ranged** [one-action] mote of light +14 (agile, magical, range increment 10 feet), **Damage** 2d4+2 force plus lurker’s glow
+
+    **Primal Innate Spells** *translocate* (only when in bright light, and only to an area in bright light)

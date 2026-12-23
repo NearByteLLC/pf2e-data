@@ -1,0 +1,121 @@
+# generated
+# Feybound p. 142. Printed statistics; what no member carries is in the description as the printed line.
+id: puka
+level: 2
+size: large
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 3
+  intelligence: 1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 5
+  reflex: 10
+  will: 7
+  athletics: 6
+  deception: 8
+  intimidation: 5
+  nature: 7
+  occultism: 4
+  stealth: 6
+  survival: 7
+  lore:
+  - subject: Farming
+    value: 4
+speedFeet: 40
+maximumHitPoints: 26
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+strikes:
+- key: hoof
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - finesse
+  - magical
+- key: spit
+  attackModifier: 9
+  effectTraits:
+  - cold
+  - poison
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: cold
+  damageModifier: 0
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 1
+      sides: 8
+    persistent: true
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: puka-unknowable-truth
+- kind: action
+  value: buck
+  parameters:
+    dc: 16
+- kind: action
+  value: puka-change-shape
+- kind: action
+  value: puka-wild-bolt
+- kind: action
+  value: puka-wild-ride
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 16
+  attack: 8
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: bane
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: bullhorn
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+    uses: atWill
+presentation:
+  name: Puka
+  slug: puka
+  description: |-
+    **Buck** [reaction] DC 16
+
+    **Ranged** [one-action] spit +9 (cold, magical, poison, range 30 feet), **Damage** 1d8 cold plus 1d8 persistent poison
+
+    **Primal Innate Spells** *wall of shrubs* (1)

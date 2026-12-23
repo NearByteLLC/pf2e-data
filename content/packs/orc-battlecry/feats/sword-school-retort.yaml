@@ -1,0 +1,18 @@
+# Battlecry! p. 55. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not declared:
+# Organization slot `sword-school` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: sword-school-retort
+level: 14
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: sword-school-duelist-dedication
+category: archetype
+presentation:
+  name: '{{slot:swordSchool.adjective}} Retort'
+  slug: sword-school-retort
+  slots:
+    swordSchool:
+      id: sword-school
+  description: |-
+    You can flow through combat reactions with graceful ease. At the start of each of your turns, you gain an additional reaction that you can use only for {{slot:swordSchool.adjective}} Riposte, Saving Slash, or any dueling action.

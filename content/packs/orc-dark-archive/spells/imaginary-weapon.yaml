@@ -1,0 +1,38 @@
+# Dark Archive p. 22. Carried for spell lists, builds, and its stat-block text: the cast reports `imaginary-weapon` to
+# the host, which runs the spell.
+id: imaginary-weapon
+rank: 1
+cantrip: true
+traits:
+- uncommon
+- attack
+- cantrip
+- concentrate
+- force
+- manipulate
+- psychic
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: imaginary-weapon
+presentation:
+  name: Imaginary Weapon
+  slug: imaginary-weapon
+  description: |-
+    **Range** touch
+
+    You create a simple weapon of force and lash out, its arc following your hand. Make a melee spell attack roll against your target’s AC. If you hit, you deal 2d6 force damage. On a critical success, you deal double damage and can choose to detonate your weapon to push the target 10 feet away from you.
+
+    **Heightened (+1)** The damage increases by 1d6.
+
+    **Amp** You form multiple force weapons to lash out at multiple foes. You can target two creatures, making an attack against each. These attacks each increase your multiple attack penalty, but you don’t increase your multiple attack penalty until after you make all the spell attack rolls.
+
+    **Amp Heightened (+1)** The damage increases by 2d6 instead of 1d6.

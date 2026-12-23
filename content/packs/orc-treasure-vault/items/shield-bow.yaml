@@ -1,0 +1,37 @@
+# generated
+# Treasure Vault p. 30. A base weapon from the weapons tables.
+# Not declared: that firing it takes a second hand.
+id: shield-bow
+category: weapon
+level: 0
+price:
+  gold: 5
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 50
+  reload: 0
+  ammunition: arrow
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+traits:
+- deadly: d8
+- parry
+presentation:
+  name: Shield Bow
+  slug: shield-bow
+  description: |-
+    As the name implies, a shield bow is a bow with an integrated shielding surface. While versatile and effective, a shield bow’s architecture limits its flexibility somewhat, decreasing its total draw strength and penetrating power.
