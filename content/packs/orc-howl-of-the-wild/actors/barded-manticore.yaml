@@ -1,0 +1,144 @@
+# generated
+# Howl of the Wild p. 173. Printed statistics; what no member carries is in the description as the printed line.
+id: barded-manticore
+level: 18
+size: large
+traits:
+- rare
+- beast
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 6
+  intelligence: 1
+  wisdom: 5
+  charisma: 6
+statistics:
+  perception: 33
+  armorClass: 42
+  fortitude: 32
+  reflex: 30
+  will: 29
+  acrobatics: 31
+  athletics: 35
+  crafting: 29
+  deception: 32
+  intimidation: 32
+  nature: 31
+speedFeet: 40
+speeds:
+  fly: 45
+maximumHitPoints: 440
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: jungle-people-language
+weaknesses:
+- type: electricity
+  value: 15
+strikes:
+- key: tail
+  attackModifier: 33
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 12
+  traits:
+  - magical
+- key: claw
+  attackModifier: 33
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 15
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 12
+  traits:
+  - agile
+  - magical
+- key: spike
+  attackModifier: 31
+  rangeIncrementFeet: 40
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - magical
+grants:
+- kind: action
+  value: barded-manticore-spell-reflection
+- kind: action
+  value: barded-manticore-arrange-scales
+- kind: feature
+  value: barded-manticore-metallic-coating
+- kind: action
+  value: barded-manticore-paired-spikes
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 40
+  attack: 35
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: wrathful-storm
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: tangling-creepers
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: impaling-spike
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: one-with-stone
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+    uses: atWill
+presentation:
+  name: Barded Manticore
+  slug: barded-manticore
+  description: |-
+    **Ranged** [one-action] spike +31 (magical, range increment 40 feet), **Damage** 3d8+15 piercing
+
+    **Primal Innate Spells** *field of razors* (6); *detect metal* (9); *needle darts* (9)

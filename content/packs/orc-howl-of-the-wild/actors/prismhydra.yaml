@@ -1,0 +1,79 @@
+# generated
+# Howl of the Wild p. 166. Printed statistics; what no member carries is in the description as the printed line.
+id: prismhydra
+level: 16
+size: huge
+traits:
+- rare
+- beast
+attributes:
+  strength: 9
+  dexterity: 6
+  constitution: 8
+  intelligence: -3
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 28
+  armorClass: 30
+  fortitude: 28
+  reflex: 26
+  will: 24
+  athletics: 33
+  stealth: 27
+  survival: 29
+speedFeet: 35
+speeds:
+  swim: 35
+maximumHitPoints: 290
+senses:
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: fangs
+  attackModifier: 31
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 14
+  riders:
+  - prismhydra-chromatic-explosion
+- key: spittle
+  attackModifier: 28
+  effectTraits:
+  - acid
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 12
+  damageType: acid
+  damageModifier: 0
+  riders:
+  - prismhydra-chromatic-explosion
+grants:
+- kind: feature
+  value: prismhydra-hydra-regeneration
+- kind: feature
+  value: prismhydra-prismatic-head-regrowth
+- kind: action
+  value: prismhydra-prismatic-backlash
+- kind: feature
+  value: stargut-hydra-reactive-heads
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: prismhydra-chromatic-explosion
+- kind: feature
+  value: all-around-vision
+presentation:
+  name: Prismhydra
+  slug: prismhydra
+  description: |-
+    **HP** HP (head) 36, prismatic head regrowth; Immunities area damage; Weaknesses slashing 15
+
+    **HP** hydra regeneration
+
+    **Ranged** [one-action] spittle +28 (acid, range increment 60 feet), **Damage** 1d12 acid plus chromatic explosion

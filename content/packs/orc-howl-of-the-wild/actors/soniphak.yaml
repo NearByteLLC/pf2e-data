@@ -1,0 +1,95 @@
+# generated
+# Howl of the Wild p. 141. Printed statistics; what no member carries is in the description as the printed line.
+id: soniphak
+level: 9
+size: huge
+traits:
+- beast
+attributes:
+  strength: 7
+  dexterity: 6
+  constitution: 4
+  intelligence: -2
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 21
+  armorClass: 27
+  fortitude: 21
+  reflex: 21
+  will: 15
+  acrobatics: 19
+  athletics: 20
+  survival: 17
+speedFeet: 20
+speeds:
+  fly: 50
+maximumHitPoints: 180
+senses:
+- kind: sensitiveEcholocation
+  channel: other
+  acuity: precise
+  rangeFeet: 120
+languages:
+- packId: orc-player-core
+  id: draconic
+immunities:
+- effectTrait: visual
+resistances:
+- type: sonic
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 19
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+- key: claw
+  attackModifier: 19
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: screech
+  attackModifier: 19
+  rangeIncrementFeet: 60
+  effectTraits:
+  - sonic
+  damage:
+    count: 6
+    sides: 6
+  damageType: sonic
+  damageModifier: 0
+  riders:
+  - soniphak-aftershock
+grants:
+- kind: feature
+  value: morthak-sensitive-echolocation
+- kind: action
+  value: soniphak-disruptive-screech
+- kind: action
+  value: soniphak-aftershock
+- kind: action
+  value: soniphak-shattering-scream
+- kind: feature
+  value: soniphak-snatch
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Soniphak
+  slug: soniphak
+  description: |-
+    **Perception** no vision
+
+    **Ranged** [one-action] screech +19 (range 60 feet, sonic), **Damage** 6d6 sonic plus aftershock

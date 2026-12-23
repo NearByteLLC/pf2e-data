@@ -1,0 +1,91 @@
+# generated
+# Howl of the Wild p. 135. Printed statistics; what no member carries is in the description as the printed line.
+id: decapod-dinghy
+level: 8
+size: gargantuan
+traits:
+- amphibious
+- beast
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 4
+  intelligence: -2
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 28
+  fortitude: 18
+  reflex: 15
+  will: 15
+  acrobatics: 15
+  athletics: 18
+  nature: 17
+  stealth: 15
+speedFeet: 30
+speeds:
+  climb: 25
+  swim: 25
+maximumHitPoints: 145
+senses:
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: water-elemental-language
+speaks: false
+immunities:
+- poison
+- effectTrait: poison
+weaknesses:
+- type: bludgeoning
+  value: 5
+strikes:
+- key: claw
+  attackModifier: 19
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 2
+      sides: 6
+- key: tentacle
+  attackModifier: 19
+  effectTraits:
+  - poison
+  reachFeet: 20
+  damage:
+    count: 5
+    sides: 6
+  damageType: poison
+  damageModifier: 0
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: decapod-dinghy-all-aboard
+- kind: action
+  value: decapod-dinghy-protect-passenger
+- kind: action
+  value: decapod-dinghy-anemone-transport
+- kind: action
+  value: decapod-dinghy-inflate-anemones
+- kind: action
+  value: decapod-dinghy-stinging-anemones
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Decapod Dinghy
+  slug: decapod-dinghy

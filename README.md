@@ -28,8 +28,9 @@ engine consumes.
 > `orc-war-of-immortals` is a first draft of War of Immortals: the animist and the exemplar, 16 archetypes (with the mythic destinies), 321 feats, the mythic
 > callings, spells, 14 rituals, the storied weapons and armor, and the mythic runes as text, with the two errata releases applied. It depends on the packs above other than
 > `orc-npc-core` and `orc-battlecry`. Its mythic artifacts, monster templates, and named mythic monsters are held.
-> `orc-howl-of-the-wild` is a first draft of Howl of the Wild: six ancestries, four class options, seven archetypes, 270 feats, 33 spells, 19 animal companions,
-> and 112 items, with the errata applied. It depends on the packs above other than `orc-npc-core`, `orc-battlecry`, and `orc-war-of-immortals`. Its siege weapons are held.
+> `orc-howl-of-the-wild` is a first draft of Howl of the Wild: six ancestries, four class options, seven archetypes, 270 feats, 33 spells, 112 items,
+> 76 creatures, and 19 animal companions, with the errata applied. It depends on the packs above other than `orc-npc-core`, `orc-battlecry`, and `orc-war-of-immortals`. Its siege weapons
+> and creature adjustments are held.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 
 The repository names a game system; it is not affiliated with or endorsed by the publisher of that system.

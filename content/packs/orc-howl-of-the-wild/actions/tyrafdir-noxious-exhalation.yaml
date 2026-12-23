@@ -1,0 +1,32 @@
+# generated
+# Howl of the Wild p. 165. Tyrafdir: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: tyrafdir-noxious-exhalation
+cost:
+  kind: actions
+  amount: 2
+traits:
+- curse
+- primal
+area:
+  kind: emanation
+  sizeFeet: 20
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 24
+  basic: true
+  damage:
+  - damageType: poison
+    damage:
+      count: 4
+      sides: 10
+presentation:
+  name: Noxious Exhalation
+  slug: tyrafdir-noxious-exhalation
+  description: |-
+    The tyrafdir breathes out a noxious mist from all of its mouths, spreading in a 20-foot emanation that deals 4d10 poison damage to creatures within the area (DC 24 basic Reflex save). Any creature that fails its save must attempt a DC 24 Will save or gain weakness to mental 10 and a –1 status penalty to Will saves for 24 hours. The tyrafdir can’t use Noxious Exhalation again for 1d4 rounds.

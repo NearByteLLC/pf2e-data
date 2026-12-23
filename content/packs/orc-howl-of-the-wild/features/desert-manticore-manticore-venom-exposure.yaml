@@ -1,0 +1,18 @@
+# generated
+# Howl of the Wild p. 172. Desert Manticore: exposes a creature its Strike damages.
+id: desert-manticore-manticore-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: desert-manticore-manticore-venom
+effects:
+- kind: applyAffliction
+  affliction: desert-manticore-manticore-venom-affliction
+  recipient: target
+presentation:
+  name: Manticore Venom
+  slug: desert-manticore-manticore-venom-exposure

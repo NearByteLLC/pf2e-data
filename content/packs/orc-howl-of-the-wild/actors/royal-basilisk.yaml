@@ -1,0 +1,116 @@
+# generated
+# Howl of the Wild p. 127. Printed statistics; what no member carries is in the description as the printed line.
+id: royal-basilisk
+level: 13
+size: huge
+traits:
+- rare
+- beast
+attributes:
+  strength: 8
+  dexterity: 5
+  constitution: 7
+  intelligence: -3
+  wisdom: 6
+  charisma: 2
+statistics:
+  perception: 27
+  armorClass: 33
+  fortitude: 26
+  reflex: 22
+  will: 23
+  acrobatics: 24
+  athletics: 27
+  stealth: 24
+  survival: 25
+speedFeet: 30
+speeds:
+  climb: 30
+  swim: 30
+maximumHitPoints: 290
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 120
+- kind: tremorsense
+  acuity: precise
+  rangeFeet: 60
+immunities:
+- poison
+- effectTrait: poison
+resistances:
+- type: acid
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+  - royal-basilisk-royal-basilisk-venom
+- key: tail
+  attackModifier: 27
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+- key: spit
+  attackModifier: 24
+  effectTraits:
+  - poison
+  rangeIncrementFeet: 120
+  damage:
+    count: 5
+    sides: 10
+  damageType: poison
+  damageModifier: 0
+  riders:
+  - royal-basilisk-royal-basilisk-venom
+grants:
+- kind: feature
+  value: royal-basilisk-crowned-royalty
+- kind: feature
+  value: royal-basilisk-miasmatic-shroud
+- kind: action
+  value: greater-constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 4
+        sides: 8
+        flat: 3
+    dc: 32
+- kind: action
+  value: royal-basilisk-royal-basilisk-venom
+- kind: action
+  value: royal-basilisk-stone-hewing-spit
+- kind: action
+  value: royal-basilisk-swallow-whole
+- kind: action
+  value: royal-basilisk-wrap-in-coils
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Royal Basilisk
+  slug: royal-basilisk
+  description: |-
+    **Items** iron crown
+
+    **Greater Constrict** [one-action] 4d8+3 bludgeoning, DC 32
+
+    **Ranged** [one-action] spit +24 (poison, range 120 feet), **Damage** 5d10 poison plus royal basilisk venom

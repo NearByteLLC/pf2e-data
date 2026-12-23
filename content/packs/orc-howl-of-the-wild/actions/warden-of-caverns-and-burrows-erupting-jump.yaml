@@ -1,0 +1,26 @@
+# generated
+# Howl of the Wild p. 203. Warden of Caverns and Burrows: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: warden-of-caverns-and-burrows-erupting-jump
+cost:
+  kind: actions
+  amount: 2
+traits:
+- primal
+area:
+  kind: emanation
+  sizeFeet: 15
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 42
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 6
+      sides: 12
+presentation:
+  name: Erupting Jump
+  slug: warden-of-caverns-and-burrows-erupting-jump
+  description: |-
+    The warden draws out a stream of lava, then jumps off the solidifying mass as it cools. The warden Leaps up to twice their Speed. When they land, the force of the impact deals 6d12 bludgeoning damage to all creatures within a 15-foot emanation with a DC 42 basic Fortitude save. On a critical failure, the creature is also pushed 10 feet away from the warden.

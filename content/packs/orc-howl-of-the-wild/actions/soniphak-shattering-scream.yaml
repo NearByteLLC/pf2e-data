@@ -1,0 +1,27 @@
+# generated
+# Howl of the Wild p. 141. Soniphak: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: soniphak-shattering-scream
+cost:
+  kind: actions
+  amount: 2
+traits:
+- sonic
+area:
+  kind: burst
+  sizeFeet: 15
+rangeFeet: 60
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 28
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 5
+      sides: 6
+presentation:
+  name: Shattering Scream
+  slug: soniphak-shattering-scream
+  description: |-
+    The soniphak can focus its screech at a stone or rock surface within 60 feet to create an explosion in a 15-foot burst from the point of impact. Creatures in the area take 5d6 piercing damage (DC 28 basic Reflex save), and the area becomes difficult terrain due to fragments of loose stone.

@@ -1,0 +1,81 @@
+# generated
+# Howl of the Wild p. 165. Printed statistics; what no member carries is in the description as the printed line.
+id: tyrafdir
+level: 11
+size: huge
+traits:
+- uncommon
+- beast
+- fey
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 6
+  intelligence: -3
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 24
+  reflex: 21
+  will: 18
+  athletics: 23
+  deception: 21
+  survival: 22
+speedFeet: 25
+maximumHitPoints: 190
+senses:
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+immunities:
+- mental
+- effectTrait: mental
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: jaws
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+- key: deceptive-jaws
+  attackModifier: 24
+  effectTraits:
+  - mental
+  reachFeet: 15
+  damageCategory: nonlethal
+  damage:
+    count: 2
+    sides: 10
+  damageType: mental
+  damageModifier: 9
+grants:
+- kind: feature
+  value: tyrafdir-deceptive-heads
+- kind: feature
+  value: tyrafdir-deceptive-regrowth
+- kind: feature
+  value: tyrafdir-hydra-regeneration
+- kind: feature
+  value: stargut-hydra-reactive-heads
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: tyrafdir-noxious-exhalation
+- kind: feature
+  value: all-around-vision
+presentation:
+  name: Tyrafdir
+  slug: tyrafdir
+  description: |-
+    **HP** HP (head) 30, deceptive regrowth; Immunities area damage; Weakness cold iron 10, slashing 10
+
+    **HP** hydra regeneration
+
+    **Melee** [one-action] deceptive jaws +24 (illusion, mental, nonlethal, reach 15 feet), **Damage** 2d10+9 mental

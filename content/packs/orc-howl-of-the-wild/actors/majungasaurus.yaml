@@ -1,0 +1,68 @@
+# generated
+# Howl of the Wild p. 137. Printed statistics; what no member carries is in the description as the printed line.
+id: majungasaurus
+level: 6
+size: huge
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 6
+  dexterity: 5
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 12
+  armorClass: 23
+  fortitude: 14
+  reflex: 17
+  will: 12
+  acrobatics: 15
+  athletics: 16
+  intimidation: 14
+  stealth: 16
+speedFeet: 25
+maximumHitPoints: 120
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 16
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: foot
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: majungasaurus-startling-roar
+- kind: action
+  value: majungasaurus-crack-bones
+- kind: feature
+  value: majungasaurus-frightened-prey
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Majungasaurus
+  slug: majungasaurus

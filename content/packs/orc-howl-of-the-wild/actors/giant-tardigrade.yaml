@@ -1,0 +1,75 @@
+# generated
+# Howl of the Wild p. 187. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-tardigrade
+level: 9
+size: huge
+traits:
+- amphibious
+- animal
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 6
+  intelligence: -5
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 16
+  armorClass: 23
+  fortitude: 23
+  reflex: 16
+  will: 16
+  athletics: 19
+  stealth: 14
+  survival: 18
+speedFeet: 25
+speeds:
+  climb: 25
+maximumHitPoints: 120
+senses:
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+resistances:
+- type: all
+  value: 10
+strikes:
+- key: stylet
+  attackModifier: 19
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 8
+- key: claws
+  attackModifier: 19
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: giant-tardigrade-eyespots
+- kind: action
+  value: giant-tardigrade-tun-state
+- kind: action
+  value: giant-tardigrade-vacuum-mouth
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Tardigrade
+  slug: giant-tardigrade

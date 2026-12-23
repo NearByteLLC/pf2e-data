@@ -1,0 +1,66 @@
+# generated
+# Howl of the Wild p. 151. Printed statistics; what no member carries is in the description as the printed line.
+id: sporeback-frog
+level: 5
+size: large
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 5
+  intelligence: -4
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 15
+  reflex: 12
+  will: 9
+  acrobatics: 10
+  athletics: 12
+  stealth: 13
+speedFeet: 25
+speeds:
+  burrow: 20
+maximumHitPoints: 94
+senses:
+- kind: lowLightVision
+  acuity: precise
+resistances:
+- type: poison
+  value: 8
+weaknesses:
+- type: fire
+  value: 4
+strikes:
+- key: jaws
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: tongue
+  attackModifier: 15
+  reachFeet: 15
+  riders:
+  - sporeback-frog-seed-spores
+grants:
+- kind: action
+  value: sporeback-frog-seed-spores
+- kind: action
+  value: sporeback-frog-soporific-spores
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Sporeback Frog
+  slug: sporeback-frog
+  description: |-
+    **Skills** Athletics +12 (+16 to High Jump or Long Jump)

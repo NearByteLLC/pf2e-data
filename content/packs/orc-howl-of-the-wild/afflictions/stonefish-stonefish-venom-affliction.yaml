@@ -1,0 +1,50 @@
+# generated
+# Howl of the Wild p. 148. Stonefish.
+id: stonefish-stonefish-venom-affliction
+level: 0
+traits:
+- poison
+save: fortitude
+dc: 16
+maximumDuration:
+  kind: hours
+  amount: 3
+stages:
+- effects:
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: minutes
+      amount: 10
+  duration:
+    kind: minutes
+    amount: 10
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: hours
+      amount: 1
+  duration:
+    kind: hours
+    amount: 1
+presentation:
+  name: Stonefish Venom
+  slug: stonefish-stonefish-venom-affliction

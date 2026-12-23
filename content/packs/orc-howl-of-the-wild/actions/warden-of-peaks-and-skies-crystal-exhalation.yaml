@@ -1,0 +1,31 @@
+# generated
+# Howl of the Wild p. 209. Warden of Peaks and Skies: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: warden-of-peaks-and-skies-crystal-exhalation
+cost:
+  kind: actions
+  amount: 2
+traits:
+- cold
+- primal
+area:
+  kind: cone
+  sizeFeet: 60
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 44
+  basic: true
+  damage:
+  - damageType: cold
+    damage:
+      count: 4
+      sides: 8
+  - damageType: slashing
+    damage:
+      count: 4
+      sides: 8
+presentation:
+  name: Crystal Exhalation
+  slug: warden-of-peaks-and-skies-crystal-exhalation
+  description: |-
+    The warden breathes, creating a storm of ice crystals. All creatures in a 60-foot cone take 4d8 cold damage and 4d8 slashing damage (DC 44 basic Reflex save). On a critical failure, a creature is immobilized by ice. The warden then can’t use Crystal Exhalation for 1d4 rounds.

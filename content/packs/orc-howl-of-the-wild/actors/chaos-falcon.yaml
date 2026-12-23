@@ -1,0 +1,91 @@
+# generated
+# Howl of the Wild p. 143. Printed statistics; what no member carries is in the description as the printed line.
+id: chaos-falcon
+level: 10
+size: huge
+traits:
+- rare
+- air
+- beast
+- electricity
+- fire
+- water
+attributes:
+  strength: 5
+  dexterity: 7
+  constitution: 3
+  intelligence: 4
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 18
+  armorClass: 29
+  fortitude: 19
+  reflex: 22
+  will: 16
+  acrobatics: 22
+  athletics: 19
+  nature: 19
+  stealth: 19
+speedFeet: 25
+speeds:
+  fly: 50
+maximumHitPoints: 180
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: air-elemental-language
+resistances:
+- type: fire
+  value: 10
+- type: electricity
+  value: 10
+- type: cold
+  value: 10
+strikes:
+- key: beak
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 10
+- key: talon
+  attackModifier: 21
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+- key: bolt
+  attackModifier: 23
+  rangeIncrementFeet: 120
+  damage:
+    count: 6
+    sides: 6
+  damageType: fire
+  damageModifier: 0
+  riders:
+  - chaos-falcon-storm-bolt
+grants:
+- kind: feature
+  value: chaos-falcon-stormsight
+- kind: feature
+  value: chaos-falcon-storm-nexus
+- kind: action
+  value: chaos-falcon-dive-bomb
+- kind: action
+  value: chaos-falcon-flash-storm
+- kind: action
+  value: chaos-falcon-storm-bolt
+presentation:
+  name: Chaos Falcon
+  slug: chaos-falcon
+  description: |-
+    **Ranged** [one-action] bolt +23 (range 120 feet), **Damage** 6d6 fire plus storm bolt

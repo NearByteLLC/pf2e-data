@@ -1,0 +1,73 @@
+# generated
+# Howl of the Wild p. 125. Printed statistics; what no member carries is in the description as the printed line.
+id: apothecary-bee
+level: 7
+size: tiny
+traits:
+- animal
+attributes:
+  strength: 1
+  dexterity: 6
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 14
+  reflex: 19
+  will: 13
+  acrobatics: 17
+  stealth: 17
+  thievery: 15
+speedFeet: 10
+speeds:
+  climb: 10
+  fly: 50
+maximumHitPoints: 115
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: potionsight
+  channel: other
+  acuity: precise
+  rangeFeet: 60
+startingItems:
+- key: moderate-healing-potion
+  definition:
+    packId: orc-gm-core
+    id: moderate-healing-potion
+  placement:
+    kind: stowed
+strikes:
+- key: stinger-magical-poison
+  attackModifier: 19
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 3
+      sides: 6
+grants:
+- kind: feature
+  value: apothecary-bee-internal-cauldron
+- kind: feature
+  value: apothecary-bee-potionsight
+- kind: feature
+  value: apothecary-bee-smoke-susceptibility
+- kind: action
+  value: apothecary-bee-drain-potion
+- kind: action
+  value: apothecary-bee-ingest-potion
+- kind: action
+  value: apothecary-bee-inject-potion
+presentation:
+  name: Apothecary Bee
+  slug: apothecary-bee
+  description: |-
+    **Weaknesses** smoke susceptibility

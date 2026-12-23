@@ -1,0 +1,139 @@
+# generated
+# Howl of the Wild p. 209. Printed statistics; what no member carries is in the description as the printed line.
+id: warden-of-peaks-and-skies
+level: 22
+size: gargantuan
+traits:
+- unique
+- air
+- beast
+attributes:
+  strength: 8
+  dexterity: 12
+  constitution: 9
+  intelligence: 6
+  wisdom: 10
+  charisma: 8
+statistics:
+  perception: 40
+  armorClass: 48
+  fortitude: 36
+  reflex: 40
+  will: 38
+  acrobatics: 42
+  diplomacy: 34
+  medicine: 38
+  nature: 40
+  survival: 38
+  lore:
+  - subject: Bird
+    value: 38
+  - subject: Mountain
+    value: 38
+speedFeet: 60
+speeds:
+  fly: 240
+maximumHitPoints: 445
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+immunities:
+- electricity
+resistances:
+- type: fire
+  value: 15
+- type: cold
+  value: 15
+strikes:
+- key: beak
+  attackModifier: 41
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - finesse
+  - magical
+- key: horned-crown
+  attackModifier: 41
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: gale-blast
+  attackModifier: 39
+  effectTraits:
+  - air
+  rangeIncrementFeet: 90
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: warden-of-peaks-and-skies-stormsight
+- kind: feature
+  value: voice-of-nature
+- kind: feature
+  value: wardens-crown
+- kind: action
+  value: warden-of-peaks-and-skies-crystal-exhalation
+- kind: action
+  value: warden-of-peaks-and-skies-orogenesis-dive
+- kind: action
+  value: warden-of-peaks-and-skies-song-of-the-skies
+- kind: action
+  value: warden-of-peaks-and-skies-tempest-downdrafts
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 45
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: revival
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wrathful-storm
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: constant
+presentation:
+  name: Warden of Peaks and Skies
+  slug: warden-of-peaks-and-skies
+  description: |-
+    **Languages** voice of nature
+
+    **Saves** +1 to all saves vs. primal
+
+    **Speed** unfettered movement
+
+    **Ranged** [one-action] gale blast +39 (air, magical, range increment 90 feet), **Damage** 2d8+16 bludgeoning plus 2d8 electricity
+
+    **Primal Innate Spells** *soothing spring* (9)

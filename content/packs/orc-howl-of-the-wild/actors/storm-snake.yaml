@@ -1,0 +1,58 @@
+# generated
+# Howl of the Wild p. 185. Printed statistics; what no member carries is in the description as the printed line.
+id: storm-snake
+level: 5
+traits:
+- beast
+- dragon
+- electricity
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 2
+  intelligence: -1
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 12
+  reflex: 15
+  will: 9
+  acrobatics: 11
+  stealth: 10
+speedFeet: 30
+speeds:
+  fly: 30
+maximumHitPoints: 70
+senses:
+- kind: lowLightVision
+  acuity: precise
+resistances:
+- type: electricity
+  value: 8
+strikes:
+- key: tail
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 5
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 4
+grants:
+- kind: action
+  value: storm-snake-static-shock
+- kind: action
+  value: storm-snake-lightning-strike
+- kind: action
+  value: storm-snake-static-field
+presentation:
+  name: Storm Snake
+  slug: storm-snake
+  description: |-
+    **Skills** Acrobatics +11 (+13 to Fly)

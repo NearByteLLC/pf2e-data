@@ -1,0 +1,73 @@
+# generated
+# Howl of the Wild p. 179. Printed statistics; what no member carries is in the description as the printed line.
+id: helicoprion
+level: 10
+size: gargantuan
+traits:
+- uncommon
+- animal
+- aquatic
+attributes:
+  strength: 8
+  dexterity: 3
+  constitution: 6
+  intelligence: -4
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 21
+  armorClass: 28
+  fortitude: 22
+  reflex: 19
+  will: 16
+  athletics: 24
+  stealth: 17
+  survival: 15
+speedFeet: 0
+speeds:
+  swim: 60
+maximumHitPoints: 230
+senses:
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 100
+strikes:
+- key: jaws
+  attackModifier: 22
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 12
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 8
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: goblin-shark-blood-scent
+- kind: action
+  value: helicoprion-deshell
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 10
+        flat: 10
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Helicoprion
+  slug: helicoprion
+  description: |-
+    **Swallow Whole** [one-action] Huge, 2d10+10 bludgeoning, Rupture 22

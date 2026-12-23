@@ -1,0 +1,29 @@
+# generated
+# Howl of the Wild p. 152. Magnetic Gecko: the area, the damage, the basic save, and the recovery are declared.
+id: magnetic-gecko-launch-metal
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: emanation
+  sizeFeet: 10
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 17
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Launch Metal
+  slug: magnetic-gecko-launch-metal
+  description: |-
+    The gecko repulses the metal attached to its body in all directions, dealing 2d6 bludgeoning damage (DC 17 basic Reflex save) to all creatures in a 10‑foot emanation. The gecko can’t use Launch Metal again for 1d4 rounds.

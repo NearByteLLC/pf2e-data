@@ -1,0 +1,104 @@
+# generated
+# Howl of the Wild p. 128. Printed statistics; what no member carries is in the description as the printed line.
+id: blooming-guardian
+level: 15
+size: large
+traits:
+- beast
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 5
+  intelligence: 1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 29
+  armorClass: 36
+  fortitude: 32
+  reflex: 23
+  will: 25
+  athletics: 30
+  intimidation: 21
+  nature: 29
+  survival: 27
+speedFeet: 50
+maximumHitPoints: 360
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 40
+languages:
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: void
+  value: 15
+weaknesses:
+- type: fire
+  value: 15
+strikes:
+- key: antlers
+  attackModifier: 28
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 5
+- key: hooves
+  attackModifier: 26
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 5
+  riders:
+  - packId: orc-monster-core
+    id: improved-knockdown
+grants:
+- kind: feature
+  value: blooming-guardian-petal-form
+- kind: action
+  value: buck
+  parameters:
+    dc: 36
+- kind: action
+  value: blooming-guardian-budding-siphon
+- kind: action
+  value: blooming-guardian-full-bloom
+- kind: action
+  value: blooming-guardian-goring-charge
+- kind: action
+  value: blooming-guardian-wail-of-the-forest
+- kind: action
+  value: improved-knockdown
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 33
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: animal-vision
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 4
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 4
+    uses: constant
+presentation:
+  name: Blooming Guardian
+  slug: blooming-guardian
+  description: |-
+    **Languages** *speak with animals*, *speak with plants*
+
+    **Buck** [reaction] DC 36

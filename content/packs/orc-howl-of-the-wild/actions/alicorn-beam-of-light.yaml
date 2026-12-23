@@ -1,0 +1,39 @@
+# generated
+# Howl of the Wild p. 191. Alicorn: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: alicorn-beam-of-light
+cost:
+  kind: actions
+  amount: 2
+traits:
+- arcane
+- concentrate
+- fire
+- holy
+- light
+area:
+  kind: line
+  sizeFeet: 120
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 36
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 16
+      sides: 6
+  - damageType: spirit
+    damage:
+      count: 8
+      sides: 6
+presentation:
+  name: Beam of Light
+  slug: alicorn-beam-of-light
+  description: |-
+    The alicorn harnesses a powerful burning ray of light from their horn. Creatures in a 120-foot line take 16d6 fire damage (DC 36 basic Fortitude save). An unholy creature in the area takes an additional 8d6 spirit damage. If the light passes through an area of magical darkness or targets a creature affected by magical darkness, the beam attempts to counteract the darkness (counteract modifier +28, counteract rank 8th). The alicorn can’t use its Beam of Light again for 1d4 rounds.

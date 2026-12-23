@@ -1,0 +1,101 @@
+# generated
+# Howl of the Wild p. 183. Printed statistics; what no member carries is in the description as the printed line.
+id: mirror-wolf
+level: 7
+traits:
+- beast
+- incorporeal
+- spirit
+attributes:
+  strength: 3
+  dexterity: 6
+  constitution: 2
+  intelligence: 1
+  wisdom: 3
+  charisma: -2
+statistics:
+  perception: 18
+  armorClass: 24
+  fortitude: 14
+  reflex: 19
+  will: 15
+  acrobatics: 15
+  athletics: 12
+  intimidation: 11
+  stealth: 19
+  survival: 17
+speedFeet: 35
+maximumHitPoints: 117
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+resistances:
+- type: all
+  value: 7
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - vitality
+  nonMagicalMultiplier: 2
+strikes:
+- key: jaws
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: force
+  damageModifier: 8
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: action
+  value: mirror-wolf-visage-strike
+- kind: feature
+  value: mirror-wolf-bond-with-mortal
+- kind: action
+  value: mirror-wolf-strafing-strike
+- kind: action
+  value: sunscale-serpent-bonded-strike
+- kind: feature
+  value: mirror-wolf-lingering-assailant
+- kind: feature
+  value: mirror-wolf-pack-attack
+- kind: action
+  value: knockdown
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Mirror Wolf
+  slug: mirror-wolf
+  description: |-
+    **Languages** *truespeech*

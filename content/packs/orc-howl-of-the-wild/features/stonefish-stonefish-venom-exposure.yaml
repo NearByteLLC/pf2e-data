@@ -1,0 +1,18 @@
+# generated
+# Howl of the Wild p. 148. Stonefish: exposes a creature its Strike damages.
+id: stonefish-stonefish-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: stonefish-stonefish-venom
+effects:
+- kind: applyAffliction
+  affliction: stonefish-stonefish-venom-affliction
+  recipient: target
+presentation:
+  name: Stonefish Venom
+  slug: stonefish-stonefish-venom-exposure

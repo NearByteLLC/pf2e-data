@@ -1,0 +1,51 @@
+# generated
+# Howl of the Wild p. 172. Desert Manticore.
+id: desert-manticore-manticore-venom-affliction
+level: 12
+traits:
+- poison
+save: fortitude
+dc: 32
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 5
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 3
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Manticore Venom
+  slug: desert-manticore-manticore-venom-affliction

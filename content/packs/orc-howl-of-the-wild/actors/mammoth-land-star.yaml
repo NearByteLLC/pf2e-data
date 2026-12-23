@@ -1,0 +1,88 @@
+# generated
+# Howl of the Wild p. 169. Printed statistics; what no member carries is in the description as the printed line.
+id: mammoth-land-star
+level: 8
+size: huge
+traits:
+- animal
+- mindless
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 6
+  intelligence: -5
+  wisdom: 4
+  charisma: -2
+statistics:
+  perception: 19
+  armorClass: 26
+  fortitude: 19
+  reflex: 13
+  will: 15
+  athletics: 16
+  stealth: 15
+  survival: 18
+speedFeet: 25
+maximumHitPoints: 100
+senses:
+- kind: scent
+  acuity: precise
+  rangeFeet: 100
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+immunities:
+- mental
+- effectTrait: mental
+strikes:
+- key: feet
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: limb-spines
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - mammoth-land-star-spiny-venom
+grants:
+- kind: feature
+  value: mammoth-land-star-limb-regrowth
+- kind: feature
+  value: mammoth-land-star-regrowth
+- kind: action
+  value: mammoth-land-star-detach
+- kind: action
+  value: mammoth-land-star-digest
+- kind: action
+  value: mammoth-land-star-glide
+- kind: action
+  value: mammoth-land-star-pry
+- kind: action
+  value: mammoth-land-star-spiny-venom
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Mammoth Land Star
+  slug: mammoth-land-star
+  description: |-
+    **Skills** Survival +18 (+19 to Track)
+
+    **HP** HP (limb) 25, regrowth; Immunities mental
+
+    **HP** limb regrowth, regeneration 20 (reduced by 4 for each missing limb)

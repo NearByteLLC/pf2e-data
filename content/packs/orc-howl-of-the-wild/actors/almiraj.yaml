@@ -1,0 +1,84 @@
+# generated
+# Howl of the Wild p. 124. Printed statistics; what no member carries is in the description as the printed line.
+id: almiraj
+level: 4
+size: small
+traits:
+- uncommon
+- animal
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 4
+  intelligence: -4
+  wisdom: 0
+  charisma: 3
+statistics:
+  perception: 14
+  armorClass: 20
+  fortitude: 14
+  reflex: 11
+  will: 8
+  athletics: 13
+  stealth: 10
+  survival: 8
+speedFeet: 35
+speeds:
+  burrow: 25
+maximumHitPoints: 63
+senses:
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 40
+strikes:
+- key: horn
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+- key: jaws
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 5
+    dc: 22
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: almiraj-final-shake
+- kind: action
+  value: almiraj-goring-charge
+- kind: action
+  value: almiraj-into-the-earth
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Almiraj
+  slug: almiraj
+  description: |-
+    **Frightful Presence** 5 feet, DC 22. Creatures that critically fail are also fleeing for 1 round.
+
+    **Reactive Strike** [reaction] Horn only. Fleeing creatures take an additional 1d6 persistent bleed damage. On a critical hit, the target is knocked prone.

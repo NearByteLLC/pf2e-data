@@ -1,0 +1,145 @@
+# generated
+# Howl of the Wild p. 191. Printed statistics; what no member carries is in the description as the printed line.
+id: alicorn
+level: 15
+size: huge
+traits:
+- rare
+- beast
+- fey
+- holy
+attributes:
+  strength: 8
+  dexterity: 7
+  constitution: 4
+  intelligence: 6
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 27
+  armorClass: 36
+  fortitude: 26
+  reflex: 26
+  will: 29
+  acrobatics: 27
+  arcana: 27
+  athletics: 27
+  diplomacy: 30
+  stealth: 25
+speedFeet: 40
+speeds:
+  fly: 80
+maximumHitPoints: 320
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+immunities:
+- poison
+- effectTrait: poison
+strikes:
+- key: horn
+  attackModifier: 29
+  effectTraits:
+  - holy
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+  riders:
+  - alicorn-ghost-touch
+- key: hoof
+  attackModifier: 29
+  effectTraits:
+  - holy
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+  riders:
+  - alicorn-ghost-touch
+- key: wing
+  attackModifier: 29
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  riders:
+  - alicorn-ghost-touch
+grants:
+- kind: feature
+  value: alicorn-wild-empathy
+- kind: action
+  value: alicorn-draw-in-magic
+- kind: action
+  value: alicorn-aerial-attack
+- kind: action
+  value: alicorn-beam-of-light
+- kind: action
+  value: alicorn-ghost-touch
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 36
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: wall-of-force
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: telepathy
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: banishment
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Alicorn
+  slug: alicorn
