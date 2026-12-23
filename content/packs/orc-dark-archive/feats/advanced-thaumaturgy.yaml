@@ -1,0 +1,26 @@
+# Dark Archive p. 49. Grants a thaumaturge feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-thaumaturgy
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-thaumaturgy
+repeatable: true
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - thaumaturge
+category: archetype
+presentation:
+  name: Advanced Thaumaturgy
+  slug: advanced-thaumaturgy
+  description: |-
+    You gain one thaumaturge feat. For the purpose of meeting its prerequisites, your thaumaturge level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another thaumaturge feat.

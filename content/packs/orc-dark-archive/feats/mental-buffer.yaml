@@ -1,0 +1,20 @@
+# Dark Archive p. 24. Resistance to mental damage. Not declared: the greater resistance while the psyche is unleashed.
+id: mental-buffer
+level: 1
+traits:
+- psychic
+effects:
+- kind: modify
+  fact: resistance
+  key: mental
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+category: class
+presentation:
+  name: Mental Buffer
+  slug: mental-buffer
+  description: |-
+    Your mind deflects some amount of harm from attacks that induce pain or manipulate your mind directly. You gain resistance to mental damage equal to half your level (minimum 1). This resistance increases to equal to your level while your Psyche is Unleashed.

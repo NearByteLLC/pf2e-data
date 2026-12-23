@@ -1,0 +1,284 @@
+# Dark Archive pp. 9-15. The subconscious mind sets the key attribute, which is also the attribute of the class source.
+# The rows count what the psychic chooses; the conscious mind’s grants come on top. Not declared: the 10th-rank slot
+# (Infinite Mind) and the focus pool of 2 Focus Points.
+id: psychic
+traits:
+- psychic
+featTrait: psychic
+choices:
+- name: psychicSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 3
+    minimum: 3
+  applies: training
+hitPoints: 6
+keyAttribute:
+  classOption: subconsciousMind
+proficiencies:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: expert
+- statistic: occultism
+  rank: trained
+- statistic: classDc
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - psychic-spellcasting
+  - psychic-spell-repertoire
+  - psi-cantrips-and-amps
+  - unleash-psyche-feature
+  - subconscious-mind
+  - conscious-mind
+- level: 3
+  features:
+  - psychic-signature-spells
+- level: 5
+  features:
+  - clarity-of-focus
+  - precognitive-reflexes
+- level: 7
+  features:
+  - psychic-expert-spellcaster
+- level: 9
+  features:
+  - psychic-fortitude-expertise
+- level: 11
+  features:
+  - extrasensory-perception
+  - walls-of-will
+  - psychic-weapon-expertise
+- level: 13
+  features:
+  - personal-barrier
+  - psychic-weapon-specialization
+- level: 15
+  features:
+  - psychic-master-spellcaster
+- level: 17
+  features:
+  - fortress-of-will
+- level: 19
+  features:
+  - infinite-mind
+  - psychic-legendary-spellcaster
+proficiencyIncreases:
+- level: 5
+  statistic: reflex
+  rank: expert
+- level: 9
+  statistic: fortitude
+  rank: expert
+- level: 11
+  statistic: perception
+  rank: expert
+- level: 11
+  weaponCategory: simple
+  rank: expert
+- level: 11
+  weaponCategory: unarmed
+  rank: expert
+- level: 11
+  statistic: will
+  rank: master
+- level: 13
+  armorCategory: unarmored
+  rank: expert
+- level: 17
+  statistic: will
+  rank: legendary
+featSlots:
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: subconsciousMind
+  level: 1
+- name: consciousMind
+  level: 1
+spellcasting:
+  tradition: occult
+  type: spontaneous
+  keyAttribute:
+    classOption: subconsciousMind
+  proficiency: trained
+  slots:
+  - level: 1
+    rank: 1
+    count: 1
+  - level: 2
+    rank: 1
+    count: 2
+  - level: 3
+    rank: 2
+    count: 1
+  - level: 4
+    rank: 2
+    count: 2
+  - level: 5
+    rank: 3
+    count: 1
+  - level: 6
+    rank: 3
+    count: 2
+  - level: 7
+    rank: 4
+    count: 1
+  - level: 8
+    rank: 4
+    count: 2
+  - level: 9
+    rank: 5
+    count: 1
+  - level: 10
+    rank: 5
+    count: 2
+  - level: 11
+    rank: 6
+    count: 1
+  - level: 12
+    rank: 6
+    count: 2
+  - level: 13
+    rank: 7
+    count: 1
+  - level: 14
+    rank: 7
+    count: 2
+  - level: 15
+    rank: 8
+    count: 1
+  - level: 16
+    rank: 8
+    count: 2
+  - level: 17
+    rank: 9
+    count: 1
+  - level: 18
+    rank: 9
+    count: 2
+  cantrips:
+  - level: 1
+    count: 3
+  repertoire:
+  - level: 1
+    count: 1
+  - level: 2
+    count: 1
+  - level: 3
+    count: 1
+  - level: 4
+    count: 1
+  - level: 5
+    count: 1
+  - level: 6
+    count: 1
+  - level: 7
+    count: 1
+  - level: 8
+    count: 1
+  - level: 9
+    count: 1
+  - level: 10
+    count: 1
+  - level: 11
+    count: 1
+  - level: 12
+    count: 1
+  - level: 13
+    count: 1
+  - level: 14
+    count: 1
+  - level: 15
+    count: 1
+  - level: 16
+    count: 1
+  - level: 17
+    count: 1
+  - level: 18
+    count: 1
+  signatureSpells:
+  - level: 3
+    count: 2
+  - level: 5
+    count: 1
+  - level: 7
+    count: 1
+  - level: 9
+    count: 1
+  - level: 11
+    count: 1
+  - level: 13
+    count: 1
+  - level: 15
+    count: 1
+  - level: 17
+    count: 1
+  proficiencyIncreases:
+  - level: 7
+    rank: expert
+  - level: 15
+    rank: master
+  - level: 19
+    rank: legendary
+presentation:
+  name: Psychic
+  slug: psychic

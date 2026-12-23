@@ -1,0 +1,35 @@
+# Dark Archive p. 23. Carried for spell lists, builds, and its stat-block text: the cast reports `distortion-lens` to
+# the host, which runs the spell.
+id: distortion-lens
+rank: 1
+cantrip: true
+traits:
+- uncommon
+- cantrip
+- concentrate
+- psychic
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+area:
+  kind: burst
+  sizeFeet: 5
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: distortion-lens
+presentation:
+  name: Distortion Lens
+  slug: distortion-lens
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You create a magical lens that distorts space as best suits you. You create the lens in an area in range, even suspended in midair. If your or an ally’s ranged attack passes through the lens, the attack gains an additional 10 feet of range; if an enemy’s ranged attack would pass through the lens, it requires an additional 10 feet of range to move through, though the enemy knows before using its ability whether the interference puts the target out of range. An ally whose space overlaps the lens can increase the range of its ranged attacks, but an enemy whose space overlaps the lens doesn’t reduce the range of its ranged attacks.
+
+    The first time each round you Sustain the Spell, you can choose to relocate it to another area within range. The lens disappears if you cast *distortion lens* again.
+
+    **Heightened (+3)** The lens increases or decreases the range of abilities by an additional 5 feet.
+
+    **Amp** You can lock the lens in place, allowing it to affect creatures more strongly. The duration of the spell becomes 1 minute, but you cannot Sustain the spell to reposition the lens. Once during a Medium or smaller ally’s move action, the ally can move into and out of the lens’s area without those spaces counting against the total distance moved. Conversely, the lens is difficult terrain for your enemies.

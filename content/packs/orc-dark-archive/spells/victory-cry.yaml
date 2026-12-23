@@ -1,0 +1,48 @@
+# Dark Archive p. 143. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `victory-cry` to the host, which runs the spell.
+id: victory-cry
+rank: 1
+focus: true
+traditions:
+- divine
+traits:
+- rare
+- cleric
+- concentrate
+- sonic
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: attack
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventDegree
+        in:
+        - criticalSuccess
+      - kind: eventAttack
+        mode: melee
+      - kind: eventSource
+        is: ally
+rangeFeet: 30
+target:
+  kind: ally
+  count: 1
+effects:
+- kind: reportInformation
+  topic: victory-cry
+presentation:
+  name: Victory Cry
+  slug: victory-cry
+  description: |-
+    **Targets** the triggering ally
+
+    **Domain** might (apocryphal)
+
+    **Trigger** An ally within range critically succeeds at a melee Strike.
+
+    Your true might comes from your bonds with your allies, and you glory in their achievements. The weapon used to make the Strike deals an additional 1d6 sonic damage (not doubled due to the critical hit), and the ally can immediately attempt to Shove the creature struck, even if the ally’s hands are full. Your ally can use its item bonus to the triggering attack roll on the Athletics check, if any, and it gains a +1 status bonus to the Athletics check if the triggering Strike was with a weapon that has the trip trait or an unarmed attack that has the trip trait.
+
+    **Heightened (+2)** The sonic damage increases by 1d6.

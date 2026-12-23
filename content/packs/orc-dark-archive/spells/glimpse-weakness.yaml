@@ -1,0 +1,32 @@
+# Dark Archive p. 18. Carried for spell lists, builds, and its stat-block text: the cast reports `glimpse-weakness` to
+# the host, which runs the spell.
+id: glimpse-weakness
+rank: 1
+cantrip: true
+traits:
+- uncommon
+- cantrip
+- concentrate
+- psychic
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: glimpse-weakness
+presentation:
+  name: Glimpse Weakness
+  slug: glimpse-weakness
+  description: |-
+    You glimpse a loose scale, a seam in a foe’s armor, or a similar weakness, aiding your allies in landing a precise hit. The first ally that hits the target with a successful Strike deals additional precision damage equal to 1 + this spell’s rank, and then the spell ends.
+
+    **Amp** The additional precision damage is 1d4+1.
+
+    **Amp Heightened (+2)** The additional precision damage increases by 1d4+1.

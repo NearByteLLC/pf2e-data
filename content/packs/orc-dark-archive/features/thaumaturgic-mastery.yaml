@@ -1,0 +1,40 @@
+# Dark Archive p. 35. The class DC’s increase is the class’s row. The additional skill increase, limited to four skills,
+# is a choice of the rank it raises from and then of the skill.
+id: thaumaturgic-mastery
+level: 17
+traits:
+- thaumaturge
+choices:
+- name: thaumaturgicMasteryIncrease
+  kind: option
+  count: 1
+  options:
+  - thaumaturgic-mastery-trained-to-expert
+  - thaumaturgic-mastery-expert-to-master
+  - thaumaturgic-mastery-master-to-legendary
+grants:
+- kind: feature
+  value: thaumaturgic-mastery-trained-to-expert
+  when:
+    kind: choice
+    name: thaumaturgicMasteryIncrease
+    is: thaumaturgic-mastery-trained-to-expert
+- kind: feature
+  value: thaumaturgic-mastery-expert-to-master
+  when:
+    kind: choice
+    name: thaumaturgicMasteryIncrease
+    is: thaumaturgic-mastery-expert-to-master
+- kind: feature
+  value: thaumaturgic-mastery-master-to-legendary
+  when:
+    kind: choice
+    name: thaumaturgicMasteryIncrease
+    is: thaumaturgic-mastery-master-to-legendary
+presentation:
+  name: Thaumaturgic Mastery
+  slug: thaumaturgic-mastery
+  description: |-
+    You’ve become a master in paranormal phenomena, and your esoterica grow in power. Your proficiency rank for your thaumaturge class DC increases to master.
+
+    You also gain an additional skill increase, which you can apply only to Arcana, Nature, Occultism, or Religion.

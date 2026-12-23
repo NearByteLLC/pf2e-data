@@ -1,0 +1,25 @@
+# Dark Archive p. 107. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `shadow-spy` to the host, which runs the spell.
+id: shadow-spy
+rank: 3
+traditions:
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+rangeFeet: 120
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: shadow-spy
+presentation:
+  name: Shadow Spy
+  slug: shadow-spy
+  description: |-
+    You mix blood, soil, and shadow together to form a half-real homunculus in the shape of a crow, sparrow, or other bird. You then command the bird to fly to a location within range and observe all around it. The bird has the statistics of a homunculus, save that it has all of your senses and shares your Perception modifier. Once the spell’s duration elapses or upon a trigger you set (which must be fairly simple—“at dusk” or “when the judge leaves”), the bird flies to your location. If you wring its neck and drink its blood, you learn all that it saw since its creation.

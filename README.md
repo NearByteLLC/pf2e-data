@@ -34,6 +34,9 @@ engine consumes.
 > `orc-treasure-vault` is a first draft of Treasure Vault (Remastered): 1,034 items (base armor, shields, and weapons, runes, specific items, bombs, poisons, other
 > consumables, tattoos, spellhearts, staves, and wands) and three general feats. It depends on the packs above other than `orc-npc-core`, `orc-battlecry`,
 > `orc-war-of-immortals`, and `orc-howl-of-the-wild`. Its artifacts, cursed items, intelligent items, and relics are held.
+> `orc-dark-archive` is a first draft of Dark Archive (Remastered): the psychic and the thaumaturge, nine archetypes, 236 feats, 69 spells, seven rituals,
+> four backgrounds, a heritage, an oracle mystery, a witch patron, and 23 items, with the errata applied. It depends on the packs above other than `orc-npc-core`,
+> `orc-war-of-immortals`, `orc-howl-of-the-wild`, and `orc-treasure-vault`. Its mindscapes, hazards, curses, and case creatures are held.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 
 The repository names a game system; it is not affiliated with or endorsed by the publisher of that system.

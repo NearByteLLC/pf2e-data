@@ -1,0 +1,27 @@
+# Dark Archive p. 37. Reports `drink-from-the-chalice` to the host. Not declared: that an implement is held and which
+# creature’s vulnerability is exploited; the host keeps both.
+id: drink-from-the-chalice
+cost:
+  kind: actions
+  amount: 1
+traits:
+- magical
+- manipulate
+- thaumaturge
+frequency:
+  period: round
+effects:
+- kind: reportInformation
+  topic: drink-from-the-chalice
+presentation:
+  name: Drink from the Chalice
+  slug: drink-from-the-chalice
+  description: |-
+    **Frequency** once per round
+
+    **Requirements** You are holding your chalice implement.
+
+    You drink from the liquid that slowly collects in your chalice or administer it to an adjacent ally. The drinker chooses whether to take a small sip or to drain the contents.
+
+    - **Sip** A sip grants the drinker an amount of temporary Hit Points equal to your level (minimum 3) that last until the end of your next turn.
+    - **Drain** (healing, vitality) Drinking deep instead heals the drinker 3 Hit Points for each level you have. After the chalice is drained, it’s left with only its slowly collecting dregs; the chalice can’t be drained again, though it can still be sipped from. If 10 minutes pass without anyone drinking from the chalice, it refills itself and can be drained again. If the drinker has void healing, it can still heal in this way, and the effect has the void trait instead of healing and vitality.

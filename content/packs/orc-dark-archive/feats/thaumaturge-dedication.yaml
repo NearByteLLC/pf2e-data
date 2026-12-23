@@ -1,0 +1,42 @@
+# Dark Archive p. 49. Trains the thaumaturge class DC and one of the four skills chosen (another skill when the answer
+# is already trained, by the overlap rule), and grants Glimpse Vulnerability. Refused to a thaumaturge. Not declared:
+# the implement chosen, which Implement Initiate chooses again.
+id: thaumaturge-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: thaumaturge
+- kind: attribute
+  attribute: charisma
+  minimum: 2
+choices:
+- name: thaumaturgeDedicationSkill
+  kind: skill
+  applies: training
+  options:
+  - arcana
+  - nature
+  - occultism
+  - religion
+grants:
+- kind: action
+  value: glimpse-vulnerability
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: thaumaturge
+  rank: trained
+category: archetype
+presentation:
+  name: Thaumaturge Dedication
+  slug: thaumaturge-dedication
+  description: |-
+    You’ve uncovered the hidden art of basic thaumaturgy. You become trained in thaumaturge class DC. Choose an implement; you can use it to Glimpse Vulnerability, but don’t gain its benefits. You also gain a few esoterica, allowing you to use esoterica actions. You become trained in your choice of Arcana, Nature, Occultism, or Religion; if you were already trained in these, you become trained in a skill of your choice. You gain the Glimpse Vulnerability action.
+
+    **Glimpse Vulnerability** [one-action] (esoterica, manipulate) **Frequency** once per round; **Requirement** You are holding your implement; **Effect** You glimpse a hidden vulnerability and then strengthen it to aid you. Select a creature you can see. Until you Glimpse Vulnerability again, that target gains weakness 2 against your unarmed and weapon Strikes.

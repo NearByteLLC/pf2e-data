@@ -1,0 +1,41 @@
+# Dark Archive p. 176. Rare. The two Lores are chosen with the GM. Not declared: the skill increases at 3rd, 7th, and
+# 15th level, which each go to one of the two, and the GM’s offers of a bonus. It trains no skill, and a background must
+# name one, so its skill choice counts zero at every level. The printed name of a region is dropped (Dark Archive p.
+# 176).
+id: reborn-soul
+traits:
+- rare
+choices:
+- name: rebornSoulBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - constitution
+  - intelligence
+- name: rebornSoulFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: rebornSoulLore
+  kind: lore
+  count: 2
+  applies: lore
+- name: rebornSoulSkill
+  kind: skill
+  count:
+    of: level
+    every: 21
+    minimum: 0
+  applies: training
+boosts: []
+skills: []
+presentation:
+  name: Reborn Soul
+  slug: reborn-soul
+  description: |-
+    You were given a second opportunity at life by mysterious forces. You remember your life before your death and now live with an extra lifetime of knowledge.
+
+    Choose two attribute boosts. One must be to Constitution or Intelligence, and one is a free attribute boost.
+
+    You become trained in two Lore skills, which you and your GM choose from Lore skills associated with your past life. At 3rd level, 7th level, and 15th level, you receive skill increases, which you can apply only to these Lore skills. In certain situations analogous to your past life, fragments of memories resurface, potentially helping or distracting you. The GM can offer you a +1 circumstance bonus on skill checks with either of these Lore skills or on other skill checks that echo your past life. If you accept but fail the check, you’re stupefied 1 for 1 minute by the mental distraction of your past-life memories, or stupefied 2 for 1 minute on a critical failure.

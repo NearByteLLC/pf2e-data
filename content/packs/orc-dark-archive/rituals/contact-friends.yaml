@@ -1,0 +1,55 @@
+# Dark Archive p. 145. A rank-3 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: more secondary casters than one; the
+# duration of up to 10 minutes; the friends reached and their answers.
+id: contact-friends
+rank: 3
+traits:
+- uncommon
+castTimeMinutes: 60
+cost:
+  kind: material
+  amount: 50
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: expert
+  skills:
+  - arcana
+  - occultism
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - survival
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Contact Friends
+  slug: contact-friends
+  description: |-
+    **Cast** 1 hour; **Cost** incense worth 50 gp; **Secondary Casters** 1 (or more)
+
+    **Primary Check** Arcana or Occultism (expert); **Secondary Checks** Survival
+
+    **Duration** up to 10 minutes
+
+    You meditate for a quiet moment before your mind seeks out others whom you have befriended, as well as friends of any of the secondary casters. The ritual projects your mind to a blank space where you see one or more friends from your past. Once there, you can ask each friend a single question. If more than one friend is present, you can ask each one a different question. These friends aren’t compelled to answer you honestly or answer at all, but those who are your friends are likely to help you if they can, barring special situations.
+
+    **Critical Success** You contact up to three close friends of yourself or any of the secondary casters, and the friends attempt to help you with their knowledge. They each answer one of your questions, as described above.
+
+    **Success** As critical success, but your mind reaches one friend, instead of three.
+
+    **Failure** Your mind reaches three friends you’ve made in the past, but each of them gives you a useless fact. None of these facts help with your situation at all.
+
+    **Critical Failure** Your mind freezes. You saw something that terrified you to your core, leaving you and all other casters stupefied 3 for 1 day.

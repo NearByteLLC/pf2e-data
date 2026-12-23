@@ -68,6 +68,11 @@ This product is based on the following Licensed Material:
   Speedling, with Logan Bonner, Dan Cascone, Jessica Catalan, Kim Frandsen, Andrew Geels, Sen H.H.S., Steven
   Hammond, Joshua Kim, Dustin Knight, Luis Loza, Jacob W. Michaels, Matt Morris, Dave Nelson, Stephen
   Radney-McFarland, Jessica Redekop, Andrew Stoeckle, Mari Tokuda, and Andrew White.
+- Pathfinder Dark Archive (Remastered) © 2026, Paizo Inc. Authors: James Case, Mikhail Rekun, and Mark Seifter, with Rigby
+  Bendele, Logan Bonner, Dan Cascone, Jessica Catalan, Banana Chan, Ivis K. Flanagan, Sen H.H.S., Kay Hashimoto, Patrick
+  Hurley, Jason Keeley, Joshua Kim, Avi Kool, Daniel Kwan, Luis Loza, Ron Lundeen, Liane Merciel, Jacob W. Michaels,
+  Andrew Mullen, Quinn Murphy, K. Tessa Newton, Patrick Renie, Ember Rose, Solomon St. John, Michael Sayre, Shay Snow,
+  Kendra Leigh Speedling, Alex Speidel, Ruvaid Virk, Jabari Weathers, and Isis Wozniakowska.
 - Pathfinder Battlecry! © 2025 Paizo Inc., Authors: Logan Bonner, Jason Keeley, and Michael Sayre, with Saif
   Ansari, Kate Baker, Rigby Bendele, Tineke Bolleman, Jessica Catalan, Jeremy Corff, Rue Dickey, John Godek
   III, Alastor Guzman, Luis Loza, Dennis Muldoon, Ianara Natividad, Collette Quach, Stephen Radney-

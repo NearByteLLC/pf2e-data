@@ -1,0 +1,26 @@
+# Dark Archive p. 48. Grants a psychic feat of at most half the level at which this feat is taken; each selection grants
+# another.
+id: advanced-thoughtform
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-thoughtform
+repeatable: true
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - psychic
+category: archetype
+presentation:
+  name: Advanced Thoughtform
+  slug: advanced-thoughtform
+  description: |-
+    You gain one psychic feat. For the purpose of meeting its prerequisites, your psychic level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another psychic feat.

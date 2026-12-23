@@ -1,0 +1,29 @@
+# Dark Archive p. 49. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
+# declared: training in a second of the four skills, the ranks gained, and the skill feats.
+id: magical-knowledge
+level: 8
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: thaumaturge-dedication
+- kind: any
+  requirements:
+  - kind: training
+    statistic: arcana
+    rank: expert
+  - kind: training
+    statistic: nature
+    rank: expert
+  - kind: training
+    statistic: occultism
+    rank: expert
+  - kind: training
+    statistic: religion
+    rank: expert
+category: archetype
+presentation:
+  name: Magical Knowledge
+  slug: magical-knowledge
+  description: |-
+    Increase your proficiency rank in one of Arcana, Nature, Occultism, or Religion from expert to master and in another from trained to expert. You gain a skill feat associated with each of the skills you chose.

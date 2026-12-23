@@ -1,0 +1,37 @@
+# Dark Archive p. 106. Carried for spell lists, builds, and its stat-block text: the cast reports `phase-bolt` to the
+# host, which runs the spell.
+id: phase-bolt
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- occult
+traits:
+- attack
+- cantrip
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: phase-bolt
+presentation:
+  name: Phase Bolt
+  slug: phase-bolt
+  description: |-
+    You point your finger and project a bolt of magical energy that stutters in and out of phase until it reaches the target. Make a ranged spell attack roll against your target’s AC; if the target has any circumstance bonuses to AC (such as from a shield or cover), reduce that bonus by 2 for this attack. On a success, you deal 3d4 piercing damage.
+
+    **Critical Success** The target takes double damage.
+
+    **Success** The target takes full damage.
+
+    **Heightened (+1)** The bolt’s damage increases by 1d4.

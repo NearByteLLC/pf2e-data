@@ -1,0 +1,53 @@
+# Dark Archive p. 143. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `shaken-confidence` to the host, which runs the spell. Not declared: a critical failure at a
+# Perception or skill check, which also triggers it.
+id: shaken-confidence
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- rare
+- cleric
+- concentrate
+- emotion
+- mental
+- misfortune
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: attack
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventDegree
+        in:
+        - criticalFailure
+      - kind: eventSource
+        is: enemy
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: shaken-confidence
+presentation:
+  name: Shaken Confidence
+  slug: shaken-confidence
+  description: |-
+    **Duration** varies
+
+    **Domain** confidence (apocryphal)
+
+    **Trigger** An enemy within 30 feet of you critically fails an attack roll, Perception check, or skill check.
+
+    You mock the target for all its failings, twisting its self-confidence into doubt. The enemy attempts a Will saving throw.
+
+    **Success** The target is unaffected.
+
+    **Failure** The target is briefly shaken and unsure of its abilities. It must roll twice and take the worse result on the next roll of the same type as the critical failure that triggered the spell (such as the target’s next Acrobatics check if the spell’s trigger was a critical failure on an Acrobatics check). If the target doesn’t attempt any qualifying checks, the spell ends at the end of the target’s next turn.

@@ -1,0 +1,45 @@
+# Dark Archive p. 48. Raises the psychic archetype’s source to expert and adds a 4th-rank slot at 12th level, a 5th-rank
+# slot at 14th, and a 6th-rank slot at 16th, one spell to its repertoire with each new rank, and the second signature
+# spell.
+id: expert-psychic-spellcasting
+level: 12
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-psychic-spellcasting
+- kind: training
+  statistic: occultism
+  rank: master
+spellcasting:
+  extend:
+    source: psychic-dedication
+    slots:
+    - level: 12
+      rank: 4
+      count: 1
+    - level: 14
+      rank: 5
+      count: 1
+    - level: 16
+      rank: 6
+      count: 1
+    repertoire:
+    - level: 12
+      count: 1
+    - level: 14
+      count: 1
+    - level: 16
+      count: 1
+    signatureSpells:
+    - level: 12
+      count: 1
+    proficiencyIncreases:
+    - level: 12
+      rank: expert
+category: archetype
+presentation:
+  name: Expert Psychic Spellcasting
+  slug: expert-psychic-spellcasting
+  description: |-
+    You gain the expert spellcasting benefits.

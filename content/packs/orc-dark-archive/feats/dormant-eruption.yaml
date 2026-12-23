@@ -1,0 +1,32 @@
+# Dark Archive p. 57. Resistance to cold and fire, and grants the Thermal Eruption action. Not declared: the damage to a
+# creature that touches the character, and the effects lost once the action is used. Not declared: the prerequisite
+# You’ve been brought to 0 Hit Points by an enemy that has the fire trait or an enemy’s ability that has the fire trait.
+id: dormant-eruption
+level: 14
+traits:
+- rare
+- aftermath
+- fire
+- primal
+grants:
+- kind: action
+  value: thermal-eruption
+effects:
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value: 5
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value: 5
+category: archetype
+presentation:
+  name: Dormant Eruption
+  slug: dormant-eruption
+  description: |-
+    A sweltering heat and sparks of flame that take the form of tiny copies of you surround your body. You’re hot to the touch, gaining resistance 5 to cold and fire. Whenever an adjacent creature Strikes you with a melee attack or touches you, it takes 1d6 persistent fire damage. You gain the Thermal Eruption action.
+
+    **Thermal Eruption** [two-actions] (fire, primal) **Frequency** once per day; **Effect** You concentrate your thermal energy and explode it outward. All creatures in a 20-foot emanation take 14d6 fire damage with a basic Reflex save. Afterward, you lose all effects of the Dormant Eruption feat until your next daily preparations.

@@ -1,0 +1,34 @@
+# Dark Archive p. 142. Carried for spell lists, builds, and its stat-block text: the cast reports `euphoric-renewal` to
+# the host, which runs the spell.
+id: euphoric-renewal
+rank: 4
+focus: true
+traditions:
+- divine
+traits:
+- rare
+- cleric
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: euphoric-renewal
+presentation:
+  name: Euphoric Renewal
+  slug: euphoric-renewal
+  description: |-
+    **Domain** death (apocryphal)
+
+    You view death not as an ending but a beginning, and you delight in dancing on its edge. Each time you gain the dying condition and then regain consciousness while under the effect of *euphoric renewal*, you gain three benefits.
+
+    - You’re quickened on your next turn. You can use the extra action only to Stand.
+    - You gain a +1 circumstance bonus to saves for 1 minute.
+    - You gain 8 temporary Hit Points that last for 1 minute.
+
+    **Heightened (+1)** The number of temporary HP increases by 2.

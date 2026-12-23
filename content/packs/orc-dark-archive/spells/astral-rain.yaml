@@ -1,0 +1,33 @@
+# Dark Archive p. 22. Carried for spell lists, builds, and its stat-block text: the cast reports `astral-rain` to the
+# host, which runs the spell.
+id: astral-rain
+rank: 1
+cantrip: true
+traits:
+- uncommon
+- cantrip
+- concentrate
+- force
+- manipulate
+- psychic
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: astral-rain
+presentation:
+  name: Astral Rain
+  slug: astral-rain
+  description: |-
+    **Area** one 5-foot cube
+
+    You fling a mass of furious thoughts into the air, where they expand into numerous blades or other shapes that rain down. Any creature that’s in the area or enters the area before the start of your next turn takes 4d4 bludgeoning or piercing damage (your choice), with a basic Reflex saving throw.
+
+    **Heightened (+1)** The damage increases by 1d4.
+
+    **Amp** The area changes to a 5-foot burst, and you can Sustain the Spell up to 1 minute. The first time each round that you Sustain the Spell, you can move the burst up to 20 feet.

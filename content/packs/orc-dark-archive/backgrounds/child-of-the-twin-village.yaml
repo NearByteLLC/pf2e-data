@@ -1,0 +1,36 @@
+# Dark Archive p. 73. Rare. The Lore is of a plane whose name the setting supplies, so it is chosen as text. Not
+# declared: the talks with a twin in dreams. Plane slot `dream-plane` stands for a name the printed text gives
+# (eng/setting-terms.yaml).
+id: child-of-the-twin-village
+traits:
+- rare
+choices:
+- name: childOfTheTwinVillageBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - constitution
+  - charisma
+- name: childOfTheTwinVillageFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: childOfTheTwinVillageLore
+  kind: lore
+  applies: lore
+boosts: []
+skills:
+- diplomacy
+presentation:
+  name: Child of the Twin Village
+  slug: child-of-the-twin-village
+  slots:
+    dreamPlane:
+      id: dream-plane
+  description: |-
+    You were born in a village where everyone has a twin with a special link. You have moved to the wider world for reasons of your own, but you still have an unbreakable connection to your twin through your dreams.
+
+    Choose two attribute boosts. One must be to Constitution or Charisma, and one is a free attribute boost.
+
+    You’re trained in Diplomacy and a Lore skill about {{slot:dreamPlane}}. You gain the ability to communicate with your twin in your dreams. You and your twin gain the effects of *dream message* every night, only between the two of you; this isn’t a spell, but a natural effect. Unless your twin is another PC, your GM roleplays your twin or summarizes your interaction during these dreams.

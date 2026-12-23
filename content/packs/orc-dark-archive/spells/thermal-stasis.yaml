@@ -1,0 +1,31 @@
+# Dark Archive p. 20. Carried for spell lists, builds, and its stat-block text: the cast reports `thermal-stasis` to the
+# host, which runs the spell.
+id: thermal-stasis
+rank: 1
+cantrip: true
+traits:
+- uncommon
+- cantrip
+- concentrate
+- psychic
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: untilStartOfTurn
+effects:
+- kind: reportInformation
+  topic: thermal-stasis
+presentation:
+  name: Thermal Stasis
+  slug: thermal-stasis
+  description: |-
+    The same abilities that let you raise or lower thermal energy also let you keep it at a safe medium. The target gains resistance 2 against fire damage and resistance 2 against cold damage.
+
+    **Heightened (+1)** Each resistance increases by 2.
+
+    **Amp** The spell’s duration becomes 1 minute.

@@ -1,0 +1,39 @@
+# Dark Archive p. 48. Raises the psychic archetype’s source to master and adds a 7th-rank slot at 18th level and an
+# 8th-rank slot at 20th, one spell to its repertoire with each new rank, and the third signature spell.
+id: master-psychic-spellcasting
+level: 18
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: expert-psychic-spellcasting
+- kind: training
+  statistic: occultism
+  rank: legendary
+spellcasting:
+  extend:
+    source: psychic-dedication
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    repertoire:
+    - level: 18
+      count: 1
+    - level: 20
+      count: 1
+    signatureSpells:
+    - level: 18
+      count: 1
+    proficiencyIncreases:
+    - level: 18
+      rank: master
+category: archetype
+presentation:
+  name: Master Psychic Spellcasting
+  slug: master-psychic-spellcasting
+  description: |-
+    You gain the master spellcasting benefits.

@@ -1,0 +1,25 @@
+# Dark Archive p. 105. Carried for spell lists, builds, and its stat-block text: the cast reports `focusing-hum` to the
+# host, which runs the spell.
+id: focusing-hum
+rank: 3
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: focusing-hum
+presentation:
+  name: Focusing Hum
+  slug: focusing-hum
+  description: |-
+    **Area** 15-foot emanation centered on you; **Duration** sustained up to 1 minute
+
+    You infuse the air around you with a sustained hum that allows creatures within it to resist distractions. The DC of any flat check to Cast a Spell while stupefied for creatures within the area is 2 lower. Confused creatures in the area don’t attack anyone, including themselves, and instead lose the ability to speak coherently. You take a –2 penalty to Stealth checks to Hide and Sneak.

@@ -1,0 +1,204 @@
+# Dark Archive pp. 31-35. The implements are chosen by the features that grant them, and so are the additional skill
+# increases of Thaumaturgic Expertise and Thaumaturgic Mastery.
+id: thaumaturge
+traits:
+- thaumaturge
+featTrait: thaumaturge
+choices:
+- name: thaumaturgeSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 3
+    minimum: 3
+  applies: training
+hitPoints: 8
+keyAttribute:
+- charisma
+proficiencies:
+- statistic: perception
+  rank: expert
+- statistic: fortitude
+  rank: expert
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: expert
+- statistic: arcana
+  rank: trained
+- statistic: nature
+  rank: trained
+- statistic: occultism
+  rank: trained
+- statistic: religion
+  rank: trained
+- statistic: classDc
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: martial
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: medium
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - esoteric-lore
+  - first-implement-and-esoterica
+  - implements-empowerment
+- level: 3
+  features:
+  - thaumaturge-reflex-expertise
+- level: 5
+  features:
+  - second-implement
+  - thaumaturge-weapon-expertise
+- level: 7
+  features:
+  - disciplined-mind
+  - implement-adept
+  - thaumaturge-weapon-specialization
+- level: 9
+  features:
+  - intensify-vulnerability-feature
+  - thaumaturge-perception-expertise
+  - thaumaturgic-expertise
+- level: 11
+  features:
+  - thaumaturge-medium-armor-expertise
+  - second-adept
+- level: 13
+  features:
+  - perfected-mind
+  - thaumaturge-weapon-mastery
+- level: 15
+  features:
+  - earned-resilience
+  - thaumaturge-greater-weapon-specialization
+  - third-implement
+- level: 17
+  features:
+  - implement-paragon
+  - thaumaturgic-mastery
+- level: 19
+  features:
+  - thaumaturge-medium-armor-mastery
+  - unlimited-esoterica
+proficiencyIncreases:
+- level: 3
+  statistic: reflex
+  rank: expert
+- level: 5
+  weaponCategory: simple
+  rank: expert
+- level: 5
+  weaponCategory: martial
+  rank: expert
+- level: 5
+  weaponCategory: unarmed
+  rank: expert
+- level: 7
+  statistic: will
+  rank: master
+- level: 9
+  statistic: perception
+  rank: master
+- level: 9
+  statistic: classDc
+  rank: expert
+- level: 11
+  armorCategory: light
+  rank: expert
+- level: 11
+  armorCategory: medium
+  rank: expert
+- level: 11
+  armorCategory: unarmored
+  rank: expert
+- level: 13
+  statistic: will
+  rank: legendary
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 13
+  weaponCategory: martial
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 15
+  statistic: fortitude
+  rank: master
+- level: 17
+  statistic: classDc
+  rank: master
+- level: 19
+  armorCategory: light
+  rank: master
+- level: 19
+  armorCategory: medium
+  rank: master
+- level: 19
+  armorCategory: unarmored
+  rank: master
+featSlots:
+- level: 1
+  category: class
+  count: 1
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+presentation:
+  name: Thaumaturge
+  slug: thaumaturge

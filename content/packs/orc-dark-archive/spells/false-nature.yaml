@@ -1,0 +1,27 @@
+# Dark Archive p. 93. Carried for spell lists, builds, and its stat-block text: the cast reports `false-nature` to the
+# host, which runs the spell. A printed example that names a relic of the setting is dropped (Dark Archive p. 93).
+id: false-nature
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- uncommon
+- concentrate
+- illusion
+- manipulate
+cast:
+  variants:
+  - actions: 3
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: false-nature
+presentation:
+  name: False Nature
+  slug: false-nature
+  description: |-
+    **Range** touch
+
+    You create an illusion that makes an object seem to be something entirely different. When you Cast this Spell, speak aloud a declarative statement that the target is a different, nonspecific object. Your statement can’t presuppose any other facts. For instance, you could claim an object is “a stone” or “an antidote,” but not “the antidote to the lethal poison you already drank.” Creatures who previously observed the target receive an immediate Will save to disbelieve, but on a failure, the illusion temporarily rewrites their memory that the object was something different. A creature who failed their Will save, or didn’t already see the item’s original form, must Interact with the illusion as normal to receive a Perception check against the spell DC to disbelieve. When the spell ends, targets remember the object’s true nature, even if they never disbelieved the spell.

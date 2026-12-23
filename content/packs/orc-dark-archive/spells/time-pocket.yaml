@@ -1,0 +1,28 @@
+# Dark Archive p. 183. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and
+# its stat-block text: the cast reports `time-pocket` to the host, which runs the spell.
+id: time-pocket
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: time-pocket
+presentation:
+  name: Time Pocket
+  slug: time-pocket
+  description: |-
+    **Range** touch; **Targets** one item of 1 Bulk or less that a willing creature is holding
+
+    You fling the target item forward in time and link it to the future of the creature holding it. The item disappears. When the spell ends, the item reappears with the creature that was holding it when you Cast the Spell. If the creature has enough hands free to hold the item, it appears in their hands. Otherwise, it falls to the ground in the creature’s space.
+
+    You can Dismiss the spell, and it automatically ends if you’re reduced to 0 Hit Points or cast *time pocket* again.

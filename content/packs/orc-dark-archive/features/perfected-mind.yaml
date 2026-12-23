@@ -1,0 +1,26 @@
+# Dark Archive p. 35. The proficiency increase is the class’s row. Not declared: half damage on a failure against a
+# damaging effect.
+id: perfected-mind
+level: 13
+traits:
+- thaumaturge
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Perfected Mind
+  slug: perfected-mind
+  description: |-
+    Your unbelievable training grants you mental resiliency. Your proficiency rank for Will saves increases to legendary. When you roll a critical failure on a Will save, you get a failure instead. When you roll a failure on a Will save against a damaging effect, you take half damage.

@@ -1,0 +1,48 @@
+# Dark Archive p. 159. Carried for spell lists, builds, and its stat-block text: the cast reports `over-the-coals` to
+# the host, which runs the spell.
+id: over-the-coals
+rank: 5
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- hex
+- manipulate
+- mental
+- witch
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: over-the-coals
+presentation:
+  name: Over the Coals
+  slug: over-the-coals
+  description: |-
+    **Duration** varies
+
+    You accuse the target of breaking its word to you and invoke the wrath of your patron to claim what’s due, demanding the target pay you in currency, fulfill an order, or stand down. The demand can’t be obviously self-destructive, or the spell fails. If the target resists, you take your payment from its life force. The target must attempt a Will save. Regardless of the result of its save, the target is temporarily immune for 1 day.
+
+    **Critical Success** The target is unaffected and is immune to your *pact broker* cantrips for 1 day.
+
+    **Success** If the target doesn’t comply with your request by the end of its next turn, it takes 3d8 persistent void damage. If it later complies, the spell automatically ends.
+
+    **Failure** As success, but if the target doesn’t comply, it is drained 1 and takes 6d8 persistent void damage.
+
+    **Critical Failure** As success, but if the target doesn’t comply, it is drained 2 and doomed 1, and takes 6d8 persistent void damage. Even if the target completes your commands later, the spell doesn’t end until all the conditions end.
+
+    **Heightened (9th)** You can target up to two creatures.

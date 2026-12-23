@@ -1,0 +1,50 @@
+# Dark Archive p. 159. Carried for spell lists, builds, and its stat-block text: the cast reports `pact-broker` to the
+# host, which runs the spell.
+id: pact-broker
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- auditory
+- cantrip
+- concentrate
+- hex
+- linguistic
+- mental
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: pact-broker
+presentation:
+  name: Pact Broker
+  slug: pact-broker
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You offer to broker a pact of peace. If the target accepts and doesn’t take hostile actions against you and your allies, you take a –1 status penalty to Deception checks to Lie to them. If they refuse and take a hostile action against you or an ally, they must first attempt a Will save. If they accepted the offer and then take a hostile action against you or an ally during the hex’s duration, they must first attempt a Will save and treat the result as one category worse. Regardless of the outcome, the target is then temporarily immune for 1 minute.
+
+    **Success** The target is unaffected.
+
+    **Failure** The target takes 2d4 mental damage and a –1 status penalty to attack and damage rolls against you and your allies for the hex’s duration.
+
+    **Critical Failure** As failure, but the penalty is –2.
+
+    **Heightened (+1)** The damage increases by 1d4.

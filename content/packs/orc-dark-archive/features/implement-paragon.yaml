@@ -1,0 +1,80 @@
+# Dark Archive p. 35. The paragon benefit is chosen here and grants its feature. Not declared: that it is an implement
+# with its adept benefit.
+id: implement-paragon
+level: 17
+traits:
+- thaumaturge
+choices:
+- name: implementParagon
+  kind: option
+  count: 1
+  options:
+  - amulet-paragon
+  - bell-paragon
+  - chalice-paragon
+  - lantern-paragon
+  - mirror-paragon
+  - regalia-paragon
+  - tome-paragon
+  - wand-paragon
+  - weapon-paragon
+grants:
+- kind: feature
+  value: amulet-paragon
+  when:
+    kind: choice
+    name: implementParagon
+    is: amulet-paragon
+- kind: feature
+  value: bell-paragon
+  when:
+    kind: choice
+    name: implementParagon
+    is: bell-paragon
+- kind: feature
+  value: chalice-paragon
+  when:
+    kind: choice
+    name: implementParagon
+    is: chalice-paragon
+- kind: feature
+  value: lantern-paragon
+  when:
+    kind: choice
+    name: implementParagon
+    is: lantern-paragon
+- kind: feature
+  value: mirror-paragon
+  when:
+    kind: choice
+    name: implementParagon
+    is: mirror-paragon
+- kind: feature
+  value: regalia-paragon
+  when:
+    kind: choice
+    name: implementParagon
+    is: regalia-paragon
+- kind: feature
+  value: tome-paragon
+  when:
+    kind: choice
+    name: implementParagon
+    is: tome-paragon
+- kind: feature
+  value: wand-paragon
+  when:
+    kind: choice
+    name: implementParagon
+    is: wand-paragon
+- kind: feature
+  value: weapon-paragon
+  when:
+    kind: choice
+    name: implementParagon
+    is: weapon-paragon
+presentation:
+  name: Implement Paragon
+  slug: implement-paragon
+  description: |-
+    You have unlocked the last secrets of an implement. Choose one of your implements that already gained the adept benefit; you gain the paragon benefit for that implement.
