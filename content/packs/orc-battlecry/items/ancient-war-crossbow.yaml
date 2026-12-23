@@ -1,0 +1,53 @@
+# generated
+# Battlecry! p. 128. A specific magic weapon, level 18: arbalest, with the base item's profile and its runes
+# (weapon-potency-3, greater-striking, grievous).
+# People slot `artificer-empire` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the Bolt of War activation and the effects its text describes, which are carried as text.
+id: ancient-war-crossbow
+category: weapon
+level: 18
+price:
+  gold: 22000
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  group: crossbow
+  rangeIncrementFeet: 110
+  reload: 1
+  ammunition: bolt
+  criticalSpecialization:
+    group: crossbow
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 8
+      damageType: bleed
+      itemBonus: true
+  etchedRunes:
+  - weapon-potency-3
+  - greater-striking
+  - grievous
+traits:
+- backstabber
+labels:
+- rare
+- magical
+undeclaredActivations: 1
+presentation:
+  name: '{{slot:artificerEmpire.adjective}} War Crossbow'
+  slug: ancient-war-crossbow
+  slots:
+    artificerEmpire:
+      id: artificer-empire
+  description: |-
+    These *+3 greater striking grievous arbalests* are a fantastically intricate creation of {{slot:artificerEmpire}}, seamlessly weaving together mechanical ingenuity and powerful magic to create one of the deadliest projectile weapons ever devised by human hands.
+
+    **Activate—Bolt of War** [one-action] **Frequency** once per 10 minutes; **Effect** Make a Strike with the *{{slot:artificerEmpire.adjective}} war crossbow*, ignoring the penalty for making a Strike within your second or third range increment. Additionally, the arbalest gains the splash trait and deals 10 piercing splash damage for this Strike.

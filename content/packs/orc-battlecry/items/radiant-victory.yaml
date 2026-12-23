@@ -1,0 +1,46 @@
+# generated
+# Battlecry! p. 130. A specific magic weapon, level 6: shortsword, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: the Rally the Troops activation and the effects its text describes, which are carried as text.
+id: radiant-victory
+category: weapon
+level: 6
+price:
+  gold: 240
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- agile
+- finesse
+- versatile:
+  - slashing
+labels:
+- uncommon
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Radiant Victory
+  slug: radiant-victory
+  description: |-
+    This finely crafted *+1 striking shortsword* is carried by field marshals and other military officers who fight alongside their troops on the battlefield. Numerous other types of this blade exist, ranging from falchions to scimitars to longswords, and their appearances vary as widely as the nations and causes to which their wielders swear fealty. Many say that a soldier can tell the worth of their commanding officer by noting whether their primary weapon gives off the faint residual glow associated with a *radiant victory*.
+
+    **Activate—Rally the Troops** [one-action] (manipulate, visual) **Frequency** once per day; **Requirements** You reduced a creature to 0 Hit Points with a Strike from the *radiant victory* as your last action; **Effect** You raise the blade high above your fallen enemy to inspire your comrades, projecting a blazing beacon into the sky that sheds bright light in a 30-foot burst centered on you. This lasts for 1 minute and grants you and all allies within the area a +1 status bonus to attack rolls while within the light.

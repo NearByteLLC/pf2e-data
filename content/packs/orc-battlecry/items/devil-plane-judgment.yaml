@@ -1,0 +1,59 @@
+# generated
+# Battlecry! p. 128. A specific magic weapon, level 16: guisarme, with the base item's profile and its runes
+# (weapon-potency-2, flaming, greater-striking).
+# The printed name of a layer of a plane is made generic in the activation’s name (Battlecry! p. 128). Plane slot
+# `devil-plane` stands for a name the printed text gives (eng/setting-terms.yaml). Organization slot `knightly-order`
+# stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the Flames of Phlegethon activation and the effects its text describes, which are carried as text.
+id: devil-plane-judgment
+category: weapon
+level: 16
+price:
+  gold: 10000
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  group: polearm
+  criticalSpecialization:
+    group: polearm
+    effects:
+    - kind: move
+      distanceFeet: 5
+      direction: chosen
+  etchedRunes:
+  - weapon-potency-2
+  - flaming
+  - greater-striking
+traits:
+- reach
+- trip
+labels:
+- uncommon
+- fire
+- magical
+access:
+- slot:
+    id: knightly-order
+  tie: member
+undeclaredActivations: 1
+presentation:
+  name: 'Judgment of {{slot:devilPlane}}'
+  slug: devil-plane-judgment
+  slots:
+    devilPlane:
+      id: devil-plane
+    knightlyOrder:
+      id: knightly-order
+  description: |-
+    **Access** A character who is a member of {{slot:knightlyOrder}} has access to this weapon.
+
+    These massive *+2 flaming greater striking guisarmes* are bestowed only upon distinguished members of {{slot:knightlyOrder}}.
+
+    **Activate—Flames of the Fourth Layer** [two-actions] (concentrate, divine, manipulate, unholy) **Frequency** once per day; **Effect** You strike the ground with your axe, tearing open a one-way rift to a layer of {{slot:devilPlane}} in a 30-foot line that spews a curtain of hellfire. All creatures in the area take 6d6 fire damage and 6d6 spirit damage (DC 37 basic Reflex save) before the rift vanishes.

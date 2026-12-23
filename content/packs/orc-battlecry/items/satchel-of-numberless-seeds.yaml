@@ -1,0 +1,41 @@
+# generated
+# Battlecry! p. 146. A held item, level 8; its traits are carried as labels.
+# Not declared: the Seed of Sustenance activation and the effects its text describes, which are carried as text.
+# Not declared: the 30-foot range of the seed that is cast.
+id: satchel-of-numberless-seeds
+category: gear
+level: 8
+price:
+  gold: 480
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+labels:
+- uncommon
+- magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - manipulate
+  - primal
+  frequency:
+    period: day
+    count: 1
+  name: Seed of Safety
+  casts:
+    spells:
+    - protector-tree
+    rank: 2
+undeclaredActivations: 1
+presentation:
+  name: Satchel of Numberless Seeds
+  slug: satchel-of-numberless-seeds
+  description: |-
+    This satchel is made of finely worked leather and stitched with golden thread. A complex pattern of trees, leaves, and vines covers its surface. The satchel always contains a bulk of seeds, and drawing one from the bag results in a random tree or crop plant seed.
+
+    **Activate—Seed of Safety** [two-actions] (manipulate, primal) **Frequency** once per day; **Effect** You draw a seed and cast it into a space within 30 feet. The satchel casts *protector tree* as a 2nd-rank spell.
+
+    **Activate—Seed of Sustenance** [two-actions] (healing, manipulate, primal) **Frequency** once per day; **Effect** You draw a seed and cast it into a space within 30 feet. A small tree sprouts within 10 minutes, producing 5 fruits. A creature who eats the fruit with an Interact action regains 1d6+2 Hit Points and receives as much nourishment as one meal for a typical human. After an hour, the tree and all its fruits wither away.

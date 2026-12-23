@@ -1,0 +1,54 @@
+# generated
+# Battlecry! p. 123. A specific magic armor, level 10: leather armor, with the base item's profile and its runes
+# (armor-potency-1, resilient, shadow).
+# Not declared: that the darkness is centered on the wearer.
+id: shadow-shroud
+category: armor
+level: 10
+price:
+  gold: 1000
+bulk: '1'
+usage:
+  kind: worn
+armor:
+  category: light
+  armorClassBonus: 1
+  dexterityCap: 4
+  checkPenalty: 1
+  group: leather
+  etchedRunes:
+  - armor-potency-1
+  - resilient
+  - shadow
+labels:
+- invested
+- magical
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - arcane
+  - concentrate
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  name: Shroud
+  casts:
+    spells:
+    - darkness
+    rank: 4
+presentation:
+  name: Shadow Shroud
+  slug: shadow-shroud
+  description: |-
+    A dark haze seems to envelop you when you wear this dusky *+1 resilient shadow leather armor*, muffling your steps and concealing your movement. While wearing the armor, you can create even deeper shadows to hide within.
+
+    **Activate—Shroud** [two-actions] (arcane, concentrate, manipulate)
+
+    **Frequency** once per day; **Effect** You cast *darkness* as a
+
+    4th‑rank spell centered on you.
+
+    **Craft Requirements** Supply a casting of *darkness* (4th rank).

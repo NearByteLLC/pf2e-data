@@ -1,0 +1,54 @@
+# generated
+# Battlecry! p. 131. A specific magic weapon, level 6: battle axe, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# The customs of the people are dropped (Battlecry! p. 131). People slot `northern-raider-people` stands for a name the
+# printed text gives (eng/setting-terms.yaml).
+# Not declared: the Battering Blow activation and the effects its text describes, which are carried as text.
+id: northern-shieldbreaker
+category: weapon
+level: 6
+price:
+  gold: 250
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  group: axe
+  criticalSpecialization:
+    group: axe
+    effects:
+    - kind: compareAttack
+      margin: 1
+      secondaryTarget:
+        fromTargetFeet: 5
+        withinWeaponReach: true
+      effects:
+      - kind: damage
+        weaponDice: 4
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- sweep
+labels:
+- uncommon
+- magical
+undeclaredActivations: 1
+presentation:
+  name: '{{slot:northernRaiderPeople.adjective}} Shieldbreaker'
+  slug: northern-shieldbreaker
+  slots:
+    northernRaiderPeople:
+      id: northern-raider-people
+  description: |-
+    The axe and shield are signature weapons of war and powerful cultural symbols for {{slot:northernRaiderPeople}}. This weapon is a distinctively bearded *+1 striking battle axe*.
+
+    When you damage a raised shield with a *{{slot:northernRaiderPeople.adjective}} shieldbreaker*, your attack ignores the shield’s first 3 points of Hardness. If the damage is not fully mitigated by any remaining Hardness, the shield takes an additional 1d6 slashing damage from the attack. This damage ignores all Hardness.
+
+    **Activate—Battering Blow** [free-action] **Trigger** Your melee Strike with the *{{slot:northernRaiderPeople.adjective}} shieldbreaker* reduces an enemy’s shield below its Broken Threshold; **Effect** The force of your blow threatens to knock your opponent to the ground. Attempt an Athletics check to Trip the target of the triggering attack. If your attack was powerful enough to destroy the shield outright, you gain a +2 circumstance bonus to the roll.

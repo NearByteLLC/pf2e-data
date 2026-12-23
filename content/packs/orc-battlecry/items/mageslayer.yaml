@@ -1,0 +1,41 @@
+# generated
+# Battlecry! p. 130. A specific magic weapon, level 8: scimitar, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: the effects its text describes, which are carried as text.
+id: mageslayer
+category: weapon
+level: 8
+price:
+  gold: 500
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- forceful
+- sweep
+labels:
+- uncommon
+- magical
+presentation:
+  name: Mageslayer
+  slug: mageslayer
+  description: |-
+    This roughly forged *+1 striking scimitar* is a favorite instrument of battlefield operatives seeking to weaken an enemy’s forces by strategically eliminating their magical support. A *mageslayer* deals an additional 1d6 spirit damage to any creature it Strikes that’s capable of casting spells from the arcane tradition. When wearing or wielding a *mageslayer*, you gain resistance 5 to damage from spells from the arcane tradition.
