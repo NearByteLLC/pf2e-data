@@ -1,0 +1,56 @@
+# Battlecry! p. 71. The target choice of Call the Storm: 1 electricity damage per spell rank to a foe the spell hit
+# or that failed its save.
+id: blood-magic-aesir-target
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSpell
+      where:
+        kind: any
+        requirements:
+        - kind: all
+          requirements:
+          - kind: spellCastFrom
+            is: slot
+          - kind: spellIn
+            spells:
+            - mystic-armor
+            - spiritual-armament
+            - heroism
+            - seal-fate
+            - invoke-spirits
+            - blinding-fury
+            - execute
+            - spirit-song
+            - massacre
+        - kind: all
+          requirements:
+          - kind: spellCastFrom
+            is: focus
+          - kind: spellIn
+            spells:
+            - barbed-spear
+            - wings-of-the-valkyrie
+            - let-not-the-fallen-rest
+    - kind: eventSpellOutcome
+      in:
+      - hit
+      - failedSave
+target:
+  kind: enemy
+  count: 1
+effects:
+- kind: damage
+  damage:
+    flat:
+      of: eventRank
+      minimum: 1
+  damageType: electricity
+presentation:
+  name: Blood Magic—Call the Storm (Target)
+  slug: blood-magic-aesir-target

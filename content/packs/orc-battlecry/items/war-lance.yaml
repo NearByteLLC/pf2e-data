@@ -1,0 +1,37 @@
+# Battlecry! p. 118. A base weapon from the weapons table.
+id: war-lance
+category: weapon
+level: 0
+price:
+  gold: 4
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  group: spear
+  criticalSpecialization:
+    group: spear
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+      duration:
+        kind: untilStartOfTurn
+traits:
+- deadly: d8
+- jousting: d6
+- parry
+- shove
+labels:
+- uncommon
+presentation:
+  name: War Lance
+  slug: war-lance
+  description: |-
+    This lance appears shorter and stockier in comparison to other weapons of its type. The war lance notably features shielding integrated into its vamplate, exchanging its reach for a sturdier base when defending against attacks or attempting to overpower an opponent.

@@ -1,0 +1,37 @@
+# Battlecry! p. 118. A base weapon from the weapons table.
+id: bladesweeper
+category: weapon
+level: 0
+price:
+  gold: 4
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: advanced
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+traits:
+- disarm
+- sweep
+- versatile:
+  - piercing
+labels:
+- uncommon
+- jotunborn
+presentation:
+  name: Bladesweeper
+  slug: bladesweeper
+  description: |-
+    Little more than three swords attached to a single hilt, a bladesweeper is a devastating weapon in the hands of a jotunborn warrior.

@@ -1,0 +1,42 @@
+# Battlecry! p. 118. A base weapon from the weapons table. It fires Player Core’s bolts. Not declared: the capacity
+# trait, and its use as a gauntlet in melee.
+id: gauntlet-bow
+category: weapon
+level: 0
+price:
+  gold: 9
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+freeHandTrait: true
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: crossbow
+  rangeIncrementFeet: 60
+  reload: 1
+  ammunition: bolt
+  criticalSpecialization:
+    group: crossbow
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 8
+      damageType: bleed
+      itemBonus: true
+traits:
+- parry
+labels:
+- capacity
+presentation:
+  name: Gauntlet Bow
+  slug: gauntlet-bow
+  description: |-
+    **Capacity 4** The weapon has four barrels or chambers, each holding a round of ammunition. After it’s fired, you can select the next loaded barrel or chamber as an Interact action that doesn’t require a free hand. Each barrel or chamber can be reloaded after it is fired as a separate Interact action.
+
+    The gauntlet bow is a heavy metal glove with a built-in crossbow and rotating chamber mechanism for easy reloading. A gauntlet bow can be used to make melee attacks like a standard gauntlet, and it retains any valid runes when used as such. You can’t reload a gauntlet bow with the hand wielding it.

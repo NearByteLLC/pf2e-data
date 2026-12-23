@@ -1,0 +1,85 @@
+# Battlecry! p. 71. A bloodline of Player Core 2’s sorcerer, declared as that pack’s bloodlines are: the divine
+# tradition, the two skills, the sorcerous gifts at the level each rank is first cast, the gift cantrip as a one-
+# answer choice, the initial bloodline spell, and the blood magic as free actions. Propelling Sorcery’s free action
+# is granted here and requires that feat. Not declared: the advanced and greater bloodline spells, which Player Core
+# 2’s Advanced and Greater Bloodline feats grant by naming that pack’s own bloodlines (a grant cannot ask for a held
+# feat), and the skills a sorcerer dedication trains for this bloodline, which that feat lists by bloodline.
+id: aesir-bloodline
+choices:
+- name: bloodlineCantrip
+  kind: spell
+  applies: cantrip
+  options:
+  - shield
+grants:
+- kind: proficiency
+  value: intimidation
+- kind: proficiency
+  value: religion
+- kind: spell
+  value: mystic-armor
+- kind: spell
+  value: spiritual-armament
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: heroism
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: seal-fate
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: invoke-spirits
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: blinding-fury
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: execute
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: spirit-song
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: massacre
+  when:
+    kind: level
+    minimum: 17
+- kind: spell
+  value: barbed-spear
+- kind: feature
+  value: blood-magic-aesir
+- kind: action
+  value: blood-magic-aesir-self
+- kind: action
+  value: blood-magic-aesir-target
+- kind: action
+  value: blood-magic-propelling-aesir
+class: sorcerer
+choice: bloodline
+spellcasting:
+  tradition: divine
+presentation:
+  name: Aesir
+  slug: aesir-bloodline
+  description: |-
+    **Tradition** divine; **Bloodline Skills** Intimidation, Religion
+
+    **Sorcerous Gifts** cantrip: *shield*; 1st: *mystic armor*; 2nd: *spiritual armament*; 3rd: *heroism*; 4th: *seal fate*; 5th: *invoke spirits*; 6th: *blinding fury*; 7th: *execute*; 8th: *spirit song*; 9th: *massacre*
+
+    **Bloodline Spells** initial: *barbed spear*; advanced: *wings of the valkyrie*; greater: *let not the fallen rest*
+
+    **Blood Magic—Call the Storm** You bring down a bolt of lightning to damage a foe or energize yourself. Either you gain a +2 status bonus to Reflex saving throws for 1 round, or a target takes 1 electricity damage per spell rank (if the spell already deals initial electricity damage, combine this with the spell’s initial damage before determining weaknesses and resistances).

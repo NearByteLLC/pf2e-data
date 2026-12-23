@@ -1,0 +1,53 @@
+# Battlecry! p. 71. The self choice of Call the Storm: +2 status to Reflex saves for 1 round, offered after a
+# sorcerous gift cast from a slot or a bloodline spell.
+id: blood-magic-aesir-self
+cost:
+  kind: free
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells:
+          - mystic-armor
+          - spiritual-armament
+          - heroism
+          - seal-fate
+          - invoke-spirits
+          - blinding-fury
+          - execute
+          - spirit-song
+          - massacre
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells:
+          - barbed-spear
+          - wings-of-the-valkyrie
+          - let-not-the-fallen-rest
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: reflex
+    type: status
+    value: 2
+presentation:
+  name: Blood Magic—Call the Storm (You)
+  slug: blood-magic-aesir-self

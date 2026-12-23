@@ -1,0 +1,37 @@
+# Battlecry! p. 118. A base weapon from the weapons table.
+id: lion-scythe
+category: weapon
+level: 0
+price:
+  gold: 1
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: knife
+  criticalSpecialization:
+    group: knife
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+traits:
+- agile
+- finesse
+- trip
+labels:
+- uncommon
+presentation:
+  name: Lion Scythe
+  slug: lion-scythe
+  description: |-
+    A lion scythe resembles a common sickle but is specially weighted to allow for greater power when attacking.

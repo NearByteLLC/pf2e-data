@@ -1,0 +1,37 @@
+# War of Immortals p. 147. A base weapon from the weapons table.
+id: palstave
+category: weapon
+level: 0
+price:
+  silver: 4
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: axe
+  criticalSpecialization:
+    group: axe
+    effects:
+    - kind: compareAttack
+      margin: 1
+      secondaryTarget:
+        fromTargetFeet: 5
+        withinWeaponReach: true
+      effects:
+      - kind: damage
+        weaponDice: 4
+traits:
+- sweep
+labels:
+- uncommon
+presentation:
+  name: Palstave
+  slug: palstave
+  description: |-
+    This simple axe is created by inserting a weighted metal wedge into a curved wooden handle with a Y-shaped groove at the top, and then binding the splitting wedge in place with leather thongs.

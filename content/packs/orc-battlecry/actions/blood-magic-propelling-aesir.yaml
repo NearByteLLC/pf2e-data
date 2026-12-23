@@ -1,0 +1,55 @@
+# Player Core 2 p. 153, for the bloodline of Battlecry! p. 71. The self choice of Propelling Sorcery: a Step after a
+# sorcerous gift cast from a slot or a bloodline spell, to a sorcerer who holds the feat. Not declared: moving a
+# target instead.
+id: blood-magic-propelling-aesir
+cost:
+  kind: free
+traits:
+- move
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: eventSpell
+    where:
+      kind: any
+      requirements:
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: slot
+        - kind: spellIn
+          spells:
+          - mystic-armor
+          - spiritual-armament
+          - heroism
+          - seal-fate
+          - invoke-spirits
+          - blinding-fury
+          - execute
+          - spirit-song
+          - massacre
+      - kind: all
+        requirements:
+        - kind: spellCastFrom
+          is: focus
+        - kind: spellIn
+          spells:
+          - barbed-spear
+          - wings-of-the-valkyrie
+          - let-not-the-fallen-rest
+requirements:
+- kind: feat
+  feat: propelling-sorcery
+target:
+  kind: self
+  count: 1
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      packId: orc-player-core-2
+      id: blood-magic-propelling-step
+presentation:
+  name: Blood Magic—Propelling Sorcery (Aesir)
+  slug: blood-magic-propelling-aesir

@@ -1,0 +1,50 @@
+# Battlecry! p. 118. A base weapon from the weapons table. Not declared: the modular trait, whose configuration is
+# item state the engine does not carry; the damage type declared is the closed gauntlet’s.
+id: bladed-gauntlet
+category: weapon
+level: 0
+price:
+  gold: 5
+bulk: L
+usage:
+  kind: held
+  hands: 1
+freeHandTrait: true
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  criticalSpecialization:
+    group: brawling
+    effects:
+    - kind: requestSave
+      defense: fortitude
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: untilEndOfNextTurn
+      criticalFailure:
+      - kind: applyCondition
+        condition: slowed
+        value: 1
+        duration:
+          kind: untilEndOfNextTurn
+traits:
+- agile
+- finesse
+labels:
+- uncommon
+- modular
+presentation:
+  name: Bladed Gauntlet
+  slug: bladed-gauntlet
+  description: |-
+    **Modular B, P, or S** You can switch the weapon’s configuration using an Interact action. The configuration sets whether it deals bludgeoning, piercing, or slashing damage.
+
+    A dagger attached to a retractable mechanism is integrated in this gauntlet’s dorsum, so a combatant can quickly arm themself with a blade to exploit the weak points in an enemy’s armor. Switching configurations on the gauntlet reveals or retracts the contained dagger as appropriate. The dagger isn’t removable, and thus can’t be wielded or etched with runes separately from the gauntlet.

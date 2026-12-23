@@ -1,0 +1,39 @@
+# Battlecry! p. 118. A base weapon from the weapons table. The printed name holds the name of a school of the
+# setting, which the slot carries.
+id: dueling-sword
+category: weapon
+level: 0
+price:
+  gold: 2
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: advanced
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+traits:
+- finesse
+- versatile:
+  - piercing
+labels:
+- uncommon
+presentation:
+  name: '{{slot:swordSchool.adjective}} Dueling Sword'
+  slug: dueling-sword
+  description: |-
+    This is a slim, single-bladed dueling sword with a slight curve and a sharp, reinforced point.
+  slots:
+    swordSchool:
+      id: sword-school
