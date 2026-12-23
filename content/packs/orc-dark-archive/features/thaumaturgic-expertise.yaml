@@ -9,9 +9,16 @@ choices:
   kind: option
   count: 1
   options:
+  - thaumaturgic-expertise-untrained-to-trained
   - thaumaturgic-expertise-trained-to-expert
   - thaumaturgic-expertise-expert-to-master
 grants:
+- kind: feature
+  value: thaumaturgic-expertise-untrained-to-trained
+  when:
+    kind: choice
+    name: thaumaturgicExpertiseIncrease
+    is: thaumaturgic-expertise-untrained-to-trained
 - kind: feature
   value: thaumaturgic-expertise-trained-to-expert
   when:
