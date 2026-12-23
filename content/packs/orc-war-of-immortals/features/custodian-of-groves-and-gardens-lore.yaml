@@ -1,0 +1,27 @@
+# War of Immortals p. 18. The two apparition skills: trained while attuned, expert from 8th level, and master from 16th.
+# The apparition’s feature grants this one with the subjects fixed.
+id: custodian-of-groves-and-gardens-lore
+level: 1
+traits:
+- animist
+- apparition
+choices:
+- name: custodianOfGrovesAndGardensLore
+  kind: lore
+  count: 2
+  applies: lore
+  options:
+  - Farming
+  - Herbalism
+proficiencyIncreases:
+- level: 8
+  choice: custodianOfGrovesAndGardensLore
+  rank: expert
+- level: 16
+  choice: custodianOfGrovesAndGardensLore
+  rank: master
+presentation:
+  name: Custodian of Groves and Gardens Skills
+  slug: custodian-of-groves-and-gardens-lore
+  description: |-
+    You are trained in Farming Lore and Herbalism Lore. Your proficiency rank in them increases to expert at 8th level and to master at 16th level.

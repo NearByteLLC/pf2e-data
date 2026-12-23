@@ -1,4 +1,4 @@
-# War of Immortals p. 65. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# War of Immortals p. 65. Grants the focus spell to the vindicator’s warden spells.
 id: vindicators-judgment
 level: 10
 traits:
@@ -6,6 +6,10 @@ traits:
 prerequisites:
 - kind: feat
   feat: vindicator-dedication
+grants:
+- kind: spell
+  value: vindicators-judgment-spell
+  source: vindicator-warden-spells
 category: archetype
 presentation:
   name: Vindicator’s Judgment

@@ -1,6 +1,5 @@
 # War of Immortals p. 37. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared. Not declared: the exemplar class prerequisite (the class is authored in a later slice); the
-# prerequisite whose cry is thunder or dancer in the seasons.
+# action is not declared.
 id: rejoice-in-solstice-storm
 level: 8
 traits:
@@ -8,6 +7,15 @@ traits:
 - divine
 - exemplar
 - manipulate
+prerequisites:
+- kind: class
+  class: exemplar
+- kind: any
+  requirements:
+  - kind: classOption
+    classOption: whose-cry-is-thunder
+  - kind: classOption
+    classOption: dancer-in-the-seasons
 category: class
 presentation:
   name: Rejoice in Solstice Storm

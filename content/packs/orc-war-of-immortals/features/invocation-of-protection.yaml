@@ -1,0 +1,25 @@
+# War of Immortals p. 15. The seer’s 9th-level resistances. Not declared: the status bonus against haunts, spirits, and
+# incorporeal undead.
+id: invocation-of-protection
+level: 9
+traits:
+- animist
+effects:
+- kind: modify
+  fact: resistance
+  key: spirit
+  mode: atLeast
+  value: &id001
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: void
+  mode: atLeast
+  value: *id001
+presentation:
+  name: Invocation of Protection
+  slug: invocation-of-protection
+  description: |-
+    Your status as an intermediary across planar boundaries grants you further defenses against spiritual ailments. You gain spirit resistance and void resistance equal to half your level, and your status bonus to saving throws and AC against the effects of haunts and the abilities of spirits and incorporeal undead increases to +2.

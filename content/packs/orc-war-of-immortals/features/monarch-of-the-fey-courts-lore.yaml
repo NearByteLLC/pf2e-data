@@ -1,0 +1,27 @@
+# War of Immortals p. 19. The two apparition skills: trained while attuned, expert from 8th level, and master from 16th.
+# The apparition’s feature grants this one with the subjects fixed.
+id: monarch-of-the-fey-courts-lore
+level: 1
+traits:
+- animist
+- apparition
+choices:
+- name: monarchOfTheFeyCourtsLore
+  kind: lore
+  count: 2
+  applies: lore
+  options:
+  - Art
+  - Fey
+proficiencyIncreases:
+- level: 8
+  choice: monarchOfTheFeyCourtsLore
+  rank: expert
+- level: 16
+  choice: monarchOfTheFeyCourtsLore
+  rank: master
+presentation:
+  name: Monarch of the Fey Courts Skills
+  slug: monarch-of-the-fey-courts-lore
+  description: |-
+    You are trained in Art Lore and Fey Lore. Your proficiency rank in them increases to expert at 8th level and to master at 16th level.

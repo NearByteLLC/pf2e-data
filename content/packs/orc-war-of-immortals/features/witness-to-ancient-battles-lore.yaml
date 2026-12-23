@@ -1,0 +1,27 @@
+# War of Immortals p. 21. The two apparition skills: trained while attuned, expert from 8th level, and master from 16th.
+# The apparition’s feature grants this one with the subjects fixed.
+id: witness-to-ancient-battles-lore
+level: 1
+traits:
+- animist
+- apparition
+choices:
+- name: witnessToAncientBattlesLore
+  kind: lore
+  count: 2
+  applies: lore
+  options:
+  - Battlegrounds
+  - Heraldry
+proficiencyIncreases:
+- level: 8
+  choice: witnessToAncientBattlesLore
+  rank: expert
+- level: 16
+  choice: witnessToAncientBattlesLore
+  rank: master
+presentation:
+  name: Witness to Ancient Battles Skills
+  slug: witness-to-ancient-battles-lore
+  description: |-
+    You are trained in Battlegrounds Lore and Heraldry Lore. Your proficiency rank in them increases to expert at 8th level and to master at 16th level.

@@ -1,0 +1,74 @@
+# War of Immortals p. 18. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the 2nd-rank spell, printed in Rage of Elements, which no pack carries.
+# Not declared: the avatar form.
+id: custodian-of-groves-and-gardens
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: custodian-of-groves-and-gardens-lore
+  answers:
+    custodianOfGrovesAndGardensLore:
+    - Farming
+    - Herbalism
+- kind: spell
+  value: tangle-vine
+  source: apparition-spellcasting
+- kind: spell
+  value: protector-tree
+  source: apparition-spellcasting
+- kind: spell
+  value: safe-passage
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: peaceful-bubble
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: truespeech
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: field-of-life
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: lifewood-cage
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: moment-of-renewal
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: natures-enmity
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Custodian of Groves and Gardens
+  slug: custodian-of-groves-and-gardens
+  description: |-
+    **Apparition Skills** Farming Lore, Herbalism Lore
+
+    **Apparition Spells Cantrip** *tangle vine*; **1st** *protector tree*; **2nd** *gentle breeze*; **3rd** *safe passage*; **4th** *peaceful bubble*; **5th** *truespeech*; **6th** *field of life*; **7th** *lifewood cage*; **8th** *moment of renewal*; **9th** *nature’s enmity
+
+    **Vessel Spell** *garden of healing*
+
+    **Avatar** *Peaceful Reaches* Speed 60 feet, ignore difficult terrain and greater difficult terrain*; **Melee** [one-action] garden’s cradle (agile, nonlethal, reach 10 feet, trip), **Damage** 6d6+6 bludgeoning plus Grab*; **Ranged** [one-action] impose peace (nonlethal, range 120 feet), **Damage** 6d6+6 mental

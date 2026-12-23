@@ -1,0 +1,94 @@
+# War of Immortals p. 17. The fourth apparition is chosen here, one not already attuned to. Not declared: the additional
+# Focus Point.
+id: fourth-apparition
+level: 15
+traits:
+- animist
+choices:
+- name: fourthApparition
+  kind: option
+  count: 1
+  options:
+  - crafter-in-the-vault
+  - custodian-of-groves-and-gardens
+  - echo-of-lost-moments
+  - impostor-in-hidden-places
+  - lurker-in-devouring-dark
+  - monarch-of-the-fey-courts
+  - reveler-in-lost-glee
+  - stalker-in-darkened-boughs
+  - steward-of-stone-and-fire
+  - vanguard-of-roaring-waters
+  - witness-to-ancient-battles
+grants:
+- kind: feature
+  value: crafter-in-the-vault
+  when:
+    kind: choice
+    name: fourthApparition
+    is: crafter-in-the-vault
+- kind: feature
+  value: custodian-of-groves-and-gardens
+  when:
+    kind: choice
+    name: fourthApparition
+    is: custodian-of-groves-and-gardens
+- kind: feature
+  value: echo-of-lost-moments
+  when:
+    kind: choice
+    name: fourthApparition
+    is: echo-of-lost-moments
+- kind: feature
+  value: impostor-in-hidden-places
+  when:
+    kind: choice
+    name: fourthApparition
+    is: impostor-in-hidden-places
+- kind: feature
+  value: lurker-in-devouring-dark
+  when:
+    kind: choice
+    name: fourthApparition
+    is: lurker-in-devouring-dark
+- kind: feature
+  value: monarch-of-the-fey-courts
+  when:
+    kind: choice
+    name: fourthApparition
+    is: monarch-of-the-fey-courts
+- kind: feature
+  value: reveler-in-lost-glee
+  when:
+    kind: choice
+    name: fourthApparition
+    is: reveler-in-lost-glee
+- kind: feature
+  value: stalker-in-darkened-boughs
+  when:
+    kind: choice
+    name: fourthApparition
+    is: stalker-in-darkened-boughs
+- kind: feature
+  value: steward-of-stone-and-fire
+  when:
+    kind: choice
+    name: fourthApparition
+    is: steward-of-stone-and-fire
+- kind: feature
+  value: vanguard-of-roaring-waters
+  when:
+    kind: choice
+    name: fourthApparition
+    is: vanguard-of-roaring-waters
+- kind: feature
+  value: witness-to-ancient-battles
+  when:
+    kind: choice
+    name: fourthApparition
+    is: witness-to-ancient-battles
+presentation:
+  name: Fourth Apparition
+  slug: fourth-apparition
+  description: |-
+    You’re truly loved by the spirits, with apparitions flocking to you from far and wide. When you attune to apparitions during your daily preparations, you choose four apparitions to attune to, with one of them being your primary apparition. The number of Focus Points in your focus pool increases by 1 (maximum 3).

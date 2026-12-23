@@ -1,0 +1,79 @@
+# War of Immortals p. 19. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the avatar form.
+id: reveler-in-lost-glee
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: reveler-in-lost-glee-lore
+  answers:
+    revelerInLostGleeLore:
+    - Circus
+    - Fortune-Telling
+- kind: spell
+  value: prestidigitation
+  source: apparition-spellcasting
+- kind: spell
+  value: dizzying-colors
+  source: apparition-spellcasting
+- kind: spell
+  value: laughing-fit
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: hypnotize
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: confusion
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: illusory-scene
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: vibrant-pattern
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: warp-mind
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: quandary
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: wails-of-the-damned
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Reveler in Lost Glee
+  slug: reveler-in-lost-glee
+  description: |-
+    **Apparition Skills** Circus Lore, Fortune-Telling Lore
+
+    **Apparition Spells Cantrip** *prestidigitation*; **1st** *dizzying colors*; **2nd** *laughing fit*; **3rd** *hypnotize*; **4th** *confusion*; **5th** *illusory scene*; **6th** *vibrant pattern*; **7th** *warp mind*; **8th** *quandary*; **9th** *wails of the damned*
+
+    **Vessel Spell** *trickster’s mirrors*
+
+    **Avatar** *Ringmaster of the Dark Celebration* Speed 50 feet, ignore difficult terrain and greater difficult terrain*; **Melee** [one-action] ringmaster’s whip (reach 15 feet, trip), **Damage** 6d10+6 slashing*; **Ranged** [one-action] feast of the lost (acid, range 120 feet, versatile void), **Damage** 6d6+6 acid

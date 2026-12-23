@@ -1,5 +1,4 @@
-# Battlecry! p. 44. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action is
-# not declared.
+# Battlecry! p. 44. Grants the Reactive Strike reaction through the feature that grants it.
 id: reactive-strike-guardian
 level: 6
 traits:
@@ -7,6 +6,9 @@ traits:
 prerequisites:
 - kind: class
   class: guardian
+grants:
+- kind: feature
+  value: reactive-strike-feature
 category: class
 presentation:
   name: Reactive Strike

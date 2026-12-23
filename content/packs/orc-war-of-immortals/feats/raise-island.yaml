@@ -1,12 +1,20 @@
 # War of Immortals p. 37. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared. Not declared: the exemplar class prerequisite (the class is authored in a later slice); the
-# prerequisite born of the bones of the earth or restless as the tide.
+# action is not declared.
 id: raise-island
 level: 8
 traits:
 - concentrate
 - divine
 - exemplar
+prerequisites:
+- kind: class
+  class: exemplar
+- kind: any
+  requirements:
+  - kind: classOption
+    classOption: born-of-the-bones-of-the-earth
+  - kind: classOption
+    classOption: restless-as-the-tide
 category: class
 presentation:
   name: Raise Island

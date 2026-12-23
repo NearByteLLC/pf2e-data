@@ -1,0 +1,79 @@
+# War of Immortals p. 18. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the avatar form.
+id: impostor-in-hidden-places
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: impostor-in-hidden-places-lore
+  answers:
+    impostorInHiddenPlacesLore:
+    - Fortune-Telling
+    - Underworld
+- kind: spell
+  value: telekinetic-hand
+  source: apparition-spellcasting
+- kind: spell
+  value: ill-omen
+  source: apparition-spellcasting
+- kind: spell
+  value: invisibility
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: veil-of-privacy
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: liminal-doorway
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: strange-geometry
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: mislead
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: planar-palace
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: disappearance
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: phantasmagoria
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Impostor in Hidden Places
+  slug: impostor-in-hidden-places
+  description: |-
+    **Apparition Skills** Fortune-Telling Lore, Underworld Lore
+
+    **Apparition Spells Cantrip** *telekinetic hand*; **1st** *ill omen*; **2nd** *invisibility*; **3rd** *veil of privacy*; **4th** *liminal doorway*; **5th** *strange geometry*; **6th** *mislead*; **7th** *planar palace*; **8th** *disappearance*; **9th** *phantasmagoria*
+
+    **Vessel Spell** *discomfiting whispers*
+
+    **Avatar** *Whisper Hiding in Shadows* Speed 50 feet, fly Speed 50 feet*; **Melee** [one-action] shadowed touch (reach 15 feet, versatile cold), **Damage** 6d10+6 void*; **Ranged** [one-action] whisper of despair (range 120 feet), **Damage** 6d6+6 void

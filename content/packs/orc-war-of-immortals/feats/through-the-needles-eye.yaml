@@ -1,10 +1,16 @@
-# War of Immortals p. 36. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the exemplar class prerequisite (the class is authored in a later slice).
+# War of Immortals p. 36. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Grants the Blinding of the Needle action.
 id: through-the-needles-eye
 level: 4
 traits:
 - exemplar
 - ikon
+prerequisites:
+- kind: class
+  class: exemplar
+grants:
+- kind: action
+  value: blinding-of-the-needle
 category: class
 presentation:
   name: Through the Needle’s Eye

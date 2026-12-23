@@ -1,4 +1,6 @@
-# Battlecry! p. 53. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Battlecry! p. 53. Trains Athletics (another skill if already trained, by the overlap rule), light and medium armor,
+# and the guardian class DC, and grants Taunt. Refused to a guardian. Not declared: heavy armor for one already trained
+# in both, and the armor ranks that follow the class’s.
 id: guardian-dedication
 level: 2
 traits:
@@ -16,6 +18,22 @@ prerequisites:
 - kind: attribute
   attribute: constitution
   minimum: 2
+grants:
+- kind: proficiency
+  value: athletics
+- kind: action
+  value: taunt
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: guardian
+  rank: trained
+- level: 2
+  armorCategory: light
+  rank: trained
+- level: 2
+  armorCategory: medium
+  rank: trained
 category: archetype
 presentation:
   name: Guardian Dedication

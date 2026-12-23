@@ -1,11 +1,17 @@
-# War of Immortals p. 60. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite Bloodrager.
+# War of Immortals p. 60. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Grants the Harvest Blood action.
 id: bloodrager-dedication
 level: 2
 traits:
 - archetype
 - class
 - dedication
+prerequisites:
+- kind: classOption
+  classOption: bloodrager-instinct
+grants:
+- kind: action
+  value: harvest-blood
 category: archetype
 presentation:
   name: Bloodrager Dedication

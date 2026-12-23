@@ -1,5 +1,6 @@
-# War of Immortals p. 56. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the refusal to a animist (the class is authored in a later slice).
+# War of Immortals p. 56. Declares the archetype’s spellcasting source: divine prepared spells keyed on Wisdom, trained,
+# with 2 cantrips; the spellcasting feats add its slots. The apparition chosen trains its two Lores, with their later
+# ranks. Refused to an animist. Not declared: the apparition’s cantrip among the cantrips offered.
 id: animist-dedication
 level: 2
 traits:
@@ -7,9 +8,149 @@ traits:
 - dedication
 - multiclass
 prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: animist
 - kind: attribute
   attribute: wisdom
   minimum: 2
+choices:
+- name: bondedApparition
+  kind: option
+  count: 1
+  options:
+  - crafter-in-the-vault
+  - custodian-of-groves-and-gardens
+  - echo-of-lost-moments
+  - impostor-in-hidden-places
+  - lurker-in-devouring-dark
+  - monarch-of-the-fey-courts
+  - reveler-in-lost-glee
+  - stalker-in-darkened-boughs
+  - steward-of-stone-and-fire
+  - vanguard-of-roaring-waters
+  - witness-to-ancient-battles
+grants:
+- kind: feature
+  value: crafter-in-the-vault-lore
+  answers:
+    crafterInTheVaultLore:
+    - Architecture
+    - Engineering
+  when:
+    kind: choice
+    name: bondedApparition
+    is: crafter-in-the-vault
+- kind: feature
+  value: custodian-of-groves-and-gardens-lore
+  answers:
+    custodianOfGrovesAndGardensLore:
+    - Farming
+    - Herbalism
+  when:
+    kind: choice
+    name: bondedApparition
+    is: custodian-of-groves-and-gardens
+- kind: feature
+  value: echo-of-lost-moments-lore
+  answers:
+    echoOfLostMomentsLore:
+    - Fortune-Telling
+    - Genealogy
+  when:
+    kind: choice
+    name: bondedApparition
+    is: echo-of-lost-moments
+- kind: feature
+  value: impostor-in-hidden-places-lore
+  answers:
+    impostorInHiddenPlacesLore:
+    - Fortune-Telling
+    - Underworld
+  when:
+    kind: choice
+    name: bondedApparition
+    is: impostor-in-hidden-places
+- kind: feature
+  value: lurker-in-devouring-dark-lore
+  answers:
+    lurkerInDevouringDarkLore:
+    - Ocean
+    - Sailing
+  when:
+    kind: choice
+    name: bondedApparition
+    is: lurker-in-devouring-dark
+- kind: feature
+  value: monarch-of-the-fey-courts-lore
+  answers:
+    monarchOfTheFeyCourtsLore:
+    - Art
+    - Fey
+  when:
+    kind: choice
+    name: bondedApparition
+    is: monarch-of-the-fey-courts
+- kind: feature
+  value: reveler-in-lost-glee-lore
+  answers:
+    revelerInLostGleeLore:
+    - Circus
+    - Fortune-Telling
+  when:
+    kind: choice
+    name: bondedApparition
+    is: reveler-in-lost-glee
+- kind: feature
+  value: stalker-in-darkened-boughs-lore
+  answers:
+    stalkerInDarkenedBoughsLore:
+    - Forest
+    - Hunting
+  when:
+    kind: choice
+    name: bondedApparition
+    is: stalker-in-darkened-boughs
+- kind: feature
+  value: steward-of-stone-and-fire-lore
+  answers:
+    stewardOfStoneAndFireLore:
+    - Mountain
+    - Volcano
+  when:
+    kind: choice
+    name: bondedApparition
+    is: steward-of-stone-and-fire
+- kind: feature
+  value: vanguard-of-roaring-waters-lore
+  answers:
+    vanguardOfRoaringWatersLore:
+    - Mountain
+    - River
+  when:
+    kind: choice
+    name: bondedApparition
+    is: vanguard-of-roaring-waters
+- kind: feature
+  value: witness-to-ancient-battles-lore
+  answers:
+    witnessToAncientBattlesLore:
+    - Battlegrounds
+    - Heraldry
+  when:
+    kind: choice
+    name: bondedApparition
+    is: witness-to-ancient-battles
+spellcasting:
+  source:
+    tradition: divine
+    type: prepared
+    keyAttribute: wisdom
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 2
 category: archetype
 presentation:
   name: Animist Dedication

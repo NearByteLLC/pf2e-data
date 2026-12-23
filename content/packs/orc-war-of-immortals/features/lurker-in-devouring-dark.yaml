@@ -1,0 +1,62 @@
+# War of Immortals p. 19. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the 4th, 6th, 7th-rank spells, printed in Rage of Elements, which no
+# pack carries. Not declared: the avatar form.
+id: lurker-in-devouring-dark
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: lurker-in-devouring-dark-lore
+  answers:
+    lurkerInDevouringDarkLore:
+    - Ocean
+    - Sailing
+- kind: spell
+  value: caustic-blast
+  source: apparition-spellcasting
+- kind: spell
+  value: grim-tendrils
+  source: apparition-spellcasting
+- kind: spell
+  value: acid-grip
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: aqueous-orb
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: wall-of-ice
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: arctic-rift
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: implosion
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Lurker in Devouring Dark
+  slug: lurker-in-devouring-dark
+  description: |-
+    **Apparition Skills** Ocean Lore, Sailing Lore
+
+    **Apparition Spells Cantrip** *caustic blast*; **1st** *grim tendrils*; **2nd** *acid grip*; **3rd** *aqueous orb*; **4th** *grasp of the deep*; **5th** *wall of ice*; **6th** *frost pillar*; **7th** *hungry depths*; **8th** *arctic rift*; **9th** *implosion*
+
+    **Vessel Spell** *devouring dark form*
+
+    **Avatar** *Tentacles from the Dark* Speed 70 feet, swim Speed 70 feet*; **Melee** [one-action] grasping tentacles (reach 30 feet), **Damage** 6d10+6 bludgeoning plus Grab

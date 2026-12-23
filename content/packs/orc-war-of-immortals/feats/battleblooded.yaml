@@ -1,4 +1,6 @@
-# War of Immortals p. 53. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# War of Immortals p. 53. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Trains Intimidation (another skill if already trained, by the overlap rule) and grants the Intimidating Glare
+# feat.
 id: battleblooded
 level: 1
 traits:
@@ -7,6 +9,11 @@ traits:
 prerequisites:
 - kind: trait
   trait: nephilim
+grants:
+- kind: proficiency
+  value: intimidation
+- kind: feat
+  value: intimidating-glare
 category: ancestry
 presentation:
   name: Battleblooded

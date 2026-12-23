@@ -1,0 +1,59 @@
+# War of Immortals p. 21. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the cantrip, 6th, 7th, 8th-rank spells, printed in Rage of Elements,
+# which no pack carries. Not declared: the avatar form.
+id: vanguard-of-roaring-waters
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: vanguard-of-roaring-waters-lore
+  answers:
+    vanguardOfRoaringWatersLore:
+    - Mountain
+    - River
+- kind: spell
+  value: hydraulic-push
+  source: apparition-spellcasting
+- kind: spell
+  value: mist
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: crashing-wave
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: hydraulic-torrent
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: control-water
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: wrathful-storm
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Vanguard of Roaring Waters
+  slug: vanguard-of-roaring-waters
+  description: |-
+    **Apparition Skill** Mountain Lore, River Lore
+
+    **Apparition Spells Cantrip** *rousing splash*; **1st** *hydraulic push*; **2nd** *mist*; **3rd** *crashing wave*; **4th** *hydraulic torrent*; **5th** *control water*; **6th** *personal ocean*; **7th** *dancing fountain*; **8th** *whirlpool*; **9th** *wrathful storm*
+
+    **Vessel Spell** *river carving mountains*
+
+    **Avatar** *River that Splits the World* Speed 50 feet, swim Speed 70 feet*; **Melee** [one-action] parting mountains (reach 15 feet, versatile S, water), **Damage** 6d10+6 bludgeoning **Ranged** [one-action] crash into the sea (range 120 feet, versatile P, water), **Damage** 6d6+6 bludgeoning

@@ -1,10 +1,16 @@
-# War of Immortals p. 39. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the exemplar class prerequisite (the class is authored in a later slice).
+# War of Immortals p. 39. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Grants the Rejoin in Flight action.
 id: mated-birds-in-paired-flight
 level: 10
 traits:
 - exemplar
 - ikon
+prerequisites:
+- kind: class
+  class: exemplar
+grants:
+- kind: action
+  value: rejoin-in-flight
 category: class
 presentation:
   name: Mated Birds in Paired Flight

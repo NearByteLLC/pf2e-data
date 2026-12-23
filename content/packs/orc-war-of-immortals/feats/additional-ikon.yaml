@@ -1,9 +1,164 @@
-# War of Immortals p. 37. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the exemplar class prerequisite (the class is authored in a later slice).
+# War of Immortals p. 37. Grants the fourth ikon chosen. Not declared: that it is new to the character.
 id: additional-ikon
 level: 8
 traits:
 - exemplar
+prerequisites:
+- kind: class
+  class: exemplar
+choices:
+- name: additionalIkon
+  kind: option
+  count: 1
+  options:
+  - bands-of-imprisonment
+  - barrows-edge
+  - fetching-bangles
+  - eye-catching-spot
+  - gaze-sharp-as-steel
+  - gleaming-blade
+  - hands-of-the-wildling
+  - horn-of-plenty
+  - mirrored-aegis
+  - mortal-harvest
+  - noble-branch
+  - pelt-of-the-beast
+  - scar-of-the-survivor
+  - shadow-sheath
+  - skin-hard-as-horn
+  - skybearers-belt
+  - starshot
+  - thousand-league-sandals
+  - titans-breaker
+  - unfailing-bow
+  - victors-wreath
+grants:
+- kind: feature
+  value: bands-of-imprisonment
+  when:
+    kind: choice
+    name: additionalIkon
+    is: bands-of-imprisonment
+- kind: feature
+  value: barrows-edge
+  when:
+    kind: choice
+    name: additionalIkon
+    is: barrows-edge
+- kind: feature
+  value: fetching-bangles
+  when:
+    kind: choice
+    name: additionalIkon
+    is: fetching-bangles
+- kind: feature
+  value: eye-catching-spot
+  when:
+    kind: choice
+    name: additionalIkon
+    is: eye-catching-spot
+- kind: feature
+  value: gaze-sharp-as-steel
+  when:
+    kind: choice
+    name: additionalIkon
+    is: gaze-sharp-as-steel
+- kind: feature
+  value: gleaming-blade
+  when:
+    kind: choice
+    name: additionalIkon
+    is: gleaming-blade
+- kind: feature
+  value: hands-of-the-wildling
+  when:
+    kind: choice
+    name: additionalIkon
+    is: hands-of-the-wildling
+- kind: feature
+  value: horn-of-plenty
+  when:
+    kind: choice
+    name: additionalIkon
+    is: horn-of-plenty
+- kind: feature
+  value: mirrored-aegis
+  when:
+    kind: choice
+    name: additionalIkon
+    is: mirrored-aegis
+- kind: feature
+  value: mortal-harvest
+  when:
+    kind: choice
+    name: additionalIkon
+    is: mortal-harvest
+- kind: feature
+  value: noble-branch
+  when:
+    kind: choice
+    name: additionalIkon
+    is: noble-branch
+- kind: feature
+  value: pelt-of-the-beast
+  when:
+    kind: choice
+    name: additionalIkon
+    is: pelt-of-the-beast
+- kind: feature
+  value: scar-of-the-survivor
+  when:
+    kind: choice
+    name: additionalIkon
+    is: scar-of-the-survivor
+- kind: feature
+  value: shadow-sheath
+  when:
+    kind: choice
+    name: additionalIkon
+    is: shadow-sheath
+- kind: feature
+  value: skin-hard-as-horn
+  when:
+    kind: choice
+    name: additionalIkon
+    is: skin-hard-as-horn
+- kind: feature
+  value: skybearers-belt
+  when:
+    kind: choice
+    name: additionalIkon
+    is: skybearers-belt
+- kind: feature
+  value: starshot
+  when:
+    kind: choice
+    name: additionalIkon
+    is: starshot
+- kind: feature
+  value: thousand-league-sandals
+  when:
+    kind: choice
+    name: additionalIkon
+    is: thousand-league-sandals
+- kind: feature
+  value: titans-breaker
+  when:
+    kind: choice
+    name: additionalIkon
+    is: titans-breaker
+- kind: feature
+  value: unfailing-bow
+  when:
+    kind: choice
+    name: additionalIkon
+    is: unfailing-bow
+- kind: feature
+  value: victors-wreath
+  when:
+    kind: choice
+    name: additionalIkon
+    is: victors-wreath
 category: class
 presentation:
   name: Additional Ikon

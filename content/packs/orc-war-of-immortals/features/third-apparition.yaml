@@ -1,0 +1,94 @@
+# War of Immortals p. 16. The third apparition is chosen here, one not already attuned to. Not declared: the additional
+# Focus Point.
+id: third-apparition
+level: 7
+traits:
+- animist
+choices:
+- name: thirdApparition
+  kind: option
+  count: 1
+  options:
+  - crafter-in-the-vault
+  - custodian-of-groves-and-gardens
+  - echo-of-lost-moments
+  - impostor-in-hidden-places
+  - lurker-in-devouring-dark
+  - monarch-of-the-fey-courts
+  - reveler-in-lost-glee
+  - stalker-in-darkened-boughs
+  - steward-of-stone-and-fire
+  - vanguard-of-roaring-waters
+  - witness-to-ancient-battles
+grants:
+- kind: feature
+  value: crafter-in-the-vault
+  when:
+    kind: choice
+    name: thirdApparition
+    is: crafter-in-the-vault
+- kind: feature
+  value: custodian-of-groves-and-gardens
+  when:
+    kind: choice
+    name: thirdApparition
+    is: custodian-of-groves-and-gardens
+- kind: feature
+  value: echo-of-lost-moments
+  when:
+    kind: choice
+    name: thirdApparition
+    is: echo-of-lost-moments
+- kind: feature
+  value: impostor-in-hidden-places
+  when:
+    kind: choice
+    name: thirdApparition
+    is: impostor-in-hidden-places
+- kind: feature
+  value: lurker-in-devouring-dark
+  when:
+    kind: choice
+    name: thirdApparition
+    is: lurker-in-devouring-dark
+- kind: feature
+  value: monarch-of-the-fey-courts
+  when:
+    kind: choice
+    name: thirdApparition
+    is: monarch-of-the-fey-courts
+- kind: feature
+  value: reveler-in-lost-glee
+  when:
+    kind: choice
+    name: thirdApparition
+    is: reveler-in-lost-glee
+- kind: feature
+  value: stalker-in-darkened-boughs
+  when:
+    kind: choice
+    name: thirdApparition
+    is: stalker-in-darkened-boughs
+- kind: feature
+  value: steward-of-stone-and-fire
+  when:
+    kind: choice
+    name: thirdApparition
+    is: steward-of-stone-and-fire
+- kind: feature
+  value: vanguard-of-roaring-waters
+  when:
+    kind: choice
+    name: thirdApparition
+    is: vanguard-of-roaring-waters
+- kind: feature
+  value: witness-to-ancient-battles
+  when:
+    kind: choice
+    name: thirdApparition
+    is: witness-to-ancient-battles
+presentation:
+  name: Third Apparition
+  slug: third-apparition
+  description: |-
+    You’ve learned to shelter more spirits, gaining access to more magic. When you attune to apparitions during your daily preparations, you choose three apparitions to attune to, with one of them being your primary apparition. The number of Focus Points in your focus pool increases by 1 (maximum 3).

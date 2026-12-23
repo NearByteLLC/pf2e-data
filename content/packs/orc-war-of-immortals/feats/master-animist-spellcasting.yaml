@@ -1,6 +1,5 @@
-# War of Immortals p. 56. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the archetype's spellcasting: a feat cannot add a spellcasting source, its cantrips, or its slots (prompt
-# 39).
+# War of Immortals p. 56. Raises the animist archetype’s source to master and adds a 7th-rank slot at 18th level and an
+# 8th-rank slot at 20th.
 id: master-animist-spellcasting
 level: 18
 traits:
@@ -11,6 +10,19 @@ prerequisites:
 - kind: training
   statistic: religion
   rank: legendary
+spellcasting:
+  extend:
+    source: animist-dedication
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    proficiencyIncreases:
+    - level: 18
+      rank: master
 category: archetype
 presentation:
   name: Master Animist Spellcasting

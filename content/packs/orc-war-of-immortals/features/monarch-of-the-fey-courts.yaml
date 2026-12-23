@@ -1,0 +1,79 @@
+# War of Immortals p. 19. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the avatar form.
+id: monarch-of-the-fey-courts
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: monarch-of-the-fey-courts-lore
+  answers:
+    monarchOfTheFeyCourtsLore:
+    - Art
+    - Fey
+- kind: spell
+  value: tangle-vine
+  source: apparition-spellcasting
+- kind: spell
+  value: charm
+  source: apparition-spellcasting
+- kind: spell
+  value: create-food
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: enthrall
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: suggestion
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: hallucination
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: dominate
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: mask-of-terror
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: uncontrollable-dance
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: unfathomable-song
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Monarch of the Fey Courts
+  slug: monarch-of-the-fey-courts
+  description: |-
+    **Apparition Skills** Art Lore, Fey Lore
+
+    **Apparition Spells Cantrip** *tangle vine*; **1st** *charm*; **2nd** *create food*; **3rd** *enthrall*; **4th** *suggestion*; **5th** *hallucination*; **6th** *dominate*; **7th** *mask of terror*; **8th** *uncontrollable dance*; **9th** *unfathomable song*
+
+    **Vessel Spell** *nymph’s grace*
+
+    **Avatar** *Queen of the Winter Court* Speed 50 feet, fly Speed 50 feet, swim Speed 50 feet*; **Melee** [one-action] queen’s caress (reach 15 feet, agile), **Damage** 6d10+6 mental*; **Ranged** [one-action] monarch’s spite (mental, range 120 feet, versatile cold), **Damage** 6d6+6 mental

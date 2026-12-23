@@ -1,6 +1,5 @@
-# War of Immortals p. 56. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the archetype's spellcasting: a feat cannot add a spellcasting source, its cantrips, or its slots (prompt
-# 39).
+# War of Immortals p. 56. Adds a 1st-rank slot to the animist archetype’s source at 4th level, a 2nd-rank slot at 6th,
+# and a 3rd-rank slot at 8th. Not declared: the apparition’s spells among those offered.
 id: basic-animist-spellcasting
 level: 4
 traits:
@@ -8,6 +7,19 @@ traits:
 prerequisites:
 - kind: feat
   feat: animist-dedication
+spellcasting:
+  extend:
+    source: animist-dedication
+    slots:
+    - level: 4
+      rank: 1
+      count: 1
+    - level: 6
+      rank: 2
+      count: 1
+    - level: 8
+      rank: 3
+      count: 1
 category: archetype
 presentation:
   name: Basic Animist Spellcasting

@@ -1,4 +1,4 @@
-# Battlecry! p. 52. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Battlecry! p. 52. Raises the commander class DC to master. Not declared: the Warfare Lore rank.
 id: officers-mastery
 level: 18
 traits:
@@ -6,6 +6,11 @@ traits:
 prerequisites:
 - kind: feat
   feat: commander-dedication
+proficiencyIncreases:
+- level: 18
+  statistic: classDc
+  class: commander
+  rank: master
 category: archetype
 presentation:
   name: Officer’s Mastery

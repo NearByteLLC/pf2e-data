@@ -1,0 +1,168 @@
+# War of Immortals p. 12. The two apparitions attuned to are chosen here and each grants its feature; the primary
+# apparition, which must be one of them, grants its vessel spell. The build holds the day’s attunement: a new attunement
+# or a new primary apparition changes the answers. Not declared: that the primary apparition is one of those attuned,
+# and dispersing an apparition.
+id: apparition-attunement
+level: 1
+traits:
+- animist
+choices:
+- name: attunedApparitions
+  kind: option
+  count: 2
+  options: &id001
+  - crafter-in-the-vault
+  - custodian-of-groves-and-gardens
+  - echo-of-lost-moments
+  - impostor-in-hidden-places
+  - lurker-in-devouring-dark
+  - monarch-of-the-fey-courts
+  - reveler-in-lost-glee
+  - stalker-in-darkened-boughs
+  - steward-of-stone-and-fire
+  - vanguard-of-roaring-waters
+  - witness-to-ancient-battles
+- name: primaryApparition
+  kind: option
+  count: 1
+  options: *id001
+grants:
+- kind: feature
+  value: crafter-in-the-vault
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: crafter-in-the-vault
+- kind: feature
+  value: custodian-of-groves-and-gardens
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: custodian-of-groves-and-gardens
+- kind: feature
+  value: echo-of-lost-moments
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: echo-of-lost-moments
+- kind: feature
+  value: impostor-in-hidden-places
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: impostor-in-hidden-places
+- kind: feature
+  value: lurker-in-devouring-dark
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: lurker-in-devouring-dark
+- kind: feature
+  value: monarch-of-the-fey-courts
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: monarch-of-the-fey-courts
+- kind: feature
+  value: reveler-in-lost-glee
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: reveler-in-lost-glee
+- kind: feature
+  value: stalker-in-darkened-boughs
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: stalker-in-darkened-boughs
+- kind: feature
+  value: steward-of-stone-and-fire
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: steward-of-stone-and-fire
+- kind: feature
+  value: vanguard-of-roaring-waters
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: vanguard-of-roaring-waters
+- kind: feature
+  value: witness-to-ancient-battles
+  when:
+    kind: choice
+    name: attunedApparitions
+    is: witness-to-ancient-battles
+- kind: spell
+  value: traveling-workshop
+  when:
+    kind: choice
+    name: primaryApparition
+    is: crafter-in-the-vault
+- kind: spell
+  value: garden-of-healing
+  when:
+    kind: choice
+    name: primaryApparition
+    is: custodian-of-groves-and-gardens
+- kind: spell
+  value: store-time
+  when:
+    kind: choice
+    name: primaryApparition
+    is: echo-of-lost-moments
+- kind: spell
+  value: discomfiting-whispers
+  when:
+    kind: choice
+    name: primaryApparition
+    is: impostor-in-hidden-places
+- kind: spell
+  value: devouring-dark-form
+  when:
+    kind: choice
+    name: primaryApparition
+    is: lurker-in-devouring-dark
+- kind: spell
+  value: nymphs-grace
+  when:
+    kind: choice
+    name: primaryApparition
+    is: monarch-of-the-fey-courts
+- kind: spell
+  value: tricksters-mirrors
+  when:
+    kind: choice
+    name: primaryApparition
+    is: reveler-in-lost-glee
+- kind: spell
+  value: darkened-forest-form
+  when:
+    kind: choice
+    name: primaryApparition
+    is: stalker-in-darkened-boughs
+- kind: spell
+  value: earths-bile
+  when:
+    kind: choice
+    name: primaryApparition
+    is: steward-of-stone-and-fire
+- kind: spell
+  value: river-carving-mountains
+  when:
+    kind: choice
+    name: primaryApparition
+    is: vanguard-of-roaring-waters
+- kind: spell
+  value: embodiment-of-battle
+  when:
+    kind: choice
+    name: primaryApparition
+    is: witness-to-ancient-battles
+presentation:
+  name: Apparition Attunement
+  slug: apparition-attunement
+  description: |-
+    Each day during your daily preparations, choose two apparitions from the list to attune to. Of these, choose one to be your primary apparition. Your attuned apparitions each grant you knowledge in the form of Lore skills and a repertoire of additional spells you can cast using apparition spellcasting, and your primary apparition grants you even further power in the form a unique vessel focus spell and, when you are higher level, a unique avatar form.
+
+    When you Refocus, you can change which of your currently attuned apparitions is your primary apparition, selecting from any of the apparitions you attuned to during your daily preparations. All your apparitions typically remain attuned to you until your next daily preparations, but some animist abilities can temporarily disperse them, usually in exchange for a powerful boon. If an apparition is dispersed, you lose access to its gifts—you forget its apparition skills, its spells are removed from your apparition spell repertoire, and you can’t use its vessel spell or avatar form—until you attune to it again. When you disperse your primary apparition, one of your remaining apparitions becomes your primary apparition, chosen by you at the time of dispersal.

@@ -1,0 +1,62 @@
+# War of Immortals p. 17. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the 6th, 7th, 8th-rank spells, printed in Rage of Elements, which no
+# pack carries. Not declared: the avatar form.
+id: crafter-in-the-vault
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: crafter-in-the-vault-lore
+  answers:
+    crafterInTheVaultLore:
+    - Architecture
+    - Engineering
+- kind: spell
+  value: sigil
+  source: apparition-spellcasting
+- kind: spell
+  value: mending
+  source: apparition-spellcasting
+- kind: spell
+  value: knock
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: ghostly-weapon
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: creation
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: impaling-spike
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: resplendent-mansion
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Crafter in the Vault
+  slug: crafter-in-the-vault
+  description: |-
+    **Apparition Skills** Architecture Lore, Engineering Lore
+
+    **Apparition Spells Cantrip** *sigil*; **1st** *mending*; **2nd** *knock*; **3rd** *ghostly weapon*; **4th** *creation*; **5th** *impaling spike*; **6th** *wall of metal*; **7th** *beheading buzzsaw*; **8th** *ferrous form*; **9th** *resplendent mansion
+
+    **Vessel Spell** *traveling workshop*
+
+    **Avatar** *Incarnate Dungeon* Speed 50 feet, either burrow Speed 50 feet or fly Speed 50 feet*; **Melee** [one-action] dungeon trap (reach 10 feet, versatile B or P), **Damage** 6d6+6 slashing plus Grab*; **Ranged** [one-action] deadly darts (range 120 feet, versatile poison), **Damage** 6d6+6 piercing

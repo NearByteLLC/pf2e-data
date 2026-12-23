@@ -1,10 +1,16 @@
-# War of Immortals p. 38. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the exemplar class prerequisite (the class is authored in a later slice).
+# War of Immortals p. 38. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Grants the Race the Skies action.
 id: journey-of-the-sky-chariot
 level: 10
 traits:
 - exemplar
 - ikon
+prerequisites:
+- kind: class
+  class: exemplar
+grants:
+- kind: action
+  value: race-the-skies
 category: class
 presentation:
   name: Journey of the Sky Chariot

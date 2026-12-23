@@ -1,4 +1,5 @@
-# Battlecry! p. 13. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Battlecry! p. 13. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains Athletics (another skill if already trained, by the overlap rule) and grants the Titan Wrestler feat.
 id: jotunborn-grappler
 level: 1
 traits:
@@ -6,6 +7,11 @@ traits:
 prerequisites:
 - kind: trait
   trait: jotunborn
+grants:
+- kind: proficiency
+  value: athletics
+- kind: feat
+  value: titan-wrestler
 category: ancestry
 presentation:
   name: Jotunborn Grappler

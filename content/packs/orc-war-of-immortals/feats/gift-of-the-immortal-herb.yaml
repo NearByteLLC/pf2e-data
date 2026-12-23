@@ -1,5 +1,5 @@
-# War of Immortals p. 41. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the exemplar class prerequisite (the class is authored in a later slice).
+# War of Immortals p. 41. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Grants the Shed the Mortal Skin action.
 id: gift-of-the-immortal-herb
 level: 16
 traits:
@@ -8,6 +8,12 @@ traits:
 - ikon
 - light
 - vitality
+prerequisites:
+- kind: class
+  class: exemplar
+grants:
+- kind: action
+  value: shed-the-mortal-skin
 category: class
 presentation:
   name: Gift of the Immortal Herb

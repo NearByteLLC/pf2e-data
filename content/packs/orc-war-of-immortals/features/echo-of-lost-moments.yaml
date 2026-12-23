@@ -1,0 +1,79 @@
+# War of Immortals p. 18. Each spell joins the apparition spellcasting source at the level that gives its rank, and the
+# Lores are the paired feature’s. Not declared: the avatar form.
+id: echo-of-lost-moments
+level: 1
+traits:
+- animist
+- apparition
+grants:
+- kind: feature
+  value: echo-of-lost-moments-lore
+  answers:
+    echoOfLostMomentsLore:
+    - Fortune-Telling
+    - Genealogy
+- kind: spell
+  value: figment
+  source: apparition-spellcasting
+- kind: spell
+  value: d-j-vu
+  source: apparition-spellcasting
+- kind: spell
+  value: dispel-magic
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 3
+- kind: spell
+  value: curse-of-lost-time
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 5
+- kind: spell
+  value: vision-of-death
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: illusory-scene
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 9
+- kind: spell
+  value: phantasmal-calamity
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: retrocognition
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 13
+- kind: spell
+  value: quandary
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 15
+- kind: spell
+  value: foresight
+  source: apparition-spellcasting
+  when:
+    kind: level
+    minimum: 17
+presentation:
+  name: Echo of Lost Moments
+  slug: echo-of-lost-moments
+  description: |-
+    **Apparition Skills** Fortune-Telling Lore, Genealogy Lore
+
+    **Apparition Spells Cantrip** *figment*; **1st** *déjà vu*; **2nd** *dispel magic*; **3rd** *curse of lost time*; **4th** *vision of death*; **5th** *illusory scene*; **6th** *phantasmal calamity*; **7th** *retrocognition*; **8th** *quandary*; **9th** *foresight*
+
+    **Vessel Spell** *store time*
+
+    **Avatar** *Devourer of Lost Time* Speed 30 feet, fly Speed 50 feet*; **Melee** [one-action] devour potential (reach 15 feet, void), **Damage** 6d10+6 void*; **Ranged** [one-action] scream of loss (range 120 feet, void), **Damage** 6d6+6 void

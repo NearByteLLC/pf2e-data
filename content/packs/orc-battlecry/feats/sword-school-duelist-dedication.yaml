@@ -1,13 +1,16 @@
-# Battlecry! p. 54. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not declared:
-# the prerequisite trained in martial weapons; Organization slot `sword-school` stands for a name the printed text gives
-# (eng/setting-terms.yaml). Region slot `sword-school-region` stands for a name the printed text gives
-# (eng/setting-terms.yaml).
+# Battlecry! p. 54. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains Dueling Lore. Not declared: the prerequisite trained in martial weapons; Organization slot `sword-school`
+# stands for a name the printed text gives (eng/setting-terms.yaml). Region slot `sword-school-region` stands for a name
+# the printed text gives (eng/setting-terms.yaml).
 id: sword-school-duelist-dedication
 level: 2
 traits:
 - uncommon
 - archetype
 - dedication
+grants:
+- kind: lore
+  value: Dueling
 category: archetype
 presentation:
   name: '{{slot:swordSchool.adjective}} Duelist Dedication'

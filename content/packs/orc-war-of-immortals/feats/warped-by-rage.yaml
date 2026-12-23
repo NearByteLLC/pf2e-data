@@ -1,11 +1,17 @@
-# War of Immortals p. 39. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the exemplar class prerequisite (the class is authored in a later slice).
+# War of Immortals p. 39. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Grants the Spasm of the Berserker action.
 id: warped-by-rage
 level: 12
 traits:
 - exemplar
 - ikon
 - morph
+prerequisites:
+- kind: class
+  class: exemplar
+grants:
+- kind: action
+  value: spasm-of-the-berserker
 category: class
 presentation:
   name: Warped by Rage

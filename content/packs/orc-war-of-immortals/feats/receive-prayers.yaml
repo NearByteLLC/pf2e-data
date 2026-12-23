@@ -1,4 +1,5 @@
-# War of Immortals p. 132. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# War of Immortals p. 132. An innate spell once per day. Not declared: its one target and range, the constant status
+# spell, and the bonus to Sense Motive.
 id: receive-prayers
 level: 14
 traits:
@@ -11,6 +12,10 @@ access:
 prerequisites:
 - kind: feat
   feat: godling-dedication
+innateSpells:
+- spell: breath-of-life
+  tradition: divine
+  uses: 1
 category: archetype
 presentation:
   name: Receive Prayers

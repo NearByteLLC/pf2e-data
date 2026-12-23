@@ -1,0 +1,29 @@
+# War of Immortals p. 33. Each rank adds to the one below it: 2 at expert, 1 more at master, and 1 more at legendary.
+id: spirit-striking
+level: 7
+traits:
+- exemplar
+effects:
+- kind: grantStrikeDamage
+  flat: 2
+  damageType: spirit
+  where:
+    kind: strikeRank
+    atLeast: expert
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: spirit
+  where:
+    kind: strikeRank
+    atLeast: master
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: spirit
+  where:
+    kind: strikeRank
+    atLeast: legendary
+presentation:
+  name: Spirit Striking
+  slug: spirit-striking
+  description: |-
+    Your divine power can’t be contained, escaping in flits and embers as you wreak violence. You deal 2 additional spirit damage with weapons and unarmed attacks in which you are an expert. This damage increases to 3 if you’re a master, and 4 if you’re legendary.

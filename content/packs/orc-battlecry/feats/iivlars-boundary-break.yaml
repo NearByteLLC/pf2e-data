@@ -1,4 +1,4 @@
-# Battlecry! p. 14. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Battlecry! p. 14. An innate spell once per day. Not declared: the longer teleport when it is Sustained.
 id: iivlars-boundary-break
 level: 13
 traits:
@@ -6,6 +6,12 @@ traits:
 prerequisites:
 - kind: trait
   trait: jotunborn
+innateSpells:
+- spell: flicker
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 4
 category: ancestry
 presentation:
   name: Iivlar’s Boundary Break

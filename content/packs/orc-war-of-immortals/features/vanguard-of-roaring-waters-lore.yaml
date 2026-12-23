@@ -1,0 +1,27 @@
+# War of Immortals p. 21. The two apparition skills: trained while attuned, expert from 8th level, and master from 16th.
+# The apparition’s feature grants this one with the subjects fixed.
+id: vanguard-of-roaring-waters-lore
+level: 1
+traits:
+- animist
+- apparition
+choices:
+- name: vanguardOfRoaringWatersLore
+  kind: lore
+  count: 2
+  applies: lore
+  options:
+  - Mountain
+  - River
+proficiencyIncreases:
+- level: 8
+  choice: vanguardOfRoaringWatersLore
+  rank: expert
+- level: 16
+  choice: vanguardOfRoaringWatersLore
+  rank: master
+presentation:
+  name: Vanguard of Roaring Waters Skills
+  slug: vanguard-of-roaring-waters-lore
+  description: |-
+    You are trained in Mountain Lore and River Lore. Your proficiency rank in them increases to expert at 8th level and to master at 16th level.

@@ -1,12 +1,20 @@
 # War of Immortals p. 37. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared. Not declared: the exemplar class prerequisite (the class is authored in a later slice); the
-# prerequisite of verse unbroken or peerless under heaven.
+# action is not declared.
 id: battle-hymn-to-the-lost
 level: 8
 traits:
 - concentrate
 - divine
 - exemplar
+prerequisites:
+- kind: class
+  class: exemplar
+- kind: any
+  requirements:
+  - kind: classOption
+    classOption: of-verse-unbroken
+  - kind: classOption
+    classOption: peerless-under-heaven
 category: class
 presentation:
   name: Battle Hymn to the Lost

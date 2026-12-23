@@ -1,0 +1,29 @@
+# War of Immortals p. 34. Adds the difference to Spirit Striking: 2, 3, or 4 more.
+id: greater-spirit-striking
+level: 15
+traits:
+- exemplar
+effects:
+- kind: grantStrikeDamage
+  flat: 2
+  damageType: spirit
+  where:
+    kind: strikeRank
+    atLeast: expert
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: spirit
+  where:
+    kind: strikeRank
+    atLeast: master
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: spirit
+  where:
+    kind: strikeRank
+    atLeast: legendary
+presentation:
+  name: Greater Spirit Striking
+  slug: greater-spirit-striking
+  description: |-
+    Your additional damage from spirit striking increases to 4 with weapons and unarmed attacks in which you’re an expert, 6 if you’re a master, and 8 if you’re legendary.

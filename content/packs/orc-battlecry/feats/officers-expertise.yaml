@@ -1,4 +1,4 @@
-# Battlecry! p. 52. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Battlecry! p. 52. Raises the commander class DC to expert. Not declared: the Warfare Lore rank.
 id: officers-expertise
 level: 12
 traits:
@@ -6,6 +6,11 @@ traits:
 prerequisites:
 - kind: feat
   feat: commander-dedication
+proficiencyIncreases:
+- level: 12
+  statistic: classDc
+  class: commander
+  rank: expert
 category: archetype
 presentation:
   name: Officer’s Expertise
