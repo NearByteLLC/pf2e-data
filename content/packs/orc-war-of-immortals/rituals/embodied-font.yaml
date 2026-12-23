@@ -1,0 +1,54 @@
+# War of Immortals p. 141. A rank-8 ritual, printed beside the wildspell destiny. The DC follows the cast rank: very hard for a level
+# twice the rank (Player Core p. 389). The outcomes are the GM's to narrate, so each degree is declared as narrative. The four tradition
+# skills are listed for the printed "skill corresponding to the target's casting tradition". Not declared: which of them the target's
+# tradition allows, the 10-foot range, and the week in which a critical failure cannot be tried again.
+id: embodied-font
+rank: 8
+traits:
+- rare
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 2000
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: trained
+  skills:
+  - arcana
+  - nature
+  - occultism
+  - religion
+dc:
+  byCastRank: veryHard
+target:
+  kind: creature
+  count: 1
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    narrative: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Embodied Font
+  slug: embodied-font
+  description: |-
+    **Cast** 1 day; **Cost** magic items with a value of at least 2,000 gp
+
+    **Primary Check** skill corresponding to the target’s casting tradition (trained)
+
+    **Range** 10 feet; **Targets** the disembodied wildspell associated with the primary caster
+
+    You place the magic items into a neat pile and attempt to draw out their power to form a new body that the target can inhabit.
+
+    **Critical Success** The target materializes within range, with full Hit Points, 1 Mythic Point, and as if having just completed daily preparations.
+
+    **Success** As critical success, but all the target’s spells and spell slots are expended.
+
+    **Failure** As success, but the target is clumsy 1, drained 1, doomed 1, and enfeebled 1 for 1 week.
+
+    **Critical Failure** The ritual fails and can’t be attempted again for that target for 1 week. The magic items are still consumed.

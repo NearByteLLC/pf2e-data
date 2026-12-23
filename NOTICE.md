@@ -58,6 +58,15 @@ This product is based on the following Licensed Material:
   Rigg, David N. Ross, Tony Saunders, Shay Snow, Joel Southall, Kendra Leigh Speedling, Levi
   Steadman, Christina Stiles, Kyle Tam, Jamie Trollope, Ruvaid Virk, Grady Wang, Andrew White,
   Jackson Wood, Isis Wozniakowska, and Basil Wright.
+- Pathfinder Battlecry! © 2025 Paizo Inc., Authors: Logan Bonner, Jason Keeley, and Michael Sayre, with Saif
+  Ansari, Kate Baker, Rigby Bendele, Tineke Bolleman, Jessica Catalan, Jeremy Corff, Rue Dickey, John Godek
+  III, Alastor Guzman, Luis Loza, Dennis Muldoon, Ianara Natividad, Collette Quach, Stephen Radney-
+  MacFarland, Mikhail Rekun, Mark Seifter, Shay Snow, Kendra Leigh Speedling, Andrew White, and Linda Zayas-
+  Palmer.
+- Pathfinder War of Immortals © 2024 Paizo Inc., Authors: James Case, Liane Merciel, and Michael Sayre.
+  Additional writing by Jessica Catalan, Matt Chapmond, Steven Hammond, Steven T. Helt, Brent Holtsberry,
+  Jason Keeley, Michelle Y. Kim, Luis Loza, Erik Mona, AJ Neuro, Joaquin Kyle “Makapatag” Saavedra, Tony
+  Saunders, Andrew Stoeckle, Greg A. Vaughan, and Ruvaid Virk.
 
 If you use our Licensed Material in your own published works, please credit us as follows:
 

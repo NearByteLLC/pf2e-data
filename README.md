@@ -22,6 +22,12 @@ engine consumes.
 > Precious Ammunition feats name silver, cold iron and adamantine, whose rows only GM Core prints; the engine refuses the pack without it). It depends on `orc-player-core` for the spells its staves name.
 > `orc-npc-core` is a first draft of NPC Core: its 270 stat blocks, generated from the book, with the firearms, weapons, items, and rare spells printed beside them.
 > It depends on the four packs above, so a game that loads it needs all of them.
+> `orc-battlecry` is a first draft of Battlecry!: the jotunborn, 13 backgrounds, the commander and the guardian, 11 archetypes, 250 feats, a sorcerer
+> bloodline, 30 spells, 10 rituals, the base weapons and gear, 227 magic items, and 49 troops. It depends on the five packs above. Its followers, siege weapons,
+> vehicles, and skirmish rules are held: the engine has no model for them.
+> `orc-war-of-immortals` is a first draft of War of Immortals: the animist and the exemplar, 16 archetypes (with the mythic destinies), 321 feats, the mythic
+> callings, spells, 14 rituals, the storied weapons and armor, and the mythic runes as text, with the two errata releases applied. It depends on the packs above other than
+> `orc-npc-core` and `orc-battlecry`. Its mythic artifacts, monster templates, and named mythic monsters are held.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 
 The repository names a game system; it is not affiliated with or endorsed by the publisher of that system.

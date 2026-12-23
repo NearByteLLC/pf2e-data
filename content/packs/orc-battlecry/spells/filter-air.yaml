@@ -1,0 +1,39 @@
+# Battlecry! p. 86. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
+# text: the cast reports `filter-air` to the host, which runs the spell. Not declared: that the exposure is to a poison
+# or a disease and that the caster breathes air.
+id: filter-air
+rank: 4
+traditions:
+- arcane
+- divine
+- primal
+traits:
+- air
+- concentrate
+- manipulate
+- subtle
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: savingThrow
+    timing: before
+    filter:
+      kind: eventTrait
+      any:
+      - inhaled
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: filter-air
+presentation:
+  name: Filter Air
+  slug: filter-air
+  description: |-
+    **Trigger** You’re exposed to a poison or disease that has the inhaled trait, and you’re aware of the exposure;
+
+    **Requirements** You breathe air.
+
+    You suck in a rough breath of air, and your body automatically filters out the harmful molecules that would infest your lungs. As you breathe for the duration of the spell, you get the outcome one degree of success higher on your saving throws against inhaled poisons and diseases.
