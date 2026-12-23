@@ -1,0 +1,122 @@
+# generated
+# Monster Core 2 p. 256. Printed statistics; what no member carries is in the description as the printed line.
+id: poppet-attendant
+level: 0
+size: small
+traits:
+- rare
+- construct
+- humanoid
+living: false
+attributes:
+  strength: 2
+  dexterity: 0
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 5
+  armorClass: 15
+  fortitude: 9
+  reflex: 3
+  will: 6
+  crafting: 6
+  deception: 5
+  diplomacy: 5
+  stealth: 6
+speedFeet: 25
+maximumHitPoints: 17
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: artisans-toolkit
+  definition:
+    packId: orc-player-core
+    id: artisans-toolkit
+  placement:
+    kind: stowed
+- key: repair-toolkit
+  definition:
+    packId: orc-player-core
+    id: repair-toolkit
+  placement:
+    kind: stowed
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+weaknesses:
+- type: fire
+  value: 2
+strikes:
+- key: shears
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 2
+  traits:
+  - deadly: d8
+  - finesse
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 8
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: sling
+  attackModifier: 6
+  rangeIncrementFeet: 50
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - propulsive
+grants:
+- kind: feature
+  value: poppet-attendant-simple-doll
+- kind: action
+  value: poppet-attendant-pincushion
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Poppet Attendant
+  slug: poppet-attendant
+  description: |-
+    **Languages** one language their creator speaks
+
+    **Items** shears, sling (10 sling bullets)

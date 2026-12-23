@@ -1,0 +1,151 @@
+# generated
+# Monster Core 2 p. 277. Printed statistics; what no member carries is in the description as the printed line.
+id: ximtal
+level: 17
+size: large
+traits:
+- fiend
+- sahkil
+- unholy
+attributes:
+  strength: 9
+  dexterity: 3
+  constitution: 9
+  intelligence: 2
+  wisdom: 5
+  charisma: 8
+statistics:
+  perception: 30
+  armorClass: 39
+  fortitude: 32
+  reflex: 26
+  will: 28
+  arcana: 27
+  deception: 33
+  intimidation: 33
+  occultism: 27
+  religion: 30
+  stealth: 28
+speedFeet: 40
+speeds:
+  climb: 20
+maximumHitPoints: 380
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: fear
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 34
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 17
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+  riders:
+  - ximtal-sensory-fever
+- key: claw
+  attackModifier: 34
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 17
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - magical
+  riders:
+  - ximtal-sensory-fever
+grants:
+- kind: feature
+  value: esipil-easy-to-call
+- kind: feature
+  value: ximtal-despoiler
+- kind: action
+  value: ximtal-isolate-foes
+- kind: action
+  value: ximtal-sensory-fever
+- kind: action
+  value: esipil-skip-between
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: desiccate
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: quandary
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 9
+    uses: constant
+presentation:
+  name: Ximtal
+  slug: ximtal
+  description: |-
+    **Perception** truesight
+
+    **Speed** fly

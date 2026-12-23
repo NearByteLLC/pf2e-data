@@ -1,0 +1,70 @@
+# generated
+# Monster Core 2 p. 215. Printed statistics; what no member carries is in the description as the printed line.
+id: tiger-topiary
+level: 5
+size: large
+traits:
+- plant
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 3
+  intelligence: -2
+  wisdom: 0
+  charisma: 3
+statistics:
+  perception: 14
+  armorClass: 21
+  fortitude: 15
+  reflex: 12
+  will: 9
+  athletics: 12
+  nature: 10
+  stealth: 12
+speedFeet: 40
+maximumHitPoints: 80
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: wood-elemental-language
+immunities:
+- bleed
+weaknesses:
+- type: fire
+  value: 8
+strikes:
+- key: jaws
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+- key: claw
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: tiger-topiary-stalker
+- kind: action
+  value: tiger-topiary-pounce
+- kind: action
+  value: tiger-topiary-pruning
+- kind: feature
+  value: hound-topiary-walk-through-plants
+presentation:
+  name: Tiger Topiary
+  slug: tiger-topiary
+  description: |-
+    **Languages** can’t speak any language
+speaks: false

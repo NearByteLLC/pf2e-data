@@ -1,0 +1,137 @@
+# generated
+# Monster Core 2 p. 217. Printed statistics; what no member carries is in the description as the printed line.
+id: lovelorn
+level: 4
+size: tiny
+traits:
+- uncommon
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 3
+  intelligence: -2
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 9
+  reflex: 13
+  will: 12
+  athletics: 11
+  occultism: 8
+  stealth: 13
+speedFeet: 25
+speeds:
+  climb: 25
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: fangs
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - finesse
+  riders:
+  - lovelorn-cynics-curse
+- key: gory-tendril
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: lovelorn-gloom-aura
+- kind: action
+  value: lovelorn-skitter-away
+- kind: action
+  value: lovelorn-cynics-curse
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 21
+  attack: 13
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 2
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: illusory-creature
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Lovelorn
+  slug: lovelorn
+  description: |-
+    **Perception** +12 to Sense Motive
+
+    **Rituals** DC 21; create undead (doesn’t require secondary casters)

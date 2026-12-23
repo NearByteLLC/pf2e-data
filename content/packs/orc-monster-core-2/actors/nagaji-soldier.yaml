@@ -1,0 +1,98 @@
+# generated
+# Monster Core 2 p. 232. Printed statistics; what no member carries is in the description as the printed line.
+id: nagaji-soldier
+level: 2
+traits:
+- humanoid
+- nagaji
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: -1
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 9
+  reflex: 7
+  will: 6
+  athletics: 8
+  intimidation: 5
+  nature: 6
+  religion: 5
+speedFeet: 25
+maximumHitPoints: 28
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+startingItems:
+- key: khopesh
+  definition:
+    packId: orc-player-core-2
+    id: khopesh
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: longbow
+  definition:
+    packId: orc-player-core
+    id: longbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+resistances:
+- type: poison
+  value: 2
+strikes:
+- key: khopesh
+  weapon: khopesh
+  attackModifier: 10
+  damageModifier: 4
+- key: longbow
+  attackModifier: 7
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - deadly: d10
+grants:
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: nagaji-soldier-slough-toxins
+presentation:
+  name: Nagaji Soldier
+  slug: nagaji-soldier
+  description: |-
+    **Skills** Nature +6 (+8 to Command an Animal that’s a reptile)
+
+    **Items** longbow (with 20 arrows)

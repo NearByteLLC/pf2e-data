@@ -1,0 +1,81 @@
+# generated
+# Monster Core 2 p. 235. Printed statistics; what no member carries is in the description as the printed line.
+id: nixie
+level: 1
+size: small
+traits:
+- aquatic
+- fey
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 1
+  intelligence: 0
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 6
+  reflex: 10
+  will: 6
+  athletics: 6
+  nature: 5
+  stealth: 8
+speedFeet: 20
+speeds:
+  swim: 30
+maximumHitPoints: 22
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+- settingSlot: water-elemental-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: claw
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: nixie-wild-empathy
+- kind: action
+  value: nixie-grant-desire
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  attack: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: water-breathing
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 1
+    uses: 1
+presentation:
+  name: Nixie
+  slug: nixie

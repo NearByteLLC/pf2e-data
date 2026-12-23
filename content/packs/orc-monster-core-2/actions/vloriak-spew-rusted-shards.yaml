@@ -1,0 +1,30 @@
+# generated
+# Monster Core 2 p. 92. Vloriak: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: vloriak-spew-rusted-shards
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+area:
+  kind: cone
+  sizeFeet: 15
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 22
+  basic: true
+  damage:
+  - damageType: acid
+    damage:
+      count: 3
+      sides: 6
+  - damageType: piercing
+    damage:
+      count: 3
+      sides: 6
+presentation:
+  name: Spew Rusted Shards
+  slug: vloriak-spew-rusted-shards
+  description: |-
+    The vloriak spews a 15-foot cone of acid and rusted metal. Creatures in the area take 3d6 acid and 3d6 piercing damage (DC 22 basic Reflex save). A creature that takes any piercing damage is exposed to tetanus. The vloriak can’t Spew Rusted Shards for 1d4 rounds.

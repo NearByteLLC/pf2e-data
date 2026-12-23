@@ -1,0 +1,47 @@
+# generated
+# Impossible Magic p. 210. A weapon, level 10; made from spear, with the base item's profile and its runes
+# (weapon-potency-1, striking, astral).
+# Not declared: the effects its text describes, which are carried as text.
+id: phase-spike
+category: weapon
+level: 10
+price:
+  gold: 900
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: melee
+  category: simple
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: spear
+  rangeIncrementFeet: 20
+  criticalSpecialization:
+    group: spear
+    effects:
+    - kind: applyCondition
+      condition: clumsy
+      value: 1
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - astral
+traits:
+- thrown
+labels:
+- uncommon
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Phase Spike
+  slug: phase-spike
+  description: |-
+    The head of this *+1 striking astral spear* is partially translucent. Thieves and battlefield spellcasters favor it for its ability to pierce magical barriers and temporarily disable enchanted objects. A creature that has Raised its Shield (or similar ability) takes a –1 circumstance penalty to its AC against attacks from a *phase spike*.
+
+    **Activate—Incorporeal Stride** [two-actions] (concentrate) **Frequency** once per day; **Effect** You focus on the head of the spear and channel its properties into your form. You Stride up to your Speed. You can move easily through solid objects and creatures during this movement, but you can’t end this movement within a solid object or in a creature’s space. You also gain resistance 10 to all damage during this Stride (except force or spirit damage and damage caused by a *ghost touch* rune); double this resistance against non-magical damage.

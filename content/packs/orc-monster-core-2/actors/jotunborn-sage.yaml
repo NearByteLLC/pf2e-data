@@ -1,0 +1,145 @@
+# generated
+# Monster Core 2 p. 202. Printed statistics; what no member carries is in the description as the printed line.
+id: jotunborn-sage
+level: 2
+size: large
+traits:
+- rare
+- giant
+- humanoid
+- jotunborn
+attributes:
+  strength: 2
+  dexterity: 0
+  constitution: 2
+  intelligence: 4
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 8
+  reflex: 4
+  will: 9
+  arcana: 8
+  athletics: 6
+  diplomacy: 4
+  medicine: 5
+  occultism: 8
+  religion: 5
+  society: 8
+  lore:
+  - subject: Jotunborn
+    value: 8
+speedFeet: 25
+maximumHitPoints: 26
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: cyclops-language
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+- settingSlot: earth-elemental-language
+- settingSlot: shadow-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - agile
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - unarmed
+- key: dagger-ranged
+  attackModifier: 8
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: jotunborn-sage-iivlar-weaving
+- kind: action
+  value: jotunborn-sage-plane-hopper-dash
+spellcasting:
+- key: occult-prepared
+  tradition: occult
+  type: prepared
+  dc: 18
+  attack: 10
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dizzying-colors
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+presentation:
+  name: Jotunborn Sage
+  slug: jotunborn-sage
+  description: |-
+    **Items** scroll of mindlink

@@ -1,0 +1,41 @@
+# Impossible Magic p. 133. Carried for spell lists, builds, and its stat-block text: the cast reports `disorienting-
+# flash` to the host, which runs the spell.
+id: disorienting-flash
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- light
+- manipulate
+- sonic
+cast:
+  variants:
+  - actions: 1
+  - actions: 2
+  - actions: 3
+rangeFeet: 60
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: disorienting-flash
+presentation:
+  name: Disorienting Flash
+  slug: disorienting-flash
+  description: |-
+    **Area** varies
+
+    You create a small explosion of bright light and ear-piercing sound that rocks the senses. Creatures in the area take sonic damage with a basic Fortitude save. The number of actions you spend when Casting this Spell determines the damage and other parameters.
+
+    [one-action] This spell deals 1d10 sonic damage, and its area is a 5-foot square. Creatures that fail their save become dazzled until the end of your next turn.
+
+    [two-actions] This spell deals 2d10 sonic damage, and its area is a 10-foot burst. Creatures that fail their save become dazzled until the end of your next turn.
+
+    [three-actions] This spell deals 2d10 sonic damage, and its area is a 20-foot burst. Creatures that fail their save become dazzled and deafened until the end of your next turn.
+
+    **Heightened (+1)** The damage increases by 1d10 for all versions.

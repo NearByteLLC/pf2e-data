@@ -1,0 +1,69 @@
+# generated
+# Monster Core 2 p. 86. Urveth.
+id: urveth-urveth-venom-affliction
+level: 18
+traits:
+- poison
+save: fortitude
+dc: 37
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: void
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: void
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: void
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 4
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Urveth Venom
+  slug: urveth-urveth-venom-affliction

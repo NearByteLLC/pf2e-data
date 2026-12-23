@@ -1,0 +1,143 @@
+# generated
+# Monster Core 2 p. 266. Printed statistics; what no member carries is in the description as the printed line.
+id: radiant-warden
+level: 17
+size: gargantuan
+traits:
+- uncommon
+- construct
+living: false
+attributes:
+  strength: 9
+  dexterity: 6
+  constitution: 5
+  intelligence: 6
+  wisdom: 5
+  charisma: 0
+statistics:
+  perception: 30
+  armorClass: 40
+  fortitude: 32
+  reflex: 29
+  will: 28
+  arcana: 32
+  athletics: 33
+  occultism: 32
+  lore:
+  - subject: Astronomy
+    value: 36
+speedFeet: 30
+speeds:
+  fly: 30
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: mental
+  value: 15
+- type: bludgeoning
+  value: 15
+  except:
+  - adamantine
+- type: piercing
+  value: 15
+  except:
+  - adamantine
+- type: slashing
+  value: 15
+  except:
+  - adamantine
+strikes:
+- key: hammer
+  attackModifier: 32
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 15
+  traits:
+  - magical
+  - shove
+  riders:
+  - radiant-warden-radiant-blow
+- key: radiant-beam
+  attackModifier: 31
+  effectTraits:
+  - force
+  rangeIncrementFeet: 30
+  damage:
+    count: 4
+    sides: 10
+  damageType: force
+  damageModifier: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: radiant-warden-language
+- kind: feature
+  value: radiant-warden-gatekeeper-aura
+- kind: action
+  value: radiant-warden-orrery
+- kind: action
+  value: radiant-warden-radiant-blast
+- kind: action
+  value: radiant-warden-radiant-blow
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 38
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: collective-transposition
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: pinpoint
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-seal
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-force
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: atWill
+presentation:
+  name: Radiant Warden
+  slug: radiant-warden

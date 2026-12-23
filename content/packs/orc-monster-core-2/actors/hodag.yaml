@@ -1,0 +1,85 @@
+# generated
+# Monster Core 2 p. 192. Printed statistics; what no member carries is in the description as the printed line.
+id: hodag
+level: 6
+size: large
+traits:
+- uncommon
+- beast
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 5
+  intelligence: -2
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 17
+  reflex: 14
+  will: 12
+  athletics: 13
+  stealth: 14
+  survival: 12
+speedFeet: 25
+speeds:
+  burrow: 15
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+strikes:
+- key: jaws
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+- key: claw
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+- key: spiked-tail
+  attackModifier: 17
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - versatile:
+    - piercing
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: feature
+  value: hodag-trackless
+- kind: action
+  value: ferocity
+- kind: action
+  value: hodag-rip-and-tear
+- kind: action
+  value: hodag-toss
+- kind: action
+  value: knockdown
+presentation:
+  name: Hodag
+  slug: hodag
+  description: |-
+    **Skills** Stealth +14 (+16 in forests)

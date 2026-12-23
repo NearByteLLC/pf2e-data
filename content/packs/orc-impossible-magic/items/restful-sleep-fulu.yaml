@@ -1,0 +1,32 @@
+# generated
+# Impossible Magic p. 220. A fulu, level 6.
+# Deity slot `healing-deity` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: its usage, “affixed to a creature” (not an item the engine affixes to, so it is carried as held in one
+# hand).
+# Not declared: the other effects its text describes, which are carried as text.
+id: restful-sleep-fulu
+category: gear
+level: 6
+price:
+  gold: 32
+bulk: '-'
+usage:
+  kind: held
+  hands: 1
+labels:
+- consumable
+- fulu
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Restful Sleep Fulu
+  slug: restful-sleep-fulu
+  slots:
+    healingDeity:
+      id: healing-deity
+  description: |-
+    **Activate** [one-action] (concentrate)
+
+    **Duration** 1 hour
+
+    This fulu depicts the five-spoke wheel of {{slot:healingDeity}} and burns away slowly like incense. If you fall asleep with the fulu attached to you and during the fulu’s duration, you regain double the amount of Hit Points you usually gain from resting. You also gain a +2 status bonus to saves against mental effects that occur in your dreams, such as the *nightmare* spell, for as long as you remain asleep.

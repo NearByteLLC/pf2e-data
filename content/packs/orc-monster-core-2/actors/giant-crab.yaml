@@ -1,0 +1,74 @@
+# generated
+# Monster Core 2 p. 77. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-crab
+level: 2
+traits:
+- animal
+- aquatic
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 1
+  intelligence: -4
+  wisdom: 2
+  charisma: -3
+statistics:
+  perception: 8
+  armorClass: 18
+  fortitude: 7
+  reflex: 9
+  will: 7
+  acrobatics: 7
+  athletics: 8
+  stealth: 7
+speedFeet: 25
+speeds:
+  swim: 15
+maximumHitPoints: 25
+senses:
+- kind: darkvision
+  acuity: precise
+resistances:
+- type: piercing
+  value: 3
+  except:
+  - bludgeoning
+- type: slashing
+  value: 3
+  except:
+  - bludgeoning
+strikes:
+- key: claw
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  damageModifier: 4
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: giant-crab-vulnerable-to-prone
+- kind: action
+  value: giant-crab-scuttle
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 6
+        flat: 3
+    dc: 18
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Crab
+  slug: giant-crab
+  description: |-
+    **Constrict** [one-action] 1d6+3 bludgeoning, DC 18

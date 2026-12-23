@@ -1,0 +1,30 @@
+# Impossible Magic p. 124. Carried for spell lists, builds, and its stat-block text: the cast reports `blessing-of-
+# vigor` to the host, which runs the spell.
+id: blessing-of-vigor
+rank: 1
+traditions:
+- divine
+traits:
+- concentrate
+- healing
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: rounds
+  amount: 3
+effects:
+- kind: reportInformation
+  topic: blessing-of-vigor
+presentation:
+  name: Blessing of Vigor
+  slug: blessing-of-vigor
+  description: |-
+    **Targets** you or 1 ally
+
+    You pray for a small blessing to keep your target safe. The target gains fast healing 3.
+
+    **Heightened (+1)** The fast healing increases by 3.

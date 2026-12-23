@@ -1,0 +1,122 @@
+# generated
+# Monster Core 2 p. 121. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-coral-dragon
+level: 17
+size: gargantuan
+traits:
+- uncommon
+- amphibious
+- dragon
+- primal
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 6
+  intelligence: 5
+  wisdom: 5
+  charisma: 6
+statistics:
+  perception: 32
+  armorClass: 39
+  fortitude: 32
+  reflex: 27
+  will: 28
+  acrobatics: 28
+  athletics: 30
+  diplomacy: 34
+  intimidation: 34
+  nature: 30
+  society: 26
+  stealth: 30
+  survival: 31
+speedFeet: 50
+speeds:
+  fly: 60
+  swim: 120
+maximumHitPoints: 315
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: water-elemental-language
+immunities:
+- condition: dazzled
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 34
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: claw
+  attackModifier: 34
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 32
+  reachFeet: 25
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-knockdown
+grants:
+- kind: feature
+  value: ancient-coral-dragon-kaleidoscopic-display
+- kind: feature
+  value: ancient-coral-dragon-reef-bond
+- kind: action
+  value: ancient-coral-dragon-biomineralize
+- kind: action
+  value: young-coral-dragon-draconic-frenzy
+- kind: feature
+  value: young-coral-dragon-draconic-momentum
+- kind: action
+  value: ancient-coral-dragon-hydraulic-breath
+- kind: action
+  value: ancient-coral-dragon-reef-armor
+- kind: action
+  value: ancient-coral-dragon-reef-meld
+- kind: feature
+  value: saves-vs-primal-status-2
+- kind: action
+  value: improved-grab
+- kind: action
+  value: improved-knockdown
+- kind: action
+  value: grab-extend
+presentation:
+  name: Ancient Coral Dragon
+  slug: ancient-coral-dragon
+  description: |-
+    **Skills** Athletics +30 (+34 to Swim)
+
+    **Skills** Stealth +30 (+34 in coral reefs)

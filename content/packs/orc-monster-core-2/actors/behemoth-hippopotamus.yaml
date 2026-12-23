@@ -1,0 +1,89 @@
+# generated
+# Monster Core 2 p. 191. Printed statistics; what no member carries is in the description as the printed line.
+id: behemoth-hippopotamus
+level: 10
+size: huge
+traits:
+- animal
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 7
+  intelligence: -4
+  wisdom: 5
+  charisma: -2
+statistics:
+  perception: 19
+  armorClass: 29
+  fortitude: 22
+  reflex: 17
+  will: 19
+  athletics: 23
+  stealth: 18
+  survival: 17
+speedFeet: 35
+speeds:
+  swim: 35
+maximumHitPoints: 190
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - deadly: d12
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: foot
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+grants:
+- kind: feature
+  value: behemoth-hippopotamus-deep-breath
+- kind: action
+  value: aquatic-ambush
+- kind: action
+  value: behemoth-hippopotamus-capsize
+- kind: action
+  value: behemoth-hippopotamus-double-chomp
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 12
+        flat: 10
+- kind: action
+  value: trample
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Behemoth Hippopotamus
+  slug: behemoth-hippopotamus
+  description: |-
+    **Skills** Stealth +18 (+20 in water)
+
+    **Aquatic Ambush** [one-action] 40 feet
+
+    **Swallow Whole** [one-action] Medium, 2d12+10 bludgeoning, Rupture 26
+
+    **Trample** [three-actions] Large or smaller, foot, DC 29

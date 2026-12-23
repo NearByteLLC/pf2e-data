@@ -1,0 +1,140 @@
+# generated
+# Monster Core 2 p. 118. Printed statistics; what no member carries is in the description as the printed line.
+id: young-cinder-dragon
+level: 10
+size: large
+traits:
+- dragon
+- fire
+- primal
+attributes:
+  strength: 6
+  dexterity: 1
+  constitution: 4
+  intelligence: 1
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 20
+  armorClass: 29
+  fortitude: 21
+  reflex: 17
+  will: 19
+  acrobatics: 15
+  athletics: 22
+  diplomacy: 19
+  intimidation: 21
+  nature: 18
+  stealth: 17
+speedFeet: 40
+speeds:
+  fly: 120
+maximumHitPoints: 210
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: fire-elemental-language
+immunities:
+- fire
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 23
+  effectTraits:
+  - fire
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 8
+    persistent: true
+  traits:
+  - magical
+- key: horn
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+- key: claw
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 21
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - magical
+- key: wing
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: young-cinder-dragon-smoke-vision
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 27
+- kind: action
+  value: young-cinder-dragon-boiling-blood
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: young-cinder-dragon-draconic-frenzy
+- kind: feature
+  value: young-cinder-dragon-draconic-momentum
+- kind: action
+  value: young-cinder-dragon-pyre-breath
+- kind: action
+  value: young-cinder-dragon-stoke-the-flames
+- kind: feature
+  value: saves-vs-primal-status-2
+presentation:
+  name: Young Cinder Dragon
+  slug: young-cinder-dragon
+  description: |-
+    **Frightful Presence** 90 feet, DC 27
+
+    **Reactive Strike** [reaction] Jaws only.

@@ -1,0 +1,38 @@
+# Impossible Magic p. 164. Carried for spell lists, builds, and its stat-block text: the cast reports `stop-heart` to
+# the host, which runs the spell.
+id: stop-heart
+rank: 8
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- death
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: stop-heart
+presentation:
+  name: Stop Heart
+  slug: stop-heart
+  description: |-
+    **Range** touch; **Targets** 1 living creature
+
+    With a cruel grasp, you reach into your opponent and squeeze at their heart. The target takes 10d10 void damage with a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage and is sickened 1.
+
+    **Failure** The target takes full damage and is sickened 2.
+
+    **Critical Failure** The target takes double damage and is sickened 3.
+
+    **Heightened (+1)** The void damage increases by 1d10.

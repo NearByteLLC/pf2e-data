@@ -1,0 +1,27 @@
+# generated
+# Monster Core 2 p. 12. Venator: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: venator-overloaded-arc
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- electricity
+area:
+  kind: line
+  sizeFeet: 120
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 33
+  basic: true
+  damage:
+  - damageType: electricity
+    damage:
+      count: 4
+      sides: 10
+presentation:
+  name: Overloaded Arc
+  slug: venator-overloaded-arc
+  description: |-
+    The venator releases lightning from their body in a 120-foot line, dealing 4d10 electricity damage (DC 33 basic Reflex save). The lightning also arcs, damaging any creature embedded with a venator’s bolt within 120 feet even if it isn’t in the line. The venator is then slowed 1 for 1 round.

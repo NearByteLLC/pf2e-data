@@ -1,0 +1,69 @@
+# generated
+# Monster Core 2 p. 214. Printed statistics; what no member carries is in the description as the printed line.
+id: hound-topiary
+level: 3
+traits:
+- plant
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -2
+  wisdom: 0
+  charisma: 3
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 12
+  reflex: 9
+  will: 6
+  athletics: 10
+  nature: 9
+  stealth: 10
+speedFeet: 30
+maximumHitPoints: 50
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 40
+languages:
+- settingSlot: wood-elemental-language
+immunities:
+- bleed
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+- key: claw
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+grants:
+- kind: action
+  value: hound-topiary-pruning
+- kind: feature
+  value: hound-topiary-pack-attack
+- kind: feature
+  value: hound-topiary-walk-through-plants
+- kind: action
+  value: hound-topiary-warning-howl
+presentation:
+  name: Hound Topiary
+  slug: hound-topiary
+  description: |-
+    **Languages** can’t speak any language
+speaks: false

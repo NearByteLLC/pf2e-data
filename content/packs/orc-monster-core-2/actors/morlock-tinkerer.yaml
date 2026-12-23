@@ -1,0 +1,87 @@
+# generated
+# Monster Core 2 p. 226. Printed statistics; what no member carries is in the description as the printed line.
+id: morlock-tinkerer
+level: 2
+traits:
+- humanoid
+- morlock
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 1
+  intelligence: -2
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 7
+  reflex: 11
+  will: 9
+  acrobatics: 7
+  athletics: 8
+  crafting: 8
+  stealth: 9
+speedFeet: 30
+speeds:
+  climb: 20
+maximumHitPoints: 40
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: underground-common-language
+startingItems:
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: stowed
+strikes:
+- key: club
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+- key: club-ranged
+  attackModifier: 8
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: light-blindness
+- kind: action
+  value: morlock-tinkerer-instinctual-tinker
+- kind: action
+  value: morlock-tinkerer-leap-attack
+- kind: feature
+  value: sneak-attack-1d6
+- kind: feature
+  value: morlock-tinkerer-swarming-stance
+presentation:
+  name: Morlock Tinkerer
+  slug: morlock-tinkerer
+  description: |-
+    **Skills** Athletics +8 (+11 to Climb)
+
+    **Skills** Crafting +8 (Repair only)
+
+    **Saves** +2 status to all saves vs. disease and poison

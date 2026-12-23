@@ -1,0 +1,126 @@
+# generated
+# Monster Core 2 p. 72. Printed statistics; what no member carries is in the description as the printed line.
+id: clockwork-dragon
+level: 16
+size: huge
+traits:
+- rare
+- clockwork
+- construct
+- mindless
+living: false
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 5
+  intelligence: -5
+  wisdom: 4
+  charisma: -5
+statistics:
+  perception: 28
+  armorClass: 39
+  fortitude: 30
+  reflex: 28
+  will: 25
+  acrobatics: 29
+  athletics: 33
+speedFeet: 40
+speeds:
+  fly: 120
+maximumHitPoints: 265
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 15
+  except:
+  - adamantine
+  - orichalcum
+- type: piercing
+  value: 15
+  except:
+  - adamantine
+  - orichalcum
+- type: slashing
+  value: 15
+  except:
+  - adamantine
+  - orichalcum
+weaknesses:
+- type: electricity
+  value: 15
+materialWeaknesses:
+- material: orichalcum
+  amount: 15
+strikes:
+- key: adamantine-jaws
+  attackModifier: 33
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 17
+- key: adamantine-claw
+  attackModifier: 33
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - agile
+- key: tail
+  attackModifier: 31
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 15
+- key: wing
+  attackModifier: 31
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: clockwork-dragon-wind-up
+- kind: action
+  value: clockwork-dragon-self-destruct
+- kind: action
+  value: clockwork-dragon-breathe-oil
+- kind: action
+  value: clockwork-dragon-draconic-frenzy
+- kind: action
+  value: clockwork-dragon-spearing-tail
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Clockwork Dragon
+  slug: clockwork-dragon

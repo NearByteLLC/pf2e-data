@@ -1,0 +1,42 @@
+# Impossible Magic p. 176. Carried for spell lists, builds, and its stat-block text: the cast reports `pyroclastic-
+# truth` to the host, which runs the spell.
+id: pyroclastic-truth
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- unique
+- concentrate
+- fire
+- impossible
+- manipulate
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 500
+area:
+  kind: burst
+  sizeFeet: 100
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: pyroclastic-truth
+presentation:
+  name: Pyroclastic Truth
+  slug: pyroclastic-truth
+  description: |-
+    **Cost** a flask of lava harvested from an active volcano
+
+    This impossible spell is more devious and insistent than most. While all impossible spells long to be used, this spell relentlessly urges those who learn it to destroy everything in their path. The blast of liquid fire created by this spell brands the soul of those who are touched by its flames, dealing 2d12 fire damage to all creatures, structures, and unattended objects in the area. All creatures damaged by this spell are marked by fire for the duration of the spell.
+
+    When you Fuel *Pyroclastic Truth*, all creatures marked by fire take 1d12 persistent fire damage.
+
+    **Lethologic Mark** You understand the true desire of fire to burn away your soul. Whenever you take fire damage, you become frightened 1. Additionally, if you’re reduced to 0 Hit Points by a fire effect, you instantly die and are turned to ash, and your soul is cast into the Plane of Fire to burn for eternity. To heal this mark, you must perform an *atone* ritual in both the Plane of Fire and the Plane of Water.
+
+    **Heightened (+1)** The initial fire damage increases by 2d12, and the persistent fire damage increases by 1d12.

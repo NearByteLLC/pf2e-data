@@ -1,0 +1,35 @@
+# Impossible Magic p. 13. Grants its conflux spell as a focus spell and its studious spells at 7th, 11th, and 13th
+# level. The introductory paragraph is left out. Not declared: the ranged Spellstrike and the lesser cover the stance
+# ignores.
+id: starlit-span
+grants:
+- kind: spell
+  value: shooting-star
+- kind: spell
+  value: telekinetic-maneuver
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: wall-of-wind
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: unfettered-movement
+  when:
+    kind: level
+    minimum: 13
+class: magus
+choice: hybridStudy
+presentation:
+  name: Starlit Span
+  slug: starlit-span
+  description: |-
+    When you use Spellstrike, you can make a ranged weapon or ranged unarmed Strike, as long as the target is within the first range increment of your ranged weapon or ranged unarmed attack. This overrides the actual range of the spell.
+
+    While you’re in Arcane Cascade stance, your ranged attacks ignore any lesser cover your allies would grant to your target.
+
+    **Conflux Spell** *shooting star*
+
+    **Studious Spells** 7th: *telekinetic maneuver*; 11th: *wall of wind*; 13th: *unfettered movement*

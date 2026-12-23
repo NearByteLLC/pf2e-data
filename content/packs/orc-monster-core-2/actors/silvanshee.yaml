@@ -1,0 +1,146 @@
+# generated
+# Monster Core 2 p. 16. Printed statistics; what no member carries is in the description as the printed line.
+id: silvanshee
+level: 1
+size: tiny
+traits:
+- agathion
+- celestial
+- holy
+attributes:
+  strength: -2
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 8
+  armorClass: 16
+  fortitude: 5
+  reflex: 9
+  will: 6
+  acrobatics: 7
+  arcana: 3
+  medicine: 6
+  stealth: 7
+  lore:
+  - settingSlot: agathion-plane
+    value: 3
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: unholy
+  value: 3
+strikes:
+- key: jaws
+  attackModifier: 9
+  effectTraits:
+  - holy
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: -2
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - finesse
+  - magical
+- key: claw
+  attackModifier: 9
+  effectTraits:
+  - holy
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: -2
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: silvanshee-cats-curiosity
+- kind: feature
+  value: silvanshee-cats-poise
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vapor-form
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+    uses: constant
+- key: champion-devotion
+  tradition: divine
+  type: focus
+  dc: 17
+  rank: 1
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: lay-on-hands
+presentation:
+  name: Silvanshee
+  slug: silvanshee
+  description: |-
+    **Languages** *speak with animals*

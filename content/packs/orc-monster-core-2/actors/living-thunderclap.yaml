@@ -1,0 +1,75 @@
+# generated
+# Monster Core 2 p. 144. Printed statistics; what no member carries is in the description as the printed line.
+id: living-thunderclap
+level: 4
+traits:
+- air
+- elemental
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: -3
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 21
+  fortitude: 10
+  reflex: 12
+  will: 9
+  acrobatics: 12
+  athletics: 10
+  stealth: 12
+speedFeet: 0
+speeds:
+  fly: 50
+maximumHitPoints: 50
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: air-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+- sonic
+strikes:
+- key: gust
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: push
+- key: lightning-bolt
+  attackModifier: 14
+  effectTraits:
+  - electricity
+  rangeIncrementFeet: 50
+  damage:
+    count: 2
+    sides: 12
+  damageType: electricity
+  damageModifier: 0
+grants:
+- kind: feature
+  value: living-thunderclap-swiftness
+- kind: action
+  value: living-thunderclap-thunderbolt
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+presentation:
+  name: Living Thunderclap
+  slug: living-thunderclap

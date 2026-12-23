@@ -1,0 +1,28 @@
+# Impossible Magic p. 160. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `restyle` to the host, which runs the spell.
+id: restyle
+rank: 1
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+duration:
+  kind: unlimited
+effects:
+- kind: reportInformation
+  topic: restyle
+presentation:
+  name: Restyle
+  slug: restyle
+  description: |-
+    **Range** touch; **Targets** 1 piece of clothing currently worn by you or an ally
+
+    You permanently change the appearance of one piece of clothing currently worn by you or an ally to better fit your aesthetic sensibilities. You can change its color, texture, pattern, and other minor parts of its design, but the changes can’t alter the clothing’s overall shape, size, or purpose. The changes can’t increase the quality of the craftsmanship or artistry of the piece of clothing, but particularly gauche choices for the new color and pattern might decrease its aesthetic appeal. This spell transforms existing materials into the desired appearance and never alters the material or creates more material than what’s originally part of the object. The object’s statistics also remain unchanged.

@@ -1,0 +1,151 @@
+# generated
+# Monster Core 2 p. 256. Printed statistics; what no member carries is in the description as the printed line.
+id: poppet-mage
+level: 2
+size: small
+traits:
+- rare
+- construct
+- humanoid
+living: false
+attributes:
+  strength: 1
+  dexterity: 1
+  constitution: 0
+  intelligence: 4
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 15
+  fortitude: 6
+  reflex: 5
+  will: 11
+  arcana: 8
+  crafting: 8
+  diplomacy: 6
+  occultism: 8
+speedFeet: 25
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: hand-crossbow
+  definition:
+    packId: orc-player-core
+    id: hand-crossbow
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+weaknesses:
+- type: fire
+  value: 3
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 9
+  damageModifier: 4
+- key: fist
+  attackModifier: 9
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+- key: hand-crossbow
+  attackModifier: 9
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+grants:
+- kind: action
+  value: poppet-mage-magic-hat
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 18
+  attack: 10
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dizzying-colors
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: mending
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+presentation:
+  name: Poppet Mage
+  slug: poppet-mage
+  description: |-
+    **Languages** two languages their creator speaks
+
+    **Items** spellbook containing their prepared spells

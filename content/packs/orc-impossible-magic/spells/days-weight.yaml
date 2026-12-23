@@ -1,0 +1,41 @@
+# Impossible Magic p. 131. Carried for spell lists, builds, and its stat-block text: the cast reports `days-weight` to
+# the host, which runs the spell.
+id: days-weight
+rank: 3
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: days-weight
+presentation:
+  name: Day’s Weight
+  slug: days-weight
+  description: |-
+    **Targets** 1 living creature
+
+    You fast-forward time for a single creature, burdening it with the aches and pain of an entire day and temporarily making it tired and weak. The creature must attempt a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is fatigued and enfeebled 1 for 1 round.
+
+    **Failure** The target is fatigued and enfeebled 1 for the duration.
+
+    **Critical Failure** The target is fatigued and enfeebled 2 for the duration. The fatigued condition doesn’t end when the spell’s duration does (but can still be removed with a night’s rest or by similar means).
+
+    **Heightened (6th)** You can target up to 10 creatures.

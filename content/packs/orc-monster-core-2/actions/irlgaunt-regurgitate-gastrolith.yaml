@@ -1,0 +1,32 @@
+# generated
+# Monster Core 2 p. 199. Irlgaunt: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: irlgaunt-regurgitate-gastrolith
+cost:
+  kind: actions
+  amount: 2
+traits:
+- acid
+- primal
+area:
+  kind: burst
+  sizeFeet: 20
+rangeFeet: 30
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 33
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 7
+      sides: 6
+  - damageType: acid
+    damage:
+      count: 7
+      sides: 6
+presentation:
+  name: Regurgitate Gastrolith
+  slug: irlgaunt-regurgitate-gastrolith
+  description: |-
+    The irlgaunt violently regurgitates a melon-sized clot of brittle stone supernaturally infused with digestive enzymes. The stone and acid explode on impact within a range of 30 feet, dealing 7d6 piercing damage and 7d6 acid damage to creatures in a 20-foot burst (DC 33 basic Reflex save). The irlgaunt can’t Regurgitate Gastroliths for 1d4 rounds.

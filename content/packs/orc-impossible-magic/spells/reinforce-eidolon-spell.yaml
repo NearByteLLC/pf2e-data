@@ -1,0 +1,35 @@
+# Impossible Magic p. 185. Carried for spell lists, builds, and its stat-block text: the cast reports `reinforce-
+# eidolon-spell` to the host, which runs the spell.
+id: reinforce-eidolon-spell
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- cantrip
+- concentrate
+- summoner
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 100
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: reinforce-eidolon-spell
+presentation:
+  name: Reinforce Eidolon
+  slug: reinforce-eidolon-spell
+  description: |-
+    **Targets** your eidolon
+
+    You focus deeply on the link between you and your eidolon and reinforce your eidolon’s defenses. Your eidolon gains a +1 status bonus to AC and saving throws, plus resistance 1 to all damage equal to half the spell’s rank (minimum 1).
+
+    **Special** Your eidolon can benefit from either *boost eidolon* or *reinforce eidolon*, but not both; if you cast one of these spells during the other’s duration, the newer spell replaces the older one.

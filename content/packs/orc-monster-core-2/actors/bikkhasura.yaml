@@ -1,0 +1,229 @@
+# generated
+# Monster Core 2 p. 44. Printed statistics; what no member carries is in the description as the printed line.
+id: bikkhasura
+level: 20
+size: huge
+traits:
+- asura
+- spirit
+- unholy
+attributes:
+  strength: 10
+  dexterity: 7
+  constitution: 10
+  intelligence: 7
+  wisdom: 7
+  charisma: 8
+statistics:
+  perception: 36
+  armorClass: 44
+  fortitude: 35
+  reflex: 32
+  will: 32
+  acrobatics: 33
+  athletics: 38
+  diplomacy: 36
+  intimidation: 34
+  performance: 34
+  religion: 35
+  stealth: 33
+speedFeet: 40
+speeds:
+  climb: 40
+  fly: 40
+  swim: 40
+maximumHitPoints: 380
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+immunities:
+- effectTrait: curse
+- effectTrait: disease
+- effectTrait: illusion
+- poison
+- effectTrait: poison
+- effectTrait: polymorph
+weaknesses:
+- trait: holy
+  value: 15
+strikes:
+- key: spirit-blade
+  attackModifier: 37
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 6
+  damageType: slashing
+  damageModifier: 15
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 4
+      sides: 6
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: jaws
+  attackModifier: 37
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 4
+      sides: 6
+    persistent: true
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: claw
+  attackModifier: 35
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 8
+  damageType: slashing
+  damageModifier: 15
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+  riders:
+  - bikkhasura-curse-of-wisdom
+grants:
+- kind: feature
+  value: bikkhasura-inescapable-aura
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: bikkhasura-bladestorm
+- kind: action
+  value: bikkhasura-curse-of-wisdom
+- kind: action
+  value: bikkhasura-direct-spirit-blades
+- kind: action
+  value: bikkhasura-glorious-visage
+- kind: action
+  value: bikkhasura-horrific-glimpse
+- kind: action
+  value: bikkhasura-spirit-blades
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-mental-status-2
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 44
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: freeze-time
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: implosion
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: metamorphosis
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wails-of-the-damned
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cursed-metamorphosis
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: weapon-storm
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-tether
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+presentation:
+  name: Bikkhasura
+  slug: bikkhasura
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*
+
+    **HP** regeneration 20 (deactivated by holy)
+
+    **Reactive Strike** [reaction] The bikkhasura gains 5 additional reactions at the beginning of each of their turns that they can use only for a Reactive Strike.

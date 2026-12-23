@@ -1,0 +1,41 @@
+# Impossible Magic p. 166. Carried for spell lists, builds, and its stat-block text: the cast reports `tear-the-veil` to
+# the host, which runs the spell.
+id: tear-the-veil
+rank: 10
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 300
+area:
+  kind: burst
+  sizeFeet: 60
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: tear-the-veil
+presentation:
+  name: Tear the Veil
+  slug: tear-the-veil
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You cause the barrier between the Universe and the Void to weaken as waves of void energy pull the living toward the tear to their inevitable doom. The area is difficult terrain to all living creatures. When you Cast this Spell and the first time each round you Sustain it on subsequent rounds, all living creatures in the area must attempt a Fortitude saving throw.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes 5d12 void damage and is pulled 15 feet toward the center.
+
+    **Failure** The target takes 10d12 void damage and is pulled 30 feet toward the center.
+
+    **Critical Failure** The target takes 20d12 void damage and is pulled 30 feet toward the center. There’s an additional 5-foot burst in the center of the area that drains the life away from all who touch it. Whenever a living creature begins its turn in this burst, it becomes drained 1, or its drained condition increases by 1 to a maximum of drained 4. A target that is drained 4 and begins its turn in the center burst must attempt a Fortitude save that has the death and incapacitation traits; on a failure, it is reduced to 0 Hit Points, crumbles into ash, and becomes a wraith. The gear of the creature that’s transformed in this way falls to the ground in its space.

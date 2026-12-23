@@ -1,0 +1,119 @@
+# generated
+# Monster Core 2 p. 178. Printed statistics; what no member carries is in the description as the printed line.
+id: grioth-scout
+level: 1
+traits:
+- uncommon
+- grioth
+- humanoid
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 5
+  reflex: 9
+  will: 7
+  acrobatics: 7
+  occultism: 6
+  stealth: 7
+speedFeet: 25
+speeds:
+  fly: 30
+maximumHitPoints: 18
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: echolocation
+  acuity: precise
+  rangeFeet: 20
+telepathy:
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- grioth-language
+immunities:
+- cold
+weaknesses:
+- type: fire
+  value: 3
+strikes:
+- key: kukri
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - trip
+- key: jaws
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  riders:
+  - grioth-scout-grioth-venom
+grants:
+- kind: feature
+  value: grioth-scout-echolocation
+- kind: feature
+  value: light-blindness
+- kind: feature
+  value: grioth-scout-no-breath
+- kind: action
+  value: grioth-scout-grioth-venom
+- kind: action
+  value: grioth-scout-shock-mind
+- kind: feature
+  value: grioth-scout-grioth-venom-exposure
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 16
+  attack: 8
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Grioth Scout
+  slug: grioth-scout
+  description: |-
+    **Items** voidglass kukri

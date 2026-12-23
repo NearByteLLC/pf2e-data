@@ -1,0 +1,33 @@
+# Impossible Magic p. 183. Carried for spell lists, builds, and its stat-block text: the cast reports `perfected-thrall-
+# spell` to the host, which runs the spell.
+id: perfected-thrall-spell
+rank: 10
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- necromancer
+- thrall
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: perfected-thrall-spell
+presentation:
+  name: Perfected Thrall
+  slug: perfected-thrall-spell
+  description: |-
+    You create a perfect thrall that’s the conglomeration of all aspects of necromancy. The perfected thrall is made of pure, dense muscle, covered in a layer of hardened bone, and inhabited by the spirit of a mighty warrior. It wields a weapon made of blood that forms into the ideal weapon for any situation before becoming harder than iron. You create a thrall that has 200 Hit Points and a Speed of 40 feet. Whenever you use an ability that would destroy this thrall, it instead loses 20 Hit Points.
+
+    The spirit inhabiting this thrall can inspire other spirits to join the fray with their inspiring attacks. Whenever the perfected thrall critically hits a creature, you create up to 4 thralls, each of which must be adjacent to either the perfected thrall or the Strike’s target.
+
+    When you use *thrall charge* to order this thrall to Strike, the Strike deals an additional 6d6 damage.

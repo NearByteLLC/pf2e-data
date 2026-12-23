@@ -1,0 +1,100 @@
+# generated
+# Monster Core 2 p. 9. Printed statistics; what no member carries is in the description as the printed line.
+id: adlet
+level: 10
+traits:
+- cold
+- humanoid
+attributes:
+  strength: 5
+  dexterity: 6
+  constitution: 4
+  intelligence: 0
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 18
+  armorClass: 29
+  fortitude: 20
+  reflex: 22
+  will: 16
+  acrobatics: 20
+  athletics: 21
+  stealth: 20
+  survival: 18
+speedFeet: 40
+maximumHitPoints: 180
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- adlet-language
+- packId: orc-player-core
+  id: common
+immunities:
+- cold
+weaknesses:
+- type: fire
+  value: 10
+strikes:
+- key: spear
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: jaws
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+- key: spear-ranged
+  attackModifier: 21
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: adlet-wolfstorm
+- kind: action
+  value: adlet-avenging-bite
+- kind: feature
+  value: adlet-frozen-weapons
+- kind: feature
+  value: adlet-pack-attack
+- kind: action
+  value: adlet-wolfrime
+presentation:
+  name: Adlet
+  slug: adlet
+  description: |-
+    **Items** +1 striking spear (2)

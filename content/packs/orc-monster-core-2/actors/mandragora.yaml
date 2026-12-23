@@ -1,0 +1,92 @@
+# generated
+# Monster Core 2 p. 219. Printed statistics; what no member carries is in the description as the printed line.
+id: mandragora
+level: 4
+size: small
+traits:
+- plant
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 3
+  intelligence: -1
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 11
+  armorClass: 21
+  fortitude: 11
+  reflex: 13
+  will: 8
+  acrobatics: 10
+  athletics: 10
+  stealth: 12
+speedFeet: 30
+speeds:
+  burrow: 10
+  climb: 30
+maximumHitPoints: 60
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+resistances:
+- type: bludgeoning
+  value: 5
+- type: electricity
+  value: 5
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: thorny-vine
+  attackModifier: 14
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  riders:
+  - mandragora-mandragora-venom
+grants:
+- kind: feature
+  value: mandragora-blood-scent
+- kind: feature
+  value: mandragora-vulnerability-to-supernatural-darkness
+- kind: action
+  value: mandragora-blood-drain
+- kind: action
+  value: mandragora-mandragora-venom
+- kind: action
+  value: mandragora-piercing-shriek
+- kind: action
+  value: grab
+- kind: feature
+  value: mandragora-mandragora-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Mandragora
+  slug: mandragora
+  description: |-
+    **Skills** Stealth +12 (+20 in vegetation)

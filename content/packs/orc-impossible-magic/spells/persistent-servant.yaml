@@ -1,0 +1,32 @@
+# Impossible Magic p. 156. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `persistent-servant` to the host, which runs the spell.
+id: persistent-servant
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 60
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: persistent-servant
+presentation:
+  name: Persistent Servant
+  slug: persistent-servant
+  description: |-
+    You call forth a *phantasmal minion* and task it to perform a specific chore repeatedly. Choose a basic instruction, such as sweeping the floor or picking up all objects from the floor and putting them in a designated bin. The servant performs the task over and over again throughout the duration, though it can’t ever leave the spell’s area.
+
+    The servant isn’t a minion, and you don’t need to Sustain the Spell in order for it to continue to act. However, it acts on its own time, and thus can’t accomplish anything useful during an encounter, even if an encounter happens within the spell’s range.
+
+    Tasks that rely on timing, discretion, or significant manual dexterity are doomed to failure. For instance, a servant tasked to pick objects off the floor won’t discriminate between trash, misplaced treasure, or objects that are supposed to be on the floor, like a mousetrap.

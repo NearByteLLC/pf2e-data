@@ -1,0 +1,170 @@
+# generated
+# Monster Core 2 p. 321. Printed statistics; what no member carries is in the description as the printed line.
+id: thanatotic-titan
+level: 22
+size: gargantuan
+traits:
+- rare
+- humanoid
+- titan
+attributes:
+  strength: 10
+  dexterity: 4
+  constitution: 9
+  intelligence: 8
+  wisdom: 6
+  charisma: 8
+statistics:
+  perception: 36
+  armorClass: 46
+  fortitude: 37
+  reflex: 34
+  will: 35
+  athletics: 45
+  crafting: 41
+  deception: 36
+  intimidation: 38
+  religion: 38
+  stealth: 36
+speedFeet: 40
+speeds:
+  fly: 40
+maximumHitPoints: 540
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- effectTrait: death
+- effectTrait: disease
+strikes:
+- key: halberd
+  attackModifier: 42
+  reachFeet: 40
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 25
+  traits:
+  - magical
+  - versatile:
+    - slashing
+- key: foot
+  attackModifier: 39
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 20
+  traits:
+  - agile
+- key: void-chunk
+  attackModifier: 39
+  rangeIncrementFeet: 200
+  effectTraits:
+  - void
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 10
+  traits:
+  - brutal
+  riders:
+  - thanatotic-titan-void-explosion
+grants:
+- kind: feature
+  value: thanatotic-titan-impossible-stature
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: thanatotic-titan-godslayer
+- kind: action
+  value: thanatotic-titan-titanic-charge
+- kind: action
+  value: trample
+- kind: action
+  value: thanatotic-titan-void-explosion
+- kind: action
+  value: titan-of-the-azata-plane-wide-cleave
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 45
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: falling-stars
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: massacre
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core-2
+      id: spiritual-epidemic
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core-2
+      id: spell-riposte
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: scrying
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+presentation:
+  name: Thanatotic Titan
+  slug: thanatotic-titan
+  description: |-
+    **Perception** truesight
+
+    **Saves** +4 status to all saves vs. mental or divine
+
+    **Items** +2 greater resilient full plate, +3 greater striking halberd
+
+    **Reactive Strike** [reaction] The titan can use their Reactive Strike when a creature within their reach uses a concentrate action, in additional to its normal trigger. They disrupt actions on any hit, not just a critical hit—including triggering concentrate actions.
+
+    **Trample** [three-actions] Huge or smaller, foot, DC 45
+
+    **Divine Rituals** DC 45; planar servitor, resurrect

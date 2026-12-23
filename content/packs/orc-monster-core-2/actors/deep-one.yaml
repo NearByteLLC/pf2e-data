@@ -1,0 +1,95 @@
+# generated
+# Monster Core 2 p. 88. Printed statistics; what no member carries is in the description as the printed line.
+id: deep-one
+level: 1
+traits:
+- amphibious
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 4
+  intelligence: 2
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 9
+  reflex: 4
+  will: 8
+  athletics: 6
+  intimidation: 5
+  religion: 6
+  stealth: 4
+  survival: 4
+speedFeet: 25
+speeds:
+  swim: 40
+maximumHitPoints: 24
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: precise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+resistances:
+- type: cold
+  value: 2
+- type: piercing
+  value: 3
+strikes:
+- key: jaws
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+- key: claw
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 3
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: deep-one-pressurized
+- kind: feature
+  value: deep-one-endless
+- kind: action
+  value: deep-one-fervent-frenzy
+- kind: action
+  value: deep-one-share-devotion
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 14
+  attack: 6
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+presentation:
+  name: Deep One
+  slug: deep-one
+  description: |-
+    **Skills** Stealth +4 (+6 underwater)
+
+    **Immunities** endless

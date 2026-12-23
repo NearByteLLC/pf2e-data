@@ -1,0 +1,39 @@
+# Impossible Magic p. 161. Carried for spell lists, builds, and its stat-block text: the cast reports `sanguine-mist` to
+# the host, which runs the spell.
+id: sanguine-mist
+rank: 4
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- death
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 10
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: sanguine-mist
+presentation:
+  name: Sanguine Mist
+  slug: sanguine-mist
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You create a cloud of bloodsucking fog that drains the life from the living. Each living creature in the area when you Cast the Spell, aside from you, takes 6d6 void damage with a basic Fortitude save. Creatures in the area are concealed, and all creatures outside the cloud become concealed to creatures within it.
+
+    The first time each round you Sustain this spell on subsequent turns, living creatures in the area take an additional 2d6 void damage with another basic Fortitude save. You also gain temporary Hit Points equal to half the damage a single creature took when you Sustained the spell this turn; calculate these temporary Hit Points using the creature that took the most damage. These temporary Hit Points last for 1 minute.
+
+    **Heightened (+1)** The initial damage increases by 2d6, and the secondary damage increases by 1d6.

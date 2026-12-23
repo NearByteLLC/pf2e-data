@@ -1,0 +1,197 @@
+# generated
+# Monster Core 2 p. 72. Printed statistics; what no member carries is in the description as the printed line.
+id: clockwork-mage
+level: 9
+traits:
+- uncommon
+- clockwork
+- construct
+- mindless
+living: false
+attributes:
+  strength: 2
+  dexterity: 6
+  constitution: 4
+  intelligence: -5
+  wisdom: 2
+  charisma: -5
+statistics:
+  perception: 17
+  armorClass: 27
+  fortitude: 17
+  reflex: 19
+  will: 17
+  acrobatics: 17
+speedFeet: 25
+maximumHitPoints: 115
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - adamantine
+  - orichalcum
+- type: piercing
+  value: 5
+  except:
+  - adamantine
+  - orichalcum
+- type: slashing
+  value: 5
+  except:
+  - adamantine
+  - orichalcum
+weaknesses:
+- type: electricity
+  value: 10
+materialWeaknesses:
+- material: orichalcum
+  amount: 10
+strikes:
+- key: fist
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: clockwork-mage-wind-up
+- kind: feature
+  value: clockwork-mage-clockwork-wand
+- kind: action
+  value: clockwork-mage-energize-clockwork-wand
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 28
+  attack: 20
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: slither
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: flicker
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: aqueous-orb
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: web
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: carryall
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+    uses: atWill
+presentation:
+  name: Clockwork Mage
+  slug: clockwork-mage
+  description: |-
+    **Items** clockwork wand

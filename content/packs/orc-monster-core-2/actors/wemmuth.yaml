@@ -1,0 +1,98 @@
+# generated
+# Monster Core 2 p. 354. Printed statistics; what no member carries is in the description as the printed line.
+id: wemmuth
+level: 15
+size: huge
+traits:
+- plant
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 6
+  intelligence: -2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 25
+  armorClass: 37
+  fortitude: 27
+  reflex: 27
+  will: 24
+  athletics: 29
+  deception: 28
+  stealth: 30
+  survival: 27
+speedFeet: 25
+speeds:
+  burrow: 25
+  climb: 25
+maximumHitPoints: 335
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: fey
+speaks: false
+weaknesses:
+- type: cold
+  value: 20
+- type: slashing
+  value: 15
+strikes:
+- key: vine
+  attackModifier: 29
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - deadly: d12
+  - sweep
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: boulder
+  attackModifier: 27
+  rangeIncrementFeet: 60
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - fatal: d12
+grants:
+- kind: action
+  value: wemmuth-blood-leech
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 12
+        flat: 10
+    dc: 36
+- kind: action
+  value: engulf
+- kind: feature
+  value: wemmuth-thorny-mass
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Wemmuth
+  slug: wemmuth
+  description: |-
+    **Constrict** [one-action] 2d12+10 bludgeoning, DC 36
+
+    **Engulf** [two-actions] DC 36, 4d8 bludgeoning, Escape DC 33, Rupture 36

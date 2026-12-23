@@ -1,0 +1,47 @@
+# Impossible Magic p. 101. A rank-2 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, the failure included. Not declared: the price, 10 gp for each of the caster’s levels,
+# which the host supplies; the soulforged corruption the ritual removes.
+id: purify-soul-path
+rank: 2
+traits:
+- uncommon
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: host
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: trained
+  skills:
+  - religion
+secondaryCasters: 0
+dc:
+  byCastRank: veryHard
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    narrative: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Purify Soul Path
+  slug: purify-soul-path
+  description: |-
+    **Cast** 1 day; **Cost** rare incense and offerings worth a total value of 10 gp × your level
+
+    **Primary Check** Religion (trained)
+
+    You delve inward, spending extensive time contemplating the purity of your own soul and your past actions. If you aren’t truly penitent, the outcome is always a critical failure.
+
+    **Critical Success** You reconcile your misdeeds with your soul path, removing your *soulforged corruption*, so the corruption flaw from your armament stops affecting you. Before your reconciliation is complete, you must perform a special quest or other task in accord with your soul path. If completed during downtime, this task should take no less than 1 week. For 1 month, you receive divine insight just before performing an act that would be anathema to your soul path.
+
+    **Success** As critical success, but you gain no special insight.
+
+    **Failure** You don’t reconcile and must continue to meditate and redress your misdeeds. Any future *purify soul path* rituals for the same misdeeds cost half as much and gain a +4 circumstance bonus to the primary check.
+
+    **Critical Failure** As failure, except you do not gain a circumstance bonus to the primary check to future *purify soul path* rituals for the same misdeed.

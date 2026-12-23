@@ -1,0 +1,81 @@
+# generated
+# Monster Core 2 p. 139. Printed statistics; what no member carries is in the description as the printed line.
+id: drainberry-bush
+level: 7
+size: large
+traits:
+- uncommon
+- plant
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 6
+  intelligence: -2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 16
+  armorClass: 23
+  fortitude: 17
+  reflex: 13
+  will: 13
+  acrobatics: 11
+  athletics: 17
+  diplomacy: 13
+  nature: 17
+  stealth: 11
+speedFeet: 25
+speeds:
+  climb: 20
+maximumHitPoints: 135
+senses:
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 120
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+speaks: false
+resistances:
+- type: void
+  value: 10
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: vine
+  attackModifier: 17
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: drainberry-bush-nature-empathy
+- kind: feature
+  value: drainberry-bush-blood-berries
+- kind: action
+  value: drainberry-bush-consume-berries
+- kind: action
+  value: drainberry-bush-drain-blood
+- kind: action
+  value: drainberry-bush-storm-of-vines
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Drainberry Bush
+  slug: drainberry-bush
+  description: |-
+    **Skills** Stealth +11 (+15 to appear as a mundane bush)

@@ -1,0 +1,74 @@
+# generated
+# Monster Core 2 p. 359. Printed statistics; what no member carries is in the description as the printed line.
+id: sulfur-zombie
+level: 6
+traits:
+- fire
+- mindless
+- undead
+- unholy
+- zombie
+living: false
+voidHealing: true
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: -5
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 12
+  armorClass: 23
+  fortitude: 16
+  reflex: 12
+  will: 10
+  athletics: 15
+  stealth: 12
+speedFeet: 30
+maximumHitPoints: 125
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- fire
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+weaknesses:
+- type: slashing
+  value: 7
+- type: vitality
+  value: 7
+strikes:
+- key: fist
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  riders:
+  - sulfur-zombie-blinding-sulfur
+grants:
+- kind: feature
+  value: shambler-troop-slow
+- kind: feature
+  value: sulfur-zombie-death-throes
+- kind: action
+  value: sulfur-zombie-blinding-sulfur
+presentation:
+  name: Sulfur Zombie
+  slug: sulfur-zombie

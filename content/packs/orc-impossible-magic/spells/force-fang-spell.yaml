@@ -1,0 +1,31 @@
+# Impossible Magic p. 179. Carried for spell lists, builds, and its stat-block text: the cast reports `force-fang-spell`
+# to the host, which runs the spell.
+id: force-fang-spell
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- focus
+- force
+- magus
+- manipulate
+cast:
+  variants:
+  - actions: 1
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: force-fang-spell
+presentation:
+  name: Force Fang
+  slug: force-fang-spell
+  description: |-
+    **Range** varies
+
+    You briefly transform your attack into pure force energy to bypass your opponent’s defenses. You magically shift your weapon or unarmed attack into a spike of pure force that deals 1d4+1 force damage to a target within your melee reach. If you can use Spellstrike with a ranged weapon (with the starlit span hybrid study, for example), you can instead target a creature in the first range increment of your ranged weapon.
+
+    **Heightened (+2)** The damage increases by 1d4+1.

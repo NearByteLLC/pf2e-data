@@ -1,0 +1,133 @@
+# Impossible Magic p. 45. The four runes known at 1st level, each granted as a feature. The later pairs are the features
+# runic-repertoire-5, -9, -13, and -17. Not declared: the limit on etched runes.
+id: runic-repertoire
+level: 1
+traits:
+- runesmith
+choices:
+- name: firstRunes
+  kind: option
+  count: 4
+  options:
+  - rune-of-appeal
+  - rune-of-bestial-might
+  - rune-of-corrosion
+  - rune-of-cowards-bane
+  - rune-of-dwarven-ramparts
+  - rune-of-fire
+  - rune-of-frost
+  - rune-of-holds-bravery
+  - rune-of-homecoming
+  - rune-of-illumination
+  - rune-of-impact
+  - rune-of-perplexity
+  - rune-of-preparedness
+  - rune-of-thunder
+  - rune-of-vocabulary
+  - rune-of-whetstones
+grants:
+- kind: feature
+  value: rune-of-appeal
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-appeal
+- kind: feature
+  value: rune-of-bestial-might
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-bestial-might
+- kind: feature
+  value: rune-of-corrosion
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-corrosion
+- kind: feature
+  value: rune-of-cowards-bane
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-cowards-bane
+- kind: feature
+  value: rune-of-dwarven-ramparts
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-dwarven-ramparts
+- kind: feature
+  value: rune-of-fire
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-fire
+- kind: feature
+  value: rune-of-frost
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-frost
+- kind: feature
+  value: rune-of-holds-bravery
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-holds-bravery
+- kind: feature
+  value: rune-of-homecoming
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-homecoming
+- kind: feature
+  value: rune-of-illumination
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-illumination
+- kind: feature
+  value: rune-of-impact
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-impact
+- kind: feature
+  value: rune-of-perplexity
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-perplexity
+- kind: feature
+  value: rune-of-preparedness
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-preparedness
+- kind: feature
+  value: rune-of-thunder
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-thunder
+- kind: feature
+  value: rune-of-vocabulary
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-vocabulary
+- kind: feature
+  value: rune-of-whetstones
+  when:
+    kind: choice
+    name: firstRunes
+    is: rune-of-whetstones
+presentation:
+  name: Runic Repertoire
+  slug: runic-repertoire
+  description: |-
+    The collection of runes that you know is called your runic repertoire. At 1st level, you learn four 1st-level runes of your choice. You choose these from the common runes on the rune list as well as any uncommon or rarer runes you have access to.
+
+    As you increase in level, you add more runes to your repertoire. You can add any rune to your repertoire as long as it is common (or you have access to it) and its level is equal to or less than your own.
+
+    **Runic Repertoire and Maximum Etched Runes** 1st level: 4 runes, 2 etched; 5th: 6 runes, 3 etched; 9th: 8 runes, 4 etched; 13th: 10 runes, 5 etched; 17th: 12 runes, 6 etched

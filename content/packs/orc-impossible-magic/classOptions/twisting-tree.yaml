@@ -1,0 +1,35 @@
+# Impossible Magic p. 14. Grants its conflux spell as a focus spell and its studious spells at 7th, 11th, and 13th
+# level. The introductory paragraph is left out. Not declared: what a staff gains in one hand and in two, and the change
+# of grip.
+id: twisting-tree
+grants:
+- kind: spell
+  value: spinning-staff
+- kind: spell
+  value: oaken-resilience
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: slow
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: flicker
+  when:
+    kind: level
+    minimum: 13
+class: magus
+choice: hybridStudy
+presentation:
+  name: Twisting Tree
+  slug: twisting-tree
+  description: |-
+    While you wield a staff in one hand, the staff adjusts in shape and weight, gaining the agile trait and increasing its damage die size to 1d6. While you wield a staff in both hands, it lengthens, twists, and reshapes, gaining the parry, reach, and trip traits.
+
+    While you’re in Arcane Cascade stance, once per round you can Interact to change your grip on a staff as a free action.
+
+    **Conflux Spell** *spinning staff*
+
+    **Studious Spells** 7th: *oaken resilience*; 11th: *slow*; 13th: *flicker*

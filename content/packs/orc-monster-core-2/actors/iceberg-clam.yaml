@@ -1,0 +1,124 @@
+# generated
+# Monster Core 2 p. 197. Printed statistics; what no member carries is in the description as the printed line.
+id: iceberg-clam
+level: 13
+size: huge
+traits:
+- aquatic
+- elemental
+- water
+attributes:
+  strength: 6
+  dexterity: 5
+  constitution: 8
+  intelligence: -2
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 23
+  armorClass: 31
+  fortitude: 26
+  reflex: 23
+  will: 20
+  athletics: 27
+  nature: 23
+  stealth: 30
+  survival: 25
+speedFeet: 5
+speeds:
+  swim: 30
+maximumHitPoints: 240
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- settingSlot: water-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: cold
+  value: 10
+- type: fire
+  value: 10
+strikes:
+- key: freezing-wave
+  attackModifier: 27
+  effectTraits:
+  - cold
+  - water
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 12
+- key: icicle
+  attackModifier: 26
+  effectTraits:
+  - cold
+  - water
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 12
+grants:
+- kind: feature
+  value: iceberg-clam-watery-body
+- kind: action
+  value: iceberg-clam-ambush-freeze
+- kind: action
+  value: iceberg-clam-boil
+- kind: action
+  value: iceberg-clam-frozen-shell
+- kind: action
+  value: iceberg-clam-heated-jet
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 30
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: ice-storm
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: crashing-wave
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-ice
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-torrent
+    rank: 4
+    uses: 1
+presentation:
+  name: Iceberg Clam
+  slug: iceberg-clam
+  description: |-
+    **Skills** Stealth +30 (+24 with a frozen shell)

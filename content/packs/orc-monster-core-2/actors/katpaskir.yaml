@@ -1,0 +1,177 @@
+# generated
+# Monster Core 2 p. 95. Printed statistics; what no member carries is in the description as the printed line.
+id: katpaskir
+level: 18
+traits:
+- demon
+- fiend
+- unholy
+attributes:
+  strength: 6
+  dexterity: 5
+  constitution: 9
+  intelligence: 7
+  wisdom: 6
+  charisma: 5
+statistics:
+  perception: 31
+  armorClass: 41
+  fortitude: 35
+  reflex: 29
+  will: 30
+  acrobatics: 31
+  arcana: 35
+  deception: 31
+  occultism: 33
+  religion: 32
+  stealth: 31
+  thievery: 31
+speedFeet: 35
+speeds:
+  burrow: 15
+  fly: 35
+maximumHitPoints: 415
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- poison
+- effectTrait: poison
+weaknesses:
+- trait: holy
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: claw
+  attackModifier: 34
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 12
+  damageType: slashing
+  damageModifier: 14
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: talon
+  attackModifier: 34
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 14
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: katpaskir-warp-sense
+- kind: feature
+  value: katpaskir-distortion-field
+- kind: action
+  value: katpaskir-breach-planar-wards
+- kind: action
+  value: katpaskir-mirrored-summons
+- kind: action
+  value: katpaskir-dimensional-ambush
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 40
+  attack: 32
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: summon-fiend
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: banishment
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: disintegrate
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: flicker
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: scouting-eye
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: planar-tether
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 9
+    uses: constant
+presentation:
+  name: Katpaskir
+  slug: katpaskir
+  description: |-
+    **Perception** see the unseen
+
+    **Speed** unfettered movement
+
+    **Divine Innate Spells** *summon fiend* (demons only)
+
+    **Rituals** DC 40; demonic pact

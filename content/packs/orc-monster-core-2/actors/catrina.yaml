@@ -1,0 +1,124 @@
+# generated
+# Monster Core 2 p. 263. Printed statistics; what no member carries is in the description as the printed line.
+id: catrina
+level: 5
+traits:
+- monitor
+- psychopomp
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 4
+  intelligence: 2
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 13
+  armorClass: 22
+  fortitude: 11
+  reflex: 12
+  will: 13
+  acrobatics: 14
+  diplomacy: 14
+  intimidation: 14
+  medicine: 12
+  occultism: 11
+  religion: 12
+  lore:
+  - settingSlot: realm-of-the-dead
+    value: 11
+speedFeet: 25
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 120
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: death
+- effectTrait: disease
+resistances:
+- type: poison
+  value: 5
+- type: void
+  value: 5
+strikes:
+- key: fist
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+  riders:
+  - esobok-shepherds-touch
+grants:
+- kind: feature
+  value: catrina-calming-presence
+- kind: action
+  value: catrina-compel-condemned
+- kind: action
+  value: catrina-kiss-of-death
+- kind: action
+  value: esobok-shepherds-touch
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 22
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Catrina
+  slug: catrina
+  description: |-
+    **Languages** *truespeech*
+
+    **Divine Innate Spells** *invisibility* (self only)

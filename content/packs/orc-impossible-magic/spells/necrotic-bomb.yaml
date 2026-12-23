@@ -1,0 +1,33 @@
+# Impossible Magic p. 183. Carried for spell lists, builds, and its stat-block text: the cast reports `necrotic-bomb` to
+# the host, which runs the spell.
+id: necrotic-bomb
+rank: 1
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- necromancer
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: necrotic-bomb
+presentation:
+  name: Necrotic Bomb
+  slug: necrotic-bomb
+  description: |-
+    **Targets** 1 of your thralls
+
+    You overload one of your thralls with void energy, causing it to explode. Each creature within a 10-foot emanation of the thrall takes 1d12 void damage with a basic Fortitude save. This destroys the thrall.
+
+    **Heightened (+1)** The damage increases by 1d12.

@@ -1,0 +1,32 @@
+# generated
+# Monster Core 2 p. 129. Young Resurrection Dragon: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: young-resurrection-dragon-soul-siphoning-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- void
+area:
+  kind: cone
+  sizeFeet: 30
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 26
+  basic: true
+  damage:
+  - damageType: void
+    damage:
+      count: 7
+      sides: 6
+presentation:
+  name: Soul Siphoning Breath
+  slug: young-resurrection-dragon-soul-siphoning-breath
+  description: |-
+    The dragon unleashes a torrent of divine energy, dealing 7d6 void damage in a 30-foot cone (DC 26 basic Fortitude save) that draws the life force from creatures within. The dragon gains fast healing 5 until their Soul Siphoning Breath recharges. The resurrection dragon can’t use Soul Siphoning Breath again for 1d4 rounds.

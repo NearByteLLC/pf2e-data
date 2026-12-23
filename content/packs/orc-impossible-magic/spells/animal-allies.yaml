@@ -1,0 +1,28 @@
+# Impossible Magic p. 123. Carried for spell lists, builds, and its stat-block text: the cast reports `animal-allies` to
+# the host, which runs the spell.
+id: animal-allies
+rank: 1
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 5
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: animal-allies
+presentation:
+  name: Animal Allies
+  slug: animal-allies
+  description: |-
+    You summon tiny, ordinary animals from the environment, such as insects, birds, or fish, to quickly lash out at nearby foes. The animals swarm around the creatures in the area, dealing 3d4 piercing damage to each creature with a basic Reflex save.
+
+    **Heightened (+1)** The damage increases by 3d4.

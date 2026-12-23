@@ -1,0 +1,50 @@
+# generated
+# Impossible Magic p. 209. A weapon, level 10; made from katana, with the base item's profile and its runes
+# (weapon-potency-1, striking, frost).
+# Not declared: the effects its text describes, which are carried as text.
+id: north-winds-night-verse
+category: weapon
+level: 10
+price:
+  gold: 900
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - frost
+traits:
+- deadly: d8
+- two-hand: d10
+- versatile:
+  - piercing
+labels:
+- uncommon
+- cold
+- magical
+undeclaredActivations: 1
+presentation:
+  name: North Wind’s Night Verse
+  slug: north-winds-night-verse
+  description: |-
+    This *+1 striking frost katana* is always cool to the touch, nearly uncomfortably so. Unadorned and with no tsuba, its honed blade is carved from a single tusk of dragon-turtle ivory and wrapped in strips of witchwarg hide. Strikes with the katana gain a +2 status bonus to damage rolls against creatures that have a status penalty to their Speed or that are slowed. The status bonus increases to +3 if the weapon has a *greater striking* rune and +4 for a *major striking* rune.
+
+    **Activate—Frigid Breeze** [free-action] (air, cold, magical, manipulate)
+
+    **Frequency** once per minute; **Trigger** You deal cold damage to a creature with a spell or ability; **Effect** You point the *north wind’s night verse* at the triggering creature. A gust of wind from nowhere freezes its bones, imparting a –5-foot status penalty to its Speeds for 1 round.

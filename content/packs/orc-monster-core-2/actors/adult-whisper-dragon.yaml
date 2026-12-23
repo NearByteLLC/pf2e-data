@@ -1,0 +1,169 @@
+# generated
+# Monster Core 2 p. 134. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-whisper-dragon
+level: 11
+size: large
+traits:
+- dragon
+- occult
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 4
+  intelligence: 7
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 21
+  armorClass: 31
+  fortitude: 21
+  reflex: 19
+  will: 24
+  acrobatics: 17
+  athletics: 19
+  deception: 18
+  diplomacy: 20
+  intimidation: 18
+  occultism: 21
+  society: 23
+  stealth: 19
+  lore:
+  - subject: Underworld
+    value: 23
+speedFeet: 50
+speeds:
+  fly: 170
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+immunities:
+- condition: confused
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - magical
+- key: claw
+  attackModifier: 24
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 22
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-whisper-dragon-information-network
+- kind: action
+  value: adult-whisper-dragon-diplomatic-solution
+- kind: action
+  value: young-whisper-dragon-distracting-whisper
+- kind: action
+  value: adult-whisper-dragon-cogitation-breath
+- kind: action
+  value: young-whisper-dragon-draconic-frenzy
+- kind: feature
+  value: young-whisper-dragon-draconic-momentum
+- kind: action
+  value: adult-whisper-dragon-steal-knowledge
+- kind: action
+  value: adult-whisper-dragon-unveil-secret
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 30
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: embed-message
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+presentation:
+  name: Adult Whisper Dragon
+  slug: adult-whisper-dragon
+  description: |-
+    **Perception** +23 to Sense Motive

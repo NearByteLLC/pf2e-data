@@ -1,0 +1,45 @@
+# Impossible Magic p. 187. Carried for spell lists, builds, and its stat-block text: the cast reports `circle-of-
+# weakness` to the host, which runs the spell.
+id: circle-of-weakness
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- wizard
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 15
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: circle-of-weakness
+presentation:
+  name: Circle of Weakness
+  slug: circle-of-weakness
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    Winning magical combat often requires exploiting weakness. You evoke a circle of floating inscriptions that creates and amplifies energy-based weaknesses on creatures inside the circle. Choose one type of damage from the following list: acid, cold, electricity, fire, force, or sonic. When you Cast the Spell and the first time you Sustain it each turn, each creature in the area must attempt a Fortitude saving throw.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature gains weakness 1 to the chosen damage type for 1 round.
+
+    **Failure** As success, except the weakness is doubled.
+
+    **Critical Failure** As failure, and the creature becomes immobilized for 1 round or until they Escape.
+
+    **Heightened (+2)** The weakness gained on a success increases by 1.

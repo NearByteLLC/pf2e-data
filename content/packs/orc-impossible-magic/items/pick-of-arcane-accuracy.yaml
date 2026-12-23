@@ -1,0 +1,44 @@
+# generated
+# Impossible Magic p. 210. A weapon, level 5; made from pick, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: the effects its text describes, which are carried as text.
+id: pick-of-arcane-accuracy
+category: weapon
+level: 5
+price:
+  gold: 160
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: pick
+  criticalSpecialization:
+    group: pick
+    effects:
+    - kind: damage
+      damageType: piercing
+      damage:
+        flat:
+          of: strikeDice
+          times: 2
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- fatal: d10
+labels:
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Pick of Arcane Accuracy
+  slug: pick-of-arcane-accuracy
+  description: |-
+    The metal head of this *+1 striking pick* glows faintly, intensifying around the tip. The hilt features a grip wrapped in deep-blue leather and is carved with a hawk’s wings.
+
+    **Activate—Mystic Strike** [one-action] **Frequency** once per 10 minutes; **Requirements** Your last action was to Cast a non-cantrip Spell; **Effect** You make a melee Strike with the pick that overflows with magical energy. You gain a +1 status bonus to this Strike, and if you hit, you deal an additional 1d4 persistent force damage.

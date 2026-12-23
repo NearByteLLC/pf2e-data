@@ -1,0 +1,119 @@
+# generated
+# Monster Core 2 p. 12. Printed statistics; what no member carries is in the description as the printed line.
+id: venator
+level: 13
+traits:
+- aeon
+- monitor
+attributes:
+  strength: 6
+  dexterity: 8
+  constitution: 4
+  intelligence: 4
+  wisdom: 5
+  charisma: -2
+statistics:
+  perception: 24
+  armorClass: 33
+  fortitude: 21
+  reflex: 25
+  will: 24
+  acrobatics: 25
+  arcana: 23
+  athletics: 23
+  stealth: 27
+  survival: 24
+speedFeet: 30
+maximumHitPoints: 230
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: utopian
+immunities:
+- effectTrait: disease
+- effectTrait: emotion
+- effectTrait: fear
+resistances:
+- type: electricity
+  value: 15
+strikes:
+- key: fist
+  attackModifier: 24
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+  - versatile:
+    - slashing
+- key: crossbow
+  attackModifier: 27
+  rangeIncrementFeet: 120
+  reload: 1
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 12
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - magical
+  riders:
+  - venator-discharging-bolt
+grants:
+- kind: feature
+  value: venator-locate-target
+- kind: action
+  value: venator-discharging-bolt
+- kind: action
+  value: venator-mark-target
+- kind: action
+  value: venator-overloaded-arc
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 33
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+    uses: atWill
+presentation:
+  name: Venator
+  slug: venator
+  description: |-
+    **Items** +1 striking crossbow (20 bolts)
+
+    **Divine Innate Spells** *interplanar teleport* (to plane indicated by locate target only)

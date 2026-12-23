@@ -1,0 +1,147 @@
+# generated
+# Monster Core 2 p. 89. Printed statistics; what no member carries is in the description as the printed line.
+id: deep-one-elder
+level: 14
+size: gargantuan
+traits:
+- uncommon
+- amphibious
+- humanoid
+- unholy
+attributes:
+  strength: 9
+  dexterity: 4
+  constitution: 8
+  intelligence: 6
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 26
+  armorClass: 36
+  fortitude: 27
+  reflex: 22
+  will: 26
+  athletics: 31
+  intimidation: 24
+  religion: 27
+  survival: 25
+  lore:
+  - settingSlot: sea-demon-deity
+    value: 24
+  - subject: Ocean
+    value: 24
+speedFeet: 30
+speeds:
+  swim: 50
+maximumHitPoints: 260
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+immunities:
+- cold
+resistances:
+- type: acid
+  value: 10
+- type: piercing
+  value: 15
+regeneration:
+  amount: 10
+  deactivatedBy:
+  - fire
+strikes:
+- key: foot
+  attackModifier: 29
+  reachFeet: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 15
+  traits:
+  - magical
+- key: claw
+  attackModifier: 29
+  reachFeet: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+  - sweep
+  riders:
+  - packId: orc-monster-core
+    id: improved-knockdown
+  - deep-one-elder-devastation
+grants:
+- kind: feature
+  value: deep-one-pressurized
+- kind: feature
+  value: deep-one-endless
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 60
+    dc: 31
+- kind: feature
+  value: deep-one-elder-mental-mirror
+- kind: action
+  value: deep-one-elder-devastation
+- kind: action
+  value: trample
+- kind: action
+  value: deep-one-elder-watery-void
+- kind: action
+  value: improved-knockdown
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 31
+  attack: 23
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: warp-mind
+    rank: 7
+    uses: 3
+  - spell:
+      packId: orc-player-core-2
+      id: blinding-fury
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-calamity
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: 1
+presentation:
+  name: Deep One Elder
+  slug: deep-one-elder
+  description: |-
+    **Frightful Presence** 60 feet, DC 31. A creature that fails its save is also slowed 1 (slowed 2 on a critical failure).
+
+    **Trample** [three-actions] Huge or smaller, foot, DC 31. The deep one can Swim up to double its swim Speed instead of Striding.

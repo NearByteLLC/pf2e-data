@@ -1,0 +1,67 @@
+# generated
+# Impossible Magic p. 239. A staff, level 12; its spell list declared as the `staff` member.
+# Deity slot `death-deity` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: that the staff is also a +2 striking astral staff (a staff with a spell list is a gear item, so it has
+# no weapon profile).
+# Not declared: the other effects its text describes, which are carried as text.
+id: memento-mori-staff
+category: gear
+level: 12
+price:
+  gold: 2000
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+labels:
+- uncommon
+- magical
+- staff
+staff:
+  cantrips:
+  - vitality-lash
+  ranks:
+  - rank: 1
+    spells:
+    - bless
+    - infuse-vitality
+  - rank: 2
+    spells:
+    - palm-held-sun
+    - spirit-sense
+  - rank: 3
+    spells:
+    - anointed-ground
+    - reblooded
+  - rank: 4
+    spells:
+    - ghostly-tragedy
+    - talking-corpse
+  - rank: 5
+    spells:
+    - infuse-vitality
+    - peaceful-rest
+undeclaredActivations: 1
+presentation:
+  name: Memento Mori Staff
+  slug: memento-mori-staff
+  slots:
+    deathDeity:
+      id: death-deity
+  description: |-
+    A carved nosoi figurine sits atop this white ash staff, which carries the faint scent of funereal herbs. These staves are often used by the faithful of {{slot:deathDeity}} to communicate with the unquiet dead and lay them to rest. A *memento mori staff* is a *+2 striking astral staff*.
+
+    **Activate—Pierce the Veil** [one-action] (concentrate, manipulate)
+
+    **Frequency** once per hour; **Effect** The staff searches for undead, warming to your touch if there are any undead within 60 feet. It cannot identify the precise location of the undead, nor their exact numbers. You can Sustain this effect for a maximum of 1 minute.
+
+    **Activate** Cast a Spell; **Effect** You expend a number of charges from the staff to cast a spell from its list.
+
+    - **Cantrip** *vitality lash*
+    - **1st** *bless*, *infuse vitality*
+    - **2nd** *palm-held sun*, *spirit sense*
+    - **3rd** *anointed ground*, *reblooded*
+    - **4th** *ghostly tragedy*, *talking corpse*
+    - **5th** *infuse vitality*, *peaceful rest*
+
+    **Craft Requirements** Supply one casting of all listed ranks of all listed spells.

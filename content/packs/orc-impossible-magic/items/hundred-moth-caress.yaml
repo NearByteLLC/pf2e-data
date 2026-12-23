@@ -1,0 +1,46 @@
+# generated
+# Impossible Magic p. 209. A weapon, level 8; made from scythe, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Deity slot `undeath-deity` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Not declared: the effects its text describes, which are carried as text.
+id: hundred-moth-caress
+category: weapon
+level: 8
+price:
+  gold: 475
+bulk: '2'
+usage:
+  kind: held
+  hands: 2
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 10
+  damageType: slashing
+  group: polearm
+  criticalSpecialization:
+    group: polearm
+    effects:
+    - kind: move
+      distanceFeet: 5
+      direction: chosen
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- deadly: d10
+- trip
+labels:
+- divine
+undeclaredActivations: 1
+presentation:
+  name: Hundred-Moth Caress
+  slug: hundred-moth-caress
+  slots:
+    undeathDeity:
+      id: undeath-deity
+  description: |-
+    This *+1 striking scythe*’s handles are made from a dull gray wood of bone-like consistency, and when you slice with it, a fluttering gust of hundreds of moths’ wingbeats fills the air. If you’re a devotee of {{slot:undeathDeity}}, you can use this scythe as a divine locus, and with every Strike, it exudes a pallid cloud of powdery dust.
+
+    **Activate—Pallid Reaping** [free-action] (concentrate, manipulate, spellshape, void) **Frequency** once per round; **Effect** You deal 1d10 void damage to yourself. This damage ignores all resistances and immunities, and you take it even if you would be healed by void effects. If your next action is to Strike with the scythe or to Cast a Spell with the disease or void trait, that Strike or spell deals additional void damage equal to the damage you took.

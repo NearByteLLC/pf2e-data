@@ -1,0 +1,88 @@
+# generated
+# Monster Core 2 p. 108. Printed statistics; what no member carries is in the description as the printed line.
+id: allosaurus
+level: 7
+size: huge
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 18
+  reflex: 15
+  will: 12
+  acrobatics: 12
+  athletics: 17
+speedFeet: 40
+maximumHitPoints: 120
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: jaws
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claws
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+- key: tail
+  attackModifier: 16
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: action
+  value: allosaurus-serrated-teeth
+- kind: action
+  value: allosaurus-unexpected-ambush
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 6
+        flat: 3
+- kind: action
+  value: grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+presentation:
+  name: Allosaurus
+  slug: allosaurus
+  description: |-
+    **Swallow Whole** [one-action] Large, 2d6+3 bludgeoning, Rupture 15

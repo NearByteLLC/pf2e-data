@@ -1,0 +1,168 @@
+# generated
+# Monster Core 2 p. 203. Printed statistics; what no member carries is in the description as the printed line.
+id: jyoti
+level: 9
+traits:
+- fire
+- humanoid
+- vitality
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 4
+  intelligence: 5
+  wisdom: 6
+  charisma: 3
+statistics:
+  perception: 21
+  armorClass: 28
+  fortitude: 15
+  reflex: 18
+  will: 21
+  acrobatics: 20
+  intimidation: 18
+  occultism: 20
+  society: 18
+speedFeet: 25
+speeds:
+  fly: 60
+maximumHitPoints: 155
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- jyoti-language
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- poison
+- effectTrait: poison
+resistances:
+- type: fire
+  value: 10
+- type: void
+  value: 10
+strikes:
+- key: flaming-ghost-touch-longspear
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: beak
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - finesse
+- key: talon
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: jyoti-vitality-energy-affinity
+- kind: feature
+  value: jyoti-breath-of-burning-life
+- kind: feature
+  value: jyoti-infuse-weapons
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 28
+  attack: 20
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: banishment
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: breath-of-life
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sound-body
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+    uses: atWill
+presentation:
+  name: Jyoti
+  slug: jyoti
+  description: |-
+    **Saves** +1 status to all saves vs. magic (+2 vs. divine magic)
+
+    **Items** +1 striking longspear

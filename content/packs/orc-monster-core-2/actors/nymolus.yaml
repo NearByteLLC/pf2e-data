@@ -1,0 +1,145 @@
+# generated
+# Monster Core 2 p. 23. Printed statistics; what no member carries is in the description as the printed line.
+id: nymolus
+level: 10
+size: large
+traits:
+- uncommon
+- aberration
+- amphibious
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: 6
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 22
+  armorClass: 28
+  fortitude: 20
+  reflex: 15
+  will: 22
+  athletics: 22
+  deception: 22
+  diplomacy: 18
+  intimidation: 18
+  occultism: 21
+  society: 19
+  stealth: 18
+speedFeet: 15
+speeds:
+  swim: 60
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-monster-core
+  id: alghollthu-language
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+- settingSlot: water-elemental-language
+strikes:
+- key: claw
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - versatile:
+    - piercing
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: nymolus-inhabit-ugothol
+- kind: feature
+  value: nymolus-replace-recollection
+- kind: action
+  value: nymolus-extract-memory
+- kind: action
+  value: nymolus-stunning-pulse
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 30
+  attack: 21
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Nymolus
+  slug: nymolus
+  description: |-
+    **Languages** *truespeech*
+
+    **Skills** Lore (any five subcategories) +21
+
+    **Items** 3 or more memory crystals

@@ -1,0 +1,130 @@
+# generated
+# Monster Core 2 p. 99. Printed statistics; what no member carries is in the description as the printed line.
+id: levaloch
+level: 7
+size: large
+traits:
+- construct
+- devil
+- fiend
+- unholy
+living: false
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 2
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 17
+  reflex: 14
+  will: 12
+  acrobatics: 14
+  athletics: 17
+  intimidation: 14
+  religion: 14
+speedFeet: 30
+speeds:
+  climb: 30
+maximumHitPoints: 105
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- fire
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - silver
+- type: piercing
+  value: 5
+  except:
+  - silver
+- type: slashing
+  value: 5
+  except:
+  - silver
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: trident
+  attackModifier: 19
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - magical
+  riders:
+  - levaloch-merciless-thrust
+- key: trident-ranged
+  attackModifier: 16
+  rangeIncrementFeet: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - magical
+  - thrown
+- key: barbed-net
+  attackModifier: 16
+  rangeIncrementFeet: 20
+  traits:
+  - magical
+  riders:
+  - levaloch-barbed-net
+grants:
+- kind: feature
+  value: levaloch-hellstrider
+- kind: feature
+  value: levaloch-phalanx-fighter
+- kind: feature
+  value: levaloch-stable-stance
+- kind: action
+  value: levaloch-barbed-net
+- kind: action
+  value: levaloch-forge-weapon
+- kind: action
+  value: levaloch-merciless-thrust
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Levaloch
+  slug: levaloch
+  description: |-
+    **Rituals** DC 22; diabolic pact

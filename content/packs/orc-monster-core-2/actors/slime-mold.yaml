@@ -1,0 +1,58 @@
+# generated
+# Monster Core 2 p. 242. Printed statistics; what no member carries is in the description as the printed line.
+id: slime-mold
+level: 2
+size: large
+traits:
+- fungus
+- mindless
+- ooze
+attributes:
+  strength: 3
+  dexterity: 0
+  constitution: 5
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 6
+  armorClass: 12
+  fortitude: 11
+  reflex: 3
+  will: 4
+  athletics: 7
+  stealth: 6
+speedFeet: 10
+speeds:
+  climb: 10
+maximumHitPoints: 60
+immunities:
+- bleed
+- criticalHits
+- mental
+- effectTrait: mental
+- precision
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: pseudopod
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 3
+  riders:
+  - slime-mold-slime-rot
+grants:
+- kind: feature
+  value: gutter-ooze-motion-sense
+- kind: action
+  value: slime-mold-slime-rot
+presentation:
+  name: Slime Mold
+  slug: slime-mold
+  description: |-
+    **Perception** motion sense 60 feet, no vision
+
+    **Skills** Stealth +6 (+8 amid decaying plant matter or fungus)

@@ -1,0 +1,127 @@
+# generated
+# Monster Core 2 p. 248. Printed statistics; what no member carries is in the description as the printed line.
+id: ozthoom
+level: 14
+size: large
+traits:
+- fey
+attributes:
+  strength: 7
+  dexterity: 8
+  constitution: 4
+  intelligence: 2
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 25
+  armorClass: 35
+  fortitude: 23
+  reflex: 28
+  will: 24
+  acrobatics: 28
+  deception: 25
+  intimidation: 27
+  nature: 22
+  stealth: 28
+speedFeet: 0
+speeds:
+  fly: 75
+maximumHitPoints: 280
+senses:
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 120
+- kind: lowLightVision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+speaks: false
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: claw
+  attackModifier: 29
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - agile
+  material: cold-iron
+- key: wing
+  attackModifier: 29
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 6
+  material: cold-iron
+grants:
+- kind: action
+  value: ozthoom-shadow-doubles
+- kind: feature
+  value: sneak-attack-2d6
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 34
+  attack: 26
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: pinpoint
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: eclipse-burst
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: planar-tether
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: silence
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+    uses: 1
+presentation:
+  name: Ozthoom
+  slug: ozthoom

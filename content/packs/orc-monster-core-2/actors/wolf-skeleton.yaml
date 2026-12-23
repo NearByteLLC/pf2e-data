@@ -1,0 +1,72 @@
+# generated
+# Monster Core 2 p. 289. Printed statistics; what no member carries is in the description as the printed line.
+id: wolf-skeleton
+level: 0
+traits:
+- mindless
+- skeleton
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: -5
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 16
+  fortitude: 3
+  reflex: 8
+  will: 6
+  acrobatics: 6
+  athletics: 5
+  stealth: 6
+speedFeet: 35
+maximumHitPoints: 12
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 5
+- type: electricity
+  value: 5
+- type: fire
+  value: 5
+- type: piercing
+  value: 5
+- type: slashing
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: action
+  value: wolf-skeleton-surge-of-speed
+- kind: action
+  value: knockdown
+presentation:
+  name: Wolf Skeleton
+  slug: wolf-skeleton

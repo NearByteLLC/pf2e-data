@@ -1,0 +1,123 @@
+# generated
+# Monster Core 2 p. 237. Printed statistics; what no member carries is in the description as the printed line.
+id: hesperid
+level: 9
+traits:
+- fey
+- light
+- nymph
+attributes:
+  strength: 0
+  dexterity: 6
+  constitution: 4
+  intelligence: 4
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 19
+  armorClass: 27
+  fortitude: 15
+  reflex: 21
+  will: 19
+  acrobatics: 19
+  athletics: 11
+  deception: 19
+  diplomacy: 21
+  intimidation: 19
+  nature: 19
+  performance: 21
+  society: 17
+  stealth: 17
+speedFeet: 30
+speeds:
+  fly: 60
+maximumHitPoints: 175
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- packId: orc-monster-core
+  id: utopian
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: sunset-ribbon
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 6
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  - damageType: vitality
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+- key: sunset-ray
+  attackModifier: 21
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 12
+  damageType: fire
+  damageModifier: 6
+  extraDamage:
+  - damageType: vitality
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: hesperid-sunset-dependent
+- kind: action
+  value: hesperid-create-golden-apple
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 28
+  attack: 20
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Hesperid
+  slug: hesperid

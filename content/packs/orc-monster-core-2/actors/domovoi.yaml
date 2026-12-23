@@ -1,0 +1,100 @@
+# generated
+# Monster Core 2 p. 194. Printed statistics; what no member carries is in the description as the printed line.
+id: domovoi
+level: 2
+size: tiny
+traits:
+- fey
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: 3
+  wisdom: 5
+  charisma: 1
+statistics:
+  perception: 11
+  armorClass: 17
+  fortitude: 5
+  reflex: 9
+  will: 11
+  crafting: 9
+  stealth: 7
+  lore:
+  - subject: Household
+    value: 10
+speedFeet: 20
+maximumHitPoints: 35
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 4
+strikes:
+- key: broom
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+- key: enraged-home
+  attackModifier: 9
+  effectTraits:
+  - primal
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - versatile:
+    - piercing
+    - slashing
+grants:
+- kind: feature
+  value: domovoi-master-of-the-home
+- kind: feature
+  value: domovoi-shy
+- kind: feature
+  value: domovoi-home-guardian
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 18
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mending
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Domovoi
+  slug: domovoi
+  description: |-
+    **Perception** tremorsense (imprecise) within their entire bound home
+
+    **Skills** Stealth +7 (+9 within their bound home)
+
+    **Ranged** [one-action] enraged home +9 (primal, range increment 30 feet), **Damage** 1d8+4 bludgeoning, piercing, or slashing (depending on object)

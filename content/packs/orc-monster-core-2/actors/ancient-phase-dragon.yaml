@@ -1,0 +1,163 @@
+# generated
+# Monster Core 2 p. 126. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-phase-dragon
+level: 18
+size: gargantuan
+traits:
+- uncommon
+- arcane
+- dragon
+attributes:
+  strength: 6
+  dexterity: 8
+  constitution: 4
+  intelligence: 9
+  wisdom: 7
+  charisma: 6
+statistics:
+  perception: 32
+  armorClass: 41
+  fortitude: 27
+  reflex: 32
+  will: 31
+  acrobatics: 34
+  arcana: 35
+  athletics: 32
+  diplomacy: 33
+  nature: 31
+  occultism: 33
+  religion: 31
+speedFeet: 60
+speeds:
+  fly: 180
+maximumHitPoints: 250
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- condition: immobilized
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 34
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - magical
+- key: claw
+  attackModifier: 34
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 32
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: ancient-phase-dragon-unerring-location
+- kind: action
+  value: ancient-phase-dragon-shoo
+- kind: action
+  value: ancient-phase-dragon-blinking-barrage
+- kind: action
+  value: ancient-phase-dragon-dislocating-breath
+- kind: action
+  value: young-phase-dragon-draconic-frenzy
+- kind: feature
+  value: young-phase-dragon-draconic-momentum
+- kind: action
+  value: ancient-phase-dragon-phase-jump
+- kind: action
+  value: ancient-phase-dragon-portal-strike
+- kind: feature
+  value: saves-vs-arcane-status-2
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 40
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: quandary
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-seal
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: flicker
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-tether
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+presentation:
+  name: Ancient Phase Dragon
+  slug: ancient-phase-dragon
+  description: |-
+    **Skills** Lore (any four specific locations) +37
+
+    **Arcane Innate Spells** *know the way* (Constant, 7)

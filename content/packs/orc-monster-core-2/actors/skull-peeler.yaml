@@ -1,0 +1,65 @@
+# generated
+# Monster Core 2 p. 292. Printed statistics; what no member carries is in the description as the printed line.
+id: skull-peeler
+level: 6
+size: small
+traits:
+- beast
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 3
+  intelligence: -3
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 17
+  armorClass: 24
+  fortitude: 13
+  reflex: 16
+  will: 11
+  acrobatics: 12
+  athletics: 15
+  stealth: 16
+speedFeet: 20
+speeds:
+  climb: 15
+  fly: 10
+maximumHitPoints: 75
+senses:
+- kind: lowLightVision
+  acuity: precise
+strikes:
+- key: tongue
+  attackModifier: 17
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 8
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - fatal: d12
+- key: claw
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 8
+grants:
+- kind: action
+  value: skull-peeler-snatch-skull
+- kind: feature
+  value: skull-peeler-anticoagulant
+- kind: action
+  value: skull-peeler-perfect-camouflage
+presentation:
+  name: Skull Peeler
+  slug: skull-peeler

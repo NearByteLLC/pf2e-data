@@ -1,0 +1,57 @@
+# generated
+# Monster Core 2 p. 228. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-mosquito
+level: 6
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 2
+  intelligence: -5
+  wisdom: 2
+  charisma: -5
+statistics:
+  perception: 17
+  armorClass: 24
+  fortitude: 14
+  reflex: 17
+  will: 12
+  acrobatics: 13
+  stealth: 13
+speedFeet: 20
+speeds:
+  fly: 50
+maximumHitPoints: 80
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: proboscis
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: grab
+  - giant-mosquito-septic-malaria
+grants:
+- kind: action
+  value: giant-mosquito-blood-drain
+- kind: action
+  value: giant-mosquito-septic-malaria
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Mosquito
+  slug: giant-mosquito

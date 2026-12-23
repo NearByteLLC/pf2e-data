@@ -1,0 +1,89 @@
+# generated
+# Monster Core 2 p. 69. Printed statistics; what no member carries is in the description as the printed line.
+id: catoblepas
+level: 12
+size: large
+traits:
+- beast
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 6
+  intelligence: -2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 22
+  armorClass: 33
+  fortitude: 24
+  reflex: 20
+  will: 22
+  athletics: 25
+  intimidation: 20
+  stealth: 22
+  survival: 20
+speedFeet: 35
+speeds:
+  swim: 20
+maximumHitPoints: 215
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+immunities:
+- effectTrait: disease
+- effectTrait: olfactory
+- poison
+- effectTrait: poison
+strikes:
+- key: jaws
+  attackModifier: 25
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - magical
+- key: antler
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - magical
+- key: hoof
+  attackModifier: 23
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: stench
+  parameters:
+    radius: 30
+    dc: 30
+- kind: action
+  value: ferocity
+- kind: action
+  value: catoblepas-poison-breath
+- kind: action
+  value: trample
+presentation:
+  name: Catoblepas
+  slug: catoblepas
+  description: |-
+    **Skills** Stealth +22 (+24 in swamps)
+
+    **Stench** 30 feet. A creature entering the aura or starting its turn in the aura must succeed at a DC 30 Fortitude save or become sickened 1 (plus slowed 1 for as long as it’s sickened on a critical failure). While within the aura, affected creatures take a –2 circumstance penalty to saves against disease and to recover from the sickened condition. A creature that succeeds at its save is temporarily immune for 1 minute.
+
+    **Trample** [three-actions] Medium or smaller, hoof, DC 32

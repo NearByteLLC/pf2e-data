@@ -1,0 +1,23 @@
+# Impossible Magic p. 179. Carried for spell lists, builds, and its stat-block text: the cast reports `shielding-strike`
+# to the host, which runs the spell.
+id: shielding-strike
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- focus
+- magus
+cast:
+  variants:
+  - actions: 1
+effects:
+- kind: reportInformation
+  topic: shielding-strike
+presentation:
+  name: Shielding Strike
+  slug: shielding-strike
+  description: |-
+    As you attack a foe, warding magic transforms your momentum into action and lifts your shield. You can either Raise your Shield if you’re wielding one or cast *shield* if you have the spell. Then, make a melee Strike.

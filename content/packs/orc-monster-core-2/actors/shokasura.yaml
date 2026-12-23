@@ -1,0 +1,117 @@
+# generated
+# Monster Core 2 p. 42. Printed statistics; what no member carries is in the description as the printed line.
+id: shokasura
+level: 1
+size: small
+traits:
+- asura
+- spirit
+- unholy
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 8
+  armorClass: 16
+  fortitude: 4
+  reflex: 9
+  will: 7
+  acrobatics: 7
+  deception: 9
+  performance: 7
+  religion: 7
+  stealth: 7
+speedFeet: 25
+speeds:
+  climb: 15
+maximumHitPoints: 22
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+immunities:
+- effectTrait: curse
+weaknesses:
+- trait: holy
+  value: 2
+strikes:
+- key: claw
+  attackModifier: 9
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  extraDamage:
+  - damageType: spirit
+    damage:
+      flat: 1
+- key: thorn
+  attackModifier: 9
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  riders:
+  - shokasura-grieving-venom
+  extraDamage:
+  - damageType: spirit
+    damage:
+      flat: 1
+grants:
+- kind: action
+  value: shokasura-change-shape
+- kind: action
+  value: shokasura-grieving-venom
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: stupefy
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: veil-of-privacy
+    rank: 3
+    uses: constant
+presentation:
+  name: Shokasura
+  slug: shokasura
+  description: |-
+    **Languages** telepathy (touch)
+
+    **Divine Innate Spells** *veil of privacy* (self only)

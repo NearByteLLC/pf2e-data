@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 86. Urveth: exposes a creature its Strike damages.
+id: urveth-urveth-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: urveth-urveth-venom
+effects:
+- kind: applyAffliction
+  affliction: urveth-urveth-venom-affliction
+  recipient: target
+presentation:
+  name: Urveth Venom
+  slug: urveth-urveth-venom-exposure

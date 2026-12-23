@@ -1,0 +1,76 @@
+# generated
+# Monster Core 2 p. 155. Printed statistics; what no member carries is in the description as the printed line.
+id: festrog
+level: 1
+traits:
+- undead
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 15
+  fortitude: 7
+  reflex: 7
+  will: 6
+  acrobatics: 5
+  athletics: 6
+  stealth: 7
+  survival: 5
+speedFeet: 30
+maximumHitPoints: 25
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+- condition: unconscious
+strikes:
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+- key: claw
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: festrog-diseased-pustules
+- kind: action
+  value: festrog-feast
+- kind: action
+  value: festrog-on-all-fours
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Festrog
+  slug: festrog

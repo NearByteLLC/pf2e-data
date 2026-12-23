@@ -1,0 +1,29 @@
+# Impossible Magic p. 155. Carried for spell lists, builds, and its stat-block text: the cast reports `overload-
+# connection` to the host, which runs the spell.
+id: overload-connection
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: overload-connection
+presentation:
+  name: Overload Connection
+  slug: overload-connection
+  description: |-
+    **Targets** your familiar; **Duration** sustained up to 1 minute
+
+    Typically, the connection between a familiar and its master carries subtle mental magic only felt between the two. Some casters learn to empower this magic, blasting scrambled lines of their mental conversations to any target between them. When you Cast this Spell and the first time you Sustain this spell on subsequent turns, this magical connection flares in a line between you and your familiar, dealing 3d8 mental damage to all creatures in the line, with a basic Reflex save.
+
+    **Heightened (+1)** The damage increases by 1d8.

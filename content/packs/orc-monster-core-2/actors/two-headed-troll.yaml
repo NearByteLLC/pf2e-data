@@ -1,0 +1,101 @@
+# generated
+# Monster Core 2 p. 330. Printed statistics; what no member carries is in the description as the printed line.
+id: two-headed-troll
+level: 8
+size: large
+traits:
+- uncommon
+- giant
+- humanoid
+- troll
+- wood
+attributes:
+  strength: 6
+  dexterity: 1
+  constitution: 6
+  intelligence: -2
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 16
+  armorClass: 24
+  fortitude: 19
+  reflex: 15
+  will: 14
+  athletics: 18
+  intimidation: 17
+speedFeet: 30
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: giant-language
+startingItems:
+- key: club
+  definition:
+    packId: orc-player-core
+    id: club
+  placement:
+    kind: stowed
+weaknesses:
+- type: electricity
+  value: 10
+- type: fire
+  value: 10
+regeneration:
+  amount: 20
+  deactivatedBy:
+  - electricity
+  - fire
+strikes:
+- key: jaws
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 8
+- key: claw
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+- key: club
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+- key: club-ranged
+  attackModifier: 13
+  rangeIncrementFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: ice-troll-easily-misled
+- kind: feature
+  value: two-headed-troll-independent-brains
+- kind: feature
+  value: two-headed-troll-head-regrowth
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: two-headed-troll-collaborative-chomp
+presentation:
+  name: Two-headed Troll
+  slug: two-headed-troll

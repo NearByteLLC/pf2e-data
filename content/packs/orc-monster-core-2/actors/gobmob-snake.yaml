@@ -1,0 +1,72 @@
+# generated
+# Monster Core 2 p. 168. Printed statistics; what no member carries is in the description as the printed line.
+id: gobmob-snake
+level: 4
+traits:
+- uncommon
+- aberration
+- goblin
+- mutant
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 2
+  intelligence: -2
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 12
+  reflex: 13
+  will: 8
+  acrobatics: 12
+  athletics: 10
+  intimidation: 9
+  stealth: 12
+  survival: 8
+speedFeet: 25
+speeds:
+  burrow: 5
+  swim: 20
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+strikes:
+- key: fangs
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: goblin-snake-snake-empathy
+- kind: feature
+  value: gobmob-snake-incessant-yammering
+- kind: feature
+  value: gobmob-snake-infighting
+- kind: action
+  value: goblin-snake-coiled-strike
+- kind: action
+  value: goblin-snake-coil
+- kind: action
+  value: gobmob-snake-goblin-breath
+presentation:
+  name: Gobmob Snake
+  slug: gobmob-snake
+  description: |-
+    **Languages** snake empathy

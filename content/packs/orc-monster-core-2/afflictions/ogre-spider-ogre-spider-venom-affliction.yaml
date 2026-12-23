@@ -1,0 +1,87 @@
+# generated
+# Monster Core 2 p. 302. Ogre Spider.
+id: ogre-spider-ogre-spider-venom-affliction
+level: 5
+traits:
+- poison
+save: fortitude
+dc: 22
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Ogre Spider Venom
+  slug: ogre-spider-ogre-spider-venom-affliction

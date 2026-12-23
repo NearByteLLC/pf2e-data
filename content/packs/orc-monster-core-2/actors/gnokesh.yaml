@@ -1,0 +1,171 @@
+# generated
+# Monster Core 2 p. 36. Printed statistics; what no member carries is in the description as the printed line.
+id: gnokesh
+level: 5
+traits:
+- archon
+- celestial
+- holy
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 0
+  intelligence: 5
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 15
+  armorClass: 21
+  fortitude: 9
+  reflex: 12
+  will: 15
+  arcana: 12
+  diplomacy: 11
+  nature: 11
+  occultism: 12
+  religion: 13
+  society: 12
+speedFeet: 25
+speeds:
+  fly: 25
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+- settingSlot: underground-common-language
+- settingSlot: shadow-language
+- packId: orc-monster-core
+  id: utopian
+immunities:
+- effectTrait: fear
+weaknesses:
+- trait: unholy
+  value: 5
+strikes:
+- key: tome
+  attackModifier: 13
+  effectTraits:
+  - divine
+  - holy
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - finesse
+- key: light-ray
+  attackModifier: 13
+  effectTraits:
+  - divine
+  - fire
+  - holy
+  - light
+  - spirit
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: fire
+  damageModifier: 0
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: gnokesh-light-of-diligence
+- kind: action
+  value: gnokesh-archons-protection
+- kind: action
+  value: gnokesh-light-of-diligence-2
+- kind: action
+  value: gnokesh-alluring-knowledge
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 22
+  attack: 14
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: silence
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Gnokesh
+  slug: gnokesh
+  description: |-
+    **Languages** *truespeech*
+
+    **Skills** Lore (any one) +16

@@ -1,0 +1,130 @@
+# generated
+# Monster Core 2 p. 309. Printed statistics; what no member carries is in the description as the printed line.
+id: sumbreiva
+level: 16
+size: large
+traits:
+- humanoid
+- unholy
+- void
+attributes:
+  strength: 8
+  dexterity: 9
+  constitution: 3
+  intelligence: 6
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 29
+  armorClass: 39
+  fortitude: 25
+  reflex: 33
+  will: 27
+  athletics: 28
+  intimidation: 30
+  stealth: 35
+  survival: 29
+speedFeet: 50
+maximumHitPoints: 290
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+- condition: drained
+voidHealing: true
+strikes:
+- key: sumbreiva-huntblade
+  attackModifier: 33
+  effectTraits:
+  - death
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+  riders:
+  - sumbreiva-huntblade-brutality
+- key: shadow-whip
+  attackModifier: 33
+  effectTraits:
+  - death
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - agile
+  - disarm
+  - finesse
+  - magical
+  - trip
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: sumbreiva-huntblade-ranged
+  attackModifier: 33
+  effectTraits:
+  - death
+  rangeIncrementFeet: 30
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+  riders:
+  - sumbreiva-huntblade-brutality
+grants:
+- kind: action
+  value: sumbreiva-hunters-triumph
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: sumbreiva-claim-trophy
+- kind: action
+  value: sumbreiva-huntblade-brutality
+- kind: action
+  value: sumbreiva-whip-drain
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 36
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 4
+    uses: 1
+presentation:
+  name: Sumbreiva
+  slug: sumbreiva

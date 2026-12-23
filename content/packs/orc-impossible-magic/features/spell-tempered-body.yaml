@@ -1,0 +1,26 @@
+# Impossible Magic p. 16. The proficiency increase is the class’s own row. A success on a Fortitude save becomes a
+# critical success.
+id: spell-tempered-body
+level: 15
+traits:
+- magus
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - fortitude
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Spell-Tempered Body
+  slug: spell-tempered-body
+  description: |-
+    The mighty spells flowing through your body have bolstered you physically. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.

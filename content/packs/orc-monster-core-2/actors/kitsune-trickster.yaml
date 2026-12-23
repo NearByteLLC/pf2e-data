@@ -1,0 +1,125 @@
+# generated
+# Monster Core 2 p. 210. Printed statistics; what no member carries is in the description as the printed line.
+id: kitsune-trickster
+level: 2
+traits:
+- humanoid
+- kitsune
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 0
+  intelligence: 0
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 10
+  armorClass: 18
+  fortitude: 6
+  reflex: 10
+  will: 8
+  acrobatics: 8
+  deception: 10
+  diplomacy: 8
+  nature: 6
+  performance: 8
+  thievery: 8
+speedFeet: 25
+maximumHitPoints: 25
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - finesse
+- key: dagger
+  weapon: dagger
+  attackModifier: 10
+  damageModifier: 2
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 10
+  damageModifier: 2
+- key: foxfire
+  attackModifier: 12
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 4
+  damageType: fire
+  damageModifier: 2
+  traits:
+  - magical
+grants:
+- kind: action
+  value: kitsune-trickster-change-shape
+spellcasting:
+- key: primal-spontaneous
+  tradition: primal
+  type: spontaneous
+  dc: 18
+  attack: 10
+  cantripRank: 1
+  slots:
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fleet-step
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-body
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+presentation:
+  name: Kitsune Trickster
+  slug: kitsune-trickster
+  description: |-
+    **Items** flute
+
+    **Ranged** [one-action] foxfire +12 (fire, magical, range 20 feet), **Damage** 1d4+2 fire

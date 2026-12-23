@@ -1,0 +1,32 @@
+# generated
+# Monster Core 2 p. 134. Young Whisper Dragon: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: young-whisper-dragon-cogitation-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- mental
+- occult
+area:
+  kind: cone
+  sizeFeet: 30
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: will
+  dc: 25
+  basic: true
+  damage:
+  - damageType: mental
+    damage:
+      count: 6
+      sides: 6
+presentation:
+  name: Cogitation Breath
+  slug: young-whisper-dragon-cogitation-breath
+  description: |-
+    The dragon unleashes a befuddling miasma, dealing 6d6 mental damage in a 30-foot cone (DC 25 basic Will save). A creature that fails its save is stupefied 1 (stupefied 2 on a critical failure) for 1 minute. The dragon can’t use Cogitation Breath again for 1d4 rounds.

@@ -1,0 +1,172 @@
+# generated
+# Monster Core 2 p. 247. Printed statistics; what no member carries is in the description as the printed line.
+id: owb-prophet
+level: 13
+size: large
+traits:
+- rare
+- shadow
+- unholy
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 8
+  intelligence: 4
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 24
+  armorClass: 34
+  fortitude: 25
+  reflex: 23
+  will: 24
+  acrobatics: 25
+  deception: 26
+  diplomacy: 24
+  occultism: 23
+  religion: 25
+  stealth: 25
+speedFeet: 5
+speeds:
+  fly: 40
+maximumHitPoints: 225
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-monster-core
+  id: caligni-language
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+speaks: false
+immunities:
+- cold
+resistances:
+- type: mental
+  value: 10
+strikes:
+- key: claw
+  attackModifier: 27
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 11
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - agile
+  - magical
+- key: burning-cold
+  attackModifier: 25
+  rangeIncrementFeet: 120
+  damage:
+    count: 4
+    sides: 8
+  damageType: cold
+  damageModifier: 0
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 8
+    persistent: true
+  traits:
+  - magical
+  riders:
+  - owb-prophet-clutching-cold
+grants:
+- kind: feature
+  value: owb-prophet-forsaken-patron
+- kind: feature
+  value: light-blindness
+- kind: action
+  value: owb-prophet-burning-cold-fusillade
+- kind: action
+  value: owb-prophet-clutching-cold
+- kind: action
+  value: owb-prophet-curse-of-darkness
+- kind: feature
+  value: owb-prophet-shadows-swiftness
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 33
+  attack: 25
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 7
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: umbral-journey
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Owb Prophet
+  slug: owb-prophet
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    **Ranged** [one-action] burning cold +25 (magical, range 120 feet), **Damage** 4d8 cold plus 2d8 persistent cold and clutching cold
+
+    **Occult Innate Spells** *interplanar teleport* (to or from {{slot:shadowPlane}} only); *umbral journey* (see shadow’s swiftness)

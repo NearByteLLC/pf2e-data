@@ -1,0 +1,24 @@
+# generated
+# Monster Core 2 p. 32. Animated Furnace: the area, the damage, the basic save are declared.
+id: animated-furnace-fan-the-flames
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: cone
+  sizeFeet: 30
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 28
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 5
+      sides: 6
+presentation:
+  name: Fan the Flames
+  slug: animated-furnace-fan-the-flames
+  description: |-
+    The animated furnace opens its door and fans its flames in a 30-foot cone that deals 5d6 fire damage (DC 28 basic Reflex save).

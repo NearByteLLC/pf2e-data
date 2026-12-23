@@ -1,0 +1,48 @@
+# generated
+# Impossible Magic p. 209. A weapon, level 15; made from khopesh, with the base item's profile and its runes
+# (weapon-potency-2, greater-striking, keen).
+# Not declared: the effects its text describes, which are carried as text.
+id: mirrorblade
+category: weapon
+level: 15
+price:
+  gold: 6500
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-2
+  - greater-striking
+  - keen
+traits:
+- trip
+labels:
+- uncommon
+- magical
+undeclaredActivations: 2
+presentation:
+  name: Mirrorblade
+  slug: mirrorblade
+  description: |-
+    This *+2 greater striking keen khopesh* is crafted from a nearly flawless reflective material, making its surfaces glimmer with a mesmerizing shine.
+
+    **Activate—Mirage Guard** [one-action] (concentrate, manipulate)
+
+    **Frequency** once per day; **Effect** You wave the *mirrorblade* around your head to create illusory distortions around you, making it difficult for opponents to judge your true position. For the next 10 minutes, you aren’t off-guard to melee attacks from creatures flanking you.
+
+    **Activate—Scryshield** [two-actions] (concentrate) **Frequency** once per day; **Effect** The *mirrorblade*’s reflective surface dulls, and you and all your possessions are surrounded by a shimmering field that makes you invisible to scrying magic for 1 hour. In addition, you also learn about any scrying effects within a 30-foot emanation (as *detect scrying*). If you sheathe, drop, or attack with the *mirrorblade*, this effect ends early.

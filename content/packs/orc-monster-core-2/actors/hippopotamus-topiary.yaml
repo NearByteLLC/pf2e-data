@@ -1,0 +1,86 @@
+# generated
+# Monster Core 2 p. 215. Printed statistics; what no member carries is in the description as the printed line.
+id: hippopotamus-topiary
+level: 11
+size: huge
+traits:
+- plant
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 4
+  intelligence: -2
+  wisdom: 0
+  charisma: 3
+statistics:
+  perception: 20
+  armorClass: 30
+  fortitude: 24
+  reflex: 21
+  will: 18
+  athletics: 23
+  nature: 21
+  stealth: 23
+speedFeet: 25
+speeds:
+  swim: 30
+maximumHitPoints: 220
+senses:
+- kind: branchlocation
+  channel: other
+  acuity: precise
+  rangeFeet: 30
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: wood-elemental-language
+immunities:
+- bleed
+weaknesses:
+- type: fire
+  value: 14
+strikes:
+- key: jaws
+  attackModifier: 22
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 15
+  riders:
+  - packId: orc-monster-core
+    id: grab
+  - hippopotamus-topiary-swamp-fever
+- key: hoof
+  attackModifier: 22
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 15
+grants:
+- kind: feature
+  value: hippopotamus-topiary-branchlocation
+- kind: feature
+  value: hippopotamus-topiary-absorb-water
+- kind: action
+  value: hippopotamus-topiary-jaw-crush
+- kind: action
+  value: hippopotamus-topiary-pruning
+- kind: action
+  value: hippopotamus-topiary-swamp-fever
+- kind: feature
+  value: hound-topiary-walk-through-plants
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Hippopotamus Topiary
+  slug: hippopotamus-topiary
+  description: |-
+    **Languages** can’t speak any language
+speaks: false

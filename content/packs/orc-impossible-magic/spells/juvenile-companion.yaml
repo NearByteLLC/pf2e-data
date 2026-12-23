@@ -1,0 +1,30 @@
+# Impossible Magic p. 150. Carried for spell lists, builds, and its stat-block text: the cast reports `juvenile-
+# companion` to the host, which runs the spell.
+id: juvenile-companion
+rank: 1
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+- polymorph
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: juvenile-companion
+presentation:
+  name: Juvenile Companion
+  slug: juvenile-companion
+  description: |-
+    **Range** touch; **Targets** your companion
+
+    You transform your companion into its juvenile form, such as a cub, foal, kitten, puppy, or piglet, making the target appear small and harmless. It becomes Tiny (if it was larger), and its reach is reduced to 0 feet. All its Speeds are halved (to a minimum Speed of 5 feet), and it gains weakness 5 to physical damage. In all other ways, its abilities and statistics are unchanged.
+
+    If your companion uses a hostile action, *juvenile companion* ends. This spell has no effect on a companion that doesn’t have a juvenile form.
+
+    **Heightened (2nd)** The duration increases to 1 hour.

@@ -1,0 +1,169 @@
+# generated
+# Monster Core 2 p. 100. Printed statistics; what no member carries is in the description as the printed line.
+id: ferrugon
+level: 12
+traits:
+- devil
+- fiend
+- unholy
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 6
+  intelligence: 4
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 22
+  armorClass: 33
+  fortitude: 24
+  reflex: 20
+  will: 21
+  athletics: 25
+  crafting: 22
+  deception: 21
+  intimidation: 23
+  religion: 22
+  stealth: 23
+  thievery: 25
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 190
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: metal-elemental-language
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - silver
+- type: piercing
+  value: 10
+  except:
+  - silver
+- type: slashing
+  value: 10
+  except:
+  - silver
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: horn
+  attackModifier: 25
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - magical
+  - shove
+  material: cold-iron
+- key: claw
+  attackModifier: 25
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 4
+  damageType: slashing
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+  riders:
+  - ferrugon-ferrugon-tetanus
+  material: cold-iron
+- key: iron-feather
+  attackModifier: 23
+  rangeIncrementFeet: 40
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 4
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - magical
+  riders:
+  - ferrugon-ferrugon-tetanus
+  material: cold-iron
+grants:
+- kind: feature
+  value: ferrugon-metallic
+- kind: action
+  value: ferrugon-vainglorious-whispers
+- kind: action
+  value: ferrugon-ferrugon-tetanus
+- kind: feature
+  value: ferrugon-sunder-objects
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 32
+  attack: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: petrify
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: creation
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-stone
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+presentation:
+  name: Ferrugon
+  slug: ferrugon
+  description: |-
+    **Divine Innate Spells** *petrify* (target is transformed into rusty iron, not stone); *wall of stone* (wall is made of rusty iron, not stone)
+
+    **Rituals** DC 32; diabolic pact

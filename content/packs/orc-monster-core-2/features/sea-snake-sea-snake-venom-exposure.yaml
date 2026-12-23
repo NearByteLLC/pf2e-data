@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 294. Sea Snake: exposes a creature its Strike damages.
+id: sea-snake-sea-snake-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: sea-snake-sea-snake-venom
+effects:
+- kind: applyAffliction
+  affliction: sea-snake-sea-snake-venom-affliction
+  recipient: target
+presentation:
+  name: Sea Snake Venom
+  slug: sea-snake-sea-snake-venom-exposure

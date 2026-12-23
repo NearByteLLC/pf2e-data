@@ -1,0 +1,95 @@
+# generated
+# Monster Core 2 p. 105. Printed statistics; what no member carries is in the description as the printed line.
+id: dig-widget
+level: 5
+size: small
+traits:
+- construct
+- mindless
+living: false
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 1
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 9
+  armorClass: 22
+  fortitude: 10
+  reflex: 14
+  will: 7
+  acrobatics: 12
+  athletics: 9
+  stealth: 14
+  thievery: 15
+speedFeet: 30
+speeds:
+  burrow: 15
+maximumHitPoints: 65
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: drill
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - fatal: d10
+  - finesse
+- key: corkscrew
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - finesse
+grants:
+- kind: feature
+  value: dig-widget-infiltration-tools
+- kind: feature
+  value: dig-widget-mechanical-vulnerability
+- kind: action
+  value: dig-widget-fastening-leap
+- kind: feature
+  value: sneak-attack-1d6
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Dig-widget
+  slug: dig-widget
+  description: |-
+    **Skills** Athletics +9 (+12 to Leap or Climb)

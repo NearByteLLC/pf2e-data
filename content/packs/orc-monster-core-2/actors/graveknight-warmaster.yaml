@@ -1,0 +1,155 @@
+# generated
+# Monster Core 2 p. 172. Printed statistics; what no member carries is in the description as the printed line.
+id: graveknight-warmaster
+level: 14
+traits:
+- uncommon
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 5
+  intelligence: 3
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 26
+  armorClass: 37
+  fortitude: 27
+  reflex: 24
+  will: 24
+  athletics: 28
+  deception: 26
+  intimidation: 28
+  religion: 24
+  society: 25
+  lore:
+  - subject: Warfare
+    value: 27
+speedFeet: 25
+maximumHitPoints: 255
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: heavy-crossbow
+  definition:
+    packId: orc-player-core
+    id: heavy-crossbow
+  placement:
+    kind: stowed
+- key: war-flail
+  definition:
+    packId: orc-player-core
+    id: war-flail
+  placement:
+    kind: stowed
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- electricity
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: war-flail
+  attackModifier: 29
+  effectTraits:
+  - electricity
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 14
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - disarm
+  - magical
+  - sweep
+  - trip
+- key: fist
+  attackModifier: 29
+  effectTraits:
+  - electricity
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 14
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+- key: heavy-crossbow
+  attackModifier: 25
+  effectTraits:
+  - electricity
+  rangeIncrementFeet: 120
+  reload: 2
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: graveknight-warmaster-hungry-armor
+- kind: feature
+  value: graveknight-warmaster-sacrilegious-aura
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: graveknight-warmaster-devastating-blast
+- kind: action
+  value: graveknight-warmaster-exemplar-of-violence
+- kind: feature
+  value: graveknight-warmaster-graveknights-curse
+- kind: action
+  value: graveknight-warmaster-phantom-mount
+- kind: feature
+  value: graveknight-warmaster-ruinous-weapons
+- kind: feature
+  value: graveknight-warmaster-weapon-master
+presentation:
+  name: Graveknight Warmaster
+  slug: graveknight-warmaster
+  description: |-
+    **Items** +1 resilient full plate
+
+    **HP** rejuvenation

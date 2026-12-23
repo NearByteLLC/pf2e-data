@@ -1,0 +1,154 @@
+# generated
+# Monster Core 2 p. 220. Printed statistics; what no member carries is in the description as the printed line.
+id: marrmora
+level: 15
+traits:
+- fey
+- fire
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 8
+  intelligence: 4
+  wisdom: 6
+  charisma: 8
+statistics:
+  perception: 27
+  armorClass: 37
+  fortitude: 29
+  reflex: 25
+  will: 27
+  acrobatics: 25
+  athletics: 25
+  deception: 30
+  intimidation: 30
+  nature: 30
+  stealth: 27
+  survival: 27
+speedFeet: 30
+speeds:
+  fly: 30
+maximumHitPoints: 280
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - slashing
+- type: piercing
+  value: 10
+  except:
+  - slashing
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: claw
+  attackModifier: 29
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 14
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 3
+      sides: 6
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+- key: flame-jet
+  attackModifier: 29
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 40
+  damage:
+    count: 6
+    sides: 6
+  damageType: fire
+  damageModifier: 0
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+    persistent: true
+grants:
+- kind: feature
+  value: marrmora-fascination-of-flame
+- kind: action
+  value: marrmora-absorb-flame
+- kind: action
+  value: marrmora-igniting-assault
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 36
+  attack: 28
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blazing-bolt
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: elemental-form
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: volcanic-eruption
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-fire
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fire-shield
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: one-with-plants
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+presentation:
+  name: Marrmora
+  slug: marrmora
+  description: |-
+    **Primal Innate Spells** *elemental form* (fire elemental only); *one with plants* (appears as a burnt, dead tree)

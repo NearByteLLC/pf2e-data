@@ -1,0 +1,79 @@
+# generated
+# Monster Core 2 p. 307. Printed statistics; what no member carries is in the description as the printed line.
+id: strix-aerialist
+level: 9
+traits:
+- uncommon
+- humanoid
+- strix
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 2
+  intelligence: 1
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 19
+  armorClass: 28
+  fortitude: 18
+  reflex: 21
+  will: 15
+  acrobatics: 22
+  athletics: 20
+  deception: 18
+  performance: 20
+  society: 16
+  stealth: 20
+  thievery: 18
+speedFeet: 25
+speeds:
+  fly: 30
+maximumHitPoints: 120
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- strix-language
+strikes:
+- key: dagger
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+- key: dagger-ranged
+  attackModifier: 21
+  rangeIncrementFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - agile
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: strix-aerialist-aerial-feint
+- kind: action
+  value: strix-aerialist-dive-bomb
+- kind: feature
+  value: sneak-attack-2d6
+presentation:
+  name: Strix Aerialist
+  slug: strix-aerialist
+  description: |-
+    **Items** +1 striking dagger (2), +1 leather armor

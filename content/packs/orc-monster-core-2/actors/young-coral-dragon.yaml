@@ -1,0 +1,116 @@
+# generated
+# Monster Core 2 p. 120. Printed statistics; what no member carries is in the description as the printed line.
+id: young-coral-dragon
+level: 8
+size: large
+traits:
+- amphibious
+- dragon
+- primal
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 4
+  intelligence: 2
+  wisdom: 2
+  charisma: 6
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 18
+  reflex: 14
+  will: 15
+  acrobatics: 14
+  athletics: 16
+  diplomacy: 18
+  intimidation: 18
+  nature: 16
+  society: 14
+  stealth: 16
+  survival: 16
+speedFeet: 30
+speeds:
+  fly: 40
+  swim: 80
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: water-elemental-language
+immunities:
+- condition: dazzled
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 18
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: feature
+  value: young-coral-dragon-reef-bond
+- kind: action
+  value: young-coral-dragon-biomineralize
+- kind: action
+  value: young-coral-dragon-draconic-frenzy
+- kind: feature
+  value: young-coral-dragon-draconic-momentum
+- kind: action
+  value: young-coral-dragon-hydraulic-breath
+- kind: action
+  value: young-coral-dragon-reef-meld
+- kind: feature
+  value: saves-vs-primal-status-2
+- kind: action
+  value: grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+presentation:
+  name: Young Coral Dragon
+  slug: young-coral-dragon
+  description: |-
+    **Skills** Athletics +16 (+20 to Swim)
+
+    **Skills** Stealth +16 (+20 in coral reefs)

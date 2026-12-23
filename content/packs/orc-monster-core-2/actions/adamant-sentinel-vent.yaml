@@ -1,0 +1,31 @@
+# generated
+# Monster Core 2 p. 8. Adamant Sentinel: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: adamant-sentinel-vent
+cost:
+  kind: actions
+  amount: 1
+traits:
+- fire
+area:
+  kind: cone
+  sizeFeet: 30
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 6
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 40
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 15
+      sides: 6
+presentation:
+  name: Vent
+  slug: adamant-sentinel-vent
+  description: |-
+    The sentinel vents a 30-foot cone of superheated steam from its internal forge. This deals 15d6 fire damage to all creatures in the cone (DC 40 basic Reflex). The sentinel can’t use Vent again for 1d6 rounds.

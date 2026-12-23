@@ -1,0 +1,83 @@
+# generated
+# Monster Core 2 p. 99. Printed statistics; what no member carries is in the description as the printed line.
+id: hellbound-attorney
+level: 4
+traits:
+- uncommon
+- devil
+- fiend
+- human
+- humanoid
+- unholy
+attributes:
+  strength: 1
+  dexterity: 2
+  constitution: 0
+  intelligence: 4
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 11
+  armorClass: 20
+  fortitude: 9
+  reflex: 12
+  will: 13
+  acrobatics: 10
+  deception: 11
+  diplomacy: 11
+  intimidation: 11
+  society: 12
+  lore:
+  - subject: Legal
+    value: 14
+speedFeet: 20
+maximumHitPoints: 60
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+resistances:
+- type: fire
+  value: 4
+weaknesses:
+- trait: holy
+  value: 2
+strikes:
+- key: elegant-cane
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - shove
+grants:
+- kind: action
+  value: hellbound-attorney-abrogation-of-consequences
+- kind: action
+  value: hellbound-attorney-opening-statement
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 21
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: breathe-fire
+    rank: 1
+    uses: 1
+presentation:
+  name: Hellbound Attorney
+  slug: hellbound-attorney
+  description: |-
+    **Skills** Diplomacy +11 (+13 to Make an Impression)
+
+    **Items** elegant cane (as mace), legal ledgers

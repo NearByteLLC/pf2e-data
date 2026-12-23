@@ -1,0 +1,148 @@
+# generated
+# Monster Core 2 p. 159. Printed statistics; what no member carries is in the description as the printed line.
+id: garuda
+level: 9
+traits:
+- celestial
+- holy
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 4
+  intelligence: 2
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 20
+  armorClass: 27
+  fortitude: 20
+  reflex: 19
+  will: 16
+  acrobatics: 19
+  athletics: 21
+  diplomacy: 19
+  intimidation: 17
+  religion: 19
+speedFeet: 25
+speeds:
+  fly: 60
+maximumHitPoints: 160
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: subcontinent-language
+weaknesses:
+- trait: unholy
+  value: 10
+strikes:
+- key: beak
+  attackModifier: 21
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: talon
+  attackModifier: 21
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: sun-beam
+  attackModifier: 19
+  effectTraits:
+  - fire
+  - holy
+  rangeIncrementFeet: 100
+  damage:
+    count: 2
+    sides: 10
+  damageType: fire
+  damageModifier: 0
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: garuda-speaker-of-the-skies
+- kind: feature
+  value: garuda-vehicle-of-the-gods
+- kind: action
+  value: garuda-celestial-meteor
+- kind: feature
+  value: garuda-divine-grasp
+- kind: action
+  value: garuda-raise-by-the-sun
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 25
+  attack: 18
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blazing-bolt
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 1
+presentation:
+  name: Garuda
+  slug: garuda
+  description: |-
+    **Languages** two others, speaker of the skies
+
+    **Resistances** 10
+
+    **Ranged** [one-action] sun beam +19 (fire, magical, holy, range 100 feet), **Damage** 2d10 fire plus 2d6 spirit

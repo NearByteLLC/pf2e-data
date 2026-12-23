@@ -1,0 +1,64 @@
+# generated
+# Monster Core 2 p. 149. Printed statistics; what no member carries is in the description as the printed line.
+id: striding-fire
+level: 6
+traits:
+- elemental
+- fire
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 3
+  intelligence: 0
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 11
+  reflex: 17
+  will: 14
+  acrobatics: 15
+  athletics: 12
+speedFeet: 50
+maximumHitPoints: 115
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: fire-elemental-language
+immunities:
+- bleed
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 10
+strikes:
+- key: fist
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 5
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: striding-fire-smoke-vision
+- kind: action
+  value: striding-fire-burning-rush
+presentation:
+  name: Striding Fire
+  slug: striding-fire

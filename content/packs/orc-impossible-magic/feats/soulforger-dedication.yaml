@@ -1,0 +1,122 @@
+# Impossible Magic p. 98. Grants Manifest Soulforged Armament, the rules of the armament and of its curse, and the
+# chosen essence power. Not declared: the prerequisite Wis +2 or ability to cast divine spells; the armament itself, and
+# which kinds of armament a power applies to.
+id: soulforger-dedication
+level: 2
+traits:
+- uncommon
+- archetype
+- dedication
+choices:
+- name: soulforgedEssence
+  kind: option
+  count: 1
+  options:
+  - adaptable-persona-essence-power
+  - bounding-spirit-essence-power
+  - deep-seated-fear-essence-power
+  - determined-toughness-essence-power
+  - harmful-malice-essence-power
+  - healing-grace-essence-power
+  - heroic-heart-essence-power
+  - magical-resilience-essence-power
+  - planar-bond-essence-power
+  - planar-pain-essence-power
+  - pull-of-stasis-essence-power
+  - reflecting-spirit-essence-power
+  - resolute-defiance-essence-power
+grants:
+- kind: action
+  value: manifest-soulforged-armament
+- kind: feature
+  value: soulforged-armament
+- kind: feature
+  value: soulforged-corruption
+- kind: feature
+  value: adaptable-persona-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: adaptable-persona-essence-power
+- kind: feature
+  value: bounding-spirit-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: bounding-spirit-essence-power
+- kind: feature
+  value: deep-seated-fear-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: deep-seated-fear-essence-power
+- kind: feature
+  value: determined-toughness-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: determined-toughness-essence-power
+- kind: feature
+  value: harmful-malice-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: harmful-malice-essence-power
+- kind: feature
+  value: healing-grace-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: healing-grace-essence-power
+- kind: feature
+  value: heroic-heart-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: heroic-heart-essence-power
+- kind: feature
+  value: magical-resilience-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: magical-resilience-essence-power
+- kind: feature
+  value: planar-bond-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: planar-bond-essence-power
+- kind: feature
+  value: planar-pain-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: planar-pain-essence-power
+- kind: feature
+  value: pull-of-stasis-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: pull-of-stasis-essence-power
+- kind: feature
+  value: reflecting-spirit-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: reflecting-spirit-essence-power
+- kind: feature
+  value: resolute-defiance-essence-power
+  when:
+    kind: choice
+    name: soulforgedEssence
+    is: resolute-defiance-essence-power
+category: archetype
+presentation:
+  name: Soulforger Dedication
+  slug: soulforger-dedication
+  description: |-
+    You can manifest the power of your spirit in combat to realize your motivations. You bind a suit of armor, shield, or weapon as a soulforged armament. Choose a motivation or cause known as a soul path that ties you to your soulforged armament; acting against or ignoring your soul path is anathema to you and could lead you to be afflicted with a curse called *soulforged corruption*. Choose one essence power for the armament (see below). Changing an essence power requires 1 week of retraining, and you can’t retrain them while you have *soulforged corruption*.
+
+    You can Manifest Soulforged Armament to summon your soulforged armaments in combat.
+
+    **Manifest Soulforged Armament** [one-action] (concentrate, divine, extradimensional) **Requirements** If summoning a soulforged weapon or shield, you have the hands free to wield it; if summoning soulforged armor, you aren’t wearing any armor; **Effect** You immediately wield or wear the soulforged armament bound to you. The soulforged armament remains manifested until you Dismiss this effect. Once per day when you use this ability, you can manifest the armament’s essence form. You gain the armament’s essence power until it’s Dismissed. After 1 minute, the essence form armament is automatically Dismissed.

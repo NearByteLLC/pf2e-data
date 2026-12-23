@@ -1,0 +1,28 @@
+# Impossible Magic p. 137. Carried for spell lists, builds, and its stat-block text: the cast reports `far-reach` to the
+# host, which runs the spell.
+id: far-reach
+rank: 3
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+- teleportation
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 120
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: far-reach
+presentation:
+  name: Far Reach
+  slug: far-reach
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You conjure two tiny portals in midair: one in your own space and another in any unoccupied space within range that you can see. As long as you occupy the space of a portal, you can see, hear, and reach through the portal in your space to Interact with creatures, objects, or the environment as if you were in the space of the other portal. Only you can use and benefit from these portals, although friendly creatures might be able to hand you items or otherwise Interact with whatever extremities you extend through them. No creature, including you, can pass entirely through either portal, even one occupying an extradimensional container.

@@ -1,0 +1,107 @@
+# generated
+# Monster Core 2 p. 262. Printed statistics; what no member carries is in the description as the printed line.
+id: esobok
+level: 3
+traits:
+- monitor
+- psychopomp
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 4
+  intelligence: -3
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 12
+  armorClass: 18
+  fortitude: 11
+  reflex: 8
+  will: 8
+  acrobatics: 8
+  athletics: 8
+  intimidation: 9
+  religion: 4
+  stealth: 8
+  survival: 10
+speedFeet: 30
+maximumHitPoints: 55
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: death
+- effectTrait: disease
+resistances:
+- type: poison
+  value: 5
+- type: void
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+  - esobok-shepherds-touch
+- key: claw
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 3
+  traits:
+  - agile
+  - magical
+  riders:
+  - esobok-shepherds-touch
+grants:
+- kind: action
+  value: esobok-pounce
+- kind: action
+  value: esobok-shepherds-touch
+- kind: action
+  value: esobok-wrench-spirit
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 3
+presentation:
+  name: Esobok
+  slug: esobok
+  description: |-
+    **Divine Innate Spells** *invisibility* (self only)

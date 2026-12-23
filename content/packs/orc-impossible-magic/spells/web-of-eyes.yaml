@@ -1,0 +1,32 @@
+# Impossible Magic p. 172. Carried for spell lists, builds, and its stat-block text: the cast reports `web-of-eyes` to
+# the host, which runs the spell.
+id: web-of-eyes
+rank: 3
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+- scrying
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: web-of-eyes
+presentation:
+  name: Web of Eyes
+  slug: web-of-eyes
+  description: |-
+    **Targets** up to 5 willing creatures
+
+    You place an invisible scrying sensor on each target just above their eyes. Each sensor looks where that target looks, and all the targets can link their vision briefly to help notice things one target sees but the others might not. Each target can use an action, which has the concentrate trait, to share what they see with any number of other targets until the start of their next turn. Only one creature can share their vision at a time, so if another target takes this action, the effect ends for any target that was previously sharing their vision.
+
+    This improves how well the recipients can perceive anything the sharing creature is looking at. For instance, if a creature is undetected to a recipient but observed by the sharing creature, the creature becomes observed by the recipient as well. Typically, the creature is seen as a glowing outline superimposed on its position. This might allow the recipient to target a creature they couldn’t otherwise; however, cover and line of effect still might prevent or impede targeting and attacks. This can only improve the recipient’s vision, not reduce it; for example, if an enemy was undetected by the sharing creature and observed by a recipient, the recipient would still clearly observe the enemy. Once the vision sharing stops, the benefit ends.

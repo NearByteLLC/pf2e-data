@@ -1,0 +1,32 @@
+# Impossible Magic p. 133. Carried for spell lists, builds, and its stat-block text: the cast reports `doom-mark` to the
+# host, which runs the spell.
+id: doom-mark
+rank: 6
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- attack
+- concentrate
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: doom-mark
+presentation:
+  name: Doom Mark
+  slug: doom-mark
+  description: |-
+    You launch a dart of dark void energy that imprints itself on the target, connecting the fates of those marked. Whenever you Cast this Spell and the first time you Sustain this spell on subsequent turns, make a ranged spell attack against the AC of a creature within 60 feet. On a hit, you deal 6d8 void damage (or double damage on a critical hit) and place a mark on their body for the duration of the spell. A marked creature is enfeebled 1 and stupefied 1. When a marked creature is reduced to 0 Hit Points, all other marked creatures become off-guard and clumsy 1 for 1 round.
+
+    **Heightened (+1)** The damage increases by 1d8.

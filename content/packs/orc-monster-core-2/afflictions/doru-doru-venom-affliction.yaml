@@ -1,0 +1,54 @@
+# generated
+# Monster Core 2 p. 110. Doru.
+id: doru-doru-venom-affliction
+level: 1
+traits:
+- poison
+save: fortitude
+dc: 16
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: stupefied
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Doru Venom
+  slug: doru-doru-venom-affliction

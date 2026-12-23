@@ -1,0 +1,30 @@
+# Impossible Magic p. 139. Carried for spell lists, builds, and its stat-block text: the cast reports `floating-harness`
+# to the host, which runs the spell.
+id: floating-harness
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: floating-harness
+presentation:
+  name: Floating Harness
+  slug: floating-harness
+  description: |-
+    **Range** touch; **Targets** your companion, eidolon, or familiar
+
+    The target is supported by a magical harness that keeps it next to you wherever you may go. The target remains adjacent to you, regardless of your form of movement, even if they wouldn’t typically have that form of movement, such as flying, climbing, or swimming. The target can’t move to a space that isn’t adjacent to you while the spell is active. If forced movement causes either of you to no longer be adjacent to each other, the spell ends. You can Dismiss this spell.
+
+    **Heightened (4th)** The duration increases to 8 hours.

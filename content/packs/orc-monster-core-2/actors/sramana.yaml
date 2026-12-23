@@ -1,0 +1,228 @@
+# generated
+# Monster Core 2 p. 28. Printed statistics; what no member carries is in the description as the printed line.
+id: sramana
+level: 15
+traits:
+- angel
+- celestial
+- holy
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: 4
+  wisdom: 8
+  charisma: 5
+statistics:
+  perception: 29
+  armorClass: 36
+  fortitude: 26
+  reflex: 24
+  will: 28
+  acrobatics: 23
+  athletics: 29
+  diplomacy: 26
+  medicine: 27
+  religion: 29
+  lore:
+  - subject: Legal
+    value: 27
+speedFeet: 40
+speeds:
+  fly: 75
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: heedTheFettered
+  channel: other
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+startingItems:
+- key: 1-striking-handwraps-of-mighty-blows
+  definition:
+    packId: orc-gm-core
+    id: plus-1-striking-handwraps-of-mighty-blows
+  placement:
+    kind: worn
+    slot: gloves
+- key: expanded-healers-toolkit
+  definition:
+    packId: orc-player-core
+    id: expanded-healers-toolkit
+  placement:
+    kind: stowed
+immunities:
+- condition: confused
+- effectTrait: fear
+resistances:
+- type: mental
+  value: 15
+weaknesses:
+- trait: unholy
+  value: 15
+strikes:
+- key: khakkara
+  attackModifier: 31
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 14
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - shove
+  - two-hand: d10
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 30
+  effectTraits:
+  - holy
+  damageCategory: nonlethal
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 14
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - unarmed
+grants:
+- kind: feature
+  value: sramana-heed-the-fettered
+- kind: feature
+  value: sramana-soul-rescuing-vow
+- kind: feature
+  value: sramana-aura-of-renunciation
+- kind: action
+  value: sramana-shelter-the-suffering
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 37
+  attack: 29
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-inspiration
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: moment-of-renewal
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: pinpoint
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-decree
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: planar-seal
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Sramana
+  slug: sramana
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** +2 striking khakkara
+
+    **Divine Innate Spells** *interplanar teleport* (see soul-rescuing vow)
+
+    **Rituals** DC 37; angelic messenger, atone

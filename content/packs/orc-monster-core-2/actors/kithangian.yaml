@@ -1,0 +1,138 @@
+# generated
+# Monster Core 2 p. 93. Printed statistics; what no member carries is in the description as the printed line.
+id: kithangian
+level: 9
+size: large
+traits:
+- demon
+- fiend
+- unholy
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 5
+  intelligence: -2
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 19
+  armorClass: 27
+  fortitude: 20
+  reflex: 15
+  will: 19
+  athletics: 18
+  intimidation: 20
+  nature: 21
+  stealth: 16
+speedFeet: 30
+maximumHitPoints: 180
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: holy
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: pincer
+  attackModifier: 21
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 12
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: stinger
+  attackModifier: 21
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - agile
+  - magical
+  riders:
+  - kithangian-kithangian-venom
+grants:
+- kind: feature
+  value: kithangian-animal-kindness-vulnerability
+- kind: feature
+  value: kithangian-animal-killer
+- kind: action
+  value: kithangian-change-shape
+- kind: action
+  value: kithangian-kithangian-venom
+- kind: action
+  value: kithangian-rasping-tongues
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: feature
+  value: kithangian-kithangian-venom-exposure
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 25
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 4
+    uses: constant
+presentation:
+  name: Kithangian
+  slug: kithangian
+  description: |-
+    **Languages** *speak with animals*
+
+    **Divine Innate Spells** *command* (animals only)
+
+    **Divine Rituals** DC 25; demonic pact

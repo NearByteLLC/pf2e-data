@@ -1,0 +1,70 @@
+# generated
+# Monster Core 2 p. 229. Printed statistics; what no member carries is in the description as the printed line.
+id: munavri-spellblade
+level: 2
+traits:
+- rare
+- humanoid
+- munavri
+attributes:
+  strength: 4
+  dexterity: 0
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 8
+  reflex: 6
+  will: 7
+  athletics: 8
+  deception: 7
+  occultism: 6
+  stealth: 4
+speedFeet: 20
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- munavri-language
+- settingSlot: underground-common-language
+startingItems:
+- key: bastard-sword
+  definition:
+    packId: orc-player-core
+    id: bastard-sword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+resistances:
+- type: mental
+  value: 2
+strikes:
+- key: bastard-sword
+  weapon: bastard-sword
+  attackModifier: 8
+  damageModifier: 4
+grants:
+- kind: action
+  value: munavri-spellblade-addling-strike
+- kind: action
+  value: munavri-spellblade-intuit-object
+presentation:
+  name: Munavri Spellblade
+  slug: munavri-spellblade
+  description: |-
+    **Perception** light blindness
+
+    **Languages** telepathy 30 feet (munavris only)
+
+    **Occult Spontaneous Spells** DC 17, attack +9; **1st** mindlink, phantom pain, soothe; **Cantrips (1st)** daze, message, shield, telekinetic projectile

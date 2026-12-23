@@ -1,0 +1,73 @@
+# generated
+# Monster Core 2 p. 253. Printed statistics; what no member carries is in the description as the printed line.
+id: undine-hydromancer
+level: 1
+traits:
+- amphibious
+- human
+- humanoid
+- undine
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 5
+  armorClass: 15
+  fortitude: 4
+  reflex: 5
+  will: 7
+  arcana: 3
+  athletics: 3
+  diplomacy: 7
+  intimidation: 7
+  nature: 5
+  survival: 5
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 15
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: water-elemental-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 7
+  damageModifier: 0
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 7
+  damageModifier: 0
+spellcasting:
+- key: sorcerer-bloodline
+  tradition: divine
+  type: focus
+  dc: 17
+  attack: 9
+  rank: 1
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: elemental-toss
+presentation:
+  name: Undine Hydromancer
+  slug: undine-hydromancer
+  description: |-
+    **Sorcerer Bloodline Spells** *elemental toss* (bludgeoning damage)
+
+    **Primal Spontaneous Spells** DC 17, attack +9; **1st** create water, heal, hydraulic push; **Cantrips (1st)** caustic blast, detect magic, know the way, stabilize, tangle vine

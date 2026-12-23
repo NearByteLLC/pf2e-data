@@ -1,0 +1,26 @@
+# Impossible Magic p. 179. Carried for spell lists, builds, and its stat-block text: the cast reports `hasted-assault-
+# spell` to the host, which runs the spell.
+id: hasted-assault-spell
+rank: 7
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- focus
+- magus
+- manipulate
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: hasted-assault-spell
+presentation:
+  name: Hasted Assault
+  slug: hasted-assault-spell
+  description: |-
+    You call upon your magic to speed up your attacks. You gain the quickened condition and can use the extra action each round for only Stride and Strike actions. As normal, you don’t gain an action on the turn you cast this spell, but you do when you regain actions at the start of your next turn.

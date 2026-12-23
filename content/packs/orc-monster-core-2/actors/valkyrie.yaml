@@ -1,0 +1,141 @@
+# generated
+# Monster Core 2 p. 15. Printed statistics; what no member carries is in the description as the printed line.
+id: valkyrie
+level: 12
+traits:
+- aesir
+- monitor
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 5
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 22
+  armorClass: 33
+  fortitude: 24
+  reflex: 20
+  will: 23
+  acrobatics: 25
+  athletics: 25
+  diplomacy: 23
+  intimidation: 23
+  religion: 22
+speedFeet: 25
+speeds:
+  fly: 60
+maximumHitPoints: 215
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+resistances:
+- type: electricity
+  value: 15
+strikes:
+- key: spear
+  attackModifier: 28
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 12
+  traits:
+  - magical
+- key: spear-ranged
+  attackModifier: 26
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 12
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: valkyrie-claimer-of-the-slain
+- kind: feature
+  value: valkyrie-ravenspeaker
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: valkyrie-recall-the-fallen
+- kind: action
+  value: valkyrie-storm-of-battle
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: infuse-vitality
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: status
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: safe-passage
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Valkyrie
+  slug: valkyrie
+  description: |-
+    **Languages** ravenspeaker, *truespeech*
+
+    **Items** +1 resilient breastplate, +1 striking returning spear
+
+    **Divine Innate Spells** *interplanar teleport* (self and mount only)

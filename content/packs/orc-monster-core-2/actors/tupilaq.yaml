@@ -1,0 +1,89 @@
+# generated
+# Monster Core 2 p. 333. Printed statistics; what no member carries is in the description as the printed line.
+id: tupilaq
+level: 7
+size: small
+traits:
+- construct
+living: false
+attributes:
+  strength: 2
+  dexterity: 6
+  constitution: 4
+  intelligence: -5
+  wisdom: 3
+  charisma: -5
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 17
+  reflex: 15
+  will: 12
+  athletics: 15
+  hardness: 8
+speedFeet: 40
+speeds:
+  swim: 40
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: jaws
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: tupilaq-construct-armor
+- kind: feature
+  value: tupilaq-carvers-curse
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 3
+    uses: 3
+presentation:
+  name: Tupilaq
+  slug: tupilaq
+  description: |-
+    **AC** 22 when broken

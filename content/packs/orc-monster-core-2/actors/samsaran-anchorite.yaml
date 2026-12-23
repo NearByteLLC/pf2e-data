@@ -1,0 +1,108 @@
+# generated
+# Monster Core 2 p. 280. Printed statistics; what no member carries is in the description as the printed line.
+id: samsaran-anchorite
+level: 1
+traits:
+- uncommon
+- humanoid
+- samsaran
+attributes:
+  strength: 0
+  dexterity: 2
+  constitution: 0
+  intelligence: 1
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 9
+  armorClass: 15
+  fortitude: 3
+  reflex: 7
+  will: 9
+  medicine: 6
+  occultism: 6
+  religion: 7
+  society: 4
+speedFeet: 25
+maximumHitPoints: 15
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- samsaran-language
+startingItems:
+- key: sling
+  definition:
+    packId: orc-player-core
+    id: sling
+  placement:
+    kind: stowed
+- key: spear
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: sling-bullets
+  definition:
+    packId: orc-player-core
+    id: sling-bullets
+  placement:
+    kind: stowed
+strikes:
+- key: spear
+  weapon: spear
+  attackModifier: 5
+  damageModifier: 2
+- key: sling
+  attackModifier: 7
+  rangeIncrementFeet: 50
+  reload: 1
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+grants:
+- kind: feature
+  value: samsaran-anchorite-cryptomnesia
+- kind: action
+  value: samsaran-anchorite-all-this-has-happened-before
+- kind: action
+  value: samsaran-anchorite-all-this-will-happen-again
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+presentation:
+  name: Samsaran Anchorite
+  slug: samsaran-anchorite

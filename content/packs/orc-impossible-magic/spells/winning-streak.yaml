@@ -1,0 +1,26 @@
+# Impossible Magic p. 173. Carried for spell lists, builds, and its stat-block text: the cast reports `winning-streak`
+# to the host, which runs the spell.
+id: winning-streak
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 20
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: winning-streak
+presentation:
+  name: Winning Streak
+  slug: winning-streak
+  description: |-
+    **Duration** 1 round (see text)
+
+    The target is energized by their good fortune as it spreads to others—as long as they keep winning. The target gains the quickened condition for 1 round. If they or one of their allies within 20 feet gets a critical success on an attack roll against a significant foe, whoever got the critical success becomes quickened if they weren’t already, and the duration of the winning streak is extended by another round. Creatures quickened by the spell can use the extra action to Step, Stride, or Strike. If a full round passes without the quickened creature or one of their allies within 20 feet critically succeeding on an attack roll against a significant foe, the *winning streak* breaks, and the spell ends.

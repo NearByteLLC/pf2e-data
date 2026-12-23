@@ -1,0 +1,40 @@
+# Impossible Magic p. 154. Carried for spell lists, builds, and its stat-block text: the cast reports `mirror-
+# malefactors` to the host, which runs the spell.
+id: mirror-malefactors
+rank: 5
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- illusion
+- manipulate
+- mental
+- visual
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: true
+effects:
+- kind: reportInformation
+  topic: mirror-malefactors
+presentation:
+  name: Mirror Malefactors
+  slug: mirror-malefactors
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You completely surround a Large or smaller creature in a shimmering ring of illusory mirrors that follows them as they move, even when the creature moves outside the range of the spell. These mirrors reflect the target, though if the target has no reflection, like a vampire, they’re unaffected by *mirror malefactors*. As long as the target is surrounded by mirrors, they’re frightened 1, and they can’t reduce their frightened value.
+
+    When you Cast the Spell, the reflections leap from the mirrors and attack the target, dealing 7d8 mental damage with a basic Will save. On subsequent turns, this effect repeats the first time you Sustain the spell that turn. If the target critically succeeds at any Will save they attempt against *mirror malefactors*, the illusory mirrors shatter and the spell ends.
+
+    **Heightened (+1)** The damage for both the initial effect and on subsequent turns increases by 1d8.

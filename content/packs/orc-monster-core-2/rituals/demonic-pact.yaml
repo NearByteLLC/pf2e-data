@@ -1,0 +1,44 @@
+# Monster Core 2 p. 367. A rank-1 ritual. The DCs follow the cast rank: very hard for a level twice the rank (Player Core p.
+# 389). The outcomes are the GM’s to narrate, so each degree is declared as narrative, and a failure as no effect. Not
+# declared: who may cast it, and the creatures conjured.
+id: demonic-pact
+rank: 1
+traits:
+- uncommon
+- unholy
+castTimeMinutes: 1440
+primaryCaster:
+  proficiency: expert
+  skills:
+  - religion
+secondaryCasters: 0
+dc:
+  byCastRank: veryHard
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Demonic Pact
+  slug: demonic-pact
+  description: |-
+    **Cast** 1 day
+
+    **Primary Check** Religion (expert; you must be a demon)
+
+    You call in a favor from one demon of level 2 or lower, two demons of level 0 or lower, or three demons of level –1 or lower.
+
+    **Critical Success** You conjure the demon or demons. They are eager to pursue the task, so they don’t ask for a favor.
+
+    **Success** You conjure the demon or demons. They are not eager to pursue the task, so they require a favor in return.
+
+    **Failure** You don’t conjure any demons.
+
+    **Critical Failure** The demon or demons are angry that you disturbed them. They appear before you, but they immediately attack you.
+
+    **Heightened (+1)** Increase the level of demon sent to you by 1 for each option.

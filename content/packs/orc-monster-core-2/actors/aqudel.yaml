@@ -1,0 +1,108 @@
+# generated
+# Monster Core 2 p. 22. Printed statistics; what no member carries is in the description as the printed line.
+id: aqudel
+level: 7
+size: large
+traits:
+- uncommon
+- aberration
+- aquatic
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 5
+  intelligence: 5
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 18
+  armorClass: 24
+  fortitude: 18
+  reflex: 11
+  will: 16
+  athletics: 17
+  deception: 15
+  intimidation: 17
+  occultism: 18
+  stealth: 15
+speedFeet: 10
+speeds:
+  swim: 60
+maximumHitPoints: 120
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-monster-core
+  id: alghollthu-language
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+- settingSlot: water-elemental-language
+strikes:
+- key: tentacle
+  attackModifier: 16
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 9
+- key: cirrus
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - versatile:
+    - piercing
+grants:
+- kind: action
+  value: aqudel-barbed-cirri
+- kind: action
+  value: aqudel-strobe
+- kind: feature
+  value: all-around-vision
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 26
+  attack: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-maneuver
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Aqudel
+  slug: aqudel
+  description: |-
+    **Languages** *truespeech*
+
+    **Skills** Lore (any one subcategory) +16

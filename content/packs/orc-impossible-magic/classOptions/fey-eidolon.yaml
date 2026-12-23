@@ -1,0 +1,47 @@
+# Impossible Magic p. 75. Sets the summoner’s tradition to primal and trains the eidolon’s skills. The introductory
+# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text.
+# Plane slot `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: fey-eidolon
+grants:
+- kind: proficiency
+  value: nature
+- kind: proficiency
+  value: deception
+- kind: language
+  value: fey
+class: summoner
+choice: eidolon
+spellcasting:
+  tradition: primal
+presentation:
+  name: Fey Eidolon
+  slug: fey-eidolon
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    **Tradition** primal (but see Fey Gift Spells below)
+
+    **Traits** eidolon, fey
+
+    **Home Plane** {{slot:feyPlane}}
+
+    **Size** Small or Medium
+
+    **Suggested Attacks** fist (bludgeoning), wing (bludgeoning), attacks shaped like a weapon
+
+    **Eidolon Attributes** *Con* +0, *Int* +1, *Wis* –1, *Cha* +3
+
+    **Skills** Deception, Nature
+
+    **Senses** low-light vision
+
+    **Language** Fey
+
+    **Speed** 25 feet
+
+    **Initial (1st)—Fey Gift Spells** Your eidolon expands your primal magic with illusion and mental magic, allowing both of you to wield the power of fey glamour. When you add spells to your repertoire, you can choose from the primal list as well as from spells that have the illusion or mental traits that appear on the arcane spell list. As usual for when you add spells of a different tradition to your spell list, you’re still a primal spellcaster, so all your spells are primal spells. Your eidolon gains the Magical Understudy summoner feat, despite not meeting the prerequisite level, and can choose fey gift cantrips in addition to primal cantrips. As normal for a feat you are granted by name, you can’t retrain Magical Understudy into another feat.
+
+    **Symbiosis (7th)—Fey Mischief** Your eidolon’s fey magic becomes more powerful and mischievous. Your eidolon gains the Magical Adept feat, despite not meeting the prerequisite level, and can choose from fey gift spells in addition to primal spells.
+
+    **Transcendence (17th)—Fey Chicanery** Ever full of tricks, your fey eidolon twists magical protections into your shared life force, granting them a contingency in their back pocket for desperate situations. During your daily preparations, your eidolon can cast a *contingency* spell. The 4th-rank spell they choose must come from the primal or fey gift list, and must either be common or be another spell you have access to.

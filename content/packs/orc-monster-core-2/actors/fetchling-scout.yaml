@@ -1,0 +1,82 @@
+# generated
+# Monster Core 2 p. 156. Printed statistics; what no member carries is in the description as the printed line.
+id: fetchling-scout
+level: 1
+traits:
+- fetchling
+- humanoid
+- shadow
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: 0
+  wisdom: 0
+  charisma: 2
+statistics:
+  perception: 5
+  armorClass: 16
+  fortitude: 5
+  reflex: 9
+  will: 5
+  acrobatics: 7
+  athletics: 4
+  deception: 5
+  diplomacy: 5
+  society: 3
+  stealth: 7
+  thievery: 7
+speedFeet: 25
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: shadow-language
+startingItems:
+- key: chain-shirt
+  definition:
+    packId: orc-player-core
+    id: chain-shirt
+  placement:
+    kind: worn
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: dagger
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 1
+- key: dagger-ranged
+  weapon: dagger
+  attackModifier: 9
+  damageModifier: 1
+grants:
+- kind: feature
+  value: fetchling-scout-shadow-blending
+- kind: action
+  value: fetchling-scout-shadow-stride
+- kind: feature
+  value: sneak-attack-1d6
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 15
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: 1
+presentation:
+  name: Fetchling Scout
+  slug: fetchling-scout

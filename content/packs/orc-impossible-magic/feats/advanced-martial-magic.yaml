@@ -1,0 +1,26 @@
+# Impossible Magic p. 88. Grants a magus feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-martial-magic
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-martial-magic
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - magus
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Martial Magic
+  slug: advanced-martial-magic
+  description: |-
+    You gain one magus feat. For the purpose of meeting its prerequisites, your magus level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another magus feat.

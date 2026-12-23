@@ -1,0 +1,230 @@
+# generated
+# Monster Core 2 p. 261. Printed statistics; what no member carries is in the description as the printed line.
+id: izfiitar
+level: 20
+traits:
+- monitor
+- protean
+attributes:
+  strength: 9
+  dexterity: 10
+  constitution: 9
+  intelligence: 7
+  wisdom: 8
+  charisma: 9
+statistics:
+  perception: 36
+  armorClass: 44
+  fortitude: 33
+  reflex: 36
+  will: 38
+  acrobatics: 38
+  arcana: 35
+  athletics: 35
+  deception: 37
+  diplomacy: 37
+  occultism: 36
+  religion: 38
+  society: 35
+  stealth: 38
+  lore:
+  - settingSlot: protean-plane
+    value: 37
+speedFeet: 40
+speeds:
+  fly: 50
+  swim: 40
+maximumHitPoints: 360
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: entropySense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 120
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: protean
+resistances:
+- type: acid
+  value: 20
+- category: precision
+  value: 20
+fastHealing: 20
+strikes:
+- key: jaws
+  attackModifier: 38
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 19
+  traits:
+  - finesse
+  - magical
+  riders:
+  - izfiitar-greater-warpwave-strike
+- key: claw
+  attackModifier: 38
+  damage:
+    count: 4
+    sides: 8
+  damageType: slashing
+  damageModifier: 19
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - izfiitar-greater-warpwave-strike
+- key: tail
+  attackModifier: 38
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 19
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: akizendri-entropy-sense
+- kind: feature
+  value: izfiitar-kiss-of-the-speakers
+- kind: action
+  value: izfiitar-prescient-revision
+- kind: feature
+  value: akizendri-protean-anatomy
+- kind: action
+  value: izfiitar-change-shape
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 19
+    dc: 44
+- kind: action
+  value: izfiitar-greater-warpwave-strike
+- kind: feature
+  value: izfiitar-reshape-reality
+- kind: action
+  value: izfiitar-storm-of-claws
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 47
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: manifestation
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-wrath
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: massacre
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: overwhelming-presence
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: cursed-metamorphosis
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: disintegrate
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: warp-mind
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: creation
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: 1
+presentation:
+  name: Izfiitar
+  slug: izfiitar
+  description: |-
+    **Languages** *truespeech*
+
+    **Resistances** protean anatomy 25
+
+    **Speed** unfettered movement
+
+    **Constrict** [one-action] 2d8+19 bludgeoning, DC 44
+
+    **Divine Innate Spells** *teleport* (self only); *mirage* (see Reshape Reality)

@@ -1,0 +1,70 @@
+# generated
+# Monster Core 2 p. 143. Printed statistics; what no member carries is in the description as the printed line.
+id: elasmosaurus
+level: 7
+size: huge
+traits:
+- animal
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 6
+  intelligence: -4
+  wisdom: 5
+  charisma: -1
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 17
+  reflex: 13
+  will: 16
+  athletics: 17
+speedFeet: 5
+speeds:
+  swim: 35
+maximumHitPoints: 125
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 16
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: paddle
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+grants:
+- kind: feature
+  value: elasmosaurus-deep-breath
+- kind: feature
+  value: elasmosaurus-long-neck
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: elasmosaurus-drag-below
+- kind: action
+  value: elasmosaurus-thrashing-retreat
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Elasmosaurus
+  slug: elasmosaurus
+  description: |-
+    **Reactive Strike** [reaction] Jaws only.

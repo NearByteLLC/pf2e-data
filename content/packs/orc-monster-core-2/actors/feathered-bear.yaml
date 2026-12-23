@@ -1,0 +1,135 @@
+# generated
+# Monster Core 2 p. 305. Printed statistics; what no member carries is in the description as the printed line.
+id: feathered-bear
+level: 10
+size: large
+traits:
+- beast
+- incorporeal
+- spirit
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 5
+  intelligence: 0
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 18
+  armorClass: 29
+  fortitude: 21
+  reflex: 16
+  will: 18
+  athletics: 22
+  intimidation: 20
+  survival: 16
+speedFeet: 35
+maximumHitPoints: 160
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- bleed
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+resistances:
+- type: all
+  value: 10
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  nonMagicalMultiplier: 2
+strikes:
+- key: jaws
+  attackModifier: 21
+  damage:
+    count: 3
+    sides: 10
+  damageType: force
+  damageModifier: 9
+  traits:
+  - magical
+- key: claw
+  attackModifier: 21
+  damage:
+    count: 3
+    sides: 6
+  damageType: force
+  damageModifier: 9
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: feathered-bear-guardians-aegis
+- kind: action
+  value: feathered-bear-avenging-claws
+- kind: action
+  value: feathered-bear-bond-with-mortal
+- kind: action
+  value: feathered-bear-feathered-charge
+- kind: action
+  value: cunning-fox-bonded-strike
+- kind: feature
+  value: feathered-bear-mauler
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 27
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: environmental-endurance
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: jump
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: oaken-resilience
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Feathered Bear
+  slug: feathered-bear
+  description: |-
+    **Languages** *truespeech*

@@ -1,0 +1,164 @@
+# generated
+# Monster Core 2 p. 39. Printed statistics; what no member carries is in the description as the printed line.
+id: kadamel
+level: 17
+traits:
+- archon
+- celestial
+- holy
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 7
+  intelligence: 4
+  wisdom: 9
+  charisma: 7
+statistics:
+  perception: 34
+  armorClass: 40
+  fortitude: 29
+  reflex: 26
+  will: 32
+  athletics: 32
+  diplomacy: 30
+  intimidation: 32
+  religion: 34
+speedFeet: 25
+speeds:
+  fly: 50
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: utopian
+immunities:
+- effectTrait: fear
+weaknesses:
+- trait: unholy
+  value: 15
+strikes:
+- key: stone-axe
+  attackModifier: 32
+  effectTraits:
+  - holy
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 15
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 2
+      sides: 12
+  traits:
+  - magical
+  - sweep
+- key: stone-axe-ranged
+  attackModifier: 32
+  effectTraits:
+  - holy
+  rangeIncrementFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 15
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 2
+      sides: 12
+  traits:
+  - brutal
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: kadamel-stone-shield
+- kind: feature
+  value: kadamel-patience-of-stone
+- kind: action
+  value: kadamel-archons-protection
+- kind: action
+  value: kadamel-shield-block
+- kind: action
+  value: kadamel-calcifying-cloud
+- kind: action
+  value: kadamel-guardian-glyph
+- kind: action
+  value: kadamel-re-arm
+- kind: action
+  value: kadamel-statue
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  attack: 30
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: planar-seal
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blessed-boundary
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-tether
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 8
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 8
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: veil-of-privacy
+    rank: 8
+    uses: constant
+presentation:
+  name: Kadamel
+  slug: kadamel
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*

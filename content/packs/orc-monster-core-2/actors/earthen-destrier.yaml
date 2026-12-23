@@ -1,0 +1,74 @@
+# generated
+# Monster Core 2 p. 146. Printed statistics; what no member carries is in the description as the printed line.
+id: earthen-destrier
+level: 4
+size: large
+traits:
+- earth
+- elemental
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 4
+  intelligence: -1
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 20
+  fortitude: 14
+  reflex: 9
+  will: 10
+  athletics: 12
+speedFeet: 50
+speeds:
+  burrow: 30
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: earth-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: lance-arm
+  attackModifier: 14
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - deadly: d8
+  riders:
+  - earthen-destrier-lancing-charge
+- key: hoof
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+grants:
+- kind: feature
+  value: living-boulder-earth-glide
+- kind: action
+  value: earthen-destrier-lancing-charge
+- kind: action
+  value: earthen-destrier-tilting-strike
+- kind: action
+  value: trample
+presentation:
+  name: Earthen Destrier
+  slug: earthen-destrier
+  description: |-
+    **Trample** [three-actions] Medium or smaller, hoof, DC 20

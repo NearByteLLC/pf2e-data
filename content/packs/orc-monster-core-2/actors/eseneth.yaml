@@ -1,0 +1,134 @@
+# generated
+# Monster Core 2 p. 265. Printed statistics; what no member carries is in the description as the printed line.
+id: eseneth
+level: 17
+traits:
+- monitor
+- psychopomp
+attributes:
+  strength: 8
+  dexterity: 8
+  constitution: 5
+  intelligence: 6
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 29
+  armorClass: 39
+  fortitude: 28
+  reflex: 32
+  will: 27
+  acrobatics: 33
+  athletics: 33
+  medicine: 31
+  stealth: 33
+  lore:
+  - settingSlot: realm-of-the-dead
+    value: 29
+  - subject: Sewing
+    value: 35
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 290
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 120
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: death
+- effectTrait: disease
+resistances:
+- type: poison
+  value: 15
+- type: void
+  value: 15
+strikes:
+- key: spirit-needle
+  attackModifier: 33
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+  riders:
+  - eseneth-shepherds-touch
+  - packId: orc-monster-core
+    id: improved-grab
+- key: spirit-needle-ranged
+  attackModifier: 33
+  rangeIncrementFeet: 30
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+  - thrown
+  riders:
+  - eseneth-shepherds-touch
+grants:
+- kind: action
+  value: eseneth-sudden-stitch
+- kind: action
+  value: eseneth-mend-soul
+- kind: action
+  value: eseneth-seize-soul
+- kind: action
+  value: eseneth-shepherds-touch
+- kind: action
+  value: eseneth-shred-soul
+- kind: feature
+  value: eseneth-spirit-grasp
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  attack: 30
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: spirit-blast
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: constant
+presentation:
+  name: Eseneth
+  slug: eseneth
+  description: |-
+    **Speed** unfettered movement
+
+    **Divine Innate Spells** *invisibility* (self only)

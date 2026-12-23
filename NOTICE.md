@@ -58,6 +58,28 @@ This product is based on the following Licensed Material:
   Rigg, David N. Ross, Tony Saunders, Shay Snow, Joel Southall, Kendra Leigh Speedling, Levi
   Steadman, Christina Stiles, Kyle Tam, Jamie Trollope, Ruvaid Virk, Grady Wang, Andrew White,
   Jackson Wood, Isis Wozniakowska, and Basil Wright.
+- Pathfinder Monster Core 2 © 2025 Paizo Inc., Authors: Alexander Augunas, Jesse Benner, Joshua
+  Birdsong, Logan Bonner, Jason Bulmahn, James Case, Jessica Catalan, John Compton, Paris Crenshaw,
+  Adam Daigle, Katina Davis, Jesse Decker, Darrin Drader, Felix Dritz, Brian Duckwitz, Robert N.
+  Emerson, Scott Fernandez, Eleanor Ferron, Hexe Fey, Benjamin U. Fields, Keith Garret, Scott
+  Gladstein, Leo Glass, Matthew Goodall, Alice Grizzle, T.H. Gulliver, Sen H.H.S., Steven Hammond, Tim
+  Hitchcock, Joan Hong, Vanessa Hoskins, James Jacobs, Brian R. James, Michelle Jones, TJ Kahn, Mikko
+  Kallio, Jason Keeley, Joshua Kim, Avi Kool, John Laffan, Lyz Liddell, Luis Loza, Colm Lundberg, Ron
+  Lundeen, Mahpiya, Philippe-Antoine Menard, Jacob W. Michaels, Patchen Mortimer, Dennis Muldoon,
+  Andrew Mullen, Quinn Murphy, Dave Nelson, Jason Nelson, K. Tessa Newton, Tim Nightengale, Samantha
+  Phelan, Randy Price, Stephen Radney-MacFarland, BJ Recio, Jessica Redekop, Mikhail Rekun, Patrick
+  Renie, Alex Riggs, David N. Ross, Simone D. Sallé, Michael Sayre, David Schwartz, Mark Seifter,
+  Chris S. Sims, Rodney Sloan, Shay Snow, Kendra Leigh Speedling, Amber Stewart, Jeffrey Swank, Tan
+  Shao Han, Russ Taylor, William Thompson, Jason Tondro, Clark Valentine, Ruvaid Virk, Andrew White,
+  Landon Winkler, and Linda Zayas-Palmer.
+- Pathfinder Impossible Magic © 2026 Paizo Inc., Authors: Kate Baker, Minty Belmont, Rigby Bendele,
+  Joshua Birdsong, Chris Bissette, Logan Bonner, James Case, Jessica Catalan, Katina Davis, Jesse
+  Decker, Caryn DiMarco, Chris Eng, Ivis K. Flanagan, Leo Glass, Sen H.H.S., Joan Hong, Joshua Kim,
+  Daniel Kwan, Luis Loza, Ron Lundeen, Derry Luttrell, Jonathan “Ryomasa” Mendoza, Jacob W. Michaels,
+  Jaime Reyes Mondragon, Ianara Natividad, Kenneth Olson, Chesley Oxendine, Collette Quach, Stephen
+  Radney-MacFarland, Mikhail Rekun, David N. Ross, Simone D. Sallé, Mark Seifter, Shay Snow, Kendra
+  Leigh Speedling, Shu Qing Tan, Tan Shao Han, Mari Tokuda, Ruvaid Virk, Grady Wang, Andrew White,
+  Landon Winkler, and Isis Wozniakowska.
 
 If you use our Licensed Material in your own published works, please credit us as follows:
 

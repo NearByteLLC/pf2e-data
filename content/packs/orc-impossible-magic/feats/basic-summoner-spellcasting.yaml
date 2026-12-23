@@ -1,0 +1,57 @@
+# Impossible Magic p. 91. Declares the archetype’s spellcasting source: spontaneous spells of the eidolon’s tradition
+# keyed on Charisma, trained, with two cantrips, and the basic spellcasting benefits. A source reads its tradition from
+# a choice of its own option, so the eidolon is chosen again here and must be the dedication’s; the build does not check
+# that.
+id: basic-summoner-spellcasting
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: summoner-dedication
+choices:
+- name: summonerArchetypeEidolon
+  kind: classOption
+  count: 1
+  applies: membership
+  classOptionList:
+    class: summoner
+    choice: eidolon
+spellcasting:
+  source:
+    tradition:
+      classOption: summonerArchetypeEidolon
+    type: spontaneous
+    keyAttribute: charisma
+    proficiency: trained
+    cantrips:
+    - level: 4
+      count: 2
+  extend:
+    source: basic-summoner-spellcasting
+    slots:
+    - level: 4
+      rank: 1
+      count: 1
+    - level: 6
+      rank: 2
+      count: 1
+    - level: 8
+      rank: 3
+      count: 1
+    repertoire:
+    - level: 4
+      count: 1
+    - level: 6
+      count: 1
+    - level: 8
+      count: 1
+    signatureSpells:
+    - level: 6
+      count: 1
+category: archetype
+presentation:
+  name: Basic Summoner Spellcasting
+  slug: basic-summoner-spellcasting
+  description: |-
+    You gain the basic spellcasting benefits. You gain the Cast a Spell activity. Your key spellcasting attribute for summoner archetype spells is Charisma, and they are summoner spells of your eidolon’s tradition. You become trained in the spell attack modifier and spell DC statistics. You gain a spell repertoire and two cantrips. Each time you gain a spell slot of a new rank from the summoner archetype, add a spell of the appropriate spell rank to your repertoire.

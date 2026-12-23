@@ -1,0 +1,38 @@
+# Impossible Magic p. 168. Carried for spell lists, builds, and its stat-block text: the cast reports `tornadic-gale` to
+# the host, which runs the spell.
+id: tornadic-gale
+rank: 5
+traditions:
+- arcane
+- primal
+traits:
+- air
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: line
+  sizeFeet: 120
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: tornadic-gale
+presentation:
+  name: Tornadic Gale
+  slug: tornadic-gale
+  description: |-
+    A spinning gale of violent air bursts forth from you, drawing creatures into its vortex. All Medium or smaller creatures that are adjacent to the line are pulled to the nearest unoccupied space within the line. Then, all creatures within the line take 5d12 bludgeoning damage and must attempt a Reflex save.
+
+    **Critical Success** The target takes no damage.
+
+    **Success** The target takes half damage.
+
+    **Failure** The target takes full damage and is pushed 5 feet away from you.
+
+    **Critical Failure** The target takes double damage, is pushed 10 feet away from you, and is knocked prone.
+
+    **Heightened (+1)** The damage increases by 1d12.

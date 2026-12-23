@@ -1,0 +1,106 @@
+# generated
+# Monster Core 2 p. 33. Printed statistics; what no member carries is in the description as the printed line.
+id: animated-colossus
+level: 15
+size: gargantuan
+traits:
+- construct
+- mindless
+living: false
+attributes:
+  strength: 9
+  dexterity: 2
+  constitution: 8
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 23
+  armorClass: 39
+  fortitude: 31
+  reflex: 21
+  will: 19
+  athletics: 27
+  hardness: 15
+speedFeet: 50
+maximumHitPoints: 245
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: fist
+  attackModifier: 32
+  reachFeet: 30
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: foot
+  attackModifier: 32
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: animated-colossus-construct-armor
+- kind: feature
+  value: animated-colossus-enormous
+- kind: feature
+  value: animated-colossus-colossuss-grasp
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 12
+        flat: 11
+    dc: 36
+- kind: action
+  value: trample
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Animated Colossus
+  slug: animated-colossus
+  description: |-
+    **AC** 35 when broken
+
+    **Constrict** [one-action] 3d12+11 bludgeoning, DC 36
+
+    **Trample** [three-actions] Huge or smaller, foot, DC 36

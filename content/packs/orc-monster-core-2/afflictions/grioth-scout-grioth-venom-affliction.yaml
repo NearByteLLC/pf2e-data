@@ -1,0 +1,39 @@
+# generated
+# Monster Core 2 p. 178. Grioth Scout.
+id: grioth-scout-grioth-venom-affliction
+level: 1
+traits:
+- emotion
+- fear
+- mental
+- poison
+save: fortitude
+dc: 17
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: applyCondition
+    condition: frightened
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: frightened
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: frightened
+    value: 3
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Grioth Venom
+  slug: grioth-scout-grioth-venom-affliction

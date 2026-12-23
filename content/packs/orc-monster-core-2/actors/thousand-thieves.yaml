@@ -1,0 +1,193 @@
+# generated
+# Monster Core 2 p. 313. Printed statistics; what no member carries is in the description as the printed line.
+id: thousand-thieves
+level: 16
+traits:
+- uncommon
+- aberration
+- swarm
+attributes:
+  strength: 4
+  dexterity: 8
+  constitution: 7
+  intelligence: 6
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 29
+  armorClass: 40
+  fortitude: 25
+  reflex: 31
+  will: 27
+  acrobatics: 30
+  deception: 28
+  occultism: 26
+  society: 28
+  stealth: 32
+  thievery: 32
+  lore:
+  - subject: Underworld
+    value: 30
+speedFeet: 35
+speeds:
+  climb: 30
+maximumHitPoints: 220
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+- settingSlot: shadow-language
+immunities:
+- precision
+resistances:
+- type: bludgeoning
+  value: 15
+- type: piercing
+  value: 15
+- type: slashing
+  value: 15
+- type: poison
+  value: 15
+weaknesses:
+- category: area
+  value: 15
+- category: splash
+  value: 15
+strikes:
+- key: dagger
+  attackModifier: 32
+  damage:
+    count: 3
+    sides: 4
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+  riders:
+  - thousand-thieves-clinging-remnants
+  - thousand-thieves-liquid-delirium
+- key: fist
+  attackModifier: 32
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  riders:
+  - thousand-thieves-clinging-remnants
+  - thousand-thieves-liquid-delirium
+- key: dagger-ranged
+  attackModifier: 32
+  rangeIncrementFeet: 10
+  damage:
+    count: 3
+    sides: 4
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+  riders:
+  - thousand-thieves-clinging-remnants
+  - thousand-thieves-liquid-delirium
+- key: vermin-dart
+  attackModifier: 30
+  rangeIncrementFeet: 40
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - thousand-thieves-clinging-remnants
+  - thousand-thieves-liquid-delirium
+grants:
+- kind: feature
+  value: thousand-thieves-discorporate
+- kind: action
+  value: thousand-thieves-clinging-remnants
+- kind: action
+  value: thousand-thieves-draw-bugs
+- kind: action
+  value: thousand-thieves-liquid-delirium
+- kind: action
+  value: thousand-thieves-scuttling-shift
+- kind: feature
+  value: sneak-attack-3d6
+- kind: action
+  value: thousand-thieves-squirming-injection
+- kind: action
+  value: thousand-thieves-swarm-getaway
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: swarm-mind
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 37
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: detect-scrying
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: knock
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Thousand Thieves
+  slug: thousand-thieves
+  description: |-
+    **Items** +2 greater striking dagger, sterling thieves’ toolkit

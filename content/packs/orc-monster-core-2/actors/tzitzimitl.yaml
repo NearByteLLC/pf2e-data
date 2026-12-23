@@ -1,0 +1,170 @@
+# generated
+# Monster Core 2 p. 334. Printed statistics; what no member carries is in the description as the printed line.
+id: tzitzimitl
+level: 19
+size: gargantuan
+traits:
+- uncommon
+- electricity
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 10
+  dexterity: 8
+  constitution: 6
+  intelligence: 5
+  wisdom: 7
+  charisma: 8
+statistics:
+  perception: 32
+  armorClass: 43
+  fortitude: 29
+  reflex: 32
+  will: 35
+  acrobatics: 33
+  arcana: 37
+  athletics: 33
+  nature: 37
+  occultism: 37
+  religion: 40
+speedFeet: 50
+speeds:
+  fly: 60
+maximumHitPoints: 390
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- electricity
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 15
+- type: piercing
+  value: 15
+  except:
+  - bludgeoning
+- type: slashing
+  value: 15
+  except:
+  - bludgeoning
+weaknesses:
+- trait: holy
+  value: 15
+fastHealing: 15
+strikes:
+- key: claw
+  attackModifier: 34
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 12
+  damageType: slashing
+  damageModifier: 10
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 3
+      sides: 8
+  traits:
+  - agile
+  - magical
+  riders:
+  - tzitzimitl-drain-life
+- key: eye-beam
+  attackModifier: 34
+  rangeIncrementFeet: 100
+  damage:
+    count: 4
+    sides: 12
+  damageType: electricity
+  damageModifier: 0
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 10
+      sides: 6
+grants:
+- kind: action
+  value: tzitzimitl-light-to-dark
+- kind: action
+  value: tzitzimitl-drain-life
+- kind: action
+  value: tzitzimitl-eclipse
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 38
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 9
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wails-of-the-damned
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: eclipse-burst
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 7
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+presentation:
+  name: Tzitzimitl
+  slug: tzitzimitl
+  description: |-
+    **Perception** truesight
+
+    **Ranged** [one-action] eye beam +34 (range 100 feet), **Damage** 4d12 electricity plus 10d6 force
+
+    **Rituals** DC 38; create undead (9th rank)

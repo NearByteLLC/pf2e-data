@@ -1,0 +1,35 @@
+# Impossible Magic p. 88. The basic spellcasting benefits: a 1st-rank slot at 4th level, a 2nd-rank slot at 6th, and a
+# 3rd-rank slot at 8th, and two spells for the spellbook with each.
+id: basic-magus-spellcasting
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: magus-dedication
+spellcasting:
+  extend:
+    source: magus-dedication
+    slots:
+    - level: 4
+      rank: 1
+      count: 1
+    - level: 6
+      rank: 2
+      count: 1
+    - level: 8
+      rank: 3
+      count: 1
+    repertoire:
+    - level: 4
+      count: 2
+    - level: 6
+      count: 2
+    - level: 8
+      count: 2
+category: archetype
+presentation:
+  name: Basic Magus Spellcasting
+  slug: basic-magus-spellcasting
+  description: |-
+    You gain the basic spellcasting benefits. Each time you gain a spell slot of a new rank from the magus archetype, add two common spells of that rank or lower to your spellbook.

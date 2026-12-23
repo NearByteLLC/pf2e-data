@@ -1,0 +1,32 @@
+# Impossible Magic p. 14. Grants its conflux spell as a focus spell and its studious spells at 7th, 11th, and 13th
+# level. The introductory paragraph is left out. Not declared: the larger extra damage of the other weapon.
+id: twofold-tine
+grants:
+- kind: spell
+  value: force-fling
+- kind: spell
+  value: blur
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: gravity-well
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: unfettered-movement
+  when:
+    kind: level
+    minimum: 13
+class: magus
+choice: hybridStudy
+presentation:
+  name: Twofold Tine
+  slug: twofold-tine
+  description: |-
+    While in Arcane Cascade stance, if you make a Strike with a melee weapon you’re holding, you can intensify the stance’s power for another melee weapon of your choice you’re holding in a different hand. Until the end of your turn, any extra damage the chosen weapon gains from Arcane Cascade is increased to 2. The extra damage increases to 4 if you have weapon specialization or 6 if you have greater weapon specialization.
+
+    **Conflux Spell** *force fling*
+
+    **Studious Spells** 7th: *blur*; 11th: *gravity well*; 13th: *unfettered movement*

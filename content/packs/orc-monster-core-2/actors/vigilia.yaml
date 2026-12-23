@@ -1,0 +1,84 @@
+# generated
+# Monster Core 2 p. 11. Printed statistics; what no member carries is in the description as the printed line.
+id: vigilia
+level: 11
+traits:
+- aeon
+- monitor
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 5
+  intelligence: 2
+  wisdom: 5
+  charisma: -1
+statistics:
+  perception: 24
+  armorClass: 30
+  fortitude: 23
+  reflex: 18
+  will: 20
+  athletics: 20
+  lore:
+  - subject: Legal
+    value: 17
+speedFeet: 30
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: utopian
+immunities:
+- effectTrait: disease
+- effectTrait: emotion
+- effectTrait: fear
+resistances:
+- type: electricity
+  value: 10
+strikes:
+- key: fist
+  attackModifier: 24
+  damageCategory: nonlethal
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - magical
+grants:
+- kind: action
+  value: vigilia-electrical-purge
+- kind: action
+  value: vigilia-lightning-chain
+- kind: action
+  value: vigilia-take-prisoner
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 30
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+    uses: constant
+presentation:
+  name: Vigilia
+  slug: vigilia
+  description: |-
+    **Perception** see the unseen

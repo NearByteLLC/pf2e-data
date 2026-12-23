@@ -1,0 +1,143 @@
+# generated
+# Monster Core 2 p. 206. Printed statistics; what no member carries is in the description as the printed line.
+id: zuishin
+level: 10
+traits:
+- kami
+- spirit
+attributes:
+  strength: 6
+  dexterity: 7
+  constitution: 5
+  intelligence: 1
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 19
+  reflex: 23
+  will: 17
+  acrobatics: 23
+  athletics: 22
+  intimidation: 19
+  medicine: 21
+  nature: 21
+  stealth: 21
+speedFeet: 0
+speeds:
+  fly: 25
+maximumHitPoints: 180
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: holy-katana
+  attackModifier: 23
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - deadly: d8
+  - magical
+  - two-hand: d10
+  - versatile:
+    - piercing
+- key: holy-composite-longbow
+  attackModifier: 24
+  effectTraits:
+  - holy
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - deadly: d10
+  - magical
+grants:
+- kind: feature
+  value: zuishin-ward
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: zuishin-healing-arrow
+- kind: feature
+  value: zuishin-holy-weaponry
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: breath-of-life
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-footing
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: share-life
+    rank: 3
+    uses: 1
+presentation:
+  name: Zuishin
+  slug: zuishin
+  description: |-
+    **Items** +1 breastplate, +1 composite longbow, +1 katana

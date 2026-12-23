@@ -1,0 +1,180 @@
+# generated
+# Monster Core 2 p. 135. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-whisper-dragon
+level: 16
+size: huge
+traits:
+- uncommon
+- dragon
+- occult
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 6
+  intelligence: 9
+  wisdom: 6
+  charisma: 8
+statistics:
+  perception: 28
+  armorClass: 39
+  fortitude: 28
+  reflex: 26
+  will: 30
+  acrobatics: 27
+  athletics: 29
+  deception: 28
+  diplomacy: 30
+  intimidation: 28
+  occultism: 31
+  society: 35
+  stealth: 29
+  lore:
+  - subject: Underworld
+    value: 35
+speedFeet: 60
+speeds:
+  fly: 200
+maximumHitPoints: 290
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+immunities:
+- condition: confused
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 32
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - magical
+- key: claw
+  attackModifier: 32
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 30
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 15
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-whisper-dragon-information-network
+- kind: action
+  value: ancient-whisper-dragon-diplomatic-solution
+- kind: action
+  value: young-whisper-dragon-distracting-whisper
+- kind: action
+  value: ancient-whisper-dragon-cogitation-breath
+- kind: action
+  value: young-whisper-dragon-draconic-frenzy
+- kind: feature
+  value: young-whisper-dragon-draconic-momentum
+- kind: action
+  value: ancient-whisper-dragon-steal-knowledge
+- kind: action
+  value: ancient-whisper-dragon-thought-whispers
+- kind: action
+  value: ancient-whisper-dragon-unveil-secret
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 37
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: embed-message
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: hidden-mind
+    rank: 8
+    uses: constant
+presentation:
+  name: Ancient Whisper Dragon
+  slug: ancient-whisper-dragon
+  description: |-
+    **Perception** +30 to Sense Motive
+
+    **Saves** +2 status to all saves vs. occult, hidden mind
+
+    **Occult Innate Spells** *retrocognition* (6)

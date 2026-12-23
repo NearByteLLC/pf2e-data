@@ -1,0 +1,43 @@
+# Impossible Magic p. 171. Carried for spell lists, builds, and its stat-block text: the cast reports `warshard-shot` to
+# the host, which runs the spell. Deity slot `war-deity` stands for a name the printed text gives (eng/setting-
+# terms.yaml).
+id: warshard-shot
+rank: 5
+traditions:
+- divine
+traits:
+- attack
+- concentrate
+- manipulate
+- spirit
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: warshard-shot
+presentation:
+  name: Warshard Shot
+  slug: warshard-shot
+  slots:
+    warDeity:
+      id: war-deity
+  description: |-
+    You conjure a razor-sharp shard of scrap metal and imbue it with spiritual echoes of the death of {{slot:warDeity}} before launching it at a foe. Make a spell attack roll against the target. The warshard deals 5d6 piercing damage and 5d6 spirit damage, depending on your ranged spell attack roll against the target’s AC.
+
+    **Critical Success** The target takes double damage and 5 persistent spirit damage. As long as the target is taking this persistent spirit damage, it takes a –1 status penalty to its AC.
+
+    **Success** The target takes full damage.
+
+    **Failure** The target takes the spirit damage, but not the piercing damage.
+
+    **Critical Failure** The target is unaffected.
+
+    **Heightened (+1)** The piercing damage and initial spirit damage each increase by 1d6. The persistent spirit damage on a critical hit increases by 1.

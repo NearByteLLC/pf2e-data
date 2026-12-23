@@ -1,0 +1,152 @@
+# generated
+# Monster Core 2 p. 80. Printed statistics; what no member carries is in the description as the printed line.
+id: thanadaemon
+level: 13
+traits:
+- daemon
+- fiend
+- unholy
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 4
+  intelligence: 3
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 26
+  armorClass: 34
+  fortitude: 21
+  reflex: 23
+  will: 26
+  arcana: 22
+  deception: 26
+  intimidation: 26
+  religion: 22
+  lore:
+  - subject: Styx
+    value: 24
+speedFeet: 25
+speeds:
+  fly: 25
+maximumHitPoints: 270
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+immunities:
+- effectTrait: death
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: bo-staff
+  attackModifier: 28
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - parry
+  - trip
+  riders:
+  - thanadaemon-draining-strike
+- key: claw
+  attackModifier: 27
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 17
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - thanadaemon-draining-strike
+grants:
+- kind: feature
+  value: thanadaemon-terrifying-gaze
+- kind: action
+  value: thanadaemon-draining-strike
+- kind: action
+  value: thanadaemon-focus-gaze
+- kind: action
+  value: thanadaemon-soul-crush
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 34
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vampiric-exsanguination
+    rank: 6
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 7
+    uses: constant
+presentation:
+  name: Thanadaemon
+  slug: thanadaemon
+  description: |-
+    **Perception** truesight
+
+    **Items** +1 striking bo staff, soul gem (2)
+
+    **Rituals** DC 34; create undead
+
+    **Divine Innate Spells** *interplanar teleport* (self plus skiff and passengers only, Astral, Ethereal, and unholy planes only)

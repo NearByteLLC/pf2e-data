@@ -1,0 +1,32 @@
+# generated
+# Monster Core 2 p. 120. Young Coral Dragon: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: young-coral-dragon-hydraulic-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- primal
+- water
+area:
+  kind: line
+  sizeFeet: 80
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 26
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 9
+      sides: 6
+presentation:
+  name: Hydraulic Breath
+  slug: young-coral-dragon-hydraulic-breath
+  description: |-
+    The dragon exhales a pressurized jet of water that deals 9d6 bludgeoning damage in an 80-foot line (DC 26 basic Reflex save). Creatures that critically fail their Reflex save against the Hydraulic Breath are pushed back 10 feet and knocked prone. The dragon can’t use Hydraulic Breath again for 1d4 rounds.

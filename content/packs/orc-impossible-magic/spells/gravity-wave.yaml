@@ -1,0 +1,37 @@
+# Impossible Magic p. 142. Carried for spell lists, builds, and its stat-block text: the cast reports `gravity-wave` to
+# the host, which runs the spell.
+id: gravity-wave
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: cone
+  sizeFeet: 30
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: gravity-wave
+presentation:
+  name: Gravity Wave
+  slug: gravity-wave
+  description: |-
+    You send forth a ripple of gravitic force, lifting enemies into the air before slamming them down to the ground, dealing 6d4 bludgeoning damage with a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage.
+
+    **Failure** The target takes full damage and falls prone.
+
+    **Critical Failure** The target takes double damage and falls prone.
+
+    **Heightened (+1)** The damage increases by 2d4.

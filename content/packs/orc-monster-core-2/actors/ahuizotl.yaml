@@ -1,0 +1,80 @@
+# generated
+# Monster Core 2 p. 20. Printed statistics; what no member carries is in the description as the printed line.
+id: ahuizotl
+level: 6
+size: large
+traits:
+- uncommon
+- amphibious
+- beast
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 5
+  intelligence: -1
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 17
+  reflex: 13
+  will: 13
+  athletics: 15
+  deception: 15
+  stealth: 15
+speedFeet: 25
+speeds:
+  swim: 35
+maximumHitPoints: 105
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+strikes:
+- key: jaws
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+- key: claw
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+- key: tail-claw
+  attackModifier: 15
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: ahuizotl-voice-imitation
+- kind: action
+  value: ahuizotl-tail-drag
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Ahuizotl
+  slug: ahuizotl
+  description: |-
+    **Skills** Deception +15 (+19 when using voice imitation)

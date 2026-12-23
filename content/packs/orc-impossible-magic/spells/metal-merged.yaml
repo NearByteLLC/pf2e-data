@@ -1,0 +1,28 @@
+# Impossible Magic p. 153. Carried for spell lists, builds, and its stat-block text: the cast reports `metal-merged` to
+# the host, which runs the spell.
+id: metal-merged
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- manipulate
+- metal
+- morph
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: metal-merged
+presentation:
+  name: Metal Merged
+  slug: metal-merged
+  description: |-
+    **Targets** one metal weapon you are wielding
+
+    You call forth the metal that flows through your veins, welding it together with the weapon you wield. For the duration of this spell, you can’t drop your weapon, and you gain a +4 circumstance bonus to your Reflex DC against attempts to Disarm you.

@@ -1,0 +1,31 @@
+# Impossible Magic p. 166. Carried for spell lists, builds, and its stat-block text: the cast reports `tacky-pine-sap`
+# to the host, which runs the spell.
+id: tacky-pine-sap
+rank: 2
+traditions:
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+- wood
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 5
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: tacky-pine-sap
+presentation:
+  name: Tacky Pine Sap
+  slug: tacky-pine-sap
+  description: |-
+    You conjure highly flammable pine sap, covering the area with it. This area becomes difficult terrain. When a creature within the area uses a fire effect or receives fire damage, the sap ignites, dealing 1d6 persistent fire damage to anyone standing on it; this burns up the sap, removing it and its difficult terrain.
+
+    **Heightened (+2)** The persistent fire damage increases by 1d6.

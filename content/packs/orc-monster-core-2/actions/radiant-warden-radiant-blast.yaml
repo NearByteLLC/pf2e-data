@@ -1,0 +1,27 @@
+# generated
+# Monster Core 2 p. 266. Radiant Warden: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: radiant-warden-radiant-blast
+cost:
+  kind: actions
+  amount: 2
+traits:
+- force
+- occult
+area:
+  kind: cone
+  sizeFeet: 50
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 38
+  basic: true
+  damage:
+  - damageType: force
+    damage:
+      count: 10
+      sides: 12
+presentation:
+  name: Radiant Blast
+  slug: radiant-warden-radiant-blast
+  description: |-
+    The radiant warden releases a 50-foot cone of bright energy that deals 10d12 force damage (DC 38 basic Reflex save). The radiant warden can’t use Radiant Blast for 1d4 rounds.

@@ -1,0 +1,39 @@
+# Impossible Magic p. 132. Carried for spell lists, builds, and its stat-block text: the cast reports `dimensional-drop`
+# to the host, which runs the spell.
+id: dimensional-drop
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- extradimensional
+- manipulate
+- teleportation
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: dimensional-drop
+presentation:
+  name: Dimensional Drop
+  slug: dimensional-drop
+  description: |-
+    **Targets** 1 creature standing on the ground
+
+    You place a portal on the ground directly beneath a creature. That target immediately plummets into extradimensional space, falling a distance through an infinite, featureless void before being forcibly ejected from a portal that appears right above their original space and taking the appropriate fall damage. The target must attempt a Reflex saving throw. The DC to Arrest a Fall is equal to your spell DC.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target falls 10 feet through the void before reappearing.
+
+    **Failure** The target falls 20 feet through the void before reappearing.
+
+    **Critical Failure** The target falls 40 feet through the void before reappearing.
+
+    **Heightened (5th)** You can target up to 5 creatures within range.

@@ -1,0 +1,152 @@
+# generated
+# Monster Core 2 p. 134. Printed statistics; what no member carries is in the description as the printed line.
+id: young-whisper-dragon
+level: 7
+size: large
+traits:
+- dragon
+- occult
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 3
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 15
+  reflex: 13
+  will: 18
+  acrobatics: 12
+  athletics: 14
+  deception: 13
+  diplomacy: 15
+  intimidation: 13
+  occultism: 15
+  society: 17
+  stealth: 14
+  lore:
+  - subject: Underworld
+    value: 17
+speedFeet: 40
+speeds:
+  fly: 140
+maximumHitPoints: 110
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+immunities:
+- condition: confused
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 16
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-whisper-dragon-information-network
+- kind: action
+  value: young-whisper-dragon-diplomatic-solution
+- kind: action
+  value: young-whisper-dragon-distracting-whisper
+- kind: action
+  value: young-whisper-dragon-cogitation-breath
+- kind: action
+  value: young-whisper-dragon-draconic-frenzy
+- kind: feature
+  value: young-whisper-dragon-draconic-momentum
+- kind: action
+  value: young-whisper-dragon-steal-knowledge
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 25
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: embed-message
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+presentation:
+  name: Young Whisper Dragon
+  slug: young-whisper-dragon
+  description: |-
+    **Perception** +17 to Sense Motive

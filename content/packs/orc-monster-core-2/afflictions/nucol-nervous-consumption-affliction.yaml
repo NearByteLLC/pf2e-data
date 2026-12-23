@@ -1,0 +1,63 @@
+# generated
+# Monster Core 2 p. 275. Nucol.
+id: nucol-nervous-consumption-affliction
+level: 4
+traits:
+- disease
+- divine
+- emotion
+- mental
+save: fortitude
+dc: 21
+onset:
+  kind: minutes
+  amount: 1
+stages:
+- effects:
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+    duration:
+      kind: days
+      amount: 1
+  duration:
+    kind: days
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: clumsy
+    value: 1
+    duration:
+      kind: days
+      amount: 1
+  - kind: applyCondition
+    condition: stupefied
+    value: 2
+    duration:
+      kind: days
+      amount: 1
+  duration:
+    kind: days
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: days
+      amount: 1
+  - kind: applyCondition
+    condition: stupefied
+    value: 3
+    duration:
+      kind: days
+      amount: 1
+  duration:
+    kind: days
+    amount: 1
+presentation:
+  name: Nervous Consumption
+  slug: nucol-nervous-consumption-affliction

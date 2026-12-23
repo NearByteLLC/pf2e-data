@@ -1,0 +1,26 @@
+# Impossible Magic p. 162. Carried for spell lists, builds, and its stat-block text: the cast reports `shift-
+# perspective` to the host, which runs the spell.
+id: shift-perspective
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- scrying
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: shift-perspective
+presentation:
+  name: Shift Perspective
+  slug: shift-perspective
+  description: |-
+    You throw one item of light Bulk or less that you’re holding to a location within range that you can see, then gain temporary vision from where that object lands. The object sees in all directions with your normal visual senses. You can Sustain this spell to switch between the thrown object’s perspective and your regular vision while the spell is active, but you can only see through one perspective at a time. You can Dismiss this spell.

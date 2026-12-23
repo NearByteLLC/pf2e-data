@@ -1,0 +1,87 @@
+# generated
+# Monster Core 2 p. 244. Printed statistics; what no member carries is in the description as the printed line.
+id: khravgodon
+level: 9
+size: huge
+traits:
+- animal
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 5
+  intelligence: -4
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 18
+  armorClass: 27
+  fortitude: 20
+  reflex: 18
+  will: 16
+  athletics: 16
+  stealth: 18
+  survival: 18
+speedFeet: 30
+speeds:
+  burrow: 15
+  climb: 15
+maximumHitPoints: 160
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+resistances:
+- type: acid
+  value: 10
+- type: poison
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - deadly: d12
+- key: claw
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+- key: tail
+  attackModifier: 21
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: action
+  value: khravgodon-feign-death
+- kind: action
+  value: giant-opossum-revived-retaliation
+- kind: action
+  value: khravgodon-crush-chitin
+- kind: feature
+  value: khravgodon-grasping-tail
+- kind: feature
+  value: saves-vs-disease-circumstance-2
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Khravgodon
+  slug: khravgodon

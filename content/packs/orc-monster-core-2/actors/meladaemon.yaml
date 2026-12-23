@@ -1,0 +1,131 @@
+# generated
+# Monster Core 2 p. 79. Printed statistics; what no member carries is in the description as the printed line.
+id: meladaemon
+level: 11
+size: large
+traits:
+- daemon
+- fiend
+- unholy
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 6
+  intelligence: 3
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 21
+  armorClass: 31
+  fortitude: 23
+  reflex: 20
+  will: 19
+  acrobatics: 20
+  athletics: 21
+  deception: 23
+  intimidation: 23
+  religion: 20
+  stealth: 23
+  survival: 19
+speedFeet: 25
+speeds:
+  fly: 50
+maximumHitPoints: 225
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: imprecise
+  rangeFeet: 30
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+immunities:
+- effectTrait: death
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 24
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  traits:
+  - magical
+  riders:
+  - meladaemon-daemonic-famine
+- key: claw
+  attackModifier: 24
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+  - meladaemon-withering-touch
+grants:
+- kind: feature
+  value: meladaemon-consumptive-aura
+- kind: action
+  value: meladaemon-withering-opportunity
+- kind: action
+  value: meladaemon-daemonic-famine
+- kind: action
+  value: meladaemon-withering-touch
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 31
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+presentation:
+  name: Meladaemon
+  slug: meladaemon
+  description: |-
+    **Melee** [one-action] jaws +24 (magical, reach 10 feet, unholy), **Damage** 2d12+16 plus daemonic famine
+
+    **Rituals** DC 31; blight

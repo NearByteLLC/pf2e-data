@@ -1,0 +1,27 @@
+# Impossible Magic p. 151. Carried for spell lists, builds, and its stat-block text: the cast reports `lively-flight` to
+# the host, which runs the spell.
+id: lively-flight
+rank: 3
+traditions:
+- divine
+traits:
+- concentrate
+- healing
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+effects:
+- kind: reportInformation
+  topic: lively-flight
+presentation:
+  name: Lively Flight
+  slug: lively-flight
+  description: |-
+    **Targets** 1 willing living creature
+
+    Healing energy spirals toward your target, taking shape around them like majestic wings of vital energy. The target regains 6d8 Hit Points and can Fly up to 30 feet as a free action along a path of their choice; this movement doesn’t trigger reactions but can never put the target in danger, so if they attempt to move toward an enemy or into a hazard, the movement immediately ends.
+
+    **Heightened (+1)** The healing increases by 2d8.

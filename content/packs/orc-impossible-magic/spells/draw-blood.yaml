@@ -1,0 +1,33 @@
+# Impossible Magic p. 133. Carried for spell lists, builds, and its stat-block text: the cast reports `draw-blood` to
+# the host, which runs the spell.
+id: draw-blood
+rank: 2
+traditions:
+- occult
+- primal
+traits:
+- attack
+- concentrate
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: draw-blood
+presentation:
+  name: Draw Blood
+  slug: draw-blood
+  description: |-
+    **Range** touch; **Targets** 1 living creature
+
+    The palm of your hand grows a mouth with impossibly long fangs that ache to drink your enemies’ blood. Make a melee spell attack against a target. On a hit, you deal 4d4 piercing damage and 2 persistent bleed damage (or double damage on a critical hit). For the duration of the spell, you regain 2 Hit Points each time the target takes bleed damage.
+
+    **Heightened (+1)** The piercing damage increases by 2d4, and the persistent bleed damage and healing increase by 1.

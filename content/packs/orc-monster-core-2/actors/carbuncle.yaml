@@ -1,0 +1,84 @@
+# generated
+# Monster Core 2 p. 68. Printed statistics; what no member carries is in the description as the printed line.
+id: carbuncle
+level: 1
+size: tiny
+traits:
+- rare
+- beast
+attributes:
+  strength: -3
+  dexterity: 0
+  constitution: 3
+  intelligence: -2
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 8
+  reflex: 3
+  will: 6
+  stealth: 3
+  survival: 6
+speedFeet: 15
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: treasureSense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 500
+strikes:
+- key: jaws
+  attackModifier: 5
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - finesse
+grants:
+- kind: feature
+  value: carbuncle-carbuncle-empathy
+- kind: feature
+  value: carbuncle-treasure-sense
+- kind: feature
+  value: carbuncle-easy-to-influence
+- kind: action
+  value: carbuncle-fatal-faker
+- kind: action
+  value: carbuncle-specious-suggestion
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 18
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: levitate
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: jump
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+presentation:
+  name: Carbuncle
+  slug: carbuncle
+  description: |-
+    **Languages** carbuncle empathy 30 feet
+
+    **Skills** Stealth +3 (+7 in grass or undergrowth)
+
+    **Primal Innate Spells** *levitate* (self only)

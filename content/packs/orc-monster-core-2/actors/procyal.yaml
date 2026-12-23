@@ -1,0 +1,172 @@
+# generated
+# Monster Core 2 p. 18. Printed statistics; what no member carries is in the description as the printed line.
+id: procyal
+level: 8
+traits:
+- agathion
+- celestial
+- holy
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 6
+  intelligence: 5
+  wisdom: 6
+  charisma: 4
+statistics:
+  perception: 18
+  armorClass: 26
+  fortitude: 16
+  reflex: 14
+  will: 18
+  acrobatics: 14
+  deception: 18
+  diplomacy: 16
+  medicine: 16
+  nature: 16
+  religion: 16
+  society: 17
+  stealth: 16
+  survival: 16
+  thievery: 14
+  lore:
+  - settingSlot: agathion-plane
+    value: 15
+speedFeet: 25
+maximumHitPoints: 170
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: halfling-language
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: unholy
+  value: 10
+strikes:
+- key: shortsword
+  attackModifier: 19
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+- key: claw
+  attackModifier: 18
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+grants:
+- kind: action
+  value: procyal-change-shape
+- kind: feature
+  value: procyal-raccoons-whimsy
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 26
+  attack: 18
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-creature
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+- key: champion-devotion
+  tradition: divine
+  type: focus
+  dc: 26
+  rank: 4
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: lay-on-hands
+presentation:
+  name: Procyal
+  slug: procyal
+  description: |-
+    **Languages** *speak with animals*, *truespeech*
+
+    **Skills** Society +17 (+19 to Create Forgery)
+
+    **Items** +1 striking shortsword

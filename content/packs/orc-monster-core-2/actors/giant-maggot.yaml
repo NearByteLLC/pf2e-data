@@ -1,0 +1,53 @@
+# generated
+# Monster Core 2 p. 157. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-maggot
+level: 0
+traits:
+- animal
+attributes:
+  strength: 2
+  dexterity: -1
+  constitution: 3
+  intelligence: -5
+  wisdom: 1
+  charisma: -5
+statistics:
+  perception: 3
+  armorClass: 13
+  fortitude: 9
+  reflex: 3
+  will: 3
+  athletics: 6
+speedFeet: 10
+maximumHitPoints: 15
+senses:
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+immunities:
+- effectTrait: visual
+strikes:
+- key: mandibles
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 2
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: action
+  value: giant-maggot-regurgitation
+- kind: action
+  value: giant-maggot-gnaw-flesh
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Maggot
+  slug: giant-maggot
+  description: |-
+    **Perception** no vision

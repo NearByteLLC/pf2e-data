@@ -1,0 +1,68 @@
+# generated
+# Monster Core 2 p. 191. Printed statistics; what no member carries is in the description as the printed line.
+id: hippopotamus
+level: 5
+size: large
+traits:
+- animal
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 6
+  intelligence: -4
+  wisdom: 4
+  charisma: -2
+statistics:
+  perception: 11
+  armorClass: 21
+  fortitude: 15
+  reflex: 9
+  will: 11
+  athletics: 13
+  stealth: 11
+  survival: 11
+speedFeet: 25
+speeds:
+  swim: 20
+maximumHitPoints: 85
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - deadly: d10
+- key: foot
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+grants:
+- kind: feature
+  value: hippopotamus-deep-breath
+- kind: action
+  value: aquatic-ambush
+- kind: action
+  value: hippopotamus-capsize
+- kind: action
+  value: trample
+presentation:
+  name: Hippopotamus
+  slug: hippopotamus
+  description: |-
+    **Skills** Stealth +11 (+13 in water)
+
+    **Aquatic Ambush** [one-action] 30 feet
+
+    **Trample** [three-actions] Medium or smaller, foot, DC 22

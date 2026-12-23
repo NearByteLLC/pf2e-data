@@ -1,0 +1,106 @@
+# generated
+# Monster Core 2 p. 347. Printed statistics; what no member carries is in the description as the printed line.
+id: sacristan
+level: 10
+traits:
+- fiend
+- unholy
+- velstrac
+attributes:
+  strength: 6
+  dexterity: 5
+  constitution: 6
+  intelligence: 0
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 19
+  armorClass: 30
+  fortitude: 22
+  reflex: 19
+  will: 17
+  acrobatics: 19
+  athletics: 22
+  intimidation: 18
+  stealth: 21
+  lore:
+  - subject: Torture
+    value: 16
+speedFeet: 25
+maximumHitPoints: 175
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: shadow-language
+immunities:
+- cold
+weaknesses:
+- trait: holy
+  value: 10
+materialWeaknesses:
+- material: silver
+  amount: 10
+strikes:
+- key: barbed-chain
+  attackModifier: 22
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+  - trip
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: augur-painsight
+- kind: feature
+  value: sacristan-staggering-servitude
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: sacristan-focus-gaze
+- kind: action
+  value: sacristan-shadow-scream
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: chilling-darkness
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: 1
+presentation:
+  name: Sacristan
+  slug: sacristan
+  description: |-
+    **HP** regeneration 10 (deactivated by holy or silver)

@@ -1,0 +1,33 @@
+# Impossible Magic p. 91. The master spellcasting benefits: a slot of ranks 7 to 8 from level 18, and master
+# proficiency. Not declared: the prerequisite legendary in the skill associated with your eidolon’s tradition.
+id: master-summoner-spellcasting
+level: 18
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: expert-summoner-spellcasting
+spellcasting:
+  extend:
+    source: basic-summoner-spellcasting
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    repertoire:
+    - level: 18
+      count: 1
+    - level: 20
+      count: 1
+    proficiencyIncreases:
+    - level: 18
+      rank: master
+category: archetype
+presentation:
+  name: Master Summoner Spellcasting
+  slug: master-summoner-spellcasting
+  description: |-
+    You gain the master spellcasting benefits.

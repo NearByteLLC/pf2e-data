@@ -1,0 +1,97 @@
+# generated
+# Monster Core 2 p. 163. Printed statistics; what no member carries is in the description as the printed line.
+id: ash-giant
+level: 11
+size: large
+traits:
+- giant
+- humanoid
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 6
+  intelligence: -1
+  wisdom: 4
+  charisma: -2
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 23
+  reflex: 18
+  will: 21
+  athletics: 24
+  crafting: 16
+  diplomacy: 16
+  intimidation: 21
+  survival: 21
+speedFeet: 30
+maximumHitPoints: 240
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+strikes:
+- key: war-flail
+  attackModifier: 25
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - disarm
+  - magical
+  - sweep
+  - trip
+  riders:
+  - ash-giant-gore-grinder
+- key: fist
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+  - unarmed
+- key: piggy-clod
+  attackModifier: 24
+  rangeIncrementFeet: 40
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - brutal
+  - thrown
+grants:
+- kind: feature
+  value: ash-giant-vermin-empathy
+- kind: feature
+  value: ash-giant-tumor-pop
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: ash-giant-blastboil
+- kind: action
+  value: ash-giant-gore-grinder
+- kind: action
+  value: ash-giant-tangle-topple
+- kind: feature
+  value: saves-vs-disease-status-2
+presentation:
+  name: Ash Giant
+  slug: ash-giant
+  description: |-
+    **Skills** Diplomacy +16 (+17 with vermin)
+
+    **Items** piggy clod (6), +1 striking war flail
+
+    **Ranged** [one-action] piggy clod +24 (brutal, thrown 40 feet), **Damage** 2d8+7 slashing plus 5 slashing splash damage

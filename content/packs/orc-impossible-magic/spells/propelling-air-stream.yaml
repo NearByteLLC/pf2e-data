@@ -1,0 +1,34 @@
+# Impossible Magic p. 158. Carried for spell lists, builds, and its stat-block text: the cast reports `propelling-air-
+# stream` to the host, which runs the spell.
+id: propelling-air-stream
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- air
+- attack
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: untilEndOfNextTurn
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: propelling-air-stream
+presentation:
+  name: Propelling Air Stream
+  slug: propelling-air-stream
+  description: |-
+    You shoot out a high-speed blast of air that propels you into the air. Make a ranged spell attack against a target’s AC. On a success, the target takes 2d6 bludgeoning damage (or double damage on a critical hit). Regardless of whether you hit, you gain a fly Speed of 15 feet until the end of your next turn.
+
+    **Heightened (+1)** The damage increases by 2d6.

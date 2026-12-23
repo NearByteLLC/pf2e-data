@@ -1,0 +1,24 @@
+# generated
+# Monster Core 2 p. 40. Argorth: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: argorth-ground-pound
+cost:
+  kind: actions
+  amount: 2
+area:
+  kind: emanation
+  sizeFeet: 10
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 27
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 5
+      sides: 8
+presentation:
+  name: Ground Pound
+  slug: argorth-ground-pound
+  description: |-
+    The argorth rears up its massive bulk and slams it downward with incredible force. Each creature in a 10-foot emanation takes 5d8 bludgeoning damage (DC 27 basic Reflex save). A creature who critically fails this save is also knocked prone.

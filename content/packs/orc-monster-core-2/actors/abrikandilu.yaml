@@ -1,0 +1,99 @@
+# generated
+# Monster Core 2 p. 91. Printed statistics; what no member carries is in the description as the printed line.
+id: abrikandilu
+level: 4
+traits:
+- demon
+- fiend
+- unholy
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: -2
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 19
+  fortitude: 14
+  reflex: 9
+  will: 7
+  athletics: 12
+  intimidation: 8
+speedFeet: 25
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: holy
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 14
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+- key: jaws
+  attackModifier: 14
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  riders:
+  - abrikandilu-loathsome-bite
+- key: hurled-debris
+  attackModifier: 11
+  rangeIncrementFeet: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+grants:
+- kind: feature
+  value: abrikandilu-hatred-of-mirrors
+- kind: action
+  value: abrikandilu-loathsome-bite
+- kind: action
+  value: abrikandilu-wreck
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 20
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 2
+    uses: 2
+presentation:
+  name: Abrikandilu
+  slug: abrikandilu
+  description: |-
+    **Rituals** DC 20; demonic pact

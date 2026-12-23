@@ -1,0 +1,86 @@
+# generated
+# Monster Core 2 p. 21. Printed statistics; what no member carries is in the description as the printed line.
+id: aigamuxa
+level: 8
+size: large
+traits:
+- uncommon
+- giant
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 6
+  intelligence: -2
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 19
+  armorClass: 27
+  fortitude: 19
+  reflex: 16
+  will: 13
+  athletics: 18
+  intimidation: 16
+  stealth: 14
+speedFeet: 30
+maximumHitPoints: 140
+senses:
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: claw
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: jaws
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 9
+grants:
+- kind: feature
+  value: aigamuxa-limited-vision
+- kind: feature
+  value: aigamuxa-weak-feet
+- kind: action
+  value: aigamuxa-burrowed-ambush
+- kind: action
+  value: aigamuxa-burrowing-concealment
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 12
+        flat: 4
+- kind: action
+  value: aigamuxa-toss-up-and-gulp-down
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Aigamuxa
+  slug: aigamuxa
+  description: |-
+    **Skills** Stealth +14 (+18 in deserts)
+
+    **Swallow Whole** [one-action] Small, 2d12+4 bludgeoning, Rupture 22

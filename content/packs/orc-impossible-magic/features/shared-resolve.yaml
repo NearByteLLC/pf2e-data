@@ -1,0 +1,26 @@
+# Impossible Magic p. 68. The proficiency increase is the class’s own row. The summoner’s success on a Will save becomes
+# a critical success. Not declared: the eidolon’s.
+id: shared-resolve
+level: 15
+traits:
+- summoner
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Shared Resolve
+  slug: shared-resolve
+  description: |-
+    You and your eidolon steel your minds together against effects that threaten you, each protecting the other’s mind from danger. Your and your eidolon’s proficiency ranks for Will saves increase to master. When you roll a success on a Will save, you get a critical success instead. When your eidolon rolls a success on a Will save, they get a critical success instead.

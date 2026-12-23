@@ -1,0 +1,171 @@
+# generated
+# Monster Core 2 p. 96. Printed statistics; what no member carries is in the description as the printed line.
+id: denizen-of-the-forbidden-plateau
+level: 8
+traits:
+- aberration
+- dream
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 4
+  intelligence: 6
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 17
+  armorClass: 27
+  fortitude: 16
+  reflex: 19
+  will: 17
+  acrobatics: 15
+  athletics: 15
+  deception: 19
+  occultism: 18
+  stealth: 17
+  thievery: 17
+  lore:
+  - subject: Sailing
+    value: 20
+speedFeet: 30
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+immunities:
+- cold
+resistances:
+- category: precision
+  value: 10
+strikes:
+- key: kukri
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  - trip
+- key: jaws
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  riders:
+  - denizen-of-the-forbidden-plateau-debilitating-bite
+grants:
+- kind: feature
+  value: denizen-of-the-forbidden-plateau-no-breath
+- kind: feature
+  value: denizen-of-the-forbidden-plateau-planar-fast-healing
+- kind: action
+  value: denizen-of-the-forbidden-plateau-debilitating-bite
+- kind: feature
+  value: denizen-of-the-forbidden-plateau-plateau-ruby
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 26
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: outcasts-curse
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hypnotize
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: levitate
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: locate
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Denizen of {{slot:forbiddenPlateau}}
+  slug: denizen-of-the-forbidden-plateau
+  slots:
+    forbiddenPlateau:
+      id: forbidden-plateau
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** +1 striking kukri, ruby of {{slot:forbiddenPlateau}} worth 30 gp (2)
+
+    **Resistances** critical hits 10
+
+    **HP** planar fast healing 5

@@ -1,0 +1,105 @@
+# generated
+# Monster Core 2 p. 115. Printed statistics; what no member carries is in the description as the printed line.
+id: divine-warden-of-death
+level: 6
+size: large
+traits:
+- uncommon
+- construct
+- mindless
+living: false
+attributes:
+  strength: 5
+  dexterity: -2
+  constitution: 4
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 17
+  reflex: 11
+  will: 14
+  athletics: 15
+speedFeet: 30
+maximumHitPoints: 95
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: dagger
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - agile
+  - magical
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: divine-warden-of-death-divine-destruction
+- kind: feature
+  value: divine-warden-of-death-faith-bound
+- kind: feature
+  value: divine-warden-of-death-faithful-weapon
+- kind: feature
+  value: divine-warden-of-death-instrument-of-faith
+- kind: action
+  value: divine-warden-of-death-mask-of-fate
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 21
+  attack: 13
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+- key: cleric-domain
+  tradition: divine
+  type: focus
+  dc: 21
+  rank: 3
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: deaths-call
+  - spell:
+      packId: orc-player-core
+      id: healers-blessing
+presentation:
+  name: Divine Warden of {{slot:deathDeity}}
+  slug: divine-warden-of-death
+  slots:
+    deathDeity:
+      id: death-deity

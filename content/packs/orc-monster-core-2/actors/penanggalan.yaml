@@ -1,0 +1,91 @@
+# generated
+# Monster Core 2 p. 249. Printed statistics; what no member carries is in the description as the printed line.
+id: penanggalan
+level: 5
+traits:
+- aberration
+- tanggal
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 11
+  armorClass: 22
+  fortitude: 9
+  reflex: 16
+  will: 11
+  athletics: 12
+  deception: 14
+  intimidation: 12
+  stealth: 14
+  lore:
+  - subject: Midwifery
+    value: 9
+speedFeet: 0
+speeds:
+  fly: 40
+maximumHitPoints: 85
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+weaknesses:
+- type: slashing
+  value: 5
+strikes:
+- key: proboscis-tongue
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - finesse
+  riders:
+  - penanggalan-penanggalan-bile
+- key: entrails
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: penanggalan-spewing-bile
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 4
+        flat: 3
+    dc: 21
+- kind: action
+  value: penanggalan-elongate-tongue
+- kind: action
+  value: penanggalan-penanggalan-bile
+- kind: action
+  value: penanggalan-ride-corpse
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Penanggalan
+  slug: penanggalan
+  description: |-
+    **Constrict** [one-action] 2d4+3 bludgeoning, DC 21

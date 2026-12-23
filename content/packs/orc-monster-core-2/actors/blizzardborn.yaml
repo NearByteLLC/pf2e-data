@@ -1,0 +1,71 @@
+# generated
+# Monster Core 2 p. 151. Printed statistics; what no member carries is in the description as the printed line.
+id: blizzardborn
+level: 6
+traits:
+- cold
+- elemental
+- water
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: 0
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 16
+  reflex: 12
+  will: 14
+  athletics: 15
+  stealth: 14
+speedFeet: 25
+maximumHitPoints: 105
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: water-elemental-language
+immunities:
+- bleed
+- cold
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: ice-claw
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  traits:
+  - versatile:
+    - bludgeoning
+grants:
+- kind: feature
+  value: blizzardborn-snow-vision
+- kind: action
+  value: blizzardborn-shattering-ice
+- kind: feature
+  value: blizzardborn-ice-burrow
+presentation:
+  name: Blizzardborn
+  slug: blizzardborn
+  description: |-
+    **Skills** Stealth +14 (+16 in ice or snow)
+
+    **Speed** ice burrow 20 feet

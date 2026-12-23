@@ -1,0 +1,93 @@
+# generated
+# Monster Core 2 p. 63. Printed statistics; what no member carries is in the description as the printed line.
+id: brownie
+level: 1
+size: tiny
+traits:
+- fey
+attributes:
+  strength: -2
+  dexterity: 4
+  constitution: 1
+  intelligence: 2
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 4
+  reflex: 9
+  will: 9
+  acrobatics: 7
+  crafting: 5
+  deception: 6
+  stealth: 9
+speedFeet: 20
+maximumHitPoints: 21
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- packId: orc-player-core
+  id: gnomish
+startingItems:
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 7
+  damageModifier: 0
+grants:
+- kind: action
+  value: brownie-baffling-bluff
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mending
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Brownie
+  slug: brownie

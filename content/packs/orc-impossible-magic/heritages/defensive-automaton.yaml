@@ -1,0 +1,21 @@
+# Impossible Magic p. 110. The automaton ancestry is printed in another book, so the prerequisite reads the trait and
+# not the ancestry. Adds the 2 Hit Points between the ancestry’s 8 and the heritage’s 10, and grants Toughness.
+id: defensive-automaton
+traits:
+- automaton
+prerequisites:
+- kind: trait
+  trait: automaton
+grants:
+- kind: feat
+  value: toughness
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value: 2
+presentation:
+  name: Defensive Automaton
+  slug: defensive-automaton
+  description: |-
+    You are built particularly tough. You can withstand more damage than most other automatons. You gain 10 hit points from your ancestry instead of 8. You also gain the Toughness feat.

@@ -1,0 +1,47 @@
+# generated
+# Impossible Magic p. 234. A spellheart, level 5; the spells it casts declared as activations.
+# Not declared: the other effects its text describes, which are carried as text.
+id: greater-all-seeing-eye
+category: gear
+level: 5
+price:
+  gold: 140
+bulk: '-'
+affixesTo:
+- item: armor
+- item: weapon
+labels:
+- magical
+- spellheart
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  casts:
+    spells:
+    - light
+    dc: 20
+- cost:
+    kind: actions
+    amount: 2
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - revealing-light
+    dc: 20
+presentation:
+  name: Greater All-Seeing Eye
+  slug: greater-all-seeing-eye
+  description: |-
+    This glass eyeball is slightly uncanny due to the two brightly colored crystal irises it sports on opposing sides. It helps combatants see their foes even in the darkest of situations.
+
+    - **Armor** You gain resistance 2 to damage from illusion effects.
+    - **Weapon** (fortune) After you cast a light spell by Activating the eye, your own eyesight sharpens until the end of your next turn. If you fail the flat check to target a concealed or hidden opponent with a Strike with the weapon, you can reroll it and take the new result.
+
+    **Activate** Cast a Spell; **Effect** You cast *light*.
+
+    The resistance increases to 4. The spell DC of any spell cast by Activating this item is 20.
+
+    **Activate** Cast a Spell; **Frequency** once per day; **Effect** You cast *revealing light*.

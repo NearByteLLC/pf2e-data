@@ -1,0 +1,93 @@
+# generated
+# Monster Core 2 p. 180. Printed statistics; what no member carries is in the description as the printed line.
+id: invincible-lion
+level: 12
+size: huge
+traits:
+- rare
+- beast
+- primal
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 7
+  intelligence: -3
+  wisdom: 4
+  charisma: -2
+statistics:
+  perception: 25
+  armorClass: 32
+  fortitude: 25
+  reflex: 22
+  will: 19
+  acrobatics: 22
+  athletics: 25
+  intimidation: 25
+  stealth: 22
+  survival: 22
+speedFeet: 35
+speeds:
+  climb: 20
+maximumHitPoints: 215
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+immunities:
+- effectTrait: disease
+resistances:
+- type: fire
+  value: 10
+- type: piercing
+  value: 10
+  except:
+  - bludgeoning
+- type: slashing
+  value: 10
+  except:
+  - bludgeoning
+strikes:
+- key: jaws
+  attackModifier: 26
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 14
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 26
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+grants:
+- kind: action
+  value: invincible-lion-blinding-mane
+- kind: action
+  value: invincible-lion-dual-pounce
+- kind: action
+  value: invincible-lion-rend
+- kind: action
+  value: invincible-lion-vicious-rend
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Lion of {{slot:invincibleLionRegion}}
+  slug: invincible-lion
+  slots:
+    invincibleLionRegion:
+      id: invincible-lion-region

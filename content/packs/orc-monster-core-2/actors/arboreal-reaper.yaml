@@ -1,0 +1,108 @@
+# generated
+# Monster Core 2 p. 34. Printed statistics; what no member carries is in the description as the printed line.
+id: arboreal-reaper
+level: 7
+size: large
+traits:
+- plant
+- wood
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 4
+  intelligence: 2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 17
+  reflex: 13
+  will: 15
+  athletics: 15
+  intimidation: 17
+  nature: 15
+  stealth: 14
+speedFeet: 25
+maximumHitPoints: 130
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-monster-core
+  id: arboreal-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: bludgeoning
+  value: 5
+- type: piercing
+  value: 5
+weaknesses:
+- group: axe
+  value: 5
+- type: fire
+  value: 10
+strikes:
+- key: branch
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+- key: root
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+- key: thorns
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 5
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 4
+grants:
+- kind: action
+  value: arboreal-reaper-leech-moisture
+- kind: action
+  value: knockdown
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: vampiric-feast
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 4
+    uses: constant
+presentation:
+  name: Arboreal Reaper
+  slug: arboreal-reaper
+  description: |-
+    **Languages** *speak with plants*
+
+    **Skills** Stealth +14 (+18 in forests)

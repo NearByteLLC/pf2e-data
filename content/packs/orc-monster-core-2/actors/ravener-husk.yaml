@@ -1,0 +1,96 @@
+# generated
+# Monster Core 2 p. 271. Printed statistics; what no member carries is in the description as the printed line.
+id: ravener-husk
+level: 14
+size: gargantuan
+traits:
+- rare
+- dragon
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 8
+  dexterity: 0
+  constitution: 6
+  intelligence: -5
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 26
+  armorClass: 35
+  fortitude: 28
+  reflex: 22
+  will: 26
+  acrobatics: 22
+  athletics: 28
+speedFeet: 60
+speeds:
+  fly: 180
+maximumHitPoints: 325
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 29
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 16
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 29
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 4
+  damageType: slashing
+  damageModifier: 16
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 31
+- kind: action
+  value: ravener-husk-boneshatter
+- kind: action
+  value: ravener-husk-void-breath
+- kind: action
+  value: ravener-husk-ravenous-repast
+presentation:
+  name: Ravener Husk
+  slug: ravener-husk
+  description: |-
+    **Perception** soulsense 60 feet
+
+    **Frightful Presence** 90 feet, DC 31

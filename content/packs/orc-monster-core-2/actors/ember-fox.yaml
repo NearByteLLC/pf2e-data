@@ -1,0 +1,65 @@
+# generated
+# Monster Core 2 p. 148. Printed statistics; what no member carries is in the description as the printed line.
+id: ember-fox
+level: 2
+size: small
+traits:
+- elemental
+- fire
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: -2
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 6
+  reflex: 10
+  will: 8
+  acrobatics: 8
+  athletics: 5
+  stealth: 8
+speedFeet: 30
+maximumHitPoints: 35
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: fire-elemental-language
+speaks: false
+immunities:
+- bleed
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 4
+    persistent: true
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: action
+  value: ember-fox-cloak-in-embers
+presentation:
+  name: Ember Fox
+  slug: ember-fox

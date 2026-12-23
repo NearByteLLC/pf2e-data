@@ -1,0 +1,119 @@
+# generated
+# Monster Core 2 p. 121. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-coral-dragon
+level: 12
+size: huge
+traits:
+- amphibious
+- dragon
+- primal
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 5
+  intelligence: 3
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 22
+  armorClass: 32
+  fortitude: 25
+  reflex: 20
+  will: 21
+  acrobatics: 20
+  athletics: 22
+  diplomacy: 26
+  intimidation: 26
+  nature: 21
+  society: 18
+  stealth: 22
+  survival: 23
+speedFeet: 30
+speeds:
+  fly: 50
+  swim: 100
+maximumHitPoints: 215
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: water-elemental-language
+immunities:
+- condition: dazzled
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 26
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 26
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 24
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: feature
+  value: adult-coral-dragon-kaleidoscopic-display
+- kind: feature
+  value: adult-coral-dragon-reef-bond
+- kind: action
+  value: adult-coral-dragon-biomineralize
+- kind: action
+  value: young-coral-dragon-draconic-frenzy
+- kind: feature
+  value: young-coral-dragon-draconic-momentum
+- kind: action
+  value: adult-coral-dragon-hydraulic-breath
+- kind: action
+  value: adult-coral-dragon-reef-meld
+- kind: feature
+  value: saves-vs-primal-status-2
+- kind: action
+  value: grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+presentation:
+  name: Adult Coral Dragon
+  slug: adult-coral-dragon
+  description: |-
+    **Skills** Athletics +22 (+26 to Swim)
+
+    **Skills** Stealth +22 (+26 in coral reefs)

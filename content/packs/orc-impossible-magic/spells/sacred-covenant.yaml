@@ -1,0 +1,27 @@
+# Impossible Magic p. 160. Carried for spell lists, builds, and its stat-block text: the cast reports `sacred-covenant`
+# to the host, which runs the spell.
+id: sacred-covenant
+rank: 9
+traditions:
+- divine
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: sacred-covenant
+presentation:
+  name: Sacred Covenant
+  slug: sacred-covenant
+  description: |-
+    **Targets** you and up to 5 willing creatures
+
+    **Requirements** You worship a deity.
+
+    You and your allies make a sacred pact with each other, ensuring that no matter what happens, your quest will be complete. All creatures are bound by your deity’s edicts and anathema. Violating an anathema ends the spell effect on the creature that committed the anathema, but nobody else. When a target would be reduced to 0 Hit Points but not immediately killed, it avoids being knocked out and continues to fight. It remains at 1 Hit Point, gains 50 temporary Hit Points that last for 1 minute, and increases its wounded condition by 1. Each target can only avoid being knocked out in this way once, then becomes immune to *sacred covenant* until its next daily preparations.

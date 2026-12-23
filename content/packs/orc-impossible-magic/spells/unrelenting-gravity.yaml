@@ -1,0 +1,41 @@
+# Impossible Magic p. 169. Carried for spell lists, builds, and its stat-block text: the cast reports `unrelenting-
+# gravity` to the host, which runs the spell.
+id: unrelenting-gravity
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: rounds
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: unrelenting-gravity
+presentation:
+  name: Unrelenting Gravity
+  slug: unrelenting-gravity
+  description: |-
+    Even the fundamental forces of the universe can bend to your magic and submit to your will. You create an isolated but powerful downward force by greatly increasing the force of gravity your target experiences, hampering its movement and pushing it to the ground. The target must attempt a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is encumbered for 1 round.
+
+    **Failure** The target falls prone and is encumbered for 1 round. Additionally, if this spell causes the target to fall, the DC to Arrest a Fall is your spell DC.
+
+    **Critical Failure** The target falls prone and is encumbered for 1 round. Additionally, if this spell causes the target to fall, the target can’t Arrest a Fall, and falling damage is doubled.
+
+    **Heightened (4th)** You can target up to five creatures.

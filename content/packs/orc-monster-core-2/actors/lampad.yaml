@@ -1,0 +1,123 @@
+# generated
+# Monster Core 2 p. 236. Printed statistics; what no member carries is in the description as the printed line.
+id: lampad
+level: 5
+traits:
+- earth
+- fey
+- nymph
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 4
+  intelligence: 2
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 11
+  reflex: 14
+  will: 12
+  acrobatics: 12
+  athletics: 9
+  diplomacy: 14
+  nature: 10
+  occultism: 11
+  performance: 14
+  society: 9
+  stealth: 12
+speedFeet: 25
+speeds:
+  climb: 25
+maximumHitPoints: 85
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: underground-common-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: earthen-fist
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+  - finesse
+- key: light-wisp
+  attackModifier: 14
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: mental
+  damageModifier: 2
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  - damageType: vitality
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: lampad-cavern-dependent
+- kind: action
+  value: lampad-weep
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: shape-stone
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: one-with-stone
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: pummeling-rubble
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Lampad
+  slug: lampad
+  description: |-
+    **Speed** climb 25 feet (on stone only)

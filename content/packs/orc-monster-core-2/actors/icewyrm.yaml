@@ -1,0 +1,96 @@
+# generated
+# Monster Core 2 p. 151. Printed statistics; what no member carries is in the description as the printed line.
+id: icewyrm
+level: 10
+size: huge
+traits:
+- amphibious
+- cold
+- elemental
+- water
+attributes:
+  strength: 7
+  dexterity: 7
+  constitution: 5
+  intelligence: -1
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 19
+  armorClass: 30
+  fortitude: 20
+  reflex: 21
+  will: 17
+  athletics: 21
+speedFeet: 25
+speeds:
+  swim: 60
+maximumHitPoints: 185
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: water-elemental-language
+immunities:
+- bleed
+- cold
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: fire
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 13
+- key: tail
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 13
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  traits:
+  - agile
+- key: ice-shard
+  attackModifier: 23
+  effectTraits:
+  - cold
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 13
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+grants:
+- kind: feature
+  value: icewyrm-explosion
+- kind: action
+  value: icewyrm-breathe-ice-shards
+- kind: feature
+  value: blizzardborn-ice-burrow
+presentation:
+  name: Icewyrm
+  slug: icewyrm
+  description: |-
+    **Speed** ice burrow 20 feet

@@ -1,0 +1,158 @@
+# generated
+# Monster Core 2 p. 259. Printed statistics; what no member carries is in the description as the printed line.
+id: naunet
+level: 7
+size: large
+traits:
+- monitor
+- protean
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 5
+  intelligence: 0
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 18
+  reflex: 14
+  will: 12
+  acrobatics: 14
+  athletics: 16
+  intimidation: 16
+  stealth: 14
+  survival: 12
+speedFeet: 25
+speeds:
+  fly: 30
+  swim: 25
+maximumHitPoints: 120
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: entropySense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: protean
+resistances:
+- category: precision
+  value: 5
+fastHealing: 2
+strikes:
+- key: jaws
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+- key: tail
+  attackModifier: 18
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: tentacle
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - magical
+  riders:
+  - naunet-confounding-slam
+grants:
+- kind: feature
+  value: akizendri-entropy-sense
+- kind: feature
+  value: akizendri-protean-anatomy
+- kind: action
+  value: naunet-adaptive-strike
+- kind: action
+  value: naunet-change-shape
+- kind: action
+  value: naunet-confounding-slam
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 8
+        flat: 8
+    dc: 22
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 25
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: acid-grip
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vampiric-feast
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: constant
+presentation:
+  name: Naunet
+  slug: naunet
+  description: |-
+    **Resistances** protean anatomy 10
+
+    **Speed** unfettered movement
+
+    **Constrict** [one-action] 1d8+8 bludgeoning, DC 22

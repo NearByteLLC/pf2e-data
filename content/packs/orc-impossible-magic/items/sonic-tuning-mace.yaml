@@ -1,0 +1,62 @@
+# generated
+# Impossible Magic p. 211. A weapon, level 9; made from light mace, with the base item's profile and its runes
+# (weapon-potency-1, striking, thundering).
+# Not declared: the other effects its text describes, which are carried as text.
+id: sonic-tuning-mace
+category: weapon
+level: 9
+price:
+  gold: 700
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - thundering
+traits:
+- agile
+- finesse
+- shove
+labels:
+- magical
+- sonic
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  traits:
+  - concentrate
+  - manipulate
+  frequency:
+    period: day
+    count: 1
+  name: Cacophony
+  casts:
+    spells:
+    - noise-blast
+    rank: 4
+    dc: 25
+presentation:
+  name: Sonic Tuning Mace
+  slug: sonic-tuning-mace
+  description: |-
+    This *+1 striking thundering light mace* has twin tips, perfectly spaced to resonate when striking foes.
+
+    **Activate—Cacophony** [two-actions] (concentrate, manipulate)
+
+    **Frequency** once per day; **Effect** You tap the *sonic tuning mace* against a nearby surface to cast a 4th-rank *noise blast* with a DC of 25.

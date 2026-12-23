@@ -1,0 +1,69 @@
+# generated
+# Monster Core 2 p. 340. Printed statistics; what no member carries is in the description as the printed line.
+id: nosferatu-thrall
+level: 8
+traits:
+- uncommon
+- human
+- humanoid
+- unholy
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: 2
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 16
+  reflex: 17
+  will: 14
+  acrobatics: 13
+  athletics: 14
+  deception: 15
+  religion: 14
+speedFeet: 25
+maximumHitPoints: 135
+languages:
+- packId: orc-player-core
+  id: common
+weaknesses:
+- type: mental
+  value: 10
+fastHealing: 5
+strikes:
+- key: greatclub
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - backswing
+  - magical
+  - shove
+- key: fist
+  attackModifier: 18
+  damageCategory: nonlethal
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: nosferatu-thrall-mindbound
+- kind: action
+  value: nosferatu-thrall-rally
+- kind: action
+  value: nosferatu-thrall-swing-back
+presentation:
+  name: Nosferatu Thrall
+  slug: nosferatu-thrall
+  description: |-
+    **Items** +1 striking greatclub

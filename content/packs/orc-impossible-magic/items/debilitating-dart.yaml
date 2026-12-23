@@ -1,0 +1,45 @@
+# generated
+# Impossible Magic p. 209. A weapon, level 9; made from dart, with the base item's profile and its runes
+# (weapon-potency-1, striking, returning).
+# Not declared: the effects its text describes, which are carried as text.
+id: debilitating-dart
+category: weapon
+level: 9
+price:
+  gold: 650
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: ranged
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: dart
+  rangeIncrementFeet: 20
+  criticalSpecialization:
+    group: dart
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - returning
+traits:
+- agile
+- thrown
+labels:
+- magical
+presentation:
+  name: Debilitating Dart
+  slug: debilitating-dart
+  description: |-
+    Forged from black steel, this *+1 striking returning dart* is etched with runes that shimmer with an iridescent glow. A creature struck and damaged by this dart takes a –2 status penalty to its next saving throw against a magical effect within 1 round. The target then becomes immune to this effect for 24 hours.

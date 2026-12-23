@@ -1,0 +1,83 @@
+# generated
+# Monster Core 2 p. 241. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-amoeba
+level: 1
+size: small
+traits:
+- amphibious
+- mindless
+- ooze
+attributes:
+  strength: 3
+  dexterity: -2
+  constitution: 2
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 4
+  armorClass: 8
+  fortitude: 7
+  reflex: 3
+  will: 5
+  athletics: 6
+  stealth: 3
+speedFeet: 10
+speeds:
+  climb: 10
+  swim: 10
+maximumHitPoints: 45
+immunities:
+- acid
+- bleed
+- criticalHits
+- mental
+- effectTrait: mental
+- precision
+- condition: unconscious
+- effectTrait: visual
+weaknesses:
+- type: slashing
+  value: 5
+strikes:
+- key: pseudopod
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: acid
+  damageModifier: 0
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: gutter-ooze-motion-sense
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 4
+    - damageType: acid
+      damage:
+        count: 1
+        sides: 4
+    dc: 17
+- kind: action
+  value: giant-amoeba-envelop
+- kind: feature
+  value: gutter-ooze-weak-acid
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Amoeba
+  slug: giant-amoeba
+  description: |-
+    **Perception** motion sense 60 feet, no vision
+
+    **Constrict** [one-action] 1d4 bludgeoning plus 1d4 acid, DC 17

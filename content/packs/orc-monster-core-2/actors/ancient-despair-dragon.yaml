@@ -1,0 +1,139 @@
+# generated
+# Monster Core 2 p. 124. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-despair-dragon
+level: 18
+size: gargantuan
+traits:
+- uncommon
+- dragon
+- occult
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 4
+  intelligence: 5
+  wisdom: 5
+  charisma: 8
+statistics:
+  perception: 31
+  armorClass: 41
+  fortitude: 28
+  reflex: 30
+  will: 32
+  acrobatics: 31
+  athletics: 33
+  deception: 32
+  diplomacy: 32
+  intimidation: 35
+  occultism: 29
+  society: 29
+  stealth: 33
+speedFeet: 60
+speeds:
+  fly: 180
+maximumHitPoints: 325
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: fearsense
+  channel: other
+  acuity: precise
+  rangeFeet: 60
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 90
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- effectTrait: fear
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 33
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 20
+  traits:
+  - magical
+- key: claws
+  attackModifier: 33
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 20
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 31
+  reachFeet: 25
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-despair-dragon-fearsense
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 60
+    dc: 40
+- kind: action
+  value: ancient-despair-dragon-consume-fear
+- kind: action
+  value: young-despair-dragon-unbidden-thoughts
+- kind: action
+  value: young-despair-dragon-draconic-frenzy
+- kind: feature
+  value: young-despair-dragon-draconic-momentum
+- kind: action
+  value: ancient-despair-dragon-look-behind-you
+- kind: action
+  value: ancient-despair-dragon-shrieking-breath
+- kind: feature
+  value: ancient-despair-dragon-tongue-decoy
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 40
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Ancient Despair Dragon
+  slug: ancient-despair-dragon
+  description: |-
+    **Languages** *truespeech*
+
+    **Frightful Presence** 60 feet, DC 40

@@ -1,0 +1,82 @@
+# generated
+# Monster Core 2 p. 251. Printed statistics; what no member carries is in the description as the printed line.
+id: oread-guard
+level: 1
+traits:
+- human
+- humanoid
+- oread
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 7
+  reflex: 6
+  will: 5
+  athletics: 7
+  crafting: 3
+  medicine: 5
+  society: 3
+  survival: 5
+speedFeet: 20
+maximumHitPoints: 20
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: earth-elemental-language
+startingItems:
+- key: bastard-sword
+  definition:
+    packId: orc-player-core
+    id: bastard-sword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: full-plate
+  definition:
+    packId: orc-player-core
+    id: full-plate
+  placement:
+    kind: worn
+- key: light-hammer
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+- key: steel-shield
+  definition:
+    packId: orc-player-core
+    id: steel-shield
+  placement:
+    kind: held
+    hands:
+    - 1
+strikes:
+- key: bastard-sword
+  weapon: bastard-sword
+  attackModifier: 9
+  damageModifier: 4
+- key: light-hammer
+  weapon: light-hammer
+  attackModifier: 6
+  damageModifier: 4
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: oread-guard-vicious-blow
+presentation:
+  name: Oread Guard
+  slug: oread-guard
+  description: |-
+    **AC** 19 with shield raised

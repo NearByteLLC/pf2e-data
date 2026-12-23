@@ -1,0 +1,113 @@
+# generated
+# Monster Core 2 p. 250. Printed statistics; what no member carries is in the description as the printed line.
+id: naari-pyrochemist
+level: 1
+traits:
+- human
+- humanoid
+- naari
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 2
+  intelligence: 3
+  wisdom: 0
+  charisma: 1
+statistics:
+  perception: 3
+  armorClass: 16
+  fortitude: 5
+  reflex: 6
+  will: 3
+  acrobatics: 6
+  crafting: 6
+  intimidation: 4
+  nature: 3
+  survival: 3
+  thievery: 6
+speedFeet: 25
+maximumHitPoints: 18
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: fire-elemental-language
+startingItems:
+- key: alchemists-toolkit
+  definition:
+    packId: orc-player-core
+    id: alchemists-toolkit
+  placement:
+    kind: stowed
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: flint-and-steel
+  definition:
+    packId: orc-player-core
+    id: flint-and-steel
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+resistances:
+- type: fire
+  value: 1
+strikes:
+- key: dagger
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - thrown
+  - versatile:
+    - slashing
+- key: lesser-alchemists-fire
+  attackModifier: 8
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: fire
+  damageModifier: 0
+  extraDamage:
+  - damageType: fire
+    damage:
+      flat: 1
+    persistent: true
+grants:
+- kind: feature
+  value: naari-pyrochemist-alchemical-items
+- kind: action
+  value: naari-pyrochemist-quick-bomber
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 16
+  attack: 8
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+presentation:
+  name: Naari Pyrochemist
+  slug: naari-pyrochemist
+  description: |-
+    **Items** formula book
+
+    **Ranged** [one-action] lesser alchemist’s fire +8 (range increment 30 feet), **Damage** 1d8 fire plus 1 persistent fire damage and 1 fire splash damage

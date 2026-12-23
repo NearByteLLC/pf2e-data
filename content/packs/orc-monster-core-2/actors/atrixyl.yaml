@@ -1,0 +1,105 @@
+# generated
+# Monster Core 2 p. 46. Printed statistics; what no member carries is in the description as the printed line.
+id: atrixyl
+level: 11
+traits:
+- rare
+- aberration
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 4
+  intelligence: 3
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 22
+  armorClass: 31
+  fortitude: 24
+  reflex: 21
+  will: 18
+  acrobatics: 22
+  arcana: 20
+  athletics: 22
+  deception: 18
+  diplomacy: 18
+  intimidation: 20
+  occultism: 20
+  stealth: 22
+  survival: 16
+  lore:
+  - subject: Sinspawn
+    value: 20
+  - settingSlot: ancient-empire
+    value: 20
+speedFeet: 30
+speeds:
+  climb: 30
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: trueSinScent
+  channel: other
+  acuity: precise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: elven
+- settingSlot: underground-common-language
+- settingSlot: ancient-empire-language
+immunities:
+- condition: controlled
+resistances:
+- type: mental
+  value: 10
+weaknesses:
+- type: acid
+  value: 10
+strikes:
+- key: fist
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-push
+grants:
+- kind: feature
+  value: atrixyl-true-sin-scent
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: atrixyl-spell-break
+- kind: action
+  value: atrixyl-absorb-sin
+- kind: action
+  value: atrixyl-change-shape
+- kind: feature
+  value: atrixyl-insectile-agility
+- kind: action
+  value: atrixyl-resonating-kick
+- kind: action
+  value: atrixyl-roundhouse-smash
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-push
+  parameters:
+    distance: 5
+presentation:
+  name: Atrixyl
+  slug: atrixyl
+  description: |-
+    **Skills** Survival +16 (+20 when Tracking aberrations)

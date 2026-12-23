@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 178. Grioth Scout: exposes a creature its Strike damages.
+id: grioth-scout-grioth-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: grioth-scout-grioth-venom
+effects:
+- kind: applyAffliction
+  affliction: grioth-scout-grioth-venom-affliction
+  recipient: target
+presentation:
+  name: Grioth Venom
+  slug: grioth-scout-grioth-venom-exposure

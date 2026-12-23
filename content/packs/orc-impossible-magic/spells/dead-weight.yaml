@@ -1,0 +1,40 @@
+# Impossible Magic p. 181. Carried for spell lists, builds, and its stat-block text: the cast reports `dead-weight` to
+# the host, which runs the spell.
+id: dead-weight
+rank: 1
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- necromancer
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: rounds
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: dead-weight
+presentation:
+  name: Dead Weight
+  slug: dead-weight
+  description: |-
+    **Range** 30 feet, **Targets** 1 of your thralls
+
+    You command a thrall to hurl itself on another creature, fusing their flesh together. The target thrall launches itself at a creature within 15 feet, and the target must attempt a Fortitude saving throw. The target thrall is destroyed.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is off-guard.
+
+    **Failure** The target is slowed 1 and off-guard.
+
+    **Critical Failure** The target is slowed 2 and off-guard.

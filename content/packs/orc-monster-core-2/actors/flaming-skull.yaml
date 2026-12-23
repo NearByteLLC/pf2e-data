@@ -1,0 +1,84 @@
+# generated
+# Monster Core 2 p. 56. Printed statistics; what no member carries is in the description as the printed line.
+id: flaming-skull
+level: 2
+size: tiny
+traits:
+- mindless
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: -5
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 5
+  reflex: 10
+  will: 7
+  acrobatics: 8
+  athletics: 7
+speedFeet: 15
+speeds:
+  fly: 30
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- fire
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+weaknesses:
+- type: vitality
+  value: 3
+strikes:
+- key: forehead
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - finesse
+- key: spitfire
+  attackModifier: 10
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 12
+  damageType: fire
+  damageModifier: 2
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: flaming-skull-fiery-explosion
+- kind: feature
+  value: flaming-skull-flaming-shroud
+presentation:
+  name: Flaming Skull
+  slug: flaming-skull
+  description: |-
+    **Skills** Acrobatics +8 (+10 to Maneuver in Flight)

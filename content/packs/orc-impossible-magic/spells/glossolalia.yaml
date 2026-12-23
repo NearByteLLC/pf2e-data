@@ -1,0 +1,40 @@
+# Impossible Magic p. 142. Carried for spell lists, builds, and its stat-block text: the cast reports `glossolalia` to
+# the host, which runs the spell.
+id: glossolalia
+rank: 5
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- incapacitation
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: glossolalia
+presentation:
+  name: Glossolalia
+  slug: glossolalia
+  description: |-
+    **Duration** varies
+
+    You scramble the ability of the target to use language, causing them to speak in unintelligible tongues.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** For 1 round, the target’s language becomes unintelligible, they’re unable to communicate ideas with other creatures, and any action they take with the linguistic trait fails.
+
+    **Failure** As success, and the target can’t cast spells that require incantations for the duration. Spells with the subtle trait don’t require incantations.
+
+    **Critical Failure** As failure, except the duration is 1 minute.

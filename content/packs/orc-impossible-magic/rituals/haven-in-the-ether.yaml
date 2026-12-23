@@ -1,0 +1,78 @@
+# Impossible Magic p. 193. A rank-9 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the duration, which varies; the haven and
+# its entrance; that a secondary caster past the number of checks attempts none. Plane slot `fey-plane` stands for a
+# name the printed text gives (eng/setting-terms.yaml). Plane slot `shadow-plane` stands for a name the printed text
+# gives (eng/setting-terms.yaml). Plane slot `vitality-plane` stands for a name the printed text gives (eng/setting-
+# terms.yaml).
+id: haven-in-the-ether
+rank: 9
+traits:
+- rare
+- extradimensional
+- teleportation
+castTimeMinutes: 10080
+cost:
+  kind: material
+  amount: 25000
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: legendary
+  skills:
+  - arcana
+  - occultism
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - arcana
+  - occultism
+  - crafting
+  - survival
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 20
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Haven in the Ether
+  slug: haven-in-the-ether
+  slots:
+    feyPlane:
+      id: fey-plane
+    shadowPlane:
+      id: shadow-plane
+    vitalityPlane:
+      id: vitality-plane
+  description: |-
+    **Cast** 1 week; **Cost** building materials worth 25,000 gp; **Secondary Casters** 3
+
+    **Primary Check** Arcana (legendary) or Occultism (legendary); **Secondary Checks** Arcana or Occultism, or Crafting or Survival
+
+    **Range** 120 feet; **Area** 20-foot burst
+
+    **Duration** varies
+
+    You create an extradimensional haven that pierces through the overlapping planes ({{slot:vitalityPlane}}, the Ethereal Plane, {{slot:feyPlane}}, the Universe, {{slot:shadowPlane}}, and the Void). The haven’s entrance is accessible on all the overlapping planes, in the same location on each. Your haven takes on the appearance that you choose, such as a cottage, a tree, a tower, or a cave. You and any attuned creature (see below) can enter the haven from any of the above planes; the haven is invisible and inaccessible to all other creatures. A creature inside the haven can select which overlapping plane they appear in when they exit it. If a creature is in the haven when the ritual’s duration ends, they appear in an overlapping plane of their choice.
+
+    You and the secondary casters become attuned to the haven at the successful conclusion of the ritual. You can attune additional creatures to your haven as a 10-minute activity while within 15 feet of an entrance. Once attuned, a creature constantly senses the haven’s location, including its direction and distance, while they share a plane with one of its entrances. You can Dismiss this attunement for any number of creatures while you are within the haven.
+
+    **Critical Success** The duration is 1 month.
+
+    **Success** The duration is 1 week.
+
+    **Failure** The haven fails to pierce through planes.
+
+    **Critical Failure** Your haven attracts pests from the Ethereal Plane, which sap its resonant energy. These creatures swarm it until they’ve fully consumed the ritual’s magic, likely attacking the casters in the process.

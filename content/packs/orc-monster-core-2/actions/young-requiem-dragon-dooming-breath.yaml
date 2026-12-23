@@ -1,0 +1,35 @@
+# generated
+# Monster Core 2 p. 126. Young Requiem Dragon: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: young-requiem-dragon-dooming-breath
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- spirit
+area:
+  kind: line
+  sizeFeet: 60
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 30
+  basic: true
+  damage:
+  - damageType: spirit
+    damage:
+      count: 9
+      sides: 8
+presentation:
+  name: Dooming Breath
+  slug: young-requiem-dragon-dooming-breath
+  slots:
+    vitalityPlane:
+      id: vitality-plane
+  description: |-
+    Energy from {{slot:vitalityPlane}} erupts from the dragon’s mouth, dealing 9d8 spirit damage in a 60-foot line (DC 30 basic Reflex save). Undead creatures who fail the save must also succeed at a DC 30 Will save or become doomed 1. If the target is already doomed, the doomed value increases by 1 (to a maximum of doomed 4). The dragon can’t use Dooming Breath again for 1d4 rounds.

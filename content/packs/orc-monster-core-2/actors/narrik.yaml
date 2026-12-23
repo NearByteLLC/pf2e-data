@@ -1,0 +1,76 @@
+# generated
+# Monster Core 2 p. 233. Printed statistics; what no member carries is in the description as the printed line.
+id: narrik
+level: 7
+traits:
+- aberration
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 2
+  intelligence: -1
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 18
+  reflex: 15
+  will: 12
+  athletics: 17
+  intimidation: 17
+  stealth: 15
+  survival: 15
+speedFeet: 25
+maximumHitPoints: 130
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- settingSlot: otherworldly-language
+immunities:
+- precision
+strikes:
+- key: jaws
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 8
+  riders:
+  - narrik-psychotropic-saliva
+- key: claws
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+- key: spit
+  attackModifier: 16
+  rangeIncrementFeet: 30
+  riders:
+  - narrik-tanglespit
+  - narrik-psychotropic-saliva
+grants:
+- kind: feature
+  value: narrik-taste-fear
+- kind: feature
+  value: narrik-vestigial-eyes
+- kind: feature
+  value: narrik-quick-congeal
+- kind: action
+  value: narrik-catalyzing-demise
+- kind: action
+  value: narrik-psychotropic-saliva
+- kind: action
+  value: narrik-tanglespit
+presentation:
+  name: Narrik
+  slug: narrik

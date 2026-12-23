@@ -1,0 +1,73 @@
+# generated
+# Monster Core 2 p. 297. Printed statistics; what no member carries is in the description as the printed line.
+id: spawning-soulrider
+level: 1
+size: small
+traits:
+- aberration
+- soulrider
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 4
+  intelligence: -2
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 8
+  armorClass: 15
+  fortitude: 10
+  reflex: 7
+  will: 4
+  acrobatics: 6
+  stealth: 6
+speedFeet: 20
+speeds:
+  swim: 20
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+weaknesses:
+- type: spirit
+  value: 2
+strikes:
+- key: sucker
+  attackModifier: 8
+  traits:
+  - finesse
+  - magical
+  riders:
+  - spawning-soulrider-soul-attach
+- key: tail
+  attackModifier: 8
+  effectTraits:
+  - sanctified
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  extraDamage:
+  - damageType: spirit
+    damage:
+      flat: 1
+grants:
+- kind: feature
+  value: spawning-soulrider-planar-adaptation
+- kind: feature
+  value: spawning-soulrider-swim-the-paths-of-the-dead
+- kind: action
+  value: spawning-soulrider-grind-soul
+- kind: action
+  value: soulrider-propulsive-launch
+- kind: action
+  value: spawning-soulrider-soul-attach
+- kind: action
+  value: soulrider-tail-thrash
+presentation:
+  name: Spawning Soulrider
+  slug: spawning-soulrider

@@ -1,0 +1,153 @@
+# generated
+# Monster Core 2 p. 327. Printed statistics; what no member carries is in the description as the printed line.
+id: tripkee-rain-caller
+level: 4
+size: small
+traits:
+- humanoid
+- tripkee
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 2
+  intelligence: 1
+  wisdom: 5
+  charisma: 0
+statistics:
+  perception: 12
+  armorClass: 20
+  fortitude: 8
+  reflex: 11
+  will: 14
+  acrobatics: 10
+  athletics: 8
+  nature: 12
+  stealth: 10
+  survival: 12
+  lore:
+  - subject: Jungle
+    value: 10
+speedFeet: 25
+speeds:
+  climb: 20
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: tripkee-language
+startingItems:
+- key: dart
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: dart-2
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-3
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-4
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: staff
+  weapon: staff
+  attackModifier: 9
+  damageModifier: 4
+- key: dart
+  weapon: dart
+  attackModifier: 12
+  damageModifier: 4
+grants:
+- kind: feature
+  value: tripkee-rain-caller-jungle-passage
+spellcasting:
+- key: primal-prepared
+  tradition: primal
+  type: prepared
+  dc: 21
+  attack: 14
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: summon-elemental
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: water-walk
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: thunderstrike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+- key: druid-order
+  tradition: primal
+  type: focus
+  dc: 21
+  rank: 2
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: tempest-surge
+presentation:
+  name: Tripkee Rain-caller
+  slug: tripkee-rain-caller
+  description: |-
+    **Skills** Stealth +10 (+12 in forests)
+
+    **Primal Prepared Spells** *summon elemental* (water only)

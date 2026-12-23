@@ -1,0 +1,85 @@
+# generated
+# Monster Core 2 p. 359. Printed statistics; what no member carries is in the description as the printed line.
+id: zombie-dragon
+level: 9
+size: huge
+traits:
+- dragon
+- mindless
+- undead
+- unholy
+- zombie
+living: false
+voidHealing: true
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: -5
+  wisdom: 3
+  charisma: -2
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 19
+  reflex: 18
+  will: 16
+  acrobatics: 16
+  athletics: 19
+speedFeet: 30
+speeds:
+  fly: 50
+maximumHitPoints: 210
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+weaknesses:
+- type: slashing
+  value: 10
+- type: vitality
+  value: 10
+strikes:
+- key: upper-jaw
+  attackModifier: 21
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 12
+- key: claw
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+- key: tail
+  attackModifier: 19
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 12
+grants:
+- kind: feature
+  value: shambler-troop-slow
+- kind: action
+  value: zombie-dragon-viscera-breath
+presentation:
+  name: Zombie Dragon
+  slug: zombie-dragon

@@ -1,0 +1,30 @@
+# generated
+# Monster Core 2 p. 88. Deep One: carried for its stat-block text.
+id: deep-one-share-devotion
+cost:
+  kind: actions
+  amount: 2
+traits:
+- concentrate
+- emotion
+- fear
+- mental
+effects:
+- kind: reportInformation
+  topic: deep-one-share-devotion
+presentation:
+  name: Share Devotion
+  slug: deep-one-share-devotion
+  slots:
+    alienGods:
+      id: alien-gods
+  description: |-
+    The deep one fills their enemies’ minds with terrible hallucinations of {{slot:alienGods}}. All enemy creatures within a 30-foot emanation must attempt a DC 17 Will save; regardless of the result, a creature is temporarily immune to Share Devotion for 24 hours.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is frightened 1.
+
+    **Failure** The creature is frightened 2.
+
+    **Critical Failure** As failure, plus dazzled for as long as it’s frightened.

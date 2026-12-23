@@ -1,0 +1,54 @@
+# generated
+# Impossible Magic p. 211. A weapon, level 8; made from whip, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: the effects its text describes, which are carried as text.
+id: serpents-lash
+category: weapon
+level: 8
+price:
+  gold: 450
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  nonlethal: true
+  knockoutCondition: unconscious
+  group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- disarm
+- finesse
+- reach
+- trip
+labels:
+- uncommon
+- magical
+- nonlethal
+undeclaredActivations: 1
+presentation:
+  name: Serpent’s Lash
+  slug: serpents-lash
+  description: |-
+    This *+1 striking whip* was fashioned with the enchanted leather of a giant serpent. Several vicious fangs are embedded in the thong and fall of the whip. When wielded in combat, the weapon emanates a faint rattling sound.
+
+    **Activate—Slither Strike** [reaction] **Frequency** once per day; **Trigger** A creature within reach Casts a Spell with the manipulate trait; **Effect** You Strike the triggering creature with the whip. If you hit and deal damage, you also Reposition the creature 5 feet (10 feet on a critical hit).

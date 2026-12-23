@@ -1,0 +1,44 @@
+# generated
+# Impossible Magic p. 208. A weapon, level 3; made from hand crossbow, with the base item's profile and its runes
+# (weapon-potency-1).
+# Not declared: the effects its text describes, which are carried as text.
+id: arcing-hand-crossbow
+category: weapon
+level: 3
+price:
+  gold: 55
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: crossbow
+  rangeIncrementFeet: 60
+  reload: 1
+  ammunition: bolt
+  criticalSpecialization:
+    group: crossbow
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 8
+      damageType: bleed
+      itemBonus: true
+  etchedRunes:
+  - weapon-potency-1
+labels:
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Arcing Hand Crossbow
+  slug: arcing-hand-crossbow
+  description: |-
+    This *+1 hand crossbow* is imbued with an enchantment that provides a momentary burst of enhanced accuracy against those with some protection.
+
+    **Activate—Curve Bolt** [two-actions] **Frequency** once per day; **Requirements** You fire a bolt from the crossbow that curves slightly in flight. Make a ranged Strike with a +1 circumstance bonus to the attack roll. This attack ignores the target’s cover.

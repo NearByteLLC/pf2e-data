@@ -1,0 +1,48 @@
+# generated
+# Monster Core 2 p. 295. Emperor Cobra.
+id: emperor-cobra-emperor-cobra-venom-affliction
+level: 5
+traits:
+- poison
+save: fortitude
+dc: 22
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 8
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: drained
+    value: 2
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Emperor Cobra Venom
+  slug: emperor-cobra-emperor-cobra-venom-affliction

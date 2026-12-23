@@ -1,0 +1,156 @@
+# generated
+# Monster Core 2 p. 258. Printed statistics; what no member carries is in the description as the printed line.
+id: akizendri
+level: 3
+size: small
+traits:
+- monitor
+- protean
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 1
+  intelligence: 4
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 8
+  armorClass: 19
+  fortitude: 6
+  reflex: 11
+  will: 10
+  acrobatics: 9
+  athletics: 9
+  deception: 10
+  occultism: 11
+  society: 10
+  stealth: 9
+  thievery: 9
+speedFeet: 25
+speeds:
+  fly: 25
+  swim: 25
+maximumHitPoints: 40
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: entropySense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: protean
+resistances:
+- category: precision
+  value: 3
+fastHealing: 1
+strikes:
+- key: jaws
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - finesse
+  - magical
+  riders:
+  - akizendri-garbled-thoughts
+- key: tail
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  traits:
+  - finesse
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: akizendri-entropy-sense
+- kind: feature
+  value: akizendri-protean-anatomy
+- kind: action
+  value: akizendri-change-shape
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 8
+        flat: 3
+    dc: 20
+- kind: action
+  value: akizendri-garbled-thoughts
+- kind: feature
+  value: akizendri-text-immersion
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: constant
+presentation:
+  name: Akizendri
+  slug: akizendri
+  description: |-
+    **Languages** telepathy (touch only)
+
+    **Resistances** protean anatomy 6
+
+    **Speed** unfettered movement
+
+    **Constrict** [one-action] 1d8+3 bludgeoning, DC 20

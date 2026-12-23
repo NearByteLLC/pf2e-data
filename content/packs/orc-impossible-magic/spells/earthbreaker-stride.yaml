@@ -1,0 +1,29 @@
+# Impossible Magic p. 134. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `earthbreaker-stride` to the host, which runs the spell.
+id: earthbreaker-stride
+rank: 8
+traditions:
+- arcane
+- primal
+traits:
+- uncommon
+- concentrate
+- earth
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: earthbreaker-stride
+presentation:
+  name: Earthbreaker Stride
+  slug: earthbreaker-stride
+  description: |-
+    The ground parts for you as you move. You gain a burrow Speed equal to your land Speed; you can burrow through solid stone and structures made entirely of rock or stone, though you treat such substances as difficult terrain. When you Burrow, you leave behind a stable tunnel that’s 5 feet wide and 10 feet tall. You can’t Burrow further than 100 feet from the nearest surface.
+
+    You can Dismiss the spell at any point to collapse the tunnel, which pushes anyone within out through the nearest exit. If the tunnel remains at the end of the spell’s duration, it remains as an ordinary, non-magical tunnel.

@@ -1,0 +1,29 @@
+# Impossible Magic p. 130. Carried for spell lists, builds, and its stat-block text: the cast reports `create-earthen-
+# facsimile` to the host, which runs the spell.
+id: create-earthen-facsimile
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- primal
+traits:
+- cantrip
+- concentrate
+- earth
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: reportInformation
+  topic: create-earthen-facsimile
+presentation:
+  name: Create Earthen Facsimile
+  slug: create-earthen-facsimile
+  description: |-
+    **Range** touch
+
+    You hold a clump of soil, and it morphs into a small figurine in your hand. The soil transforms and hardens into a simple form of your choosing. While it does hold its shape if undisturbed, the figurine is brittle and will crumble under pressure or turn back to mush at the end of the spell’s duration.

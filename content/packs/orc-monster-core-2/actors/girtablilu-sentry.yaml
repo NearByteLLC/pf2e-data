@@ -1,0 +1,109 @@
+# generated
+# Monster Core 2 p. 166. Printed statistics; what no member carries is in the description as the printed line.
+id: girtablilu-sentry
+level: 8
+size: large
+traits:
+- beast
+- girtablilu
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 6
+  intelligence: 3
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 18
+  armorClass: 27
+  fortitude: 20
+  reflex: 16
+  will: 12
+  athletics: 18
+  intimidation: 17
+  religion: 16
+  survival: 17
+speedFeet: 40
+maximumHitPoints: 160
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- girtablilu-language
+startingItems:
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+strikes:
+- key: longspear
+  attackModifier: 21
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - magical
+- key: pincer
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - unarmed
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: stinger
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - unarmed
+  riders:
+  - girtablilu-sentry-girtablilu-venom
+grants:
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 6
+    dc: 24
+- kind: feature
+  value: girtablilu-sentry-desert-passage
+- kind: action
+  value: girtablilu-sentry-girtablilu-venom
+- kind: action
+  value: grab
+- kind: feature
+  value: girtablilu-sentry-girtablilu-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Girtablilu Sentry
+  slug: girtablilu-sentry
+  description: |-
+    **Items** +1 striking longspear
+
+    **Constrict** [one-action] 2d8+6 bludgeoning, DC 24

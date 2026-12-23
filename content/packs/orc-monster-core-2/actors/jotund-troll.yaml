@@ -1,0 +1,117 @@
+# generated
+# Monster Core 2 p. 331. Printed statistics; what no member carries is in the description as the printed line.
+id: jotund-troll
+level: 15
+size: huge
+traits:
+- rare
+- giant
+- humanoid
+- mutant
+- troll
+- wood
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 8
+  intelligence: -1
+  wisdom: 6
+  charisma: 4
+statistics:
+  perception: 26
+  armorClass: 35
+  fortitude: 31
+  reflex: 24
+  will: 23
+  athletics: 29
+  intimidation: 27
+speedFeet: 30
+speeds:
+  climb: 20
+maximumHitPoints: 360
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: giant-language
+weaknesses:
+- type: electricity
+  value: 15
+- type: fire
+  value: 15
+regeneration:
+  amount: 40
+  deactivatedBy:
+  - electricity
+  - fire
+strikes:
+- key: jaws
+  attackModifier: 29
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 14
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 29
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 14
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: rend
+grants:
+- kind: feature
+  value: jotund-troll-head-regrowth
+- kind: feature
+  value: jotund-troll-reactive-heads
+- kind: action
+  value: jotund-troll-furious-roar
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: jotund-troll-cacophonous-roar
+- kind: action
+  value: jotund-troll-fast-swallow
+- kind: action
+  value: jotund-troll-ravenous-jaws
+- kind: action
+  value: rend
+  parameters:
+    damage:
+    - damageType: slashing
+      damage:
+        count: 3
+        sides: 10
+        flat: 14
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 12
+        flat: 8
+- kind: feature
+  value: all-around-vision
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Jotund Troll
+  slug: jotund-troll
+  description: |-
+    **Rend** [one-action] claw
+
+    **Swallow Whole** [one-action] Medium, 3d12+8 bludgeoning, Rupture 36

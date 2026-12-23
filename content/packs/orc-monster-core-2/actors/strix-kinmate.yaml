@@ -1,0 +1,101 @@
+# generated
+# Monster Core 2 p. 307. Printed statistics; what no member carries is in the description as the printed line.
+id: strix-kinmate
+level: 2
+traits:
+- uncommon
+- humanoid
+- strix
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 0
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 6
+  reflex: 10
+  will: 7
+  acrobatics: 8
+  nature: 7
+  survival: 9
+speedFeet: 25
+speeds:
+  fly: 25
+maximumHitPoints: 25
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- strix-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortbow
+  definition:
+    packId: orc-player-core
+    id: shortbow
+  placement:
+    kind: stowed
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 10
+  damageModifier: 4
+- key: talon
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+- key: shortbow
+  attackModifier: 10
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - deadly: d10
+grants:
+- kind: feature
+  value: strix-kinmate-strix-camaraderie
+- kind: action
+  value: strix-kinmate-strix-vengeance
+presentation:
+  name: Strix Kinmate
+  slug: strix-kinmate

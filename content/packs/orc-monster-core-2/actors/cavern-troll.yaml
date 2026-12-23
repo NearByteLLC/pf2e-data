@@ -1,0 +1,105 @@
+# generated
+# Monster Core 2 p. 329. Printed statistics; what no member carries is in the description as the printed line.
+id: cavern-troll
+level: 6
+size: large
+traits:
+- earth
+- giant
+- humanoid
+- troll
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 6
+  intelligence: -2
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 14
+  armorClass: 22
+  fortitude: 16
+  reflex: 13
+  will: 9
+  athletics: 16
+  intimidation: 14
+speedFeet: 25
+speeds:
+  burrow: 20
+  climb: 20
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: giant-language
+- settingSlot: underground-common-language
+immunities:
+- bleed
+weaknesses:
+- type: acid
+  value: 10
+- type: sonic
+  value: 10
+regeneration:
+  amount: 20
+  deactivatedBy:
+  - acid
+  - sonic
+strikes:
+- key: jaws
+  attackModifier: 16
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 8
+- key: claw
+  attackModifier: 16
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: rend
+- key: rock
+  attackModifier: 16
+  rangeIncrementFeet: 120
+  damage:
+    count: 1
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - brutal
+grants:
+- kind: feature
+  value: ice-troll-easily-misled
+- kind: feature
+  value: cavern-troll-sunlight-petrification
+- kind: action
+  value: cavern-troll-furious-throw
+- kind: action
+  value: rend
+  parameters:
+    damage:
+    - damageType: slashing
+      damage:
+        count: 2
+        sides: 6
+        flat: 8
+- kind: feature
+  value: cavern-troll-rock-tunneler
+- kind: action
+  value: throw-rock
+presentation:
+  name: Cavern Troll
+  slug: cavern-troll
+  description: |-
+    **Rend** [one-action] claw

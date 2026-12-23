@@ -1,0 +1,28 @@
+# Impossible Magic p. 168. Carried for spell lists, builds, and its stat-block text: the cast reports `uncover-device`
+# to the host, which runs the spell.
+id: uncover-device
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- electricity
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: uncover-device
+presentation:
+  name: Uncover Device
+  slug: uncover-device
+  description: |-
+    **Targets** 1 metal trap or device
+
+    You focus on the construction of the object, channeling electricity through it that allows you to get a sense of its shape and construction. You gain a +2 status bonus to Thievery checks to Disable Device on the target and to Aid checks to help an ally Disable Devise on the target.

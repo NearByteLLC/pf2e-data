@@ -1,0 +1,126 @@
+# generated
+# Monster Core 2 p. 98. Printed statistics; what no member carries is in the description as the printed line.
+id: zebub
+level: 3
+size: small
+traits:
+- devil
+- fiend
+- unholy
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 12
+  armorClass: 18
+  fortitude: 8
+  reflex: 10
+  will: 8
+  acrobatics: 10
+  arcana: 7
+  deception: 8
+  religion: 9
+  stealth: 10
+speedFeet: 15
+speeds:
+  fly: 50
+maximumHitPoints: 45
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core-2
+  id: diabolic
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - silver
+- type: piercing
+  value: 5
+  except:
+  - silver
+- type: slashing
+  value: 5
+  except:
+  - silver
+- type: poison
+  value: 5
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: mandibles
+  attackModifier: 12
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - finesse
+  - magical
+  riders:
+  - zebub-cocytan-filth
+grants:
+- kind: action
+  value: zebub-cocytan-filth
+- kind: action
+  value: zebub-diabolic-eye
+- kind: feature
+  value: sneak-attack-1d6
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: summon-animal
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+presentation:
+  name: Zebub
+  slug: zebub
+  description: |-
+    **Rituals** DC 17; diabolic pact
+
+    **Divine Innate Spells** *invisibility* (self only); *summon animal* (swarm creatures only)

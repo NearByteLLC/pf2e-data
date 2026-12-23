@@ -1,0 +1,25 @@
+# generated
+# Monster Core 2 p. 291. Skeletal Titan: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: skeletal-titan-mountain-slam
+cost:
+  kind: actions
+  amount: 3
+area:
+  kind: line
+  sizeFeet: 20
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 33
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      count: 3
+      sides: 12
+      flat: 13
+presentation:
+  name: Mountain Slam
+  slug: skeletal-titan-mountain-slam
+  description: |-
+    The skeletal titan slams its mountain sword into the ground. The shock wave reverberates, dealing 3d12+13 bludgeoning damage to all creatures in a 20-foot line (DC 33 basic Reflex save). A creature that fails its save is also knocked prone.

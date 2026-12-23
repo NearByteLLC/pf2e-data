@@ -1,0 +1,155 @@
+# generated
+# Monster Core 2 p. 281. Printed statistics; what no member carries is in the description as the printed line.
+id: sceaduinar
+level: 7
+traits:
+- rare
+- aberration
+- void
+attributes:
+  strength: 2
+  dexterity: 6
+  constitution: 4
+  intelligence: 2
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 16
+  reflex: 18
+  will: 14
+  acrobatics: 17
+  athletics: 13
+  intimidation: 13
+  occultism: 15
+  stealth: 17
+speedFeet: 30
+speeds:
+  fly: 60
+maximumHitPoints: 100
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 120
+languages:
+- settingSlot: otherworldly-language
+immunities:
+- effectTrait: death
+- condition: drained
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - adamantine
+- type: piercing
+  value: 5
+  except:
+  - adamantine
+- type: slashing
+  value: 5
+  except:
+  - adamantine
+weaknesses:
+- type: vitality
+  value: 10
+voidHealing: true
+strikes:
+- key: jaws
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - sceaduinar-drain-life
+- key: wing
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: sceaduinar-void-child
+- kind: action
+  value: sceaduinar-wing-flash
+- kind: action
+  value: sceaduinar-drain-life
+- kind: feature
+  value: sceaduinar-entropic-touch
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 25
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: silence
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Sceaduinar
+  slug: sceaduinar

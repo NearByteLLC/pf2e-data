@@ -1,0 +1,36 @@
+# Impossible Magic p. 169. Carried for spell lists, builds, and its stat-block text: the cast reports `unravel-
+# existence` to the host, which runs the spell.
+id: unravel-existence
+rank: 5
+traditions:
+- arcane
+- divine
+traits:
+- concentrate
+- death
+- force
+- manipulate
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 20
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: unravel-existence
+presentation:
+  name: Unravel Existence
+  slug: unravel-existence
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You disturb a section of reality itself, tearing creatures apart at a fundamental level using your current plane of existence as fuel. When you Cast this Spell and the first time you Sustain it on subsequent rounds, each creature in the area takes 5d10 force damage with a basic Fortitude save. On a failed save, a creature that isn’t a native inhabitant of the plane also takes 1d10 persistent force damage and becomes off-guard until it recovers from this persistent damage. A target reduced to 0 Hit Points by either damage scatters into fine dust; its gear remains.
+
+    **Heightened (+2)** The initial and persistent force damage increases by 1d10.

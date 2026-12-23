@@ -1,0 +1,112 @@
+# generated
+# Monster Core 2 p. 204. Printed statistics; what no member carries is in the description as the printed line.
+id: shikigami
+level: 1
+size: tiny
+traits:
+- kami
+- spirit
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 3
+  intelligence: 1
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 9
+  armorClass: 15
+  fortitude: 7
+  reflex: 6
+  will: 9
+  diplomacy: 6
+  medicine: 7
+  nature: 7
+  society: 6
+  stealth: 7
+speedFeet: 20
+maximumHitPoints: 18
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- bleed
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: spade
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+  traits:
+  - agile
+- key: spade-ranged
+  attackModifier: 7
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: shikigami-ward
+- kind: action
+  value: shikigami-flatten
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-cuisine
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: forbidding-ward
+    rank: 0
+    uses: atWill
+presentation:
+  name: Shikigami
+  slug: shikigami
+  description: |-
+    **Divine Innate Spells** *invisibility* (self only)

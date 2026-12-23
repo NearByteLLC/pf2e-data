@@ -1,0 +1,52 @@
+# Impossible Magic p. 161. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-
+# block text: the cast reports `shadow-projectile` to the host, which runs the spell. Not declared: that the ally is
+# within 20 feet, and the target of the ally’s attack as the target: the caster names the target.
+id: shadow-projectile
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- manipulate
+- mental
+- shadow
+- visual
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: attack
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventSource
+        is: ally
+      - kind: eventAttack
+        mode: ranged
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: shadow-projectile
+presentation:
+  name: Shadow Projectile
+  slug: shadow-projectile
+  description: |-
+    **Trigger** An ally within 20 feet of you makes a ranged attack roll.
+
+    You create an illusory duplicate of your ally’s ranged attack. You launch an illusory double of your ally’s projectile or spell at the same target, leaving the enemy unsure which attack to avoid. The target takes 3d8 mental damage, depending on its Will save. Regardless of the result of its save, it’s temporarily immune to *shadow projectile* for 1 hour.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is off-guard against the triggering attack.
+
+    **Failure** The creature is off-guard against the triggering attack and takes full damage from your illusory projectile.
+
+    **Critical Failure** As failure, but double damage.
+
+    **Heightened (+2)** The damage increases by 1d8.

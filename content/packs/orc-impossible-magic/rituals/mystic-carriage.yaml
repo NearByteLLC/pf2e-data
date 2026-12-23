@@ -1,0 +1,64 @@
+# Impossible Magic p. 195. A rank-3 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: that the carriage ends sooner when it
+# reaches its destination; the carriage, its statistics, and the Heightened (+1) increase to them.
+id: mystic-carriage
+rank: 3
+traits:
+- uncommon
+castTimeMinutes: 60
+cost:
+  kind: material
+  amount: 50
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: expert
+  skills:
+  - arcana
+  - occultism
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - crafting
+  - lore
+  loreSubject: driving
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+duration:
+  kind: days
+  amount: 7
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Mystic Carriage
+  slug: mystic-carriage
+  description: |-
+    **Cast** 1 hour; **Cost** toy carriage, horse statues, rare incense, and feathers worth at least 50 gp total; **Secondary Casters** 1
+
+    **Primary Check** Arcana (expert) or Occultism (expert); **Secondary Checks** Crafting or Driving Lore
+
+    **Duration** 1 week or until the named destination is reached, whichever comes first
+
+    Magic is often the ideal method of transportation. This ritual allows you and the other casters to conjure a magical carriage that transports you to a destination of your choice. To summon the *mystic carriage*, you must be within 250 miles of your destination and spend 1 hour burning incense and feathers while chanting the name of the location you wish the carriage to take you to. When it arrives, the carriage is a Large vehicle that can fit 6 Medium or smaller passengers, as well as 100 Bulk of cargo. It has a Speed of 60 feet, AC 14, Fortitude saving throw modifier of +8, Hardness 5, 100 Hit Points (BT 50), object immunities, and immunity to critical hits and precision damage.
+
+    Once loaded and boarded, the *mystic carriage* sets out at a Speed of 60 feet, heading unerringly towards its destination using whatever roads and trails are available. If it’s attacked, it continues going as long as nothing blocks its passage. If something blocks its way, living or otherwise, it will stop until the way is cleared, waiting to continue until all its passengers are aboard once more.
+
+    **Critical Success** You create a *mystic carriage* that lasts for 2 weeks instead of 1 week. It can take you to up to two destinations, the first of which must be within 250 miles and the second of which must be within 250 miles of the first destination.
+
+    **Success** You create a *mystic carriage* as described above, save that it lasts only 1 week.
+
+    **Failure** You don’t create a *mystic carriage*.
+
+    **Critical Failure** You don’t create a *mystic carriage*, and you’re attacked by a herd of four riding horses.
+
+    **Heightened (+1)** The carriage’s AC, Fortitude save, and Hardness increase by 2, its Hit Points increase by 20, and its Broken Threshold increases by 10.

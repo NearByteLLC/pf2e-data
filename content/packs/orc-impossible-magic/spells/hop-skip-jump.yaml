@@ -1,0 +1,26 @@
+# Impossible Magic p. 143. Carried for spell lists, builds, and its stat-block text: the cast reports `hop-skip-jump` to
+# the host, which runs the spell.
+id: hop-skip-jump
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- teleportation
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+duration:
+  kind: rounds
+  amount: 3
+effects:
+- kind: reportInformation
+  topic: hop-skip-jump
+presentation:
+  name: Hop, Skip, Jump
+  slug: hop-skip-jump
+  description: |-
+    You select two unoccupied spaces within range that you can see, assigning them an order when you do. At the end of your turn, you vanish from your current location and reappear in the first designated space. At the end of your next turn, you vanish from whichever space you currently occupy and reappear in the second space. At the end of the turn following that one, you vanish a third and final time before reappearing in your original space. If any of these destinations are occupied, you instead appear in the nearest empty space of the GM’s choosing. If one of your transpositions would bring another creature with you—even if you’re carrying it in an extradimensional container—the spell ends prematurely.

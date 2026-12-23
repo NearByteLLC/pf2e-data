@@ -1,0 +1,174 @@
+# generated
+# Monster Core 2 p. 264. Printed statistics; what no member carries is in the description as the printed line.
+id: shoki
+level: 9
+traits:
+- monitor
+- psychopomp
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 4
+  intelligence: 3
+  wisdom: 6
+  charisma: 5
+statistics:
+  perception: 21
+  armorClass: 27
+  fortitude: 19
+  reflex: 14
+  will: 21
+  deception: 20
+  diplomacy: 20
+  intimidation: 20
+  occultism: 16
+  religion: 19
+  society: 16
+  stealth: 14
+  lore:
+  - settingSlot: realm-of-the-dead
+    value: 19
+speedFeet: 25
+maximumHitPoints: 150
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+startingItems:
+- key: staff
+  definition:
+    packId: orc-player-core
+    id: staff
+  placement:
+    kind: stowed
+immunities:
+- effectTrait: death
+- effectTrait: disease
+resistances:
+- type: poison
+  value: 10
+- type: void
+  value: 10
+strikes:
+- key: staff
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - magical
+  - two-hand: d8
+  riders:
+  - shoki-shepherds-touch
+grants:
+- kind: feature
+  value: shoki-infuse-staff
+- kind: action
+  value: shoki-soul-lock
+- kind: action
+  value: shoki-shepherds-touch
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 28
+  attack: 20
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: spirit-blast
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: vitality-lash
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Shoki
+  slug: shoki
+  slots:
+    realmOfTheDead:
+      id: realm-of-the-dead
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** countless religious symbols
+
+    **Divine Innate Spells** *interplanar teleport* (self and locked soul only, to {{slot:realmOfTheDead}} only); *invisibility* (self only)

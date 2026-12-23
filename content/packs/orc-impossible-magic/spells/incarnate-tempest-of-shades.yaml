@@ -1,0 +1,46 @@
+# Impossible Magic p. 148. Carried for spell lists, builds, and its stat-block text: the cast reports `incarnate-
+# tempest-of-shades` to the host, which runs the spell.
+id: incarnate-tempest-of-shades
+rank: 7
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- incarnate
+- manipulate
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 100
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: incarnate-tempest-of-shades
+presentation:
+  name: Incarnate Tempest of Shades
+  slug: incarnate-tempest-of-shades
+  description: |-
+    You channel the forces of undeath to briefly call forth an amalgam of the vengeful dead slain by your enemies and allies alike. This amalgam manifests as a large tornado of insubstantial, howling faces. It occupies the space of a Huge creature and has a Speed of 60 feet.
+
+    **Arrive** (void) *Vortex of Death* Each enemy within a 60-foot emanation must attempt a Fortitude save with the following effects.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is drained 1.
+
+    **Failure** The creature is drained 2.
+
+    **Critical Failure** The creature is drained 3.
+
+    **Depart** (emotion, fear, mental) *Howl of Eternity* The vengeful dead lets out an anguished scream. All enemies within a 100-foot emanation must attempt Will saves with the following effects.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is frightened 1.
+
+    **Failure** The creature is frightened 3.
+
+    **Critical Failure** The creature is frightened 3. It’s also fleeing for 1 round or until it’s no longer frightened, whichever comes first.

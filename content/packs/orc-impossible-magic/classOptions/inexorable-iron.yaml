@@ -1,0 +1,32 @@
+# Impossible Magic p. 13. Grants its conflux spell as a focus spell and its studious spells at 7th, 11th, and 13th
+# level. The introductory paragraph is left out. Not declared: the temporary Hit Points of the stance.
+id: inexorable-iron
+grants:
+- kind: spell
+  value: thunderous-strike
+- kind: spell
+  value: enlarge
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: earthbind
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: planar-tether
+  when:
+    kind: level
+    minimum: 13
+class: magus
+choice: hybridStudy
+presentation:
+  name: Inexorable Iron
+  slug: inexorable-iron
+  description: |-
+    When you enter Arcane Cascade stance and at the start of each of your turns while you’re in that stance, if you’re wielding a melee weapon in two hands, you gain temporary Hit Points equal to half your level (minimum 1 temporary HP).
+
+    **Conflux Spell** *thunderous strike*
+
+    **Studious Spells** 7th: *enlarge*; 11th: *earthbind*; 13th: *planar tether*

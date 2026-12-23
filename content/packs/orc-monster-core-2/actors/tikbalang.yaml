@@ -1,0 +1,94 @@
+# generated
+# Monster Core 2 p. 319. Printed statistics; what no member carries is in the description as the printed line.
+id: tikbalang
+level: 9
+size: large
+traits:
+- uncommon
+- beast
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 4
+  intelligence: -1
+  wisdom: 3
+  charisma: 6
+statistics:
+  perception: 16
+  armorClass: 27
+  fortitude: 19
+  reflex: 17
+  will: 14
+  athletics: 20
+  deception: 21
+  nature: 14
+  stealth: 17
+  survival: 16
+speedFeet: 30
+maximumHitPoints: 197
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+weaknesses:
+- type: mental
+  value: 10
+strikes:
+- key: fist
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+- key: hoof
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+grants:
+- kind: feature
+  value: tikbalang-believe-the-lie
+- kind: action
+  value: tikbalang-change-shape
+- kind: action
+  value: tikbalang-flailing-thrash
+- kind: action
+  value: tikbalang-unnatural-leap
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 29
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: quandary
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hypnotize
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 4
+    uses: 1
+presentation:
+  name: Tikbalang
+  slug: tikbalang
+  description: |-
+    **Skills** Athletics +20 (+22 to Grapple)
+
+    **Occult Innate Spells** *quandary* (once per week)

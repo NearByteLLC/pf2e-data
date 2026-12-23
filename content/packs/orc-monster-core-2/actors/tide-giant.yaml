@@ -1,0 +1,97 @@
+# generated
+# Monster Core 2 p. 165. Printed statistics; what no member carries is in the description as the printed line.
+id: tide-giant
+level: 13
+size: large
+traits:
+- amphibious
+- giant
+- humanoid
+- water
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 6
+  intelligence: 0
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 21
+  armorClass: 33
+  fortitude: 23
+  reflex: 25
+  will: 21
+  athletics: 27
+  nature: 21
+  survival: 23
+speedFeet: 30
+speeds:
+  swim: 50
+maximumHitPoints: 250
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+resistances:
+- type: fire
+  value: 10
+strikes:
+- key: trident
+  attackModifier: 28
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+- key: fist
+  attackModifier: 27
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - agile
+  - unarmed
+- key: trident-ranged
+  attackModifier: 26
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: tide-giant-cloak-of-high-tide
+- kind: action
+  value: tide-giant-blood-tide
+- kind: action
+  value: tide-giant-tine-and-tide
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 33
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: 1
+presentation:
+  name: Tide Giant
+  slug: tide-giant
+  description: |-
+    **Items** +1 striking returning trident

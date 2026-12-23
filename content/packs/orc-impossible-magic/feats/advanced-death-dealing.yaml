@@ -1,0 +1,26 @@
+# Impossible Magic p. 89. Grants a necromancer feat of at most half the level at which this feat is taken; each
+# selection grants another.
+id: advanced-death-dealing
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-death-dealing
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - necromancer
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Death Dealing
+  slug: advanced-death-dealing
+  description: |-
+    You gain one necromancer feat. For the purpose of meeting its prerequisites, your necromancer level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another necromancer feat.

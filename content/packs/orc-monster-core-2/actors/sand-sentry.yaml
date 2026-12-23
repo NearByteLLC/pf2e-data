@@ -1,0 +1,62 @@
+# generated
+# Monster Core 2 p. 147. Printed statistics; what no member carries is in the description as the printed line.
+id: sand-sentry
+level: 6
+traits:
+- earth
+- elemental
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 16
+  reflex: 12
+  will: 14
+  acrobatics: 14
+  stealth: 14
+speedFeet: 25
+speeds:
+  burrow: 50
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: earth-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: fist
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 8
+  riders:
+  - sand-sentry-blinding-sand
+grants:
+- kind: feature
+  value: sand-sentry-glass-armor
+- kind: feature
+  value: living-boulder-earth-glide
+- kind: action
+  value: sand-sentry-blinding-sand
+presentation:
+  name: Sand Sentry
+  slug: sand-sentry
+  description: |-
+    **Skills** Stealth +14 (+17 in sand)

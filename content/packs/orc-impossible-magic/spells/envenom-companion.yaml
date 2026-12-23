@@ -1,0 +1,31 @@
+# Impossible Magic p. 136. Carried for spell lists, builds, and its stat-block text: the cast reports `envenom-
+# companion` to the host, which runs the spell.
+id: envenom-companion
+rank: 3
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+- poison
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: envenom-companion
+presentation:
+  name: Envenom Companion
+  slug: envenom-companion
+  description: |-
+    **Targets** your companion or eidolon
+
+    You envenom your companion or eidolon’s attacks, which drip with highly toxic venom for the spell’s duration. The first time each round the target hits a creature with an unarmed Strike that deals piercing or slashing damage, that Strike deals an additional 1d8 poison damage. A creature that’s damaged by this poison must attempt a Fortitude save against your spell DC. On a failure, it’s also clumsy 1 for 1 round.
+
+    This spell can’t target familiars.
+
+    **Heightened (+3)** The poison damage increases by 1d8, and the clumsy value imposed on a failed save increases by 1.

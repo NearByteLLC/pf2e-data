@@ -1,0 +1,90 @@
+# generated
+# Monster Core 2 p. 242. Printed statistics; what no member carries is in the description as the printed line.
+id: verdurous-ooze
+level: 6
+traits:
+- mindless
+- ooze
+attributes:
+  strength: 5
+  dexterity: -4
+  constitution: 5
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 8
+  armorClass: 12
+  fortitude: 17
+  reflex: 8
+  will: 10
+  athletics: 15
+  stealth: 4
+speedFeet: 15
+maximumHitPoints: 157
+immunities:
+- acid
+- bleed
+- criticalHits
+- mental
+- effectTrait: mental
+- piercing
+- precision
+- slashing
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: pseudopod
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 6
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: gutter-ooze-motion-sense
+- kind: feature
+  value: verdurous-ooze-corrosive-surface
+- kind: feature
+  value: verdurous-ooze-enliven-foliage
+- kind: feature
+  value: verdurous-ooze-split
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 6
+    - damageType: acid
+      damage:
+        count: 1
+        sides: 6
+    dc: 24
+- kind: action
+  value: verdurous-ooze-sleep-gas
+- kind: feature
+  value: verdurous-ooze-verdurous-ooze-acid
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Verdurous Ooze
+  slug: verdurous-ooze
+  description: |-
+    **Perception** motion sense 60 feet, no vision
+
+    **Skills** Stealth +4 (+10 in tall grass or undergrowth)
+
+    **Constrict** [one-action] 2d6 bludgeoning plus 1d6 acid, DC 24

@@ -1,0 +1,172 @@
+# generated
+# Monster Core 2 p. 87. Printed statistics; what no member carries is in the description as the printed line.
+id: nasurgeth
+level: 20
+size: gargantuan
+traits:
+- aquatic
+- darvakka
+- shadow
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 11
+  dexterity: 6
+  constitution: 7
+  intelligence: 8
+  wisdom: 8
+  charisma: 7
+statistics:
+  perception: 36
+  armorClass: 45
+  fortitude: 35
+  reflex: 32
+  will: 36
+  arcana: 36
+  athletics: 39
+  religion: 36
+  stealth: 34
+  lore:
+  - settingSlot: shadow-plane
+    value: 36
+  - subject: Void
+    value: 36
+speedFeet: 0
+speeds:
+  fly: 60
+  swim: 80
+maximumHitPoints: 510
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: undead-language
+immunities:
+- bleed
+- cold
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+weaknesses:
+- trait: holy
+  value: 15
+materialWeaknesses:
+- material: silver
+  amount: 15
+strikes:
+- key: jaws
+  attackModifier: 39
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 19
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 10
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: tail
+  attackModifier: 39
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 19
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 10
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: nasurgeth-midnight-depths
+- kind: feature
+  value: vanyver-sunlight-powerlessness
+- kind: action
+  value: nasurgeth-spray-black-bile
+- kind: action
+  value: nasurgeth-broken-barb
+- kind: action
+  value: nasurgeth-ravenous-void
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 10
+        flat: 9
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 43
+  cantripRank: 10
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: eclipse-burst
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Nasurgeth
+  slug: nasurgeth
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    **Swallow Whole** [one-action] Huge, 2d10+9 bludgeoning, Rupture 40. A living creature that ends its turn swallowed whole by a nasurgeth becomes drained 1 or increases its drained condition by 1, and the nasurgeth gains 20 temporary Hit Points that last for 10 minutes . A creature whose drained condition increases to 5 in this way dies.
+
+    **Divine Innate Spells** *interplanar teleport* (to the Universe, the Void, or {{slot:shadowPlane}} only)

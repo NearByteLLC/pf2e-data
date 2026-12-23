@@ -1,0 +1,57 @@
+# generated
+# Monster Core 2 p. 146. Printed statistics; what no member carries is in the description as the printed line.
+id: living-boulder
+level: 2
+size: small
+traits:
+- earth
+- elemental
+attributes:
+  strength: 4
+  dexterity: -1
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 10
+  reflex: 5
+  will: 8
+  athletics: 8
+  stealth: 5
+speedFeet: 20
+speeds:
+  burrow: 20
+maximumHitPoints: 35
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+grants:
+- kind: feature
+  value: living-boulder-earth-glide
+- kind: action
+  value: living-boulder-rolling-charge
+presentation:
+  name: Living Boulder
+  slug: living-boulder
+  description: |-
+    **Skills** Stealth +5 (+7 in rocky areas)

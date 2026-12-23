@@ -1,0 +1,105 @@
+# generated
+# Monster Core 2 p. 41. Printed statistics; what no member carries is in the description as the printed line.
+id: assault-alloy
+level: 13
+size: small
+traits:
+- elemental
+- metal
+attributes:
+  strength: 4
+  dexterity: 7
+  constitution: 5
+  intelligence: 8
+  wisdom: 6
+  charisma: 4
+statistics:
+  perception: 26
+  armorClass: 31
+  fortitude: 20
+  reflex: 26
+  will: 23
+  arcana: 27
+  athletics: 23
+  crafting: 23
+  stealth: 22
+  thievery: 24
+  lore:
+  - subject: Metal
+    value: 29
+  - subject: Plane of Metal
+    value: 29
+speedFeet: 30
+maximumHitPoints: 240
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: metal-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: electricity
+  value: 10
+strikes:
+- key: claw
+  attackModifier: 27
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+- key: metal-needle
+  attackModifier: 27
+  effectTraits:
+  - arcane
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - agile
+  - magical
+  riders:
+  - assault-alloy-idle-transmutation
+grants:
+- kind: feature
+  value: assault-alloy-metal-manipulation
+- kind: action
+  value: assault-alloy-instinctive-alloy
+- kind: action
+  value: assault-alloy-idle-transmutation
+- kind: action
+  value: assault-alloy-metal-blink
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 33
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: impaling-spike
+    rank: 5
+    uses: 1
+presentation:
+  name: Assault Alloy
+  slug: assault-alloy
+  description: |-
+    **Skills** Crafting +23 (+27 with metal objects)
+
+    **Skills** Stealth +22 (+26 in metallic environments)
+
+    **Arcane Innate Spells** *wall of metal* (6); *rust cloud* (4); *detect metal* (3)

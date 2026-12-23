@@ -1,0 +1,35 @@
+# Impossible Magic p. 185. Carried for spell lists, builds, and its stat-block text: the cast reports `eidolons-wrath-
+# spell` to the host, which runs the spell.
+id: eidolons-wrath-spell
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- concentrate
+- eidolon
+- focus
+- manipulate
+- summoner
+cast:
+  variants:
+  - actions: 2
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: eidolons-wrath-spell
+presentation:
+  name: Eidolon’s Wrath
+  slug: eidolons-wrath-spell
+  description: |-
+    **Area** 20-foot emanation around your eidolon
+
+    Your eidolon releases a powerful explosion of energy that deals 5d6 damage of the type you chose when you took the Eidolon’s Wrath feat, with a basic Reflex save.
+
+    **Heightened (+1)** The damage increases by 2d6.

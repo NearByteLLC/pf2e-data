@@ -1,0 +1,60 @@
+# generated
+# Impossible Magic p. 208. A weapon, level 13; made from flail, with the base item's profile and its runes
+# (weapon-potency-2, striking, holy).
+# Not declared: the effects its text describes, which are carried as text.
+id: blessed-lantern-flail
+category: weapon
+level: 13
+price:
+  gold: 3000
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: flail
+  criticalSpecialization:
+    group: flail
+    effects:
+    - kind: requestSave
+      defense: reflex
+      classDc: true
+      failure:
+      - kind: applyCondition
+        condition: prone
+      criticalFailure:
+      - kind: applyCondition
+        condition: prone
+  etchedRunes:
+  - weapon-potency-2
+  - striking
+  - holy
+traits:
+- disarm
+- sweep
+- trip
+labels:
+- holy
+- light
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Blessed Lantern Flail
+  slug: blessed-lantern-flail
+  description: |-
+    This *+2 striking holy flail* doubles as both a hooded lantern and a bludgeoning weapon, giving off bright light in a 30-foot radius and dim light for the next 30 feet when wielded. The lantern’s light can’t be extinguished by non-magical means. It’s said that an enlightened gravekeeper crafted the first *blessed lantern flail*.
+
+    **Activate—Purge Unholy Magic** [one-action] (concentrate) **Frequency** once per 10 minutes; **Effect** You use the flail to temporarily disrupt an unholy spellcaster’s connection to their magic. Make a melee Strike with the flail against an unholy creature with innate or prepared spells. If you hit and deal damage, the target must attempt a DC 31 Will save.
+
+    **Critical Success** The creature is otherwise unaffected.
+
+    **Success** Until the beginning of your next turn, the creature must succeed at a DC 5 flat check to Cast a Spell.
+
+    **Failure** As success, but the effect lasts for 1 minute.
+
+    **Critical Failure** As failure, but the DC of the flat check is 11.

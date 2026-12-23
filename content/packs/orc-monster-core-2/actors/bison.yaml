@@ -1,0 +1,58 @@
+# generated
+# Monster Core 2 p. 59. Printed statistics; what no member carries is in the description as the printed line.
+id: bison
+level: 4
+size: large
+traits:
+- animal
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 5
+  intelligence: -5
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 8
+  armorClass: 20
+  fortitude: 13
+  reflex: 11
+  will: 8
+  athletics: 12
+  survival: 10
+speedFeet: 30
+maximumHitPoints: 70
+senses:
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: hoof
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+- key: horn
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: feature
+  value: bison-cold-adaptation
+- kind: action
+  value: bison-pointed-charge
+- kind: action
+  value: bison-rolling-thunder
+- kind: action
+  value: knockdown
+presentation:
+  name: Bison
+  slug: bison

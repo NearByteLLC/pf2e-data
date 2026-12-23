@@ -1,0 +1,49 @@
+# Impossible Magic p. 88. Declares the archetype’s spellcasting source: prepared arcane spells keyed on Intelligence,
+# trained, with two cantrips a day from a spellbook of four. Trains Arcana (another skill if already trained, by the
+# overlap rule).
+id: magus-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: magus
+- kind: any
+  requirements:
+  - kind: attribute
+    attribute: strength
+    minimum: 2
+  - kind: attribute
+    attribute: dexterity
+    minimum: 2
+- kind: attribute
+  attribute: intelligence
+  minimum: 2
+grants:
+- kind: proficiency
+  value: arcana
+spellcasting:
+  source:
+    tradition: arcane
+    type: prepared
+    keyAttribute: intelligence
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 2
+    storedCantrips:
+    - level: 2
+      count: 4
+    repertoire:
+    - level: 2
+      count: 0
+category: archetype
+presentation:
+  name: Magus Dedication
+  slug: magus-dedication
+  description: |-
+    You cast spells like a magus, gaining a spellbook with four common arcane cantrips of your choice. You gain the Cast a Spell activity. You can prepare two cantrips each day from your spellbook. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for magus archetype spells is Intelligence, and they are arcane magus spells. You become trained in Arcana; if you were already trained in Arcana, you instead become trained in a skill of your choice.

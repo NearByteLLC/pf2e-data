@@ -1,0 +1,35 @@
+# Impossible Magic p. 156. Carried for spell lists, builds, and its stat-block text: the cast reports `pernicious-
+# poltergeist` to the host, which runs the spell.
+id: pernicious-poltergeist
+rank: 4
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 10
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: pernicious-poltergeist
+presentation:
+  name: Pernicious Poltergeist
+  slug: pernicious-poltergeist
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You create an echo of a powerful poltergeist, temporarily anchoring it to the area. Because the poltergeist is a manifestation and not truly present, it can’t be attacked or hurt; it remains invisible unless otherwise stated. When you Cast the Spell, and the first time you Sustain it on subsequent rounds, the poltergeist creates your choice of one of the following effects.
+
+    - **Deathly Assault** (void) The poltergeist focuses on one creature in the area and flies through that creature, dealing 4d10 void damage with a basic Fortitude save.
+    - **Frighten** (emotion, fear, mental) The poltergeist becomes visible, appearing as a skeletal, ghostlike humanoid. Creatures in the area must attempt a Will save, becoming frightened 2 on a failure.
+    - **Telekinetic Storm** (force) The poltergeist hurls debris and quasi-real objects around in the area. All creatures in the area take 4d8 force damage with a basic Reflex save.
+
+    **Heightened (+2)** The damage of the deathly assault effect increases by 1d10, and the damage of the telekinetic storm effect increases by 1d8.

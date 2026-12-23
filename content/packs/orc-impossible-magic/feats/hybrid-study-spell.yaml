@@ -1,0 +1,77 @@
+# Impossible Magic p. 88. Grants the chosen study’s conflux spell as a focus spell of the archetype’s source, with the
+# focus pool that goes with it.
+id: hybrid-study-spell
+level: 4
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: magus-dedication
+choices:
+- name: hybridStudySpell
+  kind: option
+  count: 1
+  options:
+  - booming-blast
+  - dimensional-assault
+  - force-fling
+  - shielding-strike
+  - shooting-star
+  - spinning-staff
+  - thunderous-strike
+grants:
+- kind: spell
+  value: booming-blast
+  source: magus-dedication
+  when:
+    kind: choice
+    name: hybridStudySpell
+    is: booming-blast
+- kind: spell
+  value: dimensional-assault
+  source: magus-dedication
+  when:
+    kind: choice
+    name: hybridStudySpell
+    is: dimensional-assault
+- kind: spell
+  value: force-fling
+  source: magus-dedication
+  when:
+    kind: choice
+    name: hybridStudySpell
+    is: force-fling
+- kind: spell
+  value: shielding-strike
+  source: magus-dedication
+  when:
+    kind: choice
+    name: hybridStudySpell
+    is: shielding-strike
+- kind: spell
+  value: shooting-star
+  source: magus-dedication
+  when:
+    kind: choice
+    name: hybridStudySpell
+    is: shooting-star
+- kind: spell
+  value: spinning-staff
+  source: magus-dedication
+  when:
+    kind: choice
+    name: hybridStudySpell
+    is: spinning-staff
+- kind: spell
+  value: thunderous-strike
+  source: magus-dedication
+  when:
+    kind: choice
+    name: hybridStudySpell
+    is: thunderous-strike
+category: archetype
+presentation:
+  name: Hybrid Study Spell
+  slug: hybrid-study-spell
+  description: |-
+    You gain the conflux spell from a hybrid study of your choice. If you don’t already have one, you gain a focus pool of 1 Focus Point. You can Refocus by studying your spellbook and performing a physical regimen. You don’t gain any of the hybrid study’s other benefits.

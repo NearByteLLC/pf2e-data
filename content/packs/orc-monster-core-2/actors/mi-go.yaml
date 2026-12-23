@@ -1,0 +1,81 @@
+# generated
+# Monster Core 2 p. 221. Printed statistics; what no member carries is in the description as the printed line.
+id: mi-go
+level: 6
+traits:
+- uncommon
+- fungus
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 3
+  intelligence: 5
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 13
+  reflex: 17
+  will: 14
+  acrobatics: 13
+  arcana: 15
+  athletics: 15
+  deception: 14
+  medicine: 17
+  occultism: 15
+  religion: 14
+  stealth: 13
+  thievery: 13
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 120
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: tremorsense
+  acuity: precise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- mi-go-language
+immunities:
+- cold
+weaknesses:
+- type: slashing
+  value: 5
+strikes:
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: mi-go-no-breath
+- kind: feature
+  value: mi-go-clever-disguises
+- kind: action
+  value: mi-go-eviscerate
+- kind: feature
+  value: sneak-attack-1d6
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Mi-go
+  slug: mi-go
+  description: |-
+    **Skills** Deception +14 (+18 to Impersonate)

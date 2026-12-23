@@ -1,0 +1,53 @@
+# generated
+# Impossible Magic p. 211. A weapon, level 14; made from composite shortbow, with the base item's profile and its runes
+# (weapon-potency-2, greater-striking, thundering).
+# Not declared: the effects its text describes, which are carried as text.
+id: singing-shortbow
+category: weapon
+level: 14
+price:
+  gold: 4500
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 60
+  reload: 0
+  ammunition: arrow
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+  etchedRunes:
+  - weapon-potency-2
+  - greater-striking
+  - thundering
+traits:
+- deadly: d10
+- propulsive
+labels:
+- magical
+- sonic
+undeclaredActivations: 1
+presentation:
+  name: Singing Shortbow
+  slug: singing-shortbow
+  description: |-
+    Rather than a normal bowstring, this *+2 greater striking thundering composite shortbow* has a string made of animal gut, much like a musical instrument’s. When you shoot the bow, it releases a soft musical note.
+
+    **Activate—Harmonic Shot** [two-actions] (auditory, concentrate)
+
+    **Frequency** once per hour; **Effect** You sing, hum, or whistle a note, and your bow provides appropriate accompaniment. Make a Strike with the *singing shortbow*. If it hits, the bow generates a magical effect determined by the note you produced, which has the traits indicated in parentheses. This affects every creature in a 10-foot emanation from the creature you hit. As normal for an emanation, you choose whether the creature you hit is affected.
+
+    - **Song of Soothing** (emotion, healing, mental) Each creature regains 3d10 Hit Points and gains a +1 status bonus to saves against mental effects for 1 minute.
+
+    - **Song of Suffering** (sonic) Each creature takes 3d10 sonic damage with a DC 31 basic Fortitude save.

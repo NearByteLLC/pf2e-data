@@ -1,0 +1,86 @@
+# generated
+# Monster Core 2 p. 252. Printed statistics; what no member carries is in the description as the printed line.
+id: sylph-sneak
+level: 1
+traits:
+- human
+- humanoid
+- sylph
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 1
+  intelligence: 1
+  wisdom: 0
+  charisma: 3
+statistics:
+  perception: 5
+  armorClass: 16
+  fortitude: 4
+  reflex: 9
+  will: 8
+  acrobatics: 7
+  deception: 6
+  diplomacy: 6
+  society: 4
+  stealth: 7
+  thievery: 7
+speedFeet: 25
+maximumHitPoints: 17
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: air-elemental-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: starknife
+  definition:
+    packId: orc-player-core
+    id: starknife
+  placement:
+    kind: stowed
+strikes:
+- key: starknife
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - deadly: d6
+  - finesse
+  - versatile:
+    - slashing
+- key: starknife-ranged
+  attackModifier: 9
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - agile
+  - deadly: d6
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: sylph-sneak-deflecting-gale
+- kind: feature
+  value: sneak-attack-1d6
+- kind: feature
+  value: sylph-sneak-surprise-attacker
+- kind: feature
+  value: sylph-sneak-winds-guidance
+presentation:
+  name: Sylph Sneak
+  slug: sylph-sneak

@@ -1,0 +1,28 @@
+# generated
+# Monster Core 2 p. 104. Dibrasgorth: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: dibrasgorth-breath-of-phantasms
+cost:
+  kind: actions
+  amount: 2
+traits:
+- inhaled
+- mental
+- poison
+area:
+  kind: cone
+  sizeFeet: 60
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 30
+  basic: true
+  damage:
+  - damageType: poison
+    damage:
+      count: 7
+      sides: 6
+presentation:
+  name: Breath of Phantasms
+  slug: dibrasgorth-breath-of-phantasms
+  description: |-
+    The dibrasgorth exhales a 60-foot cone of noxious gas. Each creature in the area takes 7d6 poison damage (DC 30 basic Fortitude save). On a failure, the creature is also confused for 1 round (or 2 rounds on a critical failure).

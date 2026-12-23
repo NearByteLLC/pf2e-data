@@ -1,0 +1,102 @@
+# generated
+# Monster Core 2 p. 285. Printed statistics; what no member carries is in the description as the printed line.
+id: shoggoth
+level: 18
+size: huge
+traits:
+- rare
+- aberration
+- amphibious
+attributes:
+  strength: 10
+  dexterity: 6
+  constitution: 9
+  intelligence: -3
+  wisdom: 6
+  charisma: 1
+statistics:
+  perception: 34
+  armorClass: 39
+  fortitude: 33
+  reflex: 30
+  will: 30
+  athletics: 36
+  intimidation: 29
+speedFeet: 40
+speeds:
+  climb: 25
+  swim: 50
+maximumHitPoints: 275
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+immunities:
+- bleed
+- condition: blinded
+- condition: controlled
+- criticalHits
+- condition: deafened
+- precision
+- effectTrait: sleep
+resistances:
+- type: acid
+  value: 20
+- type: cold
+  value: 20
+- type: sonic
+  value: 20
+fastHealing: 20
+strikes:
+- key: pseudopod
+  attackModifier: 33
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: shoggoth-maddening-cacophony
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 10
+        flat: 15
+    dc: 40
+- kind: feature
+  value: shoggoth-eat-away
+- kind: action
+  value: engulf
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Shoggoth
+  slug: shoggoth
+  description: |-
+    **Constrict** [one-action] 2d10+15 bludgeoning, DC 40
+
+    **Engulf** [two-actions] DC 40, 6d6 acid, Escape DC 40, Rupture 40

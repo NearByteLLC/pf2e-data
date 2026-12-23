@@ -1,0 +1,148 @@
+# generated
+# Monster Core 2 p. 29. Printed statistics; what no member carries is in the description as the printed line.
+id: ninkonda
+level: 17
+size: large
+traits:
+- uncommon
+- angel
+- celestial
+- holy
+attributes:
+  strength: 9
+  dexterity: 4
+  constitution: 7
+  intelligence: 3
+  wisdom: 6
+  charisma: 7
+statistics:
+  perception: 29
+  armorClass: 39
+  fortitude: 30
+  reflex: 27
+  will: 33
+  acrobatics: 27
+  athletics: 34
+  diplomacy: 34
+  intimidation: 30
+  religion: 28
+  society: 26
+speedFeet: 30
+speeds:
+  fly: 45
+maximumHitPoints: 350
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: unholy
+  value: 15
+strikes:
+- key: nailed-fist
+  attackModifier: 34
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 17
+  extraDamage:
+  - damageType: piercing
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - agile
+  - magical
+  - versatile:
+    - piercing
+- key: nail-blast
+  attackModifier: 34
+  effectTraits:
+  - holy
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: ninkonda-aura-of-reflection
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: ninkonda-reflect-spell
+- kind: action
+  value: ninkonda-nail-barrage
+- kind: action
+  value: ninkonda-soul-reflection
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  attack: 30
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: pinpoint
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 6
+    uses: constant
+presentation:
+  name: Ninkonda
+  slug: ninkonda
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*
+
+    **Ranged** [one-action] nail blast +34 (holy, magical, range 60 feet), **Damage** 3d8+8 piercing plus 2d8 persistent bleed
+
+    **Divine Innate Spells** *interplanar teleport* (self only)
+
+    **Rituals** DC 38; angelic messenger, atone

@@ -1,0 +1,107 @@
+# generated
+# Monster Core 2 p. 81. Printed statistics; what no member carries is in the description as the printed line.
+id: sordesdaemon
+level: 15
+size: large
+traits:
+- daemon
+- fiend
+- unholy
+attributes:
+  strength: 8
+  dexterity: 3
+  constitution: 9
+  intelligence: 6
+  wisdom: 5
+  charisma: 5
+statistics:
+  perception: 26
+  armorClass: 37
+  fortitude: 30
+  reflex: 23
+  will: 26
+  arcana: 27
+  crafting: 29
+  intimidation: 28
+  medicine: 26
+  religion: 28
+  stealth: 24
+  survival: 28
+speedFeet: 30
+speeds:
+  climb: 20
+maximumHitPoints: 300
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+immunities:
+- effectTrait: death
+- effectTrait: disease
+weaknesses:
+- trait: holy
+  value: 15
+strikes:
+- key: fist
+  attackModifier: 29
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - magical
+  riders:
+  - sordesdaemon-pollution-infusion
+grants:
+- kind: feature
+  value: sordesdaemon-miasma-of-pollution
+- kind: action
+  value: sordesdaemon-pollution-infusion
+- kind: action
+  value: sordesdaemon-retch-of-foulness
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: desiccate
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: spiritual-epidemic
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: toxic-cloud
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+presentation:
+  name: Sordesdaemon
+  slug: sordesdaemon

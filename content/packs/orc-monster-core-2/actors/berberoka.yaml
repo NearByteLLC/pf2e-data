@@ -1,0 +1,89 @@
+# generated
+# Monster Core 2 p. 57. Printed statistics; what no member carries is in the description as the printed line.
+id: berberoka
+level: 15
+size: huge
+traits:
+- giant
+- humanoid
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: -1
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 26
+  armorClass: 36
+  fortitude: 29
+  reflex: 23
+  will: 24
+  athletics: 27
+  deception: 27
+  intimidation: 25
+  nature: 26
+  stealth: 25
+  survival: 26
+speedFeet: 30
+speeds:
+  swim: 30
+maximumHitPoints: 310
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+strikes:
+- key: fist
+  attackModifier: 31
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 16
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: berberoka-deep-breath
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: berberoka-fear-of-crabs
+- kind: action
+  value: greater-constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 12
+        flat: 12
+    dc: 33
+- kind: feature
+  value: berberoka-consume-lake
+- kind: action
+  value: berberoka-spray-water
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Berberoka
+  slug: berberoka
+  description: |-
+    **Skills** Deception +27 (+31 to Impersonate a small mound or island)
+
+    **Weaknesses** fear of crabs
+
+    **Speed** 15 feet while waterlogged
+
+    **Greater Constrict** [one-action] 2d12+12 bludgeoning, DC 33

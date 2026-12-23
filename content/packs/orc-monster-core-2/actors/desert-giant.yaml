@@ -1,0 +1,87 @@
+# generated
+# Monster Core 2 p. 163. Printed statistics; what no member carries is in the description as the printed line.
+id: desert-giant
+level: 9
+size: large
+traits:
+- giant
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 5
+  intelligence: 3
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 19
+  armorClass: 27
+  fortitude: 18
+  reflex: 21
+  will: 15
+  acrobatics: 21
+  intimidation: 15
+  survival: 19
+  lore:
+  - subject: Desert
+    value: 18
+speedFeet: 40
+maximumHitPoints: 185
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+startingItems:
+- key: doubling-rings
+  definition:
+    packId: orc-gm-core
+    id: doubling-rings
+  placement:
+    kind: worn
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: scimitar
+  definition:
+    packId: orc-player-core
+    id: scimitar
+  placement:
+    kind: stowed
+strikes:
+- key: scimitar
+  attackModifier: 21
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - forceful
+  - magical
+  - sweep
+- key: rock
+  attackModifier: 19
+  rangeIncrementFeet: 120
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - brutal
+grants:
+- kind: action
+  value: desert-giant-sand-spin
+- kind: feature
+  value: desert-giant-sandwalking
+- kind: action
+  value: desert-giant-scimitar-blitz
+presentation:
+  name: Desert Giant
+  slug: desert-giant
+  description: |-
+    **Items** +1 striking scimitar

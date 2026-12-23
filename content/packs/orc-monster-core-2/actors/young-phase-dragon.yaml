@@ -1,0 +1,135 @@
+# generated
+# Monster Core 2 p. 124. Printed statistics; what no member carries is in the description as the printed line.
+id: young-phase-dragon
+level: 9
+size: large
+traits:
+- arcane
+- dragon
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 3
+  intelligence: 6
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 20
+  armorClass: 27
+  fortitude: 15
+  reflex: 20
+  will: 19
+  acrobatics: 19
+  arcana: 20
+  athletics: 17
+  diplomacy: 18
+  nature: 17
+  occultism: 18
+  religion: 17
+speedFeet: 40
+speeds:
+  fly: 120
+maximumHitPoints: 120
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- condition: immobilized
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - magical
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 18
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-phase-dragon-unerring-location
+- kind: action
+  value: young-phase-dragon-shoo
+- kind: action
+  value: young-phase-dragon-dislocating-breath
+- kind: action
+  value: young-phase-dragon-draconic-frenzy
+- kind: feature
+  value: young-phase-dragon-draconic-momentum
+- kind: action
+  value: young-phase-dragon-phase-jump
+- kind: feature
+  value: saves-vs-arcane-status-2
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 28
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: flicker
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+presentation:
+  name: Young Phase Dragon
+  slug: young-phase-dragon
+  description: |-
+    **Skills** Lore (any two specific locations) +22

@@ -1,0 +1,33 @@
+# Impossible Magic p. 185. Carried for spell lists, builds, and its stat-block text: the cast reports `lifelink-surge-
+# spell` to the host, which runs the spell.
+id: lifelink-surge-spell
+rank: 2
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- healing
+- focus
+- manipulate
+- summoner
+- vitality
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: rounds
+  amount: 4
+effects:
+- kind: reportInformation
+  topic: lifelink-surge-spell
+presentation:
+  name: Lifelink Surge
+  slug: lifelink-surge-spell
+  description: |-
+    You make a quick gesture, tracing the link between yourself and your eidolon and drawing on your connection to slowly strengthen your shared life force. Your eidolon gains fast healing 4 for 4 rounds.
+
+    **Heightened (+1)** The fast healing increases by 2.

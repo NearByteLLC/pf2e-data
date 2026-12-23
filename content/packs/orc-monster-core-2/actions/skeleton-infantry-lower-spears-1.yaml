@@ -1,0 +1,41 @@
+# generated
+# Monster Core 2 p. 290. Skeleton Infantry: the 1-action form, against each enemy in the emanation.
+# The once-per-round limit is counted for each form on its own; that the forms share it is left to the host.
+id: skeleton-infantry-lower-spears-1
+cost:
+  kind: actions
+  amount: 1
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 10
+  where:
+    kind: any
+    requirements:
+    - kind: living
+    - kind: not
+      requirement:
+        kind: living
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 27
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 2
+      sides: 8
+presentation:
+  name: Lower Spears! (1 action)
+  slug: skeleton-infantry-lower-spears-1
+  description: |-
+    **Frequency** once per round; **Effect** The skeletons engage in a coordinated longspear attack against each enemy in a 10-foot emanation (DC 27 basic Reflex save). The damage depends on the number of actions.
+
+    [one-action] 2d8 piercing damage
+
+    [two-actions] 3d8+7 piercing damage
+
+    [three-actions] 4d8+12 piercing damage

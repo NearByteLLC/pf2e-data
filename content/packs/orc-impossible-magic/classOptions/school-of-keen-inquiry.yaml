@@ -1,0 +1,80 @@
+# Impossible Magic p. 108. An arcane school of the wizard (Player Core). Grants the school’s initial focus spell; the
+# curriculum is a pair of pools, the extra cantrip and the extra slot at each rank, with the spellbook’s share as
+# `stored` rows. The sentences on the academies of the setting are left out.
+id: school-of-keen-inquiry
+grants:
+- kind: spell
+  value: fact-check
+class: wizard
+choice: arcaneSchool
+spellcasting:
+  restrictedPools:
+  - level: 1
+    rank: 0
+    count: 1
+    spells:
+    - detect-magic
+    - sigil
+    stored:
+    - level: 1
+      rank: 0
+      count: 1
+  - level: 1
+    count: 1
+    everyRank: true
+    spells:
+    - disguise-magic
+    - illusory-disguise
+    - mindlink
+    - knock
+    - see-the-unseen
+    - clairaudience
+    - locate
+    - clairvoyance
+    - detect-scrying
+    - mind-probe
+    - scouting-eye
+    - scrying
+    - truesight
+    - retrocognition
+    - true-target
+    - disappearance
+    - pinpoint
+    - foresight
+    stored:
+    - level: 1
+      rank: 1
+      count: 2
+    - level: 3
+      rank: 2
+      count: 1
+    - level: 5
+      rank: 3
+      count: 1
+    - level: 7
+      rank: 4
+      count: 1
+    - level: 9
+      rank: 5
+      count: 1
+    - level: 11
+      rank: 6
+      count: 1
+    - level: 13
+      rank: 7
+      count: 1
+    - level: 15
+      rank: 8
+      count: 1
+    - level: 17
+      rank: 9
+      count: 1
+presentation:
+  name: School of Keen Inquiry
+  slug: school-of-keen-inquiry
+  description: |-
+    You’re a scholar of truth, seeking knowledge about the nature of existence and events past, present, and future. Whether you share or obfuscate that truth—best reserve judgment until you know what you’re working with.
+
+    **Curriculum** cantrips: *detect magic*, *sigil*; 1st: *disguise magic*, *illusory disguise*, *mindlink*; 2nd: *knock*, *see the unseen*; 3rd: *clairaudience*, *locate*; 4th: *clairvoyance*, *detect scrying*; 5th: *mind probe*, *scouting eye*; 6th: *scrying*, *truesight*; 7th: *retrocognition*, *true target*; 8th: *disappearance*, *pinpoint*; 9th: *foresight*
+
+    **School Spells** initial: *fact check*; advanced: *unsettling perspective*

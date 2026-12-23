@@ -1,0 +1,38 @@
+# Impossible Magic p. 154. Carried for spell lists, builds, and its stat-block text: the cast reports `murderous-vine`
+# to the host, which runs the spell.
+id: murderous-vine
+rank: 4
+traditions:
+- primal
+traits:
+- attack
+- concentrate
+- manipulate
+- plant
+- wood
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: murderous-vine
+presentation:
+  name: Murderous Vine
+  slug: murderous-vine
+  description: |-
+    **Targets** 1 creature adjacent to a flat surface
+
+    You summon a slithering, thorny vine that attempts to constrict and crush a foe against a wall or other surface. Make a ranged spell attack roll against the target’s Fortitude DC. On a success, the creature is grabbed and takes 3d6 bludgeoning damage and 2d8 piercing damage. At the end of that creature’s turn, if it’s still grabbed by the vine, it takes 2d6 bludgeoning damage.
+
+    The vine’s Escape DC is equal to your spell DC. A creature can attack the vine and attempt to break its grip. The vine’s AC is equal to your spell DC, and the vine is destroyed if it takes 20 or more damage. Destroying or escaping from the vines ends the spell.
+
+    You can Dismiss the spell.
+
+    **Heightened (+2)** The initial bludgeoning and piercing damage each increase by 1d8, and the bludgeoning damage a creature takes for ending its turn grabbed by the vine increases by 1d6.

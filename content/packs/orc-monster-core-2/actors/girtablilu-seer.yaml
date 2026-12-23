@@ -1,0 +1,206 @@
+# generated
+# Monster Core 2 p. 167. Printed statistics; what no member carries is in the description as the printed line.
+id: girtablilu-seer
+level: 12
+size: large
+traits:
+- beast
+- girtablilu
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 5
+  constitution: 6
+  intelligence: 3
+  wisdom: 7
+  charisma: 3
+statistics:
+  perception: 25
+  armorClass: 33
+  fortitude: 22
+  reflex: 19
+  will: 25
+  athletics: 25
+  intimidation: 23
+  religion: 25
+  survival: 23
+speedFeet: 40
+maximumHitPoints: 210
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- girtablilu-language
+strikes:
+- key: pincer
+  attackModifier: 24
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - agile
+  - unarmed
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: stinger
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - unarmed
+  riders:
+  - girtablilu-seer-girtablilu-venom
+grants:
+- kind: action
+  value: girtablilu-seer-divine-aegis
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 8
+        flat: 6
+    dc: 30
+- kind: feature
+  value: girtablilu-seer-desert-passage
+- kind: action
+  value: girtablilu-seer-girtablilu-venom
+- kind: action
+  value: grab
+- kind: feature
+  value: girtablilu-seer-girtablilu-venom-exposure
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-spontaneous
+  tradition: divine
+  type: spontaneous
+  dc: 33
+  cantripRank: 6
+  slots:
+  - rank: 6
+    count: 3
+  - rank: 5
+    count: 3
+  - rank: 4
+    count: 3
+  - rank: 3
+    count: 3
+  - rank: 2
+    count: 3
+  - rank: 1
+    count: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blessed-boundary
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: spirit-blast
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: divine-wrath
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: outcasts-curse
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: dream-message
+    rank: 3
+  - spell:
+      packId: orc-player-core-2
+      id: anointed-ground
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: create-food
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: cleanse-cuisine
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sanctuary
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: forbidding-ward
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+presentation:
+  name: Girtablilu Seer
+  slug: girtablilu-seer
+  description: |-
+    **Items** +1 resilient hide armor
+
+    **Constrict** [one-action] 3d8+6 bludgeoning, DC 30

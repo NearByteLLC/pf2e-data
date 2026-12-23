@@ -1,0 +1,50 @@
+# generated
+# Impossible Magic p. 211. A weapon, level 6; made from sickle, with the base item's profile and its runes
+# (weapon-potency-1, striking, ghost-touch).
+# Not declared: the effects its text describes, which are carried as text.
+id: void-sickle
+category: weapon
+level: 6
+price:
+  gold: 235
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: knife
+  criticalSpecialization:
+    group: knife
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - ghost-touch
+traits:
+- agile
+- finesse
+- trip
+labels:
+- magical
+- void
+undeclaredActivations: 1
+presentation:
+  name: Void Sickle
+  slug: void-sickle
+  description: |-
+    This *+1 striking ghost touch sickle* is made of an impossibly dark steel that absorbs all surrounding light, causing shadows to cling to its blade and those around it to feel an unnatural chill.
+
+    **Activate—Light Harvest** [one-action] (darkness, manipulate, void)
+
+    **Frequency** once per day; **Effect** You swing the *void sickle* in a wide arc, drawing light into the blade. All non-magical light sources within 30 feet are immediately extinguished, and the next melee Strike you make with the *void sickle* before the end of your turn deals an additional 1d6 void damage.

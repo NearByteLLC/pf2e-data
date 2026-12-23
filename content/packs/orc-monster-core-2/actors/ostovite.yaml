@@ -1,0 +1,88 @@
+# generated
+# Monster Core 2 p. 245. Printed statistics; what no member carries is in the description as the printed line.
+id: ostovite
+level: 1
+size: small
+traits:
+- fiend
+- unholy
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 3
+  intelligence: -4
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 4
+  armorClass: 15
+  fortitude: 6
+  reflex: 9
+  will: 4
+  crafting: 4
+  stealth: 7
+speedFeet: 25
+maximumHitPoints: 30
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- condition: unconscious
+strikes:
+- key: mandibles
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 0
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - finesse
+  - magical
+- key: bone-spike
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 12
+  damageType: piercing
+  damageModifier: 0
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - finesse
+grants:
+- kind: feature
+  value: ostovite-bone-chariot
+- kind: action
+  value: ostovite-scuttle-away
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Ostovite
+  slug: ostovite
+  description: |-
+    **Skills** Crafting +4 (+6 when using bone)

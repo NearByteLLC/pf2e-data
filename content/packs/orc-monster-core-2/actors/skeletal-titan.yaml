@@ -1,0 +1,113 @@
+# generated
+# Monster Core 2 p. 291. Printed statistics; what no member carries is in the description as the printed line.
+id: skeletal-titan
+level: 13
+size: gargantuan
+traits:
+- mindless
+- skeleton
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 9
+  dexterity: 3
+  constitution: 4
+  intelligence: -5
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 19
+  armorClass: 33
+  fortitude: 23
+  reflex: 24
+  will: 21
+  athletics: 28
+speedFeet: 40
+speeds:
+  fly: 20
+maximumHitPoints: 210
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 10
+- type: electricity
+  value: 10
+- type: fire
+  value: 10
+- type: piercing
+  value: 15
+- type: slashing
+  value: 15
+strikes:
+- key: mountain-sword
+  attackModifier: 26
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 13
+- key: claw
+  attackModifier: 26
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - agile
+- key: foot
+  attackModifier: 26
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 13
+- key: bone
+  attackModifier: 24
+  rangeIncrementFeet: 60
+  traits:
+  - brutal
+  riders:
+  - skeletal-titan-bone-debris
+grants:
+- kind: action
+  value: skeletal-titan-bone-debris
+- kind: action
+  value: skeletal-titan-mountain-slam
+- kind: action
+  value: trample
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 31
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 7
+    uses: constant
+presentation:
+  name: Skeletal Titan
+  slug: skeletal-titan
+  description: |-
+    **Trample** [three-actions] Huge or smaller, foot, DC 33
+
+    **Ranged** [one-action] bone +24 (brutal, range increment 60 feet), **Damage** 2d10+13 plus bone debris

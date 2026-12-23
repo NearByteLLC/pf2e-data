@@ -1,0 +1,131 @@
+# generated
+# Monster Core 2 p. 308. Printed statistics; what no member carries is in the description as the printed line.
+id: stygira
+level: 7
+traits:
+- uncommon
+- earth
+- fey
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 5
+  intelligence: 4
+  wisdom: 6
+  charisma: 2
+statistics:
+  perception: 17
+  armorClass: 25
+  fortitude: 15
+  reflex: 13
+  will: 19
+  athletics: 15
+  deception: 15
+  nature: 17
+  occultism: 17
+  lore:
+  - subject: Gem
+    value: 17
+speedFeet: 25
+maximumHitPoints: 80
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-monster-core
+  id: cyclops-language
+- settingSlot: giant-language
+- settingSlot: earth-elemental-language
+immunities:
+- condition: paralyzed
+- condition: petrified
+- effectTrait: visual
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - adamantine
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  riders:
+  - stygira-stone-curse
+grants:
+- kind: feature
+  value: stygira-gemsight
+- kind: feature
+  value: stygira-light-sickness
+- kind: action
+  value: stygira-gem-gaze
+- kind: action
+  value: stygira-stone-curse
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 25
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shape-stone
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+presentation:
+  name: Stygira
+  slug: stygira
+  description: |-
+    **Items** gemstone (worth 25 gp)

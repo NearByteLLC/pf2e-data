@@ -1,0 +1,94 @@
+# generated
+# Monster Core 2 p. 176. Printed statistics; what no member carries is in the description as the printed line.
+id: grimple
+level: -1
+size: tiny
+traits:
+- fey
+- gremlin
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 3
+  intelligence: 1
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 6
+  armorClass: 14
+  fortitude: 5
+  reflex: 7
+  will: 4
+  crafting: 5
+  deception: 2
+  nature: 4
+  stealth: 5
+  thievery: 5
+speedFeet: 10
+speeds:
+  climb: 20
+  fly: 20
+maximumHitPoints: 9
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: underground-common-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: bite
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+- key: rock
+  attackModifier: 7
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: grimple-gremlin-lice
+- kind: action
+  value: grimple-putrid-vomit
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 16
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Grimple
+  slug: grimple
+  description: |-
+    **Skills** Crafting +5 (+7 for traps)
+
+    **Items** satchel with 5 rocks

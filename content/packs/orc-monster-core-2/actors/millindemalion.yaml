@@ -1,0 +1,76 @@
+# generated
+# Monster Core 2 p. 222. Printed statistics; what no member carries is in the description as the printed line.
+id: millindemalion
+level: 13
+size: small
+traits:
+- fey
+attributes:
+  strength: 4
+  dexterity: 8
+  constitution: 1
+  intelligence: 7
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 23
+  armorClass: 33
+  fortitude: 20
+  reflex: 27
+  will: 23
+  crafting: 28
+  occultism: 24
+  society: 24
+  stealth: 27
+  lore:
+  - subject: Millinery
+    value: 30
+speedFeet: 30
+maximumHitPoints: 275
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: shears
+  attackModifier: 27
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 14
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - deadly: d8
+  - finesse
+  - magical
+  - versatile:
+    - piercing
+grants:
+- kind: feature
+  value: millindemalion-unsettling-mind
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: millindemalion-hat-toss
+- kind: feature
+  value: millindemalion-sneak-attack
+presentation:
+  name: Millindemalion
+  slug: millindemalion
+  description: |-
+    **Items** +1 striking shears
+
+    **Reactive Strike** [reaction] The millindemalion can use Hat Toss against the triggering creature instead of making a Strike, making a melee attack roll with a +27 modifier to do so.

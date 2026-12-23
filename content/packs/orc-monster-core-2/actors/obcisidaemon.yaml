@@ -1,0 +1,153 @@
+# generated
+# Monster Core 2 p. 83. Printed statistics; what no member carries is in the description as the printed line.
+id: obcisidaemon
+level: 19
+size: gargantuan
+traits:
+- daemon
+- fiend
+- unholy
+attributes:
+  strength: 10
+  dexterity: 4
+  constitution: 8
+  intelligence: 4
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 35
+  armorClass: 43
+  fortitude: 35
+  reflex: 29
+  will: 32
+  acrobatics: 33
+  athletics: 39
+  deception: 34
+  intimidation: 36
+  religion: 32
+  lore:
+  - subject: Warfare
+    value: 36
+speedFeet: 25
+speeds:
+  fly: 50
+maximumHitPoints: 425
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+immunities:
+- effectTrait: death
+weaknesses:
+- trait: holy
+  value: 20
+strikes:
+- key: halberd
+  attackModifier: 36
+  reachFeet: 20
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 23
+  traits:
+  - magical
+  - versatile:
+    - slashing
+- key: jaws
+  attackModifier: 34
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 6
+  damageType: piercing
+  damageModifier: 20
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: obcisidaemon-cloak-of-souls
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: obcisidaemon-scorched-earth
+- kind: action
+  value: obcisidaemon-consume-soul
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  attack: 30
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: massacre
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: disintegrate
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: falling-stars
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: spell-riposte
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: toxic-cloud
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+presentation:
+  name: Obcisidaemon
+  slug: obcisidaemon
+  description: |-
+    **Perception** truesight
+
+    **Items** +2 greater striking halberd

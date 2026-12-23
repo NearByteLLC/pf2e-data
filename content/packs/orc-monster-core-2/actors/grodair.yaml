@@ -1,0 +1,92 @@
+# generated
+# Monster Core 2 p. 181. Printed statistics; what no member carries is in the description as the printed line.
+id: grodair
+level: 5
+traits:
+- amphibious
+- beast
+- fey
+- water
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 4
+  intelligence: 1
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 13
+  armorClass: 20
+  fortitude: 15
+  reflex: 9
+  will: 11
+  athletics: 12
+  nature: 13
+  survival: 11
+speedFeet: 25
+speeds:
+  swim: 50
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+- settingSlot: water-elemental-language
+strikes:
+- key: jaws
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+- key: tentacle
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 7
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+- key: water-jet
+  attackModifier: 13
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 0
+  riders:
+  - packId: orc-monster-core
+    id: push
+grants:
+- kind: feature
+  value: grodair-death-flood
+- kind: action
+  value: grodair-muddy-field
+- kind: action
+  value: grodair-organ-of-endless-water
+- kind: action
+  value: knockdown
+- kind: action
+  value: push
+  parameters:
+    distance: 10
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: 1
+presentation:
+  name: Grodair
+  slug: grodair

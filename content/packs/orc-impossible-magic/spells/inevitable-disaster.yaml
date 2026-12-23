@@ -1,0 +1,32 @@
+# Impossible Magic p. 148. Carried for spell lists, builds, and its stat-block text: the cast reports `inevitable-
+# disaster` to the host, which runs the spell.
+id: inevitable-disaster
+rank: 5
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- curse
+- manipulate
+- prediction
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: inevitable-disaster
+presentation:
+  name: Inevitable Disaster
+  slug: inevitable-disaster
+  description: |-
+    You briefly glimpse cause and effect, putting into motion a chain of events that will visit doom on your enemy at some point in the future, though you’re not quite sure when or how the doom will occur. Some kind of strange accident occurs 1d4 rounds later, dealing 55 damage to the creature, with a basic Fortitude save. This happens regardless of where the target is located at the time, even if they travel to another plane. The GM should roll to determine when the damage occurs secretly and determine the form of the accident as well as the type of damage it deals; generally, the accident should be one that deals physical damage of some type (for instance, a tree branch might fall on the foe and deal bludgeoning damage, or a window might break and fling sharp slashing glass at them), though other damage types might be appropriate in more unusual environments.
+
+    **Heightened (+1)** The damage increases by 10.

@@ -1,0 +1,30 @@
+# Impossible Magic p. 128. Carried for spell lists, builds, and its stat-block text: the cast reports `chosen-gravity`
+# to the host, which runs the spell.
+id: chosen-gravity
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: chosen-gravity
+presentation:
+  name: Chosen Gravity
+  slug: chosen-gravity
+  description: |-
+    The target can change the direction gravity pulls them after they touch a surface with their feet. The target can walk on vertical surfaces or upside down as though gravity was pulling them toward the surface. In addition, the target gains a +1 status bonus to their saving throws and Fortitude DC against forced movement. When the spell ends, the target is affected by gravity as normal and might fall if not on the floor.
+
+    **Heightened (6th)** The duration increases to 1 hour.

@@ -1,0 +1,98 @@
+# generated
+# Monster Core 2 p. 205. Printed statistics; what no member carries is in the description as the printed line.
+id: kodama
+level: 5
+size: small
+traits:
+- kami
+- spirit
+- wood
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 5
+  intelligence: 0
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 15
+  armorClass: 21
+  fortitude: 12
+  reflex: 11
+  will: 13
+  acrobatics: 11
+  athletics: 11
+  nature: 13
+  stealth: 13
+  survival: 13
+speedFeet: 20
+maximumHitPoints: 95
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 50
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: fist
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: kodama-ward
+- kind: feature
+  value: kodama-distracting-gaze
+- kind: feature
+  value: kodama-spiritual-rope
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 23
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: one-with-plants
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 4
+    uses: constant
+presentation:
+  name: Kodama
+  slug: kodama
+  description: |-
+    **Languages** *speak with plants*
+
+    **Saves** +1 status to AC and all saves vs. unholy effects and attacks and effects from unholy creatures
+
+    **Items** spiritual rope
+
+    **Resistances** unholy 5

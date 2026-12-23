@@ -1,0 +1,46 @@
+# Impossible Magic p. 89. Declares the archetype’s spellcasting source: prepared occult spells keyed on Intelligence,
+# trained, with two cantrips a day from a dirge of four. Trains Occultism (another skill if already trained, by the
+# overlap rule) and grants Command a Thrall. Not declared: the action that creates one thrall.
+id: necromancer-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- manipulate
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: necromancer
+- kind: attribute
+  attribute: intelligence
+  minimum: 2
+grants:
+- kind: proficiency
+  value: occultism
+- kind: action
+  value: command-a-thrall
+spellcasting:
+  source:
+    tradition: occult
+    type: prepared
+    keyAttribute: intelligence
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 2
+    storedCantrips:
+    - level: 2
+      count: 4
+    repertoire:
+    - level: 2
+      count: 0
+category: archetype
+presentation:
+  name: Necromancer Dedication
+  slug: necromancer-dedication
+  description: |-
+    You can cast spells like a necromancer, gaining a dirge with four common occult cantrips of your choice. You gain the Cast a Spell activity. You can prepare two cantrips each day from your dirge. You’re trained in the spell attack modifier and spell DC statistics. Your key spellcasting attribute for necromancer archetype spells is Intelligence, and they are occult necromancer spells. You become trained in Occultism; if you were already trained in Occultism, you instead become trained in a skill of your choice.
+
+    Once per turn you can use a single action to create a single thrall within 30 feet. This action has the concentrate, manipulate, necromancer, occult, and thrall traits. You can use the Command a Thrall action as described in the thrall trait.

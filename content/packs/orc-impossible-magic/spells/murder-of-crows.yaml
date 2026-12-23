@@ -1,0 +1,31 @@
+# Impossible Magic p. 154. Carried for spell lists, builds, and its stat-block text: the cast reports `murder-of-crows`
+# to the host, which runs the spell.
+id: murder-of-crows
+rank: 2
+traditions:
+- occult
+- primal
+traits:
+- attack
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: murder-of-crows
+presentation:
+  name: Murder of Crows
+  slug: murder-of-crows
+  description: |-
+    You send out a flock of crows that torments the target with beak and talon. Make a ranged spell attack against a target’s AC. On a hit, the target takes 6d4 piercing damage and is dazzled for 1 round (double damage and blinded for 1 round on a critical hit).
+
+    **Heightened (+1)** The damage increases by 3d4.

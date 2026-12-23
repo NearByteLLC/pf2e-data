@@ -1,0 +1,177 @@
+# generated
+# Monster Core 2 p. 174. Printed statistics; what no member carries is in the description as the printed line.
+id: green-man
+level: 24
+traits:
+- rare
+- leshy
+- plant
+attributes:
+  strength: 12
+  dexterity: 9
+  constitution: 11
+  intelligence: 7
+  wisdom: 10
+  charisma: 8
+statistics:
+  perception: 42
+  armorClass: 51
+  fortitude: 43
+  reflex: 39
+  will: 42
+  acrobatics: 39
+  athletics: 40
+  deception: 40
+  diplomacy: 40
+  intimidation: 40
+  nature: 48
+  stealth: 41
+  survival: 44
+speedFeet: 40
+speeds:
+  climb: 40
+maximumHitPoints: 525
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-monster-core
+  id: arboreal-language
+- packId: orc-player-core
+  id: fey
+- settingSlot: druid-language
+resistances:
+- type: bludgeoning
+  value: 20
+- type: piercing
+  value: 20
+weaknesses:
+- group: axe
+  value: 20
+- type: fire
+  value: 20
+strikes:
+- key: vine
+  attackModifier: 46
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 27
+  traits:
+  - versatile:
+    - piercing
+  riders:
+  - green-man-absorb-magic
+  - packId: orc-monster-core
+    id: improved-grab
+- key: thorn
+  attackModifier: 43
+  rangeIncrementFeet: 120
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 27
+  traits:
+  - fatal: d12
+  riders:
+  - green-man-embed
+grants:
+- kind: feature
+  value: green-man-green-tongue
+- kind: feature
+  value: green-man-plantsense
+- kind: feature
+  value: green-man-green-caress
+- kind: action
+  value: green-man-root-in-place
+- kind: action
+  value: green-man-absorb-magic
+- kind: action
+  value: green-man-embed
+- kind: action
+  value: green-man-focus-vines
+- kind: feature
+  value: green-man-green-grab
+- kind: feature
+  value: green-man-green-rituals
+- kind: action
+  value: green-man-vine-forest
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 48
+  cantripRank: 10
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 10
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: manifestation
+    rank: 10
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 10
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: regenerate
+    rank: 10
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: energy-aegis
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+presentation:
+  name: Green Man
+  slug: green-man
+  description: |-
+    **Perception** plantsense 60 feet
+
+    **Languages** green tongue
+
+    **Skills** Diplomacy +40 (+44 vs. plants)
+
+    **Skills** Intimidation +40 (+44 vs. plants)
+
+    **Melee** [one-action] vine +46 (deadly 3d12, reach 30 feet, versatile P), **Damage** 4d10+27 bludgeoning plus Absorb Magic and Improved Grab
+
+    **Rituals** DC 48; awaken animal, commune, control weather, plant growth, primal call; green rituals

@@ -1,0 +1,158 @@
+# generated
+# Monster Core 2 p. 102. Printed statistics; what no member carries is in the description as the printed line.
+id: ayngavhaul
+level: 13
+traits:
+- devil
+- fiend
+- unholy
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 5
+  intelligence: 8
+  wisdom: 5
+  charisma: 5
+statistics:
+  perception: 26
+  armorClass: 34
+  fortitude: 23
+  reflex: 20
+  will: 26
+  arcana: 27
+  deception: 26
+  diplomacy: 24
+  religion: 24
+  lore:
+  - subject: Library
+    value: 27
+speedFeet: 15
+speeds:
+  fly: 30
+maximumHitPoints: 240
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- fire
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - silver
+- type: piercing
+  value: 10
+  except:
+  - silver
+- type: slashing
+  value: 10
+  except:
+  - silver
+weaknesses:
+- trait: holy
+  value: 10
+strikes:
+- key: claw
+  attackModifier: 25
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - magical
+- key: searing-words
+  attackModifier: 27
+  effectTraits:
+  - auditory
+  - unholy
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 10
+  damageType: mental
+  damageModifier: 8
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  riders:
+  - ayngavhaul-poison-minds
+grants:
+- kind: feature
+  value: ayngavhaul-personal-library
+- kind: action
+  value: ayngavhaul-spellblock-tome
+- kind: action
+  value: ayngavhaul-herald-heresy
+- kind: action
+  value: ayngavhaul-poison-minds
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: arcane-prepared
+  tradition: arcane
+  type: prepared
+  dc: 33
+  attack: 25
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: never-mind
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: banishment
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: mind-probe
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: subconscious-suggestion
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+presentation:
+  name: Ayngavhaul
+  slug: ayngavhaul
+  description: |-
+    **Ranged** [one-action] searing words +27 (auditory, magical, range 60 feet, unholy), **Damage** 3d10+8 mental plus 1d6 fire and poison minds
+
+    **Arcane Prepared Spells** *phase bolt* (6)

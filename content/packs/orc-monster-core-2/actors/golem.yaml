@@ -1,0 +1,119 @@
+# generated
+# Monster Core 2 p. 169. Printed statistics; what no member carries is in the description as the printed line.
+id: golem
+level: 8
+size: large
+traits:
+- construct
+- earth
+- holy
+living: false
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 5
+  intelligence: 1
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 19
+  reflex: 12
+  will: 16
+  athletics: 20
+  religion: 18
+speedFeet: 20
+maximumHitPoints: 170
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+immunities:
+- acid
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- effectTrait: sleep
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: fist
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+  riders:
+  - golem-consecrated-fists
+grants:
+- kind: feature
+  value: golem-day-of-rest
+- kind: feature
+  value: golem-faithful
+- kind: feature
+  value: golem-hefty-helper
+- kind: action
+  value: golem-consecrated-fists
+- kind: action
+  value: golem-rampage
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 24
+  attack: 16
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-wrath
+    rank: 4
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 2
+    uses: 4
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+presentation:
+  name: Golem
+  slug: golem

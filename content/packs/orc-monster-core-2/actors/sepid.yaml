@@ -1,0 +1,152 @@
+# generated
+# Monster Core 2 p. 113. Printed statistics; what no member carries is in the description as the printed line.
+id: sepid
+level: 14
+size: large
+traits:
+- div
+- fiend
+- unholy
+attributes:
+  strength: 8
+  dexterity: 5
+  constitution: 8
+  intelligence: 4
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 24
+  armorClass: 34
+  fortitude: 28
+  reflex: 23
+  will: 20
+  acrobatics: 23
+  arcana: 20
+  athletics: 28
+  deception: 23
+  intimidation: 26
+  religion: 20
+  stealth: 23
+speedFeet: 35
+maximumHitPoints: 350
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+weaknesses:
+- trait: holy
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: falchion
+  attackModifier: 30
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 16
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - forceful
+  - magical
+  - sweep
+- key: claw
+  attackModifier: 28
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 16
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: sepid-blatant-liar
+- kind: action
+  value: sepid-deflecting-lie
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: sepid-rain-of-debris
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 34
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: veil-of-privacy
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translate
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Sepid
+  slug: sepid
+  description: |-
+    **Items** +2 striking falchion
+
+    **Reactive Strike** [reaction] A sepid gains an extra reaction each round that they can use only to make a Reactive Strike.
+
+    **Divine Innate Spells** *veil of privacy* (self only); *translate* (self only)
+
+    **Rituals** DC 34; create undead (no secondary caster required), div pact

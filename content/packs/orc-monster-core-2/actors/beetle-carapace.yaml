@@ -1,0 +1,94 @@
+# generated
+# Monster Core 2 p. 289. Printed statistics; what no member carries is in the description as the printed line.
+id: beetle-carapace
+level: 6
+traits:
+- mindless
+- skeleton
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 4
+  intelligence: -5
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 12
+  armorClass: 24
+  fortitude: 16
+  reflex: 13
+  will: 10
+  acrobatics: 11
+  athletics: 15
+speedFeet: 20
+speeds:
+  fly: 20
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 5
+- type: electricity
+  value: 5
+- type: fire
+  value: 5
+- type: piercing
+  value: 5
+- type: slashing
+  value: 5
+strikes:
+- key: mandible
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: foot
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+grants:
+- kind: feature
+  value: beetle-carapace-abdomen-cache
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: piercing
+      damage:
+        count: 2
+        sides: 8
+        flat: 2
+    dc: 24
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Beetle Carapace
+  slug: beetle-carapace
+  description: |-
+    **Constrict** [one-action] 2d8+2 piercing, DC 24

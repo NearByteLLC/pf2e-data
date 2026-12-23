@@ -1,0 +1,92 @@
+# generated
+# Monster Core 2 p. 32. Printed statistics; what no member carries is in the description as the printed line.
+id: animated-furnace
+level: 9
+size: huge
+traits:
+- construct
+- mindless
+living: false
+attributes:
+  strength: 7
+  dexterity: -2
+  constitution: 6
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 15
+  armorClass: 30
+  fortitude: 21
+  reflex: 11
+  will: 13
+  athletics: 18
+  hardness: 10
+speedFeet: 15
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: door
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: animated-furnace-construct-armor
+- kind: action
+  value: animated-furnace-fan-the-flames
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: fire
+      damage:
+        count: 2
+        sides: 8
+        flat: 9
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Animated Furnace
+  slug: animated-furnace
+  description: |-
+    **AC** 26 when broken
+
+    **Swallow Whole** [one-action] Large, 2d8+9 fire, Rupture 15

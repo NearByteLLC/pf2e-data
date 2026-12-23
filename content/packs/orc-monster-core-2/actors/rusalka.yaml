@@ -1,0 +1,126 @@
+# generated
+# Monster Core 2 p. 272. Printed statistics; what no member carries is in the description as the printed line.
+id: rusalka
+level: 12
+traits:
+- aquatic
+- fey
+- water
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 3
+  intelligence: 1
+  wisdom: 3
+  charisma: 7
+statistics:
+  perception: 22
+  armorClass: 33
+  fortitude: 21
+  reflex: 25
+  will: 21
+  acrobatics: 21
+  athletics: 24
+  deception: 25
+  diplomacy: 21
+  nature: 21
+  performance: 23
+  stealth: 25
+speedFeet: 25
+speeds:
+  swim: 50
+maximumHitPoints: 230
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: fire
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: tresses
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: rusalka-blurred-form
+- kind: action
+  value: rusalka-beckoning-call
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 10
+    dc: 32
+- kind: feature
+  value: rusalka-entangling-tresses
+- kind: action
+  value: rusalka-flowing-hair
+- kind: action
+  value: rusalka-shameful-touch
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 35
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: water-walk
+    rank: 6
+    uses: constant
+presentation:
+  name: Rusalka
+  slug: rusalka
+  description: |-
+    **Skills** Performance +23 (+25 to sing)
+
+    **Speed** water walk
+
+    **Constrict** [one-action] 2d8+10 bludgeoning, DC 32

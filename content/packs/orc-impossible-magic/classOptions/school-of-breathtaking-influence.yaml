@@ -1,0 +1,80 @@
+# Impossible Magic p. 108. An arcane school of the wizard (Player Core). Grants the school’s initial focus spell; the
+# curriculum is a pair of pools, the extra cantrip and the extra slot at each rank, with the spellbook’s share as
+# `stored` rows. The sentences on the academies of the setting are left out.
+id: school-of-breathtaking-influence
+grants:
+- kind: spell
+  value: appeal-to-authority
+class: wizard
+choice: arcaneSchool
+spellcasting:
+  restrictedPools:
+  - level: 1
+    rank: 0
+    count: 1
+    spells:
+    - daze
+    - infectious-enthusiasm
+    stored:
+    - level: 1
+      rank: 0
+      count: 1
+  - level: 1
+    count: 1
+    everyRank: true
+    spells:
+    - command
+    - fear
+    - sleep
+    - blood-vendetta
+    - phantom-crowd
+    - enthrall
+    - mind-of-menace
+    - confusion
+    - outcasts-curse
+    - subconscious-suggestion
+    - wave-of-despair
+    - dominate
+    - never-mind
+    - contingency
+    - puppet-strings
+    - dream-council
+    - hidden-mind
+    - telepathic-demand
+    stored:
+    - level: 1
+      rank: 1
+      count: 2
+    - level: 3
+      rank: 2
+      count: 1
+    - level: 5
+      rank: 3
+      count: 1
+    - level: 7
+      rank: 4
+      count: 1
+    - level: 9
+      rank: 5
+      count: 1
+    - level: 11
+      rank: 6
+      count: 1
+    - level: 13
+      rank: 7
+      count: 1
+    - level: 15
+      rank: 8
+      count: 1
+    - level: 17
+      rank: 9
+      count: 1
+presentation:
+  name: School of Breathtaking Influence
+  slug: school-of-breathtaking-influence
+  description: |-
+    You have sway in powerful social circles and pride yourself on being able to predict and manipulate opponents. Less scrupulous academies openly teach this curriculum to aspiring politicians, while other colleges frame it as the study of countering mental manipulation.
+
+    **Curriculum** cantrips: *daze*, *infectious enthusiasm*; 1st: *command*, *fear*, *sleep*; 2nd: *blood vendetta*, *phantom crowd*; 3rd: *enthrall*, *mind of menace*; 4th: *confusion*, *outcast’s curse*; 5th: *subconscious suggestion*, *wave of despair*; 6th: *dominate*, *never mind*; 7th: *contingency*, *puppet strings*; 8th: *dream council*, *hidden mind*; 9th: *telepathic demand*
+
+    **School Spells** initial: *appeal to authority*; advanced: *hot air*

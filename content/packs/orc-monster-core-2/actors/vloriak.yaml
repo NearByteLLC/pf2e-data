@@ -1,0 +1,121 @@
+# generated
+# Monster Core 2 p. 92. Printed statistics; what no member carries is in the description as the printed line.
+id: vloriak
+level: 5
+traits:
+- demon
+- fiend
+- unholy
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 4
+  intelligence: -1
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 13
+  armorClass: 21
+  fortitude: 15
+  reflex: 11
+  will: 13
+  athletics: 13
+  intimidation: 12
+speedFeet: 25
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: metal-elemental-language
+resistances:
+- type: acid
+  value: 5
+weaknesses:
+- trait: holy
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+- key: tongue
+  attackModifier: 15
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: acid
+  damageModifier: 2
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  riders:
+  - vloriak-rust
+grants:
+- kind: feature
+  value: vloriak-restoration-vulnerability
+- kind: action
+  value: vloriak-lick-rust
+- kind: action
+  value: vloriak-rust
+- kind: action
+  value: vloriak-spew-rusted-shards
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 22
+  attack: 14
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: acid-grip
+    rank: 2
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+    uses: atWill
+presentation:
+  name: Vloriak
+  slug: vloriak

@@ -1,0 +1,114 @@
+# generated
+# Monster Core 2 p. 341. Printed statistics; what no member carries is in the description as the printed line.
+id: nosferatu-malefactor
+level: 10
+traits:
+- uncommon
+- undead
+- unholy
+- vampire
+living: false
+voidHealing: true
+attributes:
+  strength: 5
+  dexterity: 7
+  constitution: 3
+  intelligence: 7
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 19
+  armorClass: 30
+  fortitude: 17
+  reflex: 21
+  will: 19
+  acrobatics: 21
+  arcana: 21
+  athletics: 19
+  deception: 17
+  intimidation: 19
+  stealth: 23
+speedFeet: 30
+speeds:
+  climb: 25
+maximumHitPoints: 135
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: bludgeoning
+  value: 10
+- type: piercing
+  value: 10
+- type: slashing
+  value: 10
+fastHealing: 10
+strikes:
+- key: claw
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+  riders:
+  - nosferatu-malefactor-plague-of-ancients
+- key: fangs
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - finesse
+  riders:
+  - nosferatu-malefactor-drink-blood
+grants:
+- kind: feature
+  value: nosferatu-malefactor-nosferatu-vulnerabilities
+- kind: action
+  value: nosferatu-malefactor-change-shape
+- kind: action
+  value: nosferatu-malefactor-command-thrall
+- kind: action
+  value: nosferatu-malefactor-dominate
+- kind: action
+  value: nosferatu-malefactor-drink-blood
+- kind: action
+  value: nosferatu-malefactor-plague-of-ancients
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-haul
+    rank: 5
+    uses: 3
+presentation:
+  name: Nosferatu Malefactor
+  slug: nosferatu-malefactor
+  description: |-
+    **Resistances** physical 10 (except magical wood)
+
+    **HP** plagued coffin restoration

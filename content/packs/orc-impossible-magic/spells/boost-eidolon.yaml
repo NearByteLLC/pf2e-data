@@ -1,0 +1,35 @@
+# Impossible Magic p. 185. Carried for spell lists, builds, and its stat-block text: the cast reports `boost-eidolon` to
+# the host, which runs the spell.
+id: boost-eidolon
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- cantrip
+- concentrate
+- summoner
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 100
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: boost-eidolon
+presentation:
+  name: Boost Eidolon
+  slug: boost-eidolon
+  description: |-
+    **Targets** your eidolon
+
+    You focus deeply on the link between you and your eidolon and boost the power of your eidolon’s attacks. Your eidolon gains a +2 status bonus to damage rolls with their unarmed attacks. If your eidolon’s Strikes deal more than one weapon damage die, the status bonus increases to 2 per weapon damage die, to a maximum of +8 with four weapon damage dice.
+
+    **Special** Your eidolon can benefit from either *boost eidolon* or *reinforce eidolon*, but not both; if you cast one of these spells during the other’s duration, the newer spell replaces the older one.

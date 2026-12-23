@@ -1,0 +1,126 @@
+# generated
+# Monster Core 2 p. 131. Printed statistics; what no member carries is in the description as the printed line.
+id: young-rune-dragon
+level: 10
+size: large
+traits:
+- arcane
+- dragon
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 5
+  intelligence: 6
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 19
+  reflex: 17
+  will: 21
+  acrobatics: 19
+  arcana: 23
+  athletics: 21
+  crafting: 21
+  diplomacy: 18
+  performance: 20
+  society: 19
+  survival: 19
+  lore:
+  - subject: Linguistics
+    value: 21
+  - subject: Rune
+    value: 23
+speedFeet: 60
+speeds:
+  fly: 100
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: magicSense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 22
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+  riders:
+  - young-rune-dragon-detonating-rune
+- key: claw
+  attackModifier: 22
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  riders:
+  - young-rune-dragon-detonating-rune
+- key: tail
+  attackModifier: 20
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: push
+grants:
+- kind: feature
+  value: young-rune-dragon-magic-sense
+- kind: feature
+  value: young-rune-dragon-runic-scales
+- kind: action
+  value: young-rune-dragon-retributive-rune
+- kind: action
+  value: young-rune-dragon-draconic-frenzy
+- kind: feature
+  value: young-rune-dragon-draconic-momentum
+- kind: action
+  value: young-rune-dragon-detonating-rune
+- kind: action
+  value: young-rune-dragon-runic-breath
+- kind: action
+  value: young-rune-dragon-shifting-runes
+- kind: feature
+  value: saves-vs-arcane-status-2
+- kind: action
+  value: push
+  parameters:
+    distance: 10
+presentation:
+  name: Young Rune Dragon
+  slug: young-rune-dragon
+  description: |-
+    **Languages** five additional common languages
+
+    **Items** 3 common runes of 5th level or lower etched upon their scales
+
+    **Immunities** Shifting Runes

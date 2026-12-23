@@ -1,0 +1,27 @@
+# generated
+# Monster Core 2 p. 130. Ancient Resurrection Dragon: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: ancient-resurrection-dragon-necro-puppeteer
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- void
+area:
+  kind: emanation
+  sizeFeet: 10
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 32
+  basic: true
+  damage:
+  - damageType: void
+    damage:
+      count: 6
+      sides: 8
+presentation:
+  name: Necro Puppeteer
+  slug: ancient-resurrection-dragon-necro-puppeteer
+  description: |-
+    The dragon siphons energy into an undead creature, a dying creature, or a corpse they can see within 60 feet. The dragon moves the target creature 30 feet and causes it to unleash a wave of void energy in a 10-foot emanation, dealing 6d8 void damage (DC 32 basic Reflex save).

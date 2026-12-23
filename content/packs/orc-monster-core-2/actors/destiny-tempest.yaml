@@ -1,0 +1,139 @@
+# generated
+# Monster Core 2 p. 97. Printed statistics; what no member carries is in the description as the printed line.
+id: destiny-tempest
+level: 13
+traits:
+- air
+- elemental
+attributes:
+  strength: 4
+  dexterity: 8
+  constitution: 6
+  intelligence: 8
+  wisdom: 7
+  charisma: 7
+statistics:
+  perception: 26
+  armorClass: 34
+  fortitude: 19
+  reflex: 24
+  will: 26
+  acrobatics: 25
+  athletics: 21
+  deception: 26
+  stealth: 27
+  lore:
+  - settingSlot: time-plane
+    value: 25
+speedFeet: 25
+speeds:
+  fly: 60
+maximumHitPoints: 230
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: air-elemental-language
+speaks: false
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: force
+  value: 10
+- type: spirit
+  value: 10
+strikes:
+- key: slithering-whisper
+  attackModifier: 25
+  effectTraits:
+  - air
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - finesse
+  - magical
+  riders:
+  - destiny-tempest-sound-without-voice
+- key: umbral-breath
+  attackModifier: 25
+  effectTraits:
+  - air
+  - void
+  rangeIncrementFeet: 30
+  damage:
+    count: 4
+    sides: 10
+  damageType: void
+  damageModifier: 0
+grants:
+- kind: feature
+  value: destiny-tempest-ebbing-cloud
+- kind: feature
+  value: destiny-tempest-no-breath
+- kind: feature
+  value: destiny-tempest-unspeakable-insights
+- kind: action
+  value: destiny-tempest-center-of-destiny
+- kind: action
+  value: destiny-tempest-divergent-potential
+- kind: action
+  value: destiny-tempest-sound-without-voice
+- kind: feature
+  value: destiny-tempest-swiftness
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 33
+  attack: 25
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: never-mind
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: subconscious-suggestion
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Destiny Tempest
+  slug: destiny-tempest
+  description: |-
+    **Languages** *truespeech*

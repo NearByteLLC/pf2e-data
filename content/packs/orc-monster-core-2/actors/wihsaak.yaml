@@ -1,0 +1,115 @@
+# generated
+# Monster Core 2 p. 276. Printed statistics; what no member carries is in the description as the printed line.
+id: wihsaak
+level: 6
+traits:
+- fiend
+- sahkil
+- unholy
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 4
+  intelligence: 1
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 14
+  reflex: 15
+  will: 14
+  acrobatics: 13
+  deception: 15
+  intimidation: 15
+  stealth: 15
+speedFeet: 30
+speeds:
+  fly: 40
+maximumHitPoints: 105
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: fear
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: claw
+  attackModifier: 17
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 7
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: esipil-easy-to-call
+- kind: feature
+  value: wihsaak-swarmwalker
+- kind: action
+  value: wihsaak-droning-distraction
+- kind: action
+  value: esipil-skip-between
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 23
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: vomit-swarm
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Wihsaak
+  slug: wihsaak

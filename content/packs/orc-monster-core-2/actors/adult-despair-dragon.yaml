@@ -1,0 +1,131 @@
+# generated
+# Monster Core 2 p. 123. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-despair-dragon
+level: 13
+size: huge
+traits:
+- dragon
+- occult
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 3
+  intelligence: 4
+  wisdom: 3
+  charisma: 7
+statistics:
+  perception: 25
+  armorClass: 33
+  fortitude: 21
+  reflex: 23
+  will: 25
+  acrobatics: 23
+  athletics: 27
+  deception: 26
+  diplomacy: 26
+  intimidation: 28
+  occultism: 23
+  society: 23
+  stealth: 25
+speedFeet: 50
+speeds:
+  fly: 150
+maximumHitPoints: 220
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: fearsense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 90
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+immunities:
+- effectTrait: fear
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - magical
+- key: claws
+  attackModifier: 25
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 23
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 14
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-despair-dragon-fearsense
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 60
+    dc: 33
+- kind: action
+  value: adult-despair-dragon-consume-fear
+- kind: action
+  value: young-despair-dragon-unbidden-thoughts
+- kind: action
+  value: young-despair-dragon-draconic-frenzy
+- kind: feature
+  value: young-despair-dragon-draconic-momentum
+- kind: action
+  value: adult-despair-dragon-shrieking-breath
+- kind: feature
+  value: adult-despair-dragon-tongue-decoy
+- kind: feature
+  value: saves-vs-occult-status-2
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 33
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Adult Despair Dragon
+  slug: adult-despair-dragon
+  description: |-
+    **Languages** *truespeech*
+
+    **Frightful Presence** 60 feet, DC 33

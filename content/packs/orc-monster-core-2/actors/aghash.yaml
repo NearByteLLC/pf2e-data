@@ -1,0 +1,107 @@
+# generated
+# Monster Core 2 p. 111. Printed statistics; what no member carries is in the description as the printed line.
+id: aghash
+level: 4
+traits:
+- div
+- fiend
+- unholy
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 3
+  intelligence: 1
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 12
+  armorClass: 19
+  fortitude: 9
+  reflex: 10
+  will: 12
+  arcana: 9
+  athletics: 8
+  deception: 12
+  intimidation: 12
+  religion: 10
+  stealth: 10
+speedFeet: 25
+maximumHitPoints: 75
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+immunities:
+- effectTrait: curse
+weaknesses:
+- trait: holy
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 14
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: aghash-hatred-of-art
+- kind: action
+  value: aghash-cursed-gaze
+- kind: action
+  value: aghash-sandstorm
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 21
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: outcasts-curse
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: stupefy
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Aghash
+  slug: aghash
+  description: |-
+    **Rituals** DC 21; div pact

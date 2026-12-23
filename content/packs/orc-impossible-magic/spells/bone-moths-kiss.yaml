@@ -1,0 +1,38 @@
+# Impossible Magic p. 126. Carried for spell lists, builds, and its stat-block text: the cast reports `bone-moths-kiss`
+# to the host, which runs the spell.
+id: bone-moths-kiss
+rank: 3
+traditions:
+- occult
+- primal
+traits:
+- concentrate
+- disease
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: bone-moths-kiss
+presentation:
+  name: Bone Moth’s Kiss
+  slug: bone-moths-kiss
+  description: |-
+    **Targets** 1 creature with bones or a natural exoskeleton
+
+    A tiny, bone-white moth emerges from your open mouth. It shakes itself off, spreads its wings, and flies toward your foe, brushing its wings against their exposed skin. The moth carries a disease that causes a victim’s bones to quickly grow soft and eventually melt. The target must attempt a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The moth only briefly brushes its wings against the target. The target is sickened 1.
+
+    **Failure** The moth lands on the target, kissing the spot with its fluttering. The target is afflicted with the bone moth’s kiss at stage 1.
+
+    **Critical Failure** The moth lands on an open wound, targeting it with its kiss. The target is afflicted with the bone moth’s kiss at stage 2.
+
+    **Bone Moth’s Kiss** (disease) **Stage 1** drained 1 and sickened 1 (1 round); **Stage 2** drained 2 (1 round); **Stage 3** drained 3 and can’t recover from the drained condition until the disease is cured (1 day)

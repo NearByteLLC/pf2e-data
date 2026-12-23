@@ -1,0 +1,44 @@
+# Impossible Magic p. 157. Carried for spell lists, builds, and its stat-block text: the cast reports `pierce-the-sky`
+# to the host, which runs the spell.
+id: pierce-the-sky
+rank: 9
+traditions:
+- arcane
+- divine
+- primal
+traits:
+- attack
+- concentrate
+- electricity
+- manipulate
+- sonic
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 120
+target:
+  kind: creature
+  minimum: 1
+  maximum: 3
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: pierce-the-sky
+presentation:
+  name: Pierce the Sky
+  slug: pierce-the-sky
+  description: |-
+    You summon a bow and launch up to three arrow-shaped thunderbolts that scream through the air and can be heard from a mile away. Make a ranged spell attack roll against each target. Each attack counts toward your multiple attack penalty, but you don’t increase your penalty until you’ve made all your attacks. Each arrow deals 6d12 electricity damage and 6d6 sonic damage. Regardless of the result, each arrow leaves a line of hazardous terrain between you and the target that lasts for 1 minute. A creature that enters or starts its turn in the hazardous terrain takes 12 electricity damage; a creature can only be damaged by this hazardous terrain once per round.
+
+    **Critical Success** The target takes double damage and is deafened for 1 minute.
+
+    **Success** The target takes full damage and is deafened for 1 round.
+
+    **Failure** The target takes half damage.
+
+    **Critical Failure** The target is unaffected.

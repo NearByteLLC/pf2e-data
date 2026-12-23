@@ -1,0 +1,75 @@
+# Impossible Magic p. 108. An arcane school of the wizard (Player Core). Grants the school’s initial focus spell; the
+# curriculum is a pair of pools, the extra cantrip and the extra slot at each rank, with the spellbook’s share as
+# `stored` rows. The sentences on the academies of the setting are left out. Not declared: the two curriculum cantrips,
+# which another book prints, so the pool of the extra cantrip is left out. Other slot `demiplane-archmage` stands for a
+# name the printed text gives (eng/setting-terms.yaml).
+id: school-of-planar-spaces
+grants:
+- kind: spell
+  value: extradimensional-cover
+class: wizard
+choice: arcaneSchool
+spellcasting:
+  restrictedPools:
+  - level: 1
+    count: 1
+    everyRank: true
+    spells:
+    - alarm
+    - pet-cache
+    - thoughtful-gift
+    - dimensional-drop
+    - vanish-weapon
+    - cozy-cabin
+    - far-reach
+    - flicker
+    - liminal-doorway
+    - banishment
+    - space-fold-gate
+    - collective-transposition
+    - proximal-shift
+    - interplanar-teleport
+    - planar-palace
+    - stars-of-another-sky
+    - quandary
+    - resplendent-mansion
+    stored:
+    - level: 1
+      rank: 1
+      count: 2
+    - level: 3
+      rank: 2
+      count: 1
+    - level: 5
+      rank: 3
+      count: 1
+    - level: 7
+      rank: 4
+      count: 1
+    - level: 9
+      rank: 5
+      count: 1
+    - level: 11
+      rank: 6
+      count: 1
+    - level: 13
+      rank: 7
+      count: 1
+    - level: 15
+      rank: 8
+      count: 1
+    - level: 17
+      rank: 9
+      count: 1
+presentation:
+  name: 'School of {{slot:demiplaneArchmage.adjective}} Spaces'
+  slug: school-of-planar-spaces
+  slots:
+    demiplaneArchmage:
+      id: demiplane-archmage
+  description: |-
+    Your formal learning starts with reshaping your current reality and drawing power from other planes of existence. You graduate to creating extraplanar spaces and traveling between planes, making time and space yours to mold like clay.
+
+    **Curriculum** cantrips: *phase bolt*, *warp step*; 1st: *alarm*, *pet cache*, *thoughtful gift*; 2nd: *dimensional drop*, *vanish weapon*; 3rd: *cozy cabin*, *far reach*; 4th: *flicker*, *liminal doorway*; 5th: *banishment*, *space fold gate*; 6th: *collective transposition*, *proximal shift*; 7th: *interplanar teleport*, *planar palace*; 8th: *stars of another sky*, *quandary*; 9th: *resplendent mansion*
+
+    **School Spells** initial: *extradimensional cover*; advanced: *unbounded sphere*

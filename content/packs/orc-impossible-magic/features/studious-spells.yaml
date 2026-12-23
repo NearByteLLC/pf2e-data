@@ -1,0 +1,26 @@
+# Impossible Magic p. 15. Grants *gecko grip*, and *haste* at 11th and *fly* at 13th level; the hybrid study grants its
+# own three. Not declared: Arcane Cascade as a free action after a studious spell.
+id: studious-spells
+level: 7
+traits:
+- magus
+grants:
+- kind: spell
+  value: gecko-grip
+- kind: spell
+  value: haste
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: fly
+  when:
+    kind: level
+    minimum: 13
+presentation:
+  name: Studious Spells
+  slug: studious-spells
+  description: |-
+    You’ve deeply studied certain beneficial spells to speedily enter Arcane Cascade when you cast them. When you cast a studious spell, you can use Arcane Cascade as a free action as your next action this turn. Add any studious spell you gain to your spellbook if you don’t know it already. Your studious spells are *gecko grip* and an additional spell depending on your hybrid study, listed in the hybrid study’s entry.
+
+    At 11th level, add *haste* and an additional spell depending on your hybrid study to your studious spells. At 13th level, add *fly* and an additional spell depending on your hybrid study to your studious spells.

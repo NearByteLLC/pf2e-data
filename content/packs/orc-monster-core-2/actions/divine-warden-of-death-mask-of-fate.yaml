@@ -1,0 +1,28 @@
+# generated
+# Monster Core 2 p. 115. Divine Warden of Death: carried for its stat-block text.
+id: divine-warden-of-death-mask-of-fate
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+- misfortune
+effects:
+- kind: reportInformation
+  topic: divine-warden-of-death-mask-of-fate
+presentation:
+  name: Mask of Fate
+  slug: divine-warden-of-death-mask-of-fate
+  slots:
+    deathDeity:
+      id: death-deity
+  description: |-
+    The divine warden of {{slot:deathDeity}} peers at a single creature within 60 feet through the eyes of its mask to alter its destiny. The target must attempt a DC 21 Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes a –1 status penalty to the next saving throw it attempts within the next minute against a divine effect from a divine warden of {{slot:deathDeity}} or worshipper of {{slot:deathDeity}}.
+
+    **Failure** For the next saving throw the target attempts within the next minute against a divine effect from a divine warden of {{slot:deathDeity}} or worshipper of {{slot:deathDeity}}, it rolls twice and takes the worse result.
+
+    **Critical Failure** As failure, but the misfortune effect applies to all applicable saving throws.

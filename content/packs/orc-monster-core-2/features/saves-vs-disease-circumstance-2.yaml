@@ -1,0 +1,25 @@
+# generated
+# A save note many blocks print, as one shared feature. Player Core p. 404 (saving throws) for the reading.
+id: saves-vs-disease-circumstance-2
+effects:
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 2
+  when: &id001
+    kind: useTrait
+    any:
+    - disease
+- kind: modify
+  fact: reflex
+  type: circumstance
+  value: 2
+  when: *id001
+- kind: modify
+  fact: will
+  type: circumstance
+  value: 2
+  when: *id001
+presentation:
+  name: +2 Circumstance to All Saves vs. Disease
+  slug: saves-vs-disease-circumstance-2

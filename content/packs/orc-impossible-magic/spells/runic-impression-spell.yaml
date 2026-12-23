@@ -1,0 +1,32 @@
+# Impossible Magic p. 179. Carried for spell lists, builds, and its stat-block text: the cast reports `runic-impression-
+# spell` to the host, which runs the spell.
+id: runic-impression-spell
+rank: 4
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- focus
+- magus
+- manipulate
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: runic-impression-spell
+presentation:
+  name: Runic Impression
+  slug: runic-impression-spell
+  description: |-
+    **Range** touch; **Targets** you or one weapon you’re wielding
+
+    Your unarmed attacks or your weapon gain the benefits of a weapon rune you choose when you cast this spell: *corrosive*, *flaming*, *frost*, *ghost touch*, *returning*, *shock*, or *thundering*. If you cast *runic impression* on a weapon, this spell ends if you cease holding the weapon, with the exception of throwing a *returning* weapon.
+
+    If this spell would give a weapon more property runes than its normal maximum, one of the existing property runes (your choice) is suppressed until the spell ends. For unarmed attacks, if this spell would give you more property runes than you could have from *handwraps of mighty blows*, one of the existing property runes is similarly suppressed.
+
+    **Heightened (8th)** Add *keen* to the list of runes you can choose as well as the greater versions of *corrosive*, *flaming*, *frost*, *shock*, and *thundering*.

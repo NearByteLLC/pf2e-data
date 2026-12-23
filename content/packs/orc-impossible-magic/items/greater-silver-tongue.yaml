@@ -1,0 +1,52 @@
+# generated
+# Impossible Magic p. 236. A spellheart, level 15; the spells it casts declared as activations.
+# Not declared: the casting of biting words, whose spell attack modifier the item does not print.
+# Not declared: the other effects its text describes, which are carried as text.
+id: greater-silver-tongue
+category: gear
+level: 15
+price:
+  gold: 2600
+bulk: '-'
+affixesTo:
+- item: armor
+- item: weapon
+labels:
+- magical
+- spellheart
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  casts:
+    spells:
+    - daze
+    dc: 34
+- cost:
+    kind: actions
+    amount: 2
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - charm
+    rank: 6
+    dc: 34
+undeclaredActivations: 1
+presentation:
+  name: Greater Silver Tongue
+  slug: greater-silver-tongue
+  description: |-
+    This tongue-shaped silver trinket typically dangles from a silver chain. It seems to catch the light wherever it is affixed. When affixed to armor or a weapon with any metal components, it makes those pieces gleam brightly. The spell DC of any spell cast by Activating this item is 24.
+
+    - **Armor** You gain a +2 item bonus to saving throws against auditory and linguistic effects.
+    - **Weapon** After you cast a mental spell by Activating the *silver tongue*, you gain a +2 item bonus to Intimidation checks to Demoralize until the end of your next turn.
+
+    **Activate** Cast a Spell; **Effect** You cast *daze*.
+
+    The item bonus is +3. The spell DC is 34.
+
+    **Activate** Cast a Spell; **Frequency** once per day; **Effect** you cast 6th-rank *biting words*.
+
+    **Activate** Cast a Spell; **Frequency** once per day; **Effect** You cast 6th-rank *charm*.

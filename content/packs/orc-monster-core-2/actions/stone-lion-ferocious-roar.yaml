@@ -1,0 +1,30 @@
+# generated
+# Monster Core 2 p. 183. Stone Lion: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: stone-lion-ferocious-roar
+cost:
+  kind: actions
+  amount: 2
+traits:
+- auditory
+- emotion
+- fear
+- mental
+- sonic
+area:
+  kind: cone
+  sizeFeet: 20
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 23
+  basic: true
+  damage:
+  - damageType: sonic
+    damage:
+      count: 2
+      sides: 8
+presentation:
+  name: Ferocious Roar
+  slug: stone-lion-ferocious-roar
+  description: |-
+    The lion makes a terrifying roar that deals 2d8 sonic damage (DC 23 basic Fortitude save) to each creature in a 20-foot cone. Creatures that fail this save become frightened 1.

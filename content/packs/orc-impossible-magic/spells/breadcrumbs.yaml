@@ -1,0 +1,33 @@
+# Impossible Magic p. 126. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `breadcrumbs` to the host, which runs the spell.
+id: breadcrumbs
+rank: 1
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: breadcrumbs
+presentation:
+  name: Breadcrumbs
+  slug: breadcrumbs
+  description: |-
+    **Range** touch; **Targets** 1 willing creature
+
+    You protect your target from going astray in hostile territory by tracking where they’ve already been, helping the target deduce where they still need to go. The target leaves a glittering trail behind them that lasts for the spell’s duration. This trail doesn’t denote the direction or the order of its path—it merely indicates where the target has moved during the spell’s duration.
+
+    **Heightened (2nd)** The duration increases to 8 hours.
+
+    **Heightened (3rd)** The duration increases to last until your next daily preparations.

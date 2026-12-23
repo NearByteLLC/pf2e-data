@@ -1,0 +1,143 @@
+# generated
+# Monster Core 2 p. 129. Printed statistics; what no member carries is in the description as the printed line.
+id: young-resurrection-dragon
+level: 8
+size: large
+traits:
+- divine
+- dragon
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 3
+  wisdom: 6
+  charisma: 4
+statistics:
+  perception: 19
+  armorClass: 26
+  fortitude: 15
+  reflex: 14
+  will: 19
+  acrobatics: 15
+  arcana: 15
+  athletics: 18
+  diplomacy: 18
+  medicine: 18
+  religion: 18
+  stealth: 17
+  lore:
+  - subject: Necromancy
+    value: 19
+speedFeet: 30
+speeds:
+  fly: 120
+maximumHitPoints: 140
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+- condition: paralyzed
+- effectTrait: sleep
+resistances:
+- type: spirit
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 18
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-resurrection-dragon-risen-commander
+- kind: action
+  value: young-resurrection-dragon-reawaken
+- kind: action
+  value: young-resurrection-dragon-siphon-life
+- kind: action
+  value: young-resurrection-dragon-draconic-frenzy
+- kind: feature
+  value: young-resurrection-dragon-draconic-momentum
+- kind: action
+  value: young-resurrection-dragon-soul-siphoning-breath
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 26
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 4
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: summon-undead
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Young Resurrection Dragon
+  slug: young-resurrection-dragon

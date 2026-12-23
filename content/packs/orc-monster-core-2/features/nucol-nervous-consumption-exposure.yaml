@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 275. Nucol: exposes a creature its Strike damages.
+id: nucol-nervous-consumption-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: nucol-nervous-consumption
+effects:
+- kind: applyAffliction
+  affliction: nucol-nervous-consumption-affliction
+  recipient: target
+presentation:
+  name: Nervous Consumption
+  slug: nucol-nervous-consumption-exposure

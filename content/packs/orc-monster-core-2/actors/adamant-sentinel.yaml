@@ -1,0 +1,89 @@
+# generated
+# Monster Core 2 p. 8. Printed statistics; what no member carries is in the description as the printed line.
+id: adamant-sentinel
+level: 18
+size: huge
+traits:
+- rare
+- construct
+- mindless
+living: false
+attributes:
+  strength: 9
+  dexterity: -1
+  constitution: 9
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 26
+  armorClass: 42
+  fortitude: 33
+  reflex: 27
+  will: 29
+  athletics: 38
+speedFeet: 30
+maximumHitPoints: 255
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 20
+- type: piercing
+  value: 20
+- type: slashing
+  value: 20
+strikes:
+- key: fist
+  attackModifier: 35
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 17
+  traits:
+  - magical
+  riders:
+  - adamant-sentinel-destructive-strike
+grants:
+- kind: feature
+  value: adamant-sentinel-repair-mode
+- kind: action
+  value: adamant-sentinel-destructive-strike
+- kind: action
+  value: adamant-sentinel-inexorable-march
+- kind: action
+  value: adamant-sentinel-self-repair
+- kind: action
+  value: adamant-sentinel-vent
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Adamant Sentinel
+  slug: adamant-sentinel
+  description: |-
+    **Resistances** physical 20 (except vorpal adamantine), spells 20
+
+    **HP** repair mode
+
+    **Melee** [one-action] fist +35 (deadly 3d12, magical, reach 15 feet), **Damage** 3d10+17 bludgeoning plus destructive strike

@@ -1,0 +1,93 @@
+# generated
+# Monster Core 2 p. 140. Printed statistics; what no member carries is in the description as the printed line.
+id: draugr
+level: 2
+traits:
+- undead
+- water
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -1
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 11
+  reflex: 6
+  will: 7
+  athletics: 10
+  stealth: 8
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 35
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+startingItems:
+- key: greataxe
+  definition:
+    packId: orc-player-core
+    id: greataxe
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: fire
+  value: 3
+weaknesses:
+- type: vitality
+  value: 5
+strikes:
+- key: greataxe
+  weapon: greataxe
+  attackModifier: 10
+  damageModifier: 4
+  riders:
+  - draugr-grotesque-gift
+- key: fist
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  riders:
+  - draugr-grotesque-gift
+grants:
+- kind: feature
+  value: draugr-the-seas-revenge
+- kind: action
+  value: draugr-grotesque-gift
+- kind: action
+  value: draugr-swipe
+presentation:
+  name: Draugr
+  slug: draugr

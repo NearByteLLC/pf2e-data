@@ -1,0 +1,210 @@
+# generated
+# Monster Core 2 p. 173. Printed statistics; what no member carries is in the description as the printed line.
+id: graveknight-champion
+level: 15
+traits:
+- uncommon
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 5
+  intelligence: 2
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 27
+  armorClass: 38
+  fortitude: 28
+  reflex: 26
+  will: 25
+  athletics: 31
+  intimidation: 29
+  religion: 27
+  lore:
+  - subject: Deity
+    value: 27
+speedFeet: 25
+maximumHitPoints: 275
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: stowed
+- key: greatpick
+  definition:
+    packId: orc-player-core
+    id: greatpick
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: greatpick
+  attackModifier: 30
+  effectTraits:
+  - fire
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 16
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - fatal: d12
+  - magical
+- key: fist
+  attackModifier: 30
+  effectTraits:
+  - fire
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 16
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+- key: composite-shortbow
+  attackModifier: 28
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - deadly: d10
+  - magical
+grants:
+- kind: action
+  value: graveknight-champion-clutching-armor
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: graveknight-champion-channel-magic
+- kind: action
+  value: graveknight-champion-devastating-blast
+- kind: feature
+  value: graveknight-champion-graveknights-curse
+- kind: feature
+  value: graveknight-champion-ruinous-weapons
+- kind: feature
+  value: graveknight-champion-weapon-master
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 33
+  attack: 25
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: eclipse-burst
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: spiritual-armament
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: chilling-darkness
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fireball
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Graveknight Champion
+  slug: graveknight-champion
+  description: |-
+    **Items** +2 resilient full plate
+
+    **HP** rejuvenation

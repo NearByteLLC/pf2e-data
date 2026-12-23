@@ -22,6 +22,11 @@ engine consumes.
 > Precious Ammunition feats name silver, cold iron and adamantine, whose rows only GM Core prints; the engine refuses the pack without it). It depends on `orc-player-core` for the spells its staves name.
 > `orc-npc-core` is a first draft of NPC Core: its 270 stat blocks, generated from the book, with the firearms, weapons, items, and rare spells printed beside them.
 > It depends on the four packs above, so a game that loads it needs all of them.
+> `orc-monster-core-2` is a first draft of Monster Core 2: 393 of its 395 stat blocks (two named individuals are left out), generated from the book, with the two items and
+> six rituals printed beside them. It depends on `orc-monster-core` and the three packs that needs or shares names with (`orc-player-core`, `orc-gm-core`, `orc-player-core-2`).
+> `orc-impossible-magic` is a first draft of Impossible Magic: the magus, necromancer, runesmith, and summoner with their options and feats, seven more archetypes, four
+> wizard schools, 301 spells, 30 rituals, and 312 magic items. What the engine cannot run yet (Spellstrike, thralls, the runesmith's runes, eidolons) is carried as text.
+> It depends on `orc-player-core`, `orc-gm-core`, and `orc-player-core-2`.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 
 The repository names a game system; it is not affiliated with or endorsed by the publisher of that system.
@@ -136,7 +141,8 @@ pushed. Releases are at <https://github.com/NearByteLLC/pf2e-data/releases>.
   packs' `packVersion`, or when the tagged commit is not on `main`. A tag is never moved or reused; a fix is
   the next build number. A release whose tag begins `draft-` is marked as a pre-release.
 - **Assets.** One file per ORC pack, named `<pack-id>.json` (`orc-player-core.json`, `orc-gm-core.json`,
-  `orc-player-core-2.json`, `orc-monster-core.json`, `orc-npc-core.json`); `presentation.json`, the presentation index;
+  `orc-player-core-2.json`, `orc-monster-core.json`, `orc-npc-core.json`,
+  `orc-monster-core-2.json`, `orc-impossible-magic.json`); `presentation.json`, the presentation index;
   `LICENSE` and `NOTICE.md`, copied unchanged from the tagged commit; and `SHA256SUMS`. The synthetic
   `test-pack` is not published as a pack; its entries are in the presentation index, as they are in a local
   build.

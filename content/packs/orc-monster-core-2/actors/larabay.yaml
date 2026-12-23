@@ -1,0 +1,131 @@
+# generated
+# Monster Core 2 p. 211. Printed statistics; what no member carries is in the description as the printed line.
+id: larabay
+level: 11
+traits:
+- fey
+attributes:
+  strength: 2
+  dexterity: 6
+  constitution: 3
+  intelligence: 4
+  wisdom: 4
+  charisma: 7
+statistics:
+  perception: 22
+  armorClass: 30
+  fortitude: 18
+  reflex: 24
+  will: 21
+  acrobatics: 23
+  athletics: 17
+  deception: 24
+  diplomacy: 22
+  nature: 19
+  performance: 22
+  thievery: 23
+speedFeet: 30
+speeds:
+  fly: 35
+maximumHitPoints: 175
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: water-elemental-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: rapier
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+  - magical
+  riders:
+  - larabay-mischief
+- key: befuddling-gaze
+  attackModifier: 22
+  effectTraits:
+  - mental
+  - visual
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 8
+  damageType: mental
+  damageModifier: 10
+  traits:
+  - magical
+  riders:
+  - larabay-befuddling-visions
+grants:
+- kind: action
+  value: larabay-change-shape
+- kind: action
+  value: larabay-befuddling-visions
+- kind: action
+  value: larabay-mischief
+- kind: action
+  value: larabay-rainbow-flight
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 30
+  attack: 22
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cursed-metamorphosis
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hallucination
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Larabay
+  slug: larabay
+  description: |-
+    **Items** +1 striking rapier
+
+    **Ranged** [one-action] befuddling gaze +22 (magical, mental, range 60 feet, visual), **Damage** 2d8+10 mental plus befuddling visions

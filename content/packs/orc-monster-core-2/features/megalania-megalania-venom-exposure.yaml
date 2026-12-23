@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 216. Megalania: exposes a creature its Strike damages.
+id: megalania-megalania-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: megalania-megalania-venom
+effects:
+- kind: applyAffliction
+  affliction: megalania-megalania-venom-affliction
+  recipient: target
+presentation:
+  name: Megalania Venom
+  slug: megalania-megalania-venom-exposure

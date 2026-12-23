@@ -1,0 +1,25 @@
+# Impossible Magic p. 131. Carried for spell lists, builds, and its stat-block text: the cast reports `decompose` to the
+# host, which runs the spell.
+id: decompose
+rank: 1
+traditions:
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+effects:
+- kind: reportInformation
+  topic: decompose
+presentation:
+  name: Decompose
+  slug: decompose
+  description: |-
+    **Range** touch; **Targets** 1 Large or smaller corpse
+
+    You touch a corpse to speed up the decaying process. The target begins to rapidly decompose. After a day, any organic material will be gone, and after a week, any trace of the target will be gone.
+
+    **Heightened (3rd)** Organic material is gone within a minute, and any trace of the target is gone within an hour.

@@ -1,0 +1,115 @@
+# generated
+# Monster Core 2 p. 112. Printed statistics; what no member carries is in the description as the printed line.
+id: pairaka
+level: 7
+traits:
+- div
+- fiend
+- unholy
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 3
+  intelligence: 2
+  wisdom: 4
+  charisma: 7
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 12
+  reflex: 16
+  will: 17
+  acrobatics: 14
+  arcana: 13
+  deception: 20
+  diplomacy: 20
+  intimidation: 16
+  religion: 13
+  society: 13
+  stealth: 16
+speedFeet: 25
+speeds:
+  fly: 35
+maximumHitPoints: 105
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+immunities:
+- effectTrait: disease
+weaknesses:
+- trait: holy
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 16
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - pairaka-bubonic-plague
+grants:
+- kind: feature
+  value: pairaka-hatred-of-red
+- kind: action
+  value: pairaka-bubonic-plague
+- kind: action
+  value: pairaka-change-shape
+- kind: action
+  value: pairaka-tormenting-dreams
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 25
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: outcasts-curse
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Pairaka
+  slug: pairaka
+  description: |-
+    **Rituals** DC 25; div pact

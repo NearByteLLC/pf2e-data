@@ -1,0 +1,52 @@
+# generated
+# Impossible Magic p. 208. A weapon, level 18; made from shortsword, with the base item's profile and its runes
+# (weapon-potency-3, greater-striking, shifting).
+# Not declared: the effects its text describes, which are carried as text.
+id: greater-blade-of-four-energies
+category: weapon
+level: 18
+price:
+  gold: 20000
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: sword
+  criticalSpecialization:
+    group: sword
+    effects:
+    - kind: applyCondition
+      condition: off-guard
+      duration:
+        kind: untilStartOfTurn
+  etchedRunes:
+  - weapon-potency-3
+  - greater-striking
+  - shifting
+traits:
+- agile
+- finesse
+- versatile:
+  - slashing
+labels:
+- magical
+undeclaredActivations: 2
+presentation:
+  name: Greater Blade of Four Energies
+  slug: greater-blade-of-four-energies
+  description: |-
+    This *+2 greater striking shifting shortsword* is formed of rapidly vibrating air and magical energy, though it uses the same statistics as iron. The wooden hilt is adorned with four gems, representing the energies of acid, cold, electricity, and fire.
+
+    **Activate—Cycle Energy** [free-action] (manipulate) **Frequency** once per round; **Effect** You draw magical energy from one of the gems. Roll 1d4. Until the start of your next turn, the weapon gains the effects of the corresponding property rune: 1—*corrosive*, 2—*flaming*, 3—*frost*, or 4—*shock*.
+
+    **Activate—Release Energy** [two-actions] (concentrate, manipulate)
+
+    **Frequency** once per day; **Requirements** The blade has an energy rune from Cycle Energy; **Effect** You call upon the energy stored in the blade to explode outward. You cast a 5th-rank spell that depends on the active rune: *acid grip* for *corrosive*, *fireball* for *flaming*, 2-action *howling blizzard* for *frost*, or *lightning bolt* for *shock*, with a DC of 30.
+
+    The blade is a *+3 greater striking shifting shortsword* and gains the effects of the *greater corrosive*, *greater flaming*, *greater frost*, or *greater shock* runes instead of their base versions. When you use the blade to Release Energy, you Cast the Spell heightened to 7th rank, and the DC is 38.

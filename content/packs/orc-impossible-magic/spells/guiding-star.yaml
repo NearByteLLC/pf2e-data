@@ -1,0 +1,28 @@
+# Impossible Magic p. 142. Carried for spell lists, builds, and its stat-block text: the cast reports `guiding-star` to
+# the host, which runs the spell.
+id: guiding-star
+rank: 2
+traditions:
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- detection
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: guiding-star
+presentation:
+  name: Guiding Star
+  slug: guiding-star
+  description: |-
+    **Range** planetary; **Targets** 1 creature you’ve met
+
+    Using mystical magic, you call on the constellations of the night sky to guide a creature to the location where you’ve Cast the Spell. Each time the target views the stars, it receives a mental nudge toward your chosen location, though it isn’t compelled to follow. The target can recognize you as the source. If the creature goes to another planet or plane, the spell’s effects are suppressed, but they resume if the creature returns.

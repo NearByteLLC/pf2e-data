@@ -1,0 +1,136 @@
+# generated
+# Monster Core 2 p. 336. Printed statistics; what no member carries is in the description as the printed line.
+id: urdefhan-warrior
+level: 3
+traits:
+- humanoid
+- urdefhan
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 9
+  reflex: 8
+  will: 9
+  athletics: 10
+  intimidation: 9
+  religion: 7
+  survival: 7
+speedFeet: 25
+maximumHitPoints: 55
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-monster-core
+  id: daemonic
+- settingSlot: underground-common-language
+startingItems:
+- key: composite-longbow
+  definition:
+    packId: orc-player-core
+    id: composite-longbow
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- effectTrait: fear
+weaknesses:
+- type: vitality
+  value: 5
+voidHealing: true
+strikes:
+- key: rhoka-sword
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - deadly: d8
+  - two-hand: d10
+- key: jaws
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 6
+  riders:
+  - urdefhan-warrior-wicked-bite
+- key: composite-longbow
+  attackModifier: 10
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - deadly: d10
+  - propulsive
+grants:
+- kind: feature
+  value: urdefhan-warrior-necrotic-decay
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: urdefhan-warrior-ravenous-attack
+- kind: action
+  value: urdefhan-warrior-wicked-bite
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+    uses: atWill
+presentation:
+  name: Urdefhan Warrior
+  slug: urdefhan-warrior
+  description: |-
+    **Items** rhoka sword
+
+    **Divine Innate Spells** *gentle landing* (self only)

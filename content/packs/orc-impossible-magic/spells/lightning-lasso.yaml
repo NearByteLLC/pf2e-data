@@ -1,0 +1,40 @@
+# Impossible Magic p. 151. Carried for spell lists, builds, and its stat-block text: the cast reports `lightning-lasso`
+# to the host, which runs the spell.
+id: lightning-lasso
+rank: 3
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- electricity
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: lightning-lasso
+presentation:
+  name: Lightning Lasso
+  slug: lightning-lasso
+  description: |-
+    **Range** 30-feet; **Duration** sustained up to 1 minute
+
+    You conjure a crackling lasso of pure electricity, hurling it at a creature to bind them in place. The target must attempt a Reflex save.
+
+    **Critical Success** The target is unaffected **Success** The target takes 2d12 electricity damage.
+
+    **Failure** The target takes 2d12 electricity damage and is immobilized until the end of your next turn, but it can Escape. On subsequent turns, if the target is still immobilized by the lasso, you can Sustain the spell to deal 2 electricity damage and keep the target immobilized until the end of your next turn.
+
+    **Critical Failure** As failure, but the target is also restrained.
+
+    **Heightened (+1)** The initial electricity damage increases by 1d12, and the electricity damage dealt when you Sustain the spell increases by 2.

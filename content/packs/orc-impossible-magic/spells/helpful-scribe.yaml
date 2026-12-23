@@ -1,0 +1,26 @@
+# Impossible Magic p. 143. Carried for spell lists, builds, and its stat-block text: the cast reports `helpful-scribe`
+# to the host, which runs the spell.
+id: helpful-scribe
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- linguistic
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: helpful-scribe
+presentation:
+  name: Helpful Scribe
+  slug: helpful-scribe
+  description: |-
+    **Range** touch; **Duration** sustained up to 10 minutes
+
+    You conjure a magical floating quill to assist in copying the text from one non-magical piece of literature to a blank page or empty book in your possession. You first press your finger to the page you want copied, then to the blank page, and the quill sets to work, magically conjuring ink as it writes. It can’t translate languages, codes, or idioms, but it transcribes the text exactly as-is from one page to the other. The quill can copy roughly one average book page per minute and disappears when the spell is finished.

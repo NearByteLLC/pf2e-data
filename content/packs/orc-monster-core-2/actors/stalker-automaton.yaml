@@ -1,0 +1,113 @@
+# generated
+# Monster Core 2 p. 48. Printed statistics; what no member carries is in the description as the printed line.
+id: stalker-automaton
+level: 5
+traits:
+- rare
+- automaton
+- construct
+living: false
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 3
+  intelligence: 3
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 15
+  armorClass: 21
+  fortitude: 10
+  reflex: 14
+  will: 13
+  acrobatics: 12
+  athletics: 11
+  stealth: 14
+  survival: 13
+speedFeet: 30
+speeds:
+  climb: 20
+maximumHitPoints: 65
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - adamantine
+- type: piercing
+  value: 5
+  except:
+  - adamantine
+- type: slashing
+  value: 5
+  except:
+  - adamantine
+strikes:
+- key: jaws
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: stalker-automaton-adaptive-camouflage
+- kind: action
+  value: stalker-automaton-astral-blink
+- kind: action
+  value: stalker-automaton-astral-pounce
+- kind: feature
+  value: sneak-attack-1d6
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 20
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+presentation:
+  name: Stalker Automaton
+  slug: stalker-automaton
+  slots:
+    artificerEmpireLanguage:
+      id: artificer-empire-language
+  description: |-
+    **Languages** one other language the stalker knew in life (usually {{slot:artificerEmpireLanguage}})

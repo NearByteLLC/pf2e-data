@@ -1,0 +1,38 @@
+# Impossible Magic p. 91. The expert spellcasting benefits: a slot of ranks 4 to 6 from level 12, and expert
+# proficiency. Not declared: the prerequisite master in the skill associated with your eidolon’s tradition.
+id: expert-summoner-spellcasting
+level: 12
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-summoner-spellcasting
+spellcasting:
+  extend:
+    source: basic-summoner-spellcasting
+    slots:
+    - level: 12
+      rank: 4
+      count: 1
+    - level: 14
+      rank: 5
+      count: 1
+    - level: 16
+      rank: 6
+      count: 1
+    repertoire:
+    - level: 12
+      count: 1
+    - level: 14
+      count: 1
+    - level: 16
+      count: 1
+    proficiencyIncreases:
+    - level: 12
+      rank: expert
+category: archetype
+presentation:
+  name: Expert Summoner Spellcasting
+  slug: expert-summoner-spellcasting
+  description: |-
+    You gain the expert spellcasting benefits.

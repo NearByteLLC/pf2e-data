@@ -1,0 +1,81 @@
+# generated
+# Monster Core 2 p. 61. Printed statistics; what no member carries is in the description as the printed line.
+id: bodach
+level: 6
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 4
+  intelligence: 4
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 14
+  reflex: 12
+  will: 17
+  acrobatics: 11
+  athletics: 11
+  deception: 15
+  diplomacy: 11
+  intimidation: 13
+  nature: 13
+  stealth: 13
+  thievery: 15
+speedFeet: 25
+speeds:
+  climb: 10
+maximumHitPoints: 110
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: staff
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - magical
+  - two-hand: d8
+grants:
+- kind: feature
+  value: bodach-gray-aura
+- kind: action
+  value: bodach-implacable-curse
+- kind: action
+  value: bodach-mumbletongue
+- kind: action
+  value: bodach-stumblefoot
+- kind: feature
+  value: bodach-unstoppable
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: atWill
+presentation:
+  name: Bodach
+  slug: bodach
+  description: |-
+    **Items** +1 staff

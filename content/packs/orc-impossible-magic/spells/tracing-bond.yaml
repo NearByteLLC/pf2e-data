@@ -1,0 +1,30 @@
+# Impossible Magic p. 168. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `tracing-bond` to the host, which runs the spell.
+id: tracing-bond
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- detection
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+duration:
+  kind: hours
+  amount: 8
+effects:
+- kind: reportInformation
+  topic: tracing-bond
+presentation:
+  name: Tracing Bond
+  slug: tracing-bond
+  description: |-
+    **Range** touch; **Targets** you and 1 willing creature
+
+    You and an ally might be parting ways, but you know that you’ll continue to have each other’s backs. For the duration of the spell, you and the ally always know the direction and distance to the other’s location as long as you’re both on the same plane of existence. While this bond doesn’t allow you to send messages or generally know the other person’s status, at any point during the spell, either of you can send a single distress signal to the other as a single action that has the concentrate and mental traits. This signal is a simple mental alert that doesn’t provide any additional details about the situation or status of the person. Once this signal has been used, neither target can send another signal for the duration of the spell.

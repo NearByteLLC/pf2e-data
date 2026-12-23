@@ -1,0 +1,120 @@
+# generated
+# Monster Core 2 p. 62. Printed statistics; what no member carries is in the description as the printed line.
+id: brainchild
+level: 11
+size: large
+traits:
+- rare
+- illusion
+- mental
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 4
+  intelligence: 2
+  wisdom: 3
+  charisma: 7
+statistics:
+  perception: 18
+  armorClass: 30
+  fortitude: 21
+  reflex: 22
+  will: 18
+  deception: 22
+  intimidation: 24
+  performance: 22
+  society: 21
+  stealth: 20
+speedFeet: 30
+speeds:
+  fly: 30
+maximumHitPoints: 200
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+immunities:
+- effectTrait: death
+- effectTrait: detection
+- effectTrait: disease
+- condition: doomed
+- spirit
+- vitality
+- void
+weaknesses:
+- type: mental
+  value: 10
+strikes:
+- key: illusory-weapon
+  attackModifier: 24
+  effectTraits:
+  - illusion
+  - mental
+  - occult
+  damage:
+    count: 4
+    sides: 6
+  damageType: mental
+  damageModifier: 10
+  riders:
+  - brainchild-urban-legend
+- key: illusory-weapon-ranged
+  attackModifier: 24
+  effectTraits:
+  - illusion
+  - mental
+  - occult
+  rangeIncrementFeet: 100
+  damage:
+    count: 4
+    sides: 6
+  damageType: mental
+  damageModifier: 6
+  riders:
+  - brainchild-urban-legend
+grants:
+- kind: feature
+  value: brainchild-universal-language
+- kind: action
+  value: brainchild-urban-legend
+- kind: feature
+  value: brainchild-persistence-of-memory
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 30
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+presentation:
+  name: Brainchild
+  slug: brainchild
+  description: |-
+    **Languages** universal language
+
+    **Immunities** scrying
+
+    **Ranged** [one-action] illusory weapon +24 (illusion, mental, occult, range 100 feet), **Damage** 4d6+6 mental plus urban legend
+
+    **Occult Innate Spells** *vision of death* (image resembles the brainchild)

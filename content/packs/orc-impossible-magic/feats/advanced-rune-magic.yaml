@@ -1,0 +1,26 @@
+# Impossible Magic p. 90. Grants a runesmith feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-rune-magic
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-rune-magic
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - runesmith
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Rune Magic
+  slug: advanced-rune-magic
+  description: |-
+    You gain a runesmith feat. For the purpose of meeting its prerequisites, your runesmith level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another runesmith feat.

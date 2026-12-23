@@ -1,0 +1,111 @@
+# generated
+# Monster Core 2 p. 172. Printed statistics; what no member carries is in the description as the printed line.
+id: graveknight-captain
+level: 6
+traits:
+- uncommon
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 4
+  intelligence: 1
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 16
+  reflex: 14
+  will: 13
+  athletics: 16
+  intimidation: 15
+  survival: 12
+  lore:
+  - subject: Warfare
+    value: 13
+speedFeet: 25
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+startingItems:
+- key: warhammer
+  definition:
+    packId: orc-player-core
+    id: warhammer
+  placement:
+    kind: stowed
+immunities:
+- acid
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: warhammer
+  attackModifier: 16
+  effectTraits:
+  - acid
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 7
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - shove
+- key: fist
+  attackModifier: 16
+  effectTraits:
+  - acid
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: graveknight-captain-graveknights-shield
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: graveknight-captain-devastating-blast
+- kind: feature
+  value: graveknight-captain-graveknights-curse
+- kind: feature
+  value: graveknight-captain-ruinous-weapons
+- kind: feature
+  value: graveknight-captain-weapon-master
+presentation:
+  name: Graveknight Captain
+  slug: graveknight-captain
+  description: |-
+    **AC** 26 with shield raised
+
+    **Items** +1 full plate, graveknight’s shield (Hardness 8, HP 64, BT 32)
+
+    **HP** rejuvenation

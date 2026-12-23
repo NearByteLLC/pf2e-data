@@ -1,0 +1,205 @@
+# generated
+# Monster Core 2 p. 53. Printed statistics; what no member carries is in the description as the printed line.
+id: veranallia
+level: 20
+traits:
+- azata
+- celestial
+- holy
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 8
+  intelligence: 6
+  wisdom: 10
+  charisma: 8
+statistics:
+  perception: 38
+  armorClass: 45
+  fortitude: 33
+  reflex: 30
+  will: 36
+  athletics: 34
+  deception: 36
+  diplomacy: 38
+  intimidation: 36
+  medicine: 36
+  nature: 34
+  survival: 38
+  lore:
+  - settingSlot: azata-plane
+    value: 36
+speedFeet: 40
+speeds:
+  fly: 40
+maximumHitPoints: 475
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+resistances:
+- type: fire
+  value: 20
+- type: cold
+  value: 20
+weaknesses:
+- trait: unholy
+  value: 20
+materialWeaknesses:
+- material: cold-iron
+  amount: 20
+strikes:
+- key: sickle
+  attackModifier: 36
+  effectTraits:
+  - holy
+  damage:
+    count: 3
+    sides: 4
+  damageType: slashing
+  damageModifier: 12
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 4
+      sides: 6
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  - trip
+- key: vine
+  attackModifier: 36
+  effectTraits:
+  - holy
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 16
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: action
+  value: veranallia-alter-weather
+- kind: feature
+  value: veranallia-rebirth
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 42
+  attack: 34
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cataclysm
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: manifestation
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: revival
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: natures-enmity
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: regenerate
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wrathful-storm
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: arctic-rift
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sunburst
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: cursed-metamorphosis
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: tangling-creepers
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: environmental-endurance
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 9
+    uses: constant
+presentation:
+  name: Veranallia
+  slug: veranallia
+  description: |-
+    **Languages** *speak with animals*, *speak with plants*, *truespeech*
+
+    **Items** +3 greater striking sickle
+
+    **Divine Innate Spells** *manifestation* (once per year)
+
+    **Rituals** DC 42; awaken animal, blight, commune (nature only), consecrate, plant growth, primal call, reincarnate

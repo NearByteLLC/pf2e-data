@@ -1,0 +1,82 @@
+# generated
+# Monster Core 2 p. 162. Printed statistics; what no member carries is in the description as the printed line.
+id: cave-giant
+level: 6
+size: large
+traits:
+- giant
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 5
+  intelligence: -2
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 15
+  armorClass: 23
+  fortitude: 17
+  reflex: 13
+  will: 11
+  athletics: 18
+  intimidation: 14
+speedFeet: 35
+maximumHitPoints: 110
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+startingItems:
+- key: hide-armor
+  definition:
+    packId: orc-player-core
+    id: hide-armor
+  placement:
+    kind: worn
+strikes:
+- key: greataxe
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 12
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - magical
+  - sweep
+- key: fist
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - unarmed
+- key: rock
+  attackModifier: 16
+  rangeIncrementFeet: 120
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - brutal
+grants:
+- kind: action
+  value: cave-giant-forceful-fracture
+- kind: action
+  value: cave-giant-smear
+presentation:
+  name: Cave Giant
+  slug: cave-giant
+  description: |-
+    **Items** +1 greataxe

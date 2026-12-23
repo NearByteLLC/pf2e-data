@@ -1,0 +1,35 @@
+# Impossible Magic p. 133. Carried for spell lists, builds, and its stat-block text: the cast reports `divine-
+# armageddon` to the host, which runs the spell.
+id: divine-armageddon
+rank: 8
+traditions:
+- divine
+traits:
+- concentrate
+- manipulate
+- sanctified
+- spirit
+- vitality
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+area:
+  kind: burst
+  sizeFeet: 60
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: divine-armageddon
+presentation:
+  name: Divine Armageddon
+  slug: divine-armageddon
+  description: |-
+    **Requirements** You have a deity.
+
+    You call forth a divine cataclysm from your deity, destroying living and undead creatures in the area alike. Creatures in the area take 10d6 void damage and 10d6 spirit damage. A creature harmed by vitality damage, such as one with void healing, takes vitality damage instead of void damage from this spell.
+
+    **Heightened (+1)** The damage increases by 1d6 void damage and 1d6 spirit damage.

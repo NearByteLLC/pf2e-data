@@ -1,0 +1,126 @@
+# generated
+# Monster Core 2 p. 345. Printed statistics; what no member carries is in the description as the printed line.
+id: ostiarius
+level: 5
+traits:
+- fiend
+- unholy
+- velstrac
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 2
+  intelligence: 2
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 15
+  armorClass: 21
+  fortitude: 9
+  reflex: 15
+  will: 13
+  acrobatics: 13
+  deception: 12
+  diplomacy: 12
+  intimidation: 16
+  religion: 11
+  lore:
+  - subject: Torture
+    value: 11
+speedFeet: 25
+maximumHitPoints: 65
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: shadow-language
+immunities:
+- cold
+weaknesses:
+- trait: holy
+  value: 5
+materialWeaknesses:
+- material: silver
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 13
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 2
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: augur-painsight
+- kind: feature
+  value: ostiarius-sense-portal
+- kind: feature
+  value: ostiarius-whispering-wounds
+- kind: action
+  value: ostiarius-compel-courage
+- kind: action
+  value: ostiarius-focus-gaze
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 24
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: safe-passage
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: silence
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+    uses: atWill
+presentation:
+  name: Ostiarius
+  slug: ostiarius
+  description: |-
+    **HP** regeneration 5 (deactivated by holy or silver)
+
+    **Rituals** DC 22; inveigle

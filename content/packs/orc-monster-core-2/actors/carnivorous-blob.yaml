@@ -1,0 +1,93 @@
+# generated
+# Monster Core 2 p. 243. Printed statistics; what no member carries is in the description as the printed line.
+id: carnivorous-blob
+level: 13
+size: gargantuan
+traits:
+- mindless
+- ooze
+attributes:
+  strength: 8
+  dexterity: -3
+  constitution: 6
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 23
+  armorClass: 20
+  fortitude: 25
+  reflex: 14
+  will: 19
+  athletics: 27
+speedFeet: 20
+speeds:
+  climb: 20
+  swim: 20
+maximumHitPoints: 300
+immunities:
+- acid
+- bleed
+- criticalHits
+- mental
+- effectTrait: mental
+- piercing
+- precision
+- slashing
+- sonic
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: pseudopod
+  attackModifier: 25
+  reachFeet: 30
+  damage:
+    count: 2
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 12
+  extraDamage:
+  - damageType: acid
+    damage:
+      count: 2
+      sides: 6
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: gutter-ooze-motion-sense
+- kind: feature
+  value: verdurous-ooze-split
+- kind: action
+  value: carnivorous-blob-retaliating-strike
+- kind: feature
+  value: carnivorous-blob-carnivorous-blob-acid
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 12
+    - damageType: acid
+      damage:
+        count: 2
+        sides: 6
+    dc: 33
+- kind: action
+  value: engulf
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Carnivorous Blob
+  slug: carnivorous-blob
+  description: |-
+    **Perception** motion sense 240 feet, no vision
+
+    **Constrict** [one-action] 2d12 bludgeoning plus 2d6 acid, DC 33
+
+    **Engulf** [two-actions] DC 33, 4d10 acid, Escape DC 33, Rupture 20

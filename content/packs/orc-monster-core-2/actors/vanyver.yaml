@@ -1,0 +1,196 @@
+# generated
+# Monster Core 2 p. 84. Printed statistics; what no member carries is in the description as the printed line.
+id: vanyver
+level: 13
+size: huge
+traits:
+- darvakka
+- shadow
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: 4
+  wisdom: 5
+  charisma: 5
+statistics:
+  perception: 26
+  armorClass: 34
+  fortitude: 29
+  reflex: 23
+  will: 22
+  acrobatics: 25
+  arcana: 23
+  athletics: 27
+  religion: 24
+  stealth: 25
+  lore:
+  - settingSlot: shadow-plane
+    value: 25
+  - subject: Void
+    value: 25
+speedFeet: 25
+speeds:
+  fly: 60
+maximumHitPoints: 275
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 10
+weaknesses:
+- trait: holy
+  value: 10
+materialWeaknesses:
+- material: silver
+  amount: 10
+strikes:
+- key: jaws
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - magical
+  riders:
+  - vanyver-drain-magic
+- key: talon
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: wing
+  attackModifier: 27
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 11
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: vanyver-entropys-shadow
+- kind: feature
+  value: vanyver-sunlight-powerlessness
+- kind: action
+  value: vanyver-catching-bite
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: piercing
+      damage:
+        count: 3
+        sides: 10
+        flat: 5
+    dc: 33
+- kind: action
+  value: vanyver-drain-magic
+- kind: feature
+  value: vanyver-snatch
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 34
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Vanyver
+  slug: vanyver
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    **Constrict** [one-action] 3d10+5 piercing, DC 33
+
+    **Divine Innate Spells** *interplanar teleport* (to the Universe, the Void, or {{slot:shadowPlane}} only)

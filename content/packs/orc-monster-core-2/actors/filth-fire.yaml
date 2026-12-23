@@ -1,0 +1,80 @@
+# generated
+# Monster Core 2 p. 148. Printed statistics; what no member carries is in the description as the printed line.
+id: filth-fire
+level: 4
+traits:
+- elemental
+- fire
+attributes:
+  strength: 1
+  dexterity: 5
+  constitution: 4
+  intelligence: -2
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 11
+  armorClass: 21
+  fortitude: 12
+  reflex: 13
+  will: 9
+  acrobatics: 13
+  athletics: 9
+speedFeet: 25
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: fire-elemental-language
+speaks: false
+immunities:
+- bleed
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 5
+strikes:
+- key: burning-lash
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  traits:
+  - finesse
+- key: ember-ball
+  attackModifier: 13
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+grants:
+- kind: feature
+  value: filth-fire-smoke-vision
+- kind: action
+  value: filth-fire-noxious-burst
+presentation:
+  name: Filth Fire
+  slug: filth-fire

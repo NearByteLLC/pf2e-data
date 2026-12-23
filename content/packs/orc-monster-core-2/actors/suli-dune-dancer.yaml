@@ -1,0 +1,105 @@
+# generated
+# Monster Core 2 p. 251. Printed statistics; what no member carries is in the description as the printed line.
+id: suli-dune-dancer
+level: 1
+traits:
+- human
+- humanoid
+- suli
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 0
+  intelligence: 1
+  wisdom: 0
+  charisma: 4
+statistics:
+  perception: 5
+  armorClass: 15
+  fortitude: 3
+  reflex: 5
+  will: 5
+  acrobatics: 5
+  deception: 6
+  diplomacy: 7
+  occultism: 4
+  performance: 7
+  society: 4
+speedFeet: 25
+maximumHitPoints: 16
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: earth-elemental-language
+- settingSlot: fire-elemental-language
+- settingSlot: air-elemental-language
+- settingSlot: water-elemental-language
+startingItems:
+- key: scimitar
+  definition:
+    packId: orc-player-core
+    id: scimitar
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: scimitar
+  weapon: scimitar
+  attackModifier: 7
+  damageModifier: 2
+grants:
+- kind: action
+  value: suli-dune-dancer-elemental-bulwark
+- kind: action
+  value: suli-dune-dancer-distracting-dance
+- kind: action
+  value: suli-dune-dancer-elemental-assault
+spellcasting:
+- key: occult-spontaneous
+  tradition: occult
+  type: spontaneous
+  dc: 17
+  attack: 9
+  cantripRank: 1
+  slots:
+  - rank: 1
+    count: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dizzying-colors
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+presentation:
+  name: Suli Dune Dancer
+  slug: suli-dune-dancer
+  description: |-
+    **Items** tambourine

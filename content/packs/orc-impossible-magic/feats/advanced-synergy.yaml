@@ -1,0 +1,26 @@
+# Impossible Magic p. 91. Grants a summoner feat of at most half the level at which this feat is taken; each selection
+# grants another.
+id: advanced-synergy
+level: 6
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: basic-synergy
+additionalFeats:
+- category: class
+  maxLevel:
+    of: level
+    every: 2
+    minimum: 1
+  traits:
+  - summoner
+repeatable: true
+category: archetype
+presentation:
+  name: Advanced Synergy
+  slug: advanced-synergy
+  description: |-
+    You gain one summoner feat. For the purpose of meeting its prerequisites, your summoner level is equal to half your character level.
+
+    **Special** You can select this feat more than once. Each time you select it, you gain another summoner feat.

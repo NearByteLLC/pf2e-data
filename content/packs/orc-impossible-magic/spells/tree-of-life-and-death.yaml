@@ -1,0 +1,42 @@
+# Impossible Magic p. 168. Carried for spell lists, builds, and its stat-block text: the cast reports `tree-of-life-and-
+# death` to the host, which runs the spell. Plane slot `realm-of-the-dead` stands for a name the printed text gives
+# (eng/setting-terms.yaml).
+id: tree-of-life-and-death
+rank: 5
+traditions:
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- healing
+- manipulate
+- plant
+- vitality
+- void
+- wood
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 120
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: tree-of-life-and-death
+presentation:
+  name: Tree of Life and Death
+  slug: tree-of-life-and-death
+  slots:
+    realmOfTheDead:
+      id: realm-of-the-dead
+  description: |-
+    **Area** 2 unoccupied squares
+
+    The cycle of life includes both life and death, growth and decay. You call forth two mighty trees from the depths of {{slot:realmOfTheDead}}, one emanating with life and one with death, bound to each other as the living are to the dying. The trees must be at least 20 feet apart. Each one occupies its square, and its canopy spreads out in a 10-foot emanation. Each tree has AC 10, Hardness 10, and 50 Hit Points. They’re immune to critical hits and precision damage. When either tree is reduced to 0 Hit Points or the spell ends, both trees disintegrate into a pile of dust.
+
+    - **Tree of Death** Charred branches cover the tree, and the area of its emanation fills with a foul miasma. A living creature that starts its turn within or enters the emanation takes 5d4 void damage, with a basic Fortitude save. A creature can only be damaged this way once per round.
+    - **Tree of Life** Golden leaves cover the tree, and the area of its emanation fills with shining particles. A living creature that starts its turn within or enters the emanation regains 5d4 Hit Points. A creature can only be healed this way once per round.
+
+    **Heightened (+1)** The void damage increases by 1d4, the healing increases by 1d4, and tree’s Hit Points increases by 10.

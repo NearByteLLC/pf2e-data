@@ -1,0 +1,112 @@
+# generated
+# Monster Core 2 p. 314. Printed statistics; what no member carries is in the description as the printed line.
+id: swordkeeper
+level: 10
+size: large
+traits:
+- uncommon
+- construct
+- mindless
+living: false
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 5
+  intelligence: -5
+  wisdom: 2
+  charisma: -5
+statistics:
+  perception: 20
+  armorClass: 29
+  fortitude: 21
+  reflex: 19
+  will: 14
+  acrobatics: 21
+  athletics: 23
+speedFeet: 20
+maximumHitPoints: 245
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: echoblade
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 13
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+- key: echoblade-ranged
+  attackModifier: 23
+  rangeIncrementFeet: 30
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 13
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+  - thrown
+grants:
+- kind: feature
+  value: swordkeeper-central-weapon
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: swordkeeper-echoblade-flurry
+- kind: action
+  value: swordkeeper-project-echoblade
+- kind: action
+  value: swordkeeper-colossal-echo
+- kind: action
+  value: swordkeeper-raise-guard
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Swordkeeper
+  slug: swordkeeper
+  description: |-
+    **AC** 31 with guard raised
+
+    **Items** +1 striking vitalizing longsword

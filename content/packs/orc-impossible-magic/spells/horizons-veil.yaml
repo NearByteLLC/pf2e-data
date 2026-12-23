@@ -1,0 +1,34 @@
+# Impossible Magic p. 144. Carried for spell lists, builds, and its stat-block text: the cast reports `horizons-veil` to
+# the host, which runs the spell.
+id: horizons-veil
+rank: 5
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- illusion
+- manipulate
+- visual
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 20
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: horizons-veil
+presentation:
+  name: Horizon’s Veil
+  slug: horizons-veil
+  description: |-
+    You warp the perception of distance in an area, causing creatures to misjudge their surroundings as the horizon seems to expand and contract wildly. The affected area has the following effects. You can Dismiss this spell.
+
+    - Ranged attacks that pass through the area take a –2 circumstance penalty to attack rolls.
+    - The area is difficult terrain.
+    - Creatures who end their turn in the area must succeed at a Will save or become slowed 1 for 1 round.

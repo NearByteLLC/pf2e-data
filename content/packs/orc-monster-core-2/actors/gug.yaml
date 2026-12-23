@@ -1,0 +1,78 @@
+# generated
+# Monster Core 2 p. 184. Printed statistics; what no member carries is in the description as the printed line.
+id: gug
+level: 10
+size: large
+traits:
+- aberration
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 6
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 19
+  armorClass: 30
+  fortitude: 22
+  reflex: 17
+  will: 19
+  acrobatics: 19
+  athletics: 23
+  stealth: 19
+  survival: 17
+speedFeet: 40
+speeds:
+  climb: 20
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: underground-common-language
+strikes:
+- key: jaws
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 13
+- key: claw
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: rend
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: gug-eerie-flexibility
+- kind: action
+  value: gug-furious-claws
+- kind: action
+  value: rend
+  parameters:
+    damage:
+    - damageType: slashing
+      damage:
+        count: 2
+        sides: 8
+        flat: 13
+presentation:
+  name: Gug
+  slug: gug
+  description: |-
+    **Skills** Acrobatics +19 (+23 to Squeeze)
+
+    **Rend** [one-action] claw

@@ -1,0 +1,106 @@
+# generated
+# Monster Core 2 p. 164. Printed statistics; what no member carries is in the description as the printed line.
+id: tomb-giant
+level: 12
+size: large
+traits:
+- giant
+- humanoid
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 6
+  intelligence: 3
+  wisdom: 7
+  charisma: 4
+statistics:
+  perception: 25
+  armorClass: 32
+  fortitude: 22
+  reflex: 19
+  will: 25
+  athletics: 25
+  medicine: 25
+  occultism: 23
+  religion: 25
+  stealth: 21
+speedFeet: 30
+maximumHitPoints: 255
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+voidHealing: true
+strikes:
+- key: scythe
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - deadly: d10
+  - magical
+  - trip
+- key: claw
+  attackModifier: 26
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - agile
+  - unarmed
+  riders:
+  - tomb-giant-dooming-touch
+- key: rock
+  attackModifier: 24
+  rangeIncrementFeet: 120
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - brutal
+grants:
+- kind: action
+  value: tomb-giant-dooming-touch
+- kind: action
+  value: tomb-giant-font-of-death
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 32
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: bind-undead
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 5
+    uses: 3
+presentation:
+  name: Tomb Giant
+  slug: tomb-giant
+  description: |-
+    **Items** +1 striking scythe, black onyx gems worth 300 gp
+
+    **Rituals** DC 32; create undead

@@ -1,0 +1,52 @@
+# generated
+# Impossible Magic p. 209. A weapon, level 7; made from starknife, with the base item's profile and its runes
+# (weapon-potency-1, striking, returning).
+# Not declared: the effects its text describes, which are carried as text.
+id: guiding-starknife
+category: weapon
+level: 7
+price:
+  gold: 325
+bulk: L
+usage:
+  kind: held
+  hands: 1
+weapon:
+  kind: melee
+  category: martial
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: knife
+  rangeIncrementFeet: 20
+  criticalSpecialization:
+    group: knife
+    effects:
+    - kind: persistentDamage
+      damage:
+        count: 1
+        sides: 6
+      damageType: bleed
+      itemBonus: true
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+  - returning
+traits:
+- agile
+- deadly: d6
+- finesse
+- thrown
+- versatile:
+  - slashing
+labels:
+- divine
+undeclaredActivations: 1
+presentation:
+  name: Guiding Starknife
+  slug: guiding-starknife
+  description: |-
+    This *+1 striking returning starknife* is made of dark blue metal overlaid with smoky flecks of fused quartz. When you Cast a Spell and deal damage, your next attack before the end of your turn with this starknife ignores standard and lesser cover.
+
+    **Activate—Points of Light** [reaction] (concentrate, spirit) **Frequency** once per 10 minutes; **Trigger** You successfully Strike a creature with a thrown Strike with the *guiding starknife*; **Effect** The *guiding starknife*’s blades detach, form into darts of starlight, and deal 4 piercing damage plus 1d4 spirit damage to the creature you just hit. This piercing damage increases to 6 with a *greater striking* rune and to 8 with a *major striking* rune. The *guiding starknife* then re-forms and returns to your hand. Until the start of your next turn, the damaged creature is outlined with soft light and can’t gain the effects of concealment.

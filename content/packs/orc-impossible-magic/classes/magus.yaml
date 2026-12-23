@@ -1,0 +1,297 @@
+# Impossible Magic pp. 9-16. A martial class that prepares arcane spells from a spellbook, with one slot of a new rank
+# at the level it arrives and two from the next. The key attribute is Strength or Dexterity; the spells are keyed on
+# Intelligence.
+id: magus
+traits:
+- magus
+featTrait: magus
+choices:
+- name: magusSkills
+  kind: skill
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 2
+    minimum: 2
+  applies: training
+hitPoints: 8
+keyAttribute:
+- strength
+- dexterity
+proficiencies:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: expert
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: expert
+- statistic: arcana
+  rank: trained
+- weaponCategory: simple
+  rank: trained
+- weaponCategory: martial
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: light
+  rank: trained
+- armorCategory: medium
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+- statistic: classDc
+  rank: trained
+featureRows:
+- level: 1
+  features:
+  - magus-spellcasting
+  - spellstrike-feature
+  - arcane-cascade-feature
+  - hybrid-study
+  - conflux-spells
+- level: 5
+  features:
+  - magus-reflex-expertise
+  - magus-weapon-expertise
+- level: 7
+  features:
+  - studious-spells
+  - magus-weapon-specialization
+- level: 9
+  features:
+  - magus-expert-spellcaster
+  - magus-perception-expertise
+  - twofold-will
+- level: 11
+  features:
+  - magus-medium-armor-expertise
+- level: 13
+  features:
+  - magus-weapon-mastery
+- level: 15
+  features:
+  - magus-greater-weapon-specialization
+  - spell-tempered-body
+- level: 17
+  features:
+  - magus-master-spellcaster
+  - magus-medium-armor-mastery
+- level: 19
+  features:
+  - double-spellstrike-feature
+proficiencyIncreases:
+- level: 5
+  statistic: reflex
+  rank: expert
+- level: 5
+  weaponCategory: simple
+  rank: expert
+- level: 5
+  weaponCategory: martial
+  rank: expert
+- level: 5
+  weaponCategory: unarmed
+  rank: expert
+- level: 9
+  statistic: perception
+  rank: expert
+- level: 9
+  statistic: will
+  rank: master
+- level: 11
+  armorCategory: light
+  rank: expert
+- level: 11
+  armorCategory: medium
+  rank: expert
+- level: 11
+  armorCategory: unarmored
+  rank: expert
+- level: 13
+  weaponCategory: simple
+  rank: master
+- level: 13
+  weaponCategory: martial
+  rank: master
+- level: 13
+  weaponCategory: unarmed
+  rank: master
+- level: 15
+  statistic: fortitude
+  rank: master
+- level: 17
+  armorCategory: light
+  rank: master
+- level: 17
+  armorCategory: medium
+  rank: master
+- level: 17
+  armorCategory: unarmored
+  rank: master
+featSlots:
+- level: 2
+  category: class
+  count: 1
+- level: 4
+  category: class
+  count: 1
+- level: 6
+  category: class
+  count: 1
+- level: 8
+  category: class
+  count: 1
+- level: 10
+  category: class
+  count: 1
+- level: 12
+  category: class
+  count: 1
+- level: 14
+  category: class
+  count: 1
+- level: 16
+  category: class
+  count: 1
+- level: 18
+  category: class
+  count: 1
+- level: 20
+  category: class
+  count: 1
+attributeBoosts:
+- 5
+- 10
+- 15
+- 20
+skillIncreases:
+- 3
+- 5
+- 7
+- 9
+- 11
+- 13
+- 15
+- 17
+- 19
+classOptions:
+- name: hybridStudy
+  level: 1
+spellcasting:
+  tradition: arcane
+  type: prepared
+  keyAttribute: intelligence
+  proficiency: trained
+  slots:
+  - level: 1
+    rank: 1
+    count: 1
+  - level: 2
+    rank: 1
+    count: 2
+  - level: 3
+    rank: 2
+    count: 1
+  - level: 4
+    rank: 2
+    count: 2
+  - level: 5
+    rank: 3
+    count: 1
+  - level: 6
+    rank: 3
+    count: 2
+  - level: 7
+    rank: 4
+    count: 1
+  - level: 8
+    rank: 4
+    count: 2
+  - level: 9
+    rank: 5
+    count: 1
+  - level: 10
+    rank: 5
+    count: 2
+  - level: 11
+    rank: 6
+    count: 1
+  - level: 12
+    rank: 6
+    count: 2
+  - level: 13
+    rank: 7
+    count: 1
+  - level: 14
+    rank: 7
+    count: 2
+  - level: 15
+    rank: 8
+    count: 1
+  - level: 16
+    rank: 8
+    count: 2
+  - level: 17
+    rank: 9
+    count: 1
+  - level: 18
+    rank: 9
+    count: 2
+  cantrips:
+  - level: 1
+    count: 5
+  repertoire:
+  - level: 1
+    count: 5
+  - level: 2
+    count: 2
+  - level: 3
+    count: 2
+  - level: 4
+    count: 2
+  - level: 5
+    count: 2
+  - level: 6
+    count: 2
+  - level: 7
+    count: 2
+  - level: 8
+    count: 2
+  - level: 9
+    count: 2
+  - level: 10
+    count: 2
+  - level: 11
+    count: 2
+  - level: 12
+    count: 2
+  - level: 13
+    count: 2
+  - level: 14
+    count: 2
+  - level: 15
+    count: 2
+  - level: 16
+    count: 2
+  - level: 17
+    count: 2
+  - level: 18
+    count: 2
+  - level: 19
+    count: 2
+  - level: 20
+    count: 2
+  storedCantrips:
+  - level: 1
+    count: 8
+  proficiencyIncreases:
+  - level: 9
+    rank: expert
+  - level: 17
+    rank: master
+presentation:
+  name: Magus
+  slug: magus

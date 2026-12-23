@@ -1,0 +1,140 @@
+# generated
+# Monster Core 2 p. 224. Printed statistics; what no member carries is in the description as the printed line.
+id: mobogo
+level: 10
+size: huge
+traits:
+- amphibious
+- beast
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 6
+  intelligence: -2
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 21
+  armorClass: 29
+  fortitude: 22
+  reflex: 17
+  will: 19
+  acrobatics: 19
+  athletics: 19
+  nature: 21
+  stealth: 19
+speedFeet: 25
+speeds:
+  fly: 20
+  swim: 30
+maximumHitPoints: 160
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: boggard-language
+regeneration:
+  amount: 30
+  deactivatedBy:
+  - acid
+  - cold
+  - fire
+strikes:
+- key: jaws
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 13
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: tongue
+  attackModifier: 23
+  reachFeet: 30
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+  riders:
+  - mobogo-tongue-grab
+grants:
+- kind: action
+  value: mobogo-song-of-the-swamp
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 12
+        flat: 6
+- kind: feature
+  value: mobogo-swamp-passage
+- kind: action
+  value: mobogo-tongue-grab
+- kind: feature
+  value: mobogo-tongue-reposition
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 27
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: noise-blast
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: vanishing-tracks
+    rank: 2
+    uses: constant
+presentation:
+  name: Mobogo
+  slug: mobogo
+  description: |-
+    **Languages** *speak with animals*
+
+    **Skills** Stealth +19 (+21 in swamps)
+
+    **Swallow Whole** [one-action] Large, 2d12+6 bludgeoning, Rupture 19
+
+    **Rituals** DC 27; **4th** plant growth

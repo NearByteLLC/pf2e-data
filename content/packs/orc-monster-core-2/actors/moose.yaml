@@ -1,0 +1,61 @@
+# generated
+# Monster Core 2 p. 225. Printed statistics; what no member carries is in the description as the printed line.
+id: moose
+level: 3
+size: large
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 3
+  constitution: 4
+  intelligence: -4
+  wisdom: 0
+  charisma: 1
+statistics:
+  perception: 9
+  armorClass: 18
+  fortitude: 11
+  reflex: 10
+  will: 5
+  athletics: 12
+  intimidation: 8
+speedFeet: 30
+maximumHitPoints: 50
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: antler
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 7
+- key: hoof
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 7
+grants:
+- kind: feature
+  value: moose-cold-adaptation
+- kind: action
+  value: moose-kick-back
+- kind: action
+  value: moose-thundering-charge
+- kind: action
+  value: trample
+presentation:
+  name: Moose
+  slug: moose
+  description: |-
+    **Skills** Athletics +12 (+14 to Swim)
+
+    **Trample** [three-actions] Medium or smaller, hoof, DC 20

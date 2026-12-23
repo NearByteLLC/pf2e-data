@@ -1,0 +1,40 @@
+# Impossible Magic p. 129. Carried for spell lists, builds, and its stat-block text: the cast reports `corpse-bloom` to
+# the host, which runs the spell.
+id: corpse-bloom
+rank: 3
+traditions:
+- primal
+traits:
+- concentrate
+- manipulate
+- poison
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: corpse-bloom
+presentation:
+  name: Corpse Bloom
+  slug: corpse-bloom
+  description: |-
+    **Area** three 5-foot bursts that don’t overlap
+
+    You conjure three deadly clusters of flesh-devouring fungi. Whenever a creature starts its turn in one of the clusters or the first time a creature enters a cluster each round, it takes 3d4 poison damage with a Fortitude save as poisonous spores fill the air. Corpses within a cluster rapidly decompose.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage and becomes sickened 1.
+
+    **Failure** The target takes full damage and becomes sickened 1.
+
+    **Critical Failure** The target takes double damage and becomes sickened 2.
+
+    **Heightened (+1)** The damage increases by 1d4.

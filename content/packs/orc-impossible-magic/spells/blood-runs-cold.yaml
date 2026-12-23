@@ -1,0 +1,41 @@
+# Impossible Magic p. 125. Carried for spell lists, builds, and its stat-block text: the cast reports `blood-runs-cold`
+# to the host, which runs the spell.
+id: blood-runs-cold
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- cold
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: blood-runs-cold
+presentation:
+  name: Blood Runs Cold
+  slug: blood-runs-cold
+  description: |-
+    **Duration** varies
+
+    You chill the blood in the target’s veins. The target takes 1d6 persistent cold damage with a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half the persistent cold damage.
+
+    **Failure** The target takes the full persistent cold damage and is slowed 1 for 1 round.
+
+    **Critical Failure** The target takes double the persistent cold damage and is slowed 1 until the persistent cold damage ends.
+
+    **Heightened (+2)** Increase the persistent cold damage by 1d6.

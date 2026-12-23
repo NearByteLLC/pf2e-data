@@ -1,0 +1,77 @@
+# generated
+# Monster Core 2 p. 47. Printed statistics; what no member carries is in the description as the printed line.
+id: attic-whisperer
+level: 4
+size: small
+traits:
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 0
+  intelligence: 2
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 8
+  reflex: 13
+  will: 12
+  deception: 11
+  society: 10
+  stealth: 13
+speedFeet: 20
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  riders:
+  - attic-whisperer-steal-breath
+- key: bony-hand-agile
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 10
+  damageType: void
+  damageModifier: 0
+  riders:
+  - attic-whisperer-steal-voice
+grants:
+- kind: feature
+  value: attic-whisperer-aura-of-sobs
+- kind: action
+  value: attic-whisperer-whispered-despair
+- kind: action
+  value: attic-whisperer-steal-breath
+- kind: action
+  value: attic-whisperer-steal-voice
+presentation:
+  name: Attic Whisperer
+  slug: attic-whisperer

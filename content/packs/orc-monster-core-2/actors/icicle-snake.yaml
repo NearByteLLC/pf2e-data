@@ -1,0 +1,63 @@
+# generated
+# Monster Core 2 p. 150. Printed statistics; what no member carries is in the description as the printed line.
+id: icicle-snake
+level: 2
+size: small
+traits:
+- cold
+- elemental
+- water
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 2
+  intelligence: -4
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 7
+  armorClass: 18
+  fortitude: 8
+  reflex: 9
+  will: 5
+  athletics: 7
+  stealth: 7
+speedFeet: 25
+speeds:
+  climb: 20
+maximumHitPoints: 35
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- cold
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 1
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  traits:
+  - finesse
+grants:
+- kind: action
+  value: icicle-snake-icicle
+presentation:
+  name: Icicle Snake
+  slug: icicle-snake

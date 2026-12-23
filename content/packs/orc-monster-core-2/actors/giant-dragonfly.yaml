@@ -1,0 +1,59 @@
+# generated
+# Monster Core 2 p. 138. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-dragonfly
+level: 4
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 2
+  intelligence: -5
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 11
+  armorClass: 21
+  fortitude: 12
+  reflex: 14
+  will: 9
+  acrobatics: 10
+  athletics: 10
+  stealth: 12
+speedFeet: 20
+speeds:
+  fly: 60
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: mandibles
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 12
+  damageType: piercing
+  damageModifier: 7
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: action
+  value: giant-dragonfly-clutch
+- kind: feature
+  value: giant-dragonfly-snatch
+- kind: action
+  value: giant-dragonfly-swoop
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Dragonfly
+  slug: giant-dragonfly
+  description: |-
+    **Skills** Acrobatics +10 (+12 to Maneuver in Flight)

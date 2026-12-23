@@ -1,0 +1,149 @@
+# generated
+# Monster Core 2 p. 17. Printed statistics; what no member carries is in the description as the printed line.
+id: vulpinal
+level: 6
+size: small
+traits:
+- agathion
+- celestial
+- holy
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 4
+  intelligence: 5
+  wisdom: 3
+  charisma: 6
+statistics:
+  perception: 15
+  armorClass: 23
+  fortitude: 12
+  reflex: 14
+  will: 15
+  acrobatics: 12
+  arcana: 15
+  deception: 14
+  medicine: 11
+  performance: 16
+  religion: 13
+  society: 13
+  stealth: 12
+  lore:
+  - settingSlot: agathion-plane
+    value: 15
+speedFeet: 30
+maximumHitPoints: 105
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: unholy
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 15
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - finesse
+  - magical
+- key: claw
+  attackModifier: 15
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: vulpinal-foxs-wile
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: divine-wrath
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+- key: champion-devotion
+  tradition: divine
+  type: focus
+  dc: 24
+  rank: 3
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: lay-on-hands
+presentation:
+  name: Vulpinal
+  slug: vulpinal
+  description: |-
+    **Languages** *speak with animals*, *truespeech*
+
+    **Items** handheld instrument
+
+    **Divine Innate Spells** *invisibility* (self only)

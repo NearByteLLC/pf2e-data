@@ -1,0 +1,34 @@
+# Impossible Magic p. 184. Carried for spell lists, builds, and its stat-block text: the cast reports `thrall-charge` to
+# the host, which runs the spell.
+id: thrall-charge
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- cantrip
+- concentrate
+- manipulate
+- necromancer
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+effects:
+- kind: reportInformation
+  topic: thrall-charge
+presentation:
+  name: Thrall Charge
+  slug: thrall-charge
+  description: |-
+    **Targets** 1 of your thralls
+
+    You urge a thrall to move and attack. You command the target thrall to Stride and then make a Strike that deals an additional 1d6 damage. You can destroy the thrall as part of this Strike to add a status bonus to the Strike’s damage equal to this spell’s rank.
+
+    **Heightened (2nd)** The additional damage increases to 2d6.
+
+    **Heightened (6th)** The additional damage increases to 3d6.
+
+    **Heightened (10th)** The additional damage increases to 4d6.

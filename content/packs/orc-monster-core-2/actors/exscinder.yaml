@@ -1,0 +1,188 @@
+# generated
+# Monster Core 2 p. 37. Printed statistics; what no member carries is in the description as the printed line.
+id: exscinder
+level: 13
+size: huge
+traits:
+- rare
+- archon
+- celestial
+- holy
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 6
+  intelligence: 5
+  wisdom: 8
+  charisma: 7
+statistics:
+  perception: 25
+  armorClass: 33
+  fortitude: 23
+  reflex: 21
+  will: 25
+  arcana: 24
+  intimidation: 26
+  occultism: 24
+  religion: 27
+  society: 26
+  lore:
+  - settingSlot: archon-plane
+    value: 26
+  - subject: Library
+    value: 26
+speedFeet: 30
+speeds:
+  fly: 50
+maximumHitPoints: 240
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: undead-language
+- settingSlot: underground-common-language
+- packId: orc-monster-core
+  id: utopian
+immunities:
+- effectTrait: fear
+resistances:
+- type: fire
+  value: 10
+weaknesses:
+- trait: unholy
+  value: 10
+strikes:
+- key: binding-chains
+  attackModifier: 27
+  effectTraits:
+  - holy
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 11
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - disarm
+  - finesse
+  - magical
+  - trip
+  riders:
+  - exscinder-censorious-lash
+- key: blazing-sigil
+  attackModifier: 25
+  effectTraits:
+  - fire
+  - holy
+  - spirit
+  rangeIncrementFeet: 40
+  damage:
+    count: 5
+    sides: 6
+  damageType: fire
+  damageModifier: 0
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: action
+  value: exscinder-archons-protection
+- kind: action
+  value: exscinder-censorious-lash
+- kind: action
+  value: exscinder-change-size
+- kind: action
+  value: exscinder-temper-thy-words
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 33
+  attack: 25
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: divine-immolation
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Exscinder
+  slug: exscinder
+  description: |-
+    **Languages** *truespeech*
+
+    **Items** confiscated texts

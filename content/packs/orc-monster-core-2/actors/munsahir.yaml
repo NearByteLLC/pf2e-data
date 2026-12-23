@@ -1,0 +1,112 @@
+# generated
+# Monster Core 2 p. 230. Printed statistics; what no member carries is in the description as the printed line.
+id: munsahir
+level: 2
+traits:
+- elemental
+- fire
+- humanoid
+- munsahir
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 4
+  intelligence: 2
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 10
+  reflex: 5
+  will: 8
+  athletics: 7
+  crafting: 10
+  intimidation: 4
+  lore:
+  - subject: Plane of Fire
+    value: 6
+speedFeet: 20
+maximumHitPoints: 40
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: fire-elemental-language
+startingItems:
+- key: scale-mail
+  definition:
+    packId: orc-player-core
+    id: scale-mail
+  placement:
+    kind: worn
+- key: warhammer
+  definition:
+    packId: orc-player-core
+    id: warhammer
+  placement:
+    kind: stowed
+immunities:
+- fire
+weaknesses:
+- type: cold
+  value: 4
+strikes:
+- key: warhammer
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - shove
+- key: light-hammer
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+- key: light-hammer-ranged
+  attackModifier: 7
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - thrown
+grants:
+- kind: feature
+  value: munsahir-heat-of-the-forge
+- kind: feature
+  value: munsahir-burning-touch
+- kind: action
+  value: munsahir-scorch
+presentation:
+  name: Munsahir
+  slug: munsahir
+  description: |-
+    **Items** light hammers (5)

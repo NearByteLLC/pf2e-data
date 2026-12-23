@@ -1,0 +1,109 @@
+# generated
+# Monster Core 2 p. 31. Printed statistics; what no member carries is in the description as the printed line.
+id: animate-dream
+level: 8
+traits:
+- uncommon
+- dream
+- incorporeal
+attributes:
+  strength: -5
+  dexterity: 4
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 6
+statistics:
+  perception: 16
+  armorClass: 24
+  fortitude: 15
+  reflex: 18
+  will: 14
+  acrobatics: 16
+  deception: 18
+  intimidation: 18
+  occultism: 12
+  stealth: 18
+speedFeet: 0
+speeds:
+  fly: 40
+maximumHitPoints: 110
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+immunities:
+- bleed
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+- effectTrait: sleep
+resistances:
+- type: all
+  value: 5
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - void
+  nonMagicalMultiplier: 2
+strikes:
+- key: nightmare-tendril
+  attackModifier: 20
+  damage:
+    count: 4
+    sides: 8
+  damageType: void
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  riders:
+  - animate-dream-endless-nightmare
+grants:
+- kind: action
+  value: animate-dream-endless-nightmare
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 26
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: nightmare
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: 1
+presentation:
+  name: Animate Dream
+  slug: animate-dream

@@ -1,0 +1,28 @@
+# Impossible Magic p. 179. Carried for spell lists, builds, and its stat-block text: the cast reports `booming-blast` to
+# the host, which runs the spell.
+id: booming-blast
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- emotion
+- fear
+- focus
+- magus
+- mental
+cast:
+  variants:
+  - actions: 1
+effects:
+- kind: reportInformation
+  topic: booming-blast
+presentation:
+  name: Booming Blast
+  slug: booming-blast
+  description: |-
+    **Requirements** You’re wielding a loaded firearm.
+
+    You amplify the already intense cracking noise of your gunshot to spread terror through the ranks of your foes. Make a ranged firearm Strike. Regardless of the result, each enemy in a 20-foot emanation around you must succeed at a Will save against your spell DC or be frightened 1 (or frightened 2 on a critical failure).

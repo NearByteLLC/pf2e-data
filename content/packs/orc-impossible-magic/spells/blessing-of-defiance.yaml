@@ -1,0 +1,34 @@
+# Impossible Magic p. 124. Carried for spell lists, builds, and its stat-block text: the cast reports `blessing-of-
+# defiance` to the host, which runs the spell.
+id: blessing-of-defiance
+rank: 5
+traditions:
+- divine
+- primal
+traits:
+- manipulate
+cast:
+  variants:
+  - actions: 1
+  - actions: 2
+  - actions: 3
+rangeFeet: 30
+duration:
+  kind: rounds
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: blessing-of-defiance
+presentation:
+  name: Blessing of Defiance
+  slug: blessing-of-defiance
+  description: |-
+    **Targets** varies
+
+    Channeling forth the power to persevere in the face of adversity. Choose one saving throw: Fortitude, Reflex, or Will. The target gains a +4 status bonus to that saving throw for 1 round. The potency and number of targets of this blessing depend on how many actions you spend when Casting the Spell.
+
+    [one-action] The spell targets you or one willing ally within range.
+
+    [two-actions] (concentrate) The spell targets you or one willing ally within range. If you choose Fortitude, the target gains resistance 15 to poison. If you choose Reflex, the target gains a +15-foot status bonus to its Speeds. If you choose Will, the target gains resistance 15 to mental damage.
+
+    [three-actions] (concentrate) The spell targets you and all willing allies within 30 feet.

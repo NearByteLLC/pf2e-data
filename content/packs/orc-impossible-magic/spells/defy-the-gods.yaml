@@ -1,0 +1,35 @@
+# Impossible Magic p. 131. Carried for spell lists, builds, and its stat-block text: the cast reports `defy-the-gods` to
+# the host, which runs the spell.
+id: defy-the-gods
+rank: 7
+traditions:
+- arcane
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: defy-the-gods
+presentation:
+  name: Defy the Gods
+  slug: defy-the-gods
+  description: |-
+    You’ve obtained your abilities through sheer mental effort, unaided by any higher powers, and now you drain away what the undeserving have gained through divine shortcuts. If the target has the divine, holy, or unholy trait and becomes drained by this spell, you gain resistance 15 to holy and unholy for 1 minute.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is drained 1 and stupefied 1 for 1 round.
+
+    **Failure** The creature is drained 2 and stupefied 2 for 1 minute.
+
+    **Critical Failure** The creature is drained 3 and stupefied 3 for 1 minute.

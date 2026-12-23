@@ -1,0 +1,139 @@
+# generated
+# Monster Core 2 p. 94. Printed statistics; what no member carries is in the description as the printed line.
+id: urglid
+level: 13
+size: large
+traits:
+- demon
+- fiend
+- unholy
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 5
+  intelligence: 4
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 20
+  armorClass: 31
+  fortitude: 26
+  reflex: 20
+  will: 20
+  athletics: 27
+  crafting: 24
+  deception: 22
+  intimidation: 27
+  religion: 24
+  society: 22
+  stealth: 27
+  lore:
+  - settingSlot: demon-plane
+    value: 24
+speedFeet: 30
+speeds:
+  burrow: 40
+  climb: 20
+maximumHitPoints: 290
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: undead-language
+weaknesses:
+- trait: holy
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: claw
+  attackModifier: 25
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+- key: leg
+  attackModifier: 25
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: urglid-consecration-vulnerability
+- kind: feature
+  value: urglid-earth-glide
+- kind: action
+  value: urglid-gravechoke
+- kind: action
+  value: urglid-ravenous-earth
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 30
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: earthquake
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: magic-passage
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: wall-of-stone
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+presentation:
+  name: Urglid
+  slug: urglid
+  description: |-
+    **Perception** truesight
+
+    **Melee** [one-action] claw +25 (agile, deadly 2d10, magical, reach 10 feet, unholy), **Damage** 3d10+16 slashing
+
+    **Divine Rituals** DC 32; demonic pact

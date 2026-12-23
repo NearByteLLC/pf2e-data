@@ -1,0 +1,108 @@
+# generated
+# Monster Core 2 p. 35. Printed statistics; what no member carries is in the description as the printed line.
+id: arboreal-archive
+level: 12
+size: huge
+traits:
+- plant
+- wood
+attributes:
+  strength: 7
+  dexterity: -1
+  constitution: 5
+  intelligence: 4
+  wisdom: 7
+  charisma: 4
+statistics:
+  perception: 25
+  armorClass: 33
+  fortitude: 23
+  reflex: 17
+  will: 27
+  athletics: 23
+  diplomacy: 22
+  nature: 25
+  stealth: 19
+  lore:
+  - subject: Forest
+    value: 28
+speedFeet: 25
+maximumHitPoints: 230
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-monster-core
+  id: arboreal-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: bludgeoning
+  value: 10
+- type: piercing
+  value: 10
+weaknesses:
+- group: axe
+  value: 10
+- type: fire
+  value: 15
+strikes:
+- key: branch
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  riders:
+  - packId: orc-monster-core
+    id: improved-knockdown
+grants:
+- kind: feature
+  value: arboreal-archive-abeyance-rift
+- kind: action
+  value: arboreal-archive-memory-maelstrom
+- kind: action
+  value: improved-knockdown
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 32
+  attack: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: tangling-creepers
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: earthbind
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 4
+    uses: constant
+presentation:
+  name: Arboreal Archive
+  slug: arboreal-archive
+  description: |-
+    **Languages** *speak with plants*
+
+    **Skills** Forest Lore +28 (applies to the arboreal archive’s territory)
+
+    **Skills** Stealth +19 (+23 in forests)

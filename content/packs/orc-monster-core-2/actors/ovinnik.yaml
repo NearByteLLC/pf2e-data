@@ -1,0 +1,106 @@
+# generated
+# Monster Core 2 p. 195. Printed statistics; what no member carries is in the description as the printed line.
+id: ovinnik
+level: 4
+size: tiny
+traits:
+- fey
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 0
+  intelligence: 2
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 14
+  armorClass: 20
+  fortitude: 8
+  reflex: 13
+  will: 11
+  intimidation: 11
+  stealth: 13
+  lore:
+  - subject: Household
+    value: 12
+speedFeet: 30
+speeds:
+  climb: 20
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: fire
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: ovinnik-master-of-the-granary
+- kind: feature
+  value: domovoi-shy
+- kind: action
+  value: ovinnik-raise-grain-cloud
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 21
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: breathe-fire
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: floating-flame
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-cuisine
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+presentation:
+  name: Ovinnik
+  slug: ovinnik
+  description: |-
+    **Perception** tremorsense (imprecise) within their entire bound granary or storeroom

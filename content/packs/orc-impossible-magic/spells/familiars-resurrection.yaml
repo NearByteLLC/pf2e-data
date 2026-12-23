@@ -1,0 +1,30 @@
+# Impossible Magic p. 137. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `familiars-resurrection` to the host, which runs the spell.
+id: familiars-resurrection
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- healing
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+rangeFeet: 10
+effects:
+- kind: reportInformation
+  topic: familiars-resurrection
+presentation:
+  name: Familiar’s Resurrection
+  slug: familiars-resurrection
+  description: |-
+    **Targets** your dead familiar of 4th level or lower
+
+    Raising the dead is usually a complex and sophisticated magic, not to mention an expensive one. Familiars, however, are creatures with strange souls, bound to their masters. You can channel this connection to resurrect a familiar. Your familiar returns to life with 1 Hit Point.
+
+    **Heightened (+1)** The maximum level of a familiar you can resurrect with this spell increases by 2.

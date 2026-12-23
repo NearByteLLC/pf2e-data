@@ -1,0 +1,35 @@
+# Impossible Magic p. 134. Carried for spell lists, builds, and its stat-block text: the cast reports `draw-the-
+# lightning` to the host, which runs the spell.
+id: draw-the-lightning
+rank: 4
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- electricity
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: draw-the-lightning
+presentation:
+  name: Draw the Lightning
+  slug: draw-the-lightning
+  description: |-
+    **Targets** 1 creature that’s either taller than you or higher in the air than you
+
+    Calling out to the skies, you summon a bolt of lightning to strike through a foe above you and channel the energy down into your weapon or body, charging it with electrical power. You must hold your weapon or an empty hand aloft as part of Casting this Spell. When you do, a bolt of lightning descends from a storm cloud in the air above you and through the target, dealing 3d12 electricity damage with a basic Reflex save. For the rest of the spell’s duration, your first Strike each round with the weapon you held aloft (or with your unarmed attacks if you held an empty hand aloft) deals an additional 1d12 electricity damage.
+
+    The spell creates its own storm cloud if necessary, so you can cast *draw the lightning* anywhere, even underground. If *draw the lightning* is cast outside under a cloudy or stormy sky, increase the bolt’s damage by 2d12.
+
+    **Heightened (8th)** The damage dealt to the initial target increases by 4d12, and the additional damage dealt on the first Strike each turn increases by 1d12.

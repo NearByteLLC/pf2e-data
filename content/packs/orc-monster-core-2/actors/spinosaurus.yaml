@@ -1,0 +1,84 @@
+# generated
+# Monster Core 2 p. 109. Printed statistics; what no member carries is in the description as the printed line.
+id: spinosaurus
+level: 11
+size: gargantuan
+traits:
+- animal
+- dinosaur
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: -4
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 23
+  reflex: 21
+  will: 19
+  acrobatics: 18
+  athletics: 22
+speedFeet: 40
+speeds:
+  swim: 30
+maximumHitPoints: 200
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 23
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 14
+  traits:
+  - deadly: d12
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 14
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: spinosaurus-deep-breath
+- kind: action
+  value: spinosaurus-rip-and-tear
+- kind: action
+  value: spinosaurus-staggering-sail
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 12
+        flat: 6
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Spinosaurus
+  slug: spinosaurus
+  description: |-
+    **Skills** Athletics +22 (+24 to Swim)
+
+    **Swallow Whole** [one-action] Medium, 2d12+6 bludgeoning, Rupture 19

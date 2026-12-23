@@ -1,0 +1,71 @@
+# Impossible Magic p. 195. A rank-5 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, the failure included. Not declared: the price, 50 gp for each rank and each of the
+# primary caster’s levels (250 gp when it looks into the future at 10th rank), which the host supplies; the area, 100
+# feet by 100 feet and up to 20 feet high; the duration, which varies; the scene, and how far back each rank reaches;
+# that a secondary caster past the number of checks attempts none.
+id: peer-into-the-past
+rank: 5
+traits:
+- uncommon
+- illusion
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: host
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: expert
+  skills:
+  - arcana
+  - religion
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - arcana
+  - religion
+  - society
+  - survival
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    narrative: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Peer Into the Past
+  slug: peer-into-the-past
+  description: |-
+    **Cast** 1 day; **Cost** objects collected from the site worth 50 gp × spell’s rank × the primary caster’s level; **Secondary Casters** 2
+
+    **Primary Check** Arcana (expert) or Religion (expert); **Secondary Checks** Arcana or Religion, or Society or Survival
+
+    **Area** 100 feet × 100 feet, up to 20 feet high
+
+    **Duration** varies
+
+    With magic, not even time can truly hide a crime. You recreate a moment in time that occurred within the past year, complete with all creatures present at the time. The scene is an image frozen in time, such as the precise second of a queen’s assassination or the deciding vote in a council. Any damage to the recreation causes it to dissipate and immediately ends the ritual.
+
+    You must know both the location and moment that you want to recreate, or the ritual’s DCs increase by 10 for each piece of missing information. If you know the location and moment but aren’t aware of all creatures that were present at the time, the ritual’s DCs increase by 2. If you complete the ritual at the physical location you wish to examine, the ritual’s DCs decrease by 2. These adjustments are cumulative.
+
+    **Critical Success** As success, but the scene lasts for 10 minutes.
+
+    **Success** The suspended scene lasts for 1 minute. While it is present, you can interact with the scene, though any creatures present do not respond to stimuli. This allows you to observe any creatures or objects, Steal items to conceal them from other observers, and otherwise investigate the scene.
+
+    **Failure** You create a glimpse of the scene, but it disappears a moment later. You do not have time available to investigate it.
+
+    **Critical Failure** The scene you create is not suspended, and any creatures within it are hostile to you.
+
+    **Heightened (7th)** You recreate a scene from the past 100 years.
+
+    **Heightened (9th)** You recreate a scene from the past 1,000 years.
+
+    **Heightened (10th)** You recreate a scene from any time, including the future. Looking into the future only provides a snapshot of the most probable future. When peering into the future this way, the cost is instead momentous objects collected from the past worth 250 gp × spell’s rank × the primary caster’s level.

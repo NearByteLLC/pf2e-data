@@ -1,0 +1,33 @@
+# Impossible Magic p. 182. Carried for spell lists, builds, and its stat-block text: the cast reports `flesh-tsunami-
+# spell` to the host, which runs the spell.
+id: flesh-tsunami-spell
+rank: 8
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- necromancer
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: flesh-tsunami-spell
+presentation:
+  name: Flesh Tsunami
+  slug: flesh-tsunami-spell
+  description: |-
+    **Targets** 1 of your thralls
+
+    You melt one of your thralls into a massive wave of sticky flesh. Destroy the target thrall to create an area of greater difficult terrain in a 60-foot cone originating from the thrall’s former space. You can destroy a second thrall in the cone to make its limbs grasp your foes. If you do, each enemy in the area must succeed at a Fortitude saving throw or be immobilized for 1 round or until it Escapes; the Escape DC is your spell DC.

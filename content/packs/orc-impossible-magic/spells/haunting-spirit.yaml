@@ -1,0 +1,40 @@
+# Impossible Magic p. 142. Carried for spell lists, builds, and its stat-block text: the cast reports `haunting-spirit`
+# to the host, which runs the spell.
+id: haunting-spirit
+rank: 4
+traditions:
+- occult
+traits:
+- concentrate
+- manipulate
+- spirit
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: haunting-spirit
+presentation:
+  name: Haunting Spirit
+  slug: haunting-spirit
+  description: |-
+    **Targets** 1 living creature
+
+    You call an invisible spirit that only the target can see to haunt them. At the start of each of the target’s turns, it must attempt a Will saving throw. The target can spend its entire turn running as far away as possible to escape the spirit and end the spell early.
+
+    **Critical Success** The spell immediately ends.
+
+    **Success** The target becomes off-guard for 1 round.
+
+    **Failure** As success, and the target takes 4d8 spirit damage.
+
+    **Critical Failure** As success, but the target takes 8d8 spirit damage.
+
+    **Heightened (+1)** The damage is increased by 1d8 (2d8 on a critical failure).

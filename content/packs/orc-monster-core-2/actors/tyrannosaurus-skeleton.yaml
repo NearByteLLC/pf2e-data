@@ -1,0 +1,88 @@
+# generated
+# Monster Core 2 p. 290. Printed statistics; what no member carries is in the description as the printed line.
+id: tyrannosaurus-skeleton
+level: 9
+size: gargantuan
+traits:
+- mindless
+- skeleton
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 7
+  dexterity: 0
+  constitution: 5
+  intelligence: -5
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 17
+  armorClass: 27
+  fortitude: 20
+  reflex: 13
+  will: 17
+  athletics: 19
+speedFeet: 40
+maximumHitPoints: 140
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 10
+- type: electricity
+  value: 10
+- type: fire
+  value: 10
+- type: piercing
+  value: 10
+- type: slashing
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 20
+  reachFeet: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 9
+  traits:
+  - deadly: d12
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: foot
+  attackModifier: 20
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 9
+grants:
+- kind: action
+  value: tyrannosaurus-skeleton-rib-skewer
+- kind: action
+  value: trample
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Tyrannosaurus Skeleton
+  slug: tyrannosaurus-skeleton
+  description: |-
+    **Trample** [three-actions] Huge or smaller, foot, DC 28

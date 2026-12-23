@@ -1,0 +1,73 @@
+# generated
+# Monster Core 2 p. 153. Printed statistics; what no member carries is in the description as the printed line.
+id: fire-wisp
+level: 0
+size: tiny
+traits:
+- elemental
+- fire
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 2
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 15
+  fortitude: 6
+  reflex: 7
+  will: 4
+  acrobatics: 5
+  stealth: 7
+  lore:
+  - subject: Plane of Fire
+    value: 4
+speedFeet: 40
+speeds:
+  fly: 15
+maximumHitPoints: 15
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: fire-elemental-language
+immunities:
+- bleed
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 2
+- trait: water
+  value: 2
+strikes:
+- key: tendril
+  attackModifier: 6
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: fire
+  damageModifier: 1
+  extraDamage:
+  - damageType: fire
+    damage:
+      flat: 1
+    persistent: true
+grants:
+- kind: feature
+  value: fire-wisp-smoke-vision
+- kind: feature
+  value: fire-wisp-resonance
+- kind: action
+  value: air-wisp-accord-essence
+- kind: feature
+  value: air-wisp-in-concert
+presentation:
+  name: Fire Wisp
+  slug: fire-wisp

@@ -1,0 +1,32 @@
+# Impossible Magic p. 153. Carried for spell lists, builds, and its stat-block text: the cast reports `metal-
+# reverberation` to the host, which runs the spell.
+id: metal-reverberation
+rank: 2
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+- metal
+- sonic
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: metal-reverberation
+presentation:
+  name: Metal Reverberation
+  slug: metal-reverberation
+  description: |-
+    **Targets** 1 metal object; **Duration** sustained for up to 1 minute
+
+    You conjure a metal tuning fork and strike it, the vibration creating a soft ping that rattles the foundations of the target. Whenever you Cast this Spell and the first time you sustain it on subsequent turns, the target object produces the same note in an ear-piercing frequency that deals 1d12 sonic damage to all creatures in its space and all adjacent spaces (basic Fortitude save).
+
+    **Heightened (+2)** The damage increases by 1d12.

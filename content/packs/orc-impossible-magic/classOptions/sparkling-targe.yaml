@@ -1,0 +1,37 @@
+# Impossible Magic p. 13. Grants its conflux spell as a focus spell and its studious spells at 7th, 11th, and 13th
+# level. The introductory paragraph is left out. Not declared: the shield’s bonus to saves against magic, and Shield
+# Block against a magical effect’s damage.
+id: sparkling-targe
+grants:
+- kind: spell
+  value: shielding-strike
+- kind: spell
+  value: resist-energy
+  when:
+    kind: level
+    minimum: 7
+- kind: spell
+  value: warding-aggression
+  when:
+    kind: level
+    minimum: 11
+- kind: spell
+  value: mountain-resilience
+  when:
+    kind: level
+    minimum: 13
+- kind: feat
+  value: shield-block
+class: magus
+choice: hybridStudy
+presentation:
+  name: Sparkling Targe
+  slug: sparkling-targe
+  description: |-
+    You gain the Shield Block general feat.
+
+    When you’re in Arcane Cascade stance with your shield raised, your circumstance bonus to AC from your shield also applies to your saves against spells and other magical effects. In addition, damage you take from a spell or other magical effect while you’re in Arcane Cascade can trigger your Shield Block reaction, even if the damage isn’t physical. When blocking damage from a magical effect in this way, increase your shield’s Hardness by an amount equal to the resistance you have from Arcane Cascade. These benefits apply whether you’re using an actual shield, the *shield* spell, or something else that works like a shield (such as a raised tome if you have the Raise a Tome feat).
+
+    **Conflux Spell** *shielding strike*
+
+    **Studious Spells** 7th: *resist energy*; 11th: *warding aggression*; 13th: *mountain resilience*

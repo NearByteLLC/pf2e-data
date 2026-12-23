@@ -1,0 +1,36 @@
+# Impossible Magic p. 159. Carried for spell lists, builds, and its stat-block text: the cast reports `restraining-
+# chains` to the host, which runs the spell.
+id: restraining-chains
+rank: 3
+traditions:
+- arcane
+- occult
+traits:
+- concentrate
+- manipulate
+- metal
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 120
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: restraining-chains
+presentation:
+  name: Restraining Chains
+  slug: restraining-chains
+  description: |-
+    **Targets** 1 creature touching or standing on a solid surface
+
+    A steel chain materializes from the surface, fettered to one space of your choice that the target occupies, weaving itself around the creature’s limbs. The chain continuously pulls on the target and impedes its movement. The chain has AC 10, Hardness 5, and 30 Hit Points, and it’s immune to critical hits and precision damage.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target can only move up to 20 feet away from where the chains are fettered until the chains are broken or the target Escapes.
+
+    **Failure** The target is clumsy 1 and can only move up to 10 feet away from where the chains are fettered until the chains are broken or the target Escapes.
+
+    **Critical Failure** The chain binds the target tighter. The target is clumsy 2 and can only move up to 5 feet away from where the chains are fettered until the chains are broken or the target Escapes.

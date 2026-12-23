@@ -1,0 +1,48 @@
+# Impossible Magic p. 131. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-
+# block text: the cast reports `defensive-prescience` to the host, which runs the spell. Not declared: that the
+# dependent is the familiar, and the triggering creature as the target: the caster names the target.
+id: defensive-prescience
+rank: 3
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- force
+- misfortune
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: attack
+    timing: before
+    filter:
+      kind: eventTarget
+      is: dependent
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: defensive-prescience
+presentation:
+  name: Defensive Prescience
+  slug: defensive-prescience
+  description: |-
+    **Targets** the triggering creature
+
+    **Trigger** A creature targets your familiar with an attack.
+
+    Your eyes widen as you watch the attack, slowing it down in your mind as you look at the possibilities that lie ahead. Reaching out, you twist the strands of fate, creating a glitch in this instance to protect your vulnerable familiar. The target must attempt a Will save.
+
+    **Success** The creature is unaffected.
+
+    **Failure** The creature must roll twice and use the worse result on its attack roll; if its attack is a critical failure, the target takes 3d10 force damage.
+
+    **Critical Failure** The creature must roll twice and use the worse result on its attack roll; if its attack is a failure, the target takes 3d10 force damage.
+
+    **Heightened (+1)** The damage increases by 1d10.

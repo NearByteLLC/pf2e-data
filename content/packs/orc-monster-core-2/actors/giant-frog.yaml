@@ -1,0 +1,59 @@
+# generated
+# Monster Core 2 p. 158. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-frog
+level: 1
+traits:
+- animal
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 7
+  armorClass: 15
+  fortitude: 8
+  reflex: 7
+  will: 5
+  acrobatics: 5
+  athletics: 6
+  stealth: 7
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 30
+senses:
+- kind: lowLightVision
+  acuity: precise
+strikes:
+- key: jaws
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 3
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: tongue
+  attackModifier: 8
+  reachFeet: 15
+  riders:
+  - giant-frog-tongue-grab
+grants:
+- kind: feature
+  value: spear-frog-sticky-feet
+- kind: action
+  value: giant-frog-tongue-grab
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Frog
+  slug: giant-frog
+  description: |-
+    **Skills** Athletics +6 (+10 to High Jump or Long Jump)

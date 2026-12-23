@@ -1,0 +1,52 @@
+# Impossible Magic p. 138. Carried for spell lists, builds, and its stat-block text: the cast reports `fiendish-rift` to
+# the host, which runs the spell. Plane slot `daemon-plane` stands for a name the printed text gives (eng/setting-
+# terms.yaml). Plane slot `demon-plane` stands for a name the printed text gives (eng/setting-terms.yaml). Plane slot
+# `devil-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: fiendish-rift
+rank: 7
+traditions:
+- divine
+traits:
+- concentrate
+- manipulate
+- spirit
+- unholy
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 20
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: fiendish-rift
+presentation:
+  name: Fiendish Rift
+  slug: fiendish-rift
+  slots:
+    daemonPlane:
+      id: daemon-plane
+    demonPlane:
+      id: demon-plane
+    devilPlane:
+      id: devil-plane
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You open a tear in reality that leads to a fiendish plane such as {{slot:daemonPlane}}, {{slot:devilPlane}}, or {{slot:demonPlane}}. Fiends reach out of the rift, grabbing at creatures with various appendages. When you Cast the Spell and the first time you Sustain it each turn on subsequent rounds, each creature in the area takes 7d6 spirit damage; creatures with the holy trait take an additional 10 spirit damage. An affected creature attempts a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage and is grabbed for 1 round or until it Escapes.
+
+    **Critical Failure** The creature takes double damage and is restrained for 1 round or until it Escapes.
+
+    **Heightened (+1)** The damage increases by 1d6.

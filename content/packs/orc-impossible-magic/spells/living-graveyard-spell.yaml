@@ -1,0 +1,36 @@
+# Impossible Magic p. 183. Carried for spell lists, builds, and its stat-block text: the cast reports `living-graveyard-
+# spell` to the host, which runs the spell.
+id: living-graveyard-spell
+rank: 10
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- necromancer
+- thrall
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 120
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: living-graveyard-spell
+presentation:
+  name: Living Graveyard
+  slug: living-graveyard-spell
+  description: |-
+    You conjure forth a walking bulk of graves and tombstones held together by the buried dead. You create a Gargantuan thrall within range. When the *living graveyard* appears, it violently shakes. All creatures in a 10-foot emanation must succeed at a Fortitude saving throw or fall prone. Additionally, five thralls (using the base thrall statistics) fall from their graves into empty spaces adjacent to the *living graveyard*.
+
+    This thrall has 400 Hit Points and a Speed of 60 feet. Whenever this thrall Strides, it creates 5 thralls in empty spaces along the path it Strides.
+
+    The living graveyard’s Strikes have a reach of 15 feet and deal bludgeoning damage. When you use *thrall charge* to order the living graveyard to Strike, the Strike deals an additional 3d6 damage.

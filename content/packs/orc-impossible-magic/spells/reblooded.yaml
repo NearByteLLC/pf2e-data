@@ -1,0 +1,39 @@
+# Impossible Magic p. 159. Carried for spell lists, builds, and its stat-block text: the cast reports `reblooded` to the
+# host, which runs the spell.
+id: reblooded
+rank: 3
+traditions:
+- divine
+- occult
+traits:
+- acid
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: reblooded
+presentation:
+  name: Reblooded
+  slug: reblooded
+  description: |-
+    **Targets** 1 undead creature
+
+    Your enemy’s heart has been stopped, but you cause it to start pumping blood once again. The unfamiliar sensation is enough to throw the creature off-kilter, while the blood itself damages the flesh of the undead. The target attempts a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes 1d6 persistent acid damage.
+
+    **Failure** The creature is clumsy 1 for 1 minute and takes 2d6 persistent acid damage.
+
+    **Critical Failure** The creature is clumsy 2 for 1 minute and takes 3d6 persistent acid damage.

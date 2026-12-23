@@ -1,0 +1,89 @@
+# generated
+# Monster Core 2 p. 160. Printed statistics; what no member carries is in the description as the printed line.
+id: hungry-ghost
+level: 6
+traits:
+- ghost
+- incorporeal
+- spirit
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: -5
+  dexterity: 5
+  constitution: 0
+  intelligence: 4
+  wisdom: 5
+  charisma: 4
+statistics:
+  perception: 13
+  armorClass: 23
+  fortitude: 12
+  reflex: 15
+  will: 15
+  deception: 14
+  diplomacy: 14
+  religion: 15
+  lore:
+  - subject: Ghost
+    value: 18
+speedFeet: 0
+speeds:
+  fly: 25
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+- condition: unconscious
+resistances:
+- type: all
+  value: 5
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - vitality
+  nonMagicalMultiplier: 2
+strikes:
+- key: ghostly-touch
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: void
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - magical
+  - unarmed
+grants:
+- kind: feature
+  value: hungry-ghost-living-visage
+- kind: feature
+  value: hungry-ghost-ravenous-undoing
+- kind: feature
+  value: hungry-ghost-rejuvenation
+- kind: action
+  value: hungry-ghost-feed-on-the-living
+presentation:
+  name: Hungry Ghost
+  slug: hungry-ghost
+  description: |-
+    **Languages** one other language
+
+    **HP** rejuvenation

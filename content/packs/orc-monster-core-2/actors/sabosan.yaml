@@ -1,0 +1,106 @@
+# generated
+# Monster Core 2 p. 273. Printed statistics; what no member carries is in the description as the printed line.
+id: sabosan
+level: 5
+traits:
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 2
+  intelligence: -1
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 10
+  armorClass: 22
+  fortitude: 11
+  reflex: 14
+  will: 10
+  acrobatics: 13
+  athletics: 12
+  stealth: 13
+speedFeet: 25
+speeds:
+  fly: 25
+maximumHitPoints: 78
+senses:
+- kind: echolocation
+  acuity: precise
+  rangeFeet: 20
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- settingSlot: jungle-region-language
+startingItems:
+- key: spear
+  definition:
+    packId: orc-player-core
+    id: spear
+  placement:
+    kind: stowed
+strikes:
+- key: jaws
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - finesse
+  extraDamage:
+  - damageType: bleed
+    damage:
+      flat: 1
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: spear
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+- key: spear-ranged
+  attackModifier: 15
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - thrown
+grants:
+- kind: feature
+  value: sabosan-echolocation
+- kind: action
+  value: sabosan-drain-blood
+- kind: action
+  value: sabosan-fell-shriek
+- kind: action
+  value: sabosan-powerful-charge
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Sabosan
+  slug: sabosan

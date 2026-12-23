@@ -1,0 +1,40 @@
+# Impossible Magic p. 125. Carried for spell lists, builds, and its stat-block text: the cast reports `bloodspray-curse`
+# to the host, which runs the spell.
+id: bloodspray-curse
+rank: 4
+traditions:
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- curse
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: bloodspray-curse
+presentation:
+  name: Bloodspray Curse
+  slug: bloodspray-curse
+  description: |-
+    **Duration** varies
+
+    You inflict a curse upon the target that causes any wound to gush blood. The target must attempt a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** For 1 minute, the first time each round that the target would take at least 10 piercing or slashing damage from a single Strike, the strike deals an additional 2d6 damage of the same type.
+
+    **Failure** As success, but the Strike also deals an additional 2d6 persistent bleed damage.
+
+    **Heightened (+2)** The additional damage increases by 1d6, and the persistent bleed damage increases by 1d6.

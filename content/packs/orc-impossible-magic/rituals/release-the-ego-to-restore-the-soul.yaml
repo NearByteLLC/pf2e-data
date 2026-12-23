@@ -1,0 +1,72 @@
+# Impossible Magic p. 196. A rank-2 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the counteract attempts against the
+# dancers’ conditions, and curses among them from 4th rank.
+id: release-the-ego-to-restore-the-soul
+rank: 2
+traits:
+- uncommon
+- aura
+- emotion
+- healing
+- mental
+- vitality
+castTimeMinutes: 60
+cost:
+  kind: material
+  amount: 20
+  currency: gp
+  consumed: true
+  scaling:
+  - rank
+primaryCaster:
+  proficiency: trained
+  skills:
+  - nature
+  - occultism
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - nature
+  - occultism
+  - performance
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 30
+duration:
+  kind: hours
+  amount: 4
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Release the Ego to Restore the Soul
+  slug: release-the-ego-to-restore-the-soul
+  description: |-
+    **Cast** 1 hour; **Cost** incense and perfumes worth 20 gp × the spell’s rank; **Secondary Casters** 1
+
+    **Primary Check** Nature (trained) or Occultism (trained); **Secondary Checks** Nature, Occultism, or Performance
+
+    **Area** 30-foot emanation; **Duration** 4 hours
+
+    You create abundant music and rally a crowd into a dance. You and every creature in the area move together in laughter and connection. The dancers lose themselves and their minds within it, as their bodies and spirits are overtaken with jubilation.
+
+    **Critical Success** The joy of movement cleanses those who participate. Whenever a creature within the emanation Performs, they can also attempt to counteract their highest-rank detrimental mental effect using the rank of this ritual as the counteract rank. If they do, they gain a +4 status bonus to their check. They can only attempt to counteract an effect once every hour.
+
+    **Success** As critical success, except creatures do not gain a status bonus to their checks.
+
+    **Failure** The dance fails to release the participants from their worries.
+
+    **Critical Failure** You lose control of the dance and become swept along in its energy. After 4 hours of dancing, you finally return to your senses and gain the fatigued condition. Other creatures in the area are unaffected.
+
+    **Heightened (4th)** Add curses to the effect that you attempt to counteract on a success.

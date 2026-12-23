@@ -1,0 +1,149 @@
+# Impossible Magic p. 90. Trains Crafting (another skill if already trained, by the overlap rule) and grants the
+# Solitary Invocation action and the two chosen runes. Not declared: training in the runesmith class DC: a character has
+# one class DC; etching, and the limit on etched runes.
+id: runesmith-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: runesmith
+- kind: attribute
+  attribute: intelligence
+  minimum: 2
+choices:
+- name: runesmithDedicationRunes
+  kind: option
+  count: 2
+  options:
+  - rune-of-appeal
+  - rune-of-bestial-might
+  - rune-of-corrosion
+  - rune-of-cowards-bane
+  - rune-of-dwarven-ramparts
+  - rune-of-fire
+  - rune-of-frost
+  - rune-of-holds-bravery
+  - rune-of-homecoming
+  - rune-of-illumination
+  - rune-of-impact
+  - rune-of-perplexity
+  - rune-of-preparedness
+  - rune-of-thunder
+  - rune-of-vocabulary
+  - rune-of-whetstones
+grants:
+- kind: proficiency
+  value: crafting
+- kind: action
+  value: solitary-invocation
+- kind: feature
+  value: rune-of-appeal
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-appeal
+- kind: feature
+  value: rune-of-bestial-might
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-bestial-might
+- kind: feature
+  value: rune-of-corrosion
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-corrosion
+- kind: feature
+  value: rune-of-cowards-bane
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-cowards-bane
+- kind: feature
+  value: rune-of-dwarven-ramparts
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-dwarven-ramparts
+- kind: feature
+  value: rune-of-fire
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-fire
+- kind: feature
+  value: rune-of-frost
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-frost
+- kind: feature
+  value: rune-of-holds-bravery
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-holds-bravery
+- kind: feature
+  value: rune-of-homecoming
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-homecoming
+- kind: feature
+  value: rune-of-illumination
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-illumination
+- kind: feature
+  value: rune-of-impact
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-impact
+- kind: feature
+  value: rune-of-perplexity
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-perplexity
+- kind: feature
+  value: rune-of-preparedness
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-preparedness
+- kind: feature
+  value: rune-of-thunder
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-thunder
+- kind: feature
+  value: rune-of-vocabulary
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-vocabulary
+- kind: feature
+  value: rune-of-whetstones
+  when:
+    kind: choice
+    name: runesmithDedicationRunes
+    is: rune-of-whetstones
+category: archetype
+presentation:
+  name: Runesmith Dedication
+  slug: runesmith-dedication
+  description: |-
+    You become trained in runesmith class DC and Crafting. You gain a runic repertoire with two 1st-level runes of your choice. You choose these from the common runes on the rune list as well as uncommon or rarer runes you have access to.
+
+    You can etch runes. An etched rune is carved, inked, or branded; this application does not damage the creature or item. Etching a rune requires an artisan’s toolkit. Your magic can sustain up to one etched rune at a time. If you’re at least 9th level, increase the maximum number of etched runes you can sustain at a time to 2, and if you’re at least 17th level, increase it to 3. You can etch any number of runes up to your maximum during your daily preparations or by spending 10 minutes in exploration mode. Your etched runes remain indefinitely until they’re expended or removed or until you etch more runes than your maximum, which causes your oldest rune to fade. Additionally, you gain the Solitary Invocation action.
+
+    **Solitary Invocation** [one-action] (invocation, magical, runesmith) You utter the name of one of your runes within 30 feet, which blazes with power, applying the effect in its Invocation entry. An invoked rune then fades away, its task complete.

@@ -1,0 +1,31 @@
+# Impossible Magic p. 154. Carried for spell lists, builds, and its stat-block text: the cast reports `necromancers-
+# generosity` to the host, which runs the spell.
+id: necromancers-generosity
+rank: 1
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: necromancers-generosity
+presentation:
+  name: Necromancer’s Generosity
+  slug: necromancers-generosity
+  description: |-
+    **Targets** 1 undead minion you control
+
+    You channel void energy through your magical connection to your undead minion to strengthen the creature. The target regains 1d8+4 Hit Points when you Cast the Spell, and it gains a +2 status bonus to saves against vitality effects for the duration.
+
+    **Heightened (+1)** The amount of healing increases by 1d8+4.

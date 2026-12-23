@@ -1,0 +1,110 @@
+# generated
+# Monster Core 2 p. 342. Printed statistics; what no member carries is in the description as the printed line.
+id: vanara-disciple
+level: 1
+traits:
+- uncommon
+- humanoid
+- vanara
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 0
+  intelligence: 1
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 19
+  fortitude: 5
+  reflex: 9
+  will: 8
+  acrobatics: 7
+  athletics: 4
+  religion: 4
+  stealth: 7
+speedFeet: 25
+speeds:
+  climb: 15
+maximumHitPoints: 16
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- vanara-language
+startingItems:
+- key: bo-staff
+  definition:
+    packId: orc-player-core
+    id: bo-staff
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: javelin
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+- key: javelin-2
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+- key: javelin-3
+  definition:
+    packId: orc-player-core
+    id: javelin
+  placement:
+    kind: stowed
+strikes:
+- key: fist
+  attackModifier: 7
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: bo-staff
+  weapon: bo-staff
+  attackModifier: 4
+  damageModifier: 1
+- key: javelin
+  weapon: javelin
+  attackModifier: 7
+  damageModifier: 1
+grants:
+- kind: feature
+  value: vanara-disciple-prehensile-tail
+- kind: action
+  value: vanara-disciple-flurry-of-blows
+- kind: action
+  value: vanara-disciple-spring-up
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 13
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: pest-form
+    rank: 1
+    uses: 1
+presentation:
+  name: Vanara Disciple
+  slug: vanara-disciple
+  description: |-
+    **Divine Innate Spells** *pest form* (monkey only)

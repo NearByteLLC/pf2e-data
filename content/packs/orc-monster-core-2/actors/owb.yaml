@@ -1,0 +1,146 @@
+# generated
+# Monster Core 2 p. 246. Printed statistics; what no member carries is in the description as the printed line.
+id: owb
+level: 6
+traits:
+- uncommon
+- shadow
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 4
+  intelligence: 0
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 13
+  armorClass: 24
+  fortitude: 14
+  reflex: 15
+  will: 13
+  acrobatics: 15
+  deception: 13
+  diplomacy: 11
+  occultism: 12
+  religion: 11
+  stealth: 15
+speedFeet: 5
+speeds:
+  fly: 30
+maximumHitPoints: 90
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-monster-core
+  id: caligni-language
+speaks: false
+immunities:
+- cold
+strikes:
+- key: claw
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+- key: burning-cold
+  attackModifier: 17
+  rangeIncrementFeet: 120
+  damage:
+    count: 2
+    sides: 8
+  damageType: cold
+  damageModifier: 0
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 8
+    persistent: true
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: light-blindness
+- kind: action
+  value: owb-curse-of-darkness
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 23
+  attack: 15
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: umbral-journey
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Owb
+  slug: owb
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    **Ranged** [one-action] burning cold +17 (magical, range 120 feet), **Damage** 2d8 cold plus 1d8 persistent cold
+
+    **Occult Innate Spells** *interplanar teleport* (self only, to or from {{slot:shadowPlane}} only)

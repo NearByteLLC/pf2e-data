@@ -1,0 +1,80 @@
+# generated
+# Monster Core 2 p. 324. Printed statistics; what no member carries is in the description as the printed line.
+id: totenmaske
+level: 7
+traits:
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 4
+  dexterity: 6
+  constitution: 2
+  intelligence: 1
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 15
+  reflex: 17
+  will: 13
+  acrobatics: 15
+  deception: 17
+  stealth: 17
+  thievery: 15
+speedFeet: 40
+maximumHitPoints: 130
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: jaws
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - finesse
+  - magical
+- key: claw
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: action
+  value: totenmaske-drink-flesh
+- kind: action
+  value: totenmaske-living-form
+- kind: feature
+  value: totenmaske-shape-flesh
+presentation:
+  name: Totenmaske
+  slug: totenmaske

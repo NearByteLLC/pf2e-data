@@ -1,0 +1,28 @@
+# Impossible Magic p. 123. Carried for spell lists, builds, and its stat-block text: the cast reports `artistic-
+# recollection` to the host, which runs the spell.
+id: artistic-recollection
+rank: 1
+cantrip: true
+traditions:
+- arcane
+- occult
+traits:
+- cantrip
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: artistic-recollection
+presentation:
+  name: Artistic Recollection
+  slug: artistic-recollection
+  description: |-
+    **Range** touch
+
+    You touch your finger to a blank surface and create an image of a person, place, or object. This image appears instantly in the style of a pastel-hued oil painting and disappears cleanly once the spell ends. The portrait is the size of one average sketchbook page and must represent a subject the caster has seen in person or has studied extensively.

@@ -1,0 +1,72 @@
+# generated
+# Monster Core 2 p. 144. Printed statistics; what no member carries is in the description as the printed line.
+id: smoke-creeper
+level: 6
+size: large
+traits:
+- air
+- elemental
+attributes:
+  strength: 1
+  dexterity: 5
+  constitution: 3
+  intelligence: -2
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 13
+  reflex: 17
+  will: 11
+  acrobatics: 15
+  stealth: 15
+speedFeet: 0
+speeds:
+  fly: 40
+maximumHitPoints: 80
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: air-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+- effectTrait: sleep
+resistances:
+- type: fire
+  value: 5
+strikes:
+- key: smoke-mandibles
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 3
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: smoke-creeper-smoke-vision
+- kind: feature
+  value: smoke-creeper-smoke-form
+- kind: action
+  value: smoke-creeper-choking-swoop
+- kind: action
+  value: smoke-creeper-painful-exhalations
+presentation:
+  name: Smoke Creeper
+  slug: smoke-creeper
+  description: |-
+    **Skills** Stealth +15 (+17 in smoke)

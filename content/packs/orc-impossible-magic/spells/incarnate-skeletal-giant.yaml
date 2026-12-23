@@ -1,0 +1,39 @@
+# Impossible Magic p. 147. Carried for spell lists, builds, and its stat-block text: the cast reports `incarnate-
+# skeletal-giant` to the host, which runs the spell.
+id: incarnate-skeletal-giant
+rank: 5
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- incarnate
+- manipulate
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 120
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: incarnate-skeletal-giant
+presentation:
+  name: Incarnate Skeletal Giant
+  slug: incarnate-skeletal-giant
+  description: |-
+    You conjure a dark cloud above the battlefield from which leaps a massive giant of jagged bone. This skeletal giant usually appears as a massive form of the caster’s ancestry. The giant occupies the space of a Huge creature and has a Speed of 40 feet.
+
+    **Arrive** *Earthshaking Entrance* The giant lands on the ground with a resounding crash, shaking the earth with its weight. Creatures on the ground in a 20-foot emanation must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature is knocked prone.
+
+    **Failure** The creature is knocked prone and clumsy 1 for 1 round.
+
+    **Critical Failure** The creature is knocked prone and clumsy 2 for 1 round.
+
+    **Depart** *Terrible Blows* The skeletal giant reaches out with its great hands and attempts to flatten its master’s foes. Up to 2 different targets within 30 feet of the giant take 6d6 bludgeoning damage (basic Reflex save).
+
+    **Heightened (+1)** The damage increases by 2d6.

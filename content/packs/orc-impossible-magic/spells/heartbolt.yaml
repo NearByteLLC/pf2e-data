@@ -1,0 +1,32 @@
+# Impossible Magic p. 143. Carried for spell lists, builds, and its stat-block text: the cast reports `heartbolt` to the
+# host, which runs the spell.
+id: heartbolt
+rank: 6
+traditions:
+- divine
+traits:
+- concentrate
+- healing
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: heartbolt
+presentation:
+  name: Heartbolt
+  slug: heartbolt
+  description: |-
+    **Targets** 1 willing living creature or 1 undead creature
+
+    Your heart ejects a bolt of pure life energy, which plunges into the body of your target before it explodes into a plume of vital energy. If the target is a willing living creature, it regains 3d10+15 Hit Points. If the target is undead, the bolt deals that amount of vitality damage to it instead, with a basic Fortitude save.
+
+    The energy then explodes outward, affecting all other creatures within a 20-foot emanation from the original target, healing living creatures for 15 Hit Points and dealing 15 vitality damage to undead creatures with a basic Fortitude saving throw.
+
+    **Heightened (+2)** The amount of healing or damage the original target receives increases by 1d10+5, and the healing or damage that all creatures receive from the emanation increases by 5.

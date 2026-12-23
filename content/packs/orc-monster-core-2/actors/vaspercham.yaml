@@ -1,0 +1,131 @@
+# generated
+# Monster Core 2 p. 343. Printed statistics; what no member carries is in the description as the printed line.
+id: vaspercham
+level: 17
+size: huge
+traits:
+- aberration
+- aquatic
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: 8
+  wisdom: 5
+  charisma: 6
+statistics:
+  perception: 30
+  armorClass: 41
+  fortitude: 31
+  reflex: 25
+  will: 32
+  arcana: 33
+  athletics: 33
+  deception: 31
+  intimidation: 29
+  lore:
+  - subject: Sea
+    value: 33
+speedFeet: 20
+speeds:
+  swim: 50
+maximumHitPoints: 335
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+resistances:
+- type: cold
+  value: 10
+- type: electricity
+  value: 10
+weaknesses:
+- type: fire
+  value: 15
+strikes:
+- key: tentacle
+  attackModifier: 33
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+  riders:
+  - vaspercham-hallucinatory-brine
+- key: water-blast
+  attackModifier: 33
+  rangeIncrementFeet: 100
+  effectTraits:
+  - water
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - brutal
+  - magical
+  riders:
+  - vaspercham-hallucinatory-brine
+grants:
+- kind: feature
+  value: vaspercham-magic-warping-aura
+- kind: action
+  value: vaspercham-hallucinatory-brine
+- kind: action
+  value: vaspercham-mindwarping-tide
+- kind: action
+  value: vaspercham-whipping-tentacles
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 41
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispelling-globe
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: regenerate
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: spellwrack
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 7
+    uses: constant
+presentation:
+  name: Vaspercham
+  slug: vaspercham
+  description: |-
+    **Perception** see the unseen

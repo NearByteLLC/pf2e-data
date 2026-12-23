@@ -1,0 +1,199 @@
+# generated
+# Monster Core 2 p. 278. Printed statistics; what no member carries is in the description as the printed line.
+id: kimenhul
+level: 20
+size: huge
+traits:
+- fiend
+- sahkil
+- unholy
+attributes:
+  strength: 10
+  dexterity: 8
+  constitution: 9
+  intelligence: 5
+  wisdom: 7
+  charisma: 7
+statistics:
+  perception: 35
+  armorClass: 45
+  fortitude: 33
+  reflex: 32
+  will: 35
+  acrobatics: 36
+  arcana: 33
+  athletics: 34
+  deception: 38
+  occultism: 33
+  religion: 35
+  stealth: 36
+speedFeet: 45
+speeds:
+  climb: 25
+maximumHitPoints: 425
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: death
+- effectTrait: fear
+weaknesses:
+- trait: holy
+  value: 20
+strikes:
+- key: jaws
+  attackModifier: 38
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 18
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 38
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 8
+  damageType: slashing
+  damageModifier: 18
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+  - packId: orc-monster-core
+    id: rend
+grants:
+- kind: feature
+  value: esipil-easy-to-call
+- kind: feature
+  value: kimenhul-feed-on-fear
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: kimenhul-eternal-fear
+- kind: action
+  value: kimenhul-frightening-flurry
+- kind: action
+  value: rend
+  parameters:
+    damage:
+    - damageType: slashing
+      damage:
+        count: 4
+        sides: 8
+        flat: 18
+- kind: action
+  value: esipil-skip-between
+- kind: feature
+  value: kimenhul-snatch-between
+- kind: feature
+  value: kimenhul-unsettled-mind
+- kind: feature
+  value: all-around-vision
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 42
+  cantripRank: 10
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mask-of-terror
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: phantasmagoria
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-calamity
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: warp-mind
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: hidden-mind
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 9
+    uses: constant
+presentation:
+  name: Kimenhul
+  slug: kimenhul
+  description: |-
+    **Perception** truesight
+
+    **Saves** +4 status bonus vs. mental effects
+
+    **Reactive Strike** [reaction] If the triggering creature is frightened, the kimenhul can make two claw Strikes against the creature instead of one Strike.
+
+    **Rend** [one-action] claw

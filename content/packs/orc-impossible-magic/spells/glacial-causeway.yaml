@@ -1,0 +1,28 @@
+# Impossible Magic p. 141. Carried for spell lists, builds, and its stat-block text: the cast reports `glacial-causeway`
+# to the host, which runs the spell.
+id: glacial-causeway
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- cold
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: line
+  sizeFeet: 120
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: glacial-causeway
+presentation:
+  name: Glacial Causeway
+  slug: glacial-causeway
+  description: |-
+    You create a path of ice that begins beneath your feet and extends up to 120 feet in a straight line, starting from you. When you end your turn on the path, you gain the quickened condition until the end of your next turn and can use the extra action only to Stride. Other creatures treat the path as difficult terrain.

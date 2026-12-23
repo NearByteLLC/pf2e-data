@@ -1,0 +1,183 @@
+# generated
+# Monster Core 2 p. 276. Printed statistics; what no member carries is in the description as the printed line.
+id: pakalchi
+level: 9
+traits:
+- fiend
+- sahkil
+- unholy
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 4
+  intelligence: 2
+  wisdom: 3
+  charisma: 6
+statistics:
+  perception: 18
+  armorClass: 26
+  fortitude: 17
+  reflex: 18
+  will: 20
+  acrobatics: 18
+  deception: 21
+  diplomacy: 21
+  intimidation: 21
+  stealth: 18
+speedFeet: 30
+maximumHitPoints: 150
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: fear
+- poison
+- effectTrait: poison
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: vine
+  attackModifier: 18
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - finesse
+  - magical
+  - versatile:
+    - piercing
+  riders:
+  - pakalchi-betrayal-toxin
+- key: claw
+  attackModifier: 18
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 10
+  damageType: slashing
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: thorn
+  attackModifier: 18
+  rangeIncrementFeet: 50
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - magical
+  riders:
+  - pakalchi-betrayal-toxin
+grants:
+- kind: feature
+  value: esipil-easy-to-call
+- kind: action
+  value: pakalchi-entangling-train
+- kind: action
+  value: pakalchi-betrayal-toxin
+- kind: action
+  value: esipil-skip-between
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 30
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mask-of-terror
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 6
+    uses: constant
+presentation:
+  name: Pakalchi
+  slug: pakalchi
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*
+
+    **Divine Innate Spells** *mask of terror* (self only)

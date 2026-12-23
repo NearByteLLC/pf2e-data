@@ -1,0 +1,159 @@
+# generated
+# Monster Core 2 p. 130. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-resurrection-dragon
+level: 17
+size: huge
+traits:
+- uncommon
+- divine
+- dragon
+attributes:
+  strength: 9
+  dexterity: 5
+  constitution: 6
+  intelligence: 5
+  wisdom: 9
+  charisma: 6
+statistics:
+  perception: 32
+  armorClass: 39
+  fortitude: 28
+  reflex: 27
+  will: 32
+  acrobatics: 28
+  arcana: 28
+  athletics: 33
+  diplomacy: 31
+  medicine: 33
+  religion: 33
+  stealth: 30
+  lore:
+  - subject: Necromancy
+    value: 36
+speedFeet: 50
+speeds:
+  fly: 200
+maximumHitPoints: 320
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+- condition: paralyzed
+- effectTrait: sleep
+resistances:
+- type: spirit
+  value: 20
+strikes:
+- key: jaws
+  attackModifier: 33
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 15
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 33
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 31
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 15
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-resurrection-dragon-risen-commander
+- kind: action
+  value: ancient-resurrection-dragon-reawaken
+- kind: action
+  value: ancient-resurrection-dragon-siphon-life
+- kind: feature
+  value: ancient-resurrection-dragon-arise
+- kind: action
+  value: young-resurrection-dragon-draconic-frenzy
+- kind: feature
+  value: young-resurrection-dragon-draconic-momentum
+- kind: action
+  value: ancient-resurrection-dragon-necro-puppeteer
+- kind: action
+  value: ancient-resurrection-dragon-soul-siphoning-breath
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 9
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: invoke-spirits
+    rank: 9
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: raise-dead
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: summon-undead
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Ancient Resurrection Dragon
+  slug: ancient-resurrection-dragon

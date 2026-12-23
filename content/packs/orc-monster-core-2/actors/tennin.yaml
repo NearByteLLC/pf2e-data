@@ -1,0 +1,170 @@
+# generated
+# Monster Core 2 p. 27. Printed statistics; what no member carries is in the description as the printed line.
+id: tennin
+level: 9
+traits:
+- angel
+- celestial
+- holy
+attributes:
+  strength: 2
+  dexterity: 6
+  constitution: 3
+  intelligence: 2
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 17
+  armorClass: 27
+  fortitude: 16
+  reflex: 21
+  will: 17
+  acrobatics: 19
+  crafting: 19
+  performance: 19
+  religion: 19
+  society: 17
+speedFeet: 30
+speeds:
+  fly: 40
+maximumHitPoints: 155
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: fingersUponTheLoom
+  channel: other
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+startingItems:
+- key: flawless-celestial-shawl
+  definition:
+    packId: orc-monster-core-2
+    id: flawless-celestial-shawl
+  placement:
+    kind: worn
+    slot: garment
+- key: 1-striking-handwraps-of-mighty-blows
+  definition:
+    packId: orc-gm-core
+    id: plus-1-striking-handwraps-of-mighty-blows
+  placement:
+    kind: worn
+    slot: gloves
+resistances:
+- type: cold
+  value: 10
+weaknesses:
+- trait: unholy
+  value: 10
+strikes:
+- key: fist
+  attackModifier: 20
+  effectTraits:
+  - holy
+  damageCategory: nonlethal
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: tennin-fingers-upon-the-loom
+- kind: feature
+  value: tennin-flawless-celestial-shawl
+- kind: feature
+  value: tennin-secrets-of-immortality
+- kind: feature
+  value: tennin-five-color-dance
+- kind: feature
+  value: tennin-dancer-across-the-heavens
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  attack: 21
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: safe-passage
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-ice
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-footing
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: peaceful-rest
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 5
+    uses: constant
+presentation:
+  name: Tennin
+  slug: tennin
+  description: |-
+    **Languages** *truespeech*
+
+    **Skills** Crafting +19 (+23 to weave)
+
+    **Skills** Performance +19 (+21 to dance)
+
+    **Speed** dancer across the heavens, unfettered movement

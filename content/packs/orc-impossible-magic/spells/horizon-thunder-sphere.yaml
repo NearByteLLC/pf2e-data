@@ -1,0 +1,39 @@
+# Impossible Magic p. 144. Carried for spell lists, builds, and its stat-block text: the cast reports `horizon-thunder-
+# sphere` to the host, which runs the spell.
+id: horizon-thunder-sphere
+rank: 1
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- concentrate
+- electricity
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: horizon-thunder-sphere
+presentation:
+  name: Horizon Thunder Sphere
+  slug: horizon-thunder-sphere
+  description: |-
+    **Range** varies
+
+    You gather magical energy into your palm, forming a concentrated ball of electricity that crackles and rumbles like impossibly distant thunder. Make a ranged spell attack roll against your target’s AC. On a success, you deal 3d6 electricity damage. On a critical success, the target takes double damage and is dazzled for 1 round. The number of actions you spend when Casting this Spell determines its range as well as other parameters.
+
+    [two-actions] This spell has a range of 30 feet.
+
+    [three-actions] This spell has a range of 60 feet and deals half damage on a failure (but not a critical failure) as the electricity lashes out and jolts the target.
+
+    **Two Rounds** If you spend 3 actions Casting the Spell, you can avoid finishing the spell and spend another 2 actions on your next turn to empower the spell even further. You can take other actions before finishing this spell, but the spell is lost if you Cast another Spell in between. After attacking the target, whether you hit or miss, the ball of lightning explodes, dealing 2d6 electricity damage to all other creatures in a 10-foot emanation around the target (basic Reflex save). Additionally, you spark with electricity for 1 minute, dealing 1 electricity damage to creatures that Grapple you or that hit you with an unarmed Strike or a non-reach melee weapon.
+
+    **Heightened (+1)** The initial damage on a hit, as well as the burst damage for 2-round casting time, each increase by 2d6, and the damage creatures take if they Grapple or hit you while you’re in your sparking state increases by 1.

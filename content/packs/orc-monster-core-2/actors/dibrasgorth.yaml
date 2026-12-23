@@ -1,0 +1,163 @@
+# generated
+# Monster Core 2 p. 104. Printed statistics; what no member carries is in the description as the printed line.
+id: dibrasgorth
+level: 13
+size: gargantuan
+traits:
+- uncommon
+- aberration
+- amphibious
+attributes:
+  strength: 8
+  dexterity: 1
+  constitution: 4
+  intelligence: 5
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 22
+  armorClass: 33
+  fortitude: 26
+  reflex: 20
+  will: 23
+  acrobatics: 18
+  arcana: 20
+  athletics: 25
+  nature: 17
+  occultism: 20
+  religion: 17
+  stealth: 20
+  survival: 19
+speedFeet: 20
+speeds:
+  swim: 40
+maximumHitPoints: 250
+senses:
+- kind: darkvision
+  acuity: precise
+  rangeFeet: 120
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- effectTrait: death
+- effectTrait: petrification
+- effectTrait: polymorph
+resistances:
+- type: acid
+  value: 15
+- type: cold
+  value: 15
+- type: mental
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 27
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - magical
+  riders:
+  - dibrasgorth-draining-bite
+- key: tentacle
+  attackModifier: 27
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: dibrasgorth-planar-sight
+- kind: feature
+  value: dibrasgorth-warped-space
+- kind: action
+  value: dibrasgorth-breath-of-phantasms
+- kind: action
+  value: dibrasgorth-drag-through-dimensions
+- kind: action
+  value: dibrasgorth-draining-bite
+- kind: feature
+  value: dibrasgorth-transdimensional-tentacles
+- kind: feature
+  value: all-around-vision
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 33
+  cantripRank: 7
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: repulsion
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: banishment
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: synaptic-pulse
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: nightmare
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 5
+    uses: constant
+presentation:
+  name: Dibrasgorth
+  slug: dibrasgorth
+  description: |-
+    **Perception** planar sight 120 feet, see the unseen

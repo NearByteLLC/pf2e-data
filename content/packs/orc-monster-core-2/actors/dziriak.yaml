@@ -1,0 +1,72 @@
+# generated
+# Monster Core 2 p. 142. Printed statistics; what no member carries is in the description as the printed line.
+id: dziriak
+level: 3
+traits:
+- aberration
+- shadow
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 1
+  intelligence: 1
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 10
+  armorClass: 18
+  fortitude: 6
+  reflex: 12
+  will: 10
+  arcana: 8
+  athletics: 6
+  occultism: 10
+  stealth: 10
+  survival: 8
+speedFeet: 25
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- dziriak-language
+- settingSlot: shadow-language
+strikes:
+- key: claw
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: dziriak-glow
+- kind: action
+  value: dziriak-dazzling-burst
+- kind: action
+  value: dziriak-double-claw
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 19
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+presentation:
+  name: D’ziriak
+  slug: dziriak
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    **Occult Innate Spells** *interplanar teleport* (self only, to {{slot:shadowPlane}} only)

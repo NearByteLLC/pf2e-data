@@ -1,0 +1,48 @@
+# Impossible Magic p. 70. Sets the summoner’s tradition to occult and trains the eidolon’s skills. The introductory
+# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text,
+# and the language the summoner learns. Plane slot `dream-realm` stands for a name the printed text gives (eng/setting-
+# terms.yaml). Language slot `otherworldly-language` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: aberrant-eidolon
+grants:
+- kind: proficiency
+  value: occultism
+- kind: proficiency
+  value: athletics
+class: summoner
+choice: eidolon
+spellcasting:
+  tradition: occult
+presentation:
+  name: Aberrant Eidolon
+  slug: aberrant-eidolon
+  slots:
+    dreamRealm:
+      id: dream-realm
+    otherworldlyLanguage:
+      id: otherworldly-language
+  description: |-
+    **Tradition** occult
+
+    **Traits** aberration, eidolon
+
+    **Home Plane** {{slot:dreamRealm}} or the Universe
+
+    **Size** Medium or Small
+
+    **Suggested Attacks** claw (slashing), jaws (piercing), tentacle (bludgeoning)
+
+    **Eidolon Attributes** *Con* +2, *Int* +1, *Wis* +1, *Cha* –1
+
+    **Skills** Athletics, Occultism
+
+    **Senses** darkvision
+
+    **Language** {{slot:otherworldlyLanguage}}
+
+    **Speed** 25 feet
+
+    **Initial (1st)—Surprising Anatomy** [reaction] (eidolon) **Trigger** An enemy adjacent to your eidolon deals damage to your eidolon; **Effect** Your eidolon’s form shifts horribly to retaliate against the attacker. Your eidolon makes a melee unarmed Strike against the triggering enemy.
+
+    **Symbiosis (7th)—Unfathomable Mind** (mental, nonlethal) Those who try to touch your eidolon’s mind find their own minds shattered. When your eidolon succeeds at a saving throw against a mental effect from a creature, that creature takes 4d6 mental damage with a basic Will save against your spell DC. A creature who fails this save is also stupefied 1 (stupefied 2 on a critical failure). At 9th level and every 2 levels thereafter, the damage increases by 1d6.
+
+    **Transcendence (17th)—Maddening Whispers** Your aberrant eidolon utters terrible secrets about the true nature of the universe. They can cast *unfathomable song* once per day as an innate occult spell. Your eidolon can Sustain this spell as a free action if they spend at least one action Striding toward one of the targets.

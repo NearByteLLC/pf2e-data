@@ -1,0 +1,81 @@
+# generated
+# Monster Core 2 p. 223. Printed statistics; what no member carries is in the description as the printed line.
+id: mimic
+level: 4
+traits:
+- aberration
+attributes:
+  strength: 4
+  dexterity: 1
+  constitution: 3
+  intelligence: 0
+  wisdom: 1
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 20
+  fortitude: 11
+  reflex: 9
+  will: 9
+  athletics: 12
+  deception: 8
+  lore:
+  - subject: Dwelling
+    value: 10
+speedFeet: 10
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+strikes:
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: pseudopod
+  attackModifier: 14
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+grants:
+- kind: action
+  value: mimic-object-lesson
+- kind: action
+  value: mimic-mimic-object
+- kind: action
+  value: mimic-mobile-morph
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: acid
+      damage:
+        count: 2
+        sides: 8
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Mimic
+  slug: mimic
+  description: |-
+    **Skills** Athletics +12 (+14 to Grapple)
+
+    **Skills** Dwelling Lore +10 (applies only to the dungeon they live in)
+
+    **Swallow Whole** [one-action] Medium, 2d8 acid, Rupture 13

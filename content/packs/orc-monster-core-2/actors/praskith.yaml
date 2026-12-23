@@ -1,0 +1,96 @@
+# generated
+# Monster Core 2 p. 257. Printed statistics; what no member carries is in the description as the printed line.
+id: praskith
+level: 7
+size: huge
+traits:
+- fungus
+- plant
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 5
+  intelligence: -2
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 17
+  reflex: 12
+  will: 13
+  athletics: 15
+  stealth: 14
+speedFeet: 20
+maximumHitPoints: 120
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+speaks: false
+immunities:
+- acid
+resistances:
+- type: piercing
+  value: 5
+- type: slashing
+  value: 5
+weaknesses:
+- type: fire
+  value: 5
+strikes:
+- key: mouth
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: vine
+  attackModifier: 18
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: praskith-praskith-venom
+- kind: action
+  value: praskith-rampant-growth
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: acid
+      damage:
+        count: 2
+        sides: 10
+        flat: 7
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Praskith
+  slug: praskith
+  description: |-
+    **Skills** Stealth +14 (+16 in undergrowth)
+
+    **Reactive Strike** [reaction] Vine only.
+
+    **Swallow Whole** [one-action] Large, 2d10+7 acid plus praskith venom, Rupture 14

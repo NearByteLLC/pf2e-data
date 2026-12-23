@@ -1,0 +1,177 @@
+# generated
+# Monster Core 2 p. 44. Printed statistics; what no member carries is in the description as the printed line.
+id: garadasura
+level: 11
+size: huge
+traits:
+- asura
+- spirit
+- unholy
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 6
+  intelligence: 0
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 24
+  reflex: 20
+  will: 19
+  acrobatics: 21
+  athletics: 23
+  intimidation: 21
+  performance: 21
+  religion: 21
+  stealth: 23
+speedFeet: 40
+speeds:
+  swim: 30
+maximumHitPoints: 200
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+immunities:
+- effectTrait: curse
+- effectTrait: disease
+- poison
+- effectTrait: poison
+weaknesses:
+- trait: holy
+  value: 10
+fastHealing: 5
+strikes:
+- key: scimitar
+  attackModifier: 24
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 9
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 2
+      sides: 6
+    persistent: true
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - forceful
+  - magical
+  - sweep
+- key: fangs
+  attackModifier: 24
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  riders:
+  - garadasura-butchering-venom
+- key: tail
+  attackModifier: 24
+  reachFeet: 15
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: venom-spit
+  attackModifier: 28
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 6
+  damageType: poison
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - garadasura-butchering-venom
+grants:
+- kind: feature
+  value: garadasura-encircling-aura
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: garadasura-butchering-venom
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 6
+        flat: 7
+    dc: 30
+- kind: action
+  value: garadasura-glorious-visage
+- kind: action
+  value: garadasura-slither
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 10
+        flat: 9
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Garadasura
+  slug: garadasura
+  description: |-
+    **Items** +1 striking scimitar (2)
+
+    **Constrict** [one-action] 2d6+7 bludgeoning, DC 30
+
+    **Swallow Whole** [one-action] Large, 2d10+9 bludgeoning, **Rupture** 30
+
+    **Ranged** [one-action] venom spit +28 (agile, range 60 feet), **Damage** 2d6+6 poison plus butchering venom

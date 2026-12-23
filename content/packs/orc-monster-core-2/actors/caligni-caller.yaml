@@ -1,0 +1,113 @@
+# generated
+# Monster Core 2 p. 65. Printed statistics; what no member carries is in the description as the printed line.
+id: caligni-caller
+level: 6
+traits:
+- caligni
+- humanoid
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 1
+  intelligence: 1
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 11
+  armorClass: 24
+  fortitude: 9
+  reflex: 15
+  will: 11
+  arcana: 9
+  intimidation: 14
+  occultism: 13
+  stealth: 15
+speedFeet: 25
+maximumHitPoints: 80
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-monster-core
+  id: caligni-language
+- settingSlot: underground-common-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+strikes:
+- key: dagger
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 4
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: caligni-caller-death-umbra
+- kind: feature
+  value: sneak-attack-2d6
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 24
+  attack: 16
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: umbral-journey
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: chilling-darkness
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Caligni Caller
+  slug: caligni-caller
+  description: |-
+    **Perception** light blindness
+
+    **Rituals** DC 24; owb pact

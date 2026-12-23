@@ -1,0 +1,188 @@
+# generated
+# Monster Core 2 p. 322. Printed statistics; what no member carries is in the description as the printed line.
+id: danava-titan
+level: 23
+size: gargantuan
+traits:
+- rare
+- humanoid
+- titan
+- water
+attributes:
+  strength: 11
+  dexterity: 8
+  constitution: 10
+  intelligence: 10
+  wisdom: 8
+  charisma: 6
+statistics:
+  perception: 41
+  armorClass: 49
+  fortitude: 41
+  reflex: 37
+  will: 37
+  acrobatics: 39
+  arcana: 43
+  athletics: 46
+  crafting: 43
+  nature: 41
+  occultism: 43
+  religion: 41
+  society: 43
+speedFeet: 50
+speeds:
+  fly: 50
+  swim: 40
+maximumHitPoints: 470
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: wavesense
+  acuity: imprecise
+  rangeFeet: 100
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- settingSlot: water-elemental-language
+immunities:
+- effectTrait: death
+- effectTrait: disease
+strikes:
+- key: greatclub
+  attackModifier: 43
+  reachFeet: 40
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 20
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 12
+  traits:
+  - backswing
+  - magical
+  - shove
+- key: foot
+  attackModifier: 40
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 20
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 12
+  traits:
+  - agile
+- key: benthic-wave
+  attackModifier: 40
+  rangeIncrementFeet: 200
+  effectTraits:
+  - water
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 20
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 12
+  traits:
+  - brutal
+  - magical
+grants:
+- kind: feature
+  value: danava-titan-hadalic-presence
+- kind: feature
+  value: danava-titan-impossible-stature
+- kind: feature
+  value: danava-titan-relentless
+- kind: action
+  value: danava-titan-roiling-rebuke
+- kind: action
+  value: trample
+- kind: action
+  value: titan-of-the-azata-plane-wide-cleave
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 46
+  attack: 38
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: implosion
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: control-water
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 9
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: eclipse-burst
+    rank: 9
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 9
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 9
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-torrent
+    rank: 9
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: water-walk
+    rank: 10
+    uses: constant
+presentation:
+  name: Danava Titan
+  slug: danava-titan
+  description: |-
+    **Perception** truesight
+
+    **Saves** +4 status to all saves vs. mental or divine
+
+    **Items** +3 major striking greatclub
+
+    **Speed** water walk
+
+    **Trample** [three-actions] Huge or smaller, foot, DC 46
+
+    **Ranged** [one-action] benthic wave +40 (brutal, magical, range 200 feet, water), **Damage** 4d6+20 bludgeoning plus 2d12 cold
+
+    **Rituals** DC 46; binding circle, control weather, resurrect; doesn’t require secondary casters

@@ -1,0 +1,46 @@
+# generated
+# Impossible Magic p. 237. A spellheart, level 16; the spells it casts declared as activations.
+# Not declared: the casting of draw moisture, a spell no loaded pack defines.
+# Not declared: the casting of vital seed, whose spell attack modifier the item does not print.
+# Not declared: the other effects its text describes, which are carried as text.
+id: major-thirsty-chalice
+category: gear
+level: 16
+price:
+  gold: 8750
+bulk: '-'
+affixesTo:
+- item: armor
+- item: weapon
+labels:
+- magical
+- spellheart
+activations:
+- cost:
+    kind: actions
+    amount: 2
+  frequency:
+    period: day
+    count: 1
+  casts:
+    spells:
+    - curse-of-lost-time
+    rank: 6
+    dc: 35
+undeclaredActivations: 2
+presentation:
+  name: Major Thirsty Chalice
+  slug: major-thirsty-chalice
+  description: |-
+    This slate chalice improbably holds one single drop of water in it at all times and helps refresh the wearer, sometimes at the expense of their enemies.
+
+    - **Armor** After you cast a spell by Activating the chalice, you are surrounded by a fine mist. You become concealed until the beginning of your next turn.
+    - **Weapon** (void) After you cast a spell by Activating the chalice, your Strikes with the weapon deal an additional 1 void damage until the end of your next turn; the first time in a round you successfully deal this void damage, you gain 4 temporary Hit Points that last for 1 minute.
+
+    **Activate** Cast a Spell; **Effect** You cast *draw moisture*.
+
+    When affixed to a weapon, the extra damage is 4 and the temporary Hit Points are 16. The spell DC is 35.
+
+    **Activate** Cast a Spell; **Frequency** once per day; **Effect** you cast 6th *curse of lost time*.
+
+    **Activate** Cast a Spell; **Frequency** once per day; **Effect** You cast 6th-rank *vital seed*.

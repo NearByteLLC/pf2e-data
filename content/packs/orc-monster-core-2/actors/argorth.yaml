@@ -1,0 +1,114 @@
+# generated
+# Monster Core 2 p. 40. Printed statistics; what no member carries is in the description as the printed line.
+id: argorth
+level: 11
+size: huge
+traits:
+- aberration
+- mindless
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 5
+  intelligence: -5
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 18
+  armorClass: 30
+  fortitude: 24
+  reflex: 21
+  will: 18
+  acrobatics: 21
+  athletics: 23
+speedFeet: 30
+speeds:
+  burrow: 20
+  climb: 20
+  swim: 30
+maximumHitPoints: 200
+senses:
+- kind: bloodsense
+  channel: other
+  acuity: precise
+  rangeFeet: 120
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+immunities:
+- mental
+- effectTrait: mental
+- effectTrait: visual
+resistances:
+- type: acid
+  value: 10
+- type: cold
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: tail
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: argorth-bloodsense
+- kind: action
+  value: argorth-death-slam
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 7
+    dc: 27
+- kind: action
+  value: argorth-ground-pound
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 7
+- kind: action
+  value: argorth-unnatural-shriek
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Argorth
+  slug: argorth
+  description: |-
+    **Perception** no vision
+
+    **Constrict** [one-action] The argorth can only Constrict creatures grabbed by its tail. 2d8+7 bludgeoning, DC 27
+
+    **Swallow Whole** [one-action] Large, 2d8+7 bludgeoning, Rupture 24

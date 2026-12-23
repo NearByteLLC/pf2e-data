@@ -1,0 +1,31 @@
+# Impossible Magic p. 163. Carried for spell lists, builds, and its stat-block text: the cast reports `spectral-blade`
+# to the host, which runs the spell.
+id: spectral-blade
+rank: 3
+traditions:
+- divine
+- occult
+traits:
+- attack
+- concentrate
+- manipulate
+- spirit
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: spectral-blade
+presentation:
+  name: Spectral Blade
+  slug: spectral-blade
+  description: |-
+    You conjure a spectral throwing blade that always returns to your hand. You throw the blade when you Cast this Spell and the first time you Sustain this spell on subsequent turns, making a ranged spell attack against the AC of a creature within 20 feet. On a hit, you deal 3d6 spirit damage (or double damage on a critical hit). These attacks ignore any circumstance bonuses the target has to AC.
+
+    **Heightened (+1)** The damage increases by 1d6.

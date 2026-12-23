@@ -1,0 +1,67 @@
+# generated
+# Monster Core 2 p. 153. Printed statistics; what no member carries is in the description as the printed line.
+id: earth-wisp
+level: 0
+size: tiny
+traits:
+- earth
+- elemental
+attributes:
+  strength: 2
+  dexterity: 1
+  constitution: 3
+  intelligence: 0
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 15
+  fortitude: 7
+  reflex: 5
+  will: 4
+  athletics: 6
+  lore:
+  - subject: Dungeon
+    value: 4
+  - subject: Plane of Earth
+    value: 4
+speedFeet: 20
+speeds:
+  burrow: 20
+maximumHitPoints: 15
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: earth-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: bludgeoning
+  value: 2
+strikes:
+- key: tendril
+  attackModifier: 6
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 2
+grants:
+- kind: feature
+  value: earth-wisp-resonance
+- kind: action
+  value: air-wisp-accord-essence
+- kind: feature
+  value: air-wisp-in-concert
+presentation:
+  name: Earth Wisp
+  slug: earth-wisp

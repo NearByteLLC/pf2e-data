@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 219. Mandragora: exposes a creature its Strike damages.
+id: mandragora-mandragora-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: mandragora-mandragora-venom
+effects:
+- kind: applyAffliction
+  affliction: mandragora-mandragora-venom-affliction
+  recipient: target
+presentation:
+  name: Mandragora Venom
+  slug: mandragora-mandragora-venom-exposure

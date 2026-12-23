@@ -1,0 +1,71 @@
+# generated
+# Monster Core 2 p. 296. Printed statistics; what no member carries is in the description as the printed line.
+id: soulrider
+level: -1
+size: tiny
+traits:
+- aberration
+- soulrider
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 2
+  intelligence: -3
+  wisdom: 2
+  charisma: -1
+statistics:
+  perception: 5
+  armorClass: 14
+  fortitude: 5
+  reflex: 8
+  will: 2
+  acrobatics: 4
+  stealth: 4
+speedFeet: 20
+speeds:
+  swim: 20
+maximumHitPoints: 8
+senses:
+- kind: darkvision
+  acuity: precise
+weaknesses:
+- type: spirit
+  value: 1
+strikes:
+- key: sucker
+  attackModifier: 6
+  reachFeet: 0
+  traits:
+  - finesse
+  - magical
+  riders:
+  - soulrider-soul-attach
+- key: tail
+  attackModifier: 6
+  reachFeet: 0
+  effectTraits:
+  - sanctified
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  extraDamage:
+  - damageType: spirit
+    damage:
+      flat: 1
+grants:
+- kind: feature
+  value: soulrider-planar-adaptation
+- kind: action
+  value: soulrider-propulsive-launch
+- kind: action
+  value: soulrider-soul-attach
+- kind: action
+  value: soulrider-tail-thrash
+presentation:
+  name: Soulrider
+  slug: soulrider

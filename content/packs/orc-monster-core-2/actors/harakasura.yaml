@@ -1,0 +1,124 @@
+# generated
+# Monster Core 2 p. 43. Printed statistics; what no member carries is in the description as the printed line.
+id: harakasura
+level: 7
+traits:
+- asura
+- spirit
+- unholy
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 4
+  intelligence: 2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 15
+  reflex: 17
+  will: 13
+  acrobatics: 15
+  athletics: 19
+  intimidation: 15
+  performance: 15
+  religion: 15
+  stealth: 15
+speedFeet: 40
+maximumHitPoints: 130
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+startingItems:
+- key: kukri
+  definition:
+    packId: orc-player-core
+    id: kukri
+  placement:
+    kind: stowed
+- key: kukri-2
+  definition:
+    packId: orc-player-core
+    id: kukri
+  placement:
+    kind: stowed
+- key: kukri-3
+  definition:
+    packId: orc-player-core
+    id: kukri
+  placement:
+    kind: stowed
+- key: kukri-4
+  definition:
+    packId: orc-player-core
+    id: kukri
+  placement:
+    kind: stowed
+immunities:
+- effectTrait: curse
+strikes:
+- key: kukri
+  attackModifier: 18
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 9
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 6
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - agile
+  - trip
+- key: claw
+  attackModifier: 18
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 9
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - agile
+grants:
+- kind: action
+  value: harakasura-dual-mind
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: harakasura-dance-of-destruction
+- kind: action
+  value: harakasura-glorious-visage
+- kind: action
+  value: harakasura-wound-thief
+- kind: feature
+  value: all-around-vision
+presentation:
+  name: Hārakasura
+  slug: harakasura
+  description: |-
+    **Weaknesses** holy 5 (see glorious visage)
+
+    **Reactive Strike** [reaction] The hārakasura gains an additional reaction at the beginning of each of their turns that they can use only for a Reactive Strike.

@@ -1,0 +1,199 @@
+# generated
+# Monster Core 2 p. 349. Printed statistics; what no member carries is in the description as the printed line.
+id: eremite
+level: 20
+traits:
+- fiend
+- unholy
+- velstrac
+attributes:
+  strength: 9
+  dexterity: 6
+  constitution: 7
+  intelligence: 6
+  wisdom: 6
+  charisma: 10
+statistics:
+  perception: 34
+  armorClass: 45
+  fortitude: 37
+  reflex: 32
+  will: 34
+  athletics: 33
+  deception: 38
+  diplomacy: 36
+  intimidation: 40
+  medicine: 36
+  religion: 34
+  stealth: 36
+  lore:
+  - subject: Torture
+    value: 36
+speedFeet: 30
+speeds:
+  fly: 50
+maximumHitPoints: 375
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: shadow-language
+immunities:
+- cold
+- effectTrait: fear
+weaknesses:
+- trait: holy
+  value: 20
+materialWeaknesses:
+- material: silver
+  amount: 20
+strikes:
+- key: jaws
+  attackModifier: 39
+  effectTraits:
+  - unholy
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 19
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+  riders:
+  - eremite-exquisite-pain
+- key: claw
+  attackModifier: 39
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 19
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - magical
+  riders:
+  - eremite-exquisite-pain
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: augur-painsight
+- kind: feature
+  value: eremite-ignore-pain
+- kind: feature
+  value: eremite-paralytic-perfection
+- kind: action
+  value: eremite-evisceration
+- kind: action
+  value: eremite-exquisite-pain
+- kind: action
+  value: eremite-focus-gaze
+- kind: action
+  value: eremite-graft-flesh
+- kind: feature
+  value: eremite-shadow-traveler
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 42
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blessed-boundary
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 9
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 9
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: seize-soul
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-seal
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: warp-mind
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 9
+    uses: constant
+presentation:
+  name: Eremite
+  slug: eremite
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    **Perception** truesight
+
+    **HP** regeneration 25 (deactivated by holy or silver)
+
+    **Divine Innate Spells** *interplanar teleport* (to {{slot:shadowPlane}} or the Universe only)

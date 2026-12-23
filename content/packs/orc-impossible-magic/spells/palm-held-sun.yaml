@@ -1,0 +1,34 @@
+# Impossible Magic p. 156. Carried for spell lists, builds, and its stat-block text: the cast reports `palm-held-sun` to
+# the host, which runs the spell. Plane slot `vitality-plane` stands for a name the printed text gives (eng/setting-
+# terms.yaml).
+id: palm-held-sun
+rank: 2
+traditions:
+- divine
+traits:
+- aura
+- concentrate
+- light
+- manipulate
+- vitality
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: palm-held-sun
+presentation:
+  name: Palm-Held Sun
+  slug: palm-held-sun
+  slots:
+    vitalityPlane:
+      id: vitality-plane
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You open a rift into {{slot:vitalityPlane}}, igniting it into a miniature star that blazes with mighty light. You shed bright light in a 30-foot emanation (and dim light to the next 30 feet). When you Cast or Sustain the spell, each creature with void healing in the aura takes 1 vitality damage, and any creature in the aura with a particular vulnerability to sunlight becomes slowed 1 for 1 round unless it succeeds at a Fortitude save. After a creature in the aura loses HP due to fire damage from any source, it takes 1 vitality damage.

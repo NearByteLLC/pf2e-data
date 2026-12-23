@@ -1,0 +1,68 @@
+# generated
+# Monster Core 2 p. 227. Printed statistics; what no member carries is in the description as the printed line.
+id: platecarpus
+level: 3
+size: large
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 9
+  armorClass: 19
+  fortitude: 10
+  reflex: 11
+  will: 7
+  athletics: 9
+  stealth: 11
+speedFeet: 5
+speeds:
+  swim: 35
+maximumHitPoints: 46
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 12
+  damageType: piercing
+  damageModifier: 5
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: platecarpus-deep-breath
+- kind: action
+  value: platecarpus-aquatic-drag
+- kind: action
+  value: platecarpus-strafing-chomp
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 6
+        flat: 2
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Platecarpus
+  slug: platecarpus
+  description: |-
+    **Swallow Whole** [one-action] Medium, 1d6+2 bludgeoning, Rupture 10

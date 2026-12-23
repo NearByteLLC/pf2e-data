@@ -1,0 +1,116 @@
+# generated
+# Monster Core 2 p. 193. Printed statistics; what no member carries is in the description as the printed line.
+id: hound-of-sharp-angles
+level: 7
+traits:
+- rare
+- aberration
+- time
+attributes:
+  strength: 4
+  dexterity: 6
+  constitution: 2
+  intelligence: 6
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 17
+  armorClass: 25
+  fortitude: 13
+  reflex: 17
+  will: 15
+  acrobatics: 17
+  athletics: 15
+  occultism: 17
+  stealth: 17
+  survival: 13
+speedFeet: 30
+speeds:
+  fly: 30
+maximumHitPoints: 90
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+immunities:
+- condition: controlled
+- effectTrait: emotion
+resistances:
+- type: mental
+  value: 10
+- type: bludgeoning
+  value: 10
+- type: piercing
+  value: 10
+- type: slashing
+  value: 10
+- type: poison
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 7
+- key: claw
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: hound-of-sharp-angles-otherworldly-mind
+- kind: feature
+  value: hound-of-sharp-angles-ripping-gaze
+- kind: feature
+  value: hound-of-sharp-angles-vulnerable-to-curved-space
+- kind: action
+  value: hound-of-sharp-angles-angled-entry
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 21
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: pinpoint
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-tether
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+presentation:
+  name: Hound of {{slot:angledRealm}}
+  slug: hound-of-sharp-angles
+  slots:
+    angledRealm:
+      id: angled-realm
+  description: |-
+    **Skills** Survival +13 (+17 to Track)
+
+    **Occult Innate Spells** *invisibility* (self only)

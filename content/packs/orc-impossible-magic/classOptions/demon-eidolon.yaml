@@ -1,0 +1,54 @@
+# Impossible Magic p. 73. Sets the summoner’s tradition to divine and trains the eidolon’s skills. The introductory
+# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text,
+# and the language the summoner learns. Plane slot `demon-plane` stands for a name the printed text gives (eng/setting-
+# terms.yaml).
+id: demon-eidolon
+grants:
+- kind: proficiency
+  value: religion
+- kind: proficiency
+  value: intimidation
+class: summoner
+choice: eidolon
+spellcasting:
+  tradition: divine
+presentation:
+  name: Demon Eidolon
+  slug: demon-eidolon
+  slots:
+    demonPlane:
+      id: demon-plane
+  description: |-
+    **Tradition** divine
+
+    **Traits** demon, eidolon, fiend, unholy
+
+    **Home Plane** {{slot:demonPlane}}
+
+    **Size** Medium or Small
+
+    **Suggested Attacks** claw (slashing), horn (piercing), jaws (piercing), tail (bludgeoning), tentacle (bludgeoning), wing (bludgeoning)
+
+    **Eidolon Attributes** *Con* +3, *Int* +0, *Wis* –1, *Cha* +1
+
+    **Skills** Intimidation, Religion
+
+    **Senses** darkvision
+
+    **Language** Chthonian
+
+    **Speed** 25 feet
+
+    **Initial (1st)—Demonic Strikes** Your eidolon’s attacks are corrupted by {{slot:demonPlane}} and imbued with pure malice and shifting chaos. Your eidolon’s unarmed Strikes gain the unholy trait and deal an additional 1 spirit damage to holy creatures and creatures with weakness to unholy. Additionally, choose one of your eidolon’s unarmed attacks that deals physical damage; it gains your choice of versatile B, versatile P, or versatile S.
+
+    **Symbiosis (7th)—Visions of Sin** [two-actions] (divine, eidolon, emotion, mental) **Frequency** once per 10 minutes; **Effect** Your eidolon summons images of their sin into the mind of a target creature within 30 feet, tormenting and confusing the target. The target must attempt a Will save against your spell DC with the following effects. The effects last until the end of your next turn, but your eidolon can Sustain the effects to a maximum duration of 1 minute. If the target is unholy, it takes a –2 circumstance penalty to its save. Regardless of whether it succeeds, the target becomes temporarily immune for 1 day.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target can’t use reactions.
+
+    **Failure** The target is slowed 1 and can’t use reactions.
+
+    **Critical Failure** As failure, and the target is also confused for 1 round. The confusion can’t be extended, but the other effects can.
+
+    **Transcendence (17th)—Blasphemous Decree** Your demon utters indescribable words writhing with their associated sin. They can cast *divine decree* once per day as a 9th-rank spell. You are unaffected by this decree. At 19th level, this becomes a 10th-rank *divine decree* instead.

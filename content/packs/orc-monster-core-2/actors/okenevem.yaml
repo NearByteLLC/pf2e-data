@@ -1,0 +1,157 @@
+# generated
+# Monster Core 2 p. 38. Printed statistics; what no member carries is in the description as the printed line.
+id: okenevem
+level: 15
+size: large
+traits:
+- archon
+- celestial
+- holy
+attributes:
+  strength: 4
+  dexterity: 6
+  constitution: 5
+  intelligence: 6
+  wisdom: 8
+  charisma: 7
+statistics:
+  perception: 29
+  armorClass: 35
+  fortitude: 25
+  reflex: 26
+  will: 31
+  diplomacy: 28
+  medicine: 28
+  nature: 28
+  religion: 31
+  society: 27
+  lore:
+  - settingSlot: archon-plane
+    value: 33
+speedFeet: 25
+speeds:
+  fly: 30
+maximumHitPoints: 250
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: utopian
+immunities:
+- effectTrait: fear
+weaknesses:
+- trait: unholy
+  value: 10
+strikes:
+- key: humbling-touch
+  attackModifier: 29
+  effectTraits:
+  - divine
+  - holy
+  - mental
+  - spirit
+  damageCategory: nonlethal
+  damage:
+    count: 4
+    sides: 8
+  damageType: mental
+  damageModifier: 0
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 4
+      sides: 6
+  traits:
+  - finesse
+  riders:
+  - okenevem-humble-bow
+- key: humbling-word
+  attackModifier: 27
+  effectTraits:
+  - auditory
+  - divine
+  - holy
+  - mental
+  - spirit
+  rangeIncrementFeet: 60
+  damageCategory: nonlethal
+  damage:
+    count: 4
+    sides: 8
+  damageType: mental
+  damageModifier: 0
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 4
+      sides: 6
+  riders:
+  - okenevem-humble-bow
+grants:
+- kind: feature
+  value: okenevem-divine-defenders
+- kind: action
+  value: okenevem-archons-protection
+- kind: action
+  value: okenevem-humble-bow
+- kind: action
+  value: okenevem-sublime-vision
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 36
+  attack: 28
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: spiritual-guardian
+    rank: 7
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Okenevem
+  slug: okenevem
+  description: |-
+    **Languages** *truespeech*

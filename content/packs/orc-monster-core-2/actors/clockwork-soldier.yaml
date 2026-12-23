@@ -1,0 +1,116 @@
+# generated
+# Monster Core 2 p. 71. Printed statistics; what no member carries is in the description as the printed line.
+id: clockwork-soldier
+level: 6
+traits:
+- uncommon
+- clockwork
+- construct
+- mindless
+living: false
+attributes:
+  strength: 6
+  dexterity: 2
+  constitution: 4
+  intelligence: -5
+  wisdom: 4
+  charisma: -5
+statistics:
+  perception: 16
+  armorClass: 24
+  fortitude: 16
+  reflex: 14
+  will: 12
+  athletics: 15
+speedFeet: 25
+maximumHitPoints: 80
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 5
+  except:
+  - adamantine
+  - orichalcum
+- type: piercing
+  value: 5
+  except:
+  - adamantine
+  - orichalcum
+- type: slashing
+  value: 5
+  except:
+  - adamantine
+  - orichalcum
+weaknesses:
+- type: electricity
+  value: 5
+materialWeaknesses:
+- material: orichalcum
+  amount: 5
+strikes:
+- key: halberd
+  attackModifier: 17
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+  - versatile:
+    - slashing
+- key: fist
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: clockwork-soldier-wind-up
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: clockwork-soldier-activate-defenses
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Clockwork Soldier
+  slug: clockwork-soldier
+  description: |-
+    **Skills** Athletics +15 (+17 to Disarm or Grapple)
+
+    **Saves** +2 vs. Disarm
+
+    **Items** +1 halberd

@@ -1,0 +1,57 @@
+# Impossible Magic p. 198. A rank-2 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the price, 10 gp for each level of the
+# highest-level object, which the host supplies; the touch range; the targets, up to 15 Bulk of objects; the painting
+# and how its objects are taken out.
+id: still-life-storage
+rank: 2
+traits:
+- uncommon
+- extradimensional
+castTimeMinutes: 60
+cost:
+  kind: material
+  amount: host
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: trained
+  skills:
+  - occultism
+secondaryCasters: 0
+dc:
+  byCastRank: veryHard
+duration:
+  kind: unlimited
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Still Life Storage
+  slug: still-life-storage
+  description: |-
+    **Cast** 1 hour; **Cost** a primed canvas and paints worth the highest target’s level × 10 gp
+
+    **Primary Check** Occultism (trained)
+
+    **Range** touch; **Targets** up to 15 Bulk of non-magical objects that can fit in a 20-foot cube
+
+    **Duration** unlimited
+
+    As you paint, you transform objects into a still life painting. The items disappear from the world around you as the canvas fills. You can reach into this painting and retrieve objects stored within it with an Interact action, though you cannot return objects that are removed or add additional objects to the scene. Other creatures can retrieve objects as well, though it requires a successful Crafting, Occultism or Perception check against the higher of your class DC or spell DC to Identify the *still life storage*. If a creature is already aware of the properties of the *still life storage*, they can Interact to take objects.
+
+    **Critical Success** You create the still life scene as described, and you can designate up to 3 Bulk of objects that only you can Interact with.
+
+    **Success** You create the still life scene as described.
+
+    **Failure** You fail to capture the objects within the canvas. They are otherwise unchanged by the attempt.
+
+    **Critical Failure** The still life twists the objects you store in it, altering their appearance and inflicting each wish the broken condition.
+
+    **Heightened (3rd)** You can target magical objects with a level that does not exceed twice the *still life storage*’s rank.

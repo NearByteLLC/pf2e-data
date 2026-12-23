@@ -1,0 +1,27 @@
+# Impossible Magic p. 139. Carried for spell lists, builds, and its stat-block text: the cast reports `flame-wisp` to
+# the host, which runs the spell.
+id: flame-wisp
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- fire
+- manipulate
+cast:
+  variants:
+  - actions: 2
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: flame-wisp
+presentation:
+  name: Flame Wisp
+  slug: flame-wisp
+  description: |-
+    Three faintly glowing wisps of fire float around your head, dancing along to your movements. After you deal damage to a creature with a Strike, one of the wisps goes hurtling toward that creature, destroying the wisp and dealing 1d4 fire damage. If you Cast a Spell with the fire trait while you have fewer than three wisps, a new wisp appears.
+
+    **Heightened (+2)** The damage increases by 1d4.

@@ -1,0 +1,189 @@
+# generated
+# Monster Core 2 p. 82. Printed statistics; what no member carries is in the description as the printed line.
+id: phasmadaemon
+level: 17
+size: large
+traits:
+- daemon
+- fiend
+- unholy
+attributes:
+  strength: 8
+  dexterity: 8
+  constitution: 6
+  intelligence: 3
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 29
+  armorClass: 39
+  fortitude: 31
+  reflex: 26
+  will: 31
+  acrobatics: 31
+  athletics: 30
+  deception: 31
+  intimidation: 33
+  religion: 29
+speedFeet: 25
+speeds:
+  fly: 35
+maximumHitPoints: 340
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+immunities:
+- effectTrait: death
+- effectTrait: fear
+weaknesses:
+- trait: holy
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 33
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 19
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 33
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 19
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: rend
+grants:
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 60
+    dc: 35
+- kind: feature
+  value: phasmadaemon-unending-terror
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 10
+        flat: 9
+    dc: 35
+- kind: action
+  value: phasmadaemon-consume-fear
+- kind: feature
+  value: phasmadaemon-inescapable-form
+- kind: action
+  value: rend
+  parameters:
+    damage:
+    - damageType: slashing
+      damage:
+        count: 3
+        sides: 8
+        flat: 19
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 38
+  attack: 30
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: duplicate-foe
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmagoria
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mask-of-terror
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 6
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 5
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: nightmare
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 9
+    uses: constant
+presentation:
+  name: Phasmadaemon
+  slug: phasmadaemon
+  description: |-
+    **Perception** truesight
+
+    **Frightful Presence** 60 feet, DC 35
+
+    **Constrict** [one-action] 3d10+9 bludgeoning, DC 35
+
+    **Rend** [one-action] claw

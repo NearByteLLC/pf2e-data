@@ -1,0 +1,100 @@
+# generated
+# Monster Core 2 p. 195. Printed statistics; what no member carries is in the description as the printed line.
+id: dvorovoi
+level: 3
+size: small
+traits:
+- fey
+attributes:
+  strength: 3
+  dexterity: 2
+  constitution: 1
+  intelligence: -1
+  wisdom: 0
+  charisma: 1
+statistics:
+  perception: 12
+  armorClass: 18
+  fortitude: 10
+  reflex: 9
+  will: 7
+  crafting: 8
+  nature: 9
+  stealth: 9
+  lore:
+  - subject: Household
+    value: 11
+speedFeet: 30
+maximumHitPoints: 44
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: pitchfork
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+grants:
+- kind: feature
+  value: dvorovoi-master-of-the-yard
+- kind: feature
+  value: domovoi-shy
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 20
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: entangling-flora
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mending
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Dvorovoi
+  slug: dvorovoi
+  description: |-
+    **Perception** tremorsense (imprecise) within their entire bound yard
+
+    **Items** pitchfork
+
+    **Primal Innate Spells** *charm* (animals only); *command* (animals only)

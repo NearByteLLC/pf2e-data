@@ -1,0 +1,92 @@
+# generated
+# Monster Core 2 p. 33. Printed statistics; what no member carries is in the description as the printed line.
+id: animated-trebuchet
+level: 13
+size: gargantuan
+traits:
+- construct
+- mindless
+living: false
+attributes:
+  strength: 9
+  dexterity: 2
+  constitution: 8
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 21
+  armorClass: 36
+  fortitude: 29
+  reflex: 19
+  will: 17
+  athletics: 24
+  hardness: 14
+speedFeet: 20
+maximumHitPoints: 200
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- mental
+- effectTrait: mental
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- spirit
+- condition: unconscious
+- vitality
+- void
+strikes:
+- key: arm
+  attackModifier: 27
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: rock
+  attackModifier: 27
+  rangeIncrementFeet: 120
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - brutal
+  - magical
+grants:
+- kind: feature
+  value: animated-trebuchet-construct-armor
+- kind: action
+  value: animated-trebuchet-launch
+- kind: action
+  value: trample
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Animated Trebuchet
+  slug: animated-trebuchet
+  description: |-
+    **AC** 32 when broken
+
+    **Trample** [three-actions] Large or smaller, arm, DC 33

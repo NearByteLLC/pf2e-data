@@ -1,0 +1,119 @@
+# generated
+# Monster Core 2 p. 10. Printed statistics; what no member carries is in the description as the printed line.
+id: theletos
+level: 7
+traits:
+- aeon
+- monitor
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 3
+  intelligence: 3
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 18
+  armorClass: 25
+  fortitude: 16
+  reflex: 13
+  will: 18
+  arcana: 16
+  intimidation: 16
+  religion: 18
+  stealth: 15
+speedFeet: 25
+speeds:
+  fly: 25
+maximumHitPoints: 125
+senses:
+- kind: darkvision
+  acuity: precise
+weaknesses:
+- type: spirit
+  value: 5
+strikes:
+- key: fist
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - magical
+- key: tentacle
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+  - magical
+  riders:
+  - theletos-fate-drain
+grants:
+- kind: feature
+  value: theletos-envisioning
+- kind: action
+  value: theletos-fate-drain
+- kind: action
+  value: theletos-wrath-of-fate
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 25
+  attack: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: outcasts-curse
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: stupefy
+    rank: 4
+    uses: 1
+presentation:
+  name: Theletos
+  slug: theletos
+  description: |-
+    **Languages** envisioning
+
+    **Rituals** DC 25; geas

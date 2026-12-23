@@ -1,0 +1,102 @@
+# generated
+# Monster Core 2 p. 141. Printed statistics; what no member carries is in the description as the printed line.
+id: dweomercat
+level: 7
+traits:
+- uncommon
+- beast
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 3
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 15
+  armorClass: 25
+  fortitude: 12
+  reflex: 17
+  will: 17
+  acrobatics: 17
+  arcana: 16
+  nature: 15
+  stealth: 17
+  survival: 15
+speedFeet: 35
+maximumHitPoints: 100
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+strikes:
+- key: jaws
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 7
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - magical
+grants:
+- kind: action
+  value: dweomercat-alter-dweomer
+- kind: action
+  value: dweomercat-dweomer-leap
+- kind: action
+  value: dweomercat-pounce
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 25
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: dispelling-globe
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 3
+presentation:
+  name: Dweomercat
+  slug: dweomercat
+  description: |-
+    **Perception** detect magic
+
+    **Arcane Innate Spells** *detect magic* (Constant, 4)

@@ -1,0 +1,66 @@
+# generated
+# Monster Core 2 p. 209. Printed statistics; what no member carries is in the description as the printed line.
+id: kelpie
+level: 4
+size: large
+traits:
+- amphibious
+- fey
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 3
+  intelligence: -1
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 11
+  armorClass: 21
+  fortitude: 11
+  reflex: 12
+  will: 14
+  athletics: 11
+  deception: 14
+  stealth: 10
+speedFeet: 35
+speeds:
+  swim: 35
+maximumHitPoints: 60
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: water-elemental-language
+resistances:
+- type: fire
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: jaws
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: action
+  value: kelpie-captivating-lure
+- kind: action
+  value: kelpie-change-shape
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Kelpie
+  slug: kelpie

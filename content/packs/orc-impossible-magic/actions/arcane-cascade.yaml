@@ -1,0 +1,78 @@
+# Impossible Magic p. 12. A lasting stance. Melee Strikes deal 1 extra force damage, 2 with weapon specialization and 3
+# with greater weapon specialization, as a separate component; the laughing shadow’s +5-foot status bonus to Speeds is
+# declared here. Not declared: the resistance to damage from spells (the engine keys a resistance by damage type), the
+# arcane trait of the Strikes, the change of the extra damage to a damage type of the spell just cast, and what each
+# other hybrid study adds to the stance.
+id: arcane-cascade
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- magus
+- stance
+target:
+  kind: self
+  count: 1
+duration:
+  kind: encounter
+exclusiveGroup: stance
+upkeep:
+- kind: not
+  requirement:
+    kind: condition
+    condition: unconscious
+effects:
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: force
+  where:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: not
+      requirement:
+        kind: feat
+        feat: magus-weapon-specialization
+- kind: grantStrikeDamage
+  flat: 2
+  damageType: force
+  where:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: feat
+      feat: magus-weapon-specialization
+    - kind: not
+      requirement:
+        kind: feat
+        feat: magus-greater-weapon-specialization
+- kind: grantStrikeDamage
+  flat: 3
+  damageType: force
+  where:
+    kind: all
+    requirements:
+    - kind: strikeMode
+      is: melee
+    - kind: feat
+      feat: magus-greater-weapon-specialization
+- kind: when
+  when:
+    kind: feat
+    feat: laughing-shadow
+  effects:
+  - kind: modify
+    fact: speed
+    key: all
+    type: status
+    value: 5
+presentation:
+  name: Arcane Cascade
+  slug: arcane-cascade
+  description: |-
+    You cycle arcane power through your body and weapon using specialized forms, breathing, or footwork. While you’re in the stance, your melee Strikes gain the arcane trait (making them magical) and deal 1 extra force damage, and you gain resistance 1 to damage from spells. If you have the weapon specialization class feature, the damage and resistance increase to 2, and if you have greater weapon specialization, they increase to 3.
+
+    If you Cast a Spell and then enter Arcane Cascade on the same turn, you can change the damage from the stance to any one damage type that spell could deal instead of force.

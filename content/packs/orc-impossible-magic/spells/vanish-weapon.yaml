@@ -1,0 +1,49 @@
+# Impossible Magic p. 170. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-
+# block text: the cast reports `vanish-weapon` to the host, which runs the spell. Not declared: that the Strike is with
+# a weapon, and the triggering creature as the target: the caster names the target.
+id: vanish-weapon
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- attack
+- concentrate
+- extradimensional
+- manipulate
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: attack
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventDegree
+        in:
+        - success
+        - failure
+      - kind: eventTarget
+        is: self
+      - kind: eventAttack
+        mode: melee
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: vanish-weapon
+presentation:
+  name: Vanish Weapon
+  slug: vanish-weapon
+  description: |-
+    **Targets** The triggering creature
+
+    **Trigger** A creature succeeds at (but not critically succeeds at) or fails a melee Strike with a weapon targeting you.
+
+    You create a small extradimensional space that you can use to snag weapons. You attempt to Disarm the triggering creature using a melee spell attack roll instead of an Athletics check. You don’t need a hand free for this attempt. If you successfully knock the weapon from the triggering creature’s grasp, it disappears into your extradimensional space. You can Interact to draw the weapon as if you were wearing it; if you do so, the spell ends. If the weapon is still in the extradimensional space when the spell ends, it falls to the ground at your feet. You can Dismiss this spell.
+
+    This reaction doesn’t prevent damage from a successful Strike.

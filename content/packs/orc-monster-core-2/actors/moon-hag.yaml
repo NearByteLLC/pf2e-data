@@ -1,0 +1,114 @@
+# generated
+# Monster Core 2 p. 189. Printed statistics; what no member carries is in the description as the printed line.
+id: moon-hag
+level: 10
+traits:
+- uncommon
+- hag
+- humanoid
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 3
+  intelligence: 5
+  wisdom: 6
+  charisma: 3
+statistics:
+  perception: 22
+  armorClass: 28
+  fortitude: 17
+  reflex: 19
+  will: 22
+  deception: 19
+  intimidation: 17
+  occultism: 21
+  religion: 22
+speedFeet: 25
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+immunities:
+- condition: confused
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: claw
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 12
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: rend
+grants:
+- kind: feature
+  value: coven
+- kind: action
+  value: ferocity
+- kind: feature
+  value: moon-hag-moonlights-kiss
+- kind: action
+  value: moon-hag-change-shape
+- kind: action
+  value: moon-hag-dreadful-prediction
+- kind: action
+  value: rend
+  parameters:
+    damage:
+    - damageType: slashing
+      damage:
+        count: 2
+        sides: 12
+        flat: 10
+- kind: action
+  value: moon-hag-ride-the-moonbeams
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 29
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: confusion
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: 1
+presentation:
+  name: Moon Hag
+  slug: moon-hag
+  description: |-
+    **Coven** A moon hag adds *interplanar teleport*, *scrying*, and *spirit blast* to their coven’s spells.
+
+    **Rend** [one-action] claw

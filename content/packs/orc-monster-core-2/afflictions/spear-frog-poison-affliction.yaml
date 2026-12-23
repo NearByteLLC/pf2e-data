@@ -1,0 +1,39 @@
+# Monster Core 2 p. 158. Spear Frog Poison: its saving throw, DC, maximum duration, and stages, with the damage and condition each applies.
+id: spear-frog-poison-affliction
+level: 1
+traits:
+- injury
+- poison
+save: fortitude
+dc: 15
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 4
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Spear Frog Poison
+  slug: spear-frog-poison-affliction

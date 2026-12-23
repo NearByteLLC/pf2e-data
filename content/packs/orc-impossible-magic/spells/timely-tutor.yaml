@@ -1,0 +1,31 @@
+# Impossible Magic p. 167. Carried for spell lists, builds, and its stat-block text: the cast reports `timely-tutor` to
+# the host, which runs the spell. Plane slot `psychic-library` stands for a name the printed text gives (eng/setting-
+# terms.yaml).
+id: timely-tutor
+rank: 2
+traditions:
+- arcane
+- occult
+traits:
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: timely-tutor
+presentation:
+  name: Timely Tutor
+  slug: timely-tutor
+  slots:
+    psychicLibrary:
+      id: psychic-library
+  description: |-
+    **Range** touch; **Targets** your eidolon or familiar; **Duration** sustained up to 1 minute
+
+    You serve as an astral connection between your eidolon or familiar and {{slot:psychicLibrary}}—a demiplane consisting of a comprehensive psychic library. If you Cast this Spell on your familiar, your familiar adds your spellcasting attribute modifier on checks to Recall Knowledge with the Lore skill of your choice, much like they do for Acrobatics and Stealth. Your familiar must have the speech familiar ability in order to share any information they learn with you. If you Cast this Spell on your eidolon, they instead become trained in the Lore skill of your choice.
+
+    If you lose physical contact with the target, their connection to {{slot:psychicLibrary}} is severed, and the spell immediately ends.

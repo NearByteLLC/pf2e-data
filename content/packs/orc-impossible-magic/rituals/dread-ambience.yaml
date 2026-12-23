@@ -1,0 +1,92 @@
+# Impossible Magic p. 191. A rank-5 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the area, 1 square mile; the atmosphere and
+# its effects.
+id: dread-ambience
+rank: 5
+traits:
+- uncommon
+- consecration
+- emotion
+- fear
+- mental
+castTimeMinutes: 2880
+cost:
+  kind: material
+  amount: 80
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: expert
+  skills:
+  - arcana
+  - occultism
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - deception
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+duration:
+  kind: days
+  amount: 365
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+heightening:
+- rank: 7
+  cost:
+    kind: material
+    amount: 750
+    currency: gp
+    consumed: true
+- rank: 7
+  duration:
+    kind: days
+    amount: 3650
+- rank: 9
+  cost:
+    kind: material
+    amount: 5000
+    currency: gp
+    consumed: true
+- rank: 9
+  duration:
+    kind: unlimited
+presentation:
+  name: Dread Ambience
+  slug: dread-ambience
+  description: |-
+    **Cast** 2 days; **Cost** candles, specialty salts, and rare herbs worth 80 gp total; **Secondary Casters** 1
+
+    **Primary Check** Arcana or Occultism (expert); **Secondary Checks** Deception
+
+    **Area** 1 square mile
+
+    **Duration** 1 year
+
+    In some places, it feels as if the very land doesn’t want you there. Hostile creatures skitter about in the underbrush. Tendrils of mist try to lead you astray. Even the scent of the place is unwelcoming. Sometimes, this eerie atmosphere is a natural occurrence. Other times, it’s the result of the *dread ambience* ritual.
+
+    To create this unwelcoming, intimidating aura, you must prepare the area with salts and herbs, traveling the entire edge of the area throughout the casting.
+
+    After you complete your ritual, anyone who enters the area receives a status penalty to saving throws against fear effects within the *dread ambience*.
+
+    **Critical Success** The sense of dread is particularly powerful. Every creature in an area takes a –2 status penalty to saving throws against fear effects.
+
+    **Success** The ritual succeeds. Every creature in the area takes a –1 status penalty to saving throws against fear effects.
+
+    **Failure** The ritual fails.
+
+    **Critical Failure** The ritual fails, and the casters take a –1 status penalty to all Will saves for the next week.
+
+    **Heightened (7th)** The ritual costs 750 gp and remains in place for 10 years.
+
+    **Heightened (9th)** The ritual costs 5,000 gp and remains in place for an unlimited duration.

@@ -1,0 +1,157 @@
+# generated
+# Monster Core 2 p. 311. Printed statistics; what no member carries is in the description as the printed line.
+id: skittering-slayer
+level: 8
+traits:
+- uncommon
+- aberration
+- swarm
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 6
+  intelligence: 0
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 17
+  armorClass: 26
+  fortitude: 18
+  reflex: 16
+  will: 13
+  acrobatics: 16
+  athletics: 17
+  intimidation: 15
+  stealth: 16
+speedFeet: 30
+maximumHitPoints: 130
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: chain-mail
+  definition:
+    packId: orc-player-core
+    id: chain-mail
+  placement:
+    kind: worn
+- key: light-hammer
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+- key: light-hammer-2
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+- key: light-hammer-3
+  definition:
+    packId: orc-player-core
+    id: light-hammer
+  placement:
+    kind: stowed
+immunities:
+- precision
+resistances:
+- type: bludgeoning
+  value: 5
+- type: piercing
+  value: 5
+- type: slashing
+  value: 5
+- type: poison
+  value: 5
+weaknesses:
+- category: area
+  value: 10
+- category: splash
+  value: 10
+strikes:
+- key: flail
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - disarm
+  - sweep
+  - trip
+  riders:
+  - skittering-slayer-clinging-remnants
+- key: light-hammer
+  attackModifier: 19
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  riders:
+  - skittering-slayer-clinging-remnants
+- key: fist
+  attackModifier: 19
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  riders:
+  - skittering-slayer-clinging-remnants
+- key: light-hammer-ranged
+  attackModifier: 19
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - thrown
+  riders:
+  - skittering-slayer-clinging-remnants
+grants:
+- kind: feature
+  value: skittering-slayer-agitated-by-light
+- kind: feature
+  value: skittering-slayer-discorporate
+- kind: action
+  value: skittering-slayer-scatter
+- kind: action
+  value: skittering-slayer-clinging-remnants
+- kind: action
+  value: skittering-slayer-draw-bugs
+- kind: action
+  value: skittering-slayer-squirming-embrace
+- kind: action
+  value: skittering-slayer-swarm-shape
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: swarm-mind
+presentation:
+  name: Skittering Slayer
+  slug: skittering-slayer
+  description: |-
+    **Items** +1 striking flail

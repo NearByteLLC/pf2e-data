@@ -1,0 +1,94 @@
+# generated
+# Monster Core 2 p. 190. Printed statistics; what no member carries is in the description as the printed line.
+id: hellcat
+level: 7
+size: large
+traits:
+- beast
+- fiend
+- unholy
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 4
+  intelligence: 0
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 15
+  reflex: 17
+  will: 12
+  acrobatics: 17
+  athletics: 17
+  intimidation: 14
+  stealth: 17
+  survival: 14
+speedFeet: 35
+maximumHitPoints: 110
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+speaks: false
+resistances:
+- type: fire
+  value: 10
+- type: bludgeoning
+  value: 5
+  except:
+  - silver
+- type: piercing
+  value: 5
+  except:
+  - silver
+- type: slashing
+  value: 5
+  except:
+  - silver
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: jaws
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 8
+- key: claw
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 8
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: hellcat-fiendish-telepathy
+- kind: feature
+  value: hellcat-elusive-terror
+- kind: feature
+  value: hellcat-fearful-attack
+- kind: action
+  value: hellcat-hell-pack-mindlink
+- kind: action
+  value: hellcat-menacing-growl
+- kind: action
+  value: hellcat-pounce
+- kind: feature
+  value: saves-vs-magic-status-1
+presentation:
+  name: Hellcat
+  slug: hellcat
+  description: |-
+    **Languages** fiendish telepathy 100 feet

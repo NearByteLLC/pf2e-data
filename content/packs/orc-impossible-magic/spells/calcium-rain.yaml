@@ -1,0 +1,31 @@
+# Impossible Magic p. 127. Carried for spell lists, builds, and its stat-block text: the cast reports `calcium-rain` to
+# the host, which runs the spell.
+id: calcium-rain
+rank: 5
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 30
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: reportInformation
+  topic: calcium-rain
+presentation:
+  name: Calcium Rain
+  slug: calcium-rain
+  description: |-
+    You conjure a horrific cloud of tiny dancing bone shards that collapses like a torrent of rain upon those unfortunate enough to be nearby. Creatures in the area take 10d4 piercing damage and 5 persistent bleed damage (basic Reflex save).
+
+    **Heightened (+1)** The piercing damage increases by 2d4, and the persistent bleed damage increases by 1.

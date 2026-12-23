@@ -1,0 +1,155 @@
+# generated
+# Monster Core 2 p. 50. Printed statistics; what no member carries is in the description as the printed line.
+id: yamah
+level: 5
+traits:
+- azata
+- celestial
+- holy
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 9
+  reflex: 13
+  will: 13
+  acrobatics: 13
+  arcana: 10
+  deception: 12
+  diplomacy: 12
+  religion: 13
+  stealth: 13
+speedFeet: 25
+speeds:
+  fly: 70
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+startingItems:
+- key: starknife
+  definition:
+    packId: orc-player-core
+    id: starknife
+  placement:
+    kind: stowed
+weaknesses:
+- trait: unholy
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: starknife
+  attackModifier: 15
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - deadly: d6
+  - finesse
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+- key: starknife-ranged
+  attackModifier: 15
+  effectTraits:
+  - holy
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 8
+  traits:
+  - agile
+  - deadly: d6
+  - finesse
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: yamah-free-mind
+- kind: action
+  value: yamah-crystallized-attack
+- kind: feature
+  value: yamah-sneak-attack
+- kind: feature
+  value: yamah-starstrike
+- kind: action
+  value: yamah-steal-magic
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 21
+  attack: 14
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: holy-light
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 2
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sure-footing
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Yamah
+  slug: yamah
+  description: |-
+    **Perception** detect magic
+
+    **Languages** *truespeech*
+
+    **Items** forceful quartz bracelet with 3 gems (2 charged)
+
+    **Divine Innate Spells** *detect magic* (Constant, 5)

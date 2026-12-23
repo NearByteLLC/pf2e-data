@@ -1,0 +1,148 @@
+# generated
+# Monster Core 2 p. 52. Printed statistics; what no member carries is in the description as the printed line.
+id: zhuraita
+level: 15
+traits:
+- azata
+- celestial
+- holy
+attributes:
+  strength: 4
+  dexterity: 6
+  constitution: 5
+  intelligence: 7
+  wisdom: 7
+  charisma: 5
+statistics:
+  perception: 28
+  armorClass: 37
+  fortitude: 23
+  reflex: 26
+  will: 29
+  acrobatics: 25
+  arcana: 28
+  athletics: 25
+  nature: 28
+  occultism: 26
+  religion: 28
+  lore:
+  - subject: Academia
+    value: 30
+  - subject: Library
+    value: 30
+  - subject: Scribing
+    value: 28
+speedFeet: 40
+speeds:
+  fly: 80
+maximumHitPoints: 280
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: unholy
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: thesis
+  attackModifier: 27
+  effectTraits:
+  - holy
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - magical
+- key: looseleaf
+  attackModifier: 27
+  effectTraits:
+  - holy
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - magical
+grants:
+- kind: action
+  value: zhuraita-deconstruct
+- kind: action
+  value: zhuraita-revealing-hypothesis
+- kind: action
+  value: zhuraita-thesis-shield
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 36
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: clear-mind
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: hypercognition
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: 1
+presentation:
+  name: Zhuraita
+  slug: zhuraita
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*
+
+    **Ranged** [one-action] looseleaf +27 (holy, magical, range 60 feet), **Damage** 3d10+10 slashing

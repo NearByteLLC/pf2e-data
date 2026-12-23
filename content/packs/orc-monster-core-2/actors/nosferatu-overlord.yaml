@@ -1,0 +1,123 @@
+# generated
+# Monster Core 2 p. 341. Printed statistics; what no member carries is in the description as the printed line.
+id: nosferatu-overlord
+level: 15
+traits:
+- rare
+- undead
+- unholy
+- vampire
+living: false
+voidHealing: true
+attributes:
+  strength: 6
+  dexterity: 8
+  constitution: 4
+  intelligence: 8
+  wisdom: 6
+  charisma: 4
+statistics:
+  perception: 27
+  armorClass: 37
+  fortitude: 23
+  reflex: 27
+  will: 29
+  acrobatics: 29
+  arcana: 31
+  athletics: 27
+  deception: 25
+  intimidation: 27
+  stealth: 31
+speedFeet: 30
+speeds:
+  climb: 25
+maximumHitPoints: 215
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+resistances:
+- type: bludgeoning
+  value: 15
+- type: piercing
+  value: 15
+- type: slashing
+  value: 15
+fastHealing: 15
+strikes:
+- key: claw
+  attackModifier: 30
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - agile
+  - finesse
+  riders:
+  - nosferatu-overlord-plague-of-ancients
+- key: fangs
+  attackModifier: 30
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - finesse
+  riders:
+  - nosferatu-overlord-drink-blood
+grants:
+- kind: feature
+  value: nosferatu-overlord-air-of-sickness
+- kind: feature
+  value: nosferatu-overlord-nosferatu-vulnerabilities
+- kind: action
+  value: nosferatu-overlord-change-shape
+- kind: action
+  value: nosferatu-overlord-command-thrall
+- kind: action
+  value: nosferatu-overlord-dominate
+- kind: action
+  value: nosferatu-overlord-drink-blood
+- kind: action
+  value: nosferatu-overlord-paralytic-fear
+- kind: action
+  value: nosferatu-overlord-plague-of-ancients
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 36
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-haul
+    rank: 8
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: vampiric-exsanguination
+    rank: 8
+    uses: 2
+presentation:
+  name: Nosferatu Overlord
+  slug: nosferatu-overlord
+  description: |-
+    **Resistances** physical 15 (except magical wood)
+
+    **HP** plagued coffin restoration

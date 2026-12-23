@@ -1,0 +1,66 @@
+# generated
+# Monster Core 2 p. 25. Printed statistics; what no member carries is in the description as the printed line.
+id: amphisbaena
+level: 4
+traits:
+- animal
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 2
+  intelligence: -4
+  wisdom: 0
+  charisma: -4
+statistics:
+  perception: 11
+  armorClass: 20
+  fortitude: 11
+  reflex: 14
+  will: 8
+  acrobatics: 10
+  athletics: 13
+  stealth: 12
+speedFeet: 25
+speeds:
+  climb: 25
+  swim: 25
+maximumHitPoints: 70
+senses:
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+immunities:
+- condition: petrified
+strikes:
+- key: fangs
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 5
+  riders:
+  - amphisbaena-amphisbaena-venom
+- key: spit
+  attackModifier: 12
+  rangeIncrementFeet: 15
+  damage:
+    count: 1
+    sides: 6
+  damageType: poison
+  damageModifier: 0
+  riders:
+  - amphisbaena-amphisbaena-venom
+  - amphisbaena-blinding-spittle
+grants:
+- kind: action
+  value: amphisbaena-amphisbaena-venom
+- kind: action
+  value: amphisbaena-blinding-spittle
+- kind: action
+  value: amphisbaena-twin-bites
+- kind: feature
+  value: all-around-vision
+presentation:
+  name: Amphisbaena
+  slug: amphisbaena

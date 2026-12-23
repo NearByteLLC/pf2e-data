@@ -1,0 +1,74 @@
+# generated
+# Monster Core 2 p. 357. Printed statistics; what no member carries is in the description as the printed line.
+id: wyrwood-sneak
+level: 1
+size: small
+traits:
+- rare
+- construct
+- wyrwood
+living: false
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 0
+  intelligence: 2
+  wisdom: 1
+  charisma: 2
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 3
+  reflex: 9
+  will: 8
+  acrobatics: 7
+  arcana: 5
+  deception: 7
+  society: 5
+  stealth: 7
+speedFeet: 20
+maximumHitPoints: 15
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: buckler
+  definition:
+    packId: orc-player-core
+    id: buckler
+  placement:
+    kind: held
+    hands:
+    - 1
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+immunities:
+- bleed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 9
+  damageModifier: 0
+grants:
+- kind: feature
+  value: wyrwood-sneak-living-machine
+- kind: feature
+  value: wyrwood-sneak-no-breath
+- kind: feature
+  value: sneak-attack-1d6
+presentation:
+  name: Wyrwood Sneak
+  slug: wyrwood-sneak
+  description: |-
+    **Languages** one regional language
+
+    **AC** 17 with buckler raised

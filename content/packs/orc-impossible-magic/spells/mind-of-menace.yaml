@@ -1,0 +1,39 @@
+# Impossible Magic p. 153. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `mind-of-menace` to the host, which runs the spell.
+id: mind-of-menace
+rank: 3
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- contingency
+- emotion
+- fear
+- manipulate
+- mental
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+duration:
+  kind: hours
+  amount: 24
+effects:
+- kind: reportInformation
+  topic: mind-of-menace
+presentation:
+  name: Mind of Menace
+  slug: mind-of-menace
+  description: |-
+    This spell wards against those who attempt to subvert your mind and turns mental magic back on them, instilling them with fear and regret. When the spell is complete, you gain the Fight with Fear reaction; once you use the reaction, the spell ends.
+
+    **Fight with Fear** [reaction] (concentrate, emotion, fear, mental) **Trigger** A creature that you can see uses a mental effect against you; **Effect** The triggering creature must attempt a Will save, which has the following effects.
+
+    **Success** The creature is unaffected.
+
+    **Failure** The creature is frightened 2, and you gain a +2 status bonus to your saving throw or other defense against the triggering mental effect.
+
+    **Critical Failure** The creature is frightened 2, and you’re unaffected by the triggering mental effect.

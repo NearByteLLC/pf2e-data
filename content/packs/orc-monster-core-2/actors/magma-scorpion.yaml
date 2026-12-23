@@ -1,0 +1,103 @@
+# generated
+# Monster Core 2 p. 149. Printed statistics; what no member carries is in the description as the printed line.
+id: magma-scorpion
+level: 8
+size: large
+traits:
+- elemental
+- fire
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 5
+  intelligence: -4
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 18
+  armorClass: 27
+  fortitude: 19
+  reflex: 14
+  will: 16
+  athletics: 16
+speedFeet: 40
+speeds:
+  climb: 30
+maximumHitPoints: 155
+senses:
+- kind: darkvision
+  acuity: precise
+immunities:
+- bleed
+- fire
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 10
+strikes:
+- key: pincer
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: tail-sting
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  riders:
+  - magma-scorpion-magma-scorpion-venom
+- key: magma-spit
+  attackModifier: 17
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 40
+  damage:
+    count: 1
+    sides: 6
+  damageType: fire
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+grants:
+- kind: feature
+  value: magma-scorpion-smoke-vision
+- kind: action
+  value: magma-scorpion-magma-scorpion-venom
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Magma Scorpion
+  slug: magma-scorpion

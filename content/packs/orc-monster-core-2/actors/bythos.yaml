@@ -1,0 +1,128 @@
+# generated
+# Monster Core 2 p. 13. Printed statistics; what no member carries is in the description as the printed line.
+id: bythos
+level: 16
+size: large
+traits:
+- uncommon
+- aeon
+- monitor
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 5
+  intelligence: 7
+  wisdom: 8
+  charisma: 5
+statistics:
+  perception: 30
+  armorClass: 39
+  fortitude: 25
+  reflex: 26
+  will: 30
+  athletics: 32
+  arcana: 29
+  deception: 25
+  intimidation: 25
+  nature: 30
+  occultism: 29
+  religion: 30
+  stealth: 26
+speedFeet: 0
+speeds:
+  fly: 35
+maximumHitPoints: 245
+senses:
+- kind: darkvision
+  acuity: precise
+weaknesses:
+- type: spirit
+  value: 15
+regeneration:
+  amount: 15
+  deactivatedBy:
+  - spirit
+strikes:
+- key: fist
+  attackModifier: 32
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: theletos-envisioning
+- kind: feature
+  value: bythos-confusing-gaze
+- kind: action
+  value: bythos-temporal-reversion
+- kind: action
+  value: bythos-aging-strikes
+- kind: action
+  value: bythos-focused-gaze
+- kind: action
+  value: bythos-temporal-flurry
+- kind: action
+  value: bythos-temporal-strike
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 37
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: teleport
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-seal
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-tether
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: planar-tether
+    rank: 4
+    uses: atWill
+presentation:
+  name: Bythos
+  slug: bythos
+  description: |-
+    **Languages** envisioning

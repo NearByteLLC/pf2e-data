@@ -1,0 +1,63 @@
+# Impossible Magic p. 198. A rank-6 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the primary check’s proficiency, which the
+# book leaves as a placeholder; the light level, the concealment, and what the 8th rank adds. The name of the city is
+# dropped (Impossible Magic p. 198).
+id: shroud-of-the-provinces
+rank: 6
+traits:
+- uncommon
+castTimeMinutes: 1440
+primaryCaster:
+  proficiency: untrained
+  skills:
+  - nature
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - nature
+  - society
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 5280
+duration:
+  kind: days
+  amount: 7
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Shroud of the Provinces
+  slug: shroud-of-the-provinces
+  description: |-
+    **Cast** 1 day; **Secondary Casters** 1
+
+    **Primary Check** Nature (proficiency); **Secondary Checks** Nature or Society
+
+    **Area** 1-mile emanation
+
+    **Duration** 1 week
+
+    By gathering dewdrops collected on a foggy morning, you can distill the essence of that fog and release it over a settlement. While this is generally used to protect a settlement from the attention of nearby battles, raiders targeting a port city once used it to disorient the town before their attack. While the shroud hangs, a fine mist coats that area. It dampens uncovered surfaces and pools into thick drops of condensation.
+
+    The shroud shades the settlement. The light level is one level darker than normal (bright light becomes dim light, and dim light becomes darkness). Creatures within the shroud are concealed from those outside. Within the shroud, sound does not travel farther than 30 feet, and creatures are concealed to all creatures further than 30 feet away.
+
+    **Critical Success** The foggy shroud emanates from you, and creatures within the area aren’t concealed from you.
+
+    **Success** The foggy shroud emanates from you.
+
+    **Failure** The foggy shroud fails to appear.
+
+    **Critical Failure** The shroud’s area is a 1-mile burst centered on you instead of an aura. The shadows lash out at creatures in the mist and seek to push them away. Everyone within the shroud feels the urge to leave it.
+
+    **Heightened (8th)** Additionally, creatures become invisible while they are inside the shroud to creatures outside of the shroud.

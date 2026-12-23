@@ -1,0 +1,42 @@
+# Impossible Magic p. 141. Carried for spell lists, builds, and its stat-block text: the cast reports `gleaming-pet` to
+# the host, which runs the spell.
+id: gleaming-pet
+rank: 3
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- light
+- manipulate
+- visual
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: gleaming-pet
+presentation:
+  name: Gleaming Pet
+  slug: gleaming-pet
+  description: |-
+    **Targets** your companion or eidolon
+
+    The target glows intensely with an otherworldly light, blinding any who approach. Any creature that begins its turn adjacent to the target must attempt a Fortitude save.
+
+    **Critical Success** The creature is unaffected and is immune for 10 minutes.
+
+    **Success** The creature is unaffected.
+
+    **Failure** The creature is dazzled for 1 round.
+
+    **Critical Failure** The creature is blinded for 1 round.

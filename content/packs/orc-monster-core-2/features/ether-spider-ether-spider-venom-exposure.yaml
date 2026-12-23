@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 154. Ether Spider: exposes a creature its Strike damages.
+id: ether-spider-ether-spider-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: ether-spider-ether-spider-venom
+effects:
+- kind: applyAffliction
+  affliction: ether-spider-ether-spider-venom-affliction
+  recipient: target
+presentation:
+  name: Ether Spider Venom
+  slug: ether-spider-ether-spider-venom-exposure

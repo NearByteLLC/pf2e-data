@@ -1,0 +1,78 @@
+# generated
+# Monster Core 2 p. 145. Printed statistics; what no member carries is in the description as the printed line.
+id: melody-on-the-wind
+level: 10
+size: huge
+traits:
+- air
+- elemental
+attributes:
+  strength: 4
+  dexterity: 6
+  constitution: 2
+  intelligence: 2
+  wisdom: 5
+  charisma: 6
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 16
+  reflex: 22
+  will: 19
+  acrobatics: 22
+  athletics: 19
+  performance: 22
+  stealth: 22
+speedFeet: 0
+speeds:
+  fly: 100
+maximumHitPoints: 170
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: air-elemental-language
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: wind-gust
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - agile
+  - finesse
+  riders:
+  - packId: orc-monster-core
+    id: push
+- key: solid-refrain
+  attackModifier: 23
+  rangeIncrementFeet: 70
+  damage:
+    count: 2
+    sides: 8
+  damageType: sonic
+  damageModifier: 10
+grants:
+- kind: action
+  value: melody-on-the-wind-hostile-duet
+- kind: action
+  value: melody-on-the-wind-retune
+- kind: action
+  value: melody-on-the-wind-mesmerizing-melody
+- kind: feature
+  value: melody-on-the-wind-swiftness
+- kind: action
+  value: push
+  parameters:
+    distance: 5
+presentation:
+  name: Melody on the Wind
+  slug: melody-on-the-wind

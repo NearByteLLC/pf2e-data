@@ -1,0 +1,58 @@
+# generated
+# Monster Core 2 p. 302. Printed statistics; what no member carries is in the description as the printed line.
+id: dream-spider
+level: 0
+size: small
+traits:
+- animal
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 1
+  intelligence: -5
+  wisdom: 0
+  charisma: -4
+statistics:
+  perception: 6
+  armorClass: 16
+  fortitude: 5
+  reflex: 7
+  will: 4
+  acrobatics: 5
+  athletics: 2
+  stealth: 7
+speedFeet: 25
+speeds:
+  climb: 25
+maximumHitPoints: 15
+senses:
+- kind: darkvision
+  acuity: precise
+strikes:
+- key: bite
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - finesse
+  riders:
+  - dream-spider-dream-spider-venom
+- key: web
+  attackModifier: 7
+  rangeIncrementFeet: 10
+  riders:
+  - dream-spider-web-trap
+  - dream-spider-dream-spider-venom
+grants:
+- kind: feature
+  value: dream-spider-web-sense
+- kind: action
+  value: dream-spider-dream-spider-venom
+- kind: action
+  value: dream-spider-web-trap
+presentation:
+  name: Dream Spider
+  slug: dream-spider

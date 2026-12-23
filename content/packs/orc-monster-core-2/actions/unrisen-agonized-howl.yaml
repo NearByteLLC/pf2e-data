@@ -1,0 +1,33 @@
+# generated
+# Monster Core 2 p. 335. Unrisen: the area, the damage, the basic save, and the recovery are declared; what else the text says is left to the host.
+id: unrisen-agonized-howl
+cost:
+  kind: actions
+  amount: 2
+traits:
+- auditory
+- mental
+- occult
+area:
+  kind: emanation
+  sizeFeet: 30
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: will
+  dc: 30
+  basic: true
+  damage:
+  - damageType: mental
+    damage:
+      count: 9
+      sides: 8
+presentation:
+  name: Agonized Howl
+  slug: unrisen-agonized-howl
+  description: |-
+    The unrisen howls in pain at its cursed existence. Creatures within a 30-foot emanation take 9d8 mental damage with a DC 30 basic Will save. The unrisen can’t use Agonized Howl again for 1d4 rounds.

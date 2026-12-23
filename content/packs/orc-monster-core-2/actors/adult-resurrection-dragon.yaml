@@ -1,0 +1,155 @@
+# generated
+# Monster Core 2 p. 129. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-resurrection-dragon
+level: 12
+size: large
+traits:
+- divine
+- dragon
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 5
+  intelligence: 4
+  wisdom: 7
+  charisma: 5
+statistics:
+  perception: 25
+  armorClass: 32
+  fortitude: 21
+  reflex: 20
+  will: 25
+  acrobatics: 20
+  arcana: 22
+  athletics: 25
+  diplomacy: 23
+  medicine: 25
+  religion: 25
+  stealth: 22
+  lore:
+  - subject: Necromancy
+    value: 26
+speedFeet: 40
+speeds:
+  fly: 160
+maximumHitPoints: 230
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+- condition: paralyzed
+- effectTrait: sleep
+resistances:
+- type: spirit
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 26
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+- key: claw
+  attackModifier: 26
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-resurrection-dragon-risen-commander
+- kind: action
+  value: adult-resurrection-dragon-reawaken
+- kind: action
+  value: adult-resurrection-dragon-siphon-life
+- kind: feature
+  value: adult-resurrection-dragon-arise
+- kind: action
+  value: young-resurrection-dragon-draconic-frenzy
+- kind: feature
+  value: young-resurrection-dragon-draconic-momentum
+- kind: action
+  value: adult-resurrection-dragon-soul-siphoning-breath
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 32
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 6
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: raise-dead
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: summon-undead
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invoke-spirits
+    rank: 5
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Adult Resurrection Dragon
+  slug: adult-resurrection-dragon

@@ -1,0 +1,94 @@
+# generated
+# Monster Core 2 p. 335. Printed statistics; what no member carries is in the description as the printed line.
+id: unrisen
+level: 11
+traits:
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 5
+  intelligence: -2
+  wisdom: 6
+  charisma: 3
+statistics:
+  perception: 21
+  armorClass: 28
+  fortitude: 22
+  reflex: 17
+  will: 21
+  athletics: 24
+  stealth: 19
+speedFeet: 30
+maximumHitPoints: 220
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+speaks: false
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: jaws
+  attackModifier: 24
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - deadly: d10
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: claw
+  attackModifier: 24
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: unrisen-meant-to-live
+- kind: feature
+  value: unrisen-resurrection-vulnerability
+- kind: feature
+  value: unrisen-rise-again
+- kind: action
+  value: unrisen-agonized-howl
+- kind: action
+  value: unrisen-awful-approach
+- kind: action
+  value: unrisen-death-grip
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Unrisen
+  slug: unrisen
+  description: |-
+    **Weaknesses** resurrection vulnerability
+
+    **HP** meant to live

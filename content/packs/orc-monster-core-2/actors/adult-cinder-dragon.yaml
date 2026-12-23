@@ -1,0 +1,143 @@
+# generated
+# Monster Core 2 p. 118. Printed statistics; what no member carries is in the description as the printed line.
+id: adult-cinder-dragon
+level: 14
+size: huge
+traits:
+- dragon
+- fire
+- primal
+attributes:
+  strength: 8
+  dexterity: 2
+  constitution: 6
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 26
+  armorClass: 35
+  fortitude: 27
+  reflex: 23
+  will: 25
+  acrobatics: 23
+  athletics: 29
+  diplomacy: 25
+  intimidation: 27
+  nature: 26
+  stealth: 23
+speedFeet: 50
+speeds:
+  fly: 150
+maximumHitPoints: 310
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: fire-elemental-language
+immunities:
+- fire
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 29
+  effectTraits:
+  - fire
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 12
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 8
+    persistent: true
+  traits:
+  - magical
+- key: horn
+  attackModifier: 27
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - magical
+- key: claw
+  attackModifier: 29
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 27
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - magical
+- key: wing
+  attackModifier: 27
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: young-cinder-dragon-smoke-vision
+- kind: feature
+  value: adult-cinder-dragon-dragon-heat
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 32
+- kind: action
+  value: adult-cinder-dragon-boiling-blood
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: young-cinder-dragon-draconic-frenzy
+- kind: feature
+  value: young-cinder-dragon-draconic-momentum
+- kind: action
+  value: adult-cinder-dragon-pyre-breath
+- kind: action
+  value: adult-cinder-dragon-stoke-the-flames
+- kind: feature
+  value: saves-vs-primal-status-2
+presentation:
+  name: Adult Cinder Dragon
+  slug: adult-cinder-dragon
+  description: |-
+    **Frightful Presence** 90 feet, DC 32
+
+    **Reactive Strike** [reaction] Jaws only.

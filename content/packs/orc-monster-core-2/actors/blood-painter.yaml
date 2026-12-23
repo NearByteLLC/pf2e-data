@@ -1,0 +1,72 @@
+# generated
+# Monster Core 2 p. 60. Printed statistics; what no member carries is in the description as the printed line.
+id: blood-painter
+level: 9
+size: large
+traits:
+- aberration
+attributes:
+  strength: 5
+  dexterity: 4
+  constitution: 3
+  intelligence: 6
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 19
+  armorClass: 27
+  fortitude: 16
+  reflex: 19
+  will: 17
+  athletics: 20
+  crafting: 17
+  medicine: 19
+  stealth: 17
+  lore:
+  - subject: Art
+    value: 21
+speedFeet: 30
+speeds:
+  climb: 15
+maximumHitPoints: 155
+senses:
+- kind: bloodsense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+strikes:
+- key: claw
+  attackModifier: 20
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 8
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: blood-painter-bloodsense
+- kind: feature
+  value: blood-painter-easily-fascinated
+- kind: action
+  value: blood-painter-dab
+- kind: action
+  value: blood-painter-paint
+presentation:
+  name: Blood Painter
+  slug: blood-painter
+  description: |-
+    **Skills** Crafting +17 (+21 for paintings)

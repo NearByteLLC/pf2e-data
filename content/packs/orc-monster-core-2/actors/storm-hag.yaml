@@ -1,0 +1,127 @@
+# generated
+# Monster Core 2 p. 186. Printed statistics; what no member carries is in the description as the printed line.
+id: storm-hag
+level: 5
+traits:
+- air
+- electricity
+- hag
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 4
+  intelligence: 2
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 15
+  reflex: 9
+  will: 12
+  acrobatics: 11
+  deception: 11
+  intimidation: 13
+  occultism: 13
+  stealth: 11
+  lore:
+  - subject: Weather
+    value: 13
+speedFeet: 25
+speeds:
+  fly: 40
+maximumHitPoints: 90
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+- settingSlot: air-elemental-language
+immunities:
+- electricity
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: 4
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 12
+  traits:
+  - agile
+- key: cutting-gale
+  attackModifier: 13
+  effectTraits:
+  - air
+  rangeIncrementFeet: 60
+  damage:
+    count: 4
+    sides: 6
+  damageType: slashing
+  damageModifier: 0
+grants:
+- kind: feature
+  value: coven
+- kind: feature
+  value: storm-hag-stormsight
+- kind: feature
+  value: storm-hag-voice-of-the-storm
+- kind: feature
+  value: storm-hag-wind-mastery
+- kind: action
+  value: storm-hag-change-shape
+- kind: feature
+  value: storm-hag-storm-passage
+- kind: feature
+  value: storm-hag-stormcalling
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 22
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: gust-of-wind
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: summon-elemental
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-wind
+    rank: 3
+    uses: 1
+presentation:
+  name: Storm Hag
+  slug: storm-hag
+  description: |-
+    **Languages** voice of the storm
+
+    **Immunities** wind mastery
+
+    **Coven** A storm hag adds *hydraulic torrent*, *lightning storm*, and *mariner’s curse* to their coven’s spells.
+
+    **Ranged** [one-action] cutting gale +13 (air, range 60 feet), **Damage** 4d6 slashing
+
+    **Occult Innate Spells** *summon elemental* (air or water only)

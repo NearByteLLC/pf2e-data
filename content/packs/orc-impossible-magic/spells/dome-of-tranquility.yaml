@@ -1,0 +1,35 @@
+# Impossible Magic p. 133. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `dome-of-tranquility` to the host, which runs the spell.
+id: dome-of-tranquility
+rank: 1
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- air
+- concentrate
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 1
+rangeFeet: 30
+area:
+  kind: burst
+  sizeFeet: 30
+duration:
+  kind: hours
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: dome-of-tranquility
+presentation:
+  name: Dome of Tranquility
+  slug: dome-of-tranquility
+  description: |-
+    The air around you falls still and blocks out the sounds of the outside world. While you can clearly hear anything within this isolated dome, you can’t hear anything outside of it. The opposite is also true, with no one outside of your dome being able to hear what’s within. This dome doesn’t block line of sight. If anything larger than 1 Bulk passes through it, the dome is automatically dispersed. You can Dismiss this spell.
+
+    **Heightened (3rd)** The duration increases to 8 hours.
+
+    **Heightened (5th)** The duration increases to 24 hours.

@@ -1,0 +1,33 @@
+# Impossible Magic p. 180. Carried for spell lists, builds, and its stat-block text: the cast reports `bind-heroic-
+# spirit-spell` to the host, which runs the spell.
+id: bind-heroic-spirit-spell
+rank: 3
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- necromancer
+- thrall
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: bind-heroic-spirit-spell
+presentation:
+  name: Bind Heroic Spirit
+  slug: bind-heroic-spirit-spell
+  description: |-
+    **Targets** 1 of your thralls
+
+    You turn one of your thralls into a conduit to bind the spirit of a hero into your body. Destroy the target thrall and gain a +1 status bonus to attack rolls and saving throws. Additionally, whenever you critically hit a creature with a Strike, you can create a thrall in a space adjacent to the target of the Strike, as your heroic attack inspires other spirits to join you on the battlefield.
+
+    **Heightened (6th)** The status bonus increases to +2.

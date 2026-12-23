@@ -1,0 +1,40 @@
+# Impossible Magic p. 144. Carried for spell lists, builds, and its stat-block text: the cast reports `ignite-fireworks`
+# to the host, which runs the spell.
+id: ignite-fireworks
+rank: 2
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- fire
+- manipulate
+- sonic
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+area:
+  kind: burst
+  sizeFeet: 10
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: ignite-fireworks
+presentation:
+  name: Ignite Fireworks
+  slug: ignite-fireworks
+  description: |-
+    A brilliant and clamorous display of magical sparks and colorful fireworks explode around your enemies, dealing 1d8 fire damage and 1d8 sonic damage to creatures within a 10-foot burst. All creatures in the area must attempt a Reflex save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage and is dazzled for 1 round.
+
+    **Failure** The creature takes full damage and is dazzled for 3 rounds.
+
+    **Critical Failure** The creature takes double damage, takes 1d4 persistent fire damage, and is dazzled for 1 minute.
+
+    **Heightened (+2)** The initial fire damage increases by 1d8, the sonic damage increases by 1d8, and the persistent fire damage a creature takes on a critical failure increases by 1d4.

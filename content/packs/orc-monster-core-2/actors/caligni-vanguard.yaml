@@ -1,0 +1,121 @@
+# generated
+# Monster Core 2 p. 64. Printed statistics; what no member carries is in the description as the printed line.
+id: caligni-vanguard
+level: 5
+traits:
+- uncommon
+- caligni
+- humanoid
+attributes:
+  strength: 5
+  dexterity: -1
+  constitution: 3
+  intelligence: 1
+  wisdom: 4
+  charisma: 1
+statistics:
+  perception: 13
+  armorClass: 24
+  fortitude: 14
+  reflex: 8
+  will: 11
+  athletics: 14
+  stealth: 8
+speedFeet: 25
+maximumHitPoints: 50
+senses:
+- kind: echolocation
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-monster-core
+  id: caligni-language
+- settingSlot: underground-common-language
+startingItems:
+- key: composite-longbow
+  definition:
+    packId: orc-player-core
+    id: composite-longbow
+  placement:
+    kind: stowed
+- key: full-plate
+  definition:
+    packId: orc-player-core
+    id: full-plate
+  placement:
+    kind: worn
+- key: greatsword
+  definition:
+    packId: orc-player-core
+    id: greatsword
+  placement:
+    kind: held
+    hands:
+    - 0
+    - 1
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-3
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-4
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+immunities:
+- effectTrait: visual
+resistances:
+- type: slashing
+  value: 5
+weaknesses:
+- type: sonic
+  value: 5
+strikes:
+- key: greatsword
+  weapon: greatsword
+  attackModifier: 16
+  damageModifier: 8
+- key: composite-longbow
+  attackModifier: 10
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - deadly: d10
+grants:
+- kind: feature
+  value: caligni-vanguard-echolocation
+- kind: feature
+  value: caligni-vanguard-death-blaze
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: caligni-vanguard-call-to-arms
+- kind: action
+  value: caligni-vanguard-shadowed-blade
+presentation:
+  name: Caligni Vanguard
+  slug: caligni-vanguard
+  description: |-
+    **Perception** no vision
+
+    **Items** full plate (see death blaze)

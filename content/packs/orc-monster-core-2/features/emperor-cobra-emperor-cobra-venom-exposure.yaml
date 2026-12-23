@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 295. Emperor Cobra: exposes a creature its Strike damages.
+id: emperor-cobra-emperor-cobra-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: emperor-cobra-emperor-cobra-venom
+effects:
+- kind: applyAffliction
+  affliction: emperor-cobra-emperor-cobra-venom-affliction
+  recipient: target
+presentation:
+  name: Emperor Cobra Venom
+  slug: emperor-cobra-emperor-cobra-venom-exposure

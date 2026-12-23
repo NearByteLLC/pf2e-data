@@ -1,0 +1,44 @@
+# Impossible Magic p. 151. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-
+# block text: the cast reports `lose-the-path` to the host, which runs the spell. Not declared: that the movement is a
+# Stride, and the triggering creature as the target: the caster names the target.
+id: lose-the-path
+rank: 1
+traditions:
+- occult
+- primal
+traits:
+- illusion
+- manipulate
+- mental
+- visual
+cast:
+  cost:
+    kind: reaction
+  trigger:
+    event: movement
+    timing: before
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: lose-the-path
+presentation:
+  name: Lose the Path
+  slug: lose-the-path
+  description: |-
+    **Targets** the triggering creature
+
+    **Trigger** A creature in range Strides.
+
+    You surround a moving creature with lifelike illusions, shifting their perception of the terrain to subtly lead them off course. The target must attempt a Will save. Regardless of the result, the creature is immune to *lose the path* for 1 hour.
+
+    **Success** The creature is unaffected.
+
+    **Failure** The creature treats all squares as difficult terrain for its Stride.
+
+    **Critical Failure** As failure, except that you determine where the target moves during the Stride, though you can’t move it into hazardous terrain or to a place it can’t stand.

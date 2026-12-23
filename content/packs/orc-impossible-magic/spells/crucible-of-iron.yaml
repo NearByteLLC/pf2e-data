@@ -1,0 +1,44 @@
+# Impossible Magic p. 130. Carried for spell lists, builds, and its stat-block text: the cast reports `crucible-of-iron`
+# to the host, which runs the spell.
+id: crucible-of-iron
+rank: 5
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- fire
+- manipulate
+- metal
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: crucible-of-iron
+presentation:
+  name: Crucible of Iron
+  slug: crucible-of-iron
+  description: |-
+    You call forth a crucible of molten iron that pours over the target, burning them as the metal quickly covers and encases their body. The target must attempt a Reflex save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target’s head is encased in iron, causing them to be dazzled for 1 round and take 1d10 persistent fire damage.
+
+    **Failure** The target’s head, arms, and chest are all encased. The target is dazzled and enfeebled 1 for 1 minute or until they Escape. They also take 1d10 persistent fire damage.
+
+    **Critical Failure** The target’s legs and feet are also encased. The target is dazzled, enfeebled 2, and immobilized for 1 minute or until they Escape. They also take 1d10 persistent fire damage.
+
+    **Heightened (+2)** The persistent fire damage increases by 1d10.

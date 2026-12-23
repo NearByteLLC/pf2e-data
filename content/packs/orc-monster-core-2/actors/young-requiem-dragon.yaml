@@ -1,0 +1,155 @@
+# generated
+# Monster Core 2 p. 126. Printed statistics; what no member carries is in the description as the printed line.
+id: young-requiem-dragon
+level: 11
+size: large
+traits:
+- divine
+- dragon
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 5
+  intelligence: 4
+  wisdom: 7
+  charisma: 5
+statistics:
+  perception: 24
+  armorClass: 30
+  fortitude: 21
+  reflex: 18
+  will: 24
+  acrobatics: 19
+  athletics: 23
+  diplomacy: 21
+  medicine: 26
+  religion: 23
+  lore:
+  - settingSlot: soul-path
+    value: 21
+speedFeet: 40
+speeds:
+  fly: 120
+  swim: 40
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: death
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: horn
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+- key: claw
+  attackModifier: 24
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: tail
+  attackModifier: 22
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: young-requiem-dragon-soul-journey
+- kind: feature
+  value: young-requiem-dragon-status-sight
+- kind: action
+  value: young-requiem-dragon-soul-anchor
+- kind: action
+  value: young-requiem-dragon-withhold-death
+- kind: action
+  value: young-requiem-dragon-dooming-breath
+- kind: action
+  value: young-requiem-dragon-draconic-frenzy
+- kind: feature
+  value: young-requiem-dragon-draconic-momentum
+- kind: feature
+  value: saves-vs-divine-status-2
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 27
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+presentation:
+  name: Young Requiem Dragon
+  slug: young-requiem-dragon

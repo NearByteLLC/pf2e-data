@@ -1,0 +1,112 @@
+# generated
+# Monster Core 2 p. 14. Printed statistics; what no member carries is in the description as the printed line.
+id: einherji
+level: 10
+traits:
+- aesir
+- monitor
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 6
+  intelligence: 0
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 17
+  armorClass: 30
+  fortitude: 22
+  reflex: 18
+  will: 17
+  athletics: 25
+  crafting: 16
+  intimidation: 21
+speedFeet: 40
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: northern-nomad-language
+- settingSlot: giant-language
+resistances:
+- type: piercing
+  value: 10
+strikes:
+- key: longsword
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 13
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 22
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+- key: dagger
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - agile
+  - magical
+  - versatile:
+    - slashing
+- key: dagger-ranged
+  attackModifier: 20
+  rangeIncrementFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 13
+  traits:
+  - agile
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: einherji-challenge-foe
+- kind: action
+  value: einherji-instant-repair
+- kind: feature
+  value: einherji-giant-slayer
+spellcasting:
+- key: champion-devotion
+  tradition: divine
+  type: focus
+  dc: 29
+  rank: 5
+  focusPoints: 2
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: spectral-advance-spell
+presentation:
+  name: Einherji
+  slug: einherji
+  description: |-
+    **Will** +21 vs. fear
+
+    **Items** +1 striking returning dagger, +1 striking longsword, standard-grade duskwood shield (Hardness 5, HP 20, BT 10)

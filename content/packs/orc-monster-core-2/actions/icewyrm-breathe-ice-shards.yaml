@@ -1,0 +1,36 @@
+# generated
+# Monster Core 2 p. 151. Icewyrm: the area, the damage, the basic save, and the recovery are declared.
+id: icewyrm-breathe-ice-shards
+cost:
+  kind: actions
+  amount: 2
+traits:
+- cold
+- primal
+area:
+  kind: line
+  sizeFeet: 60
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 29
+  basic: true
+  damage:
+  - damageType: cold
+    damage:
+      count: 3
+      sides: 12
+  - damageType: piercing
+    damage:
+      count: 3
+      sides: 12
+presentation:
+  name: Breathe Ice Shards
+  slug: icewyrm-breathe-ice-shards
+  description: |-
+    The icewyrm breathes a 60-foot line of freezing shards of razor-sharp ice, dealing 3d12 cold damage and 3d12 piercing damage to every creature in the line (DC 29 basic Reflex save). The icewyrm can’t use Breathe Ice Shards again for 1d4 rounds.

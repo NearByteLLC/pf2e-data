@@ -1,0 +1,32 @@
+# Impossible Magic p. 167. Carried for spell lists, builds, and its stat-block text: the cast reports `thundering-
+# dominance` to the host, which runs the spell.
+id: thundering-dominance
+rank: 2
+traditions:
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+- mental
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: thundering-dominance
+presentation:
+  name: Thundering Dominance
+  slug: thundering-dominance
+  description: |-
+    **Targets** your companion or eidolon
+
+    You shroud the target in a powerful predatory aura and amplify its vocalizations. It gains a +1 status bonus to Intimidation checks. Once during this spell’s duration, it can take the Thundering Roar action.
+
+    **Thundering Roar** [one-action] (auditory, concentrate, emotion, fear, mental, sonic) The target unleashes a powerful vocalization. Each enemy in a 10-foot emanation takes 4d8 sonic damage with a basic Will save against your spell DC. A creature that fails its Will save is also frightened 1.
+
+    **Heightened (+2)** The status bonus to Intimidation checks increases by 1 (to a maximum of a +4 status bonus for an 8th-rank spell), and the damage from Thundering Roar increases by 2d8.

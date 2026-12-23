@@ -1,0 +1,38 @@
+# Impossible Magic p. 160. Carried for spell lists, builds, and its stat-block text: the cast reports `rip-the-spirit`
+# to the host, which runs the spell.
+id: rip-the-spirit
+rank: 5
+traditions:
+- divine
+- occult
+traits:
+- death
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 1
+  - actions: 2
+  - actions: 3
+rangeFeet: 30
+defense:
+  kind: fortitude
+  basic: true
+effects:
+- kind: reportInformation
+  topic: rip-the-spirit
+presentation:
+  name: Rip the Spirit
+  slug: rip-the-spirit
+  description: |-
+    **Targets** 1 living creature
+
+    You supernaturally rip the spirit from a living creature’s body, dooming the target to pain and death. The target takes 5d6 void damage, depending on its basic Fortitude save, and is also drained 1 if it fails its save. The spell’s effect is based on how many actions you spend when Casting the Spell.
+
+    [one-action] The spell targets one living creature in range.
+
+    [two-actions] (concentrate) The spell targets one living creature in range, and the damage is 10d6 void damage instead of 5d6.
+
+    [three-actions] (concentrate) The spell targets all living creatures in a 30-foot emanation.
+
+    **Heightened (+1)** The amount of damage increases by 1d6, or by 2d6 for the 2-action version.

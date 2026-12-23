@@ -1,0 +1,127 @@
+# generated
+# Monster Core 2 p. 201. Printed statistics; what no member carries is in the description as the printed line.
+id: jorogumo
+level: 13
+traits:
+- uncommon
+- humanoid
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 5
+  intelligence: 3
+  wisdom: 5
+  charisma: 7
+statistics:
+  perception: 26
+  armorClass: 33
+  fortitude: 22
+  reflex: 23
+  will: 26
+  acrobatics: 25
+  athletics: 23
+  crafting: 22
+  deception: 28
+  diplomacy: 26
+  performance: 24
+  stealth: 23
+  survival: 24
+speedFeet: 30
+speeds:
+  swim: 30
+maximumHitPoints: 270
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+resistances:
+- type: poison
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 27
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 14
+  riders:
+  - jorogumo-jorogumo-venom
+- key: claw
+  attackModifier: 27
+  damage:
+    count: 3
+    sides: 8
+  damageType: slashing
+  damageModifier: 14
+  traits:
+  - agile
+- key: web
+  attackModifier: 23
+  rangeIncrementFeet: 60
+  riders:
+  - jorogumo-web-trap
+grants:
+- kind: action
+  value: jorogumo-darting-legs
+- kind: action
+  value: jorogumo-change-shape
+- kind: action
+  value: jorogumo-jorogumo-venom
+- kind: action
+  value: jorogumo-spider-legs
+- kind: action
+  value: jorogumo-web-trap
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 34
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: summon-animal
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: outcasts-curse
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+    uses: 1
+presentation:
+  name: Jorogumo
+  slug: jorogumo
+  description: |-
+    **Languages** *truespeech*
+
+    **Weaknesses** peachwood 10
+
+    **Occult Innate Spells** *summon animal* (spiders only); *speak with animals* (spiders only)

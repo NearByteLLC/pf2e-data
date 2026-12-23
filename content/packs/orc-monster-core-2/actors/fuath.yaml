@@ -1,0 +1,133 @@
+# generated
+# Monster Core 2 p. 177. Printed statistics; what no member carries is in the description as the printed line.
+id: fuath
+level: 1
+size: tiny
+traits:
+- aquatic
+- fey
+- gremlin
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 8
+  armorClass: 16
+  fortitude: 5
+  reflex: 9
+  will: 6
+  acrobatics: 7
+  deception: 4
+  nature: 6
+  stealth: 7
+  thievery: 7
+  lore:
+  - subject: Sailing
+    value: 6
+speedFeet: 20
+speeds:
+  swim: 30
+maximumHitPoints: 18
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: water-elemental-language
+startingItems:
+- key: dart
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-2
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-3
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-4
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-5
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+- key: dart-6
+  definition:
+    packId: orc-player-core
+    id: dart
+  placement:
+    kind: stowed
+weaknesses:
+- type: fire
+  value: 2
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: claw
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+- key: dart
+  attackModifier: 9
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: fuath-vulnerable-to-sunlight
+- kind: action
+  value: fuath-viscous-choke
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: create-water
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Fuath
+  slug: fuath

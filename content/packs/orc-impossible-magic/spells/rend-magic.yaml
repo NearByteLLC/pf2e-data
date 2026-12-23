@@ -1,0 +1,32 @@
+# Impossible Magic p. 159. Carried for spell lists, builds, and its stat-block text: the cast reports `rend-magic` to
+# the host, which runs the spell.
+id: rend-magic
+rank: 3
+traditions:
+- arcane
+traits:
+- attack
+- concentrate
+- force
+- manipulate
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: rend-magic
+presentation:
+  name: Rend Magic
+  slug: rend-magic
+  description: |-
+    **Range** touch; **Duration** up to 1 minute
+
+    You spew forth pure magical energy down your arm before releasing it in a devastating attack. Make a melee spell attack against the target’s AC. If it hits, the target takes 3d10 force damage, then takes 1d10 force damage each time it Casts a Spell for 1 minute; on a critical hit, double the initial damage and the damage when the target casts spells. This spell ends immediately if the target ends its turn without Casting a Spell.
+
+    **Heightened (+2)** The initial force damage increases by 2d10, and the force damage taken whenever the target casts a spell increases by 1d1 0.

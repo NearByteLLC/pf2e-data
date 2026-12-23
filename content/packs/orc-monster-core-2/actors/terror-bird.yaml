@@ -1,0 +1,60 @@
+# generated
+# Monster Core 2 p. 318. Printed statistics; what no member carries is in the description as the printed line.
+id: terror-bird
+level: 2
+size: large
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 3
+  intelligence: -4
+  wisdom: 0
+  charisma: 0
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 11
+  reflex: 9
+  will: 4
+  acrobatics: 7
+  athletics: 8
+speedFeet: 50
+maximumHitPoints: 30
+senses:
+- kind: lowLightVision
+  acuity: precise
+strikes:
+- key: beak
+  attackModifier: 9
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 4
+  riders:
+  - terror-bird-tearing-clutch
+- key: talon
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: action
+  value: terror-bird-sprint
+- kind: action
+  value: terror-bird-tearing-clutch
+- kind: action
+  value: knockdown
+presentation:
+  name: Terror Bird
+  slug: terror-bird

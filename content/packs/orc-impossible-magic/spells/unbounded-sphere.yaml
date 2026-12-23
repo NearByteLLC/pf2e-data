@@ -1,0 +1,43 @@
+# Impossible Magic p. 187. Carried for spell lists, builds, and its stat-block text: the cast reports `unbounded-sphere`
+# to the host, which runs the spell.
+id: unbounded-sphere
+rank: 4
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- wizard
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+area:
+  kind: burst
+  sizeFeet: 10
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: unbounded-sphere
+presentation:
+  name: Unbounded Sphere
+  slug: unbounded-sphere
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    You magically desynchronize the current plane of existence, trapping creatures in an area that loops back on itself in the manner of an unbounded plane. Whenever a creature attempts to enter or leave the area, they must attempt a Will saving throw.
+
+    **Critical Success** The creature moves into or out of the area as intended.
+
+    **Success** The creature moves into or out of the area successfully but appears it a random unoccupied space adjacent to the edge of the area.
+
+    **Failure** The creature fails to enter or exit the area, instead appearing at a random, unoccupied space adjacent to the edge of the area, and their movement immediately ends.
+
+    **Critical Failure** As failure, except the creature can’t attempt to enter or leave again this turn.

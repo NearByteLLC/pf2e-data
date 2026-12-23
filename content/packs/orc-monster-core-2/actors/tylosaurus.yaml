@@ -1,0 +1,75 @@
+# generated
+# Monster Core 2 p. 227. Printed statistics; what no member carries is in the description as the printed line.
+id: tylosaurus
+level: 8
+size: gargantuan
+traits:
+- animal
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 5
+  intelligence: -4
+  wisdom: 4
+  charisma: -2
+statistics:
+  perception: 18
+  armorClass: 27
+  fortitude: 17
+  reflex: 19
+  will: 14
+  athletics: 16
+  stealth: 19
+speedFeet: 5
+speeds:
+  swim: 80
+maximumHitPoints: 137
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+strikes:
+- key: jaws
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: tail
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 10
+grants:
+- kind: feature
+  value: platecarpus-deep-breath
+- kind: action
+  value: platecarpus-aquatic-drag
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 6
+        flat: 5
+- kind: action
+  value: tylosaurus-vicious-strafe
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Tylosaurus
+  slug: tylosaurus
+  description: |-
+    **Swallow Whole** [one-action] Large, 2d6+5 bludgeoning, Rupture 18

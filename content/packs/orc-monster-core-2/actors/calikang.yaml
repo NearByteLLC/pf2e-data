@@ -1,0 +1,97 @@
+# generated
+# Monster Core 2 p. 66. Printed statistics; what no member carries is in the description as the printed line.
+id: calikang
+level: 12
+size: large
+traits:
+- uncommon
+- humanoid
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 5
+  intelligence: -2
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 22
+  armorClass: 31
+  fortitude: 23
+  reflex: 22
+  will: 20
+  athletics: 25
+  intimidation: 24
+speedFeet: 35
+maximumHitPoints: 235
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: giant-language
+immunities:
+- electricity
+strikes:
+- key: longsword
+  attackModifier: 28
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - magical
+  - versatile:
+    - piercing
+- key: fist
+  attackModifier: 25
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 13
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: calikang-suspended-animation
+- kind: feature
+  value: calikang-energy-conversion
+- kind: action
+  value: calikang-energy-breath
+- kind: action
+  value: calikang-sixfold-flurry
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 28
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-weapon
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+presentation:
+  name: Calikang
+  slug: calikang
+  description: |-
+    **Perception** truesight
+
+    **Items** +1 striking longsword (2)

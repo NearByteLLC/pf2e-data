@@ -1,0 +1,22 @@
+# Impossible Magic p. 31. Carried for its text; the host applies the rule. Offered when an enemy dies. Not declared:
+# that the enemy is Small or Medium and within 30 feet, and the thrall it makes.
+id: inevitable-return
+cost:
+  kind: reaction
+traits:
+- concentrate
+- necromancer
+- thrall
+trigger:
+  event: death
+  timing: after
+  filter:
+    kind: eventTarget
+    is: enemy
+presentation:
+  name: Inevitable Return
+  slug: inevitable-return
+  description: |-
+    **Trigger** A Small or Medium enemy within 30 feet dies.
+
+    The deaths of those around you simply fuel your undead army. You create a thrall in the triggering corpse’s space. This thrall is the same size as the triggering creature.

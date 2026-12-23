@@ -1,0 +1,30 @@
+# Impossible Magic p. 127. Carried for spell lists, builds, and its stat-block text: the cast reports `burning-trail` to
+# the host, which runs the spell.
+id: burning-trail
+rank: 3
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- fire
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: burning-trail
+presentation:
+  name: Burning Trail
+  slug: burning-trail
+  description: |-
+    **Targets** your companion or eidolon
+
+    The target’s feet glow with a magical flame that lingers and grows on the ground where they walk, creating a line of blazing fire as they move. The first time the target Strides during the spell’s duration, they leave behind a trail made of magical fire that fills up each space they occupied during that Stride. This fire is 5 feet high. Creatures on either side of the trail are concealed from creatures on the opposite side. Any creature that enters or starts its turn in the trail’s area takes 2d10 fire damage.
+
+    **Heightened (+2)** The fire damage increases by 1d10.

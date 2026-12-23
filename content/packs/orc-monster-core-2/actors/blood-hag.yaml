@@ -1,0 +1,123 @@
+# generated
+# Monster Core 2 p. 188. Printed statistics; what no member carries is in the description as the printed line.
+id: blood-hag
+level: 8
+traits:
+- hag
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 5
+  constitution: 2
+  intelligence: 2
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 17
+  armorClass: 26
+  fortitude: 14
+  reflex: 17
+  will: 17
+  acrobatics: 15
+  athletics: 18
+  deception: 19
+  diplomacy: 17
+  occultism: 16
+  stealth: 17
+speedFeet: 25
+maximumHitPoints: 155
+senses:
+- kind: bloodsense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 90
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: giant-language
+immunities:
+- bleed
+resistances:
+- type: fire
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: jaws
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 7
+- key: claw
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: firebolt
+  attackModifier: 19
+  effectTraits:
+  - fire
+  - occult
+  rangeIncrementFeet: 60
+  damage:
+    count: 5
+    sides: 6
+  damageType: fire
+  damageModifier: 0
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: blood-hag-bloodsense
+- kind: feature
+  value: coven
+- kind: feature
+  value: blood-hag-borrowed-skin
+- kind: action
+  value: blood-hag-assume-fiery-form
+- kind: action
+  value: blood-hag-drain-blood
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 26
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sleep
+    rank: 4
+    uses: 3
+presentation:
+  name: Blood Hag
+  slug: blood-hag
+  description: |-
+    **Coven** A blood hag adds *aerial form*, *fiery body*, and *nightmare* to their coven’s spells.
+
+    **Ranged** [one-action] firebolt +19 (agile, fire, occult, range 60 feet), **Damage** 5d6 fire

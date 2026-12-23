@@ -1,0 +1,40 @@
+# Impossible Magic p. 149. Carried for spell lists, builds, and its stat-block text: the cast reports `infinitesimal-
+# collapse-field` to the host, which runs the spell.
+id: infinitesimal-collapse-field
+rank: 7
+traditions:
+- arcane
+- occult
+traits:
+- aura
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 3
+area:
+  kind: emanation
+  sizeFeet: 30
+duration:
+  kind: sustained
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: infinitesimal-collapse-field
+presentation:
+  name: Infinitesimal Collapse Field
+  slug: infinitesimal-collapse-field
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    As your enemies attempt to approach you, you create a field around yourself that warps and stretches space and time. The first time an enemy enters or starts their turn in the emanation, they must attempt a Fortitude save. If a target affected by the spell leaves the spell’s area and later re‑enters it, the spell’s effects resume based on their previous saving throw.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is encumbered while in the area of the spell.
+
+    **Failure** The target is encumbered and slowed 1 while in the area of the spell.
+
+    **Critical Failure** The target is encumbered, slowed 1, and cannot take reactions while in the area of the spell.

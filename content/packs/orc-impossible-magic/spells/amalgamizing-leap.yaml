@@ -1,0 +1,47 @@
+# Impossible Magic p. 122. Carried for spell lists, builds, and its stat-block text: the cast reports `amalgamizing-
+# leap` to the host, which runs the spell.
+id: amalgamizing-leap
+rank: 8
+traditions:
+- arcane
+- occult
+traits:
+- uncommon
+- concentrate
+- incapacitation
+- manipulate
+- polymorph
+- teleportation
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: untilEndOfNextTurn
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: amalgamizing-leap
+presentation:
+  name: Amalgamizing Leap
+  slug: amalgamizing-leap
+  description: |-
+    You choose a location within range that you can see and haphazardly catapult yourself and the target through space, attempting to violate one of the cardinal laws of teleportation by intertwining your own magical signature with that of the target creature as if you both were a single being. The target must attempt a Fortitude save.
+
+    **Critical Success** The target is unaffected, but you’re instantly transported to the chosen space.
+
+    **Success** You and a piece of the target are transported to the chosen location, fused together. The target becomes enfeebled 1, and you gain 20 temporary Hit Points until the end of your next turn.
+
+    **Failure** You and the target creature vanish from your current locations and reappear in the chosen space fused together until the end of your next turn. While fused together, you also gain the following effects.
+
+    - You gain 40 temporary Hit Points that last for the duration of the spell.
+    - You gain all Speeds possessed by the target, unless you already have a higher Speed of that kind.
+    - You gain all special senses possessed by the target.
+    - Your reach increases by 5 feet. While fused, the target creature doesn’t occupy space, is unable to act, and can’t be targeted or affected by attacks or other effects. The target does remain aware of its environment and everything transpiring around it. At the end of your next turn, the target separates from you in an adjacent space. Both you and the target return to your original forms.
+
+    **Critical Failure** As failure, except the target also becomes sickened 1.

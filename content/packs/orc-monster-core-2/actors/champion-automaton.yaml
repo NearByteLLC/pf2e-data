@@ -1,0 +1,115 @@
+# generated
+# Monster Core 2 p. 49. Printed statistics; what no member carries is in the description as the printed line.
+id: champion-automaton
+level: 10
+size: large
+traits:
+- rare
+- automaton
+- construct
+living: false
+attributes:
+  strength: 6
+  dexterity: 5
+  constitution: 5
+  intelligence: 3
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 18
+  armorClass: 29
+  fortitude: 21
+  reflex: 19
+  will: 17
+  athletics: 22
+  diplomacy: 18
+  intimidation: 18
+  lore:
+  - subject: Warfare
+    value: 19
+speedFeet: 25
+speeds:
+  climb: 15
+maximumHitPoints: 170
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: doomed
+- condition: drained
+- condition: fatigued
+- effectTrait: healing
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: sickened
+- condition: unconscious
+- vitality
+- void
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - adamantine
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+strikes:
+- key: pincer
+  attackModifier: 23
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: energy-beam
+  attackModifier: 23
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 10
+  damageType: fire
+  damageModifier: 10
+  traits:
+  - magical
+grants:
+- kind: action
+  value: champion-automaton-arcane-slam
+- kind: action
+  value: champion-automaton-spinning-toss
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+- kind: feature
+  value: immunity-to-nonlethal-attacks
+presentation:
+  name: Champion Automaton
+  slug: champion-automaton
+  slots:
+    artificerEmpireLanguage:
+      id: artificer-empire-language
+  description: |-
+    **Languages** one other language the champion knew in life (usually {{slot:artificerEmpireLanguage}})
+
+    **Ranged** [one-action] energy beam +23 (fire, magical, range 60 feet), **Damage** 2d10+10 fire

@@ -1,0 +1,129 @@
+# generated
+# Monster Core 2 p. 348. Printed statistics; what no member carries is in the description as the printed line.
+id: interlocutor
+level: 12
+size: large
+traits:
+- fiend
+- unholy
+- velstrac
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 5
+  intelligence: 2
+  wisdom: 6
+  charisma: 5
+statistics:
+  perception: 24
+  armorClass: 33
+  fortitude: 23
+  reflex: 21
+  will: 26
+  athletics: 25
+  crafting: 22
+  intimidation: 25
+  medicine: 26
+  religion: 22
+  stealth: 19
+  lore:
+  - subject: Torture
+    value: 20
+speedFeet: 40
+maximumHitPoints: 215
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: shadow-language
+immunities:
+- cold
+weaknesses:
+- trait: holy
+  value: 15
+materialWeaknesses:
+- material: silver
+  amount: 15
+strikes:
+- key: claw
+  attackModifier: 25
+  reachFeet: 10
+  effectTraits:
+  - unholy
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 13
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: augur-painsight
+- kind: feature
+  value: interlocutor-glimpse-of-stolen-flesh
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: interlocutor-shadow-siphon
+- kind: action
+  value: interlocutor-focus-gaze
+- kind: action
+  value: interlocutor-surgical-rend
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 33
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: breath-of-life
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 4
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: sound-body
+    rank: 4
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+presentation:
+  name: Interlocutor
+  slug: interlocutor
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    **Skills** Crafting +22 (+24 sculpting flesh)
+
+    **HP** regeneration 20 (deactivated by holy or silver)
+
+    **Melee** [one-action] claw +25 (deadly 2d10, magical, reach 10 feet, unholy), **Damage** 3d10+13 slashing plus 2d6 persistent bleed
+
+    **Divine Innate Spells** *interplanar teleport* (self only, to {{slot:shadowPlane}} or the Universe only)

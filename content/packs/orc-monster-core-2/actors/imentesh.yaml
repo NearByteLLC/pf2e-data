@@ -1,0 +1,199 @@
+# generated
+# Monster Core 2 p. 260. Printed statistics; what no member carries is in the description as the printed line.
+id: imentesh
+level: 10
+size: large
+traits:
+- monitor
+- protean
+attributes:
+  strength: 7
+  dexterity: 5
+  constitution: 5
+  intelligence: 7
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 19
+  armorClass: 30
+  fortitude: 21
+  reflex: 19
+  will: 17
+  acrobatics: 17
+  athletics: 19
+  deception: 21
+  diplomacy: 19
+  performance: 21
+  stealth: 21
+  thievery: 17
+speedFeet: 25
+speeds:
+  fly: 25
+  swim: 25
+maximumHitPoints: 175
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: entropySense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: protean
+resistances:
+- category: precision
+  value: 10
+fastHealing: 5
+strikes:
+- key: jaws
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  traits:
+  - magical
+  riders:
+  - imentesh-warpwave-strike
+- key: claw
+  attackModifier: 23
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 11
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 23
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: akizendri-entropy-sense
+- kind: feature
+  value: akizendri-protean-anatomy
+- kind: action
+  value: imentesh-change-shape
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 10
+        flat: 11
+    dc: 29
+- kind: action
+  value: imentesh-inflict-warpwave
+- kind: feature
+  value: imentesh-sneak-attack
+- kind: action
+  value: imentesh-warpwave-strike
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 29
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: crisis-of-faith
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: creation
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: haste
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mending
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: shrink-item
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: slow
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: 1
+presentation:
+  name: Imentesh
+  slug: imentesh
+  description: |-
+    **Languages** *truespeech*
+
+    **Resistances** protean anatomy 15
+
+    **Speed** unfettered movement
+
+    **Constrict** [one-action] 1d10+11 bludgeoning, DC 29

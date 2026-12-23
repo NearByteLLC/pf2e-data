@@ -1,0 +1,190 @@
+# generated
+# Monster Core 2 p. 51. Printed statistics; what no member carries is in the description as the printed line.
+id: raelis
+level: 11
+size: large
+traits:
+- azata
+- celestial
+- holy
+attributes:
+  strength: 6
+  dexterity: 6
+  constitution: 5
+  intelligence: 4
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 21
+  reflex: 24
+  will: 18
+  acrobatics: 21
+  arcana: 19
+  athletics: 19
+  deception: 20
+  occultism: 19
+  performance: 22
+  religion: 20
+  society: 21
+  stealth: 19
+speedFeet: 40
+speeds:
+  fly: 80
+maximumHitPoints: 200
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+weaknesses:
+- trait: unholy
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: fist
+  attackModifier: 23
+  effectTraits:
+  - holy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: action
+  value: raelis-change-shape
+- kind: action
+  value: raelis-recount-epic
+- kind: action
+  value: raelis-siphon-scroll
+- kind: action
+  value: raelis-word-caller
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 30
+  attack: 22
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: vibrant-pattern
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: zealous-conviction
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: outcasts-curse
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: heroism
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: lightning-bolt
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core-2
+      id: haunting-hymn
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: veil-of-privacy
+    rank: 4
+    uses: 1
+presentation:
+  name: Raelis
+  slug: raelis
+  description: |-
+    **Languages** *truespeech*
+
+    **Divine Innate Spells** *temporary glyph* (5)
+
+    **Rituals** DC 30; rune trap (doesn’t require secondary casters)

@@ -1,0 +1,31 @@
+# Impossible Magic p. 186. Carried for spell lists, builds, and its stat-block text: the cast reports `extradimensional-
+# cover` to the host, which runs the spell.
+id: extradimensional-cover
+rank: 1
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- concentrate
+- extradimensional
+- focus
+- manipulate
+- wizard
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: extradimensional-cover
+presentation:
+  name: Extradimensional Cover
+  slug: extradimensional-cover
+  description: |-
+    **Area** 5-foot square
+
+    You’ve learned how to bring extradimensional spaces filled with debris into your current reality. You create this extradimensional cover in a square within range that is either empty or occupied by you or an ally. The extradimensional cover doesn’t impede movement through it, but only you and your allies can end your movement in the space. If another creature attempts to end their movement in the cover, they are pushed to the nearest unoccupied space chosen at random. The space merges reality with your demiplane, creating swaths of semi-real debris which provide standard cover to any creature occupying the space.

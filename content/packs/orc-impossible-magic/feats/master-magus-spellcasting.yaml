@@ -1,0 +1,36 @@
+# Impossible Magic p. 88. The master spellcasting benefits: a slot of ranks 7 to 8 from level 18, and master
+# proficiency.
+id: master-magus-spellcasting
+level: 18
+traits:
+- archetype
+prerequisites:
+- kind: feat
+  feat: expert-magus-spellcasting
+- kind: training
+  statistic: arcana
+  rank: legendary
+spellcasting:
+  extend:
+    source: magus-dedication
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    repertoire:
+    - level: 18
+      count: 2
+    - level: 20
+      count: 2
+    proficiencyIncreases:
+    - level: 18
+      rank: master
+category: archetype
+presentation:
+  name: Master Magus Spellcasting
+  slug: master-magus-spellcasting
+  description: |-
+    You gain the master spellcasting benefits.

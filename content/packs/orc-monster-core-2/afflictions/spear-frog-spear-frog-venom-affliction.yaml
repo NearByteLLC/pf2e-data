@@ -1,0 +1,39 @@
+# generated
+# Monster Core 2 p. 158. Spear Frog.
+id: spear-frog-spear-frog-venom-affliction
+level: 0
+traits:
+- poison
+save: fortitude
+dc: 15
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 4
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: enfeebled
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Spear Frog Venom
+  slug: spear-frog-spear-frog-venom-affliction

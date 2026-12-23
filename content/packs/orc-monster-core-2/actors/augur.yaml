@@ -1,0 +1,116 @@
+# generated
+# Monster Core 2 p. 344. Printed statistics; what no member carries is in the description as the printed line.
+id: augur
+level: 1
+size: tiny
+traits:
+- fiend
+- unholy
+- velstrac
+attributes:
+  strength: -1
+  dexterity: 3
+  constitution: 1
+  intelligence: 2
+  wisdom: 1
+  charisma: -1
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 4
+  reflex: 10
+  will: 7
+  acrobatics: 8
+  deception: 6
+  intimidation: 7
+  religion: 4
+  stealth: 8
+  lore:
+  - subject: Torture
+    value: 7
+speedFeet: 20
+speeds:
+  fly: 40
+maximumHitPoints: 15
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: shadow-language
+speaks: false
+immunities:
+- cold
+weaknesses:
+- trait: holy
+  value: 5
+materialWeaknesses:
+- material: silver
+  amount: 5
+strikes:
+- key: blade
+  attackModifier: 8
+  effectTraits:
+  - unholy
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  damageModifier: -1
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - piercing
+grants:
+- kind: feature
+  value: augur-painsight
+- kind: feature
+  value: augur-feel-the-blades
+- kind: action
+  value: augur-focus-gaze
+- kind: action
+  value: augur-whirling-slice
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Augur
+  slug: augur
+  description: |-
+    **HP** regeneration 2 (deactivated by holy or silver)
+
+    **Divine Innate Spells** *read omens* (once per week)

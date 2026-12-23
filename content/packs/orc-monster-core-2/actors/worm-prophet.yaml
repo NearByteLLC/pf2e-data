@@ -1,0 +1,238 @@
+# generated
+# Monster Core 2 p. 312. Printed statistics; what no member carries is in the description as the printed line.
+id: worm-prophet
+level: 12
+traits:
+- uncommon
+- aberration
+- swarm
+- unholy
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 4
+  intelligence: 3
+  wisdom: 7
+  charisma: 6
+statistics:
+  perception: 23
+  armorClass: 32
+  fortitude: 20
+  reflex: 20
+  will: 25
+  acrobatics: 20
+  diplomacy: 22
+  intimidation: 24
+  performance: 22
+  religion: 25
+  stealth: 22
+speedFeet: 25
+speeds:
+  burrow: 15
+maximumHitPoints: 160
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+startingItems:
+- key: silver-religious-symbol
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+- key: silver-religious-symbol-2
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+- key: silver-religious-symbol-3
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+- key: silver-religious-symbol-4
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+- key: silver-religious-symbol-5
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+- key: silver-religious-symbol-6
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+- key: silver-religious-symbol-7
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+- key: silver-religious-symbol-8
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+- key: silver-religious-symbol-9
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+- key: silver-religious-symbol-10
+  definition:
+    packId: orc-player-core
+    id: silver-religious-symbol
+  placement:
+    kind: stowed
+immunities:
+- precision
+- condition: unconscious
+resistances:
+- type: bludgeoning
+  value: 10
+- type: piercing
+  value: 10
+- type: slashing
+  value: 10
+- type: poison
+  value: 10
+- type: spirit
+  value: 10
+weaknesses:
+- category: area
+  value: 10
+- category: splash
+  value: 10
+strikes:
+- key: warhammer
+  attackModifier: 24
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - shove
+  riders:
+  - worm-prophet-clinging-remnants
+- key: fist
+  attackModifier: 24
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  riders:
+  - worm-prophet-clinging-remnants
+grants:
+- kind: feature
+  value: worm-prophet-discorporate
+- kind: action
+  value: worm-prophet-a-thousand-mouths-in-prayer
+- kind: action
+  value: worm-prophet-clinging-remnants
+- kind: action
+  value: worm-prophet-draw-bugs
+- kind: action
+  value: worm-prophet-squirming-embrace
+- kind: action
+  value: worm-prophet-swarm-shape
+- kind: feature
+  value: all-around-vision
+- kind: feature
+  value: swarm-mind
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 33
+  attack: 25
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: blessed-boundary
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: vampiric-exsanguination
+    rank: 6
+  - spell:
+      packId: orc-player-core
+      id: crisis-of-faith
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: spiritual-guardian
+    rank: 5
+  - spell:
+      packId: orc-player-core
+      id: divine-wrath
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: talking-corpse
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: divine-lance
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+presentation:
+  name: Worm Prophet
+  slug: worm-prophet
+  description: |-
+    **Items** +1 striking warhammer

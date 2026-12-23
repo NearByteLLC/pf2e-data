@@ -1,0 +1,38 @@
+# Impossible Magic p. 160. Carried for spell lists, builds, and its stat-block text: the cast reports `retrieving-hook`
+# to the host, which runs the spell.
+id: retrieving-hook
+rank: 2
+traditions:
+- arcane
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 15
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: retrieving-hook
+presentation:
+  name: Retrieving Hook
+  slug: retrieving-hook
+  description: |-
+    **Targets** 1 creature or an unattended object of 2 Bulk or less
+
+    You conjure a magical hook and rope that hurtles toward the target and pulls them to you. The target must attempt a Fortitude save. If the target is a willing ally or unattended object, they automatically fail the save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target is pulled 5 feet toward you.
+
+    **Failure** The target is pulled to the nearest empty space adjacent to you.
+
+    **Critical Failure** As failure, and the target is off-guard for 1 round.
+
+    **Heightened (5th)** The range increases to 30 feet.

@@ -1,0 +1,32 @@
+# Impossible Magic p. 173. Carried for spell lists, builds, and its stat-block text: the cast reports `widows-bite` to
+# the host, which runs the spell.
+id: widows-bite
+rank: 3
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- concentrate
+- poison
+cast:
+  variants:
+  - actions: 2
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: widows-bite
+presentation:
+  name: Widow’s Bite
+  slug: widows-bite
+  description: |-
+    **Range** touch
+
+    You conjure up a deadly stinger on your hand and stab a foe. Make a melee spell attack against the target’s AC. On a hit, the target takes 1d4 piercing damage and 3d4 persistent poison damage (or double damage on a critical hit). Additionally, the target is enfeebled 1 until it removes the persistent poison damage.
+
+    **Heightened (+2)** The initial piercing damage increases by 1d4, and the persistent poison damage increases by 2d4.

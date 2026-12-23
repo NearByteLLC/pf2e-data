@@ -1,0 +1,58 @@
+# generated
+# Monster Core 2 p. 302. Printed statistics; what no member carries is in the description as the printed line.
+id: ogre-spider
+level: 5
+size: huge
+traits:
+- animal
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 4
+  intelligence: -5
+  wisdom: 2
+  charisma: -4
+statistics:
+  perception: 13
+  armorClass: 22
+  fortitude: 15
+  reflex: 13
+  will: 9
+  acrobatics: 13
+  athletics: 13
+speedFeet: 30
+speeds:
+  climb: 30
+maximumHitPoints: 70
+senses:
+- kind: darkvision
+  acuity: precise
+strikes:
+- key: bite
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+  riders:
+  - ogre-spider-ogre-spider-venom
+- key: web
+  attackModifier: 13
+  rangeIncrementFeet: 30
+  riders:
+  - ogre-spider-web-trap
+grants:
+- kind: feature
+  value: ogre-spider-web-sense
+- kind: feature
+  value: ogre-spider-eerie-flexibility
+- kind: action
+  value: ogre-spider-ogre-spider-venom
+- kind: action
+  value: ogre-spider-web-trap
+- kind: feature
+  value: ogre-spider-ogre-spider-venom-exposure
+presentation:
+  name: Ogre Spider
+  slug: ogre-spider

@@ -1,0 +1,32 @@
+# Impossible Magic p. 141. Carried for spell lists, builds, and its stat-block text: the cast reports `glacial-skewer`
+# to the host, which runs the spell.
+id: glacial-skewer
+rank: 5
+traditions:
+- arcane
+- primal
+traits:
+- attack
+- cold
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 60
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: glacial-skewer
+presentation:
+  name: Glacial Skewer
+  slug: glacial-skewer
+  description: |-
+    You create a large spike of ice and launch it at a target. Make a ranged spell attack against the target’s AC. If it hits, the target takes 4d10 cold damage and 4d4 piercing damage, and is pushed 10 feet away from you. On a critical hit, the target takes double damage and is pushed 20 feet away from you. If the target is pushed into an obstacle or structure that’s Large or larger, the target becomes skewered by the ice spike and is immobilized for 1 minute or until it Escapes.
+
+    **Heightened (+1)** The cold damage is increased by 1d10, and the piercing damage is increased by 1d4.

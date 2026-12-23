@@ -1,0 +1,32 @@
+# generated
+# Monster Core 2 p. 144. Living Thunderclap: the area, the damage, the basic save are declared; what else the text says is left to the host.
+id: living-thunderclap-thunderbolt
+cost:
+  kind: actions
+  amount: 2
+traits:
+- electricity
+- primal
+- sonic
+area:
+  kind: emanation
+  sizeFeet: 15
+effects:
+- kind: requestSave
+  defense: fortitude
+  dc: 18
+  basic: true
+  damage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 12
+  - damageType: sonic
+    damage:
+      count: 2
+      sides: 6
+presentation:
+  name: Thunderbolt
+  slug: living-thunderclap-thunderbolt
+  description: |-
+    The living thunderclap emits a bolt of lightning that crashes with deafening thunder. The living thunderclap makes a lightning bolt Strike that deals 1d12 electricity damage. If it hits, the target and any creatures within a 15-foot emanation around the target take 2d6 sonic damage (DC 18 basic Fortitude save). Any creature that fails its save is also deafened for 1d4 rounds.

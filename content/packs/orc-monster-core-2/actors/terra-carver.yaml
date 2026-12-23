@@ -1,0 +1,90 @@
+# generated
+# Monster Core 2 p. 317. Printed statistics; what no member carries is in the description as the printed line.
+id: terra-carver
+level: 13
+size: huge
+traits:
+- earth
+- elemental
+attributes:
+  strength: 8
+  dexterity: -1
+  constitution: 6
+  intelligence: 4
+  wisdom: 0
+  charisma: 2
+statistics:
+  perception: 23
+  armorClass: 33
+  fortitude: 26
+  reflex: 19
+  will: 23
+  athletics: 27
+  intimidation: 22
+  lore:
+  - subject: Mining
+    value: 25
+speedFeet: 20
+speeds:
+  burrow: 10
+maximumHitPoints: 265
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 100
+languages:
+- settingSlot: earth-elemental-language
+speaks: false
+immunities:
+- bleed
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+strikes:
+- key: stone-tool
+  attackModifier: 26
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - versatile:
+    - bludgeoning
+    - slashing
+  riders:
+  - terra-carver-hew-stone
+- key: rock
+  attackModifier: 24
+  rangeIncrementFeet: 60
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - propulsive
+grants:
+- kind: feature
+  value: terra-carver-earthbound
+- kind: feature
+  value: terra-carver-crashing-fall
+- kind: action
+  value: terra-carver-territorial-retaliation
+- kind: action
+  value: terra-carver-carve-projectile
+- kind: action
+  value: terra-carver-hew-stone
+- kind: feature
+  value: terra-carver-stone-tunnels
+- kind: action
+  value: terra-carver-wedge
+presentation:
+  name: Terra Carver
+  slug: terra-carver
+  description: |-
+    **Weaknesses** crashing fall

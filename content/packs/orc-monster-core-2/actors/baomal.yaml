@@ -1,0 +1,98 @@
+# generated
+# Monster Core 2 p. 55. Printed statistics; what no member carries is in the description as the printed line.
+id: baomal
+level: 20
+size: gargantuan
+traits:
+- aberration
+- aquatic
+attributes:
+  strength: 10
+  dexterity: 2
+  constitution: 8
+  intelligence: -3
+  wisdom: 6
+  charisma: 1
+statistics:
+  perception: 34
+  armorClass: 46
+  fortitude: 36
+  reflex: 30
+  will: 34
+  athletics: 34
+  stealth: 31
+  survival: 37
+speedFeet: 50
+speeds:
+  swim: 80
+maximumHitPoints: 315
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 80
+languages:
+- settingSlot: otherworldly-language
+resistances:
+- type: bludgeoning
+  value: 10
+- type: piercing
+  value: 10
+- type: slashing
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 38
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 18
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: tsunami-jet
+  attackModifier: 38
+  rangeIncrementFeet: 500
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - brutal
+  riders:
+  - packId: orc-monster-core
+    id: push
+grants:
+- kind: feature
+  value: all-around-vision
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: baomal-doubled-reaction
+- kind: feature
+  value: baomal-psychic-static-aura
+- kind: feature
+  value: baomal-two-heads
+- kind: action
+  value: baomal-breath-of-the-sea
+- kind: action
+  value: baomal-shell-rake
+- kind: action
+  value: baomal-two-headed-strike
+- kind: action
+  value: improved-grab
+- kind: action
+  value: push
+  parameters:
+    distance: 40
+- kind: action
+  value: grab-extend
+presentation:
+  name: Baomal
+  slug: baomal
+  description: |-
+    **Ranged** [one-action] tsunami jet +38 (brutal, range 500 feet), **Damage** 4d10+18 bludgeoning plus Push 40 feet

@@ -1,0 +1,161 @@
+# generated
+# Monster Core 2 p. 187. Printed statistics; what no member carries is in the description as the printed line.
+id: winter-hag
+level: 7
+traits:
+- cold
+- hag
+- humanoid
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 4
+  wisdom: 3
+  charisma: 6
+statistics:
+  perception: 16
+  armorClass: 24
+  fortitude: 14
+  reflex: 13
+  will: 16
+  athletics: 13
+  deception: 17
+  diplomacy: 15
+  occultism: 15
+  survival: 14
+speedFeet: 25
+maximumHitPoints: 145
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: giant-language
+immunities:
+- cold
+- effectTrait: emotion
+weaknesses:
+- type: fire
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: ice-staff
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 7
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - two-hand: d8
+- key: claw
+  attackModifier: 16
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: coven
+- kind: feature
+  value: winter-hag-snow-vision
+- kind: feature
+  value: winter-hag-thaw-the-heart
+- kind: action
+  value: winter-hag-change-shape
+- kind: feature
+  value: winter-hag-ice-climb
+- kind: action
+  value: winter-hag-kiss-of-rime
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 25
+  attack: 17
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: howling-blizzard
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: ice-storm
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: environmental-endurance
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: frostbite
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 4
+    uses: constant
+presentation:
+  name: Winter Hag
+  slug: winter-hag
+  description: |-
+    **Perception** see the unseen
+
+    **Items** +1 staff
+
+    **Weaknesses** thaw the heart
+
+    **Speed** ice climb 25 feet
+
+    **Coven** A winter hag adds *howling blizzard*, *rewrite memory*, and *wall of ice* to their coven’s spells.

@@ -1,0 +1,26 @@
+# Impossible Magic p. 32. The proficiency increase is the class’s own row. A success on a Fortitude save becomes a
+# critical success.
+id: unnatural-fortitude
+level: 11
+traits:
+- necromancer
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - fortitude
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Unnatural Fortitude
+  slug: unnatural-fortitude
+  description: |-
+    Your body has been necromantically enhanced. Your proficiency rank for Fortitude saves increases to master. When you roll a success at a Fortitude save, you get a critical success instead.

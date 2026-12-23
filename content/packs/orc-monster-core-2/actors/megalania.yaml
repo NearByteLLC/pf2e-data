@@ -1,0 +1,70 @@
+# generated
+# Monster Core 2 p. 216. Printed statistics; what no member carries is in the description as the printed line.
+id: megalania
+level: 7
+size: huge
+traits:
+- animal
+attributes:
+  strength: 7
+  dexterity: 2
+  constitution: 4
+  intelligence: -4
+  wisdom: 2
+  charisma: -2
+statistics:
+  perception: 15
+  armorClass: 24
+  fortitude: 17
+  reflex: 15
+  will: 13
+  athletics: 15
+  stealth: 15
+speedFeet: 25
+speeds:
+  swim: 25
+maximumHitPoints: 125
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+strikes:
+- key: jaws
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 9
+  riders:
+  - packId: orc-monster-core
+    id: grab
+  - megalania-megalania-venom
+grants:
+- kind: action
+  value: megalania-megalania-venom
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 10
+        flat: 7
+- kind: action
+  value: grab
+- kind: feature
+  value: megalania-megalania-venom-exposure
+- kind: action
+  value: grab-extend
+presentation:
+  name: Megalania
+  slug: megalania
+  description: |-
+    **Skills** Stealth +15 (+17 in undergrowth)
+
+    **Swallow Whole** [one-action] Large, 2d10+7 bludgeoning, Rupture 16

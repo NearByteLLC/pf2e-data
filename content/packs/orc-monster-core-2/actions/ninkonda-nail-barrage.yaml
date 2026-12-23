@@ -1,0 +1,31 @@
+# generated
+# Monster Core 2 p. 29. Ninkonda: the area, the damage, the basic save, and the recovery are declared.
+id: ninkonda-nail-barrage
+cost:
+  kind: actions
+  amount: 2
+traits:
+- divine
+area:
+  kind: emanation
+  sizeFeet: 20
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 38
+  basic: true
+  damage:
+  - damageType: piercing
+    damage:
+      count: 14
+      sides: 8
+presentation:
+  name: Nail Barrage
+  slug: ninkonda-nail-barrage
+  description: |-
+    The ninkonda sprays a mass of nails that deal 14d8 piercing damage in a 20-foot emanation with a DC 38 basic Reflex save. They can’t use Nail Barrage again for 1d4 rounds.

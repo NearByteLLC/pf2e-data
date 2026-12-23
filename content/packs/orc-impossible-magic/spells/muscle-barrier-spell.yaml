@@ -1,0 +1,32 @@
+# Impossible Magic p. 183. Carried for spell lists, builds, and its stat-block text: the cast reports `muscle-barrier-
+# spell` to the host, which runs the spell.
+id: muscle-barrier-spell
+rank: 1
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- necromancer
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: muscle-barrier-spell
+presentation:
+  name: Muscle Barrier
+  slug: muscle-barrier-spell
+  description: |-
+    **Targets** 1 of your thralls
+
+    You transform a thrall into layers of thick muscle that wrap around you or an ally, providing both protection and a boost to strength. The thrall is split into pieces and flung toward a willing creature within 15 feet of it, destroying the thrall and granting that creature 10 temporary Hit Points that last for 1 minute. The creature gains a +1 status bonus to Athletics checks until the spell ends. The spell ends when all the temporary Hit Points are gone.
+
+    **Heightened (+1)** The temporary Hit Points increase by 10.

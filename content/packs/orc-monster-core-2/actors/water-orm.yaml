@@ -1,0 +1,87 @@
+# generated
+# Monster Core 2 p. 352. Printed statistics; what no member carries is in the description as the printed line.
+id: water-orm
+level: 10
+size: huge
+traits:
+- rare
+- aquatic
+- beast
+- water
+attributes:
+  strength: 8
+  dexterity: 5
+  constitution: 5
+  intelligence: -3
+  wisdom: 5
+  charisma: 0
+statistics:
+  perception: 21
+  armorClass: 30
+  fortitude: 21
+  reflex: 19
+  will: 17
+  athletics: 19
+  stealth: 23
+speedFeet: 20
+speeds:
+  swim: 50
+maximumHitPoints: 170
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: water-elemental-language
+speaks: false
+resistances:
+- type: cold
+  value: 10
+- type: fire
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 11
+  riders:
+  - packId: orc-monster-core
+    id: grab
+- key: tail
+  attackModifier: 24
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: water-orm-slow-metabolism
+- kind: feature
+  value: water-orm-undetectable
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 2
+        sides: 8
+        flat: 8
+- kind: action
+  value: water-orm-water-travel
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Water Orm
+  slug: water-orm
+  description: |-
+    **Swallow Whole** [one-action] Large, 2d8+8 bludgeoning, Rupture 22

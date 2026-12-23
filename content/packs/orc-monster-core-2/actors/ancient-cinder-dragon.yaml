@@ -1,0 +1,146 @@
+# generated
+# Monster Core 2 p. 119. Printed statistics; what no member carries is in the description as the printed line.
+id: ancient-cinder-dragon
+level: 19
+size: gargantuan
+traits:
+- uncommon
+- dragon
+- fire
+- primal
+attributes:
+  strength: 10
+  dexterity: 4
+  constitution: 8
+  intelligence: 5
+  wisdom: 6
+  charisma: 7
+statistics:
+  perception: 35
+  armorClass: 42
+  fortitude: 34
+  reflex: 30
+  will: 32
+  acrobatics: 30
+  athletics: 38
+  diplomacy: 35
+  intimidation: 37
+  nature: 36
+  stealth: 37
+speedFeet: 60
+speeds:
+  fly: 180
+maximumHitPoints: 425
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- settingSlot: fire-elemental-language
+immunities:
+- fire
+- condition: paralyzed
+- effectTrait: sleep
+weaknesses:
+- type: cold
+  value: 20
+strikes:
+- key: jaws
+  attackModifier: 36
+  effectTraits:
+  - fire
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 12
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 8
+    persistent: true
+  traits:
+  - magical
+- key: horn
+  attackModifier: 34
+  reachFeet: 20
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - magical
+- key: claw
+  attackModifier: 36
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 10
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+- key: tail
+  attackModifier: 34
+  reachFeet: 25
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - magical
+- key: wing
+  attackModifier: 34
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 8
+  damageType: slashing
+  damageModifier: 12
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: young-cinder-dragon-smoke-vision
+- kind: feature
+  value: ancient-cinder-dragon-dragon-heat
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 90
+    dc: 39
+- kind: action
+  value: ancient-cinder-dragon-boiling-blood
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: ancient-cinder-dragon-all-becomes-flame
+- kind: action
+  value: young-cinder-dragon-draconic-frenzy
+- kind: feature
+  value: young-cinder-dragon-draconic-momentum
+- kind: action
+  value: ancient-cinder-dragon-pyre-breath
+- kind: action
+  value: ancient-cinder-dragon-stoke-the-flames
+- kind: feature
+  value: saves-vs-primal-status-2
+presentation:
+  name: Ancient Cinder Dragon
+  slug: ancient-cinder-dragon
+  description: |-
+    **Frightful Presence** 90 feet, DC 39
+
+    **Reactive Strike** [reaction] Jaws only.

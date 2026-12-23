@@ -1,0 +1,110 @@
+# generated
+# Monster Core 2 p. 110. Printed statistics; what no member carries is in the description as the printed line.
+id: doru
+level: 1
+size: tiny
+traits:
+- div
+- fiend
+- unholy
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 1
+  intelligence: 3
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 4
+  reflex: 9
+  will: 7
+  acrobatics: 7
+  arcana: 8
+  deception: 6
+  religion: 5
+  stealth: 7
+speedFeet: 15
+speeds:
+  fly: 30
+maximumHitPoints: 20
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+weaknesses:
+- trait: holy
+  value: 3
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: bite
+  attackModifier: 9
+  effectTraits:
+  - poison
+  - unholy
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - doru-doru-venom
+grants:
+- kind: feature
+  value: doru-covetous-of-secrets
+- kind: action
+  value: doru-doru-venom
+- kind: feature
+  value: doru-doru-venom-exposure
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: read-omens
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+presentation:
+  name: Doru
+  slug: doru
+  description: |-
+    **Languages** telepathy (touch)
+
+    **Skills** Lore (any one) +10
+
+    **Divine Innate Spells** *invisibility* (self only)

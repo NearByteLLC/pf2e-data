@@ -1,0 +1,180 @@
+# generated
+# Monster Core 2 p. 85. Printed statistics; what no member carries is in the description as the printed line.
+id: sykever
+level: 15
+size: huge
+traits:
+- darvakka
+- shadow
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: 6
+  wisdom: 6
+  charisma: 7
+statistics:
+  perception: 29
+  armorClass: 37
+  fortitude: 25
+  reflex: 25
+  will: 31
+  arcana: 27
+  athletics: 29
+  intimidation: 28
+  religion: 27
+  stealth: 27
+  lore:
+  - settingSlot: shadow-plane
+    value: 27
+  - subject: Void
+    value: 27
+  - subject: Warfare
+    value: 27
+speedFeet: 40
+maximumHitPoints: 310
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: lifesense
+  acuity: precise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+resistances:
+- type: cold
+  value: 10
+weaknesses:
+- trait: holy
+  value: 10
+materialWeaknesses:
+- material: silver
+  amount: 10
+strikes:
+- key: horn
+  attackModifier: 31
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 12
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 10
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - magical
+- key: arm-spike
+  attackModifier: 31
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 12
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 10
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: sykever-entropys-shadow
+- kind: feature
+  value: vanyver-sunlight-powerlessness
+- kind: action
+  value: sykever-change-posture
+- kind: action
+  value: sykever-crush-item
+- kind: action
+  value: sykever-draining-gaze
+- kind: action
+  value: sykever-horned-rush
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 36
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 7
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: fly
+    rank: 8
+    uses: constant
+presentation:
+  name: Sykever
+  slug: sykever
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    **Skills** Athletics +29 (+31 to Disarm)
+
+    **Speed** fly
+
+    **Divine Innate Spells** *interplanar teleport* (to the Universe, the Void, or {{slot:shadowPlane}} only)

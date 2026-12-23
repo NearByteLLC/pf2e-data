@@ -1,0 +1,97 @@
+# generated
+# Monster Core 2 p. 137. Printed statistics; what no member carries is in the description as the printed line.
+id: house-drake
+level: 1
+size: tiny
+traits:
+- dragon
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 6
+  reflex: 8
+  will: 10
+  acrobatics: 7
+  society: 4
+  stealth: 7
+  survival: 6
+speedFeet: 15
+speeds:
+  fly: 40
+maximumHitPoints: 15
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: daemonic
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+immunities:
+- condition: paralyzed
+- effectTrait: sleep
+strikes:
+- key: jaws
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  riders:
+  - house-drake-silver-strike
+grants:
+- kind: action
+  value: house-drake-ferocious-will
+- kind: action
+  value: house-drake-silver-breath
+- kind: action
+  value: house-drake-silver-strike
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: alarm
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: soothe
+    rank: 1
+    uses: 1
+presentation:
+  name: House Drake
+  slug: house-drake

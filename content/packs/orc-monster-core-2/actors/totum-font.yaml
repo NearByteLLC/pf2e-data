@@ -1,0 +1,106 @@
+# generated
+# Monster Core 2 p. 325. Printed statistics; what no member carries is in the description as the printed line.
+id: totum-font
+level: 15
+size: large
+traits:
+- air
+- earth
+- elemental
+- fire
+- metal
+- water
+- wood
+attributes:
+  strength: 6
+  dexterity: 3
+  constitution: 4
+  intelligence: 8
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 30
+  armorClass: 35
+  fortitude: 26
+  reflex: 23
+  will: 29
+  acrobatics: 25
+  arcana: 30
+  athletics: 29
+  crafting: 30
+  nature: 31
+  lore:
+  - subject: Elemental
+    value: 33
+speedFeet: 25
+speeds:
+  fly: 60
+maximumHitPoints: 325
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: wood-elemental-language
+- settingSlot: earth-elemental-language
+- settingSlot: fire-elemental-language
+- settingSlot: air-elemental-language
+- settingSlot: metal-elemental-language
+- settingSlot: water-elemental-language
+strikes:
+- key: tendril
+  attackModifier: 30
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: totum-font-elemental-attunement
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: shield-block
+- kind: action
+  value: totum-font-briars-hold
+- kind: action
+  value: totum-font-brilliance-of-flame
+- kind: action
+  value: totum-font-elemental-eruption
+- kind: action
+  value: totum-font-entomb
+- kind: action
+  value: totum-font-overflowing-tide
+- kind: action
+  value: totum-font-serrated-flurry
+- kind: action
+  value: totum-font-tempest-charge
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 33
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Totum Font
+  slug: totum-font
+  description: |-
+    **Perception** all-around vision
+
+    **Languages** *truespeech*
+
+    **AC** 37 with shield raised
+
+    **Items** moderate sturdy shield (Hardness 13, HP 104, BT 52)
+
+    **Reactive Strike** [reaction] **Requirements** The font is attuned to air, fire, or water.
+
+    **Shield Block** [reaction] **Requirements** The font is attuned to earth, metal, or wood.

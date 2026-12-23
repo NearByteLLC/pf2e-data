@@ -1,0 +1,103 @@
+# generated
+# Monster Core 2 p. 136. Printed statistics; what no member carries is in the description as the printed line.
+id: dragonblood-occultist
+level: 3
+traits:
+- rare
+- dragonblood
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 0
+  intelligence: 4
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 10
+  armorClass: 18
+  fortitude: 6
+  reflex: 9
+  will: 12
+  acrobatics: 8
+  arcana: 9
+  deception: 8
+  occultism: 10
+  religion: 6
+  thievery: 10
+speedFeet: 25
+maximumHitPoints: 35
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: elven
+- settingSlot: underground-common-language
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 10
+  damageModifier: 4
+- key: fist
+  attackModifier: 10
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 10
+  damageModifier: 3
+grants:
+- kind: feature
+  value: dragonblood-occultist-draconic-willpower
+- kind: action
+  value: dragonblood-occultist-light-of-fate
+presentation:
+  name: Dragonblood Occultist
+  slug: dragonblood-occultist
+  description: |-
+    **Items** lantern

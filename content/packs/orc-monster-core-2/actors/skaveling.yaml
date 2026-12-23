@@ -1,0 +1,78 @@
+# generated
+# Monster Core 2 p. 287. Printed statistics; what no member carries is in the description as the printed line.
+id: skaveling
+level: 5
+size: large
+traits:
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: 6
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 6
+  charisma: 2
+statistics:
+  perception: 15
+  armorClass: 22
+  fortitude: 11
+  reflex: 13
+  will: 15
+  acrobatics: 13
+  athletics: 13
+  intimidation: 11
+speedFeet: 15
+speeds:
+  fly: 30
+maximumHitPoints: 80
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: echolocation
+  acuity: precise
+  rangeFeet: 40
+languages:
+- settingSlot: otherworldly-language
+- settingSlot: underground-common-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- condition: unconscious
+strikes:
+- key: fangs
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 8
+- key: wing
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: skaveling-echolocation
+- kind: action
+  value: skaveling-bone-chilling-screech
+- kind: action
+  value: skaveling-consume-flesh
+- kind: action
+  value: skaveling-feast-on-fear
+- kind: action
+  value: skaveling-swift-dart
+presentation:
+  name: Skaveling
+  slug: skaveling

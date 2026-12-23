@@ -1,0 +1,61 @@
+# generated
+# Monster Core 2 p. 198. Printed statistics; what no member carries is in the description as the printed line.
+id: incutilis
+level: 2
+size: tiny
+traits:
+- uncommon
+- aberration
+- amphibious
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 1
+  intelligence: 1
+  wisdom: 3
+  charisma: -1
+statistics:
+  perception: 7
+  armorClass: 17
+  fortitude: 7
+  reflex: 7
+  will: 9
+  athletics: 8
+  deception: 5
+  stealth: 9
+speedFeet: 5
+speeds:
+  climb: 5
+  swim: 40
+maximumHitPoints: 21
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- settingSlot: water-elemental-language
+strikes:
+- key: tentacle
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: action
+  value: incutilis-abandon-puppet
+- kind: action
+  value: incutilis-puppetmaster
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Incutilis
+  slug: incutilis

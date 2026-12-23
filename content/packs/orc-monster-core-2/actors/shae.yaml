@@ -1,0 +1,164 @@
+# generated
+# Monster Core 2 p. 284. Printed statistics; what no member carries is in the description as the printed line.
+id: shae
+level: 4
+traits:
+- shadow
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 1
+  intelligence: 3
+  wisdom: 2
+  charisma: 3
+statistics:
+  perception: 10
+  armorClass: 21
+  fortitude: 9
+  reflex: 11
+  will: 10
+  acrobatics: 13
+  deception: 9
+  occultism: 11
+  stealth: 13
+  lore:
+  - settingSlot: shadow-plane
+    value: 11
+speedFeet: 25
+speeds:
+  fly: 35
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+- shae-language
+- settingSlot: air-elemental-language
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-2
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-3
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-4
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: dagger-5
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+immunities:
+- precision
+resistances:
+- type: cold
+  value: 5
+- type: void
+  value: 5
+strikes:
+- key: dagger
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 5
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - slashing
+- key: dagger-ranged
+  attackModifier: 13
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 5
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - thrown
+  - versatile:
+    - slashing
+grants:
+- kind: feature
+  value: shae-shadow-shift
+- kind: action
+  value: shae-counterattack
+- kind: action
+  value: shae-slip
+- kind: action
+  value: shae-bide
+- kind: feature
+  value: shae-swift-steps
+- kind: feature
+  value: shae-tenebral-form
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 21
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vapor-form
+    rank: 4
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Shae
+  slug: shae
+  slots:
+    shadowPlane:
+      id: shadow-plane
+  description: |-
+    **Speed** swift steps, tenebral form
+
+    **Occult Innate Spells** *interplanar teleport* (self only, to {{slot:shadowPlane}} or Universe only)

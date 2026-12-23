@@ -1,0 +1,81 @@
+# generated
+# Monster Core 2 p. 254. Printed statistics; what no member carries is in the description as the printed line.
+id: ganzi-martial-artist
+level: 3
+traits:
+- human
+- humanoid
+- nephilim
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 0
+  intelligence: -1
+  wisdom: 2
+  charisma: 2
+statistics:
+  perception: 9
+  armorClass: 20
+  fortitude: 7
+  reflex: 11
+  will: 9
+  athletics: 10
+  acrobatics: 9
+  deception: 7
+  performance: 7
+  stealth: 9
+speedFeet: 35
+maximumHitPoints: 36
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: protean
+startingItems:
+- key: explorers-clothing
+  definition:
+    packId: orc-player-core
+    id: explorers-clothing
+  placement:
+    kind: worn
+- key: shuriken
+  definition:
+    packId: orc-player-core
+    id: shuriken
+  placement:
+    kind: held
+    hands:
+    - 0
+strikes:
+- key: foot
+  attackModifier: 11
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - sweep
+- key: shuriken
+  weapon: shuriken
+  attackModifier: 11
+  damageModifier: 5
+grants:
+- kind: action
+  value: ganzi-martial-artist-flurry-of-kicks
+- kind: action
+  value: ganzi-martial-artist-handspring-kick
+presentation:
+  name: Ganzi Martial Artist
+  slug: ganzi-martial-artist
+  description: |-
+    **Saves** +1 to saves vs. effects that cause the controlled condition
+
+    **Resistances** acid, electricity, or sonic 1 (chosen randomly each day)
+
+    **Divine Innate Spells** DC 19, attack +11; **2nd** two of the following chosen at random each day using 1d12 (1: acid grip; 2: blur; 3: humanoid form; 4: illusory object; 5: invisibility; 6: laughing fit; 7: noise blast; 8: paranoia; 9: resist energy; 10: see the unseen; 11: shatter; 12: telekinetic maneuver)

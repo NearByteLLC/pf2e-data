@@ -1,0 +1,230 @@
+# Impossible Magic p. 91. The eidolon is chosen for membership only, so it meets an eidolon prerequisite and grants
+# nothing else; this feat trains the eidolon’s two skills by the answer (another skill for each already trained, by the
+# overlap rule) and grants Manifest Eidolon. Not declared: the eidolon.
+id: summoner-dedication
+level: 2
+traits:
+- archetype
+- dedication
+- multiclass
+prerequisites:
+- kind: not
+  requirement:
+    kind: class
+    class: summoner
+- kind: attribute
+  attribute: charisma
+  minimum: 2
+choices:
+- name: archetypeEidolon
+  kind: classOption
+  count: 1
+  applies: membership
+  classOptionList:
+    class: summoner
+    choice: eidolon
+grants:
+- kind: action
+  value: manifest-eidolon
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: aberrant-eidolon
+- kind: proficiency
+  value: athletics
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: aberrant-eidolon
+- kind: proficiency
+  value: religion
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: angel-eidolon
+- kind: proficiency
+  value: diplomacy
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: angel-eidolon
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: anger-phantom-eidolon
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: anger-phantom-eidolon
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: beast-eidolon
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: beast-eidolon
+- kind: proficiency
+  value: arcana
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: construct-eidolon
+- kind: proficiency
+  value: crafting
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: construct-eidolon
+- kind: proficiency
+  value: religion
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: demon-eidolon
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: demon-eidolon
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: devotion-phantom-eidolon
+- kind: proficiency
+  value: medicine
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: devotion-phantom-eidolon
+- kind: proficiency
+  value: arcana
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: dragon-eidolon-arcane
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: dragon-eidolon-arcane
+- kind: proficiency
+  value: religion
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: dragon-eidolon-divine
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: dragon-eidolon-divine
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: dragon-eidolon-occult
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: dragon-eidolon-occult
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: dragon-eidolon-primal
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: dragon-eidolon-primal
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: fey-eidolon
+- kind: proficiency
+  value: deception
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: fey-eidolon
+- kind: proficiency
+  value: arcana
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: ooze-eidolon
+- kind: proficiency
+  value: athletics
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: ooze-eidolon
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: plant-eidolon
+- kind: proficiency
+  value: survival
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: plant-eidolon
+- kind: proficiency
+  value: religion
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: psychopomp-eidolon
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: psychopomp-eidolon
+- kind: proficiency
+  value: religion
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: undead-eidolon
+- kind: proficiency
+  value: intimidation
+  when:
+    kind: choice
+    name: archetypeEidolon
+    is: undead-eidolon
+category: archetype
+presentation:
+  name: Summoner Dedication
+  slug: summoner-dedication
+  description: |-
+    You’ve formed a bond with an eidolon, an entity that manifests in a physical body only through their link to your life force. You gain an eidolon as well as the Manifest Eidolon activity. Due to your tenuous link, you can’t gain or use tandem actions. Because you don’t have Act Together, only you or your eidolon can perform an exploration activity at one time.
+
+    Your eidolon is trained in unarmed attacks and unarmored defense, and shares your proficiency rank for Perception, saving throws, and skill checks. Choose an eidolon type. You become trained in your eidolon’s listed skills. For each of those skills that you’re already trained in, you become trained in a different skill of your choice. Your eidolon’s initial attributes are reduced. Instead of starting with a +4 attribute modifier in Strength or Dexterity and +2 in the other, your eidolon starts with a +3 in Strength or Dexterity and +2 in the other attribute. They otherwise gain the statistics listed for an eidolon of that type.
+
+    At 5th level, the eidolon’s attribute modifier that was reduced to +3 increases to +4, before applying attribute boosts. At levels 5, 10, 15, and 20, your eidolon also gets four attribute boosts, which follow the same rules as yours.

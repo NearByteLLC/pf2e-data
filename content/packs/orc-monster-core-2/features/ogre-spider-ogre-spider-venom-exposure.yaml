@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 302. Ogre Spider: exposes a creature its Strike damages.
+id: ogre-spider-ogre-spider-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: ogre-spider-ogre-spider-venom
+effects:
+- kind: applyAffliction
+  affliction: ogre-spider-ogre-spider-venom-affliction
+  recipient: target
+presentation:
+  name: Ogre Spider Venom
+  slug: ogre-spider-ogre-spider-venom-exposure

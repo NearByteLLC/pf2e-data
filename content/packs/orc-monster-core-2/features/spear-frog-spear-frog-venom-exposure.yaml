@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 158. Spear Frog: exposes a creature its Strike damages.
+id: spear-frog-spear-frog-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: spear-frog-spear-frog-venom
+effects:
+- kind: applyAffliction
+  affliction: spear-frog-spear-frog-venom-affliction
+  recipient: target
+presentation:
+  name: Spear Frog Venom
+  slug: spear-frog-spear-frog-venom-exposure

@@ -1,0 +1,119 @@
+# generated
+# Monster Core 2 p. 275. Printed statistics; what no member carries is in the description as the printed line.
+id: nucol
+level: 4
+traits:
+- fiend
+- sahkil
+- unholy
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: 0
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 11
+  armorClass: 20
+  fortitude: 13
+  reflex: 10
+  will: 11
+  athletics: 12
+  deception: 10
+  intimidation: 12
+  stealth: 10
+speedFeet: 30
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 100
+telepathy:
+  rangeFeet: 60
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-monster-core
+  id: requian
+immunities:
+- effectTrait: disease
+- effectTrait: fear
+resistances:
+- type: poison
+  value: 5
+weaknesses:
+- trait: holy
+  value: 5
+strikes:
+- key: tusk
+  attackModifier: 12
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+  extraDamage:
+  - damageType: spirit
+    damage:
+      count: 1
+      sides: 4
+  traits:
+  - deadly: d10
+  - magical
+  riders:
+  - nucol-nervous-consumption
+grants:
+- kind: feature
+  value: esipil-easy-to-call
+- kind: action
+  value: nucol-nervous-consumption
+- kind: action
+  value: esipil-skip-between
+- kind: action
+  value: nucol-spray-pus
+- kind: feature
+  value: nucol-nervous-consumption-exposure
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 20
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cleanse-affliction
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+presentation:
+  name: Nucol
+  slug: nucol

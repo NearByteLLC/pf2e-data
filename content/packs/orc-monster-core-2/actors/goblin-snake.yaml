@@ -1,0 +1,67 @@
+# generated
+# Monster Core 2 p. 168. Printed statistics; what no member carries is in the description as the printed line.
+id: goblin-snake
+level: 1
+size: small
+traits:
+- aberration
+- goblin
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: -2
+  wisdom: 0
+  charisma: 1
+statistics:
+  perception: 6
+  armorClass: 17
+  fortitude: 7
+  reflex: 10
+  will: 4
+  acrobatics: 7
+  athletics: 6
+  intimidation: 5
+  stealth: 7
+  survival: 4
+speedFeet: 25
+speeds:
+  burrow: 5
+  swim: 20
+maximumHitPoints: 15
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: goblin-language
+strikes:
+- key: fangs
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - finesse
+  - unarmed
+grants:
+- kind: feature
+  value: goblin-snake-snake-empathy
+- kind: action
+  value: goblin-snake-coiled-strike
+- kind: action
+  value: goblin-snake-coil
+- kind: action
+  value: goblin-snake-goblin-breath
+presentation:
+  name: Goblin Snake
+  slug: goblin-snake
+  description: |-
+    **Languages** snake empathy

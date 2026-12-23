@@ -1,0 +1,39 @@
+# Impossible Magic p. 124. Carried for spell lists, builds, and its stat-block text: the cast reports `blazing-fissure`
+# to the host, which runs the spell.
+id: blazing-fissure
+rank: 5
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- earth
+- fire
+- manipulate
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: line
+  sizeFeet: 120
+defense:
+  kind: reflex
+  basic: false
+effects:
+- kind: reportInformation
+  topic: blazing-fissure
+presentation:
+  name: Blazing Fissure
+  slug: blazing-fissure
+  description: |-
+    A thin crack rips through the earth, erupting with magma, then swiftly seals up. Each creature along the line and on solid ground takes 4d6 bludgeoning damage and 6d6 fire damage with a Reflex save.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes half damage.
+
+    **Failure** The creature takes full damage, and it falls prone.
+
+    **Critical Failure** The creature takes double damage, and it falls prone.
+
+    **Heightened (+1)** The damage increases by 1d6 bludgeoning and 1d6 fire.

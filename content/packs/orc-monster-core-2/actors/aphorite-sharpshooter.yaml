@@ -1,0 +1,127 @@
+# generated
+# Monster Core 2 p. 255. Printed statistics; what no member carries is in the description as the printed line.
+id: aphorite-sharpshooter
+level: 4
+traits:
+- human
+- humanoid
+- nephilim
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 0
+  charisma: 2
+statistics:
+  perception: 8
+  armorClass: 21
+  fortitude: 10
+  reflex: 12
+  will: 8
+  acrobatics: 10
+  athletics: 8
+  deception: 10
+  diplomacy: 10
+  intimidation: 10
+  lore:
+  - subject: Engineering
+    value: 12
+speedFeet: 20
+maximumHitPoints: 60
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-monster-core
+  id: utopian
+startingItems:
+- key: breastplate
+  definition:
+    packId: orc-player-core
+    id: breastplate
+  placement:
+    kind: worn
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: shortsword
+  definition:
+    packId: orc-player-core
+    id: shortsword
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-2
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-3
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-4
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+- key: bolts-5
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: shortsword
+  weapon: shortsword
+  attackModifier: 14
+  damageModifier: 8
+- key: crossbow
+  attackModifier: 14
+  rangeIncrementFeet: 60
+  reload: 1
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 6
+grants:
+- kind: feature
+  value: aphorite-sharpshooter-calculated-reload
+- kind: action
+  value: aphorite-sharpshooter-crystalline-dust
+- kind: action
+  value: aphorite-sharpshooter-hurtful-critique
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 18
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: sure-strike
+    rank: 1
+    uses: 1
+presentation:
+  name: Aphorite Sharpshooter
+  slug: aphorite-sharpshooter
+  description: |-
+    **Items** outrageous hat

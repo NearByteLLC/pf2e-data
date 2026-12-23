@@ -1,0 +1,171 @@
+# generated
+# Monster Core 2 p. 88. Printed statistics; what no member carries is in the description as the printed line.
+id: deep-one-hybrid
+level: 1
+traits:
+- human
+- humanoid
+attributes:
+  strength: 1
+  dexterity: 1
+  constitution: 2
+  intelligence: 1
+  wisdom: 4
+  charisma: 0
+statistics:
+  perception: 9
+  armorClass: 16
+  fortitude: 7
+  reflex: 5
+  will: 9
+  arcana: 4
+  athletics: 4
+  deception: 5
+  religion: 7
+  society: 4
+  lore:
+  - settingSlot: sea-demon-deity
+    value: 6
+speedFeet: 25
+speeds:
+  swim: 30
+maximumHitPoints: 20
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: dagger
+  definition:
+    packId: orc-player-core
+    id: dagger
+  placement:
+    kind: stowed
+- key: fishing-tackle
+  definition:
+    packId: orc-player-core
+    id: fishing-tackle
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: trident
+  definition:
+    packId: orc-player-core
+    id: trident
+  placement:
+    kind: stowed
+resistances:
+- type: piercing
+  value: 2
+strikes:
+- key: trident
+  attackModifier: 4
+  damage:
+    count: 1
+    sides: 8
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - thrown
+- key: dagger
+  attackModifier: 4
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - thrown
+  - versatile:
+    - slashing
+- key: dagger-ranged
+  attackModifier: 4
+  rangeIncrementFeet: 10
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 1
+  traits:
+  - agile
+  - thrown
+grants:
+- kind: feature
+  value: deep-one-hybrid-natural-swimmer
+- kind: feature
+  value: deep-one-hybrid-oceans-call
+spellcasting:
+- key: divine-prepared
+  tradition: divine
+  type: prepared
+  dc: 17
+  attack: 9
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: bless
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 1
+    count: 4
+  - spell:
+      packId: orc-player-core
+      id: heal
+    rank: 1
+  - spell:
+      packId: orc-player-core-2
+      id: bullhorn
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+  - spell:
+      packId: orc-player-core-2
+      id: haunting-hymn
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: cleric-domain
+  tradition: divine
+  type: focus
+  dc: 17
+  rank: 1
+  focusPoints: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: tidal-surge
+presentation:
+  name: Deep One Hybrid
+  slug: deep-one-hybrid
+  slots:
+    seaDemonDeity:
+      id: sea-demon-deity
+  description: |-
+    **Skills** Athletics +4 (+6 to Swim)
+
+    **Items** religious symbol, religious text of {{slot:seaDemonDeity}}, rope (50 feet)

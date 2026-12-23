@@ -1,0 +1,96 @@
+# generated
+# Monster Core 2 p. 117. Printed statistics; what no member carries is in the description as the printed line.
+id: doprillu
+level: 14
+traits:
+- aberration
+attributes:
+  strength: 8
+  dexterity: 6
+  constitution: 7
+  intelligence: 1
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 22
+  armorClass: 35
+  fortitude: 27
+  reflex: 28
+  will: 24
+  acrobatics: 26
+  athletics: 28
+  intimidation: 22
+  stealth: 24
+speedFeet: 40
+speeds:
+  climb: 40
+maximumHitPoints: 260
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- settingSlot: underground-common-language
+resistances:
+- type: fire
+  value: 15
+regeneration:
+  amount: 20
+  deactivatedBy:
+  - cold
+strikes:
+- key: fist
+  attackModifier: 30
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 16
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: doprillu-mask-of-power
+- kind: feature
+  value: doprillu-volcanic-veins
+- kind: action
+  value: doprillu-deflect-arrow
+- kind: action
+  value: doprillu-body-strike
+- kind: action
+  value: doprillu-whirlwind-throw
+- kind: feature
+  value: saves-vs-fear-status-2
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 28
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 6
+    uses: constant
+presentation:
+  name: Doprillu
+  slug: doprillu
+  description: |-
+    **Perception** see the unseen
+
+    **Immunities** enfeebled (while wearing their mask), slowed (while wearing their mask)

@@ -1,0 +1,84 @@
+# generated
+# Monster Core 2 p. 350. Printed statistics; what no member carries is in the description as the printed line.
+id: viper-vine
+level: 13
+size: large
+traits:
+- plant
+attributes:
+  strength: 8
+  dexterity: 5
+  constitution: 7
+  intelligence: -4
+  wisdom: 5
+  charisma: -3
+statistics:
+  perception: 22
+  armorClass: 33
+  fortitude: 26
+  reflex: 24
+  will: 22
+  athletics: 27
+  stealth: 24
+speedFeet: 20
+maximumHitPoints: 270
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+resistances:
+- type: poison
+  value: 15
+strikes:
+- key: jaws
+  attackModifier: 27
+  reachFeet: 10
+  damage:
+    count: 3
+    sides: 6
+  damageType: piercing
+  damageModifier: 11
+  extraDamage:
+  - damageType: poison
+    damage:
+      count: 3
+      sides: 6
+- key: vine
+  attackModifier: 25
+  reachFeet: 15
+  damage:
+    count: 3
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: viper-vine-cold-vulnerability
+- kind: action
+  value: viper-vine-captivating-pollen
+- kind: action
+  value: constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 3
+        sides: 8
+        flat: 8
+    dc: 33
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Viper Vine
+  slug: viper-vine
+  description: |-
+    **Constrict** [one-action] 3d8+8 bludgeoning, DC 33

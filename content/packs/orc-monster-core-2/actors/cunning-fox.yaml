@@ -1,0 +1,125 @@
+# generated
+# Monster Core 2 p. 304. Printed statistics; what no member carries is in the description as the printed line.
+id: cunning-fox
+level: 1
+size: small
+traits:
+- beast
+- incorporeal
+- spirit
+attributes:
+  strength: 1
+  dexterity: 3
+  constitution: 0
+  intelligence: 2
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 9
+  armorClass: 16
+  fortitude: 5
+  reflex: 8
+  will: 7
+  acrobatics: 6
+  deception: 6
+  stealth: 8
+  survival: 5
+speedFeet: 40
+maximumHitPoints: 15
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- bleed
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+resistances:
+- type: all
+  value: 2
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  nonMagicalMultiplier: 2
+strikes:
+- key: horn
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 8
+  damageType: force
+  damageModifier: 1
+  traits:
+  - finesse
+  - magical
+- key: jaws
+  attackModifier: 6
+  damage:
+    count: 1
+    sides: 4
+  damageType: force
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: action
+  value: cunning-fox-bond-with-mortal
+- kind: action
+  value: cunning-fox-bonded-strike
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: wanderers-guide
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: cleanse-cuisine
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-poison
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: stabilize
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Cunning Fox
+  slug: cunning-fox
+  description: |-
+    **Languages** *truespeech*

@@ -1,0 +1,29 @@
+# Impossible Magic p. 179. Carried for spell lists, builds, and its stat-block text: the cast reports `conjurers-
+# countermeasure-spell` to the host, which runs the spell.
+id: conjurers-countermeasure-spell
+rank: 3
+focus: true
+traditions:
+- arcane
+traits:
+- uncommon
+- focus
+- magus
+- manipulate
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: untilEndOfNextTurn
+effects:
+- kind: reportInformation
+  topic: conjurers-countermeasure-spell
+presentation:
+  name: Conjurer’s Countermeasure
+  slug: conjurers-countermeasure-spell
+  description: |-
+    You quickly create a barrier that protects you against the magic of spellcraft. You gain resistance 5 against damage from spells.
+
+    The resistance from this spell is cumulative with that of Arcane Cascade. If you’re in Arcane Cascade stance when the duration of *conjurer’s countermeasure* expires, the spell’s duration extends until Arcane Cascade ends.
+
+    **Heightened (+3)** The resistance increases by 5.

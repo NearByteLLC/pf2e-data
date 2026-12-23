@@ -1,0 +1,28 @@
+# Impossible Magic p. 152. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `lucky-number` to the host, which runs the spell.
+id: lucky-number
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+traits:
+- concentrate
+- contingency
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: lucky-number
+presentation:
+  name: Lucky Number
+  slug: lucky-number
+  description: |-
+    When you Cast this Spell, roll 1d10 and make a note of the result; this is your lucky number for the duration. You gain the following reaction. Once you use the reaction, the spell ends, and you become temporarily immune to *lucky number* until the next time you make your daily preparations.
+
+    **That’s My Number!** [reaction] (fortune) **Trigger** You roll your lucky number as your d20 result on a non-secret attack roll, saving throw, or skill check; **Effect** You call upon the fortune stored within your lucky number and reroll the triggering check. However, pushing your luck has a price: if your result on the reroll is the same number again, you critically fail, regardless of what degree of success you ordinarily would have received.

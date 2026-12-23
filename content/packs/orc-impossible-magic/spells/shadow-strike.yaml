@@ -1,0 +1,32 @@
+# Impossible Magic p. 162. Carried for spell lists, builds, and its stat-block text: the cast reports `shadow-strike` to
+# the host, which runs the spell.
+id: shadow-strike
+rank: 4
+traditions:
+- arcane
+- occult
+traits:
+- attack
+- concentrate
+- manipulate
+- void
+cast:
+  variants:
+  - actions: 3
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+defense:
+  kind: armorClass
+  basic: false
+effects:
+- kind: reportInformation
+  topic: shadow-strike
+presentation:
+  name: Shadow Strike
+  slug: shadow-strike
+  description: |-
+    You launch out a tendril of darkness that latches onto a target and pulls them toward you. Make a ranged spell attack against the target’s AC. On a hit, you deal 5d10 void damage, and the target is pulled up to 10 feet toward you. On a critical hit, you deal double the damage, and the target is pulled up to 20 feet toward you.
+
+    **Heightened (+1)** The damage increases by 1d10.

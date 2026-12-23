@@ -1,0 +1,226 @@
+# generated
+# Monster Core 2 p. 75. Printed statistics; what no member carries is in the description as the printed line.
+id: xiuh-coatl
+level: 12
+size: large
+traits:
+- rare
+- beast
+- coatl
+- holy
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 4
+  intelligence: 5
+  wisdom: 5
+  charisma: 6
+statistics:
+  perception: 23
+  armorClass: 33
+  fortitude: 20
+  reflex: 19
+  will: 25
+  acrobatics: 21
+  arcana: 23
+  athletics: 25
+  diplomacy: 26
+  intimidation: 26
+  nature: 23
+  occultism: 23
+  society: 21
+  stealth: 21
+  survival: 21
+speedFeet: 20
+speeds:
+  fly: 60
+maximumHitPoints: 220
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: thoughtsense
+  acuity: imprecise
+  rangeFeet: 60
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- electricity
+- fire
+weaknesses:
+- type: cold
+  value: 8
+strikes:
+- key: jaws
+  attackModifier: 25
+  damage:
+    count: 2
+    sides: 10
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: xiuh-coatl-thoughtsense
+- kind: action
+  value: greater-constrict
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 10
+        flat: 10
+    - damageType: electricity
+      damage:
+        count: 1
+        sides: 8
+    dc: 32
+- kind: action
+  value: xiuh-coatl-instrument-of-retribution
+- kind: action
+  value: xiuh-coatl-volcanic-lightning-breath
+- kind: action
+  value: mix-coatl-wrap-in-coils
+- kind: feature
+  value: xiuh-coatl-xiuh-coatl-venom
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 32
+  attack: 24
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 6
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mindlink
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairaudience
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: clairvoyance
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dream-message
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Xiuh Coatl
+  slug: xiuh-coatl
+  description: |-
+    **Greater Constrict** [one-action] 1d10+10 bludgeoning plus 1d8 electricity, DC 32
+
+    **Melee** [one-action] jaws +25 (magical), **Damage** 2d10+10 piercing plus 2d8 fire, xiuh coatl venom, and Grab
+
+    **Occult Innate Spells** *interplanar teleport* (self only); *invisibility* (self only)
+
+    **Rituals** DC 32; atone

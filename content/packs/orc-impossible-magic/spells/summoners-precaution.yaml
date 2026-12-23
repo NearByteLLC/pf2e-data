@@ -1,0 +1,29 @@
+# Impossible Magic p. 165. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds,
+# and its stat-block text: the cast reports `summoners-precaution` to the host, which runs the spell.
+id: summoners-precaution
+rank: 2
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- contingency
+- manipulate
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+duration:
+  kind: untilDailyPreparation
+effects:
+- kind: reportInformation
+  topic: summoners-precaution
+presentation:
+  name: Summoner’s Precaution
+  slug: summoners-precaution
+  description: |-
+    Conjuring an intricate weave of protective magic, you create a buffer in the link between yourself and your eidolon, allowing your bonded ally to sacrifice their existence to save you in a time of need. You gain the following reaction; after using it, the spell ends.
+
+    **Sever Conduit** [reaction] (concentrate) **Trigger** Your eidolon takes damage that would bring you to 0 Hit Points and comes from an effect other than a death effect; **Effect** You quickly extinguish the link with your eidolon, causing your bonded ally to wink out of existence before you can be laid low. Your eidolon unmanifests, and you can’t Manifest your Eidolon for 1 minute. In exchange, you don’t take the triggering damage, though your eidolon still suffers any other adverse effects that accompanied the damage.

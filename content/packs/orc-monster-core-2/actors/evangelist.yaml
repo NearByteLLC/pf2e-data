@@ -1,0 +1,89 @@
+# generated
+# Monster Core 2 p. 346. Printed statistics; what no member carries is in the description as the printed line.
+id: evangelist
+level: 6
+traits:
+- fiend
+- unholy
+- velstrac
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 2
+  intelligence: 0
+  wisdom: 1
+  charisma: 1
+statistics:
+  perception: 13
+  armorClass: 24
+  fortitude: 15
+  reflex: 14
+  will: 11
+  acrobatics: 13
+  athletics: 15
+  crafting: 10
+  intimidation: 15
+  religion: 11
+  lore:
+  - subject: Torture
+    value: 12
+speedFeet: 25
+maximumHitPoints: 90
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core-2
+  id: diabolic
+- settingSlot: shadow-language
+immunities:
+- cold
+weaknesses:
+- trait: holy
+  value: 5
+materialWeaknesses:
+- material: silver
+  amount: 5
+strikes:
+- key: morningstar
+  attackModifier: 17
+  effectTraits:
+  - unholy
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 7
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - magical
+  - versatile:
+    - piercing
+  riders:
+  - evangelist-grievous-wound
+grants:
+- kind: feature
+  value: augur-painsight
+- kind: feature
+  value: evangelist-unnerving-gaze
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: evangelist-focus-gaze
+- kind: action
+  value: evangelist-grievous-wound
+- kind: action
+  value: evangelist-unleash-weapon
+- kind: feature
+  value: saves-vs-magic-status-1
+presentation:
+  name: Evangelist
+  slug: evangelist
+  description: |-
+    **HP** regeneration 10 (deactivated by holy or silver)

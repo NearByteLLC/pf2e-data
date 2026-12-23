@@ -1,0 +1,18 @@
+# generated
+# Monster Core 2 p. 110. Doru: exposes a creature its Strike damages.
+id: doru-doru-venom-exposure
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventStrike
+    where:
+      kind: strikeRider
+      action: doru-doru-venom
+effects:
+- kind: applyAffliction
+  affliction: doru-doru-venom-affliction
+  recipient: target
+presentation:
+  name: Doru Venom
+  slug: doru-doru-venom-exposure

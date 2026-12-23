@@ -1,0 +1,89 @@
+# generated
+# Monster Core 2 p. 161. Printed statistics; what no member carries is in the description as the printed line.
+id: ghostly-mob
+level: 8
+size: gargantuan
+traits:
+- uncommon
+- ghost
+- incorporeal
+- troop
+- undead
+- unholy
+living: false
+voidHealing: true
+attributes:
+  strength: -5
+  dexterity: 4
+  constitution: 3
+  intelligence: 0
+  wisdom: 4
+  charisma: 4
+statistics:
+  perception: 16
+  armorClass: 25
+  fortitude: 15
+  reflex: 14
+  will: 18
+  acrobatics: 16
+  stealth: 18
+  lore:
+  - subject: Dwelling
+    value: 16
+speedFeet: 0
+speeds:
+  fly: 25
+maximumHitPoints: 105
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- settingSlot: undead-language
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- precision
+- condition: unconscious
+resistances:
+- type: all
+  value: 10
+  except:
+  - force
+  - strikeTrait: ghost-touch
+  - spirit
+  - vitality
+  nonMagicalMultiplier: 2
+weaknesses:
+- category: area
+  value: 8
+- category: splash
+  value: 8
+strikes: []
+grants:
+- kind: feature
+  value: ghostly-mob-site-bound
+- kind: feature
+  value: ghostly-mob-rejuvenation
+- kind: feature
+  value: troop-defenses
+- kind: action
+  value: ghostly-mob-clutching-hands
+- kind: action
+  value: ghostly-mob-frightful-chorus
+- kind: feature
+  value: troop-movement
+presentation:
+  name: Ghostly Mob
+  slug: ghostly-mob
+  description: |-
+    **Skills** Dwelling Lore +16 (applies to the place the mob is bound to)
+
+    **HP** 105 (4 segments); **Thresholds** 70 (3 segments), 35 (2 segments)
+
+    **HP** rejuvenation

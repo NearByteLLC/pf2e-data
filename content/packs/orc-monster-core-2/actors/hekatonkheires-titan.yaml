@@ -1,0 +1,149 @@
+# generated
+# Monster Core 2 p. 323. Printed statistics; what no member carries is in the description as the printed line.
+id: hekatonkheires-titan
+level: 24
+size: gargantuan
+traits:
+- rare
+- aberration
+- titan
+attributes:
+  strength: 12
+  dexterity: 10
+  constitution: 12
+  intelligence: 7
+  wisdom: 7
+  charisma: 9
+statistics:
+  perception: 43
+  armorClass: 52
+  fortitude: 44
+  reflex: 40
+  will: 37
+  acrobatics: 42
+  athletics: 48
+  intimidation: 45
+  occultism: 41
+  survival: 39
+speedFeet: 60
+speeds:
+  fly: 60
+maximumHitPoints: 500
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- effectTrait: death
+- effectTrait: disease
+strikes:
+- key: empty-weapon
+  attackModifier: 45
+  reachFeet: 50
+  damage:
+    count: 4
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 18
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 2
+      sides: 12
+  traits:
+  - magical
+  - versatile:
+    - piercing
+    - slashing
+- key: empty-weapon-ranged
+  attackModifier: 43
+  rangeIncrementFeet: 200
+  damage:
+    count: 4
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 18
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 2
+      sides: 12
+  traits:
+  - magical
+  - thrown
+  - versatile:
+    - piercing
+    - slashing
+grants:
+- kind: feature
+  value: hekatonkheires-titan-impossible-stature
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: hekatonkheires-titan-demolish-veil
+- kind: action
+  value: hekatonkheires-titan-hundred-dimension-grasp
+- kind: action
+  value: hekatonkheires-titan-hundred-handed-whirlwind
+- kind: action
+  value: hekatonkheires-titan-send-beyond
+- kind: action
+  value: hekatonkheires-titan-shape-emptiness
+- kind: feature
+  value: all-around-vision
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 48
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: phantasmagoria
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: seize-soul
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 10
+    uses: constant
+presentation:
+  name: Hekatonkheires Titan
+  slug: hekatonkheires-titan
+  description: |-
+    **Perception** truesight
+
+    **Saves** +4 status to all saves vs. mental or divine
+
+    **Speed** unfettered movement
+
+    **Reactive Strike** [reaction] The hekatonkheires gains 99 extra reactions on their turn that they can use only to make Reactive Strikes.

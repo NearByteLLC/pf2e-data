@@ -1,0 +1,136 @@
+# generated
+# Monster Core 2 p. 355. Printed statistics; what no member carries is in the description as the printed line.
+id: witchwyrd
+level: 6
+traits:
+- uncommon
+- humanoid
+attributes:
+  strength: 3
+  dexterity: 3
+  constitution: 1
+  intelligence: 4
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 12
+  armorClass: 22
+  fortitude: 13
+  reflex: 13
+  will: 15
+  arcana: 16
+  athletics: 15
+  deception: 15
+  diplomacy: 15
+  intimidation: 15
+  lore:
+  - subject: Desert
+    value: 14
+speedFeet: 25
+maximumHitPoints: 110
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+resistances:
+- type: force
+  value: 5
+strikes:
+- key: ranseur
+  attackModifier: 16
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 6
+  traits:
+  - disarm
+  - magical
+- key: fist
+  attackModifier: 15
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: action
+  value: witchwyrd-absorb-force
+- kind: action
+  value: witchwyrd-force-dart
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 23
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: resist-energy
+    rank: 4
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: carryall
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: phantasmal-minion
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 5
+    uses: constant
+presentation:
+  name: Witchwyrd
+  slug: witchwyrd
+  description: |-
+    **Languages** one or more planar languages, *truespeech*
+
+    **Skills** one or more Lore skills related to a specific plane
+
+    **Items** +1 ranseur

@@ -1,0 +1,154 @@
+# generated
+# Monster Core 2 p. 320. Printed statistics; what no member carries is in the description as the printed line.
+id: titan-of-the-azata-plane
+level: 21
+size: gargantuan
+traits:
+- rare
+- humanoid
+- titan
+attributes:
+  strength: 10
+  dexterity: 7
+  constitution: 8
+  intelligence: 6
+  wisdom: 8
+  charisma: 6
+statistics:
+  perception: 36
+  armorClass: 46
+  fortitude: 37
+  reflex: 34
+  will: 35
+  acrobatics: 36
+  athletics: 43
+  crafting: 37
+  diplomacy: 37
+  intimidation: 35
+  religion: 37
+  survival: 37
+speedFeet: 40
+speeds:
+  fly: 40
+maximumHitPoints: 400
+senses:
+- kind: darkvision
+  acuity: precise
+telepathy:
+  rangeFeet: 100
+languages:
+- packId: orc-player-core-2
+  id: chthonian
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+immunities:
+- effectTrait: death
+- effectTrait: disease
+strikes:
+- key: greatpick
+  attackModifier: 41
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 10
+  damageType: piercing
+  damageModifier: 20
+  traits:
+  - fatal: d12
+  - magical
+- key: fist
+  attackModifier: 38
+  reachFeet: 30
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 20
+  traits:
+  - agile
+- key: piercing-flash
+  attackModifier: 35
+  effectTraits:
+  - fire
+  - light
+  rangeIncrementFeet: 200
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 10
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 2
+      sides: 10
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: titan-of-the-azata-plane-impossible-stature
+- kind: action
+  value: titan-of-the-azata-plane-titanic-grasp
+- kind: action
+  value: titan-of-the-azata-plane-wide-cleave
+- kind: feature
+  value: saves-vs-mental-status-4
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 44
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: falling-stars
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: revival
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 8
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: scrying
+    rank: 6
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+presentation:
+  name: Titan of {{slot:azataPlane}}
+  slug: titan-of-the-azata-plane
+  slots:
+    azataPlane:
+      id: azata-plane
+  description: |-
+    **Perception** truesight
+
+    **Items** +2 greater resilient breastplate, +3 greater striking greatpick

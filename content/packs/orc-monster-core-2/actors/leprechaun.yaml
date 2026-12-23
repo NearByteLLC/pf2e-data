@@ -1,0 +1,119 @@
+# generated
+# Monster Core 2 p. 213. Printed statistics; what no member carries is in the description as the printed line.
+id: leprechaun
+level: 2
+size: small
+traits:
+- fey
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 1
+  intelligence: 3
+  wisdom: 3
+  charisma: 4
+statistics:
+  perception: 11
+  armorClass: 18
+  fortitude: 8
+  reflex: 11
+  will: 10
+  acrobatics: 8
+  deception: 9
+  nature: 7
+  performance: 9
+  thievery: 8
+  lore:
+  - subject: Gold
+    value: 7
+speedFeet: 30
+maximumHitPoints: 25
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+strikes:
+- key: club
+  attackModifier: 7
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+grants:
+- kind: action
+  value: leprechaun-create-object
+- kind: feature
+  value: leprechaun-leprechaun-magic
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 18
+  attack: 10
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-creature
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: runic-weapon
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vanishing-tracks
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Leprechaun
+  slug: leprechaun
+  description: |-
+    **Primal Innate Spells** *invisibility* (self only)

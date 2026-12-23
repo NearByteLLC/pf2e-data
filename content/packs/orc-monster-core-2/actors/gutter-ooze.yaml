@@ -1,0 +1,73 @@
+# generated
+# Monster Core 2 p. 240. Printed statistics; what no member carries is in the description as the printed line.
+id: gutter-ooze
+level: -1
+size: tiny
+traits:
+- mindless
+- ooze
+attributes:
+  strength: 0
+  dexterity: 3
+  constitution: 4
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 2
+  armorClass: 7
+  fortitude: 8
+  reflex: 3
+  will: 5
+  athletics: 5
+  stealth: 2
+speedFeet: 10
+speeds:
+  swim: 10
+maximumHitPoints: 20
+immunities:
+- acid
+- bleed
+- criticalHits
+- mental
+- effectTrait: mental
+- precision
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: pseudopod
+  attackModifier: 8
+  reachFeet: 5
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 0
+  traits:
+  - agile
+  - finesse
+  - versatile:
+    - piercing
+    - slashing
+  extraDamage:
+  - damageType: acid
+    damage:
+      flat: 1
+grants:
+- kind: feature
+  value: gutter-ooze-motion-sense
+- kind: action
+  value: gutter-ooze-slip-up
+- kind: feature
+  value: gutter-ooze-detritus
+- kind: feature
+  value: gutter-ooze-weak-acid
+presentation:
+  name: Gutter Ooze
+  slug: gutter-ooze
+  description: |-
+    **Perception** motion sense 30 feet, no vision
+
+    **Skills** Stealth +2 (+4 in urban environments)
+
+    **Melee** [one-action] pseudopod +8 (agile, finesse, reach 5 feet), **Damage** 1d4 bludgeoning, slashing, or piercing plus 1 acid; see detritus

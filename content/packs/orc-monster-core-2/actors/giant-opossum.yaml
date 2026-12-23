@@ -1,0 +1,82 @@
+# generated
+# Monster Core 2 p. 244. Printed statistics; what no member carries is in the description as the printed line.
+id: giant-opossum
+level: 2
+size: large
+traits:
+- animal
+attributes:
+  strength: 4
+  dexterity: 2
+  constitution: 3
+  intelligence: -4
+  wisdom: 2
+  charisma: 0
+statistics:
+  perception: 8
+  armorClass: 17
+  fortitude: 11
+  reflex: 8
+  will: 5
+  athletics: 8
+  stealth: 8
+  survival: 6
+speedFeet: 30
+speeds:
+  climb: 20
+maximumHitPoints: 35
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+resistances:
+- type: poison
+  value: 3
+strikes:
+- key: jaws
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 4
+  traits:
+  - deadly: d10
+- key: claw
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+- key: tail
+  attackModifier: 10
+  reachFeet: 15
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 4
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: action
+  value: giant-opossum-feign-death
+- kind: action
+  value: giant-opossum-revived-retaliation
+- kind: feature
+  value: giant-opossum-grasping-tail
+- kind: feature
+  value: saves-vs-disease-circumstance-2
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Giant Opossum
+  slug: giant-opossum

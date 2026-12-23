@@ -1,0 +1,137 @@
+# generated
+# Monster Core 2 p. 337. Printed statistics; what no member carries is in the description as the printed line.
+id: urdefhan-tormentor
+level: 5
+traits:
+- humanoid
+- unholy
+- urdefhan
+attributes:
+  strength: 3
+  dexterity: 1
+  constitution: 3
+  intelligence: 2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 13
+  armorClass: 21
+  fortitude: 11
+  reflex: 10
+  will: 15
+  acrobatics: 8
+  crafting: 9
+  intimidation: 11
+  occultism: 12
+  religion: 13
+speedFeet: 25
+maximumHitPoints: 75
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-monster-core
+  id: daemonic
+- settingSlot: underground-common-language
+startingItems:
+- key: warhammer
+  definition:
+    packId: orc-player-core
+    id: warhammer
+  placement:
+    kind: held
+    hands:
+    - 0
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- effectTrait: fear
+weaknesses:
+- type: vitality
+  value: 5
+voidHealing: true
+strikes:
+- key: warhammer
+  weapon: warhammer
+  attackModifier: 12
+  damageModifier: 5
+- key: jaws
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 5
+  riders:
+  - urdefhan-tormentor-wicked-bite
+grants:
+- kind: feature
+  value: urdefhan-tormentor-necrotic-decay
+- kind: action
+  value: urdefhan-tormentor-stoke-the-fervent
+- kind: action
+  value: urdefhan-tormentor-wicked-bite
+spellcasting:
+- key: divine-innate
+  tradition: divine
+  type: innate
+  dc: 23
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: false-vitality
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: see-the-unseen
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: gentle-landing
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: harm
+    rank: 1
+    uses: 1
+presentation:
+  name: Urdefhan Tormentor
+  slug: urdefhan-tormentor
+  description: |-
+    **Divine Innate Spells** *gentle landing* (self only)
+
+    **Rituals** DC 23; daemonic pact

@@ -1,0 +1,60 @@
+# generated
+# Monster Core 2 p. 78. Lacridaemon.
+id: lacridaemon-lacridaemon-venom-affliction
+level: 3
+traits:
+- poison
+- unholy
+save: fortitude
+dc: 20
+maximumDuration:
+  kind: rounds
+  amount: 6
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 4
+    damageType: poison
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 1
+      sides: 8
+    damageType: poison
+  - kind: applyCondition
+    condition: confused
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: stupefied
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Lacridaemon Venom
+  slug: lacridaemon-lacridaemon-venom-affliction

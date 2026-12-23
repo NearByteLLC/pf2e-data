@@ -1,0 +1,30 @@
+# Impossible Magic p. 129. Carried for spell lists, builds, and its stat-block text: the cast reports `companions-
+# shadow` to the host, which runs the spell.
+id: companions-shadow
+rank: 3
+traditions:
+- divine
+- occult
+- primal
+traits:
+- concentrate
+- manipulate
+- shadow
+- void
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: companions-shadow
+presentation:
+  name: Companion’s Shadow
+  slug: companions-shadow
+  description: |-
+    **Targets** your companion
+
+    The shadow of your companion joins in the fight. The first time your companion Strikes each round, their shadow can also make an unarmed Strike against a different creature within range using the same multiple attack penalty as the original attack. The shadow’s Strike deals void damage instead of any other damage type the Strike would normally do. Both attacks contribute to your companion’s multiple attack penalty as normal.

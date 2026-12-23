@@ -1,0 +1,43 @@
+# Impossible Magic p. 182. Carried for spell lists, builds, and its stat-block text: the cast reports `deathly-scream-
+# spell` to the host, which runs the spell.
+id: deathly-scream-spell
+rank: 1
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- auditory
+- concentrate
+- emotion
+- fear
+- focus
+- mental
+- necromancer
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: deathly-scream-spell
+presentation:
+  name: Deathly Scream
+  slug: deathly-scream-spell
+  description: |-
+    **Targets** 1 of your thralls
+
+    Your thrall lets forth a spectral scream that pierces the mind. While the sound is loud, only those closest can feel the true sting of death in it. Each creature within a 5-foot emanation of the target thrall takes 1d4 mental damage depending on its Will save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage.
+
+    **Failure** The target takes full damage and is frightened 1.
+
+    **Critical Failure** The target takes double damage and is frightened 2.
+
+    **Heightened (+1)** The mental damage increases by 1d4.

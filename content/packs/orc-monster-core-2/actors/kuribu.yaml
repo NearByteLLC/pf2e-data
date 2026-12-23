@@ -1,0 +1,102 @@
+# generated
+# Monster Core 2 p. 26. Printed statistics; what no member carries is in the description as the printed line.
+id: kuribu
+level: 3
+size: small
+traits:
+- angel
+- celestial
+- holy
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 1
+statistics:
+  perception: 11
+  armorClass: 17
+  fortitude: 6
+  reflex: 11
+  will: 9
+  acrobatics: 11
+  diplomacy: 8
+  religion: 9
+  stealth: 9
+speedFeet: 25
+speeds:
+  fly: 25
+maximumHitPoints: 45
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core-2
+  id: diabolic
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: empyrean
+startingItems:
+- key: composite-shortbow
+  definition:
+    packId: orc-player-core
+    id: composite-shortbow
+  placement:
+    kind: stowed
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+weaknesses:
+- trait: unholy
+  value: 5
+strikes:
+- key: fist
+  attackModifier: 11
+  effectTraits:
+  - holy
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: composite-shortbow
+  attackModifier: 11
+  effectTraits:
+  - holy
+  rangeIncrementFeet: 60
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 5
+  traits:
+  - deadly: d10
+  - magical
+  - propulsive
+grants:
+- kind: feature
+  value: kuribu-sentinels-aura
+- kind: action
+  value: kuribu-immobilizing-ambush
+- kind: action
+  value: kuribu-blessed-aspect
+- kind: action
+  value: kuribu-statue
+presentation:
+  name: Kuribu
+  slug: kuribu

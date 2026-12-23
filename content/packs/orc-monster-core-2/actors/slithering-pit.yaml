@@ -1,0 +1,72 @@
+# generated
+# Monster Core 2 p. 293. Printed statistics; what no member carries is in the description as the printed line.
+id: slithering-pit
+level: 7
+traits:
+- rare
+- mindless
+- ooze
+attributes:
+  strength: 7
+  dexterity: -5
+  constitution: 7
+  intelligence: -5
+  wisdom: 0
+  charisma: -5
+statistics:
+  perception: 9
+  armorClass: 14
+  fortitude: 18
+  reflex: 6
+  will: 11
+  athletics: 15
+  stealth: 10
+speedFeet: 10
+maximumHitPoints: 220
+senses:
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 60
+immunities:
+- acid
+- bleed
+- criticalHits
+- mental
+- effectTrait: mental
+- precision
+- condition: unconscious
+- effectTrait: visual
+strikes:
+- key: pseudopod
+  attackModifier: 18
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 9
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+grants:
+- kind: feature
+  value: slithering-pit-transparent
+- kind: feature
+  value: slithering-pit-breach-vulnerability
+- kind: action
+  value: slithering-pit-dimensional-pit
+- kind: action
+  value: slithering-pit-flurry-of-pods
+- kind: action
+  value: slithering-pit-out-you-go
+- kind: action
+  value: improved-grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Slithering Pit
+  slug: slithering-pit
+  description: |-
+    **Perception** no vision
+
+    **AC** 10 from inside the Dimensional Pit
