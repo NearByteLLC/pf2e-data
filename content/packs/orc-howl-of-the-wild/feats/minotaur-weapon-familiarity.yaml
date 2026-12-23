@@ -1,0 +1,45 @@
+# Howl of the Wild p. 43. The listed martial weapons count as simple.
+id: minotaur-weapon-familiarity
+level: 1
+traits:
+- minotaur
+prerequisites:
+- kind: trait
+  trait: minotaur
+grants:
+- kind: weaponAsCategory
+  value: battle-axe
+  as: simple
+- kind: weaponAsCategory
+  value: falchion
+  as: simple
+- kind: weaponAsCategory
+  value: glaive
+  as: simple
+- kind: weaponAsCategory
+  value: greataxe
+  as: simple
+- kind: criticalSpecialization
+  value: minotaur-weapon-familiarity
+  when:
+    kind: level
+    minimum: 5
+  where:
+    kind: any
+    requirements:
+    - kind: strikeWeapon
+      is: battle-axe
+    - kind: strikeWeapon
+      is: falchion
+    - kind: strikeWeapon
+      is: glaive
+    - kind: strikeWeapon
+      is: greataxe
+category: ancestry
+presentation:
+  name: Minotaur Weapon Familiarity
+  slug: minotaur-weapon-familiarity
+  description: |-
+    Your elders taught you to wield weapons that can split skulls and smash through shields. You have familiarity with the battle axe, falchion, glaive, and greataxe—for the purposes of proficiency, you treat these martial weapons as simple weapons.
+
+    At 5th level, whenever you get a critical hit with one of these weapons, you get its critical specialization effect.

@@ -1,0 +1,30 @@
+# Howl of the Wild p. 31. The 10 ancestry Hit Points are declared as 2 more; +1 circumstance bonuses to Balance checks
+# and to the DC against Trip.
+id: stoutheart-centaur
+prerequisites:
+- kind: ancestry
+  ancestry: centaur
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value: 2
+- kind: modify
+  fact: check
+  type: circumstance
+  when:
+    kind: useCheckTag
+    is: balance
+  value: 1
+- kind: modify
+  fact: dc
+  type: circumstance
+  when:
+    kind: useCheckTag
+    is: trip
+  value: 1
+presentation:
+  name: Stoutheart Centaur
+  slug: stoutheart-centaur
+  description: |-
+    You’re a hardy centaur, firm of stance and strong of heart. You gain 10 Hit Points from your ancestry instead of 8 and gain a +1 circumstance bonus to Acrobatics checks to Balance and to your Reflex DC to avoid being tripped.

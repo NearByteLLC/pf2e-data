@@ -1,0 +1,46 @@
+# Howl of the Wild p. 47. Rare. The printed list also offers languages of the setting, each a setting language with a
+# slot (eng/setting-terms.yaml) and left out, since a language choice takes language definitions. Magiphage is the
+# feature the ancestry grants.
+id: surki
+traits:
+- surki
+- humanoid
+- rare
+creatureTraits:
+- surki
+- humanoid
+hitPoints: 8
+size: medium
+speedFeet: 25
+boosts:
+- constitution
+flaws: []
+languages:
+- common
+- surki-language
+choices:
+- name: surkiFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: surkiLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - elven
+  - fey
+grants:
+- kind: feature
+  value: magiphage
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Surki
+  slug: surki

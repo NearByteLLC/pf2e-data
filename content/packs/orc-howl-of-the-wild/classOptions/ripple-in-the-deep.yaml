@@ -1,0 +1,31 @@
+# Howl of the Wild p. 61. Sets the witch’s spellcasting tradition to primal, trains the patron skill, and grants the
+# lesson’s hex and the spell the familiar learns, which is chosen. The introductory paragraph is left out. Not declared:
+# the patron’s familiar ability, which the host applies.
+id: ripple-in-the-deep
+choices:
+- name: rippleInTheDeepSpell
+  kind: spell
+  count: 1
+  options:
+  - dizzying-colors
+  - grease
+grants:
+- kind: proficiency
+  value: nature
+- kind: spell
+  value: sting-of-the-sea
+- kind: spell
+  choice: rippleInTheDeepSpell
+class: witch
+choice: patron
+spellcasting:
+  tradition: primal
+presentation:
+  name: Ripple in the Deep
+  slug: ripple-in-the-deep
+  description: |-
+    **Spell List** primal; **Patron Skill** Nature
+
+    **Lesson of Surface and Seas** Your patron teaches of the dangers and wonders of its domain, even at the very edges of the water. You gain the *sting of the sea* hex cantrip, and your familiar learns *dizzying colors* or *grease*.
+
+    **Familiar of Overwhelming Tides** Your familiar constantly drips with ocean water. When you Cast or Sustain a hex, you can cause a small wave to surge forth from your familiar. One creature within 10 feet of your familiar is pushed 5 feet away from your familiar.

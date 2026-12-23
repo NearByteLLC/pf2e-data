@@ -1,0 +1,54 @@
+# Howl of the Wild p. 17. Uncommon. The printed list also offers languages of the setting, each a setting language with
+# a slot (eng/setting-terms.yaml) and left out, since a language choice takes language definitions. Every athamaru also
+# knows the language of water elementals, which the host adds. The amphibious trait gives the swim Speed’s breathing.
+id: athamaru
+traits:
+- athamaru
+- amphibious
+- humanoid
+- uncommon
+creatureTraits:
+- athamaru
+- amphibious
+- humanoid
+hitPoints: 8
+size: medium
+speedFeet: 20
+boosts:
+- strength
+- wisdom
+flaws:
+- intelligence
+languages:
+- common
+choices:
+- name: athamaruFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: athamaruLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - alghollthu-language
+  - fey
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: replace
+  value: 25
+- kind: modify
+  fact: breathesWater
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Athamaru
+  slug: athamaru

@@ -1,0 +1,23 @@
+# Howl of the Wild p. 42. The horns deal 1d6 and gain the agile trait. Not declared: the Medium size in place of Large
+# (a heritage cannot change the creature’s size).
+id: littlehorn-minotaur
+prerequisites:
+- kind: ancestry
+  ancestry: minotaur
+strikes:
+- key: horns
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - unarmed
+  replace: true
+presentation:
+  name: Littlehorn Minotaur
+  slug: littlehorn-minotaur
+  description: |-
+    Though no less powerful, your frame (and your horns) are smaller than those of most other minotaurs. Instead of Large, your size is Medium. Your horns unarmed attack deals 1d6 piercing damage instead of 1d8, but it has the agile trait.

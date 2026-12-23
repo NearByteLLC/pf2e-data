@@ -1,0 +1,139 @@
+# Howl of the Wild p. 24. The unarmed attack is a choice among the 11 of the sidebar on p. 27 (`unarmed` is the fist). A
+# land Speed of 30 feet. Not declared: that the attack replaces the fist.
+id: running-animal
+prerequisites:
+- kind: ancestry
+  ancestry: awakened-animal
+choices:
+- name: runningAnimalAttack
+  kind: strike
+  applies: strike
+  count: 1
+strikes:
+- key: antler
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: beak
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: claw
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: fangs
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: unarmed
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  damageCategory: nonlethal
+  replace: true
+- key: horn
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: jaws
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: tail
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - trip
+  - unarmed
+- key: talon
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: tongue
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: wing
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+effects:
+- kind: modify
+  fact: speed
+  mode: replace
+  value: 30
+presentation:
+  name: Running Animal
+  slug: running-animal
+  description: |-
+    You are an animal meant for running at great speeds across land. Typically, you run on all fours like a dog, cheetah, or an iguana, but you could also use two legs like a kangaroo, emu, or penguin. You have a land Speed of 30 feet and one animal attack of your choice (typically claw, jaws, or tail; see the sidebar).

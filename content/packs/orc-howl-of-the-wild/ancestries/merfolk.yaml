@@ -1,0 +1,61 @@
+# Howl of the Wild p. 35. Uncommon. The printed list also offers languages of the setting, each a setting language with
+# a slot (eng/setting-terms.yaml) and left out, since a language choice takes language definitions. Every merfolk also
+# knows the language of water elementals, which the host adds. Aquatic Grace and Hydration are the features the ancestry
+# grants.
+id: merfolk
+traits:
+- merfolk
+- amphibious
+- humanoid
+- uncommon
+creatureTraits:
+- merfolk
+- amphibious
+- humanoid
+hitPoints: 8
+size: medium
+speedFeet: 5
+boosts:
+- dexterity
+- charisma
+flaws:
+- constitution
+languages:
+- common
+choices:
+- name: merfolkFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: merfolkLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - draconic
+  - elven
+  - fey
+grants:
+- kind: feature
+  value: aquatic-grace
+- kind: feature
+  value: hydration
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: replace
+  value: 25
+- kind: modify
+  fact: breathesWater
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Merfolk
+  slug: merfolk

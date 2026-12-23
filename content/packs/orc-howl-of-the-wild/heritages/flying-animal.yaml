@@ -1,0 +1,139 @@
+# Howl of the Wild p. 24. The unarmed attack is a choice among the 11 of the sidebar on p. 27 (`unarmed` is the fist).
+# No damage from falling. Not declared: that the attack replaces the fist.
+id: flying-animal
+prerequisites:
+- kind: ancestry
+  ancestry: awakened-animal
+choices:
+- name: flyingAnimalAttack
+  kind: strike
+  applies: strike
+  count: 1
+strikes:
+- key: antler
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: beak
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: claw
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: fangs
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: unarmed
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  damageCategory: nonlethal
+  replace: true
+- key: horn
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: jaws
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: tail
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - trip
+  - unarmed
+- key: talon
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: tongue
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: wing
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+effects:
+- kind: modify
+  fact: fallDistance
+  mode: replace
+  value: 0
+presentation:
+  name: Flying Animal
+  slug: flying-animal
+  description: |-
+    You are an animal that can take flight for long or sustained bursts, such as an eagle, bat, bee, or flying squirrel. The awakening process has disrupted your ability to fly as freely as you once did. What used to be an automatic process is now one that you must apply some thought to until it becomes automatic once again. You can still slow your descent, so you take no damage from falling, regardless of the distance you fall. Most flying awakened animals choose the Take Flight ancestry feat at 1st level to regain a limited ability to fly. You have a land Speed of 20 feet and one animal attack of your choice (typically beak, claw, jaws, talon, or wing; see the sidebar).

@@ -1,0 +1,25 @@
+# Howl of the Wild p. 92. The shotalashu companion’s advanced maneuver, which a nimble or savage companion gains through
+# its advancement. Carried for its stat-block text: the action reports `telepathic-pounce` to the host, which runs it.
+id: telepathic-pounce
+cost:
+  kind: actions
+  amount: 2
+traits:
+- mental
+- occult
+effects:
+- kind: reportInformation
+  topic: telepathic-pounce
+presentation:
+  name: Telepathic Pounce
+  slug: telepathic-pounce
+  description: |-
+    The shotalashu hunts by pinning its foes with not just its claws, but with its mind as well. One creature within 30 feet must attempt a Will save, with the following effects. This uses a trained DC using the shotalashu’s Charisma modifier or an expert DC if the shotalashu is specialized.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes a –5 foot status penalty to its Speeds for one round.
+
+    **Failure** The creature takes a –10 foot status penalty to its Speeds for one round. The shotalashu can then Leap.
+
+    **Critical Failure** The creature is off-guard and immobilized for one round. The shotalashu can then Leap.

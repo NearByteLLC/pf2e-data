@@ -1,0 +1,52 @@
+# Howl of the Wild p. 62. Carried for spell lists, builds, and its stat-block text: the cast reports `murmuration` to
+# the host, which runs the spell.
+id: murmuration
+rank: 1
+cantrip: true
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- uncommon
+- cantrip
+- concentrate
+- hex
+- sonic
+- witch
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: sustained
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: murmuration
+presentation:
+  name: Murmuration
+  slug: murmuration
+  description: |-
+    **Duration** sustained up to 1 minute
+
+    **Patron** Whisper of Wings
+
+    The target feels the brush of feathers against its skin and hears screeches in its ears, warning it to keep away from a creature you designate that’s within 30 feet of you when you Cast this Spell (which can include yourself). Once per round, if the target moves closer to the designated creature, it must attempt a Will save or take 1d4 piercing or sonic damage.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target takes half damage.
+
+    **Failure** The target takes full damage.
+
+    **Critical Failure** The target takes 1d4 sonic and 1d4 piercing damage, and if it attempts an attack roll or hostile skill check this round, it takes a –2 status penalty to the roll.
+
+    **Heightened (+1)** The damage increases by 1d4, or by 2d4 on a critical failure (1d4 of which is sonic and 1d4 of which is piercing).

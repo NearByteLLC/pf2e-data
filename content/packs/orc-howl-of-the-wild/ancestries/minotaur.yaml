@@ -1,0 +1,50 @@
+# Howl of the Wild p. 41. Uncommon. The printed list also offers languages of the setting, each a setting language with
+# a slot (eng/setting-terms.yaml) and left out, since a language choice takes language definitions. Every minotaur also
+# knows the language of giants, which the host adds. The horns are a natural unarmed attack, which a feature grants.
+id: minotaur
+traits:
+- minotaur
+- beast
+- humanoid
+- uncommon
+creatureTraits:
+- minotaur
+- beast
+- humanoid
+hitPoints: 10
+size: large
+speedFeet: 25
+boosts:
+- strength
+- constitution
+flaws:
+- charisma
+languages:
+- common
+choices:
+- name: minotaurFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: minotaurLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - cyclops-language
+  - dwarven
+  - fey
+grants:
+- kind: feature
+  value: minotaur-horns
+senses:
+- kind: darkvision
+  acuity: precise
+presentation:
+  name: Minotaur
+  slug: minotaur

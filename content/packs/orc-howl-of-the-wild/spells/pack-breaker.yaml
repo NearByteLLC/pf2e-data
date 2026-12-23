@@ -1,0 +1,43 @@
+# Howl of the Wild p. 60. Carried for spell lists, builds, and its stat-block text: the cast reports `pack-breaker` to
+# the host, which runs the spell.
+id: pack-breaker
+rank: 5
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- manipulate
+- mental
+- ranger
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: pack-breaker
+presentation:
+  name: Pack Breaker
+  slug: pack-breaker
+  description: |-
+    You can deceive creatures by changing their perception of their allies’ behavior. Each affected creature suspects their allies have changed allegiance, depending on the outcome of their Will save. Regardless of the effects of the saving throw, the creature is then temporarily immune to *pack breaker* for 1 hour.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature becomes unfriendly to all creatures to which it wasn’t already hostile, even those that were previously allies. It treats no one as an ally for 1 minute. Each of its former allies within its reach must attempt a save against *pack breaker*.
+
+    **Failure** As success, but the creature is also confused for 1 round.
+
+    **Critical Failure** As success, but the creature is confused for 1 minute.

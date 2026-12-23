@@ -1,0 +1,19 @@
+# Howl of the Wild p. 42. Cold resistance of half the level, minimum 1. The environmental cold step is left to the host.
+id: glacier-cavern-minotaur
+prerequisites:
+- kind: ancestry
+  ancestry: minotaur
+effects:
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Glacier Cavern Minotaur
+  slug: glacier-cavern-minotaur
+  description: |-
+    Your fur grows thick and warm, well suited to the frozen mountains in which you reside. You gain cold resistance equal to half your level (minimum of 1). Environmental cold effects are one step less extreme for you.

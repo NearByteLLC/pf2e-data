@@ -1,0 +1,32 @@
+# Howl of the Wild p. 60. Carried for spell lists, builds, and its stat-block text: the cast reports `warning-stripes`
+# to the host, which runs the spell.
+id: warning-stripes
+rank: 3
+focus: true
+traditions:
+- primal
+traits:
+- uncommon
+- concentrate
+- focus
+- morph
+- poison
+- ranger
+cast:
+  variants:
+  - actions: 1
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: reportInformation
+  topic: warning-stripes
+presentation:
+  name: Warning Stripes
+  slug: warning-stripes
+  description: |-
+    Your skin becomes painted with vivid stripes or bright aposematic swirls, warning other creatures of its toxic qualities. Any creature that touches you or hits you with an unarmed melee attack takes 2d8 poison damage.
+
+    If you have an animal companion, you can cast this spell on them instead, with a range of 30 feet.
+
+    **Heightened (+2)** The poison damage increases by 1d8.

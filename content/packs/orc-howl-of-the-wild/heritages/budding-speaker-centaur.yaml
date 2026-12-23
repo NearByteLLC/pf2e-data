@@ -1,0 +1,26 @@
+# Howl of the Wild p. 30. The tradition, divine or primal, is a choice, and one of its cantrips is an at-will innate
+# spell.
+id: budding-speaker-centaur
+prerequisites:
+- kind: ancestry
+  ancestry: centaur
+choices:
+- name: buddingSpeakerTradition
+  kind: tradition
+  options:
+  - divine
+  - primal
+- name: buddingSpeakerCantrip
+  kind: spell
+  spellList:
+    tradition: buddingSpeakerTradition
+    cantripOnly: true
+innateSpells:
+- choice: buddingSpeakerCantrip
+  traditionChoice: buddingSpeakerTradition
+  uses: atWill
+presentation:
+  name: Budding Speaker Centaur
+  slug: budding-speaker-centaur
+  description: |-
+    You were born with a spark of magic that could set you on the path to becoming a Greenspeaker or Faithspeaker. Select divine or primal. If you selected divine, you’re a Faithspeaker. If you selected primal, you’re a Greenspeaker. This choice can’t be changed. You gain one cantrip from the chosen spell list. You can cast this spell as an innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.

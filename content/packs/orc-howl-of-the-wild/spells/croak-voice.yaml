@@ -1,0 +1,43 @@
+# Howl of the Wild p. 84. Carried for spell lists, builds, and its stat-block text: the cast reports `croak-voice` to
+# the host, which runs the spell.
+id: croak-voice
+rank: 3
+traditions:
+- arcane
+- primal
+traits:
+- concentrate
+- curse
+- manipulate
+- morph
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+defense:
+  kind: fortitude
+  basic: false
+effects:
+- kind: reportInformation
+  topic: croak-voice
+presentation:
+  name: Croak Voice
+  slug: croak-voice
+  description: |-
+    You cause the target creature’s vocal chords to swell like those of a frog. The target must attempt a Fortitude save.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target’s voice becomes hoarse, and speaking becomes painful. Whenever it uses an action that has the auditory trait or attempts to Cast a Spell that doesn’t have the subtle trait, it must succeed at a DC 5 flat check or the action is lost. Once per round, the target can spend an Interact action to massage its throat, attempting a Fortitude save against your spell DC. On a success, the spell ends.
+
+    **Failure** As success, but using an action with the auditory trait also deals 2d10 mental damage to the target as the sound of its distorted voice grates on its ears.
+
+    **Critical Failure** As failure, but the damage for using an action with the auditory trait is doubled, and the target can’t use an Interact action to attempt a Fortitude save to end the effect early.
+
+    **Heightened (+1)** The damage for using an action with the auditory trait increases by 1d10.

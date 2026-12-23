@@ -1,0 +1,24 @@
+# Howl of the Wild p. 43. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Trains Society and Stealth (another skill if already trained, by the overlap rule) and trains Minotaur Lore.
+id: minotaur-lore
+level: 1
+traits:
+- minotaur
+prerequisites:
+- kind: trait
+  trait: minotaur
+grants:
+- kind: proficiency
+  value: society
+- kind: proficiency
+  value: stealth
+- kind: lore
+  value: Minotaur
+category: ancestry
+presentation:
+  name: Minotaur Lore
+  slug: minotaur-lore
+  description: |-
+    You were raised in a minotaur enclave or have spent a great deal of time studying your culture and ancestry. You become trained in Society and Stealth. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Minotaur Lore.

@@ -1,0 +1,24 @@
+# Howl of the Wild p. 25. One primal cantrip as an at-will innate spell, heightened like any cantrip.
+id: awakened-magic
+level: 1
+traits:
+- awakened-animal
+prerequisites:
+- kind: trait
+  trait: awakened-animal
+choices:
+- name: awakenedMagicCantrip
+  kind: spell
+  spellList:
+    tradition: primal
+    cantripOnly: true
+innateSpells:
+- choice: awakenedMagicCantrip
+  tradition: primal
+  uses: atWill
+category: ancestry
+presentation:
+  name: Awakened Magic
+  slug: awakened-magic
+  description: |-
+    When you awakened, primal magic was released within you. Choose one cantrip from the primal spell list. You can cast this spell as an primal innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.

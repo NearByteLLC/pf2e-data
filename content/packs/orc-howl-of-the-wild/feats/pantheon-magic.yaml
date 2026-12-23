@@ -1,0 +1,24 @@
+# Howl of the Wild p. 43. One divine cantrip as an at-will innate spell, heightened like any cantrip.
+id: pantheon-magic
+level: 1
+traits:
+- minotaur
+prerequisites:
+- kind: trait
+  trait: minotaur
+choices:
+- name: pantheonMagicCantrip
+  kind: spell
+  spellList:
+    tradition: divine
+    cantripOnly: true
+innateSpells:
+- choice: pantheonMagicCantrip
+  tradition: divine
+  uses: atWill
+category: ancestry
+presentation:
+  name: Pantheon Magic
+  slug: pantheon-magic
+  description: |-
+    The touch of divine meddling still runs through you, whether you want it or not. Choose one cantrip from the divine spell list. You can cast this cantrip as a divine innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.
