@@ -1,0 +1,68 @@
+# War of Immortals p. 163. A rank-4 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the hostility of animals and plants.
+id: wild-feast
+rank: 4
+traits:
+- rare
+- mythic
+castTimeMinutes: 480
+mythic:
+  resource: mythic-points
+primaryCaster:
+  proficiency: trained
+  skills:
+  - nature
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - diplomacy
+- skills:
+  - survival
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 500
+duration:
+  kind: days
+  amount: 3
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+heightening:
+- rank: 6
+  areaFeet: 1000
+- rank: 8
+  areaFeet: 2000
+- rank: 10
+  areaFeet: 4000
+presentation:
+  name: Wild Feast
+  slug: wild-feast
+  description: |-
+    **Cast** 8 hours; **Secondary Casters** 2
+
+    **Primary Check** Nature (mythic); **Secondary Checks** Diplomacy, Survival
+
+    **Area** 500-foot radius circle centered on you
+
+    **Duration** 3 days You draw forth latent hostility in the local flora and fauna. Even domesticated animals might turn on their owners.
+
+    **Critical Success** As success, except that animal companions, pets, familiars with the animal, fungus, or plant trait, and similar creatures (subject to the GM’s discretion) are also initially affected. Each day for the duration, during daily preparations, its master must succeed at a Diplomacy or Nature check against a DC equal to the ritual’s casting DC or the creature temporarily loses the minion trait and can’t be Commanded that day. The creature remains near its master but doesn’t help them in any way.
+
+    **Success** Carnivorous animals and plants in the area are automatically hostile toward humanoids and other natural enemies. Animal companions, pets, familiars with the animal, fungus, or plant trait, and similar creatures don’t turn on their masters, but attempts to Command an Animal or to Demoralize any creatures with the animal, fungus, or plant trait take a –2 status penalty.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** A terrible hunger awakens within the casters. Each caster is permanently cursed to hunger for the taste of flesh of their own ancestry; this is identical to the ghoul’s forbidden cravings curse, except the raw meat must be from a member of their own ancestry. The DC of this curse is equal to the ritual’s casting DC.
+
+    **Heightened (+2)** Double the ritual’s area.

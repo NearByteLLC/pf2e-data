@@ -1,0 +1,78 @@
+# War of Immortals p. 163. A rank-5 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: that each secondary check uses a skill
+# other than the primary check’s; that the book prints four secondary skills for three secondary casters; that it is
+# cast at night, and the darkness.
+id: world-in-shadow
+rank: 5
+traits:
+- uncommon
+- darkness
+- mythic
+castTimeMinutes: 480
+mythic:
+  resource: mythic-points
+primaryCaster:
+  proficiency: trained
+  skills:
+  - arcana
+  - nature
+  - occultism
+  - religion
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - arcana
+  - nature
+  - occultism
+  - religion
+- skills:
+  - arcana
+  - nature
+  - occultism
+  - religion
+- skills:
+  - arcana
+  - nature
+  - occultism
+  - religion
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 42240
+duration:
+  kind: days
+  amount: 5
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: World in Shadow
+  slug: world-in-shadow
+  description: |-
+    **Cast** 8 hours; **Secondary Casters** 3
+
+    **Primary Check** Arcana (mythic), Nature (mythic), or Occultism (mythic), Religion (mythic); **Secondary Checks** Arcana, Nature, Occultism, Religion (cannot be the same skill as for the primary check)
+
+    **Area** 8-mile radius circle centered on you
+
+    **Duration** 5 days
+
+    This ritual must be cast at night, at which point darkness becomes everlasting. Casters with darkvision gain a +1 circumstance bonus to their check to cast the ritual.
+
+    **Critical Success** As success, except that all light levels within the area are lowered by two steps toward darkness, and light effects that would counteract the darkness take a –2 status penalty to their counteract checks.
+
+    **Success** All light levels within the area are lowered by one step toward darkness. Areas that are already dark become magical darkness. Light effects that would counteract the darkness only do so in the area of the counteracting spell or effect (for example, 40 feet for a *light* spell).
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** The casters are all plunged into their own personal darknesses. For 1 week, each caster can see no farther than 5 feet regardless of ambient light level. Anything beyond that distance is treated as if it were in magical darkness that can’t be counteracted; darkvision and greater darkvision similarly can’t penetrate this darkness.

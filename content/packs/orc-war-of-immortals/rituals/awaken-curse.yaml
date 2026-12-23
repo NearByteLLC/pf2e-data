@@ -1,0 +1,62 @@
+# War of Immortals p. 158. A rank-8 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: that the target is a curse; the counteract
+# rank and the curse’s leap.
+id: awaken-curse
+rank: 8
+traits:
+- uncommon
+- mythic
+castTimeMinutes: 1440
+mythic:
+  resource: mythic-points
+primaryCaster:
+  proficiency: trained
+  skills:
+  - arcana
+  - occultism
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - arcana
+  - medicine
+  - occultism
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 5280
+duration:
+  kind: unlimited
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Awaken Curse
+  slug: awaken-curse
+  description: |-
+    **Cast** 1 day; **Secondary Casters** 2
+
+    **Primary Check** Arcana (mythic) or Occultism (mythic);
+
+    **Secondary Checks** Arcana, Medicine, or Occultism
+
+    **Target** 1 curse; **Range** 1 mile
+
+    **Duration** unlimited
+
+    You siphon a tiny portion of life force from each of the ritual’s casters to empower a curse against disrupting effects. The difficulty of the counteract check to remove the curse changes based on the success of the ritual. Additionally, the first three times the curse is successfully counteracted, it leaps to the closest possible target within 100 feet, forcing the new target to attempt a saving throw against the curse’s initial effects. Saves against the curse are attempted at the same DC as the curse when it was cast, subject to changes based on the ritual’s success. If any creature successfully saves against the curse’s initial effects, the curse dissipates harmlessly.
+
+    **Critical Success** The first counteract attempt against the curse automatically fails. After that, the curse’s counteract rank increases by 2 (to a maximum of 10).
+
+    **Success** The curse’s counteract rank increases by 1 (to a maximum of 10).
+
+    **Failure** The curse’s counteract rank is unchanged.
+
+    **Critical Failure** You fail to grasp the curse’s nuances and entangle yourself in its effects. The curse is lifted from the original target, and you and each secondary caster is affected by the curse with no saving throw.

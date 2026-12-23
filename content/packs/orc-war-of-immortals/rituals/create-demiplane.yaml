@@ -1,0 +1,95 @@
+# War of Immortals p. 159. A rank-8 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: that the secondary checks use the three
+# skills not used for the primary check; the demiplane, its size, traits, and features, and the larger size at 10th
+# rank.
+id: create-demiplane
+rank: 8
+traits:
+- rare
+- mythic
+- teleportation
+castTimeMinutes: 12960
+cost:
+  kind: material
+  amount: 800
+  currency: gp
+  consumed: true
+mythic:
+  resource: mythic-points
+primaryCaster:
+  proficiency: trained
+  skills:
+  - arcana
+  - nature
+  - occultism
+  - religion
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - arcana
+  - nature
+  - occultism
+  - religion
+- skills:
+  - arcana
+  - nature
+  - occultism
+  - religion
+- skills:
+  - arcana
+  - nature
+  - occultism
+  - religion
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+heightening:
+- rank: 10
+  cost:
+    kind: material
+    amount: 20000
+    currency: gp
+    consumed: true
+presentation:
+  name: Create Demiplane
+  slug: create-demiplane
+  description: |-
+    **Cast** 9 days; **Cost** precious materials worth a total value of 800 gp; **Secondary Casters** 3
+
+    **Primary Check** Arcana (mythic), Nature (mythic), Occultism (mythic), or Religion (mythic); **Secondary Checks** Arcana, Nature, Occultism, Religion (whichever three aren’t used for the primary check)
+
+    Few incantations are as renowned as the power to create worlds. To cast this ritual, you must be on the Astral Plane, the Ethereal Plane, or a plane that connects to one of the two. A demiplane created with this ritual exists on the Astral or Ethereal Plane. It can have the appearance of any mundane environment or structure, such as a glorious cathedral, a forest clearing, a comfortably furnished cavern, or anything else imaginable. All demiplanes have finite, unbreachable boundaries, which might resemble stone, wood, or something more unnatural, such as a wall of mist or unceasing void.
+
+    Demiplanes have environmental conditions appropriate for the Universe, though the primary caster can dictate a general climate or light level as well as whether the demiplane experiences seasons or a day-night cycle. The demiplane has no native plants or animals, but they can be introduced, and plants will grow in a demiplane’s light.
+
+    When you first cast *create demiplane*, the casters are teleported to the demiplane. The demiplane has no direct access to other worlds, so *interplanar teleport* or similar abilities are necessary to access it. As part of casting the ritual to create a new demiplane, you create a planar key to the demiplane that serves as an *interplanar teleport* locus for that demiplane. Most resemble ornate keys, but some take the form of maps, compasses, or dowsing rods.
+
+    If you have the original planar key to an existing demiplane and are also on that demiplane, you can cast this ritual again. Each time, you can either expand the demiplane’s size or add one special trait or feature described below. See pages 172–173 of *GM Core* for more information about these planar features.
+
+    - **Bounteous** The demiplane has a functional ecosystem with plants and animals appropriate to the environment. This ecosystem doesn’t require any additional effort on your part to maintain.
+    - **Elemental** The demiplane gains the air, earth, fire, metal, water, or wood planar essence trait.
+    - **Gravity** The demiplane gains a gravity trait of your choice.
+    - **Key** You create an additional planar key that can be used to access the demiplane with *interplanar teleport* and improve it with *create demiplane*.
+    - **Portal** You create a permanent gateway between the demiplane and a single other location. You must spend the ritual’s casting time constructing the gateway on the external side, which typically resembles an arch or doorway of some sort. The gate is always active, but it can be secured as you would any door.
+    - **Scope** The demiplane can be unbounded instead of finite, though still with the same size.
+
+    **Critical Success** You create a new demiplane whose area consists of 10 contiguous squares, each 100 feet on a side. The ceiling is 40 feet high. If modifying an existing demiplane, you can instead either add this area to the demiplane’s size or add two special traits or features.
+
+    **Success** As critical success, but the demiplane’s area is two squares, each 100 feet on a side, with a ceiling 20 feet high. If modifying an existing demiplane, you can add one special trait or feature.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** Something goes horribly wrong, and all casters are teleported to an unknown but hostile plane.
+
+    **Heightened (10th)** The ritual creates a square area 2,000 feet on a side, with a ceiling 60 feet high (or two contiguous areas of this size on a critical success). The cost of the ritual increases to 20,000 gp.

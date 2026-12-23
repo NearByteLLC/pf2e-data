@@ -1,0 +1,66 @@
+# War of Immortals p. 162. A rank-7 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: the sonic damage and its Heightened (+2)
+# increase.
+id: unbearable-cacophony
+rank: 7
+traits:
+- uncommon
+- curse
+- mythic
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 300
+  currency: gp
+  consumed: true
+mythic:
+  resource: mythic-points
+primaryCaster:
+  proficiency: trained
+  skills:
+  - performance
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - arcana
+- skills:
+  - nature
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 5280
+duration:
+  kind: days
+  amount: 3
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Unbearable Cacophony
+  slug: unbearable-cacophony
+  description: |-
+    **Cast** 1 day; **Cost** valuable crystals and tuning forks worth 300 gp; **Secondary Casters** 2
+
+    **Primary Check** Performance (mythic); **Secondary**
+
+    **Checks** Arcana, Nature **Area** 1-mile radius circle centered on you **Duration** 3 days You amplify the sound of every item and creature to impossible levels. Deaf creatures and creatures immune to sonic damage remain unaffected in most cases.
+
+    **Critical Success** As success, and you and the secondary casters gain sonic resistance equal to your level for the duration.
+
+    **Success** Any sound produced by a creature or object (such as a cricket, a ringing anvil, or a lion’s roar) deals sonic damage equal to the level of the creature or item (minimum 1) to every creature within 15 feet (basic Fortitude save with a DC equal to the ritual’s casting DC). For every size category over Tiny of the item or creature making noise, this damage increases by 2. Organized groups of creatures, such as a singing quartet or a swarm of insects, count as the next size category larger for this effect. Effects that normally deal sonic damage to creatures and objects ignore half the creature or object’s sonic resistance or Hardness.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** An intense sound of ringing echoes in each caster’s ears, imparting a weakness to sonic damage equal to their level for 1 day.
+
+    **Heightened (+2)** The increase in damage made by creatures larger than Tiny increases to 6 per size category.

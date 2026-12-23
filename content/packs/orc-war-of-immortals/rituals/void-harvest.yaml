@@ -1,0 +1,69 @@
+# War of Immortals p. 163. A rank-9 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the
+# standard DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each
+# degree is declared as narrative, and a failure as no effect. Not declared: that the Medicine check needs a master;
+# sustaining the ritual each year and the area’s growth; the Will save and the doomed condition.
+id: void-harvest
+rank: 9
+traits:
+- rare
+- curse
+- mythic
+- void
+castTimeMinutes: 480
+mythic:
+  resource: mythic-points
+primaryCaster:
+  proficiency: trained
+  skills:
+  - religion
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - medicine
+- skills:
+  - occultism
+- skills:
+  - lore
+  loreSubject: Void
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+area:
+  kind: emanation
+  sizeFeet: 5280
+duration:
+  kind: days
+  amount: 365
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Void Harvest
+  slug: void-harvest
+  description: |-
+    **Cast** 8 hours; **Secondary Casters** 3
+
+    **Primary Check** Religion (mythic); **Secondary Checks** Medicine (master), Occultism, Void Lore
+
+    **Area** 1-mile radius circle centered on you (see below)
+
+    **Duration** 1 year (see below)
+
+    The sky darkens over the affected area and the air becomes oppressive as you open a direct conduit to the Void, a plane of vast nothingness. Living creatures start to feel their life force draining away as the terror of oblivion begins to grip their hearts.
+
+    Each year on the anniversary of the ritual’s casting, a total of four casters can spend 1 hour at the center of the affected area to sustain the effect. To do so, one caster must spend 1 Mythic Point and succeed at a Religion check against the ritual’s casting DC. Each year the ritual is successfully sustained, the radius increases from its original point by 1 mile. The effect fades away if the check fails or if there are no other attempts to sustain the ritual.
+
+    **Critical Success** As success, but living creatures in the area take a –2 status penalty to saves against death effects or effects that deal void damage.
+
+    **Success** The first time each day a living creature in the area takes damage, it must succeed at a Will save with a DC equal to the ritual’s casting DC or gain the doomed 1 condition; if it already has the doomed condition, it instead increases the value of it by 1. Dead creatures can’t be raised or resurrected so long as their body remains in the ritual’s area. Undead creatures gain vitality resistance equal to their level while in the area.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** An explosion of energy from the Void washes over the casters. Each caster becomes drained 4. This condition can’t be removed for 1 week.
