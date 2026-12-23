@@ -1,0 +1,92 @@
+# generated
+# Feybound p. 113. Printed statistics; what no member carries is in the description as the printed line.
+id: monaciello
+level: 1
+size: tiny
+traits:
+- fey
+- gremlin
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: 2
+  wisdom: 3
+  charisma: 3
+statistics:
+  perception: 8
+  armorClass: 15
+  fortitude: 4
+  reflex: 7
+  will: 10
+  acrobatics: 6
+  athletics: 7
+  deception: 7
+  diplomacy: 7
+  religion: 6
+  stealth: 6
+  thievery: 6
+speedFeet: 25
+maximumHitPoints: 20
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: sack
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: monaciello-magic-sack
+- kind: action
+  value: monaciello-rude-blasphemy
+- kind: action
+  value: monaciello-hearts-desire
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+presentation:
+  name: Monaciello
+  slug: monaciello
+  description: |-
+    **Saves** +1 status to all saves vs. divine magic
+
+    **Items** magic sack

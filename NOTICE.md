@@ -73,6 +73,13 @@ This product is based on the following Licensed Material:
   Hurley, Jason Keeley, Joshua Kim, Avi Kool, Daniel Kwan, Luis Loza, Ron Lundeen, Liane Merciel, Jacob W. Michaels,
   Andrew Mullen, Quinn Murphy, K. Tessa Newton, Patrick Renie, Ember Rose, Solomon St. John, Michael Sayre, Shay Snow,
   Kendra Leigh Speedling, Alex Speidel, Ruvaid Virk, Jabari Weathers, and Isis Wozniakowska.
+- Pathfinder Feybound © 2026, Paizo Inc. Authors: Alexander Augunas, Rigby Bendele, Logan Bonner, Matt Byrd, Felix
+  Dritz, Eleanor Ferron, Ivis K. Flanagan, Josh Foster, Stephen Glicker, Steven Hammond, Logan Harper, BJ Hensley,
+  Vanessa Hoskins, Patrick Hurley, James Jacobs, Michelle Jones, Virginia Jordan, Jason Keeley, Priscilla N. Lagares,
+  Luis Loza, Ron Lundeen, Jacob W. Michaels, Ianara Natividad, K. Tessa Newton, Randy Price, Danita Rambo, Jessica
+  Redekop, Mikhail Rekun, Alistair Rigg, Alex Riggs, David N. Ross, Solomon St. John, Simone D. Sallé, David Schwartz,
+  Mark Seifter, Shay Snow, Kendra Leigh Speedling, Tan Shao Han, Jason Tondro, Andrew White, Costin Wilken-Schelling,
+  Scott D. Young, and Linda Zayas-Palmer.
 - Pathfinder Battlecry! © 2025 Paizo Inc., Authors: Logan Bonner, Jason Keeley, and Michael Sayre, with Saif
   Ansari, Kate Baker, Rigby Bendele, Tineke Bolleman, Jessica Catalan, Jeremy Corff, Rue Dickey, John Godek
   III, Alastor Guzman, Luis Loza, Dennis Muldoon, Ianara Natividad, Collette Quach, Stephen Radney-

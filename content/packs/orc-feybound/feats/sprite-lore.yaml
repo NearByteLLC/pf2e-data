@@ -1,0 +1,24 @@
+# Feybound p. 83. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains Nature and Performance (another skill if already trained, by the overlap rule) and trains Sprite Lore.
+id: sprite-lore
+level: 1
+traits:
+- sprite
+prerequisites:
+- kind: trait
+  trait: sprite
+grants:
+- kind: proficiency
+  value: nature
+- kind: proficiency
+  value: performance
+- kind: lore
+  value: Sprite
+category: ancestry
+presentation:
+  name: Sprite Lore
+  slug: sprite-lore
+  description: |-
+    You listened to your elders more than most sprites. You gain the trained proficiency rank in Nature and Performance. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Sprite Lore.

@@ -1,0 +1,116 @@
+# generated
+# Feybound p. 161. Printed statistics; what no member carries is in the description as the printed line.
+id: veredram
+level: 3
+size: small
+traits:
+- fey
+- sprite
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 3
+  intelligence: 0
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 12
+  armorClass: 19
+  fortitude: 10
+  reflex: 11
+  will: 6
+  acrobatics: 9
+  nature: 7
+  stealth: 11
+  survival: 10
+speedFeet: 25
+maximumHitPoints: 42
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: cytillesh-oil
+  definition:
+    packId: orc-player-core-2
+    id: cytillesh-oil
+  placement:
+    kind: stowed
+- key: cytillesh-oil-2
+  definition:
+    packId: orc-player-core-2
+    id: cytillesh-oil
+  placement:
+    kind: stowed
+- key: lethargy-poison
+  definition:
+    packId: orc-player-core-2
+    id: lethargy-poison
+  placement:
+    kind: stowed
+- key: lethargy-poison-2
+  definition:
+    packId: orc-player-core-2
+    id: lethargy-poison
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: prickly-vine
+  attackModifier: 12
+  damage:
+    count: 1
+    sides: 12
+  damageType: piercing
+  damageModifier: 3
+  traits:
+  - finesse
+  - magical
+- key: thorny-barb
+  attackModifier: 12
+  rangeIncrementFeet: 30
+  damage:
+    count: 1
+    sides: 10
+  damageType: piercing
+  damageModifier: 2
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: veredram-plant-passage
+- kind: feature
+  value: sneak-attack-1d6
+- kind: action
+  value: veredram-toxic-thorns
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 20
+  attack: 12
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: one-with-plants
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+    uses: atWill
+presentation:
+  name: Veredram
+  slug: veredram
+  description: |-
+    **Ranged** [one-action] thorny barb +12 (magical, range 30 feet), **Damage** 1d10+2 piercing
+
+    **Primal Innate Spells** *one with plants* (rosebush only)

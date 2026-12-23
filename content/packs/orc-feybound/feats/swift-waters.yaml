@@ -1,0 +1,38 @@
+# Feybound p. 78. A swim Speed by heritage: 15 feet for a naiad, 25 feet for an oceanid. Not declared: that an oceanid
+# swims at a land Speed greater than 25 feet.
+id: swift-waters
+level: 5
+traits:
+- nymph
+prerequisites:
+- kind: trait
+  trait: nymph
+- kind: any
+  requirements:
+  - kind: heritage
+    heritage: naiad-nymph
+  - kind: heritage
+    heritage: oceanid-nymph
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: atLeast
+  value: 15
+  when:
+    kind: heritage
+    heritage: naiad-nymph
+- kind: modify
+  fact: speed
+  key: swim
+  mode: atLeast
+  value: 25
+  when:
+    kind: heritage
+    heritage: oceanid-nymph
+category: ancestry
+presentation:
+  name: Swift Waters
+  slug: swift-waters
+  description: |-
+    Water is your home, and you move naturally there. If you have the naiad heritage, you gain a swim Speed of 15 feet. If you have the oceanid heritage, your swim Speed increases to equal your land Speed or 25 feet, whichever is greater.

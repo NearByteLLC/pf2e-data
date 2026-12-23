@@ -1,0 +1,93 @@
+# generated
+# Feybound p. 149. Printed statistics; what no member carries is in the description as the printed line.
+id: shadow-collector
+level: 8
+size: small
+traits:
+- fey
+- shadow
+attributes:
+  strength: 3
+  dexterity: 6
+  constitution: 4
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 19
+  armorClass: 26
+  fortitude: 13
+  reflex: 19
+  will: 15
+  acrobatics: 16
+  athletics: 15
+  deception: 17
+  stealth: 18
+  thievery: 17
+speedFeet: 30
+maximumHitPoints: 150
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: shadow-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: claw
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: feature
+  value: shadow-collector-shadow-menagerie
+- kind: action
+  value: shadow-collector-slip-behind
+- kind: feature
+  value: sneak-attack-2d6
+- kind: action
+  value: shadow-collector-steal-shadow
+- kind: action
+  value: shadow-collector-umbral-detonation
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 26
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: umbral-journey
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+presentation:
+  name: Shadow Collector
+  slug: shadow-collector

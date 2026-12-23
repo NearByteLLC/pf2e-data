@@ -1,0 +1,32 @@
+# generated
+# Feybound p. 157. Spring-heeled Jack: the area, the damage, the basic save, and the recovery are declared.
+id: spring-heeled-jack-exhale-flame
+cost:
+  kind: actions
+  amount: 2
+traits:
+- fire
+- primal
+area:
+  kind: cone
+  sizeFeet: 15
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  dc: 20
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 4
+      sides: 6
+presentation:
+  name: Exhale Flame
+  slug: spring-heeled-jack-exhale-flame
+  description: |-
+    The spring-heeled jack exhales a gout of bright blue fire that deals 4d6 fire damage in a 15-foot cone (DC 20 basic Reflex save). They can’t use Exhale Flame again for 1d4 rounds.

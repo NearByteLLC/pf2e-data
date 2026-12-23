@@ -1,0 +1,24 @@
+# Feybound p. 77. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains Nature and Survival (another skill if already trained, by the overlap rule) and trains Nymph Lore.
+id: nymph-lore
+level: 1
+traits:
+- nymph
+prerequisites:
+- kind: trait
+  trait: nymph
+grants:
+- kind: proficiency
+  value: nature
+- kind: proficiency
+  value: survival
+- kind: lore
+  value: Nymph
+category: ancestry
+presentation:
+  name: Nymph Lore
+  slug: nymph-lore
+  description: |-
+    No matter how far you get from home, your connection to your fey magic remains as strong as ever. You gain the trained proficiency rank in Nature and Survival. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Nymph Lore.

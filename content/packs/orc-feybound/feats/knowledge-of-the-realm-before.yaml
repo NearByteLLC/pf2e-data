@@ -1,0 +1,29 @@
+# Feybound p. 87. Trains Nature and Stealth (another skill for each already trained, by the overlap rule) and the Lore
+# the player names, one of the two the text gives.
+id: knowledge-of-the-realm-before
+level: 1
+traits:
+- fadrim
+prerequisites:
+- kind: trait
+  trait: fadrim
+choices:
+- name: realmBeforeLore
+  kind: lore
+  applies: lore
+grants:
+- kind: proficiency
+  value: nature
+- kind: proficiency
+  value: stealth
+category: ancestry
+presentation:
+  name: Knowledge of the Realm Before
+  slug: knowledge-of-the-realm-before
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    Your connection to {{slot:feyPlane}} has manifested in an innate understanding of the natural world and primal phenomena. Additionally, you have an uncanny knack for keeping out of sight. You become trained in Nature and Stealth. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for your choice of Fey Lore or a Lore about {{slot:feyPlane}}.

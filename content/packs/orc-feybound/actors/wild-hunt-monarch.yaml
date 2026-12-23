@@ -1,0 +1,216 @@
+# generated
+# Feybound p. 170. Printed statistics; what no member carries is in the description as the printed line.
+id: wild-hunt-monarch
+level: 20
+traits:
+- rare
+- fey
+- wild-hunt
+attributes:
+  strength: 10
+  dexterity: 6
+  constitution: 7
+  intelligence: 6
+  wisdom: 7
+  charisma: 10
+statistics:
+  perception: 35
+  armorClass: 46
+  fortitude: 33
+  reflex: 32
+  will: 35
+  acrobatics: 34
+  athletics: 38
+  diplomacy: 36
+  intimidation: 40
+  nature: 36
+  performance: 36
+  stealth: 37
+  survival: 41
+speedFeet: 40
+maximumHitPoints: 450
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: monarchs-glaive
+  definition:
+    packId: orc-player-core
+    id: glaive
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 20
+strikes:
+- key: monarchs-glaive
+  attackModifier: 38
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 8
+  damageType: slashing
+  damageModifier: 20
+  extraDamage:
+  - damageType: sonic
+    damage:
+      count: 1
+      sides: 6
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - deadly: d8
+  - forceful
+- key: horns
+  attackModifier: 38
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 20
+  traits:
+  - agile
+  riders:
+  - wild-hunt-monarch-brutal-gore
+grants:
+- kind: feature
+  value: wild-hunt-hound-greensight
+- kind: feature
+  value: wild-hunt-hound-planar-acclimation
+- kind: feature
+  value: wild-hunt-monarch-noblesse-oblige
+- kind: feature
+  value: wild-hunt-monarch-wild-hunt-link
+- kind: feature
+  value: wild-hunt-hound-instinctive-cooperation
+- kind: action
+  value: reactive-strike
+- kind: feature
+  value: wild-hunt-monarch-wild-gaze
+- kind: action
+  value: wild-hunt-monarch-brutal-gore
+- kind: action
+  value: wild-hunt-monarch-call-glaive
+- kind: action
+  value: wild-hunt-monarch-call-to-the-hunt
+- kind: action
+  value: wild-hunt-hound-focus-gaze
+- kind: action
+  value: wild-hunt-monarch-mercy-stroke
+- kind: action
+  value: wild-hunt-monarch-wild-reincarnation
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 40
+  attack: 32
+  cantripRank: 10
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: manifestation
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dominate
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: migration
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-stones
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: electric-arc
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 10
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 10
+    uses: constant
+presentation:
+  name: Wild Hunt Monarch
+  slug: wild-hunt-monarch
+  description: |-
+    **Languages** *speak with animals*, *speak with plants*
+
+    **Items** monarch’s glaive (functions as glaive)
+
+    **Rituals** DC 44; **8th** control weather; **6th** primal call (creatures with the wild hunt trait only)

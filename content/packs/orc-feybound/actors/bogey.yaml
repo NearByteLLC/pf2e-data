@@ -1,0 +1,81 @@
+# generated
+# Feybound p. 94. Printed statistics; what no member carries is in the description as the printed line.
+id: bogey
+level: 3
+size: small
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 2
+  dexterity: 3
+  constitution: 2
+  intelligence: -2
+  wisdom: 1
+  charisma: 3
+statistics:
+  perception: 9
+  armorClass: 19
+  fortitude: 7
+  reflex: 12
+  will: 8
+  acrobatics: 10
+  deception: 10
+  intimidation: 8
+  stealth: 10
+speedFeet: 30
+maximumHitPoints: 35
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: fey
+immunities:
+- effectTrait: fear
+materialWeaknesses:
+- material: cold-iron
+  amount: 4
+strikes:
+- key: claw
+  attackModifier: 10
+  damage:
+    count: 1
+    sides: 8
+  damageType: slashing
+  damageModifier: 4
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: action
+  value: bogey-devour-soul
+- kind: feature
+  value: bogey-surprise-attack
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 18
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+presentation:
+  name: Bogey
+  slug: bogey

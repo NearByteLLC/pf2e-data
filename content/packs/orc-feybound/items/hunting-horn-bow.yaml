@@ -1,0 +1,44 @@
+# generated
+# Feybound p. 32. A specific magic weapon, level 7: shortbow, with the base item's profile and its runes
+# (weapon-potency-1, striking).
+# Not declared: the Rallying Call activation and the effects its text describes, which are carried as text.
+id: hunting-horn-bow
+category: weapon
+level: 7
+price:
+  gold: 350
+bulk: '1'
+usage:
+  kind: held
+  hands: 1
+weapon:
+  category: martial
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: bow
+  rangeIncrementFeet: 60
+  reload: 0
+  ammunition: arrow
+  criticalSpecialization:
+    group: bow
+    effects:
+    - kind: pinToSurface
+      condition: immobilized
+      escapeDc: 10
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- deadly: d10
+labels:
+- magical
+undeclaredActivations: 1
+presentation:
+  name: Hunting Horn Bow
+  slug: hunting-horn-bow
+  description: |-
+    This *+1 striking shortbow* is made from an oryx horn hollowed out and reinforced with bone and leather. When turned around, the bow acts as a large hunting horn whose blast can be heard through even the densest forests, up to 5 miles away.
+
+    **Activate—Rallying Call** [two-actions] (auditory) **Frequency** once per day; **Effect** You signal your allies to close in on your prey. Choose one enemy within 60 feet. You and allies within 5 miles are quickened until the end of your next turn and can use the extra action only to Step or Stride toward the chosen enemy.

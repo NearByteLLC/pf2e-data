@@ -1,0 +1,43 @@
+# Feybound p. 52. A long cast: refused in an encounter, it advances the clock. Carried for spell lists, builds, and its
+# stat-block text: the cast reports `bottle-memory` to the host, which runs the spell. The printed name of a market is
+# dropped (Feybound p. 52).
+id: bottle-memory
+rank: 5
+traditions:
+- arcane
+- occult
+traits:
+- uncommon
+- concentrate
+- manipulate
+- mental
+cast:
+  cost:
+    kind: clock
+    minutes: 10
+target:
+  kind: creature
+  count: 1
+duration:
+  kind: unlimited
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: bottle-memory
+presentation:
+  name: Bottle Memory
+  slug: bottle-memory
+  description: |-
+    **Range** touch
+
+    Using techniques learned from memory merchants or similar entities, you extract up to 1 hour of memory from the target’s mind and store it within a conjured glass bottle. A willing target can choose to voluntarily get a critical failure on its Will save.
+
+    A *bottled memory* is a magical item with negligible Bulk that contains a swirling, multicolored, and viscous fluid; like most bottles, it has Hardness 0 and 1 HP. As an Interact action, a creature holding a *bottled memory* can uncork it and drink the contents within. They immediately experience the captured memory as a vivid hallucination that renders them stunned 1. From that point on, they recall the memory as if they’d experienced it themself, though they instinctively know that it’s an implanted memory. If a *bottled memory* is broken, the memory contained within is lost. Only powerful magic such as a *wish* ritual can retrieve a memory lost this way.
+
+    **Success** The spell has no effect.
+
+    **Failure** You create a *bottled memory* containing the intended memory in your possession, and the target innately knows it contains a lost memory of theirs.
+
+    **Critical Failure** As failure, but the target has no idea what you’ve done.

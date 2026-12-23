@@ -1,0 +1,41 @@
+# Feybound p. 45. Carried for spell lists, builds, and its stat-block text: the cast reports `curse-of-the-toad-prince`
+# to the host, which runs the spell.
+id: curse-of-the-toad-prince
+rank: 6
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- rare
+- concentrate
+- curse
+- incapacitation
+- manipulate
+- polymorph
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+defense:
+  kind: will
+  basic: false
+effects:
+- kind: reportInformation
+  topic: curse-of-the-toad-prince
+presentation:
+  name: Curse of the Toad Prince
+  slug: curse-of-the-toad-prince
+  description: |-
+    **Targets** 1 humanoid creature; **Duration** varies
+
+    If someone acts like a toad in your presence, it doesn’t go unpunished. With a wiggle of your fingers, you transform your target into a common toad, leaving it hopping around. The target must attempt a Will save. You can Dismiss this spell.
+
+    **Critical Success** The target is unaffected.
+
+    **Success** The target’s insides churn. It is sickened 1 and drops anything it’s holding.
+
+    **Failure** The target turns into a Tiny harmless toad for 1 minute, with the effects of *pest form*. Any items it was holding fall into an adjacent space. The target can concentrate on its original form as a 3-action activity, attempting a new Will save to end the effect immediately.
+
+    **Critical Failure** As failure, but the duration is a year and a day or until you Dismiss the spell, whichever comes first. The target can’t attempt to regain its original form by concentrating.

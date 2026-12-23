@@ -1,0 +1,23 @@
+# Feybound p. 78. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Grants the Natural Medicine feat.
+id: healing-flame
+level: 5
+traits:
+- nymph
+prerequisites:
+- kind: trait
+  trait: nymph
+- kind: heritage
+  heritage: hesperid-nymph
+- kind: training
+  statistic: nature
+  rank: trained
+grants:
+- kind: feat
+  value: natural-medicine
+category: ancestry
+presentation:
+  name: Healing Flame
+  slug: healing-flame
+  description: |-
+    You channel sunlight into life-giving flames. You gain the Natural Medicine skill feat. As long as you have access to fire, you gain the +2 circumstance bonus to your check to Treat Wounds using Nature granted by the feat, and you restore an additional 1d4 Hit Points on a success. The additional healing increases to 2d4 if you’re an expert in Nature, 3d4 if you’re a master in Nature, and 5d4 if you’re legendary in Nature.

@@ -1,0 +1,101 @@
+# generated
+# Feybound p. 159. Printed statistics; what no member carries is in the description as the printed line.
+id: kirakor
+level: 1
+size: tiny
+traits:
+- fey
+- sprite
+attributes:
+  strength: -1
+  dexterity: 4
+  constitution: 1
+  intelligence: 0
+  wisdom: 2
+  charisma: 4
+statistics:
+  perception: 7
+  armorClass: 16
+  fortitude: 4
+  reflex: 10
+  will: 7
+  acrobatics: 6
+  diplomacy: 7
+  performance: 7
+speedFeet: 25
+maximumHitPoints: 20
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 3
+strikes:
+- key: leg
+  attackModifier: 9
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 1
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: sour-note
+  attackModifier: 9
+  rangeIncrementFeet: 30
+  effectTraits:
+  - sonic
+  damage:
+    count: 1
+    sides: 6
+  damageType: sonic
+  damageModifier: 2
+  traits:
+  - magical
+grants:
+- kind: action
+  value: kirakor-jaunty-jig
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: jump
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+presentation:
+  name: Kirakor
+  slug: kirakor
+  description: |-
+    **Ranged** [one-action] sour note +9 (magical, range 30 feet, sonic), **Damage** 1d6+2 sonic

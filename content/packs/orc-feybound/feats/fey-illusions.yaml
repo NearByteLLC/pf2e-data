@@ -1,0 +1,45 @@
+# Feybound p. 72. One innate spell once per day, of 1st rank and one rank higher at 7th level and every 2 levels after.
+# The spell is chosen when the feat is taken, where the printed feat lets it be chosen at each casting. Not declared:
+# that a Tiny creature may appear Small.
+id: fey-illusions
+level: 5
+traits:
+- gremlin
+prerequisites:
+- kind: trait
+  trait: gremlin
+choices:
+- name: feyIllusionsSpell
+  kind: spell
+  options:
+  - illusory-disguise
+  - illusory-object
+innateSpells:
+- choice: feyIllusionsSpell
+  tradition: primal
+  uses: 1
+  heighten:
+    spellRank:
+      of: level
+      steps:
+      - from: 7
+        value: 2
+      - from: 9
+        value: 3
+      - from: 11
+        value: 4
+      - from: 13
+        value: 5
+      - from: 15
+        value: 6
+      - from: 17
+        value: 7
+      - from: 19
+        value: 8
+      otherwise: 1
+category: ancestry
+presentation:
+  name: Fey Illusions
+  slug: fey-illusions
+  description: |-
+    Gremlins aren’t really known for their disguises, but they’re distinctive-looking fey. Sometimes you need to walk among mortals without having things thrown at you. You can cast *illusory disguise* or *illusory object* once per day as a primal innate spell. If you’re Tiny, you can use this *illusory disguise* to appear as a Small creature. At 7th level, the spell is heightened to 2nd rank, and every 2 levels thereafter, the spell is heightened an additional spell rank.

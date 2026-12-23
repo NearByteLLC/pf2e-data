@@ -1,0 +1,122 @@
+# generated
+# Feybound p. 145. Printed statistics; what no member carries is in the description as the printed line.
+id: sangoi
+level: 7
+size: small
+traits:
+- fey
+attributes:
+  strength: 1
+  dexterity: 6
+  constitution: 4
+  intelligence: 2
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 15
+  reflex: 18
+  will: 14
+  acrobatics: 17
+  athletics: 15
+  deception: 16
+  diplomacy: 16
+  intimidation: 13
+  nature: 11
+  stealth: 17
+  thievery: 17
+speedFeet: 20
+maximumHitPoints: 90
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: bloodsense
+  channel: other
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: jaws
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 4
+- key: claw
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 7
+  traits:
+  - agile
+  - finesse
+  riders:
+  - sangoi-curse-of-misery
+grants:
+- kind: feature
+  value: sangoi-bloodsense
+- kind: feature
+  value: sangoi-sunlight-transparency
+- kind: action
+  value: sangoi-blood-rage
+- kind: feature
+  value: sangoi-sideways-glance
+- kind: action
+  value: sangoi-curse-of-misery
+- kind: feature
+  value: sneak-attack-2d6
+- kind: action
+  value: sangoi-vicious-draught
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 25
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+    uses: constant
+presentation:
+  name: Sangoi
+  slug: sangoi
+  description: |-
+    **Languages** *speak with animals*
+
+    **AC** 22 during blood rage
+
+    **Primal Innate Spells** *invisibility* (self only); *command* (animals only)

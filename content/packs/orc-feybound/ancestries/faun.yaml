@@ -1,0 +1,48 @@
+# Feybound p. 63. Uncommon. The printed list also offers languages of the setting, each a setting language with a slot
+# (eng/setting-terms.yaml) and left out, since a language choice takes language definitions.
+id: faun
+traits:
+- faun
+- fey
+- humanoid
+- uncommon
+creatureTraits:
+- faun
+- fey
+- humanoid
+hitPoints: 8
+size: medium
+speedFeet: 30
+boosts:
+- dexterity
+- charisma
+flaws:
+- wisdom
+languages:
+- common
+- fey
+choices:
+- name: faunFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+- name: faunLanguages
+  kind: language
+  count:
+    of:
+      attribute: intelligence
+      at: levelOne
+    plus: 0
+    minimum: 0
+  applies: language
+  options:
+  - elven
+  - gnomish
+  - goblin-language
+  - halfling-language
+senses:
+- kind: lowLightVision
+  acuity: precise
+presentation:
+  name: Faun
+  slug: faun

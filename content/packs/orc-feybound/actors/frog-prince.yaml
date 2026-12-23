@@ -1,0 +1,117 @@
+# generated
+# Feybound p. 106. Printed statistics; what no member carries is in the description as the printed line.
+id: frog-prince
+level: 4
+size: small
+traits:
+- uncommon
+- amphibious
+- fey
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 2
+  intelligence: 2
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 11
+  armorClass: 21
+  fortitude: 7
+  reflex: 13
+  will: 12
+  acrobatics: 12
+  athletics: 10
+  diplomacy: 12
+  performance: 12
+  society: 10
+  survival: 10
+speedFeet: 20
+speeds:
+  swim: 20
+maximumHitPoints: 50
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: water-elemental-language
+speaks: false
+startingItems:
+- key: rapier
+  definition:
+    packId: orc-player-core
+    id: rapier
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: rapier
+  attackModifier: 14
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: 5
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - deadly: d8
+  - disarm
+  - finesse
+- key: fist
+  attackModifier: 14
+  damageCategory: nonlethal
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: water-jet
+  attackModifier: 14
+  effectTraits:
+  - primal
+  - water
+  rangeIncrementFeet: 30
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 5
+  riders:
+  - packId: orc-monster-core
+    id: push
+grants:
+- kind: feature
+  value: frog-prince-watery-demesne
+- kind: action
+  value: frog-prince-how-dare-you
+- kind: action
+  value: frog-prince-princely-monologue
+- kind: action
+  value: frog-prince-true-loves-bond
+- kind: action
+  value: push
+  parameters:
+    distance: 10
+presentation:
+  name: Frog Prince
+  slug: frog-prince
+  description: |-
+    **Skills** Athletics +10 (+14 to Swim)
+
+    **Items** frog prince’s regalia (worth 10 gp)
+
+    **Ranged** [one-action] water jet +14 (primal, range 30 feet, water), **Damage** 2d4+5 bludgeoning plus Push 10 feet

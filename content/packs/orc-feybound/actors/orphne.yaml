@@ -1,0 +1,116 @@
+# generated
+# Feybound p. 138. Printed statistics; what no member carries is in the description as the printed line.
+id: orphne
+level: 5
+traits:
+- fey
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 3
+  intelligence: 3
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 9
+  reflex: 14
+  will: 12
+  acrobatics: 12
+  athletics: 10
+  deception: 13
+  diplomacy: 11
+  intimidation: 13
+  society: 12
+  stealth: 12
+speedFeet: 30
+maximumHitPoints: 76
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: underground-common-language
+resistances:
+- type: void
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 13
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 4
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 4
+    persistent: true
+  traits:
+  - agile
+  - finesse
+  - magical
+grants:
+- kind: feature
+  value: orphne-hollow-grace
+- kind: action
+  value: orphne-bone-dance
+- kind: action
+  value: orphne-necrotic-pulse
+- kind: action
+  value: orphne-withering-stare
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: summon-undead
+    rank: 3
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: calm
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+    uses: atWill
+presentation:
+  name: Orphne
+  slug: orphne
+  description: |-
+    **Primal Innate Spells** *glamorize* (3)

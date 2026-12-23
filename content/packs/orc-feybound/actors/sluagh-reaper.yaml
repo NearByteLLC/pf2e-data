@@ -1,0 +1,101 @@
+# generated
+# Feybound p. 150. Printed statistics; what no member carries is in the description as the printed line.
+id: sluagh-reaper
+level: 10
+traits:
+- uncommon
+- fey
+- undead
+living: false
+voidHealing: true
+attributes:
+  strength: 3
+  dexterity: 7
+  constitution: 3
+  intelligence: 3
+  wisdom: 5
+  charisma: 0
+statistics:
+  perception: 21
+  armorClass: 29
+  fortitude: 17
+  reflex: 21
+  will: 19
+  acrobatics: 21
+  intimidation: 16
+  stealth: 23
+  survival: 21
+speedFeet: 25
+speeds:
+  fly: 30
+maximumHitPoints: 175
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: soulscent
+  channel: other
+  acuity: imprecise
+  rangeFeet: 100
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+- settingSlot: undead-language
+immunities:
+- effectTrait: death
+- effectTrait: disease
+- condition: paralyzed
+- poison
+- effectTrait: poison
+- effectTrait: sleep
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: claw
+  attackModifier: 23
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 9
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: sluagh-reaper-soulscent
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 30
+    dc: 26
+- kind: action
+  value: sluagh-reaper-ghostly-swoop
+- kind: feature
+  value: sneak-attack-3d6
+- kind: action
+  value: sluagh-reaper-steal-soul
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 26
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+presentation:
+  name: Sluagh Reaper
+  slug: sluagh-reaper
+  description: |-
+    **Frightful Presence** 30 feet, DC 26

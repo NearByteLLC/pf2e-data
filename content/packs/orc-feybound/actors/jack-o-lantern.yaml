@@ -1,0 +1,127 @@
+# generated
+# Feybound p. 124. Printed statistics; what no member carries is in the description as the printed line.
+id: jack-o-lantern
+level: 9
+traits:
+- rare
+- fey
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 2
+  intelligence: 5
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 21
+  armorClass: 27
+  fortitude: 15
+  reflex: 21
+  will: 18
+  deception: 20
+  diplomacy: 20
+  intimidation: 18
+  occultism: 18
+  religion: 14
+  stealth: 18
+  thievery: 20
+speedFeet: 25
+maximumHitPoints: 155
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: flint-and-steel
+  definition:
+    packId: orc-player-core
+    id: flint-and-steel
+  placement:
+    kind: stowed
+resistances:
+- type: fire
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: lantern-staff
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 9
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+  - two-hand: d8
+- key: lantern-fire
+  attackModifier: 19
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 6
+  damageType: fire
+  damageModifier: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: jack-o-lantern-lantern-allure
+- kind: feature
+  value: jack-o-lantern-snuffed-out
+- kind: feature
+  value: jack-o-lantern-heavy-coin
+- kind: action
+  value: jack-o-lantern-spit-summons
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 28
+  attack: 20
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+presentation:
+  name: Jack-o’-lantern
+  slug: jack-o-lantern
+  description: |-
+    **Items** coin purse containing 1 sp, flask, lantern staff (as +1 striking staff)
+
+    **Ranged** [one-action] lantern fire +19 (fire, magical, range 60 feet), **Damage** 2d6+6 fire

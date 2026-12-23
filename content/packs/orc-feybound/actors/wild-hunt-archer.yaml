@@ -1,0 +1,161 @@
+# generated
+# Feybound p. 168. Printed statistics; what no member carries is in the description as the printed line.
+id: wild-hunt-archer
+level: 16
+traits:
+- rare
+- fey
+- wild-hunt
+attributes:
+  strength: 6
+  dexterity: 9
+  constitution: 6
+  intelligence: 3
+  wisdom: 8
+  charisma: 6
+statistics:
+  perception: 30
+  armorClass: 39
+  fortitude: 26
+  reflex: 32
+  will: 28
+  acrobatics: 32
+  athletics: 30
+  intimidation: 32
+  nature: 27
+  stealth: 32
+  survival: 30
+speedFeet: 25
+maximumHitPoints: 340
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: living-bow
+  definition:
+    packId: orc-player-core
+    id: composite-longbow
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 20
+strikes:
+- key: horns
+  attackModifier: 30
+  damage:
+    count: 3
+    sides: 12
+  damageType: piercing
+  damageModifier: 12
+  traits:
+  - agile
+- key: living-bow
+  attackModifier: 32
+  rangeIncrementFeet: 100
+  volleyFeet: 30
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 14
+  extraDamage:
+  - damageType: cold
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - deadly: d10
+  - propulsive
+grants:
+- kind: feature
+  value: wild-hunt-hound-greensight
+- kind: feature
+  value: wild-hunt-hound-planar-acclimation
+- kind: feature
+  value: wild-hunt-archer-wild-hunt-link
+- kind: feature
+  value: wild-hunt-hound-instinctive-cooperation
+- kind: feature
+  value: wild-hunt-archer-wild-gaze
+- kind: action
+  value: wild-hunt-hound-focus-gaze
+- kind: action
+  value: wild-hunt-archer-infuse-arrow
+- kind: feature
+  value: wild-hunt-archer-living-bow
+- kind: feature
+  value: wild-hunt-archer-seeking-shots
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 37
+  attack: 29
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: arctic-rift
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: execute
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: toxic-cloud
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vampiric-feast
+    rank: 7
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: wall-of-ice
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-stones
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 8
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 8
+    uses: constant
+presentation:
+  name: Wild Hunt Archer
+  slug: wild-hunt-archer
+  description: |-
+    **Perception** truesight
+
+    **Languages** *speak with animals*, *speak with plants*
+
+    **Items** +2 resilient leather armor, living bow (functions as composite longbow)
+
+    **Ranged** [one-action] living bow +32 (deadly d10, propulsive, range 100 feet, volley 30 feet), **Damage** 3d8+14 piercing plus 1d6 cold

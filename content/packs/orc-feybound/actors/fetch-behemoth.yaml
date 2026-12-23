@@ -1,0 +1,129 @@
+# generated
+# Feybound p. 105. Printed statistics; what no member carries is in the description as the printed line.
+id: fetch-behemoth
+level: 20
+size: large
+traits:
+- rare
+- earth
+- fey
+- plant
+attributes:
+  strength: 10
+  dexterity: 6
+  constitution: 9
+  intelligence: 2
+  wisdom: 8
+  charisma: 8
+statistics:
+  perception: 36
+  armorClass: 44
+  fortitude: 37
+  reflex: 32
+  will: 34
+  acrobatics: 36
+  athletics: 38
+  deception: 38
+  intimidation: 38
+  nature: 32
+  society: 30
+  stealth: 36
+speedFeet: 35
+speeds:
+  fly: 30
+maximumHitPoints: 460
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+weaknesses:
+- type: void
+  value: 20
+materialWeaknesses:
+- material: cold-iron
+  amount: 20
+regeneration:
+  amount: 45
+  deactivatedBy:
+  - fire
+  - void
+strikes:
+- key: fist
+  attackModifier: 38
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 18
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - magical
+  - unarmed
+- key: rock
+  attackModifier: 38
+  rangeIncrementFeet: 120
+  damage:
+    count: 4
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 18
+  traits:
+  - brutal
+  - thrown
+grants:
+- kind: action
+  value: fetch-behemoth-swat-projectile
+- kind: action
+  value: fetch-behemoth-create-boulder
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 42
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: cataclysm
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detonate-magic
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: earthquake
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 10
+    uses: constant
+presentation:
+  name: Fetch Behemoth
+  slug: fetch-behemoth
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    **Languages** *truespeech*
+
+    **Primal Innate Spells** *interplanar teleport* ({{slot:feyPlane}} or the Universe only)

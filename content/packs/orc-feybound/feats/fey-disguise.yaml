@@ -1,0 +1,37 @@
+# Feybound p. 84. An innate spell once per day, of 1st rank and one rank higher at 7th level and every 2 levels after.
+id: fey-disguise
+level: 5
+traits:
+- sprite
+prerequisites:
+- kind: trait
+  trait: sprite
+innateSpells:
+- spell: illusory-disguise
+  tradition: primal
+  uses: 1
+  heighten:
+    spellRank:
+      of: level
+      steps:
+      - from: 7
+        value: 2
+      - from: 9
+        value: 3
+      - from: 11
+        value: 4
+      - from: 13
+        value: 5
+      - from: 15
+        value: 6
+      - from: 17
+        value: 7
+      - from: 19
+        value: 8
+      otherwise: 1
+category: ancestry
+presentation:
+  name: Fey Disguise
+  slug: fey-disguise
+  description: |-
+    You can disguise yourself with magical illusions. You can cast *illusory disguise* once per day as a 1st-rank primal innate spell. At 7th level, the spell is heightened to 2nd rank, and every 2 levels thereafter, the spell is heightened an additional spell rank.

@@ -1,0 +1,39 @@
+# Feybound p. 88. Rare. Grants the Invoke Blessing reaction. Plane slot `fey-plane` stands for a name the printed text
+# gives (eng/setting-terms.yaml).
+id: the-godchild
+traits:
+- rare
+choices:
+- name: theGodchildBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - wisdom
+  - charisma
+- name: theGodchildFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+grants:
+- kind: action
+  value: invoke-blessing
+boosts: []
+skills:
+- occultism
+lore:
+- Astrology
+presentation:
+  name: The Godchild
+  slug: the-godchild
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    Perhaps you’re the seventh child of a seventh child, were born under an auspicious moon, or bound to {{slot:feyPlane}} through an ancestor’s legacy. Your birth caught the attention of a marraine, and her powers and presence have influenced your life since birth. That influence might be benevolent, coming in the form of protective magic and uncanny good luck. Or it might be a malevolent sort of protection, hurting those around you, with expectations of servitude or sacrifice in your future.
+
+    Choose two attribute boosts. One must be to Wisdom or Charisma, and one is a free attribute boost.
+
+    You’re trained in the Occultism skill and the Astrology Lore skill. You also gain the Invoke Blessing reaction.
+
+    **Invoke Blessing** [reaction] (fortune, occult) **Frequency** once per day; **Trigger** You’re about to attempt a saving throw; **Effect** You silently request the blessing of your fairy godparent, and they use their magic to twist fate in your favor. Roll your check twice and take the better result.

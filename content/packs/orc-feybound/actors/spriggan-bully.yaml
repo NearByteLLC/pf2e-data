@@ -1,0 +1,106 @@
+# generated
+# Feybound p. 154. Printed statistics; what no member carries is in the description as the printed line.
+id: spriggan-bully
+level: 3
+size: small
+traits:
+- gnome
+- humanoid
+- spriggan
+attributes:
+  strength: 3
+  dexterity: 4
+  constitution: 2
+  intelligence: 1
+  wisdom: 3
+  charisma: 1
+statistics:
+  perception: 10
+  armorClass: 18
+  fortitude: 9
+  reflex: 11
+  will: 8
+  acrobatics: 9
+  athletics: 8
+  intimidation: 10
+  society: 8
+  stealth: 11
+  survival: 10
+  thievery: 9
+speedFeet: 20
+maximumHitPoints: 48
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: crossbow
+  definition:
+    packId: orc-player-core
+    id: crossbow
+  placement:
+    kind: stowed
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+- key: morningstar
+  definition:
+    packId: orc-player-core
+    id: morningstar
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: bolts
+  definition:
+    packId: orc-player-core
+    id: bolts
+  placement:
+    kind: stowed
+strikes:
+- key: morningstar
+  weapon: morningstar
+  attackModifier: 10
+  damageModifier: 6
+- key: crossbow
+  weapon: crossbow
+  attackModifier: 11
+  damageModifier: 3
+grants:
+- kind: action
+  value: spriggan-bully-enraged-growth
+- kind: action
+  value: spriggan-bully-bullys-bludgeon
+- kind: feature
+  value: sneak-attack-1d6
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 20
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Spriggan Bully
+  slug: spriggan-bully

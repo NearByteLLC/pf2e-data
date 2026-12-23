@@ -1,0 +1,26 @@
+# Feybound p. 73. A climb Speed of 20 feet.
+id: climbing-gremlin
+level: 13
+traits:
+- gremlin
+prerequisites:
+- kind: trait
+  trait: gremlin
+- kind: any
+  requirements:
+  - kind: heritage
+    heritage: grimple-gremlin
+  - kind: heritage
+    heritage: mitflit-gremlin
+effects:
+- kind: modify
+  fact: speed
+  key: climb
+  mode: atLeast
+  value: 20
+category: ancestry
+presentation:
+  name: Climbing Gremlin
+  slug: climbing-gremlin
+  description: |-
+    Sometimes you need to get a little higher to get a true perspective of all the trouble you can cause. You gain a climb Speed of 20 feet.

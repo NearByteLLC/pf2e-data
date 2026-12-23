@@ -1,0 +1,26 @@
+# Feybound p. 65. +2 circumstance bonuses to High Jump and Long Jump checks. Not declared: the 5 feet added to a
+# horizontal Leap.
+id: prancing-faun
+prerequisites:
+- kind: ancestry
+  ancestry: faun
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  when:
+    kind: useCheckTag
+    is: highJump
+  value: 2
+- kind: modify
+  fact: check
+  type: circumstance
+  when:
+    kind: useCheckTag
+    is: longJump
+  value: 2
+presentation:
+  name: Prancing Faun
+  slug: prancing-faun
+  description: |-
+    Your powerful legs bound over long distances and heights, helping you dance with joy in meadows or forests. You gain a +2 circumstance bonus to Athletics checks to High Jump and Long Jump. Increase the distance that you Leap horizontally by 5 feet.

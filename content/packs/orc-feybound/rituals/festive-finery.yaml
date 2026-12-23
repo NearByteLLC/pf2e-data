@@ -1,0 +1,77 @@
+# Feybound p. 58. A rank-2 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the standard
+# DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each degree
+# is declared as narrative, and a failure as no effect. Not declared: that the target is a room, and its size; the
+# duration of 1 month, declared as 30 days; the decorations, and the rooms targeted at the 3rd rank.
+id: festive-finery
+rank: 2
+traits:
+- uncommon
+- illusion
+castTimeMinutes: 60
+cost:
+  kind: material
+  amount: 15
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: expert
+  skills:
+  - nature
+secondaryCasters: 1
+secondaryChecks:
+- skills:
+  - crafting
+  - diplomacy
+  - society
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 60
+duration:
+  kind: days
+  amount: 30
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+heightening:
+- rank: 3
+  cost:
+    kind: material
+    amount: 50
+    currency: gp
+    consumed: true
+- rank: 3
+  duration:
+    kind: unlimited
+presentation:
+  name: Festive Finery
+  slug: festive-finery
+  description: |-
+    **Cast** 1 hour; **Cost** crystals, baubles, food, and drink worth 15 gp; **Secondary Casters** 1
+
+    **Primary Check** Nature (expert); **Secondary Checks** Crafting, Diplomacy, or Society
+
+    **Range** 60 feet; **Targets** 1 room no more than 80 feet in any dimension
+
+    **Duration** 1 month
+
+    You bribe house spirits (or other helpful fey) to gather and decorate a room with ornaments appropriate to an occasion or holiday you declare when beginning the ritual. Over the course of 5 minutes, they rapidly place illusory decorations that are well crafted, placed in appropriate spots, and fit the location and occasion. The illusions don’t conceal or disguise any parts of the room (including hazards or dangers).
+
+    Any caster can Dismiss the ritual, and a decoration that’s removed by hand disappears. If you attempt to decorate an area you don’t own, the owner or steward of the location can disrupt *festive finery* if they succeed at a DC 18 Will save.
+
+    **Critical Success** The fey decorate over 5 minutes.
+
+    **Success** The fey decorate over 30 minutes.
+
+    **Failure** The fey don’t respond.
+
+    **Critical Failure** The fey decorate over 5 minutes, but for a wholly inappropriate holiday. You can’t Dismiss the ritual.
+
+    **Heightened (3rd)** The cost increases to 50 gp, the duration is unlimited, and the ritual targets any number of rooms in an area up to 500 feet in any dimension.

@@ -1,0 +1,45 @@
+# Feybound p. 87. +1 circumstance bonus to saving throws against primal effects.
+id: fey-realm-resistance
+level: 9
+traits:
+- fadrim
+prerequisites:
+- kind: trait
+  trait: fadrim
+- kind: training
+  statistic: nature
+  rank: expert
+effects:
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - primal
+- kind: modify
+  fact: reflex
+  type: circumstance
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - primal
+- kind: modify
+  fact: will
+  type: circumstance
+  value: 1
+  when:
+    kind: useTrait
+    any:
+    - primal
+category: ancestry
+presentation:
+  name: 'Resistance of {{slot:feyPlane}}'
+  slug: fey-realm-resistance
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    The presence of power of {{slot:feyPlane}} within you has inured you to the effects of natural magic. You gain a +1 circumstance bonus to all saving throws against primal effects.

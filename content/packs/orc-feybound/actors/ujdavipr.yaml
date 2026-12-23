@@ -1,0 +1,207 @@
+# generated
+# Feybound p. 165. Printed statistics; what no member carries is in the description as the printed line.
+id: ujdavipr
+level: 12
+traits:
+- fey
+attributes:
+  strength: 5
+  dexterity: 7
+  constitution: 2
+  intelligence: 5
+  wisdom: 4
+  charisma: 3
+statistics:
+  perception: 25
+  armorClass: 30
+  fortitude: 19
+  reflex: 24
+  will: 23
+  acrobatics: 23
+  athletics: 21
+  deception: 24
+  diplomacy: 21
+  intimidation: 21
+  nature: 20
+  society: 21
+  stealth: 25
+  survival: 22
+  lore:
+  - subject: Hunting
+    value: 21
+  - subject: Warfare
+    value: 23
+speedFeet: 40
+speeds:
+  climb: 40
+maximumHitPoints: 220
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- effectTrait: curse
+- effectTrait: death
+- effectTrait: fear
+- poison
+- effectTrait: poison
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: dagger
+  attackModifier: 26
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - slashing
+- key: jaws
+  attackModifier: 25
+  damage:
+    count: 3
+    sides: 8
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - finesse
+  - magical
+  riders:
+  - ujdavipr-erase-corpse
+- key: claw
+  attackModifier: 25
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 15
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - ujdavipr-erase-corpse
+- key: dagger-ranged
+  attackModifier: 26
+  rangeIncrementFeet: 10
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+  - thrown
+  - versatile:
+    - slashing
+- key: shortbow
+  attackModifier: 26
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 6
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - deadly: d10
+  - magical
+grants:
+- kind: feature
+  value: ujdavipr-eidetic-recollection
+- kind: action
+  value: ujdavipr-change-shape
+- kind: action
+  value: ujdavipr-erase-corpse
+- kind: action
+  value: ujdavipr-glide
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 29
+  cantripRank: 6
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mislead
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: sending
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dream-message
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ring-of-truth
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: read-aura
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 6
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truespeech
+    rank: 6
+    uses: constant
+presentation:
+  name: Ujdavipr
+  slug: ujdavipr
+  description: |-
+    **Perception** truesight
+
+    **Languages** *truespeech*
+
+    **Perception** +29 to Sense Motive
+
+    **Items** +1 striking dagger (2), +1 hide armor, +1 striking shortbow (40 arrows)
+
+    **Ranged** [one-action] *shortbow* +26 (deadly d10, magical, range increment 60 feet), **Damage** 2d6+10 piercing

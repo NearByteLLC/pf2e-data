@@ -1,0 +1,31 @@
+# Feybound p. 72. Maximum Hit Points equal to the level, and a recovery DC 1 lower. Not declared: the weakness to cold
+# iron, which a character’s weakness, keyed by damage type, cannot name, and the recovery DC beside Toughness, which the
+# text makes lower than the two reductions together.
+id: gremlin-hide
+level: 9
+traits:
+- gremlin
+prerequisites:
+- kind: trait
+  trait: gremlin
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value:
+    of: level
+    times: 1
+    minimum: 1
+ruleExceptions:
+- key: recovery-check-dc
+  value: -1
+  scope:
+    kind: everything
+category: ancestry
+presentation:
+  name: Gremlin Hide
+  slug: gremlin-hide
+  description: |-
+    Gremlins are surprisingly durable little monsters, and they’re capable of taking far more punishment than something of their size really should—unless, that is, it comes from cold iron. Increase your maximum Hit Points by your level. When you have the dying condition, the DC of your recovery checks is equal to 9 + your dying value (instead of 10 + your dying value). You also gain weakness to cold iron equal to half your level.
+
+    If you also have the Toughness feat, the Hit Points gained from it and this feat are cumulative, and the DC of your recovery checks is equal to 6 + your dying value.

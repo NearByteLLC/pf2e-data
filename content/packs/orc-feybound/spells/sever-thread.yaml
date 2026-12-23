@@ -1,0 +1,35 @@
+# Feybound p. 52. Carried for spell lists, builds, and its stat-block text: the cast reports `sever-thread` to the host,
+# which runs the spell. Other slot `fate-power` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: sever-thread
+rank: 8
+traditions:
+- divine
+- occult
+traits:
+- rare
+- concentrate
+- manipulate
+- nonlethal
+- spirit
+cast:
+  variants:
+  - actions: 2
+effects:
+- kind: reportInformation
+  topic: sever-thread
+presentation:
+  name: Sever Thread
+  slug: sever-thread
+  slots:
+    fatePower:
+      id: fate-power
+  description: |-
+    **Access** You successfully performed a task set for you by {{slot:fatePower}} or made a bargain with a norn to learn this spell.
+
+    **Range** touch; **Targets** 1 creature
+
+    **Defense** AC
+
+    You identify the ephemeral threads that tie a creature to its fate and sever them. Make a melee spell attack against the target. On a hit, you deal 10d10 spirit damage as you separate the creature from its destiny.
+
+    If the damage dealt by *sever thread* would reduce the target creature to 0 Hit Points, the creature remains at 1 Hit Point and becomes unmoored from its sense of self rather than being knocked out. It must attempt a Will saving throw, which has the incapacitation and mental traits. If the target fails the save, it becomes stupefied 4 for 1 month and loses its identity, memory, and any non-innate abilities. The target is no longer hostile or friendly to anyone, and if it has learned spells, it forgets them. If the target is a PC, they become an NPC under the GM’s control. Only powerful magic such as a *wish* ritual can retrieve the target’s original sense of self, causing it to regain all that was lost.

@@ -1,0 +1,103 @@
+# generated
+# Feybound p. 118. Printed statistics; what no member carries is in the description as the printed line.
+id: kikimora
+level: 4
+size: tiny
+traits:
+- fey
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 2
+  intelligence: 3
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 13
+  armorClass: 20
+  fortitude: 8
+  reflex: 12
+  will: 14
+  crafting: 13
+  stealth: 11
+  lore:
+  - subject: Household
+    value: 14
+speedFeet: 20
+maximumHitPoints: 65
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 4
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: kikimora-master-of-the-hearth
+- kind: feature
+  value: kikimora-shy
+- kind: feature
+  value: kikimora-home-guardian
+- kind: action
+  value: kikimora-unravel
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 21
+  attack: 13
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: nightmare
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: grease
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mending
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Kikimora
+  slug: kikimora
+  description: |-
+    **Perception** tremorsense (imprecise) within their entire bound home
+
+    **Skills** Stealth +11 (+13 within their bound home)
+
+    **Ranged** [one-action] enraged home +14 (primal, range increment 30 feet), **Damage** 2d6+6 bludgeoning, piercing, or slashing (depending on object)
+
+    **Primal Innate Spells** *grease* (area only, appearing as puddles of water)

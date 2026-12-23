@@ -1,0 +1,24 @@
+# Feybound p. 71. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains Stealth and Thievery (another skill if already trained, by the overlap rule) and trains Gremlin Lore.
+id: gremlin-lore
+level: 1
+traits:
+- gremlin
+prerequisites:
+- kind: trait
+  trait: gremlin
+grants:
+- kind: proficiency
+  value: stealth
+- kind: proficiency
+  value: thievery
+- kind: lore
+  value: Gremlin
+category: ancestry
+presentation:
+  name: Gremlin Lore
+  slug: gremlin-lore
+  description: |-
+    Gremlins know a few things—they know how to get into places, and they know how to cause trouble once they’re there. You gain the trained proficiency rank in Stealth and Thievery. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Gremlin Lore.

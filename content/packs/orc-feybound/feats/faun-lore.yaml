@@ -1,0 +1,24 @@
+# Feybound p. 65. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains Acrobatics and Performance (another skill if already trained, by the overlap rule) and trains Faun Lore.
+id: faun-lore
+level: 1
+traits:
+- faun
+prerequisites:
+- kind: trait
+  trait: faun
+grants:
+- kind: proficiency
+  value: acrobatics
+- kind: proficiency
+  value: performance
+- kind: lore
+  value: Faun
+category: ancestry
+presentation:
+  name: Faun Lore
+  slug: faun-lore
+  description: |-
+    You spent years following faun gatherings and performing with other fauns, learning how to lose yourself in the music and dance of the world. These lessons came from your artistic mentors, and you’ve built the skills to mentor others in return. You gain the trained proficiency rank in Acrobatics and Performance. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice.
+
+    You also gain the Additional Lore general feat for Faun Lore.

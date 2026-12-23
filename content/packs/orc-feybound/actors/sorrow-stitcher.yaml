@@ -1,0 +1,106 @@
+# generated
+# Feybound p. 152. Printed statistics; what no member carries is in the description as the printed line.
+id: sorrow-stitcher
+level: 8
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 2
+  dexterity: 4
+  constitution: 4
+  intelligence: 3
+  wisdom: 2
+  charisma: 6
+statistics:
+  perception: 19
+  armorClass: 27
+  fortitude: 16
+  reflex: 19
+  will: 13
+  acrobatics: 16
+  deception: 18
+  nature: 12
+  society: 14
+  stealth: 16
+  thievery: 16
+speedFeet: 25
+maximumHitPoints: 130
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: shadow-scissors
+  attackModifier: 20
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - piercing
+- key: shadow-needle
+  attackModifier: 20
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - sorrow-stitcher-hollow-heart-curse
+grants:
+- kind: feature
+  value: sorrow-stitcher-fey-realm-exile
+- kind: action
+  value: sorrow-stitcher-hollow-heart-curse
+- kind: feature
+  value: sneak-attack-2d6
+- kind: action
+  value: sorrow-stitcher-sorrowful-gaze
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 26
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: wave-of-despair
+    rank: 5
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vision-of-death
+    rank: 4
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: atWill
+presentation:
+  name: Sorrow Stitcher
+  slug: sorrow-stitcher
+  description: |-
+    **Items** shadow scissors (as +1 striking short sword)
+
+    **Immunities** positive emotion effects
+
+    **Melee** [one-action] *shadow needle* +20 (agile, curse, finesse, magical), **Effect** 1 piercing plus hollow heart curse

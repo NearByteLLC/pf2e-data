@@ -1,0 +1,59 @@
+# Feybound p. 58. A rank-1 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the standard
+# DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each degree
+# is declared as narrative, and a failure as no effect. Not declared: that the target is a room, and its size; the
+# cleaning, and the rooms targeted at the 2nd rank.
+id: sweep-and-soap
+rank: 1
+traits:
+- uncommon
+castTimeMinutes: 60
+cost:
+  kind: material
+  amount: 5
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: expert
+  skills:
+  - nature
+secondaryCasters: 2
+secondaryChecks:
+- skills:
+  - diplomacy
+- skills:
+  - society
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 10
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Sweep and Soap
+  slug: sweep-and-soap
+  description: |-
+    **Cast** 1 hour; **Cost** fruits, nuts, and drink worth 5 gp; **Secondary Casters** 2
+
+    **Primary Check** Nature (expert); **Secondary Checks** Diplomacy, Society
+
+    **Range** 10 feet; **Targets** 1 room no more than 40 feet in any dimension
+
+    House spirits (or other helpful fey) usually need an ongoing relationship with mortals to do chores for them, but this ritual expedites the process. Typically, multiple fey work in concert to clean the target in 1–2 hours. This is mundane cleaning with manual labor, so it might not be possible for the fey to remove some stains or polish out certain deep scratches, for example. The fey clean indiscriminately, so anything you wish to remain untouched needs to be removed from the area first. The mess has to go somewhere, so the fey choose a dumping ground at least 500 feet away from your target; you can’t control exactly where.
+
+    **Critical Success** The fey shovel up messes, sweep and dust, wash with soap, and polish to a shine.
+
+    **Success** As critical success, but choose only one cleaning task.
+
+    **Failure** The fey don’t respond.
+
+    **Critical Failure** The fey refuse to clean, and you can’t attempt the ritual again for the same location for 1 week.
+
+    **Heightened (2nd)** The ritual targets any number of rooms in an area up to 250 feet in any dimension.

@@ -1,0 +1,24 @@
+# Feybound p. 88. Printed under the background and carried for its stat-block text: it reports `widdershins-thrice` to
+# the host, which runs it. Plane slot `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: widdershins-thrice
+cost:
+  kind: actions
+  amount: 3
+traits:
+- detection
+- occult
+frequency:
+  period: day
+effects:
+- kind: reportInformation
+  topic: widdershins-thrice
+presentation:
+  name: Widdershins Thrice
+  slug: widdershins-thrice
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    **Frequency** once per day
+
+    You close your eyes and spin widdershins three times. When you open your eyes, you can sense the direction to the nearest gate to {{slot:feyPlane}} within 1 mile.

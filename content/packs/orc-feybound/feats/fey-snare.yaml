@@ -1,0 +1,29 @@
+# Feybound p. 87. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action is
+# not declared. Plane slot `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: fey-snare
+level: 5
+traits:
+- concentrate
+- fadrim
+- manipulate
+- primal
+prerequisites:
+- kind: trait
+  trait: fadrim
+category: ancestry
+presentation:
+  name: Fey Snare
+  slug: fey-snare
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    You tap into the energies of {{slot:feyPlane}} to temporarily change the world around a creature within 30 feet and capture them with a conjured vine, mass of stone, or some other natural feature. The creature must attempt a Reflex saving throw against the higher of your class DC or spell DC.
+
+    **Critical Success** The creature is unaffected.
+
+    **Success** The creature takes a –5-foot circumstance penalty to its Speeds until the start of your next turn.
+
+    **Failure** The creature is off-guard and takes a –10-foot circumstance penalty to its Speeds until the start of your next turn.
+
+    **Critical Failure** The creature becomes immobilized and off-guard until the start of your next turn. The creature can attempt to Escape against your class DC or spell DC, whichever is higher, to remove the immobilized condition.

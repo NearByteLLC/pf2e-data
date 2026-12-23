@@ -1,0 +1,180 @@
+# generated
+# Feybound p. 96. Printed statistics; what no member carries is in the description as the printed line.
+id: booted-tom
+level: 9
+size: tiny
+traits:
+- beast
+- fey
+attributes:
+  strength: 2
+  dexterity: 6
+  constitution: 2
+  intelligence: 5
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 21
+  armorClass: 28
+  fortitude: 15
+  reflex: 21
+  will: 18
+  arcana: 14
+  deception: 20
+  diplomacy: 18
+  intimidation: 18
+  occultism: 18
+  performance: 16
+  society: 16
+  stealth: 18
+  thievery: 14
+speedFeet: 25
+maximumHitPoints: 115
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 8
+strikes:
+- key: claw
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+- key: fangs
+  attackModifier: 21
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 10
+  traits:
+  - magical
+- key: shrieking-yowl
+  attackModifier: 19
+  rangeIncrementFeet: 30
+  effectTraits:
+  - sonic
+  damage:
+    count: 2
+    sides: 6
+  damageType: sonic
+  damageModifier: 8
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: booted-tom-aquaphobic
+- kind: feature
+  value: booted-tom-not-the-boots
+- kind: action
+  value: booted-tom-change-shape
+- kind: action
+  value: booted-tom-hissed-secrets
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 28
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: drop-dead
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: flicker
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hypnotize
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 2
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: message
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: prestidigitation
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+    uses: atWill
+presentation:
+  name: Booted Tom
+  slug: booted-tom
+  description: |-
+    **Items** fine leather boots
+
+    **Weaknesses** aquaphobic
+
+    **Ranged** [one-action] shrieking yowl +19 (magical, range 30 feet, sonic), **Damage** 2d6+8 sonic

@@ -1,0 +1,61 @@
+# Feybound p. 26. A rank-6 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the standard
+# DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each degree
+# is declared as narrative, and a failure as no effect. Not declared: that the target is a faerie circle; that the first
+# secondary check is not the skill of the primary check; the travel, the knowledge of other circles, and the curse.
+id: faerie-circle-hop
+rank: 6
+traits:
+- uncommon
+- teleportation
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 500
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: master
+  skills:
+  - nature
+  - occultism
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - diplomacy
+  - nature
+  - occultism
+- skills:
+  - survival
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 10
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Faerie Circle Hop
+  slug: faerie-circle-hop
+  description: |-
+    **Cast** 1 day; **Cost** valuable items of whimsy and sweet foodstuffs worth 500 gp; **Secondary Casters** 3
+
+    **Primary Check** Nature (master) or Occultism (master); **Secondary Checks** Diplomacy, Nature, or Occultism (whichever isn’t used for the primary check), Survival
+
+    **Range** 10 feet; **Targets** one faerie circle
+
+    You treat with the fey of a nearby faerie circle to grant you and all secondary casters safe passage to another faerie circle anywhere on the same plane. The fey might test your worthiness by setting you tasks related to the primary or secondary checks used. Once you’ve been granted entry to the faerie circle, you become temporarily aware of all other faerie circles on the plane and can choose any of them to travel to. After the ritual, you forget the locations of all faerie circles discovered this way.
+
+    **Critical Success** The fey grant your request, teleporting you to the faerie circle of your choosing. You endear the fey to you, both at your point of origin and destination. You can automatically use *faerie circle hop* between these two faerie circles again within the next month without spending the cost or making checks, as long as all travelers party with the fey for 1 day first.
+
+    **Success** The fey teleport you to the faerie circle of your choosing.
+
+    **Failure** The ritual has no effect, and all fey know of your failure, granting a –2 circumstance penalty to your future attempts to cast *faerie circle hop* for 1 month.
+
+    **Critical Failure** As failure, but you anger the fey. They afflict you and all secondary casters with the *curse of the interloper* at your level (see above).

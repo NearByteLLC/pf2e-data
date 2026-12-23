@@ -1,0 +1,112 @@
+# generated
+# Feybound p. 143. Printed statistics; what no member carries is in the description as the printed line.
+id: puntzelken
+level: 7
+traits:
+- fey
+attributes:
+  strength: 4
+  dexterity: -1
+  constitution: 3
+  intelligence: 6
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 15
+  armorClass: 23
+  fortitude: 16
+  reflex: 12
+  will: 18
+  arcana: 15
+  deception: 15
+  diplomacy: 15
+  intimidation: 17
+  nature: 17
+  occultism: 15
+  society: 15
+  lore:
+  - settingSlot: fey-plane
+    value: 17
+  - subject: Interest
+    value: 17
+speedFeet: 15
+speeds:
+  climb: 5
+maximumHitPoints: 144
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- packId: orc-player-core
+  id: gnomish
+weaknesses:
+- type: bludgeoning
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: silver-spoon
+  attackModifier: 16
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 12
+  traits:
+  - magical
+  - two-hand: d8
+grants:
+- kind: feature
+  value: puntzelken-falling-vulnerability
+- kind: feature
+  value: puntzelken-unstable
+- kind: action
+  value: puntzelken-curse-of-fragility
+- kind: feature
+  value: puntzelken-confident-ramble
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  attack: 14
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: paralyze
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: suggestion
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: blistering-invective
+    rank: 2
+    uses: atWill
+presentation:
+  name: Puntzelken
+  slug: puntzelken
+  description: |-
+    **Skills** Interest Lore +17 (any one subcategory)
+
+    **Items** +1 silver spoon (as +1 standard-grade silver staff)

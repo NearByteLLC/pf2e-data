@@ -1,0 +1,148 @@
+# generated
+# Feybound p. 132. Printed statistics; what no member carries is in the description as the printed line.
+id: summer-hora
+level: 6
+traits:
+- rare
+- fey
+- nymph
+attributes:
+  strength: 1
+  dexterity: 5
+  constitution: 2
+  intelligence: 3
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 14
+  armorClass: 24
+  fortitude: 11
+  reflex: 14
+  will: 17
+  acrobatics: 13
+  athletics: 11
+  diplomacy: 13
+  nature: 14
+  stealth: 15
+  survival: 14
+  lore:
+  - subject: Astronomy
+    value: 15
+speedFeet: 25
+maximumHitPoints: 90
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: fire
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: solar-blade
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 4
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+  - versatile:
+    - piercing
+- key: solar-ray
+  attackModifier: 17
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 12
+  damageType: fire
+  damageModifier: 3
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: summer-hora-summer-bound
+- kind: feature
+  value: summer-hora-solstice-dependent
+- kind: action
+  value: summer-hora-summers-rescue
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 24
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core-2
+      id: animal-vision
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: curse-of-lost-time
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: revealing-light
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: alarm
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: vanishing-tracks
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 4
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 2
+    uses: 1
+presentation:
+  name: Summer Hora
+  slug: summer-hora
+  description: |-
+    **Languages** *speak with animals*, *speak with plants*
+
+    **Ranged** [one-action] solar ray +17 (magical, range increment 60 feet), **Damage** 2d12+3 fire

@@ -1,0 +1,174 @@
+# generated
+# Feybound p. 123. Printed statistics; what no member carries is in the description as the printed line.
+id: jabberwock
+level: 23
+size: huge
+traits:
+- rare
+- dragon
+- tane
+attributes:
+  strength: 11
+  dexterity: 7
+  constitution: 10
+  intelligence: 4
+  wisdom: 9
+  charisma: 8
+statistics:
+  perception: 40
+  armorClass: 49
+  fortitude: 39
+  reflex: 37
+  will: 40
+  acrobatics: 40
+  athletics: 44
+  intimidation: 41
+  nature: 38
+  survival: 40
+speedFeet: 35
+speeds:
+  fly: 60
+maximumHitPoints: 500
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: draconic
+- packId: orc-player-core
+  id: fey
+- packId: orc-player-core
+  id: gnomish
+immunities:
+- condition: paralyzed
+- effectTrait: sleep
+resistances:
+- type: fire
+  value: 20
+strikes:
+- key: jaws
+  attackModifier: 42
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 12
+  damageType: piercing
+  damageModifier: 19
+  traits:
+  - magical
+- key: claw
+  attackModifier: 42
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 8
+  damageType: slashing
+  damageModifier: 19
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: tail
+  attackModifier: 42
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 19
+  traits:
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-knockdown
+- key: wing
+  attackModifier: 40
+  reachFeet: 15
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 19
+  traits:
+  - agile
+  - magical
+- key: eyes-of-flame
+  attackModifier: 42
+  effectTraits:
+  - fire
+  rangeIncrementFeet: 60
+  damage:
+    count: 10
+    sides: 6
+  damageType: fire
+  damageModifier: 0
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 4
+      sides: 6
+    persistent: true
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: jabberwock-planar-acclimation
+- kind: feature
+  value: frightful-presence
+  parameters:
+    radius: 100
+    dc: 43
+- kind: feature
+  value: jabberwock-vorpal-fear
+- kind: action
+  value: jabberwock-claws-that-catch
+- kind: action
+  value: jabberwock-burble
+- kind: feature
+  value: jabberwock-confusion
+- kind: feature
+  value: jabberwock-sonic-beam
+- kind: feature
+  value: jabberwock-jaws-that-bite
+- kind: action
+  value: jabberwock-whiffling
+- kind: action
+  value: improved-grab
+- kind: action
+  value: improved-knockdown
+- kind: action
+  value: grab-extend
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 43
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 10
+    uses: constant
+presentation:
+  name: Jabberwock
+  slug: jabberwock
+  description: |-
+    **Perception** truesight
+
+    **Weaknesses** vorpal fear, vorpal weapons 20
+
+    **HP** regeneration 25 (deactivated by vorpal weapons)
+
+    **Frightful Presence** 100 feet, DC 43
+
+    **Melee** [one-action] jaws +42 (deadly 2d12, magical, reach 15 feet), **Damage** 4d12+19 piercing
+
+    **Ranged** [one-action] eyes of flame +42 (fire, magical, range increment 60 feet), **Damage** 10d6 fire plus 4d6 persistent fire

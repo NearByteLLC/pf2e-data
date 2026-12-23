@@ -1,0 +1,90 @@
+# generated
+# Feybound p. 146. Sard.
+id: sard-sard-venom-affliction
+level: 19
+traits:
+- poison
+- primal
+- virulent
+save: fortitude
+dc: 41
+virulent: true
+maximumDuration:
+  kind: rounds
+  amount: 10
+stages:
+- effects:
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: electricity
+  - kind: damage
+    damage:
+      count: 2
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: electricity
+  - kind: damage
+    damage:
+      count: 3
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: electricity
+  - kind: damage
+    damage:
+      count: 4
+      sides: 6
+    damageType: poison
+  - kind: applyCondition
+    condition: clumsy
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: slowed
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  duration:
+    kind: rounds
+    amount: 1
+presentation:
+  name: Sard Venom
+  slug: sard-sard-venom-affliction

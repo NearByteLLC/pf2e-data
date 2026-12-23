@@ -1,0 +1,76 @@
+# generated
+# Feybound p. 119. Printed statistics; what no member carries is in the description as the printed line.
+id: house-spirit-mob
+level: 6
+size: large
+traits:
+- fey
+- swarm
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 4
+  intelligence: 2
+  wisdom: 5
+  charisma: 3
+statistics:
+  perception: 15
+  armorClass: 22
+  fortitude: 12
+  reflex: 15
+  will: 17
+  acrobatics: 12
+  athletics: 12
+  crafting: 15
+  diplomacy: 14
+  medicine: 13
+  stealth: 13
+  lore:
+  - subject: Household
+    value: 15
+speedFeet: 20
+maximumHitPoints: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- condition: grabbed
+- precision
+- condition: prone
+- condition: restrained
+resistances:
+- type: bludgeoning
+  value: 2
+- type: piercing
+  value: 5
+- type: slashing
+  value: 5
+weaknesses:
+- category: area
+  value: 5
+- category: splash
+  value: 5
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes: []
+grants:
+- kind: feature
+  value: kikimora-shy
+- kind: feature
+  value: house-spirit-mob-uncooperative-surroundings
+- kind: action
+  value: house-spirit-mob-swarming-blows
+- kind: action
+  value: house-spirit-mob-tragic-accident
+- kind: feature
+  value: swarm-mind
+presentation:
+  name: House Spirit Mob
+  slug: house-spirit-mob
+  description: |-
+    **Perception** tremorsense (imprecise) within their entire bound area (home, granary, bath, and so on)
+
+    **Skills** Stealth +13 (+15 within their bound area)

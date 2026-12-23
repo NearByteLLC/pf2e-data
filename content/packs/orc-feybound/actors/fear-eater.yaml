@@ -1,0 +1,114 @@
+# generated
+# Feybound p. 103. Printed statistics; what no member carries is in the description as the printed line.
+id: fear-eater
+level: 5
+traits:
+- fey
+attributes:
+  strength: 2
+  dexterity: 2
+  constitution: 1
+  intelligence: 1
+  wisdom: 4
+  charisma: 5
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 10
+  reflex: 12
+  will: 14
+  athletics: 12
+  acrobatics: 12
+  deception: 13
+  intimidation: 16
+  occultism: 10
+  stealth: 12
+speedFeet: 25
+speeds:
+  climb: 20
+maximumHitPoints: 75
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: fearsight
+  channel: other
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: fey
+- settingSlot: underground-common-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - agile
+  - magical
+- key: smoke-ring
+  attackModifier: 14
+  rangeIncrementFeet: 80
+  damage:
+    count: 2
+    sides: 8
+  damageType: poison
+  damageModifier: 3
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: fear-eater-hookah
+- kind: feature
+  value: fear-eater-fearsight
+- kind: action
+  value: fear-eater-feast-on-fear
+- kind: action
+  value: fear-eater-sprout-fear
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 22
+  attack: 14
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-creature
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 1
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+presentation:
+  name: Fear Eater
+  slug: fear-eater
+  description: |-
+    **Items** hookah
+
+    **Ranged** [one-action] smoke ring +14 (magical, range 80 feet), **Damage** 2d8+3 poison

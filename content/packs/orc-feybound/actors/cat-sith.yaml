@@ -1,0 +1,85 @@
+# generated
+# Feybound p. 97. Printed statistics; what no member carries is in the description as the printed line.
+id: cat-sith
+level: 6
+size: tiny
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 2
+  intelligence: 3
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 14
+  armorClass: 23
+  fortitude: 14
+  reflex: 17
+  will: 14
+  acrobatics: 15
+  deception: 15
+  stealth: 15
+speedFeet: 35
+maximumHitPoints: 110
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: jaws
+  attackModifier: 12
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 3
+- key: claw
+  attackModifier: 15
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  riders:
+  - cat-sith-cat-siths-mark
+grants:
+- kind: feature
+  value: cat-sith-ill-omen
+- kind: action
+  value: cat-sith-cat-siths-mark
+- kind: action
+  value: cat-sith-steal-soul
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 23
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: humanoid-form
+    rank: 3
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: paranoia
+    rank: 2
+    uses: 2
+presentation:
+  name: Cat Sith
+  slug: cat-sith
+  description: |-
+    **Languages** *speak with animals*
+
+    **Immunities** misfortune effects

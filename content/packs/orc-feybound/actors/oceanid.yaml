@@ -1,0 +1,132 @@
+# generated
+# Feybound p. 133. Printed statistics; what no member carries is in the description as the printed line.
+id: oceanid
+level: 7
+traits:
+- amphibious
+- fey
+- nymph
+- water
+attributes:
+  strength: 2
+  dexterity: 5
+  constitution: 4
+  intelligence: 3
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 17
+  armorClass: 24
+  fortitude: 17
+  reflex: 15
+  will: 13
+  acrobatics: 16
+  athletics: 15
+  diplomacy: 15
+  intimidation: 15
+  medicine: 13
+  nature: 17
+  survival: 15
+speedFeet: 25
+speeds:
+  swim: 40
+maximumHitPoints: 140
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: water-elemental-language
+immunities:
+- cold
+resistances:
+- type: acid
+  value: 10
+- type: fire
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: seaweed-whip
+  attackModifier: 18
+  reachFeet: 10
+  damageCategory: nonlethal
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 8
+  traits:
+  - disarm
+  - finesse
+  - magical
+  - trip
+- key: water-spout
+  attackModifier: 18
+  rangeIncrementFeet: 30
+  damage:
+    count: 3
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 6
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: oceanid-animal-empathy
+- kind: feature
+  value: oceanid-ocean-dependency
+- kind: feature
+  value: oceanid-waveshaper
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 25
+  attack: 17
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-torrent
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: water-breathing
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: crashing-wave
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: hydraulic-push
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: animal-messenger
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: mist
+    rank: 2
+    uses: 1
+presentation:
+  name: Oceanid
+  slug: oceanid
+  description: |-
+    **Skills** Athletics +15 (+17 to swim)
+
+    **Ranged** [one-action] water spout +18 (magical, range 30 feet), **Damage** 3d6+6 bludgeoning
+
+    **Primal Innate Spells** *animal messenger* (sea life only)

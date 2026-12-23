@@ -1,0 +1,98 @@
+# generated
+# Feybound p. 134. Printed statistics; what no member carries is in the description as the printed line.
+id: asterid
+level: 8
+traits:
+- fey
+- nymph
+attributes:
+  strength: 0
+  dexterity: 5
+  constitution: 2
+  intelligence: 4
+  wisdom: 4
+  charisma: 6
+statistics:
+  perception: 16
+  armorClass: 26
+  fortitude: 13
+  reflex: 17
+  will: 18
+  acrobatics: 18
+  athletics: 10
+  diplomacy: 19
+  nature: 17
+  performance: 17
+  society: 17
+  stealth: 16
+  lore:
+  - subject: Astrology
+    value: 18
+speedFeet: 30
+maximumHitPoints: 140
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: empyrean
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: fire
+  value: 10
+weaknesses:
+- type: sonic
+  value: 10
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: flashing-fist
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 3
+      sides: 6
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: shooting-star-mote
+  attackModifier: 19
+  rangeIncrementFeet: 20
+  damage:
+    count: 2
+    sides: 4
+  damageType: piercing
+  damageModifier: 3
+  extraDamage:
+  - damageType: fire
+    damage:
+      count: 4
+      sides: 4
+  traits:
+  - agile
+  - magical
+grants:
+- kind: feature
+  value: asterid-starshine
+- kind: feature
+  value: asterid-starlight-dependent
+- kind: action
+  value: asterid-knowledge-from-the-stars
+- kind: action
+  value: asterid-starbeam
+presentation:
+  name: Asterid
+  slug: asterid
+  description: |-
+    **Ranged** [one-action] shooting star mote +19 (agile, magical, range 20 feet); **Damage** 2d4+3 piercing plus 4d4 fire

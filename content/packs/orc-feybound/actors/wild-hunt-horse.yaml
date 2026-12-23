@@ -1,0 +1,136 @@
+# generated
+# Feybound p. 167. Printed statistics; what no member carries is in the description as the printed line.
+id: wild-hunt-horse
+level: 15
+size: large
+traits:
+- rare
+- fey
+- wild-hunt
+attributes:
+  strength: 8
+  dexterity: 4
+  constitution: 6
+  intelligence: -1
+  wisdom: 6
+  charisma: 4
+statistics:
+  perception: 29
+  armorClass: 37
+  fortitude: 27
+  reflex: 23
+  will: 29
+  acrobatics: 27
+  athletics: 31
+  survival: 29
+speedFeet: 80
+speeds:
+  fly: 80
+maximumHitPoints: 320
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: hoof
+  attackModifier: 30
+  damage:
+    count: 3
+    sides: 12
+  damageType: bludgeoning
+  damageModifier: 12
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - agile
+grants:
+- kind: feature
+  value: wild-hunt-hound-greensight
+- kind: feature
+  value: wild-hunt-hound-planar-acclimation
+- kind: feature
+  value: wild-hunt-horse-wild-hunt-link
+- kind: action
+  value: buck
+  parameters:
+    dc: 36
+- kind: feature
+  value: wild-hunt-hound-instinctive-cooperation
+- kind: feature
+  value: wild-hunt-horse-rider-synergy
+- kind: feature
+  value: wild-hunt-hound-wild-gaze
+- kind: action
+  value: wild-hunt-horse-bewildering-hoofbeats
+- kind: action
+  value: wild-hunt-horse-deafening-cry
+- kind: action
+  value: wild-hunt-hound-focus-gaze
+- kind: action
+  value: trample
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 36
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: unfettered-movement
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-stones
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-hand
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 8
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 8
+    uses: constant
+presentation:
+  name: Wild Hunt Horse
+  slug: wild-hunt-horse
+  description: |-
+    **Languages** *speak with animals*, *speak with plants*
+
+    **Buck** [reaction] DC 36
+
+    **Trample** [three-actions] Medium or smaller, hoof, DC 36
+
+    **Primal Innate Spells** *nature’s pathway* (self plus willing rider)

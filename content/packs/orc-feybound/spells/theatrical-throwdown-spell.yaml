@@ -1,0 +1,41 @@
+# Feybound p. 37. Carried for spell lists, builds, and its stat-block text: the cast reports
+# `theatrical-throwdown-spell` to the host, which runs the spell.
+id: theatrical-throwdown-spell
+rank: 5
+focus: true
+traditions:
+- occult
+traits:
+- uncommon
+- auditory
+- bard
+- composition
+- concentrate
+- mental
+- visual
+cast:
+  variants:
+  - actions: 2
+rangeFeet: 30
+duration:
+  kind: sustained
+effects:
+- kind: reportInformation
+  topic: theatrical-throwdown-spell
+presentation:
+  name: Theatrical Throwdown
+  slug: theatrical-throwdown-spell
+  description: |-
+    **Duration** sustained up to 3 rounds; **Defense** see text
+
+    You put on a showy performance, goading the target into responding with their own. This spell doesn’t have an immediate effect. Instead, the target can use the first action on its turn to Perform against your spell DC; the spell takes effect based on this check. If the target chooses not to Perform, it’s affected as though it failed as soon as it starts taking its first action. The first time you Sustain the spell on each of your subsequent turns, you can also choose an additional target.
+
+    **Critical Success** The target is unaffected, and its skill puts a definitive end to the challenge, ending the spell.
+
+    **Success** The target needs its full attention to respond and takes a –1 status penalty to attack rolls and skill checks.
+
+    **Failure** As success, and the target takes 4d6 mental damage out of shame.
+
+    **Critical Failure** As failure, but double damage.
+
+    **Heightened (+1)** The damage increases by 1d6.

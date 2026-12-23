@@ -1,0 +1,70 @@
+# Feybound p. 26. A rank-8 ritual. The DCs follow the cast rank: very hard for a level twice the rank, and the standard
+# DC of that level for the secondary checks (Player Core p. 389). The outcomes are the GM’s to narrate, so each degree
+# is declared as narrative, and a failure as no effect. Not declared: the subject of the Lore, a plane whose name the
+# setting supplies; that the secondary check is not the skill of the primary check; the circle, its guardians, and the
+# curse. The printed name of the grove the circle reaches is made generic (Feybound p. 26). Plane slot `fey-plane`
+# stands for a name the printed text gives (eng/setting-terms.yaml).
+id: create-faerie-circle
+rank: 8
+traits:
+- uncommon
+- teleportation
+castTimeMinutes: 1440
+cost:
+  kind: material
+  amount: 1000
+  currency: gp
+  consumed: true
+primaryCaster:
+  proficiency: legendary
+  skills:
+  - nature
+  - occultism
+secondaryCasters: 3
+secondaryChecks:
+- skills:
+  - diplomacy
+  - lore
+  - nature
+  - occultism
+dc:
+  byCastRank: veryHard
+secondaryDc:
+  byCastRank: standard
+rangeFeet: 20
+area:
+  kind: burst
+  sizeFeet: 10
+outcomes:
+  criticalSuccess:
+    narrative: true
+  success:
+    narrative: true
+  failure:
+    noEffect: true
+  criticalFailure:
+    narrative: true
+presentation:
+  name: Create Faerie Circle
+  slug: create-faerie-circle
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    **Cast** 1 day; **Cost** musical instruments, rare mushrooms, and valuable items of whimsy worth 1,000 gp; **Secondary Casters** 3
+
+    **Primary Check** Nature (legendary) or Occultism (legendary)
+
+    **Secondary Checks** Diplomacy, a Lore about {{slot:feyPlane}}, Nature, or Occultism (whichever isn’t used for the primary check)
+
+    **Area** 10-foot burst; **Range** 20 feet
+
+    You cultivate the land and commune with the local fey to create a new faerie circle for them to inhabit.
+
+    **Critical Success** You create a new faerie circle in the area, delighting the local fey. As long as you do not boast of your success or reveal its location, the fey that inhabit and guard it are friendly to you. You can always use it to safely travel to and from a grove in {{slot:feyPlane}}, and your attempts to use it to *faerie circle hop* or as a *hole in the ground* automatically critically succeed.
+
+    **Success** As critical success, but the local fey aren’t very impressed with your craftsmanship. Using the faerie circle to travel to {{slot:feyPlane}} requires a ritual or performing a task for the fey at the GM’s discretion.
+
+    **Failure** The ritual has no effect.
+
+    **Critical Failure** For getting their hopes up for nothing, the local fey are now hostile and afflict you and all secondary casters with the *curse of the interloper* at your level (see above).

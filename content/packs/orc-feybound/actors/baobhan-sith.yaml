@@ -1,0 +1,79 @@
+# generated
+# Feybound p. 93. Printed statistics; what no member carries is in the description as the printed line.
+id: baobhan-sith
+level: 6
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 3
+  dexterity: 5
+  constitution: 2
+  intelligence: 2
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 12
+  armorClass: 24
+  fortitude: 10
+  reflex: 17
+  will: 14
+  acrobatics: 15
+  athletics: 13
+  deception: 15
+  nature: 12
+  performance: 15
+  stealth: 15
+speedFeet: 25
+maximumHitPoints: 105
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: claw
+  attackModifier: 17
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 6
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+  - finesse
+grants:
+- kind: action
+  value: baobhan-sith-captivating-dance
+- kind: action
+  value: baobhan-sith-change-shape
+- kind: action
+  value: baobhan-sith-drink-blood
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 24
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mind-reading
+    rank: 3
+    uses: atWill
+presentation:
+  name: Baobhan Sith
+  slug: baobhan-sith
+  description: |-
+    **Skills** Performance +15 (+17 when dancing)

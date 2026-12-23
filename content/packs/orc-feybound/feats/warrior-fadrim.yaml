@@ -1,0 +1,39 @@
+# Feybound p. 87. The listed martial weapons count as simple, and an at-will innate cantrip. Not declared: that the
+# cantrip takes the place of light.
+id: warrior-fadrim
+level: 1
+traits:
+- fadrim
+- lineage
+prerequisites:
+- kind: trait
+  trait: fadrim
+grants:
+- kind: weaponAsCategory
+  value: longbow
+  as: simple
+- kind: weaponAsCategory
+  value: composite-longbow
+  as: simple
+- kind: weaponAsCategory
+  value: rapier
+  as: simple
+- kind: weaponAsCategory
+  value: shortbow
+  as: simple
+- kind: weaponAsCategory
+  value: composite-shortbow
+  as: simple
+- kind: weaponAsCategory
+  value: shortsword
+  as: simple
+innateSpells:
+- spell: shield
+  tradition: primal
+  uses: atWill
+category: ancestry
+presentation:
+  name: Warrior Fadrim
+  slug: warrior-fadrim
+  description: |-
+    You have a strong connection to fey who favor combat, and you have an innate knack for using weapons. You have familiarity with longbows, composite longbows, rapiers, shortbows, composite shortbows, and shortswords—for the purposes of proficiency, you treat any of these that are martial weapons as simple weapons. Instead of casting *light*, you can cast *shield* as a primal innate spell at will.

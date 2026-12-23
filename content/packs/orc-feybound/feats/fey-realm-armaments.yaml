@@ -1,0 +1,69 @@
+# Feybound p. 87. The unarmed attack chosen is a natural one.
+id: fey-realm-armaments
+level: 1
+traits:
+- fadrim
+prerequisites:
+- kind: trait
+  trait: fadrim
+choices:
+- name: feyRealmArmament
+  kind: strike
+  applies: strike
+  count: 1
+strikes:
+- key: claw
+  damage:
+    count: 1
+    sides: 4
+  damageType: slashing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - agile
+  - finesse
+  - unarmed
+- key: hoof
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: horn
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+- key: jaws
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - finesse
+  - unarmed
+category: ancestry
+presentation:
+  name: 'Armaments of {{slot:feyPlane}}'
+  slug: fey-realm-armaments
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    The power of {{slot:feyPlane}} has transformed a part of your body into a deadly weapon. Choose a claw, hoof, horn, or jaws unarmed attack, which is in the brawling weapon group and has the listed traits and damage.
+
+    - **Claw** (agile, finesse, unarmed) 1d4 slashing
+    - **Hoof** (finesse, unarmed) 1d6 bludgeoning
+    - **Horn** (finesse, unarmed) 1d6 piercing
+    - **Jaws** (finesse, unarmed) 1d6 piercing

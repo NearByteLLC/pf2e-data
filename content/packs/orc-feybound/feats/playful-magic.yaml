@@ -1,0 +1,26 @@
+# Feybound p. 67. One innate spell once per day. The spell is chosen when the feat is taken, where the printed feat lets
+# it be chosen at each casting.
+id: playful-magic
+level: 13
+traits:
+- faun
+prerequisites:
+- kind: trait
+  trait: faun
+choices:
+- name: playfulMagicSpell
+  kind: spell
+  options:
+  - enthrall
+  - hypnotize
+  - levitate
+innateSpells:
+- choice: playfulMagicSpell
+  tradition: occult
+  uses: 1
+category: ancestry
+presentation:
+  name: Playful Magic
+  slug: playful-magic
+  description: |-
+    Your playful performances inspire others to join in with you, and these performances often spark larger faun revelries and spiral into high-energy parties. Once per day, you can cast *enthrall*, *hypnotize*, or *levitate* as an occult innate spell. You choose which spell you cast each time you use this ability.

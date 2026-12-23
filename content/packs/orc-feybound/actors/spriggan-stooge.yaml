@@ -1,0 +1,132 @@
+# generated
+# Feybound p. 154. Printed statistics; what no member carries is in the description as the printed line.
+id: spriggan-stooge
+level: 5
+size: small
+traits:
+- gnome
+- humanoid
+- spriggan
+attributes:
+  strength: 4
+  dexterity: 4
+  constitution: 2
+  intelligence: 4
+  wisdom: 3
+  charisma: 5
+statistics:
+  perception: 12
+  armorClass: 21
+  fortitude: 9
+  reflex: 15
+  will: 12
+  acrobatics: 13
+  athletics: 13
+  diplomacy: 13
+  intimidation: 10
+  society: 11
+  stealth: 13
+  survival: 12
+  thievery: 12
+speedFeet: 25
+maximumHitPoints: 75
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+startingItems:
+- key: barbed-net
+  definition:
+    packId: orc-player-core
+    id: net
+  placement:
+    kind: stowed
+- key: studded-leather-armor
+  definition:
+    packId: orc-player-core
+    id: studded-leather-armor
+  placement:
+    kind: worn
+strikes:
+- key: ringed-fist
+  attackModifier: 13
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: bleed
+    damage:
+      count: 1
+      sides: 6
+  traits:
+  - agile
+- key: barbed-net
+  attackModifier: 14
+  rangeIncrementFeet: 20
+  traits:
+  - rangedTrip
+  - thrown
+  riders:
+  - spriggan-stooge-cruel-net
+grants:
+- kind: action
+  value: spriggan-stooge-enraged-growth
+- kind: action
+  value: spriggan-stooge-spoilsport
+- kind: action
+  value: spriggan-stooge-bullys-bludgeon
+- kind: action
+  value: spriggan-stooge-cruel-net
+- kind: action
+  value: spriggan-stooge-obvious-flattery
+- kind: feature
+  value: sneak-attack-1d6
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 22
+  cantripRank: 3
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: dispel-magic
+    rank: 3
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: blur
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: shatter
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: charm
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Spriggan Stooge
+  slug: spriggan-stooge
+  description: |-
+    **Items** barbed net (functions as net), manacles, spiked rings (2, as spiked gauntlet)
+
+    **Melee** [one-action] ringed fist +13 (agile, free-hand), **Damage** 1d4+7 piercing plus 1d6 persistent bleed

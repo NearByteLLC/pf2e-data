@@ -1,0 +1,94 @@
+# generated
+# Feybound p. 92. Printed statistics; what no member carries is in the description as the printed line.
+id: bagman
+level: 4
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 5
+  dexterity: 2
+  constitution: 3
+  intelligence: 3
+  wisdom: 1
+  charisma: 4
+statistics:
+  perception: 14
+  armorClass: 20
+  fortitude: 14
+  reflex: 8
+  will: 10
+  acrobatics: 8
+  athletics: 12
+  crafting: 12
+  deception: 14
+  nature: 10
+  society: 10
+speedFeet: 30
+maximumHitPoints: 72
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+startingItems:
+- key: alchemists-toolkit
+  definition:
+    packId: orc-player-core
+    id: alchemists-toolkit
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: sack
+  attackModifier: 14
+  reachFeet: 10
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 5
+  traits:
+  - magical
+- key: claw
+  attackModifier: 14
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 5
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: grab
+grants:
+- kind: feature
+  value: bagman-a-simple-potion-peddler
+- kind: feature
+  value: bagman-bagmans-sack
+- kind: feature
+  value: bagman-elixir-of-restored-youth
+- kind: feature
+  value: bagman-fat-extractor
+- kind: action
+  value: bagman-bag-bludgeon
+- kind: action
+  value: bagman-bag-prey
+- kind: action
+  value: grab
+- kind: action
+  value: grab-extend
+presentation:
+  name: Bagman
+  slug: bagman
+  description: |-
+    **Perception** scent (imprecise) 30 feet (humanoids only)
+
+    **Items** bagman’s sack, elixir of restored youth

@@ -1,0 +1,112 @@
+# generated
+# Feybound p. 121. Printed statistics; what no member carries is in the description as the printed line.
+id: hungersome-wolf
+level: 11
+size: large
+traits:
+- rare
+- beast
+- humanoid
+attributes:
+  strength: 7
+  dexterity: 3
+  constitution: 3
+  intelligence: 4
+  wisdom: 2
+  charisma: 5
+statistics:
+  perception: 24
+  armorClass: 31
+  fortitude: 24
+  reflex: 18
+  will: 21
+  athletics: 21
+  deception: 26
+  diplomacy: 21
+  intimidation: 23
+  nature: 19
+  stealth: 23
+  survival: 21
+speedFeet: 40
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+weaknesses:
+- group: axe
+  value: 10
+strikes:
+- key: jaws
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 12
+  damageType: piercing
+  damageModifier: 10
+  riders:
+  - packId: orc-monster-core
+    id: improved-grab
+- key: claw
+  attackModifier: 24
+  reachFeet: 10
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+- key: tail
+  attackModifier: 22
+  reachFeet: 15
+  damage:
+    count: 2
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 10
+  riders:
+  - packId: orc-monster-core
+    id: knockdown
+grants:
+- kind: feature
+  value: hungersome-wolf-better-to-see-you-with
+- kind: action
+  value: ferocity
+- kind: action
+  value: hungersome-wolf-run-if-you-can
+- kind: action
+  value: hungersome-wolf-stalk-prey
+- kind: action
+  value: swallow-whole
+  parameters:
+    damage:
+    - damageType: bludgeoning
+      damage:
+        count: 1
+        sides: 12
+        flat: 10
+- kind: action
+  value: hungersome-wolf-you-are-what-you-eat
+- kind: action
+  value: improved-grab
+- kind: action
+  value: knockdown
+- kind: action
+  value: grab-extend
+presentation:
+  name: Hungersome Wolf
+  slug: hungersome-wolf
+  description: |-
+    **Skills** Athletics +21 (+23 against their prey)
+
+    **Swallow Whole** [one-action] Large, 1d12+10 bludgeoning, Rupture 20

@@ -1,0 +1,20 @@
+# Feybound p. 83. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Region slot
+# `underground-realm` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: underground-light
+level: 1
+traits:
+- sprite
+prerequisites:
+- kind: trait
+  trait: sprite
+- kind: heritage
+  heritage: murxie-sprite
+category: ancestry
+presentation:
+  name: 'Light of {{slot:undergroundRealm}}'
+  slug: underground-light
+  slots:
+    undergroundRealm:
+      id: underground-realm
+  description: |-
+    Born in the lightless vaults of {{slot:undergroundRealm}}, you became accustomed to being the only light. You gain the same natural light described in the firefly sprite heritage.

@@ -1,0 +1,159 @@
+# generated
+# Feybound p. 169. Printed statistics; what no member carries is in the description as the printed line.
+id: wild-hunt-scout
+level: 18
+traits:
+- rare
+- fey
+- wild-hunt
+attributes:
+  strength: 9
+  dexterity: 6
+  constitution: 6
+  intelligence: 5
+  wisdom: 8
+  charisma: 6
+statistics:
+  perception: 34
+  armorClass: 42
+  fortitude: 28
+  reflex: 30
+  will: 34
+  acrobatics: 32
+  athletics: 35
+  deception: 32
+  intimidation: 32
+  nature: 31
+  stealth: 37
+  survival: 34
+speedFeet: 40
+maximumHitPoints: 380
+senses:
+- kind: greaterDarkvision
+  acuity: precise
+- kind: scent
+  acuity: imprecise
+  rangeFeet: 30
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 20
+strikes:
+- key: crystal-scimitar
+  attackModifier: 35
+  damage:
+    count: 3
+    sides: 6
+  damageType: slashing
+  damageModifier: 17
+  extraDamage:
+  - damageType: force
+    damage:
+      count: 2
+      sides: 6
+  traits:
+  - forceful
+  - sweep
+grants:
+- kind: feature
+  value: wild-hunt-hound-greensight
+- kind: feature
+  value: wild-hunt-hound-planar-acclimation
+- kind: feature
+  value: wild-hunt-scout-wild-hunt-link
+- kind: feature
+  value: wild-hunt-scout-deny-advantage
+- kind: feature
+  value: wild-hunt-hound-instinctive-cooperation
+- kind: feature
+  value: wild-hunt-scout-wild-gaze
+- kind: action
+  value: wild-hunt-hound-focus-gaze
+- kind: action
+  value: wild-hunt-scout-forceful-focus
+- kind: action
+  value: wild-hunt-scout-manifest-crystals
+- kind: feature
+  value: sneak-attack-3d6
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 40
+  attack: 32
+  cantripRank: 9
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: force-barrage
+    rank: 9
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: unfettered-pack
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: disappearance
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: migration
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: speak-with-stones
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: translocate
+    rank: 5
+    uses: 3
+  - spell:
+      packId: orc-player-core
+      id: know-the-way
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: truesight
+    rank: 9
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: vanishing-tracks
+    rank: 9
+    uses: constant
+presentation:
+  name: Wild Hunt Scout
+  slug: wild-hunt-scout
+  description: |-
+    **Perception** truesight
+
+    **Languages** *speak with animals*, *speak with plants*
+
+    **Ranged** [one-action] emerald beam +33 (mental, primal, range 30 feet), **Effect** The target is dazzled and off-guard for 1 round. On a critical hit, the target is also blinded for 1 round.

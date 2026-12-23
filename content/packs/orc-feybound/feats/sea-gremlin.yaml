@@ -1,0 +1,40 @@
+# Feybound p. 72. A swim Speed by heritage: 15 feet for a fuath, 25 feet for a haniver. Not declared: the second
+# selection a fuath may make.
+id: sea-gremlin
+level: 5
+traits:
+- gremlin
+prerequisites:
+- kind: trait
+  trait: gremlin
+- kind: any
+  requirements:
+  - kind: heritage
+    heritage: fuath-gremlin
+  - kind: heritage
+    heritage: haniver-gremlin
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: atLeast
+  value: 15
+  when:
+    kind: heritage
+    heritage: fuath-gremlin
+- kind: modify
+  fact: speed
+  key: swim
+  mode: atLeast
+  value: 25
+  when:
+    kind: heritage
+    heritage: haniver-gremlin
+category: ancestry
+presentation:
+  name: Sea Gremlin
+  slug: sea-gremlin
+  description: |-
+    You’re a creature of the water, and it’s while you’re in the water that you feel most comfortable. If you have the fuath gremlin heritage, you gain a swim Speed of 15 feet. If you have the haniver gremlin heritage, your swim Speed increases to 25 feet.
+
+    **Special** If you’re a fuath, you can take this feat a second time to increase your swim Speed to 25 feet.

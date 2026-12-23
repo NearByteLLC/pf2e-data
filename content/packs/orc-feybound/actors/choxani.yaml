@@ -1,0 +1,115 @@
+# generated
+# Feybound p. 98. Printed statistics; what no member carries is in the description as the printed line.
+id: choxani
+level: 3
+traits:
+- fey
+attributes:
+  strength: 0
+  dexterity: 4
+  constitution: 2
+  intelligence: 2
+  wisdom: 4
+  charisma: 2
+statistics:
+  perception: 12
+  armorClass: 18
+  fortitude: 6
+  reflex: 9
+  will: 12
+  acrobatics: 9
+  deception: 9
+  nature: 10
+  stealth: 10
+speedFeet: 25
+speeds:
+  fly: 15
+maximumHitPoints: 50
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: fey
+speaks: false
+startingItems:
+- key: longbow
+  definition:
+    packId: orc-player-core
+    id: longbow
+  placement:
+    kind: held
+    hands:
+    - 0
+- key: arrows
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+- key: arrows-2
+  definition:
+    packId: orc-player-core
+    id: arrows
+  placement:
+    kind: stowed
+materialWeaknesses:
+- material: cold-iron
+  amount: 5
+strikes:
+- key: discoloring-touch
+  attackModifier: 12
+  effectTraits:
+  - primal
+  damage:
+    count: 2
+    sides: 6
+  damageType: void
+  damageModifier: 3
+  traits:
+  - agile
+  - finesse
+  - magical
+  riders:
+  - choxani-discoloring-curse
+- key: longbow
+  weapon: longbow
+  attackModifier: 12
+  damageModifier: 3
+grants:
+- kind: action
+  value: choxani-discoloring-curse
+- kind: action
+  value: choxani-hypnotic-colors
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  cantripRank: 2
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: augury
+    rank: 2
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dizzying-colors
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+presentation:
+  name: Choxani
+  slug: choxani
+  description: |-
+    **Perception** all-around vision

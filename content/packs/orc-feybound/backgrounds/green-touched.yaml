@@ -1,0 +1,39 @@
+# Feybound p. 89. Rare. Grants the Green Thumb action. Plane slot `fey-plane` stands for a name the printed text gives
+# (eng/setting-terms.yaml).
+id: green-touched
+traits:
+- rare
+choices:
+- name: greenTouchedBoost
+  kind: attribute
+  count: 1
+  applies: boost
+  options:
+  - strength
+  - wisdom
+- name: greenTouchedFreeBoost
+  kind: attribute
+  count: 1
+  applies: boost
+grants:
+- kind: action
+  value: green-thumb
+boosts: []
+skills:
+- nature
+lore:
+- Herbology
+presentation:
+  name: Green-Touched
+  slug: green-touched
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    Through your ancestry, a planar incursion, a blessing of the Tane, or sheer chance, the primal energies of {{slot:feyPlane}} manifest strongly within you. As a child, trees seemed to lower their branches for you to climb, and flowers bloomed under your gaze. More than a green thumb, any plant in your care thrives like no other, often growing to absurd size. You can touch plants and instinctively know what they need.
+
+    Choose two attribute boosts. One must be to Strength or Wisdom, and one is a free attribute boost.
+
+    You’re trained in the Nature skill and the Herbology Lore skill. You gain the Green Thumb action.
+
+    **Green Thumb** [one-action] (plant, primal) **Frequency** once per day; **Effect** You touch an adjacent plant, causing it to grow rapidly and flower. Petals and spores fill the air around you, causing you to become concealed until the start of your next turn. As the nature of this effect still leaves your location obvious, you can’t use this concealment to Hide or Sneak.

@@ -1,0 +1,181 @@
+# generated
+# Feybound p. 162. Printed statistics; what no member carries is in the description as the printed line.
+id: svartalfar-shadowskein
+level: 9
+traits:
+- uncommon
+- fey
+attributes:
+  strength: 1
+  dexterity: 4
+  constitution: 2
+  intelligence: 6
+  wisdom: 3
+  charisma: 2
+statistics:
+  perception: 18
+  armorClass: 25
+  fortitude: 14
+  reflex: 20
+  will: 20
+  arcana: 20
+  deception: 16
+  intimidation: 16
+  occultism: 20
+  stealth: 19
+  lore:
+  - settingSlot: shadow-plane
+    value: 20
+speedFeet: 25
+maximumHitPoints: 140
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: elven
+- packId: orc-player-core
+  id: fey
+- settingSlot: shadow-language
+startingItems:
+- key: leather-armor
+  definition:
+    packId: orc-player-core
+    id: leather-armor
+  placement:
+    kind: worn
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: light-mace
+  attackModifier: 19
+  damage:
+    count: 2
+    sides: 4
+  damageType: bludgeoning
+  damageModifier: 11
+  traits:
+  - agile
+  - finesse
+  - shove
+- key: shadow-bolt
+  attackModifier: 20
+  rangeIncrementFeet: 60
+  effectTraits:
+  - void
+  damage:
+    count: 2
+    sides: 8
+  damageType: piercing
+  damageModifier: 7
+  extraDamage:
+  - damageType: void
+    damage:
+      count: 1
+      sides: 8
+  traits:
+  - magical
+grants:
+- kind: action
+  value: svartalfar-killer-shadow-step
+- kind: action
+  value: svartalfar-shadowskein-strings-of-shadow
+spellcasting:
+- key: occult-prepared
+  tradition: occult
+  type: prepared
+  dc: 28
+  attack: 20
+  cantripRank: 5
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 5
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: grim-tendrils
+    rank: 4
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: liminal-doorway
+    rank: 4
+  - spell:
+      packId: orc-player-core
+      id: enthrall
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: phantom-pain
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: veil-of-privacy
+    rank: 3
+  - spell:
+      packId: orc-player-core
+      id: darkness
+    rank: 2
+  - spell:
+      packId: orc-player-core
+      id: illusory-object
+    rank: 2
+    count: 2
+  - spell:
+      packId: orc-player-core
+      id: enfeeble
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: illusory-disguise
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: ventriloquism
+    rank: 1
+  - spell:
+      packId: orc-player-core
+      id: detect-magic
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: shield
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: sigil
+    rank: 0
+  - spell:
+      packId: orc-player-core
+      id: void-warp
+    rank: 0
+- key: arcane-innate
+  tradition: arcane
+  type: innate
+  dc: 28
+  attack: 20
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: invisibility
+    rank: 2
+    uses: 2
+presentation:
+  name: Svartalfar Shadowskein
+  slug: svartalfar-shadowskein
+  description: |-
+    **Items** +1 striking light mace
+
+    **Ranged** [one-action] shadow bolt +20 (magical, range 60 feet, shadow, void), **Damage** 2d8+7 piercing plus 1d8 void
+
+    **Arcane Innate Spells** *invisibility* (self only)

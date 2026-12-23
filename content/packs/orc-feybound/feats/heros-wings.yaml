@@ -1,0 +1,24 @@
+# Feybound p. 84. A fly Speed of 25 feet. Not declared: the bonus and the feat’s benefits against sprites.
+id: heros-wings
+level: 9
+traits:
+- sprite
+prerequisites:
+- kind: trait
+  trait: sprite
+- kind: feat
+  feat: energize-wings
+effects:
+- kind: modify
+  fact: speed
+  key: fly
+  mode: atLeast
+  value: 25
+category: ancestry
+presentation:
+  name: Hero’s Wings
+  slug: heros-wings
+  description: |-
+    Your wings have grown to their full, majestic form, granting you the unlimited power of flight. You have a fly Speed of 25 feet at all times.
+
+    Furthermore, sprites recognize you as a powerful hero (or villain) by your unique wings and are appropriately impressed. You gain a +2 circumstance bonus to all Diplomacy and Intimidation checks against sprites and gain the benefits of the Glad-Hand skill feat against other sprites.

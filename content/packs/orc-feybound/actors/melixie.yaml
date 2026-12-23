@@ -1,0 +1,100 @@
+# generated
+# Feybound p. 159. Printed statistics; what no member carries is in the description as the printed line.
+id: melixie
+level: 0
+size: tiny
+traits:
+- fey
+- sprite
+attributes:
+  strength: -1
+  dexterity: 4
+  constitution: 2
+  intelligence: 2
+  wisdom: 0
+  charisma: 3
+statistics:
+  perception: 4
+  armorClass: 16
+  fortitude: 6
+  reflex: 8
+  will: 4
+  acrobatics: 6
+  crafting: 6
+  stealth: 6
+  lore:
+  - subject: Confectionery
+    value: 6
+speedFeet: 10
+speeds:
+  fly: 40
+maximumHitPoints: 17
+senses:
+- kind: lowLightVision
+  acuity: precise
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 2
+strikes:
+- key: stinger
+  attackModifier: 8
+  damage:
+    count: 1
+    sides: 6
+  damageType: piercing
+  damageModifier: -1
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: sting-shot
+  attackModifier: 8
+  effectTraits:
+  - poison
+  rangeIncrementFeet: 20
+  damage:
+    count: 1
+    sides: 6
+  damageType: poison
+  damageModifier: 0
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: melixie-speak-with-arthropods
+- kind: action
+  value: melixie-sugar-rush
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 17
+  cantripRank: 1
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: ant-haul
+    rank: 1
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: figment
+    rank: 0
+    uses: atWill
+presentation:
+  name: Melixie
+  slug: melixie
+  description: |-
+    **Languages** speak with arthropods
+
+    **Ranged** [one-action] sting shot +8 (magical, poison, range 20 feet), **Damage** 1d6 poison

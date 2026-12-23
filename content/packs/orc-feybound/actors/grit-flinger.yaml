@@ -1,0 +1,112 @@
+# generated
+# Feybound p. 116. Printed statistics; what no member carries is in the description as the printed line.
+id: grit-flinger
+level: 8
+traits:
+- earth
+- fey
+attributes:
+  strength: 4
+  dexterity: 3
+  constitution: 6
+  intelligence: 3
+  wisdom: 3
+  charisma: 0
+statistics:
+  perception: 19
+  armorClass: 25
+  fortitude: 19
+  reflex: 14
+  will: 15
+  athletics: 18
+  crafting: 16
+  intimidation: 14
+  nature: 16
+speedFeet: 30
+speeds:
+  burrow: 30
+maximumHitPoints: 170
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 80
+languages:
+- packId: orc-player-core
+  id: fey
+- settingSlot: earth-elemental-language
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: sack-of-sand
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 10
+  damageType: bludgeoning
+  damageModifier: 10
+  traits:
+  - backswing
+  - magical
+  - shove
+- key: claw
+  attackModifier: 18
+  damage:
+    count: 2
+    sides: 6
+  damageType: slashing
+  damageModifier: 10
+  traits:
+  - agile
+  - magical
+- key: sand-slash
+  attackModifier: 17
+  effectTraits:
+  - earth
+  - primal
+  rangeIncrementFeet: 60
+  damage:
+    count: 2
+    sides: 8
+  damageType: slashing
+  damageModifier: 6
+  riders:
+  - grit-flinger-blinding-sand
+grants:
+- kind: feature
+  value: grit-flinger-sack-of-sand
+- kind: feature
+  value: grit-flinger-wrathful-sands
+- kind: action
+  value: grit-flinger-blinding-sand
+- kind: action
+  value: grit-flinger-disseminating-scurry
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 26
+  attack: 18
+  cantripRank: 4
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core-2
+      id: scatter-scree
+    rank: 0
+    uses: atWill
+presentation:
+  name: Grit Flinger
+  slug: grit-flinger
+  description: |-
+    **Items** sack of sand
+
+    **Ranged** [one-action] sand slash +17 (earth, primal, range 60 feet), **Damage** 2d8+6 slashing plus blinding sand
+
+    **Primal Innate Spells** *tremor sign* (4)

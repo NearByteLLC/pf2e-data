@@ -1,0 +1,123 @@
+# generated
+# Feybound p. 139. Printed statistics; what no member carries is in the description as the printed line.
+id: pech
+level: 12
+size: small
+traits:
+- earth
+- fey
+attributes:
+  strength: 7
+  dexterity: 4
+  constitution: 6
+  intelligence: 4
+  wisdom: 6
+  charisma: 4
+statistics:
+  perception: 24
+  armorClass: 33
+  fortitude: 25
+  reflex: 19
+  will: 22
+  athletics: 28
+  crafting: 28
+  intimidation: 25
+  nature: 22
+  stealth: 20
+  survival: 25
+  lore:
+  - subject: Mining
+    value: 28
+speedFeet: 20
+speeds:
+  burrow: 25
+maximumHitPoints: 190
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 90
+languages:
+- packId: orc-player-core
+  id: fey
+- settingSlot: earth-elemental-language
+- settingSlot: underground-common-language
+immunities:
+- bleed
+- condition: petrified
+- poison
+- effectTrait: poison
+resistances:
+- type: bludgeoning
+  value: 10
+  except:
+  - adamantine
+  - cold-iron
+- type: piercing
+  value: 10
+  except:
+  - adamantine
+  - cold-iron
+- type: slashing
+  value: 10
+  except:
+  - adamantine
+  - cold-iron
+materialWeaknesses:
+- material: cold-iron
+  amount: 10
+strikes:
+- key: fist
+  attackModifier: 24
+  damageCategory: nonlethal
+  damage:
+    count: 3
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 15
+  traits:
+  - agile
+  - magical
+  - unarmed
+- key: pick
+  attackModifier: 25
+  damage:
+    count: 3
+    sides: 10
+  damageType: piercing
+  damageModifier: 15
+  traits:
+  - fatal: d10
+  - magical
+grants:
+- kind: feature
+  value: pech-earth-glide
+- kind: action
+  value: pech-intimidating-flex
+- kind: action
+  value: pech-rock-solid-stunner
+- kind: feature
+  value: saves-vs-magic-status-1
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 29
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: speak-with-stones
+    rank: 5
+    uses: constant
+presentation:
+  name: Pech
+  slug: pech
+  description: |-
+    **Perception** light blindness
+
+    **Languages** *speak with stones*
+
+    **Items** +1 striking pick
+
+    **Primal Innate Spells** *stone shape* (4)

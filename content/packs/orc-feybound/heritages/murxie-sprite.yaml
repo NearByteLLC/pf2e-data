@@ -1,0 +1,19 @@
+# Feybound p. 82. Grants the Hilarious Insult activity. Region slot `underground-realm` stands for a name the printed
+# text gives (eng/setting-terms.yaml).
+id: murxie-sprite
+prerequisites:
+- kind: ancestry
+  ancestry: sprite
+grants:
+- kind: action
+  value: hilarious-insult
+presentation:
+  name: Murxie Sprite
+  slug: murxie-sprite
+  slots:
+    undergroundRealm:
+      id: underground-realm
+  description: |-
+    As a murxie (also called an ether sprite) from {{slot:undergroundRealm}}, you possess a cruelty more biting than most sprites. You gain the Hilarious Insult action.
+
+    **Hilarious Insult** [two-actions] (incapacitation, linguistic) **Frequency** once per day; **Effect** You attempt to Demoralize a creature. If you succeed, the target spends the first action on its next turn with the confused condition. If you critically succeed, the creature is instead confused until the end of its next turn.

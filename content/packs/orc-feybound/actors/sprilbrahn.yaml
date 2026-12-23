@@ -1,0 +1,178 @@
+# generated
+# Feybound p. 156. Printed statistics; what no member carries is in the description as the printed line.
+id: sprilbrahn
+level: 20
+traits:
+- fey
+attributes:
+  strength: 10
+  dexterity: 7
+  constitution: 8
+  intelligence: 3
+  wisdom: 7
+  charisma: 4
+statistics:
+  perception: 38
+  armorClass: 44
+  fortitude: 36
+  reflex: 31
+  will: 34
+  acrobatics: 36
+  athletics: 40
+  diplomacy: 32
+  intimidation: 34
+  nature: 36
+  stealth: 35
+  survival: 36
+  lore:
+  - settingSlot: fey-plane
+    value: 32
+speedFeet: 40
+speeds:
+  fly: 60
+maximumHitPoints: 400
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: scent
+  acuity: precise
+  rangeFeet: 60
+languages:
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+materialWeaknesses:
+- material: cold-iron
+  amount: 20
+strikes:
+- key: feywrath-blade
+  attackModifier: 36
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 10
+  damageType: slashing
+  damageModifier: 20
+  extraDamage:
+  - damageType: vitality
+    damage:
+      count: 1
+      sides: 8
+  - damageType: bleed
+    damage:
+      count: 2
+      sides: 8
+  traits:
+  - deadly: d10
+  - magical
+  - trip
+- key: wing
+  attackModifier: 36
+  damage:
+    count: 4
+    sides: 8
+  damageType: bludgeoning
+  damageModifier: 20
+  traits:
+  - agile
+  - magical
+  riders:
+  - packId: orc-monster-core
+    id: improved-push
+grants:
+- kind: feature
+  value: sprilbrahn-feywrath-blade
+- kind: feature
+  value: sprilbrahn-petalsight
+- kind: feature
+  value: sprilbrahn-fey-reflexes
+- kind: action
+  value: reactive-strike
+- kind: action
+  value: sprilbrahn-curse-of-the-bloom
+- kind: action
+  value: sprilbrahn-reap-the-treacherous
+- kind: action
+  value: improved-push
+  parameters:
+    distance: 5
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 39
+  attack: 31
+  cantripRank: 10
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: desiccate
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: wall-of-thorns
+    rank: 10
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: migration
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: interplanar-teleport
+    rank: 7
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: tangling-creepers
+    rank: 6
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: caustic-blast
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: guidance
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: ignition
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: tangle-vine
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: speak-with-animals
+    rank: 10
+    uses: constant
+  - spell:
+      packId: orc-player-core
+      id: speak-with-plants
+    rank: 10
+    uses: constant
+presentation:
+  name: Sprilbrahn
+  slug: sprilbrahn
+  description: |-
+    **Languages** *speak with animals*, *speak with plants*
+
+    **Melee** [one-action] wing +36 (agile, magical), **Damage** 4d8+20 bludgeoning plus 1d8 vitality, 1d8 persistent bleed, and Improved Push
+
+    **Rituals** DC 39; **9th** plant growth
+
+    **Primal Innate Spells** *interplanar teleport* (at-will, self only)

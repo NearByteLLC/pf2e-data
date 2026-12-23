@@ -1,0 +1,169 @@
+# generated
+# Feybound p. 146. Printed statistics; what no member carries is in the description as the printed line.
+id: sard
+level: 19
+size: gargantuan
+traits:
+- rare
+- electricity
+- plant
+- tane
+attributes:
+  strength: 10
+  dexterity: 6
+  constitution: 6
+  intelligence: 2
+  wisdom: 6
+  charisma: 6
+statistics:
+  perception: 35
+  armorClass: 43
+  fortitude: 35
+  reflex: 31
+  will: 33
+  acrobatics: 33
+  athletics: 37
+  nature: 31
+speedFeet: 40
+speeds:
+  climb: 25
+maximumHitPoints: 400
+senses:
+- kind: lowLightVision
+  acuity: precise
+- kind: tremorsense
+  acuity: imprecise
+  rangeFeet: 120
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-monster-core
+  id: arboreal-language
+- packId: orc-player-core
+  id: common
+- packId: orc-player-core
+  id: fey
+immunities:
+- electricity
+resistances:
+- type: fire
+  value: 15
+- type: bludgeoning
+  value: 15
+  except:
+  - slashing
+- type: piercing
+  value: 15
+  except:
+  - slashing
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: trunk
+  attackModifier: 37
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 18
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 3
+      sides: 6
+    persistent: true
+  traits:
+  - fatal: d12
+- key: branch
+  attackModifier: 37
+  reachFeet: 20
+  damage:
+    count: 4
+    sides: 8
+  damageType: piercing
+  damageModifier: 18
+  traits:
+  - agile
+  riders:
+  - sard-sard-venom
+- key: root
+  attackModifier: 37
+  reachFeet: 10
+  damage:
+    count: 4
+    sides: 6
+  damageType: bludgeoning
+  damageModifier: 18
+  extraDamage:
+  - damageType: electricity
+    damage:
+      count: 1
+      sides: 6
+- key: thorn
+  attackModifier: 35
+  effectTraits:
+  - primal
+  rangeIncrementFeet: 180
+  damage:
+    count: 4
+    sides: 4
+  damageType: piercing
+  damageModifier: 16
+  traits:
+  - deadly: d10
+  - propulsive
+  riders:
+  - sard-sard-venom
+grants:
+- kind: feature
+  value: sard-planar-acclimation
+- kind: feature
+  value: sard-splintering-death
+- kind: action
+  value: sard-lightning-struck-curse
+- kind: action
+  value: sard-sard-venom
+- kind: action
+  value: sard-thorn-volley
+- kind: action
+  value: trample
+- kind: feature
+  value: saves-vs-magic-status-1
+- kind: feature
+  value: sard-sard-venom-exposure
+spellcasting:
+- key: primal-innate
+  tradition: primal
+  type: innate
+  dc: 41
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: wrathful-storm
+    rank: 9
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: natures-pathway
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: punishing-winds
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: chain-lightning
+    rank: 7
+    uses: 3
+presentation:
+  name: Sard
+  slug: sard
+  description: |-
+    **Trample** [three-actions] Huge or smaller, root, DC 39
+
+    **Ranged** [one-action] thorn +35 (deadly d10, primal, propulsive, range 180 feet), **Damage** 4d4+16 piercing plus sard venom
+
+    **Rituals** DC 39; **8th** control weather (doesn’t require secondary casters)

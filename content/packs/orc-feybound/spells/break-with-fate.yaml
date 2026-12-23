@@ -1,0 +1,25 @@
+# Feybound p. 52. Carried for spell lists, builds, and its stat-block text: the cast reports `break-with-fate` to the
+# host, which runs the spell.
+id: break-with-fate
+rank: 2
+traditions:
+- divine
+- occult
+traits:
+- concentrate
+- manipulate
+cast:
+  variants:
+  - actions: 1
+rangeFeet: 30
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: reportInformation
+  topic: break-with-fate
+presentation:
+  name: Break with Fate
+  slug: break-with-fate
+  description: |-
+    You untangle the machinations of destiny working against your target. Choose one effect with the fortune or misfortune trait affecting the target and attempt to counteract it.

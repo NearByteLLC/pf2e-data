@@ -1,0 +1,166 @@
+# generated
+# Feybound p. 127. Printed statistics; what no member carries is in the description as the printed line.
+id: laluxi
+level: 15
+size: large
+traits:
+- rare
+- fey
+attributes:
+  strength: 3
+  dexterity: 6
+  constitution: 5
+  intelligence: 6
+  wisdom: 5
+  charisma: 8
+statistics:
+  perception: 29
+  armorClass: 37
+  fortitude: 24
+  reflex: 29
+  will: 26
+  arcana: 27
+  deception: 30
+  diplomacy: 28
+  intimidation: 26
+  stealth: 27
+speedFeet: 30
+speeds:
+  fly: 60
+maximumHitPoints: 245
+senses:
+- kind: darkvision
+  acuity: precise
+- kind: lifesense
+  acuity: imprecise
+  rangeFeet: 60
+languages:
+- settingSlot: otherworldly-language
+- packId: orc-player-core
+  id: fey
+resistances:
+- type: mental
+  value: 15
+materialWeaknesses:
+- material: cold-iron
+  amount: 15
+strikes:
+- key: mandible
+  attackModifier: 28
+  damage:
+    count: 3
+    sides: 10
+  damageType: slashing
+  damageModifier: 11
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  traits:
+  - agile
+  - finesse
+  - magical
+- key: weavebolt
+  attackModifier: 28
+  effectTraits:
+  - force
+  rangeIncrementFeet: 100
+  damage:
+    count: 4
+    sides: 6
+  damageType: force
+  damageModifier: 0
+  extraDamage:
+  - damageType: mental
+    damage:
+      count: 1
+      sides: 6
+    persistent: true
+  traits:
+  - magical
+grants:
+- kind: feature
+  value: laluxi-astral-stitch
+- kind: action
+  value: laluxi-flickerwing
+- kind: action
+  value: laluxi-starweavers-lure
+- kind: action
+  value: laluxi-steal-dreams
+spellcasting:
+- key: occult-innate
+  tradition: occult
+  type: innate
+  dc: 36
+  attack: 28
+  cantripRank: 8
+  spells:
+  - spell:
+      packId: orc-player-core
+      id: shadow-blast
+    rank: 8
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: warp-mind
+    rank: 8
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: command
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: dreaming-potential
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: illusory-scene
+    rank: 5
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: mirage
+    rank: 5
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: rewrite-memory
+    rank: 4
+    uses: 1
+  - spell:
+      packId: orc-player-core
+      id: fear
+    rank: 3
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-maneuver
+    rank: 2
+    uses: 2
+  - spell:
+      packId: orc-player-core
+      id: daze
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: light
+    rank: 0
+    uses: atWill
+  - spell:
+      packId: orc-player-core
+      id: telekinetic-projectile
+    rank: 0
+    uses: atWill
+presentation:
+  name: Laluxi
+  slug: laluxi
+  description: |-
+    **Languages** telepathy 100 feet (doesn’t need to share a language)
+
+    **Ranged** [one-action] weavebolt +28 (force, magical, range 100 feet), **Damage** 4d6 force plus 1d6 persistent mental

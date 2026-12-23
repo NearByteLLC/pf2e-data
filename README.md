@@ -37,6 +37,9 @@ engine consumes.
 > `orc-dark-archive` is a first draft of Dark Archive (Remastered): the psychic and the thaumaturge, nine archetypes, 236 feats, 69 spells, seven rituals,
 > four backgrounds, a heritage, an oracle mystery, a witch patron, and 23 items, with the errata applied. It depends on the packs above other than `orc-npc-core`,
 > `orc-war-of-immortals`, `orc-howl-of-the-wild`, and `orc-treasure-vault`. Its mindscapes, hazards, curses, and case creatures are held.
+> `orc-feybound` is a first draft of Feybound: four ancestries, a versatile heritage, seven backgrounds, a bard muse, three archetypes, 134 feats, 12 spells,
+> six rituals, 50 items, 87 creatures, three animal companions, and three specific familiars. No errata had been published for the book when it was written. It depends on
+> `orc-player-core`, `orc-gm-core`, `orc-player-core-2`, and `orc-monster-core`. Its curses, oaths, one unique weapon, and creature adjustments are held.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 
 The repository names a game system; it is not affiliated with or endorsed by the publisher of that system.

@@ -1,0 +1,24 @@
+# Feybound p. 87. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its action is
+# not declared. Plane slot `fey-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
+id: fey-flicker
+level: 5
+traits:
+- fadrim
+- primal
+- visual
+prerequisites:
+- kind: trait
+  trait: fadrim
+category: ancestry
+presentation:
+  name: Fey Flicker
+  slug: fey-flicker
+  slots:
+    feyPlane:
+      id: fey-plane
+  description: |-
+    **Frequency** once per 10 minutes
+
+    **Trigger** A creature you can see within 30 feet deals damage to you.
+
+    As you get hurt, your body releases a glint of energy of {{slot:feyPlane}} that overwhelms your foe. The triggering creature becomes dazzled until the end of its next turn. The creature can use an Interact action to acclimate and remove the dazzled condition.
