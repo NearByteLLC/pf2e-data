@@ -1,8 +1,10 @@
-# Player Core 2 p. 286. A major antidote, an alchemical elixir of level 14; its traits are carried as labels. An
-# elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit.
+# Player Core 2 p. 286. A major antidote, an alchemical elixir of level 14; its traits are carried as labels. An elixir
+# is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit. The engine
+# has no effect that rolls an immediate save against one affliction of a limited level and ends it on a success.
 id: major-antidote
 category: gear
 level: 14
+formulaOf: lesser-antidote
 price:
   gold: 675
 bulk: L
@@ -14,6 +16,7 @@ labels:
 - consumable
 - elixir
 - healing
+undeclaredActivations: 1
 presentation:
   name: Major Antidote
   slug: major-antidote

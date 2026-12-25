@@ -1,6 +1,7 @@
-# Player Core 2 p. 294. Wyvern Poison, an alchemical poison of level 8; its traits are carried as labels. Its
-# affliction is `wyvern-poison-affliction`, which a host applies when a creature is exposed (the exposure method is
-# the item's trait). Not declared: applying the poison.
+# Player Core 2 p. 294. Wyvern Poison, an alchemical poison of level 8; its traits are carried as labels. Its affliction
+# is `wyvern-poison-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
+# trait). Not declared: applying the poison to a weapon. The engine has no action that poisons a weapon so that its next
+# Strike exposes the target.
 id: wyvern-poison
 category: gear
 level: 8
@@ -15,6 +16,7 @@ labels:
 - consumable
 - injury
 - poison
+undeclaredActivations: 1
 presentation:
   name: Wyvern Poison
   slug: wyvern-poison

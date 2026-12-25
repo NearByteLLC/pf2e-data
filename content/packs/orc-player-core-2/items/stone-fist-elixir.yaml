@@ -1,5 +1,8 @@
 # Player Core 2 p. 288. The stone fist elixir, an alchemical elixir of level 4; its traits are carried as labels. An
-# elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit.
+# elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir. The strike replaces the fist (`unarmed`) and names
+# no damage category, so it is lethal. Not declared: a trait or damage die the drinker's own fist gained from a feat,
+# which the replacement does not keep.
 id: stone-fist-elixir
 category: gear
 level: 4
@@ -14,6 +17,34 @@ labels:
 - consumable
 - elixir
 - morph
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: unarmed
+      damage:
+        count: 1
+        sides: 6
+      damageType: bludgeoning
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - agile
+      - finesse
+      - unarmed
+  duration:
+    kind: hours
+    amount: 1
 presentation:
   name: Stone Fist Elixir
   slug: stone-fist-elixir

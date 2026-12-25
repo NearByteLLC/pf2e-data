@@ -1,9 +1,9 @@
 # Player Core 2 p. 112. Uses Quick Tincture to create an elixir: it costs one vial of the pool `versatile-vials`,
 # needs a free hand, and creates one alchemical elixir of the investigator’s level or lower, which the host chooses
-# from its formula book, infused, held when a hand is free, and lost at the start of the investigator’s next turn. Not
-# declared: the alchemist’s toolkit and formula Quick Tincture needs, and passing the item to another creature (by
-# throwing it, a ranged attack that always succeeds), which the engine’s handing over of an item and an attack that
-# cannot miss do not express together.
+# among those whose formula the investigator knows, infused, held when a hand is free, and lost at the start of the
+# investigator’s next turn. Not declared: the alchemist’s toolkit Quick Tincture needs, and passing the item to
+# another creature (by throwing it, a ranged attack that always succeeds), which the engine’s handing over of an item
+# and an attack that cannot miss do not express together.
 id: share-tincture-action
 cost:
   kind: actions
@@ -29,6 +29,7 @@ effects:
   maximumLevel:
     of: level
     minimum: 0
+  knownFormula: true
   expiry: untilStartOfTurn
   placement: held
   mark: infused

@@ -1,6 +1,7 @@
 # Player Core 2 p. 293. Lethargy Poison, an alchemical poison of level 2; its traits are carried as labels. Not
 # declared: its affliction, whose stages the engine cannot express (a status penalty to Speeds, or a condition with a
-# rider or a rolled duration), so the saving throw and stages are text. Not declared: applying the poison.
+# rider or a rolled duration), so the saving throw and stages are text. Not declared: applying the poison to a weapon.
+# The engine has no action that poisons a weapon so that its next Strike exposes the target.
 id: lethargy-poison
 category: gear
 level: 2
@@ -18,6 +19,7 @@ labels:
 - injury
 - poison
 - sleep
+undeclaredActivations: 1
 presentation:
   name: Lethargy Poison
   slug: lethargy-poison

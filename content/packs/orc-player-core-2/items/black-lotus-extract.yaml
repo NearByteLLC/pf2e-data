@@ -1,6 +1,7 @@
 # Player Core 2 p. 291. Black Lotus Extract, an alchemical poison of level 19; its traits are carried as labels. Its
 # affliction is `black-lotus-extract-affliction`, which a host applies when a creature is exposed (the exposure method
-# is the item's trait). Not declared: applying the poison.
+# is the item's trait). Not declared: applying the poison. The engine has no action that places a dose on an item or
+# skin and exposes the creature that touches it.
 id: black-lotus-extract
 category: gear
 level: 19
@@ -16,6 +17,7 @@ labels:
 - contact
 - poison
 - virulent
+undeclaredActivations: 1
 presentation:
   name: Black Lotus Extract
   slug: black-lotus-extract

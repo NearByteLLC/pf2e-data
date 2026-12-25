@@ -1,0 +1,20 @@
+# Player Core 2 p. 296. The smoke the greater smoke ball's activation makes: a 20-foot burst from the user's space for 1 minute. The
+# item's activation performs this action.
+id: greater-smoke-ball-smoke
+cost:
+  kind: actions
+  amount: 1
+traits:
+- manipulate
+target:
+  kind: self
+  count: 1
+effects:
+- kind: createManifestation
+  manifestation: greater-smoke-ball-cloud
+  anchor: origin
+presentation:
+  name: Greater Smoke Ball Smoke
+  slug: greater-smoke-ball-smoke
+  description: |-
+    You create a screen of thick smoke in a 20-foot burst centered on one corner of your space. The smoke lasts for 1 minute.

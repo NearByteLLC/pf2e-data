@@ -1,6 +1,7 @@
 # Player Core 2 p. 291. Blightburn Resin, an alchemical poison of level 11; its traits are carried as labels. Its
 # affliction is `blightburn-resin-affliction`, which a host applies when a creature is exposed (the exposure method is
-# the item's trait). Not declared: applying the poison.
+# the item's trait). Not declared: applying the poison. The engine has no action that places a dose on an item or skin
+# and exposes the creature that touches it.
 id: blightburn-resin
 category: gear
 level: 11
@@ -15,6 +16,7 @@ labels:
 - consumable
 - contact
 - poison
+undeclaredActivations: 1
 presentation:
   name: Blightburn Resin
   slug: blightburn-resin

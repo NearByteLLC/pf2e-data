@@ -1,8 +1,10 @@
 # Player Core 2 p. 288. A lesser elixir of life, an alchemical elixir of level 5; its traits are carried as labels. An
-# elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit.
+# elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir.
 id: lesser-elixir-of-life
 category: gear
 level: 5
+formulaOf: minor-elixir-of-life
 price:
   gold: 30
 bulk: L
@@ -14,6 +16,53 @@ labels:
 - consumable
 - elixir
 - healing
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: heal
+    dice:
+      count: 3
+      sides: 6
+      flat: 6
+  - kind: modify
+    fact: fortitude
+    type: item
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - disease
+      - poison
+  - kind: modify
+    fact: reflex
+    type: item
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - disease
+      - poison
+  - kind: modify
+    fact: will
+    type: item
+    value: 1
+    when:
+      kind: useTrait
+      any:
+      - disease
+      - poison
+  duration:
+    kind: minutes
+    amount: 10
 presentation:
   name: Lesser Elixir of Life
   slug: lesser-elixir-of-life

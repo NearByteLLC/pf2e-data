@@ -1,9 +1,10 @@
-# Player Core 2 p. 287. A greater darkvision elixir, an alchemical elixir of level 8; its traits are carried as
-# labels. An elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its
-# benefit.
+# Player Core 2 p. 287. A greater darkvision elixir, an alchemical elixir of level 8; its traits are carried as labels.
+# An elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir.
 id: greater-darkvision-elixir
 category: gear
 level: 8
+formulaOf: lesser-darkvision-elixir
 price:
   gold: 90
 bulk: L
@@ -14,6 +15,24 @@ labels:
 - alchemical
 - consumable
 - elixir
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: grantSense
+    sense: darkvision
+    acuity: precise
+  duration:
+    kind: hours
+    amount: 24
 presentation:
   name: Greater Darkvision Elixir
   slug: greater-darkvision-elixir

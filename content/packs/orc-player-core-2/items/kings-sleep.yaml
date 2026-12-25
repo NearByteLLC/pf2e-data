@@ -1,7 +1,8 @@
-# Player Core 2 p. 293. King’s Sleep, an alchemical poison of level 18; its traits are carried as labels. Its
-# affliction is `kings-sleep-affliction`, which a host applies when a creature is exposed (the exposure method is the
-# item's trait). Not declared in the affliction: that the drained condition is cumulative with each failed save and
-# cannot be removed while the poison lasts. Not declared: applying the poison.
+# Player Core 2 p. 293. King’s Sleep, an alchemical poison of level 18; its traits are carried as labels. Its affliction
+# is `kings-sleep-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
+# trait). Not declared in the affliction: that the drained condition is cumulative with each failed save and cannot be
+# removed while the poison lasts. Not declared: applying the poison. The engine has no action that places a dose in food
+# or drink and exposes the creature that consumes it.
 id: kings-sleep
 category: gear
 level: 18
@@ -17,6 +18,7 @@ labels:
 - ingested
 - poison
 - virulent
+undeclaredActivations: 1
 presentation:
   name: King’s Sleep
   slug: kings-sleep

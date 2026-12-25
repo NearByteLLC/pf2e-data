@@ -1,8 +1,10 @@
 # Player Core 2 p. 290. A greater quicksilver mutagen, an alchemical mutagen of level 11; its traits are carried as
-# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration.
+# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration. The
+# engine has no Hit Point loss that cannot be recovered while an effect lasts.
 id: greater-quicksilver-mutagen
 category: gear
 level: 11
+formulaOf: lesser-quicksilver-mutagen
 price:
   gold: 300
 bulk: L
@@ -15,6 +17,7 @@ labels:
 - elixir
 - mutagen
 - polymorph
+undeclaredActivations: 1
 presentation:
   name: Greater Quicksilver Mutagen
   slug: greater-quicksilver-mutagen

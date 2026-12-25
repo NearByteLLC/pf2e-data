@@ -1,9 +1,11 @@
-# Player Core 2 p. 287. A moderate eagle-eye elixir, an alchemical elixir of level 5; its traits are carried as
-# labels. An elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its
-# benefit.
+# Player Core 2 p. 287. A moderate eagle-eye elixir, an alchemical elixir of level 5; its traits are carried as labels.
+# An elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir. Not declared: that the bonus is +3 to find secret
+# doors and traps.
 id: moderate-eagle-eye-elixir
 category: gear
 level: 5
+formulaOf: lesser-eagle-eye-elixir
 price:
   gold: 27
 bulk: L
@@ -14,6 +16,25 @@ labels:
 - alchemical
 - consumable
 - elixir
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: modify
+    fact: perception
+    type: item
+    value: 2
+  duration:
+    kind: hours
+    amount: 1
 presentation:
   name: Moderate Eagle-Eye Elixir
   slug: moderate-eagle-eye-elixir

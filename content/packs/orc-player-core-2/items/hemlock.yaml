@@ -1,6 +1,7 @@
 # Player Core 2 p. 293. Hemlock, an alchemical poison of level 17; its traits are carried as labels. Its affliction is
 # `hemlock-affliction`, which a host applies when a creature is exposed (the exposure method is the item's trait). Not
-# declared: applying the poison.
+# declared: applying the poison. The engine has no action that places a dose in food or drink and exposes the creature
+# that consumes it.
 id: hemlock
 category: gear
 level: 17
@@ -15,6 +16,7 @@ labels:
 - consumable
 - ingested
 - poison
+undeclaredActivations: 1
 presentation:
   name: Hemlock
   slug: hemlock

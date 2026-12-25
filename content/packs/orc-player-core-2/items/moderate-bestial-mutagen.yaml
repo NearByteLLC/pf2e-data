@@ -1,8 +1,11 @@
-# Player Core 2 p. 289. A moderate bestial mutagen, an alchemical mutagen of level 3; its traits are carried as
-# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration.
+# Player Core 2 p. 289. A moderate bestial mutagen, an alchemical mutagen of level 3; its traits are carried as labels.
+# Declared: the activation, which performs the moderate-bestial-mutagen-effect action on the drinker or a willing
+# creature within reach that is fed the elixir. Not declared: that striking runes do not change the damage of the claw
+# and jaws, and the counteract check against another polymorph effect, which this one replaces.
 id: moderate-bestial-mutagen
 category: gear
 level: 3
+formulaOf: lesser-bestial-mutagen
 price:
   gold: 12
 bulk: L
@@ -15,6 +18,18 @@ labels:
 - elixir
 - mutagen
 - polymorph
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  performs: moderate-bestial-mutagen-effect
+  consumable: true
 presentation:
   name: Moderate Bestial Mutagen
   slug: moderate-bestial-mutagen

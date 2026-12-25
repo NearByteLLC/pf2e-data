@@ -1,5 +1,7 @@
-# Player Core 2 p. 288. A lesser sea touch elixir, an alchemical elixir of level 5; its traits are carried as labels.
-# An elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit.
+# Player Core 2 p. 288. A lesser sea touch elixir, an alchemical elixir of level 5; its traits are carried as labels. An
+# elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which performs the
+# lesser-sea-touch-elixir-effect action on the drinker or a willing creature within reach that is fed the elixir. Not
+# declared: the counteract check against another polymorph effect, which this one replaces.
 id: lesser-sea-touch-elixir
 category: gear
 level: 5
@@ -14,6 +16,18 @@ labels:
 - consumable
 - elixir
 - polymorph
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  performs: lesser-sea-touch-elixir-effect
+  consumable: true
 presentation:
   name: Lesser Sea Touch Elixir
   slug: lesser-sea-touch-elixir

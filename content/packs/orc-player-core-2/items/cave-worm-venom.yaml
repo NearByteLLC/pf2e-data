@@ -1,6 +1,7 @@
 # Player Core 2 p. 292. Cave Worm Venom, an alchemical poison of level 12; its traits are carried as labels. Its
 # affliction is `cave-worm-venom-affliction`, which a host applies when a creature is exposed (the exposure method is
-# the item's trait). Not declared: applying the poison.
+# the item's trait). Not declared: applying the poison to a weapon. The engine has no action that poisons a weapon so
+# that its next Strike exposes the target.
 id: cave-worm-venom
 category: gear
 level: 12
@@ -15,6 +16,7 @@ labels:
 - consumable
 - injury
 - poison
+undeclaredActivations: 1
 presentation:
   name: Cave Worm Venom
   slug: cave-worm-venom

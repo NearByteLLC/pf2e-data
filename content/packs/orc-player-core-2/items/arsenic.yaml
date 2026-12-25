@@ -1,7 +1,8 @@
 # Player Core 2 p. 291. Arsenic, an alchemical poison of level 1; its traits are carried as labels. Its affliction is
 # `arsenic-affliction`, which a host applies when a creature is exposed (the exposure method is the item's trait). Not
 # declared in the affliction: that the sickened condition cannot be reduced while the poison lasts. Not declared:
-# applying the poison.
+# applying the poison. The engine has no action that places a dose in food or drink and exposes the creature that
+# consumes it.
 id: arsenic
 category: gear
 level: 1
@@ -16,6 +17,7 @@ labels:
 - consumable
 - ingested
 - poison
+undeclaredActivations: 1
 presentation:
   name: Arsenic
   slug: arsenic

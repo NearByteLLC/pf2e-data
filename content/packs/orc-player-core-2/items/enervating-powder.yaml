@@ -1,6 +1,7 @@
 # Player Core 2 p. 292. Enervating Powder, an alchemical poison of level 9; its traits are carried as labels. Its
-# affliction is `enervating-powder-affliction`, which a host applies when a creature is exposed (the exposure method
-# is the item's trait). Not declared: applying the poison.
+# affliction is `enervating-powder-affliction`, which a host applies when a creature is exposed (the exposure method is
+# the item's trait). Not declared: applying the poison. The engine has no action that places a dose in food or drink and
+# exposes the creature that consumes it.
 id: enervating-powder
 category: gear
 level: 9
@@ -15,6 +16,7 @@ labels:
 - consumable
 - ingested
 - poison
+undeclaredActivations: 1
 presentation:
   name: Enervating Powder
   slug: enervating-powder

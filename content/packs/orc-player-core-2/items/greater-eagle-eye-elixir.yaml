@@ -1,9 +1,11 @@
-# Player Core 2 p. 287. A greater eagle-eye elixir, an alchemical elixir of level 10; its traits are carried as
-# labels. An elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its
-# benefit.
+# Player Core 2 p. 287. A greater eagle-eye elixir, an alchemical elixir of level 10; its traits are carried as labels.
+# An elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir. Not declared: that the bonus is +4 to find secret
+# doors and traps.
 id: greater-eagle-eye-elixir
 category: gear
 level: 10
+formulaOf: lesser-eagle-eye-elixir
 price:
   gold: 200
 bulk: L
@@ -14,6 +16,25 @@ labels:
 - alchemical
 - consumable
 - elixir
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: modify
+    fact: perception
+    type: item
+    value: 3
+  duration:
+    kind: hours
+    amount: 1
 presentation:
   name: Greater Eagle-Eye Elixir
   slug: greater-eagle-eye-elixir

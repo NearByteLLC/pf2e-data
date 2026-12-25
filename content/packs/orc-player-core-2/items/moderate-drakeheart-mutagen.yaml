@@ -1,8 +1,11 @@
 # Player Core 2 p. 289. A moderate drakeheart mutagen, an alchemical mutagen of level 3; its traits are carried as
-# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration.
+# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration. The
+# engine has no lasting item bonus to AC with a Dexterity cap of its own, and no action that a lasting effect grants and
+# that ends it (Final Surge).
 id: moderate-drakeheart-mutagen
 category: gear
 level: 3
+formulaOf: lesser-drakeheart-mutagen
 price:
   gold: 12
 bulk: L
@@ -15,6 +18,7 @@ labels:
 - elixir
 - mutagen
 - polymorph
+undeclaredActivations: 1
 presentation:
   name: Moderate Drakeheart Mutagen
   slug: moderate-drakeheart-mutagen

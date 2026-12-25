@@ -1,8 +1,11 @@
-# Player Core 2 p. 289. A major drakeheart mutagen, an alchemical mutagen of level 17; its traits are carried as
-# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration.
+# Player Core 2 p. 289. A major drakeheart mutagen, an alchemical mutagen of level 17; its traits are carried as labels.
+# Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration. The engine has
+# no lasting item bonus to AC with a Dexterity cap of its own, and no action that a lasting effect grants and that ends
+# it (Final Surge).
 id: major-drakeheart-mutagen
 category: gear
 level: 17
+formulaOf: lesser-drakeheart-mutagen
 price:
   gold: 3000
 bulk: L
@@ -15,6 +18,7 @@ labels:
 - elixir
 - mutagen
 - polymorph
+undeclaredActivations: 1
 presentation:
   name: Major Drakeheart Mutagen
   slug: major-drakeheart-mutagen

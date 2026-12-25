@@ -1,0 +1,44 @@
+# Player Core 2 p. 289. What a lesser juggernaut mutagen does to the creature that drinks it. The item's activation
+# performs this action. It is an action so that its exclusive group ends the drinker's earlier polymorph effect from an
+# elixir.
+id: lesser-juggernaut-mutagen-effect
+cost:
+  kind: actions
+  amount: 1
+traits:
+- manipulate
+- polymorph
+target:
+  kind: ally
+  count: 1
+rangeFeet: 5
+duration:
+  kind: minutes
+  amount: 1
+exclusiveGroup: polymorph
+effects:
+- kind: modify
+  fact: fortitude
+  type: item
+  value: 1
+- kind: temporaryHitPoints
+  amount: 5
+- kind: modify
+  fact: will
+  type: untyped
+  value: -2
+- kind: modify
+  fact: perception
+  type: untyped
+  value: -2
+presentation:
+  name: Lesser Juggernaut Mutagen Effect
+  slug: lesser-juggernaut-mutagen-effect
+  description: |-
+    Your body becomes sturdy and ponderous.
+
+    **Benefit** You gain an item bonus to Fortitude saves and the listed number of temporary Hit Points. Whenever you’re at maximum Hit Points for at least 1 minute, you regain the temporary Hit Points.
+
+    **Drawback** You take a –2 penalty to Will saves, Perception checks, and initiative rolls.
+
+    The bonus is +1, you gain 5 temporary Hit Points, and the duration is 1 minute.

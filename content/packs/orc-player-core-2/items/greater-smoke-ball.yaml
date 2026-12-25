@@ -1,8 +1,10 @@
-# Player Core 2 p. 296. A greater smoke ball, an alchemical tool of level 7; its traits are carried as labels. Not
-# declared: the activation and its use.
+# Player Core 2 p. 296. A greater smoke ball, an alchemical tool of level 7; its traits are carried as labels. Declared:
+# the activation, which performs the greater-smoke-ball-smoke action. Not declared: the choice of which corner of the
+# space the burst is centered on, and dispersal by a strong wind.
 id: greater-smoke-ball
 category: gear
 level: 7
+formulaOf: lesser-smoke-ball
 price:
   gold: 53
 bulk: L
@@ -13,6 +15,17 @@ labels:
 - alchemical
 - consumable
 - tool
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  performs: greater-smoke-ball-smoke
+  consumable: true
 presentation:
   name: Greater Smoke Ball
   slug: greater-smoke-ball

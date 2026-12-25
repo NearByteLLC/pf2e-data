@@ -1,6 +1,7 @@
 # Player Core 2 p. 292. Brimstone Fumes, an alchemical poison of level 16; its traits are carried as labels. Its
 # affliction is `brimstone-fumes-affliction`, which a host applies when a creature is exposed (the exposure method is
-# the item's trait). Not declared: applying the poison.
+# the item's trait). Not declared: releasing the poison. The engine has no cloud that exposes each creature that enters
+# it to an affliction.
 id: brimstone-fumes
 category: gear
 level: 16
@@ -15,6 +16,7 @@ labels:
 - consumable
 - inhaled
 - poison
+undeclaredActivations: 1
 presentation:
   name: Brimstone Fumes
   slug: brimstone-fumes

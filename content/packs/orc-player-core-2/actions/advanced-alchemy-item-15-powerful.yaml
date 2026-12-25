@@ -1,13 +1,14 @@
 # Player Core 2 p. 58. Advanced alchemy's item number 15: a free action the alchemist is offered at each daily
 # preparation, once the preparation has run, which asks which alchemical consumable in the alchemist's formula book to
-# create and makes it as an item that lasts until the next daily preparations (the infused item). The action is offered
-# only while the character's advanced alchemy allows 15 or more items: 4 plus the Intelligence modifier, 6 plus it with
-# Efficient Alchemy, 8 plus it with Advanced Efficient Alchemy and 10 plus it from 16th level, and 4 with the Advanced
-# Alchemy archetype feat alone. The engine lists every alchemical consumable of the alchemist's level or lower and the
-# host answers with one it knows, or none, as for Quick Alchemy. The class DC replaces the saving throw DC of the item,
-# as Powerful Alchemy allows; this action is offered to a character that has it. Not declared: that the item must be in the formula book
-# (the host checks it; no action reads the formulas a character knows), the toolkit it is made with, a negative Intelligence modifier (the items are offered as though
-# it were 0), and a character whose advanced alchemy allows more than 18 items.
+# create and makes it as an item that lasts until the next daily preparations (the infused item). The action is
+# offered only while the character's advanced alchemy allows 15 or more items: 4 plus the Intelligence modifier, 6
+# plus it with Efficient Alchemy, 8 plus it with Advanced Efficient Alchemy and 10 plus it from 16th level, and 4 with
+# the Advanced Alchemy archetype feat alone. The engine lists every alchemical consumable of the alchemist's level or
+# lower whose formula the alchemist knows, one formula making every type of its item, and the host answers with one or
+# none, as for Quick Alchemy. The class DC replaces the saving throw DC of the item, as Powerful Alchemy allows; this
+# action is offered to a character that has it. Not declared: the toolkit it is made with, a negative Intelligence
+# modifier (the items are offered as though it were 0), and a character whose advanced alchemy allows more than 18
+# items.
 id: advanced-alchemy-item-15-powerful
 cost:
   kind: free
@@ -80,6 +81,7 @@ effects:
   maximumLevel:
     of: level
     minimum: 0
+  knownFormula: true
   expiry: untilDailyPreparation
   mark: infused
   saveDc: creatorClassDc

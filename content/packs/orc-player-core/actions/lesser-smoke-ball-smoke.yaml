@@ -1,0 +1,20 @@
+# Player Core p. 293. The smoke the lesser smoke ball's activation makes: a 5-foot burst from the user's space for 1 minute. The
+# item's activation performs this action.
+id: lesser-smoke-ball-smoke
+cost:
+  kind: actions
+  amount: 1
+traits:
+- manipulate
+target:
+  kind: self
+  count: 1
+effects:
+- kind: createManifestation
+  manifestation: lesser-smoke-ball-cloud
+  anchor: origin
+presentation:
+  name: Lesser Smoke Ball Smoke
+  slug: lesser-smoke-ball-smoke
+  description: |-
+    You create a screen of thick smoke in a 5-foot burst centered on one corner of your space. The smoke lasts for 1 minute.

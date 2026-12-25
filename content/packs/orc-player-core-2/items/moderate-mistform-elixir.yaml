@@ -1,8 +1,11 @@
 # Player Core 2 p. 288. A moderate mistform elixir, an alchemical elixir of level 6; its traits are carried as labels.
-# An elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit.
+# An elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir. Not declared: the bar on using the concealment to
+# Hide or Sneak.
 id: moderate-mistform-elixir
 category: gear
 level: 6
+formulaOf: lesser-mistform-elixir
 price:
   gold: 56
 bulk: L
@@ -15,6 +18,23 @@ labels:
 - elixir
 - illusion
 - visual
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: applyCondition
+    condition: concealed
+  duration:
+    kind: minutes
+    amount: 1
 presentation:
   name: Moderate Mistform Elixir
   slug: moderate-mistform-elixir

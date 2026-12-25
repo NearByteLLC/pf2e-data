@@ -1,0 +1,74 @@
+# Player Core 2 p. 289. What a lesser bestial mutagen does to the creature that drinks it. The item's activation
+# performs this action. It is an action so that its exclusive group ends the drinker's earlier polymorph effect from an
+# elixir.
+id: lesser-bestial-mutagen-effect
+cost:
+  kind: actions
+  amount: 1
+traits:
+- manipulate
+- polymorph
+target:
+  kind: ally
+  count: 1
+rangeFeet: 5
+duration:
+  kind: minutes
+  amount: 1
+exclusiveGroup: polymorph
+effects:
+- kind: modify
+  fact: athletics
+  type: item
+  value: 1
+- kind: modify
+  fact: attack
+  type: item
+  value: 1
+  when:
+    kind: strikeCategory
+    is: unarmed
+- kind: grantStrikes
+  strikes:
+  - key: bestial-claw
+    damage:
+      count: 1
+      sides: 4
+    damageType: slashing
+    group: brawling
+    weaponCategory: unarmed
+    traits:
+    - agile
+    - unarmed
+  - key: bestial-jaws
+    damage:
+      count: 1
+      sides: 6
+    damageType: piercing
+    group: brawling
+    weaponCategory: unarmed
+    traits:
+    - unarmed
+- kind: modify
+  fact: reflex
+  type: untyped
+  value: -2
+- kind: modify
+  fact: acrobatics
+  type: untyped
+  value: -2
+- kind: modify
+  fact: stealth
+  type: untyped
+  value: -2
+presentation:
+  name: Lesser Bestial Mutagen Effect
+  slug: lesser-bestial-mutagen-effect
+  description: |-
+    Your features transform into something bestial and lumbering.
+
+    **Benefit** You gain an item bonus to Athletics checks and unarmed attack rolls. You gain a claw unarmed attack with the agile trait and a jaws unarmed attack. Striking runes don’t modify the damage caused by these attacks.
+
+    **Drawback** You take a –2 penalty to Reflex saves, Acrobatics checks, and Stealth checks.
+
+    You gain a +1 item bonus, your claw deals 1d4 slashing damage, your jaws deal 1d6 piercing damage, and the duration is 1 minute.

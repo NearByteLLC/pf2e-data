@@ -1,8 +1,11 @@
 # Player Core 2 p. 289. A major bestial mutagen, an alchemical mutagen of level 17; its traits are carried as labels.
-# Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration.
+# Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration. The engine
+# cannot fix the damage dice of a granted strike, so striking runes would lower them, and cannot grant weapon
+# specialization for a time.
 id: major-bestial-mutagen
 category: gear
 level: 17
+formulaOf: lesser-bestial-mutagen
 price:
   gold: 3000
 bulk: L
@@ -15,6 +18,7 @@ labels:
 - elixir
 - mutagen
 - polymorph
+undeclaredActivations: 1
 presentation:
   name: Major Bestial Mutagen
   slug: major-bestial-mutagen

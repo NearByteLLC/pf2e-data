@@ -1,5 +1,7 @@
 # Player Core 2 p. 289. A lesser bestial mutagen, an alchemical mutagen of level 1; its traits are carried as labels.
-# Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration.
+# Declared: the activation, which performs the lesser-bestial-mutagen-effect action on the drinker or a willing creature
+# within reach that is fed the elixir. Not declared: that striking runes do not change the damage of the claw and jaws,
+# and the counteract check against another polymorph effect, which this one replaces.
 id: lesser-bestial-mutagen
 category: gear
 level: 1
@@ -15,6 +17,18 @@ labels:
 - elixir
 - mutagen
 - polymorph
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  performs: lesser-bestial-mutagen-effect
+  consumable: true
 presentation:
   name: Lesser Bestial Mutagen
   slug: lesser-bestial-mutagen

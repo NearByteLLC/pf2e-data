@@ -1,8 +1,10 @@
 # Player Core 2 p. 290. A major quicksilver mutagen, an alchemical mutagen of level 17; its traits are carried as
-# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration.
+# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration. The
+# engine has no Hit Point loss that cannot be recovered while an effect lasts.
 id: major-quicksilver-mutagen
 category: gear
 level: 17
+formulaOf: lesser-quicksilver-mutagen
 price:
   gold: 3000
 bulk: L
@@ -15,6 +17,7 @@ labels:
 - elixir
 - mutagen
 - polymorph
+undeclaredActivations: 1
 presentation:
   name: Major Quicksilver Mutagen
   slug: major-quicksilver-mutagen

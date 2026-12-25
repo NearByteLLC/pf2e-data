@@ -1,7 +1,8 @@
-# Player Core 2 p. 294. Slumber Wine, an alchemical poison of level 12; its traits are carried as labels. Its
-# affliction is `slumber-wine-affliction`, which a host applies when a creature is exposed (the exposure method is the
-# item's trait). Not declared in the affliction: that the unconscious creature cannot wake by any means, needs no food
-# or drink, and appears recently dead. Not declared: applying the poison.
+# Player Core 2 p. 294. Slumber Wine, an alchemical poison of level 12; its traits are carried as labels. Its affliction
+# is `slumber-wine-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
+# trait). Not declared in the affliction: that the unconscious creature cannot wake by any means, needs no food or
+# drink, and appears recently dead. Not declared: applying the poison. The engine has no action that places a dose in
+# food or drink and exposes the creature that consumes it.
 id: slumber-wine
 category: gear
 level: 12
@@ -17,6 +18,7 @@ labels:
 - ingested
 - poison
 - sleep
+undeclaredActivations: 1
 presentation:
   name: Slumber Wine
   slug: slumber-wine

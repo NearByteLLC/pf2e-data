@@ -1,9 +1,10 @@
-# Player Core 2 p. 286. A moderate cheetah’s elixir, an alchemical elixir of level 5; its traits are carried as
-# labels. An elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its
-# benefit.
+# Player Core 2 p. 286. A moderate cheetah’s elixir, an alchemical elixir of level 5; its traits are carried as labels.
+# An elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir.
 id: moderate-cheetahs-elixir
 category: gear
 level: 5
+formulaOf: lesser-cheetahs-elixir
 price:
   gold: 25
 bulk: L
@@ -14,6 +15,25 @@ labels:
 - alchemical
 - consumable
 - elixir
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: modify
+    fact: speed
+    type: status
+    value: 10
+  duration:
+    kind: minutes
+    amount: 10
 presentation:
   name: Moderate Cheetah’s Elixir
   slug: moderate-cheetahs-elixir

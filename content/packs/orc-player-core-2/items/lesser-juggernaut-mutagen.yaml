@@ -1,5 +1,8 @@
-# Player Core 2 p. 289. A lesser juggernaut mutagen, an alchemical mutagen of level 1; its traits are carried as
-# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration.
+# Player Core 2 p. 289. A lesser juggernaut mutagen, an alchemical mutagen of level 1; its traits are carried as labels.
+# Declared: the activation, which performs the lesser-juggernaut-mutagen-effect action on the drinker or a willing
+# creature within reach that is fed the elixir. Not declared: the penalty to an initiative roll made with a skill, the
+# temporary Hit Points regained after 1 minute at maximum Hit Points, and the counteract check against another polymorph
+# effect, which this one replaces.
 id: lesser-juggernaut-mutagen
 category: gear
 level: 1
@@ -15,6 +18,18 @@ labels:
 - elixir
 - mutagen
 - polymorph
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  performs: lesser-juggernaut-mutagen-effect
+  consumable: true
 presentation:
   name: Lesser Juggernaut Mutagen
   slug: lesser-juggernaut-mutagen

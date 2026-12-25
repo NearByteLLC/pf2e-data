@@ -1,6 +1,7 @@
-# Player Core 2 p. 294. Spider Venom, an alchemical poison of level 5; its traits are carried as labels. Its
-# affliction is `spider-venom-affliction`, which a host applies when a creature is exposed (the exposure method is the
-# item's trait). Not declared: applying the poison.
+# Player Core 2 p. 294. Spider Venom, an alchemical poison of level 5; its traits are carried as labels. Its affliction
+# is `spider-venom-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
+# trait). Not declared: applying the poison to a weapon. The engine has no action that poisons a weapon so that its next
+# Strike exposes the target.
 id: spider-venom
 category: gear
 level: 5
@@ -15,6 +16,7 @@ labels:
 - consumable
 - injury
 - poison
+undeclaredActivations: 1
 presentation:
   name: Spider Venom
   slug: spider-venom

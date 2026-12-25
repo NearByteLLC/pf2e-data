@@ -1,6 +1,7 @@
 # Player Core 2 p. 294. Nettleweed Residue, an alchemical poison of level 8; its traits are carried as labels. Its
-# affliction is `nettleweed-residue-affliction`, which a host applies when a creature is exposed (the exposure method
-# is the item's trait). Not declared: applying the poison.
+# affliction is `nettleweed-residue-affliction`, which a host applies when a creature is exposed (the exposure method is
+# the item's trait). Not declared: applying the poison. The engine has no action that places a dose on an item or skin
+# and exposes the creature that touches it.
 id: nettleweed-residue
 category: gear
 level: 8
@@ -15,6 +16,7 @@ labels:
 - consumable
 - contact
 - poison
+undeclaredActivations: 1
 presentation:
   name: Nettleweed Residue
   slug: nettleweed-residue

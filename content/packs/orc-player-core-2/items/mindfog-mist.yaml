@@ -1,6 +1,7 @@
-# Player Core 2 p. 293. Mindfog Mist, an alchemical poison of level 15; its traits are carried as labels. Its
-# affliction is `mindfog-mist-affliction`, which a host applies when a creature is exposed (the exposure method is the
-# item's trait). Not declared: applying the poison.
+# Player Core 2 p. 293. Mindfog Mist, an alchemical poison of level 15; its traits are carried as labels. Its affliction
+# is `mindfog-mist-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
+# trait). Not declared: releasing the poison. The engine has no cloud that exposes each creature that enters it to an
+# affliction.
 id: mindfog-mist
 category: gear
 level: 15
@@ -15,6 +16,7 @@ labels:
 - consumable
 - inhaled
 - poison
+undeclaredActivations: 1
 presentation:
   name: Mindfog Mist
   slug: mindfog-mist

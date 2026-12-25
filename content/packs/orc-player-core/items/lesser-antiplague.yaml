@@ -1,5 +1,6 @@
 # Player Core p. 293. An alchemical item from the Alchemical Gear table, level 1; its traits are carried as labels. An
-# elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit.
+# elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir.
 id: lesser-antiplague
 category: gear
 level: 1
@@ -14,6 +15,29 @@ labels:
 - consumable
 - elixir
 - healing
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: item
+    value: 2
+    when:
+      kind: useTrait
+      any:
+      - disease
+  duration:
+    kind: hours
+    amount: 24
 presentation:
   name: Lesser Antiplague
   slug: lesser-antiplague

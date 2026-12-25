@@ -50,6 +50,7 @@ ITEM_FIELDS = (
     "container",
     "bundle",
     "formulas",
+    "formulaOf",
     "usage",
     "freeHandTrait",
     "traits",

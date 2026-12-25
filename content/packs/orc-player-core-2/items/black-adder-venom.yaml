@@ -1,6 +1,7 @@
 # Player Core 2 p. 291. Black Adder Venom, an alchemical poison of level 2; its traits are carried as labels. Its
-# affliction is `black-adder-venom-affliction`, which a host applies when a creature is exposed (the exposure method
-# is the item's trait). Not declared: applying the poison.
+# affliction is `black-adder-venom-affliction`, which a host applies when a creature is exposed (the exposure method is
+# the item's trait). Not declared: applying the poison to a weapon. The engine has no action that poisons a weapon so
+# that its next Strike exposes the target.
 id: black-adder-venom
 category: gear
 level: 2
@@ -15,6 +16,7 @@ labels:
 - consumable
 - injury
 - poison
+undeclaredActivations: 1
 presentation:
   name: Black Adder Venom
   slug: black-adder-venom

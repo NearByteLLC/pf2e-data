@@ -1,5 +1,6 @@
 # Player Core 2 p. 287. A lesser darkvision elixir, an alchemical elixir of level 2; its traits are carried as labels.
-# An elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit.
+# An elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir.
 id: lesser-darkvision-elixir
 category: gear
 level: 2
@@ -13,6 +14,24 @@ labels:
 - alchemical
 - consumable
 - elixir
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: grantSense
+    sense: darkvision
+    acuity: precise
+  duration:
+    kind: minutes
+    amount: 10
 presentation:
   name: Lesser Darkvision Elixir
   slug: lesser-darkvision-elixir

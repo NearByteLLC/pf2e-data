@@ -1,5 +1,6 @@
 # Player Core p. 293. An alchemical item from the Alchemical Gear table, level 1; its traits are carried as labels. An
-# alchemical tool, used and not drunk or thrown. Not declared: its use.
+# alchemical tool, used and not drunk or thrown. Declared: the light and the Interact action that strikes the rod. Not
+# declared: that the light lasts 6 hours and cannot be put out and struck again.
 id: glow-rod
 category: gear
 level: 1
@@ -14,6 +15,15 @@ labels:
 - consumable
 - light
 - tool
+light:
+  brightRadiusFeet: 20
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  toggleLight: true
 presentation:
   name: Glow Rod
   slug: glow-rod

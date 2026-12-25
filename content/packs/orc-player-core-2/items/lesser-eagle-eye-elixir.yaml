@@ -1,5 +1,7 @@
-# Player Core 2 p. 287. A lesser eagle-eye elixir, an alchemical elixir of level 1; its traits are carried as labels.
-# An elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit.
+# Player Core 2 p. 287. A lesser eagle-eye elixir, an alchemical elixir of level 1; its traits are carried as labels. An
+# elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir. Not declared: that the bonus is +2 to find secret
+# doors and traps.
 id: lesser-eagle-eye-elixir
 category: gear
 level: 1
@@ -13,6 +15,25 @@ labels:
 - alchemical
 - consumable
 - elixir
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: modify
+    fact: perception
+    type: item
+    value: 1
+  duration:
+    kind: hours
+    amount: 1
 presentation:
   name: Lesser Eagle-Eye Elixir
   slug: lesser-eagle-eye-elixir

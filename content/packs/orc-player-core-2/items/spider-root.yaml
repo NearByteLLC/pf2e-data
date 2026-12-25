@@ -1,6 +1,7 @@
 # Player Core 2 p. 294. Spider Root, an alchemical poison of level 9; its traits are carried as labels. Its affliction
 # is `spider-root-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
-# trait). Not declared: applying the poison.
+# trait). Not declared: applying the poison. The engine has no action that places a dose on an item or skin and exposes
+# the creature that touches it.
 id: spider-root
 category: gear
 level: 9
@@ -15,6 +16,7 @@ labels:
 - consumable
 - contact
 - poison
+undeclaredActivations: 1
 presentation:
   name: Spider Root
   slug: spider-root

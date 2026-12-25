@@ -1,7 +1,7 @@
-# Player Core 2 p. 294. Nethershade, an alchemical poison of level 10; its traits are carried as labels. Its
-# affliction is `nethershade-affliction`, which a host applies when a creature is exposed (the exposure method is the
-# item's trait). Not declared in the affliction: that the enfeebled condition lasts 24 hours. Not declared: applying
-# the poison.
+# Player Core 2 p. 294. Nethershade, an alchemical poison of level 10; its traits are carried as labels. Its affliction
+# is `nethershade-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
+# trait). Not declared in the affliction: that the enfeebled condition lasts 24 hours. Not declared: applying the poison
+# to a weapon. The engine has no action that poisons a weapon so that its next Strike exposes the target.
 id: nethershade
 category: gear
 level: 10
@@ -17,6 +17,7 @@ labels:
 - injury
 - poison
 - void
+undeclaredActivations: 1
 presentation:
   name: Nethershade
   slug: nethershade

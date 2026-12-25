@@ -1,6 +1,7 @@
 # Player Core 2 p. 292. Cerulean Scourge, an alchemical poison of level 16; its traits are carried as labels. Its
 # affliction is `cerulean-scourge-affliction`, which a host applies when a creature is exposed (the exposure method is
-# the item's trait). Not declared: applying the poison.
+# the item's trait). Not declared: applying the poison to a weapon. The engine has no action that poisons a weapon so
+# that its next Strike exposes the target.
 id: cerulean-scourge
 category: gear
 level: 16
@@ -15,6 +16,7 @@ labels:
 - consumable
 - injury
 - poison
+undeclaredActivations: 1
 presentation:
   name: Cerulean Scourge
   slug: cerulean-scourge

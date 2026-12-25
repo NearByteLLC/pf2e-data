@@ -1,8 +1,8 @@
 # Player Core 2 p. 60. Double Brew: Quick Alchemy creates two items, which need not be the same. Two consumables use
 # up two vials, one for each. The two items are created by two creation operations in one action, so the host answers
-# two requests. Not declared: holding or wearing an alchemist’s toolkit, that Abundant Vials limits the extra action
-# to one vial, and the printed DC override for Powerful Alchemy, which these actions do not carry (their items keep
-# the printed DC).
+# two requests. A consumable is offered only when the alchemist knows its formula. Not declared: holding or wearing an
+# alchemist’s toolkit, that Abundant Vials limits the extra action to one vial, and the printed DC override for
+# Powerful Alchemy, which these actions do not carry (their items keep the printed DC).
 id: double-brew-two-consumables
 cost:
   kind: actions
@@ -24,6 +24,7 @@ effects:
   maximumLevel:
     of: level
     minimum: 0
+  knownFormula: true
   expiry: untilStartOfTurn
   placement: held
   mark: infused
@@ -35,6 +36,7 @@ effects:
   maximumLevel:
     of: level
     minimum: 0
+  knownFormula: true
   expiry: untilStartOfTurn
   placement: held
   mark: infused

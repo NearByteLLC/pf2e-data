@@ -1,8 +1,12 @@
 # Player Core 2 p. 289. A moderate juggernaut mutagen, an alchemical mutagen of level 3; its traits are carried as
-# labels. Not declared: the activation, its benefits and drawbacks, the polymorph it applies, and its duration.
+# labels. Declared: the activation, which performs the moderate-juggernaut-mutagen-effect action on the drinker or a
+# willing creature within reach that is fed the elixir. Not declared: the penalty to an initiative roll made with a
+# skill, the temporary Hit Points regained after 1 minute at maximum Hit Points, and the counteract check against
+# another polymorph effect, which this one replaces.
 id: moderate-juggernaut-mutagen
 category: gear
 level: 3
+formulaOf: lesser-juggernaut-mutagen
 price:
   gold: 12
 bulk: L
@@ -15,6 +19,18 @@ labels:
 - elixir
 - mutagen
 - polymorph
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  performs: moderate-juggernaut-mutagen-effect
+  consumable: true
 presentation:
   name: Moderate Juggernaut Mutagen
   slug: moderate-juggernaut-mutagen

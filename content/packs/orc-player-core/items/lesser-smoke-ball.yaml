@@ -1,5 +1,7 @@
 # Player Core p. 293. An alchemical item from the Alchemical Gear table, level 1; its traits are carried as labels. An
-# alchemical tool, used and not drunk or thrown. Not declared: its use.
+# alchemical tool, used and not drunk or thrown. Declared: the activation, which performs the lesser-smoke-ball-smoke
+# action. Not declared: the choice of which corner of the space the burst is centered on, and dispersal by a strong
+# wind.
 id: lesser-smoke-ball
 category: gear
 level: 1
@@ -13,6 +15,17 @@ labels:
 - alchemical
 - consumable
 - tool
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: self
+    count: 1
+  performs: lesser-smoke-ball-smoke
+  consumable: true
 presentation:
   name: Lesser Smoke Ball
   slug: lesser-smoke-ball

@@ -1,0 +1,31 @@
+# Player Core 2 p. 288. What a lesser sea touch elixir does to the creature that drinks it. The item's activation
+# performs this action. It is an action so that its exclusive group ends the drinker's earlier polymorph effect from an
+# elixir.
+id: lesser-sea-touch-elixir-effect
+cost:
+  kind: actions
+  amount: 1
+traits:
+- manipulate
+- polymorph
+target:
+  kind: ally
+  count: 1
+rangeFeet: 5
+duration:
+  kind: minutes
+  amount: 10
+exclusiveGroup: polymorph
+effects:
+- kind: modify
+  fact: speed
+  key: swim
+  mode: atLeast
+  value: 20
+presentation:
+  name: Lesser Sea Touch Elixir Effect
+  slug: lesser-sea-touch-elixir-effect
+  description: |-
+    This briny concoction alters the skin on your hands and feet. The spaces between your fingers and toes become webbed, granting you a swim Speed of 20 feet for the listed duration.
+
+    The duration is 10 minutes.

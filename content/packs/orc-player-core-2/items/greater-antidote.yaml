@@ -1,8 +1,10 @@
 # Player Core 2 p. 286. A greater antidote, an alchemical elixir of level 10; its traits are carried as labels. An
-# elixir is drunk with a single action that has the manipulate trait. Not declared: the activation and its benefit.
+# elixir is drunk with a single action that has the manipulate trait. Declared: the activation, which reaches the
+# drinker or a willing creature within reach that is fed the elixir.
 id: greater-antidote
 category: gear
 level: 10
+formulaOf: lesser-antidote
 price:
   gold: 160
 bulk: L
@@ -14,6 +16,29 @@ labels:
 - consumable
 - elixir
 - healing
+activations:
+- cost:
+    kind: actions
+    amount: 1
+  traits:
+  - manipulate
+  target:
+    kind: ally
+    count: 1
+  rangeFeet: 5
+  consumable: true
+  effects:
+  - kind: modify
+    fact: fortitude
+    type: item
+    value: 4
+    when:
+      kind: useTrait
+      any:
+      - poison
+  duration:
+    kind: hours
+    amount: 6
 presentation:
   name: Greater Antidote
   slug: greater-antidote

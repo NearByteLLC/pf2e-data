@@ -1,14 +1,15 @@
 # Player Core 2 p. 59. The Create Consumable option of Quick Alchemy: it uses up one vial of the pool
 # `versatile-vials` and creates one alchemical consumable of the alchemist’s level or lower, which the host chooses
-# from its formula book (the engine lists every alchemical consumable up to that level and the host answers with one
-# it knows, or none, which spends the vial and creates nothing). The item is infused, held when a hand is free, and
-# lost at the start of the alchemist’s next turn; an activation of it records no duration longer than 10 minutes. The
-# errata clarifies that “remains potent” means the item can be Activated only in that window, and that the 10-minute
-# limit applies to the ongoing effect after it is activated, so a slow-acting affliction can outlast it, which the
-# item’s own activation and the effect duration cap carry as far as the engine reads them. This action is offered to a
-# character without Powerful Alchemy, whose items keep their printed DC. Quick Alchemy is split into this action and
-# Quick Vial, because a program cannot create an item inside a choice. Not declared: holding or wearing an alchemist’s
-# toolkit (a worn kit is used with one hand, a held one with two), and the formula book, which the host checks: no action reads the formulas a character knows.
+# from its formula book (the engine lists every alchemical consumable up to that level whose formula the alchemist
+# knows, one formula making every type of its item, and the host answers with one or none, which spends the vial and
+# creates nothing). The item is infused, held when a hand is free, and lost at the start of the alchemist’s next turn;
+# an activation of it records no duration longer than 10 minutes. The errata clarifies that “remains potent” means the
+# item can be Activated only in that window, and that the 10-minute limit applies to the ongoing effect after it is
+# activated, so a slow-acting affliction can outlast it, which the item’s own activation and the effect duration cap
+# carry as far as the engine reads them. This action is offered to a character without Powerful Alchemy, whose items
+# keep their printed DC. Quick Alchemy is split into this action and Quick Vial, because a program cannot create an
+# item inside a choice. Not declared: holding or wearing an alchemist’s toolkit (a worn kit is used with one hand, a
+# held one with two).
 id: quick-alchemy-create-consumable
 cost:
   kind: actions
@@ -34,6 +35,7 @@ effects:
   maximumLevel:
     of: level
     minimum: 0
+  knownFormula: true
   expiry: untilStartOfTurn
   placement: held
   mark: infused

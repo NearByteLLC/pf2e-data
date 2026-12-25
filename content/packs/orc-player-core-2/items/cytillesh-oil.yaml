@@ -1,6 +1,7 @@
-# Player Core 2 p. 292. Cytillesh Oil, an alchemical poison of level 3; its traits are carried as labels. Its
-# affliction is `cytillesh-oil-affliction`, which a host applies when a creature is exposed (the exposure method is
-# the item's trait). Not declared: applying the poison.
+# Player Core 2 p. 292. Cytillesh Oil, an alchemical poison of level 3; its traits are carried as labels. Its affliction
+# is `cytillesh-oil-affliction`, which a host applies when a creature is exposed (the exposure method is the item's
+# trait). Not declared: applying the poison to a weapon. The engine has no action that poisons a weapon so that its next
+# Strike exposes the target.
 id: cytillesh-oil
 category: gear
 level: 3
@@ -15,6 +16,7 @@ labels:
 - consumable
 - injury
 - poison
+undeclaredActivations: 1
 presentation:
   name: Cytillesh Oil
   slug: cytillesh-oil

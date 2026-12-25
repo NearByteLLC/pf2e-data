@@ -1,6 +1,7 @@
 # Player Core 2 p. 294. Tears of Death, an alchemical poison of level 20; its traits are carried as labels. Its
-# affliction is `tears-of-death-affliction`, which a host applies when a creature is exposed (the exposure method is
-# the item's trait). Not declared: applying the poison.
+# affliction is `tears-of-death-affliction`, which a host applies when a creature is exposed (the exposure method is the
+# item's trait). Not declared: applying the poison. The engine has no action that places a dose on an item or skin and
+# exposes the creature that touches it.
 id: tears-of-death
 category: gear
 level: 20
@@ -16,6 +17,7 @@ labels:
 - contact
 - poison
 - virulent
+undeclaredActivations: 1
 presentation:
   name: Tears of Death
   slug: tears-of-death

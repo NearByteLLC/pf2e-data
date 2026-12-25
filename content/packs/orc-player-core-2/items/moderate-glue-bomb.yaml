@@ -1,9 +1,11 @@
 # Player Core 2 p. 285. A moderate glue bomb, an alchemical bomb of level 3, carried as an item with its traits as
-# labels. Not declared: the Strike it is activated by (it deals no damage, so it is not a weapon with dice), its item
-# bonus to attack rolls, the status penalty to Speeds, and the stuck and immobilized effects.
+# labels. Not declared: the Strike it is activated by, its item bonus to attack rolls, the status penalty to Speeds, and
+# the stuck and immobilized effects. The bomb deals no damage, and the engine has no weapon without damage dice and no
+# effects on a weapon item's hit or critical hit that Escape or manipulate actions end.
 id: moderate-glue-bomb
 category: gear
 level: 3
+formulaOf: lesser-glue-bomb
 price:
   gold: 10
 bulk: L
@@ -14,6 +16,7 @@ labels:
 - alchemical
 - bomb
 - consumable
+undeclaredActivations: 1
 presentation:
   name: Moderate Glue Bomb
   slug: moderate-glue-bomb
