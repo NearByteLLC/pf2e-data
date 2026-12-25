@@ -1,0 +1,30 @@
+# Impossible Magic p. 59. An enemy that Strikes a bearer of the rune of dragon fury is off-guard for 1 round, whether
+# or not the Strike hits. The rune gives it to its bearer (`inscription.features`), and it is never chosen. Not
+# declared: an enemy that Steals from the bearer.
+id: rune-of-dragon-fury-answer
+level: 9
+traits:
+- magical
+- runesmith
+trigger:
+  event: attack
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: self
+    - kind: eventSource
+      is: enemy
+    - kind: eventAttack
+      strike: true
+effects:
+- kind: applyCondition
+  condition: off-guard
+  duration:
+    kind: rounds
+    amount: 1
+  recipient: target
+presentation:
+  name: Rune of Dragon Fury (Fury)
+  slug: rune-of-dragon-fury-answer

@@ -1,0 +1,41 @@
+# Impossible Magic p. 39. The first time each round the necromancer destroys a thrall, each enemy adjacent to the
+# necromancer is sickened 1 unless it succeeds at a Fortitude save. The book asks for no decision; accept the offer.
+id: thick-skin-revulsion
+cost:
+  kind: free
+traits:
+- necromancer
+trigger:
+  event: dependentDestroyed
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventTrait
+      any:
+      - thrall
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: all
+  withinFeet: 5
+effects:
+- kind: requestSave
+  defense: fortitude
+  spellDc: true
+  failure:
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: sickened
+    value: 1
+presentation:
+  name: Thick Skin
+  slug: thick-skin-revulsion
+  description: |-
+    The first time each round you destroy a thrall, each enemy adjacent to you must succeed at a Fortitude save against your spell DC or become sickened 1.

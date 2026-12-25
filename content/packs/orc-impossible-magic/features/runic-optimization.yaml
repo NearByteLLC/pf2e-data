@@ -1,9 +1,25 @@
-# Impossible Magic p. 46. Carried for its text; the host applies the rule. Nothing the engine reads at a Strike’s damage
-# is the weapon’s striking rune.
+# Impossible Magic p. 46. Damage on each Strike with a weapon that has a striking rune: 2, and 1 more for a greater
+# and for a major one. An unarmed attack counts when an item gives it the rune.
 id: runic-optimization
 level: 7
 traits:
 - runesmith
+effects:
+- kind: grantStrikeDamage
+  flat: 2
+  where:
+    kind: strikeStriking
+    atLeast: 1
+- kind: grantStrikeDamage
+  flat: 1
+  where:
+    kind: strikeStriking
+    atLeast: 2
+- kind: grantStrikeDamage
+  flat: 1
+  where:
+    kind: strikeStriking
+    atLeast: 3
 presentation:
   name: Runic Optimization
   slug: runic-optimization

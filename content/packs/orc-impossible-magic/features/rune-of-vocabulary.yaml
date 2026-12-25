@@ -1,6 +1,7 @@
 # Impossible Magic p. 57. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it and keeps what it does. Not declared: the
+# language, chosen as the rune is drawn, the bonus to Lores of writing, and the invocation, which answers flat checks;
+# the engine ends the rune and the host applies them.
 id: rune-of-vocabulary
 level: 1
 traits:
@@ -8,6 +9,21 @@ traits:
 - mental
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': creature
+  effects:
+  - kind: modify
+    fact: society
+    type: status
+    value:
+      of: level
+      steps:
+      - from: 9
+        value: 2
+      - from: 17
+        value: 3
+      otherwise: 1
 presentation:
   name: Rune of Vocabulary
   slug: rune-of-vocabulary

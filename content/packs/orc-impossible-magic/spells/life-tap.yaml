@@ -1,5 +1,6 @@
-# Impossible Magic p. 183. Carried for spell lists, builds, and its stat-block text: the cast reports `life-tap` to the
-# host, which runs the spell.
+# Impossible Magic p. 183. A creature within 30 feet of a thrall, which is destroyed, is drained for 1 minute by its
+# Fortitude save. Not declared: the Hit Points the caster or an ally within 30 feet of the thrall regains, double what
+# the creature lost, once every 10 minutes; a spell’s program cannot heal a creature that is not its target.
 id: life-tap
 rank: 1
 focus: true
@@ -14,13 +15,42 @@ traits:
 cast:
   variants:
   - actions: 2
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
 rangeFeet: 30
+target:
+  kind: creature
+  count: 1
 defense:
   kind: fortitude
-  basic: false
-effects:
-- kind: reportInformation
-  topic: life-tap
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: drained
+    value: 1
+    duration:
+      kind: minutes
+      amount: 1
+  failure:
+  - kind: applyCondition
+    condition: drained
+    value: 2
+    duration:
+      kind: minutes
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: drained
+    value: 3
+    duration:
+      kind: minutes
+      amount: 1
 presentation:
   name: Life Tap
   slug: life-tap

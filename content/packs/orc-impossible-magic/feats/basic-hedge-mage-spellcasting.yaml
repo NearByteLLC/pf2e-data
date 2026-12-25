@@ -1,6 +1,6 @@
-# Impossible Magic p. 94. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the archetype’s spellcasting: its tradition or its spells follow a choice the schema gives no spellcasting
-# source.
+# Impossible Magic p. 94 and its errata; the basic spellcasting benefits are in Player Core p. 215. Adds a 1st-rank
+# slot at 4th level, a 2nd-rank slot at 6th, and a 3rd-rank slot at 8th. Each new rank adds three spells to the
+# keepsake, which then holds spells up to 1st rank (the repertoire rows).
 id: basic-hedge-mage-spellcasting
 level: 4
 traits:
@@ -8,6 +8,29 @@ traits:
 prerequisites:
 - kind: feat
   feat: hedge-mage-dedication
+spellcasting:
+  extend:
+    source: hedge-mage-dedication
+    slots:
+    - level: 4
+      rank: 1
+      count: 1
+    - level: 6
+      rank: 2
+      count: 1
+    - level: 8
+      rank: 3
+      count: 1
+    repertoire:
+    - level: 4
+      count: 3
+      maxRank: 1
+    - level: 6
+      count: 3
+      maxRank: 1
+    - level: 8
+      count: 3
+      maxRank: 1
 category: archetype
 presentation:
   name: Basic Hedge Mage Spellcasting

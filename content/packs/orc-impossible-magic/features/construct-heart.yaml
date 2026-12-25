@@ -1,0 +1,36 @@
+# Impossible Magic p. 73. The eidolon carries it: +2 circumstance to its saves against death effects, disease, poison,
+# spirit effects, and effects that would make it fatigued or sickened. `eidolon-stanched-bleeding` has the flat check.
+id: construct-heart
+level: 1
+traits:
+- summoner
+bearer: partner
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: any
+    requirements:
+    - kind: eventTrait
+      any:
+      - death
+      - disease
+      - poison
+      - spirit
+    - kind: eventAppliesCondition
+      id: fatigued
+    - kind: eventAppliesCondition
+      id: sickened
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+grants:
+- kind: feature
+  value: eidolon-stanched-bleeding
+presentation:
+  name: Construct Heart
+  slug: construct-heart
+  description: |-
+    Your construct eidolon has a link directly to your life force, which renders them a living creature and therefore susceptible to many ailments that bother only the living, though they do possess some resistances to these effects. They don’t have a construct’s normal immunities, but they do gain a +2 circumstance bonus to saving throws against death effects, disease, poison, and spirit effects, as well as effects causing the fatigued or sickened conditions. Additionally, their astral essence bleeds off slowly. The flat check to remove persistent bleed damage from the eidolon is DC 10 (or DC 5 after receiving particularly effective aid).

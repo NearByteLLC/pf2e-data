@@ -1,0 +1,21 @@
+# Impossible Magic p. 31. What every thrall template grants: a thrall fails every check it makes and every check
+# against it succeeds, it gives way to a creature that enters its space (difficult terrain), and its Strikes and
+# Escapes use its creator’s spell attack modifier and multiple attack penalty.
+id: thrall-nature
+level: 1
+traits:
+- necromancer
+effects:
+- kind: modify
+  fact: failsChecks
+- kind: modify
+  fact: checksAgainstSucceed
+- kind: modify
+  fact: yieldsSpace
+- kind: modify
+  fact: attacksAsOwner
+presentation:
+  name: Thrall
+  slug: thrall-nature
+  description: |-
+    Thralls automatically fail all checks, and any check made against a thrall automatically succeeds. Thralls can’t hold their ground—a creature can move into a thrall’s space as though it were unoccupied. The thrall’s space is difficult terrain, and the moving creature can automatically push the thrall into an adjacent space that’s not in its path.

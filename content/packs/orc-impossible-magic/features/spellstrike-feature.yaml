@@ -1,9 +1,14 @@
-# Impossible Magic p. 11. Grants the Spellstrike activity.
+# Impossible Magic p. 11. Grants the Spellstrike activity and the single action that recharges it. The conflux spells
+# feature recharges it when a conflux spell is cast.
 id: spellstrike-feature
 level: 1
 traits:
 - magus
 grants:
+- kind: feature
+  value: spellstrike-spent
+- kind: action
+  value: recharge-spellstrike
 - kind: action
   value: spellstrike
 presentation:

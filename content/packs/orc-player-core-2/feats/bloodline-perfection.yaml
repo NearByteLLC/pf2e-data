@@ -1,10 +1,16 @@
-# Player Core 2 p. 157. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite bloodline paragon.
+# Player Core 2 p. 157. A second 10th-rank slot. Not declared: the prerequisite bloodline paragon.
 id: bloodline-perfection
 level: 20
 traits:
 - sorcerer
 category: class
+spellcasting:
+  extend:
+    source: sorcerer
+    slots:
+    - level: 20
+      rank: 10
+      count: 1
 presentation:
   name: Bloodline Perfection
   slug: bloodline-perfection

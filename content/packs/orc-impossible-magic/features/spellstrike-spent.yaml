@@ -1,0 +1,36 @@
+# Impossible Magic p. 11. Records that Spellstrike has been used and not recharged, once an activity that is a
+# Spellstrike finishes. The record is held in the exclusive group `spellstrike-spent`: every Spellstrike activity
+# requires that the group is not held, and whatever recharges Spellstrike ends it. It lasts until then. It stands for
+# no printed ability and changes nothing itself: its one stored operation is a modifier of zero that records the
+# effect.
+id: spellstrike-spent
+level: 1
+traits:
+- magus
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: any
+      requirements:
+      - kind: eventActivity
+        id: spellstrike
+      - kind: eventActivity
+        id: ranged-spellstrike
+      - kind: eventActivity
+        id: distracting-spellstrike-action
+duration:
+  kind: unlimited
+exclusiveGroup: spellstrike-spent
+effects:
+- kind: modify
+  fact: damage
+  type: untyped
+  value: 0
+presentation:
+  name: Spellstrike Spent
+  slug: spellstrike-spent

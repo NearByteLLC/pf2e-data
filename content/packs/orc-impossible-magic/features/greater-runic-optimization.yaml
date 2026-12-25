@@ -1,8 +1,24 @@
-# Impossible Magic p. 47. Carried for its text; the host applies the rule. As runic optimization.
+# Impossible Magic p. 47. The same damage again beside runic optimization, which makes 4, 6 and 8.
 id: greater-runic-optimization
 level: 15
 traits:
 - runesmith
+effects:
+- kind: grantStrikeDamage
+  flat: 2
+  where:
+    kind: strikeStriking
+    atLeast: 1
+- kind: grantStrikeDamage
+  flat: 1
+  where:
+    kind: strikeStriking
+    atLeast: 2
+- kind: grantStrikeDamage
+  flat: 1
+  where:
+    kind: strikeStriking
+    atLeast: 3
 presentation:
   name: Greater Runic Optimization
   slug: greater-runic-optimization

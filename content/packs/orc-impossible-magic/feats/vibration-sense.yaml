@@ -1,9 +1,16 @@
-# Impossible Magic p. 81. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 81. The eidolon carries it. Not declared: wavesense for an eidolon with `amphibious-form`,
+# because a granted sense cannot depend on another feat.
 id: vibration-sense
 level: 4
 traits:
 - evolution
 - summoner
+bearer: partner
+effects:
+- kind: grantSense
+  sense: tremorsense
+  acuity: imprecise
+  rangeFeet: 30
 category: class
 presentation:
   name: Vibration Sense

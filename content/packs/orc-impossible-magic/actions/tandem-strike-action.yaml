@@ -1,0 +1,36 @@
+# Impossible Magic p. 82. The eidolon’s melee Strike and then the summoner’s against the same creature, both at the
+# penalty in force before them, with their damage combined.
+id: tandem-strike-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- summoner
+- tandem
+target:
+  kind: enemy
+  count: 1
+subordinateActions:
+  increment: deferred
+  steps:
+  - kind: strike
+    by: partner
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    combineDamage: tandem-strike
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: sameAsStep
+      step: 1
+    combineDamage: tandem-strike
+presentation:
+  name: Tandem Strike
+  slug: tandem-strike-action
+  description: |-
+    **Requirements** A creature is in reach of both you and your eidolon.
+
+    You and your eidolon each attack, seamlessly targeting the same foe without interfering with each other’s movements. Your eidolon makes a melee Strike, and then you make a melee Strike against the same creature. If both Strikes hit, combine their damage for the purpose of resistances and weaknesses. Both attacks count toward your multiple attack penalty, but the penalty doesn’t increase until after both attacks have been made.

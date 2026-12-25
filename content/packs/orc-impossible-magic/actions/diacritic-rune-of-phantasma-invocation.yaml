@@ -1,0 +1,25 @@
+# Impossible Magic p. 60. What invoking the diacritic rune of phantasma does. The engine runs it as the runesmith’s
+# when the rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: diacritic-rune-of-phantasma-invocation
+cost:
+  kind: free
+target:
+  kind: enemy
+  count: all
+  around: bearer
+  withinFeet: 5
+effects:
+- kind: persistentDamage
+  damage:
+    count:
+      of: level
+      steps:
+      - from: 17
+        value: 2
+      otherwise: 1
+    sides: 8
+  damageType: spirit
+standalone: false
+presentation:
+  name: Diacritic Rune of Phantasma (Invocation)
+  slug: diacritic-rune-of-phantasma-invocation

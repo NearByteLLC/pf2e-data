@@ -1,10 +1,38 @@
-# Impossible Magic p. 83. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite Your eidolon has an unarmed attack with the shove or trip trait.
+# Impossible Magic p. 83. The eidolon carries it: the attack the player names has both traits and gives the two
+# actions.
 id: weighty-impact
 level: 10
 traits:
 - evolution
 - summoner
+bearer: partner
+choices:
+- name: weightyImpactAttack
+  kind: strike
+  count: 1
+  where:
+    kind: any
+    requirements:
+    - kind: strikeTrait
+      is: shove
+    - kind: strikeTrait
+      is: trip
+changes:
+- kind: strikeTraits
+  choice: weightyImpactAttack
+  traits:
+  - shove
+  - trip
+- kind: strikeRiders
+  choice: weightyImpactAttack
+  riders:
+  - eidolon-knockdown
+  - eidolon-push
+grants:
+- kind: action
+  value: eidolon-knockdown
+- kind: action
+  value: eidolon-push
 category: class
 presentation:
   name: Weighty Impact

@@ -1,4 +1,4 @@
-# Impossible Magic p. 95. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 95. The keepsake holds 10 more cantrips, and 10 more can be prepared each day.
 id: cantrip-supremacy
 level: 8
 traits:
@@ -6,6 +6,15 @@ traits:
 prerequisites:
 - kind: feat
   feat: basic-hedge-mage-spellcasting
+spellcasting:
+  extend:
+    source: hedge-mage-dedication
+    cantrips:
+    - level: 8
+      count: 10
+    storedCantrips:
+    - level: 8
+      count: 10
 category: archetype
 presentation:
   name: Cantrip Supremacy

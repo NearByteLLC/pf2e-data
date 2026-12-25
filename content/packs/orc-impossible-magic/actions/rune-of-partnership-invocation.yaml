@@ -1,0 +1,40 @@
+# Impossible Magic p. 59. What invoking the rune of partnership does. The engine runs it as the runesmith’s when the
+# rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone. A runesmith that bears
+# the rune itself is healed once.
+id: rune-of-partnership-invocation
+cost:
+  kind: free
+traits:
+- healing
+target:
+  kind: bearer
+effects:
+- kind: heal
+  amount:
+    of: level
+    above: 9
+    every: 2
+    times: 5
+    plus: 20
+    minimum: 20
+- kind: when
+  when:
+    kind: not
+    requirement:
+      kind: activeEffect
+      source: rune-of-partnership
+  subject: actor
+  effects:
+  - kind: heal
+    amount:
+      of: level
+      above: 9
+      every: 2
+      times: 5
+      plus: 20
+      minimum: 20
+    recipient: actor
+standalone: false
+presentation:
+  name: Rune of Partnership (Invocation)
+  slug: rune-of-partnership-invocation

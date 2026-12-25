@@ -1,0 +1,32 @@
+# Impossible Magic p. 83. Offered when an area is about to damage both: the pair loses the lesser of the two amounts.
+id: protective-bond-action
+cost:
+  kind: reaction
+traits:
+- summoner
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventArea
+      covers: pair
+    - kind: any
+      requirements:
+      - kind: eventTarget
+        is: self
+      - kind: eventTarget
+        is: dependent
+effects:
+- kind: partner
+  change: takeLesserLoss
+presentation:
+  name: Protective Bond
+  slug: protective-bond-action
+  description: |-
+    **Trigger** You and your eidolon are in a damaging effect’s area.
+
+    The power of your bond can protect you and your eidolon from harm. If you and your eidolon would take different amounts of damage from the area effect, you take the lower amount of damage instead of the greater amount of damage.
+
+    **Special** This feat has the trait matching your eidolon’s tradition (arcane, divine, occult, or primal).

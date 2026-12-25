@@ -1,4 +1,5 @@
-# Impossible Magic p. 85. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 85. The eidolon carries it: a spell of each rank from 1st to 7th that `magical-adept` does not
+# hold, each once a day.
 id: magical-master
 level: 18
 traits:
@@ -7,6 +8,26 @@ traits:
 prerequisites:
 - kind: feat
   feat: magical-adept
+bearer: partner
+choices:
+- name: magicalMasterSpells
+  kind: spell
+  spellList:
+    tradition:
+      of: partner
+    everyRank:
+      from: 1
+      to: 7
+      heldBy:
+      - option: magical-adept
+        choice: magicalAdeptHigh
+      - option: magical-adept
+        choice: magicalAdeptLow
+innateSpells:
+- choice: magicalMasterSpells
+  tradition:
+    of: partner
+  uses: 1
 category: class
 presentation:
   name: Magical Master

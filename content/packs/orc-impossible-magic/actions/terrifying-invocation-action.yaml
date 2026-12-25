@@ -1,0 +1,28 @@
+# Impossible Magic p. 49. Demoralize against one creature within 30 feet, and then one of the runes it bears or
+# carries (`terrifying-invocation-rune`), whatever the check gave.
+id: terrifying-invocation-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- invocation
+- runesmith
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: demoralize
+      packId: orc-player-core
+    targets:
+    - kind: chosen
+  - kind: activity
+    action:
+      id: terrifying-invocation-rune
+    targets:
+    - kind: sameAsStep
+      step: 1
+presentation:
+  name: Terrifying Invocation
+  slug: terrifying-invocation-action
+  description: |-
+    You spit and roar as you pronounce your rune’s terrible name. You attempt to Demoralize a single target within 30 feet and then Invoke one Rune upon that target. You don’t take a penalty to your check if the creature doesn’t understand your language.

@@ -1,9 +1,161 @@
-# Impossible Magic p. 78. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 78. The eidolon carries it: the damage type of the attack the player names, and resistance to it
+# of half the level, or of the level with `energy-resistance`.
 id: energy-heart
 level: 1
 traits:
 - evolution
 - summoner
+bearer: partner
+choices:
+- name: energyHeartType
+  kind: option
+  count: 1
+  options:
+  - acid
+  - cold
+  - electricity
+  - fire
+- name: energyHeartAttack
+  kind: strike
+  count: 1
+changes:
+- kind: strikeDamageType
+  choice: energyHeartAttack
+  damageType: acid
+  when:
+    kind: choice
+    name: energyHeartType
+    is: acid
+- kind: strikeDamageType
+  choice: energyHeartAttack
+  damageType: cold
+  when:
+    kind: choice
+    name: energyHeartType
+    is: cold
+- kind: strikeDamageType
+  choice: energyHeartAttack
+  damageType: electricity
+  when:
+    kind: choice
+    name: energyHeartType
+    is: electricity
+- kind: strikeDamageType
+  choice: energyHeartAttack
+  damageType: fire
+  when:
+    kind: choice
+    name: energyHeartType
+    is: fire
+effects:
+- kind: modify
+  fact: resistance
+  key: acid
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: energyHeartType
+    is: acid
+- kind: modify
+  fact: resistance
+  key: acid
+  mode: atLeast
+  value:
+    of: level
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: energyHeartType
+      is: acid
+    - kind: feat
+      feat: energy-resistance
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: energyHeartType
+    is: cold
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of: level
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: energyHeartType
+      is: cold
+    - kind: feat
+      feat: energy-resistance
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: energyHeartType
+    is: electricity
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value:
+    of: level
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: energyHeartType
+      is: electricity
+    - kind: feat
+      feat: energy-resistance
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: energyHeartType
+    is: fire
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of: level
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: energyHeartType
+      is: fire
+    - kind: feat
+      feat: energy-resistance
 category: class
 presentation:
   name: Energy Heart

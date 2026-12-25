@@ -1,17 +1,16 @@
 # Player Core 2 pp. 149-152. Sets the sorcerer's spellcasting tradition to divine, trains the two bloodline skills,
 # grants the sorcerous gift spells (each at its rank: the cantrip and 1st-rank spell at 1st level, the others at the
 # level the sorcerer first casts that rank), the initial bloodline spell as a focus spell, and the blood magic effect.
-# The introductory paragraph is left out. The gift cantrip is a one-answer cantrip choice, because a granted cantrip
-# joins the known spells and cannot be heightened; the source adds the answer to its cantrips and heightens it. Blood
-# magic (Stolen Life) is declared as free actions the sorcerer is offered after Casting a Spell that is one of the
-# bloodline's sorcerous gifts cast from a spell slot or one of its bloodline spells cast with a Focus Point:
-# `blood-magic-undead-hit-points` (temporary Hit Points equal to the spell's rank) and `blood-magic-undead-target` (1
-# void damage per spell rank to a foe, after a hit or a failed save). Not declared: that the choice is made before the
-# spell resolves (it is offered after the cast), and the target choice against a foe for a gift spell that is carried as
-# text, which makes no attack or save for the engine to read (only the self choice is offered for it); that the
-# temporary Hit Points end at the start of the sorcerer's next turn (an operation that grants them has no duration);
-# that the void damage combines with the spell's own initial void damage before weaknesses and resistances (it is dealt
-# as a separate 1 void damage per rank).
+# The introductory paragraph is left out. The gift cantrip is a one-answer cantrip choice; the source adds the answer
+# to its cantrips and heightens it. Blood magic (Stolen Life) is declared as free actions the sorcerer is offered
+# after Casting a Spell that is one of the bloodline's sorcerous gifts cast from a spell slot or one of its bloodline
+# spells cast with a Focus Point: `blood-magic-undead-hit-points` (temporary Hit Points equal to the spell's rank) and
+# `blood-magic-undead-target` (1 void damage per spell rank to a foe, after a hit or a failed save). Not declared:
+# that the choice is made before the spell resolves (it is offered after the cast), and the target choice against a
+# foe for a gift spell that is carried as text, which makes no attack or save for the engine to read (only the self
+# choice is offered for it); that the temporary Hit Points end at the start of the sorcerer's next turn (an operation
+# that grants them has no duration); that the void damage combines with the spell's own initial void damage before
+# weaknesses and resistances (it is dealt as a separate 1 void damage per rank).
 id: undead-bloodline
 choices:
 - name: bloodlineCantrip

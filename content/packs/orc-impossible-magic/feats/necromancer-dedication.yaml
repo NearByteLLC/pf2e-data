@@ -1,6 +1,7 @@
 # Impossible Magic p. 89. Declares the archetype’s spellcasting source: prepared occult spells keyed on Intelligence,
 # trained, with two cantrips a day from a dirge of four. Trains Occultism (another skill if already trained, by the
-# overlap rule) and grants Command a Thrall. Not declared: the action that creates one thrall.
+# overlap rule) and grants Command a Thrall. Grants the action that creates one thrall, and the Thralls feature, whose
+# thralls have no spirit or void Strike.
 id: necromancer-dedication
 level: 2
 traits:
@@ -19,8 +20,12 @@ prerequisites:
 grants:
 - kind: proficiency
   value: occultism
+- kind: feature
+  value: thralls
+- kind: feature
+  value: thralls-of-flesh-and-bone
 - kind: action
-  value: command-a-thrall
+  value: raise-a-thrall
 spellcasting:
   source:
     tradition: occult

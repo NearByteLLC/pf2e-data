@@ -1,0 +1,257 @@
+# Impossible Magic p. 70, with the statistics every eidolon starts with (pp. 69-70). The eidolon of a summoner is a
+# partner: it shares the summoner’s level, Hit Points, skill ranks, actions, and multiple attack penalty (p. 65), and
+# uses only items with the eidolon trait, two of them invested. Each choice the build makes is a group of advancement
+# entries: the key attribute, with the item bonus and Dexterity cap it sets; the primary attack’s statistics; and the
+# damage type of each attack; and the size. The two archetype entries are the lower starting attributes of the
+# summoner archetype (p. 91). The host names the attacks. Not declared: the nonlethal form of the primary attack, a
+# trait the engine’s natural attacks do not take. The saves are trained here, because the archetype’s eidolon has its
+# character’s ranks; the class raises Fortitude and Will to expert with `eidolon-saving-throws`. What raises the
+# eidolon’s ranks and attributes, and its three abilities, are features the eidolon carries.
+id: aberrant-eidolon-partner
+attributes:
+  strength: 0
+  dexterity: 0
+  constitution: 2
+  intelligence: 1
+  wisdom: 1
+  charisma: -1
+training:
+- statistic: perception
+  rank: trained
+- statistic: fortitude
+  rank: trained
+- statistic: reflex
+  rank: trained
+- statistic: will
+  rank: trained
+- weaponCategory: unarmed
+  rank: trained
+- armorCategory: unarmored
+  rank: trained
+speedFeet: 25
+size: medium
+strikes:
+- key: primary
+  damage:
+    count: 1
+    sides: 8
+  damageType: bludgeoning
+  traits:
+  - unarmed
+  group: brawling
+  weaponCategory: unarmed
+- key: secondary
+  damage:
+    count: 1
+    sides: 6
+  damageType: bludgeoning
+  traits:
+  - agile
+  - finesse
+  - unarmed
+  group: brawling
+  weaponCategory: unarmed
+traits:
+- aberration
+- eidolon
+advancement:
+- key: strength-key
+  level: 1
+  exclusiveGroup: key-attribute
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 4
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: armor
+    armorClassBonus: 2
+    dexterityCap: 3
+- key: dexterity-key
+  level: 1
+  exclusiveGroup: key-attribute
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 4
+  - kind: armor
+    armorClassBonus: 1
+    dexterityCap: 4
+- key: archetype-strength-key
+  level: 1
+  exclusiveGroup: key-attribute
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 3
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 2
+  - kind: armor
+    armorClassBonus: 2
+    dexterityCap: 3
+- key: archetype-dexterity-key
+  level: 1
+  exclusiveGroup: key-attribute
+  changes:
+  - kind: attributeModifier
+    attribute: strength
+    delta: 2
+  - kind: attributeModifier
+    attribute: dexterity
+    delta: 3
+  - kind: armor
+    armorClassBonus: 1
+    dexterityCap: 4
+- key: primary-disarm
+  level: 1
+  exclusiveGroup: primary-attack
+  changes:
+  - kind: strikeTraits
+    strike: primary
+    traits:
+    - disarm
+- key: primary-shove
+  level: 1
+  exclusiveGroup: primary-attack
+  changes:
+  - kind: strikeTraits
+    strike: primary
+    traits:
+    - shove
+- key: primary-trip
+  level: 1
+  exclusiveGroup: primary-attack
+  changes:
+  - kind: strikeTraits
+    strike: primary
+    traits:
+    - trip
+- key: primary-fatal
+  level: 1
+  exclusiveGroup: primary-attack
+  changes:
+  - kind: damageDice
+    strike: primary
+    damage:
+      count: 1
+      sides: 6
+  - kind: strikeTraits
+    strike: primary
+    traits:
+    - fatal: d10
+- key: primary-forceful
+  level: 1
+  exclusiveGroup: primary-attack
+  changes:
+  - kind: damageDice
+    strike: primary
+    damage:
+      count: 1
+      sides: 6
+  - kind: strikeTraits
+    strike: primary
+    traits:
+    - forceful
+    - sweep
+- key: primary-deadly
+  level: 1
+  exclusiveGroup: primary-attack
+  changes:
+  - kind: damageDice
+    strike: primary
+    damage:
+      count: 1
+      sides: 6
+  - kind: strikeTraits
+    strike: primary
+    traits:
+    - deadly: d8
+    - finesse
+- key: primary-bludgeoning
+  level: 1
+  exclusiveGroup: primary-damage-type
+  changes:
+  - kind: strikeDamageType
+    strike: primary
+    damageType: bludgeoning
+- key: primary-piercing
+  level: 1
+  exclusiveGroup: primary-damage-type
+  changes:
+  - kind: strikeDamageType
+    strike: primary
+    damageType: piercing
+- key: primary-slashing
+  level: 1
+  exclusiveGroup: primary-damage-type
+  changes:
+  - kind: strikeDamageType
+    strike: primary
+    damageType: slashing
+- key: secondary-bludgeoning
+  level: 1
+  exclusiveGroup: secondary-damage-type
+  changes:
+  - kind: strikeDamageType
+    strike: secondary
+    damageType: bludgeoning
+- key: secondary-piercing
+  level: 1
+  exclusiveGroup: secondary-damage-type
+  changes:
+  - kind: strikeDamageType
+    strike: secondary
+    damageType: piercing
+- key: secondary-slashing
+  level: 1
+  exclusiveGroup: secondary-damage-type
+  changes:
+  - kind: strikeDamageType
+    strike: secondary
+    damageType: slashing
+- key: medium-size
+  level: 1
+  exclusiveGroup: eidolon-size
+  changes:
+  - kind: size
+    size: medium
+- key: small-size
+  level: 1
+  exclusiveGroup: eidolon-size
+  changes:
+  - kind: size
+    size: small
+senses:
+- kind: darkvision
+  acuity: precise
+languages:
+- settingSlot: otherworldly-language
+partner:
+  rangeFeet: 100
+  chooses:
+  - key-attribute
+  - primary-attack
+  - primary-damage-type
+  - secondary-damage-type
+  - eidolon-size
+  items:
+    label: eidolon
+    invested: 2
+presentation:
+  name: Aberrant Eidolon
+  slug: aberrant-eidolon-partner
+  description: |-
+    **Traits** aberration, eidolon
+
+    **Size** Medium or Small
+
+    **Eidolon Attributes** *Con* +2, *Int* +1, *Wis* +1, *Cha* –1
+
+    **Senses** darkvision
+
+    **Speed** 25 feet

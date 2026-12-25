@@ -1,9 +1,19 @@
-# Player Core p. 100. Not declared: the 10th-rank slot and spells, which no 10th-rank spell in this pack could fill yet;
-# the host adds them.
+# Player Core p. 100. The single 10th-rank slot, which no ability that gives more slots or casts without one can use (the engine sets
+# rank 10 apart), and the two 10th-rank spells of the repertoire. Not declared: that the slot casts only those two spells.
 id: magnum-opus
 level: 19
 traits:
 - bard
+spellcasting:
+  extend:
+    source: bard
+    slots:
+    - level: 19
+      rank: 10
+      count: 1
+    repertoire:
+    - level: 19
+      count: 2
 presentation:
   name: Magnum Opus
   slug: magnum-opus

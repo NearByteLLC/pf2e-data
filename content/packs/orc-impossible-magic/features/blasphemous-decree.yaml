@@ -1,0 +1,23 @@
+# Impossible Magic p. 74. The eidolon carries it: the innate spell once a day, at 9th rank and at 10th from 19th
+# level. The spell reaches enemies only, so the summoner is spared.
+id: blasphemous-decree
+level: 17
+traits:
+- summoner
+bearer: partner
+innateSpells:
+- spell: divine-decree
+  tradition: divine
+  uses: 1
+  heighten:
+    spellRank:
+      of: level
+      steps:
+      - from: 19
+        value: 10
+      otherwise: 9
+presentation:
+  name: Blasphemous Decree
+  slug: blasphemous-decree
+  description: |-
+    Your demon utters indescribable words writhing with their associated sin. They can cast *divine decree* once per day as a 9th-rank spell. You are unaffected by this decree. At 19th level, this becomes a 10th-rank *divine decree* instead.

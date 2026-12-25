@@ -1,0 +1,45 @@
+# Impossible Magic p. 74. The eidolon carries it: +2 circumstance to its saves against mental effects. The two
+# features it grants move the degree.
+id: steadfast-devotion
+level: 7
+traits:
+- summoner
+bearer: partner
+effects:
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
+- kind: modify
+  fact: reflex
+  type: circumstance
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
+- kind: modify
+  fact: will
+  type: circumstance
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
+grants:
+- kind: feature
+  value: steadfast-devotion-success
+- kind: feature
+  value: steadfast-devotion-failure
+  when:
+    kind: level
+    minimum: 15
+presentation:
+  name: Steadfast Devotion
+  slug: steadfast-devotion
+  description: |-
+    Your eidolon’s dedication makes it extremely challenging for your foes to bend their mind. Your eidolon gains a +2 circumstance bonus to saving throws against mental effects, and if they roll a success against such an effect, they get a critical success instead. If you have the shared resolve class feature and your eidolon rolls a critical failure against a mental effect, they get a failure instead.

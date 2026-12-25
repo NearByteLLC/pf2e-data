@@ -1,8 +1,22 @@
-# Dark Archive p. 15. Not declared: the 10th-rank slot and its two spells.
+# Dark Archive p. 15. The single 10th-rank slot, which no ability that gives more slots or casts without one can use (the engine sets
+# rank 10 apart), and the two 10th-rank spells of the repertoire. Not declared: that the slot casts only those two spells.
 id: infinite-mind
 level: 19
 traits:
 - psychic
+spellcasting:
+  extend:
+    source: psychic
+    slots:
+    - level: 19
+      rank: 10
+      count: 1
+    repertoire:
+    - level: 19
+      count: 2
+    signatureSpells:
+    - level: 19
+      count: 1
 presentation:
   name: Infinite Mind
   slug: infinite-mind

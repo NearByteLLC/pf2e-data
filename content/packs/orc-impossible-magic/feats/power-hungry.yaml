@@ -1,4 +1,4 @@
-# Impossible Magic p. 41. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 41. Reclaim Power with three thralls refills the focus pool.
 id: power-hungry
 level: 18
 traits:
@@ -7,6 +7,19 @@ prerequisites:
 - kind: feat
   feat: reclaim-power
 category: class
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: reclaim-power-three
+effects:
+- kind: restoreFocus
+  amount: 3
 presentation:
   name: Power Hungry
   slug: power-hungry

@@ -1,0 +1,30 @@
+# Impossible Magic p. 55. What invoking the rune of whetstones does. The engine runs it as the runesmith’s when the
+# rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: rune-of-whetstones-invocation
+cost:
+  kind: free
+target:
+  kind: creature
+  count: 1
+  around: bearer
+  withinFeet: 5
+effects:
+- kind: requestSave
+  defense: reflex
+  classDc:
+    class: runesmith
+  basic: true
+  damage:
+  - damageType: slashing
+    damage:
+      count:
+        of: level
+        above: 1
+        every: 2
+        plus: 1
+        minimum: 1
+      sides: 8
+standalone: false
+presentation:
+  name: Rune of Whetstones (Invocation)
+  slug: rune-of-whetstones-invocation

@@ -1,5 +1,5 @@
-# Impossible Magic p. 181. Carried for spell lists, builds, and its stat-block text: the cast reports `bone-spear` to
-# the host, which runs the spell.
+# Impossible Magic p. 181. A 15-foot line from a thrall’s space deals 2d6 piercing damage for each rank, with a basic
+# Reflex save; the thrall is destroyed.
 id: bone-spear
 rank: 1
 focus: true
@@ -14,13 +14,26 @@ traits:
 cast:
   variants:
   - actions: 2
-rangeFeet: 30
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+area:
+  kind: line
+  sizeFeet: 15
 defense:
   kind: reflex
   basic: true
 effects:
-- kind: reportInformation
-  topic: bone-spear
+- kind: damage
+  damage:
+    count:
+      of: castRank
+      times: 2
+    sides: 6
+  damageType: piercing
 presentation:
   name: Bone Spear
   slug: bone-spear

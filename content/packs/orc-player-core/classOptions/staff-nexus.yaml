@@ -1,8 +1,20 @@
-# Player Core pp. 195-196. Carried for builds and its text. Not declared: the makeshift staff and its charges, a daily-
-# preparation procedure the host runs.
+# Player Core pp. 195-196. The second and third spell expended into a staff, from 8th and 16th level. Not declared: the makeshift staff,
+# its charges and its merging with another staff, a daily-preparation procedure the host runs.
 id: staff-nexus
 class: wizard
 choice: arcaneThesis
+effects:
+- kind: modify
+  fact: staffSpellLimit
+  type: untyped
+  value:
+    of: level
+    steps:
+    - from: 8
+      value: 1
+    - from: 16
+      value: 2
+    otherwise: 0
 presentation:
   name: Staff Nexus
   slug: staff-nexus

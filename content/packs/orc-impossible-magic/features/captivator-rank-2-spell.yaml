@@ -1,0 +1,25 @@
+# Impossible Magic p. 92. The 2nd-rank spell Basic Captivator Spellcasting gives at 6th level. A lower-rank spell may
+# be chosen, and is cast at the printed rank.
+id: captivator-rank-2-spell
+level: 6
+choices:
+- name: captivatorRank2Spell
+  kind: spell
+  spellList:
+    tradition: occult
+    minRank: 1
+    maxRank: 2
+    traits:
+    - illusion
+    - mental
+innateSpells:
+- choice: captivatorRank2Spell
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 2
+presentation:
+  name: Captivator Spell (2nd Rank)
+  slug: captivator-rank-2-spell
+  description: |-
+    You gain one 2nd-rank occult spell that has the illusion or mental trait, which you can cast as an innate occult spell.

@@ -3,8 +3,9 @@
 # types’ spells again.
 # The title of the fey rulers is made generic (Impossible Magic p. 238).
 # Not declared: the other effects its text describes, which are carried as text.
+# It is also a staff weapon (Player Core p. 277).
 id: fey-staff
-category: gear
+category: weapon
 level: 6
 price:
   gold: 225
@@ -12,9 +13,26 @@ bulk: '1'
 usage:
   kind: held
   hands: 1
+weapon:
+  baseWeapon: staff
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+traits:
+- two-hand: d8
 labels:
 - magical
 - staff
+- monk
 staff:
   cantrips:
   - detect-magic

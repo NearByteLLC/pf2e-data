@@ -1,11 +1,29 @@
-# Impossible Magic p. 30. Grants its grave spell as a focus spell. The introductory paragraph is left out. Not declared:
-# the thrall enhancement (the engine has no thrall).
+# Impossible Magic p. 30. Grants its grave spell as a focus spell, and restores 1 Hit Point, 1 more at 5th level and
+# every 4 levels after, whenever one of the necromancer’s thralls is destroyed by any cause. The introductory
+# paragraph is left out.
 id: blood-fascination
 grants:
+- kind: feature
+  value: thralls-of-flesh-and-bone
 - kind: spell
   value: blood-infusion
 class: necromancer
 choice: grimFascination
+trigger:
+  event: dependentDestroyed
+  timing: after
+  filter:
+    kind: eventTrait
+    any:
+    - thrall
+effects:
+- kind: heal
+  amount:
+    of: level
+    above: 1
+    every: 4
+    plus: 1
+    minimum: 1
 presentation:
   name: Blood
   slug: blood-fascination

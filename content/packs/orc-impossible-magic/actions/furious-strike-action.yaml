@@ -1,0 +1,59 @@
+# Impossible Magic p. 71. One melee Strike that counts as two attacks, with one extra weapon die and a +1 circumstance
+# bonus to damage, two at 10th level and three at 18th. In a Seething Frenzy it adds 1 more for each weapon die, which
+# makes the frenzy’s 2 for each die 3.
+id: furious-strike-action
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: 1
+traits:
+- eidolon
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    contribution:
+      kind: fixed
+      amount: 2
+    additionalDamage:
+      dice:
+        of: level
+        steps:
+        - from: 1
+          value: 1
+        - from: 10
+          value: 2
+        - from: 18
+          value: 3
+        otherwise: 0
+    damageModifiers:
+    - value:
+        of: level
+        steps:
+        - from: 1
+          value: 1
+        - from: 10
+          value: 2
+        - from: 18
+          value: 3
+        otherwise: 0
+      type: circumstance
+    - value:
+        of: strikeDice
+        times: 1
+      type: untyped
+      when:
+        kind: activeEffect
+        source: seething-frenzy-action
+presentation:
+  name: Furious Strike
+  slug: furious-strike-action
+  description: |-
+    [two-actions] (eidolon) Your eidolon makes a melee Strike. This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, your eidolon deals an extra die of weapon damage and gains a +1 circumstance bonus to the damage roll.
+
+    If you’re at least 10th level, increase this to two extra dice with a +2 circumstance bonus, and if you’re at least 18th level, increase it to three extra dice with a +3 circumstance bonus.

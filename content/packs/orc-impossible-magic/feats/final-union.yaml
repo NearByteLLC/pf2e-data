@@ -1,4 +1,6 @@
-# Impossible Magic p. 41. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 41. The bonuses of a 10th-rank *bind heroic spirit* at all times, and its thrall after a
+# critical Strike with no spell active. Not declared: the Additional Lore feat, and what the heroic spirit does when
+# the necromancer falls unconscious or dies.
 id: final-union
 level: 20
 traits:
@@ -7,6 +9,23 @@ prerequisites:
 - kind: feat
   feat: bind-heroic-spirit
 category: class
+effects:
+- kind: modify
+  fact: attack
+  type: status
+  value: 2
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 2
+- kind: modify
+  fact: reflex
+  type: status
+  value: 2
+- kind: modify
+  fact: will
+  type: status
+  value: 2
 presentation:
   name: Final Union
   slug: final-union

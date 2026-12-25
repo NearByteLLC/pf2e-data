@@ -1,5 +1,5 @@
 # Impossible Magic p. 91. The expert spellcasting benefits: a slot of ranks 4 to 6 from level 12, and expert
-# proficiency. Not declared: the prerequisite master in the skill associated with your eidolon’s tradition.
+# proficiency. The prerequisite reads the skill of the source’s tradition, which is the eidolon’s.
 id: expert-summoner-spellcasting
 level: 12
 traits:
@@ -7,6 +7,9 @@ traits:
 prerequisites:
 - kind: feat
   feat: basic-summoner-spellcasting
+- kind: traditionTraining
+  rank: master
+  source: basic-summoner-spellcasting
 spellcasting:
   extend:
     source: basic-summoner-spellcasting

@@ -1,0 +1,33 @@
+# Impossible Magic p. 39. Granted by Reinforced Skeleton: the status bonus to Speeds is +10 feet for 1 round whenever
+# the necromancer destroys a thrall.
+id: reinforced-skeleton-surge
+level: 12
+traits:
+- necromancer
+trigger:
+  event: dependentDestroyed
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventTrait
+      any:
+      - thrall
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: speed
+    key: all
+    type: status
+    value: 10
+presentation:
+  name: Reinforced Skeleton
+  slug: reinforced-skeleton-surge
+  description: |-
+    Whenever you destroy a thrall, this bonus to your Speeds increases to +10 feet for 1 round.

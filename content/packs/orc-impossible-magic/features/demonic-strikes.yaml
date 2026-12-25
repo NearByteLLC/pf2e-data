@@ -1,0 +1,79 @@
+# Impossible Magic p. 74. The eidolon carries it: the unholy trait and 1 spirit damage on its Strikes, and the
+# versatile trait the player chooses for one of them. Not declared: the damage against a creature that is not holy but
+# has weakness to unholy, which a Strike’s target is not asked for.
+id: demonic-strikes
+level: 1
+traits:
+- summoner
+bearer: partner
+choices:
+- name: demonicStrikesAttack
+  kind: strike
+  count: 1
+  where:
+    kind: strikeDamageType
+    in:
+    - bludgeoning
+    - piercing
+    - slashing
+- name: demonicStrikesType
+  kind: option
+  count: 1
+  options:
+  - bludgeoning
+  - piercing
+  - slashing
+changes:
+- kind: strikeTraits
+  choice: demonicStrikesAttack
+  traits:
+  - versatile:
+    - bludgeoning
+  when:
+    kind: choice
+    name: demonicStrikesType
+    is: bludgeoning
+- kind: strikeTraits
+  choice: demonicStrikesAttack
+  traits:
+  - versatile:
+    - piercing
+  when:
+    kind: choice
+    name: demonicStrikesType
+    is: piercing
+- kind: strikeTraits
+  choice: demonicStrikesAttack
+  traits:
+  - versatile:
+    - slashing
+  when:
+    kind: choice
+    name: demonicStrikesType
+    is: slashing
+effects:
+- kind: grantStrikeTraits
+  where:
+    kind: strikeSource
+    is: unarmed
+  effectTraits:
+  - unholy
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: spirit
+  where:
+    kind: all
+    requirements:
+    - kind: strikeSource
+      is: unarmed
+    - kind: targetTrait
+      any:
+      - holy
+presentation:
+  name: Demonic Strikes
+  slug: demonic-strikes
+  slots:
+    demonPlane:
+      id: demon-plane
+  description: |-
+    Your eidolon’s attacks are corrupted by {{slot:demonPlane}} and imbued with pure malice and shifting chaos. Your eidolon’s unarmed Strikes gain the unholy trait and deal an additional 1 spirit damage to holy creatures and creatures with weakness to unholy. Additionally, choose one of your eidolon’s unarmed attacks that deals physical damage; it gains your choice of versatile B, versatile P, or versatile S.

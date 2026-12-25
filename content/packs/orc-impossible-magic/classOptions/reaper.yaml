@@ -1,11 +1,15 @@
-# Impossible Magic p. 29. Trains martial weapons and medium armor, and raises them to expert at 11th and 13th level. Not
-# declared: the free Strike after a cast of *create thrall*.
+# Impossible Magic p. 29. Trains martial weapons and medium armor, and raises them to expert at 11th and 13th level.
+# Grants the free Strike after a cast of *create thrall*.
 id: reaper
 grants:
 - kind: proficiency
   value: martial
 - kind: proficiency
   value: medium
+- kind: action
+  value: thrall-teamwork
+- kind: feature
+  value: create-thrall-cast
 proficiencyIncreases:
 - level: 11
   weaponCategory: martial

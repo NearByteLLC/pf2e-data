@@ -8,62 +8,9 @@ traits:
 prerequisites:
 - kind: feat
   feat: basic-sorcerer-spellcasting
-- kind: any
-  requirements:
-  - kind: all
-    requirements:
-    - kind: any
-      requirements:
-      - kind: classOption
-        classOption: imperial-bloodline
-      - kind: classOption
-        classOption: draconic-bloodline-arcane
-    - kind: training
-      statistic: arcana
-      rank: master
-  - kind: all
-    requirements:
-    - kind: any
-      requirements:
-      - kind: classOption
-        classOption: angelic-bloodline
-      - kind: classOption
-        classOption: demonic-bloodline
-      - kind: classOption
-        classOption: diabolic-bloodline
-      - kind: classOption
-        classOption: undead-bloodline
-      - kind: classOption
-        classOption: draconic-bloodline-divine
-    - kind: training
-      statistic: religion
-      rank: master
-  - kind: all
-    requirements:
-    - kind: any
-      requirements:
-      - kind: classOption
-        classOption: aberrant-bloodline
-      - kind: classOption
-        classOption: hag-bloodline
-      - kind: classOption
-        classOption: draconic-bloodline-occult
-    - kind: training
-      statistic: occultism
-      rank: master
-  - kind: all
-    requirements:
-    - kind: any
-      requirements:
-      - kind: classOption
-        classOption: elemental-bloodline
-      - kind: classOption
-        classOption: fey-bloodline
-      - kind: classOption
-        classOption: draconic-bloodline-primal
-    - kind: training
-      statistic: nature
-      rank: master
+- kind: traditionTraining
+  rank: master
+  source: sorcerer-dedication
 spellcasting:
   extend:
     source: sorcerer-dedication

@@ -1,0 +1,38 @@
+# Impossible Magic p. 83. The eidolon’s melee Strike, then a cantrip of one or two actions the summoner casts at the
+# same creature, which a hit leaves open to it. Not declared: that damage of the same type from the two is combined
+# for resistances and weaknesses.
+id: magical-onslaught-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- summoner
+- tandem
+target:
+  kind: enemy
+  count: 1
+subordinateActions:
+  increment: deferred
+  steps:
+  - kind: strike
+    by: partner
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+  - kind: castSpell
+    afterStrike: 1
+    actions:
+      atLeast: 1
+      atMost: 2
+    eligibility:
+      kind: spellCantrip
+      is: true
+    opening:
+      offGuard: true
+      saveModifier: -2
+presentation:
+  name: Magical Onslaught
+  slug: magical-onslaught-action
+  description: |-
+    Your eidolon’s attack provides you an opening for one of your spells. Your eidolon makes a melee Strike against a creature, and then you cast a 1- or 2-action cantrip targeting the same creature. If your eidolon’s Strike hits, the creature is off-guard against your spell (if it requires a spell attack roll) or takes a –2 circumstance penalty to its save against your spell (if it requires a saving throw). If your eidolon’s Strike and the spell deal the same type of damage, combine the damage of both for the purpose of resistances and weaknesses. Both your eidolon’s attack and any spell attack roll you make count toward your multiple attack penalty, but the penalty doesn’t increase until after both attacks have been made.

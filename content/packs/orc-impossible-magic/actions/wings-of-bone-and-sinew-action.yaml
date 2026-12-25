@@ -1,0 +1,42 @@
+# Impossible Magic p. 37. Destroys a thrall within 30 feet for a fly Speed of 30 feet for 1 minute, once an hour. From
+# 16th level Wings of Bone and Sinew (Lasting) takes its place.
+id: wings-of-bone-and-sinew-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- necromancer
+- occult
+frequency:
+  period: hour
+requirements:
+- kind: not
+  requirement:
+    kind: level
+    minimum: 16
+duration:
+  kind: minutes
+  amount: 1
+dismissible: true
+target:
+  kind: self
+destroys:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+effects:
+- kind: modify
+  fact: speed
+  key: fly
+  mode: atLeast
+  value: 30
+presentation:
+  name: Wings of Bone and Sinew
+  slug: wings-of-bone-and-sinew-action
+  description: |-
+    **Frequency** once per hour
+
+    You can harness the power of death to craft wings from bones and a thin membrane of flesh. You destroy a thrall within 30 feet, fusing it with your body and shaping it into gruesome, bony wings. You gain a fly Speed of 30 feet for 1 minute. You can Dismiss these wings.
+
+    At 16th level, this action loses its frequency and gains an unlimited duration.

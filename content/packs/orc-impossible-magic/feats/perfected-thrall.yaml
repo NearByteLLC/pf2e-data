@@ -1,9 +1,15 @@
-# Impossible Magic p. 41. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 41. Grants its grave spell as a focus spell and the free action that creates thralls after the
+# perfected thrall’s critical hit.
 id: perfected-thrall
 level: 20
 traits:
 - necromancer
 category: class
+grants:
+- kind: spell
+  value: perfected-thrall-spell
+- kind: action
+  value: perfected-thrall-inspiration
 presentation:
   name: Perfected Thrall
   slug: perfected-thrall

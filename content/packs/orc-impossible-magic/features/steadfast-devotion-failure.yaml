@@ -1,0 +1,27 @@
+# Impossible Magic p. 74. A part of `steadfast-devotion`, granted from 15th level, when the class gives Shared
+# Resolve: a critical failure against a mental effect is a failure.
+id: steadfast-devotion-failure
+level: 7
+traits:
+- summoner
+bearer: partner
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTrait
+      any:
+      - mental
+    - kind: eventDegree
+      in:
+      - criticalFailure
+effects:
+- kind: adjustDegree
+  steps: 1
+presentation:
+  name: Steadfast Devotion
+  slug: steadfast-devotion-failure
+  description: |-
+    Your eidolon’s dedication makes it extremely challenging for your foes to bend their mind. Your eidolon gains a +2 circumstance bonus to saving throws against mental effects, and if they roll a success against such an effect, they get a critical success instead. If you have the shared resolve class feature and your eidolon rolls a critical failure against a mental effect, they get a failure instead.

@@ -2,8 +2,9 @@
 # Impossible Magic p. 239. A staff, level 16; its spell list declared as the `staff` member, each type listing the lower
 # types’ spells again.
 # Not declared: the other effects its text describes, which are carried as text.
+# It is also a staff weapon (Player Core p. 277).
 id: major-staff-of-encroaching-shadows
-category: gear
+category: weapon
 level: 16
 price:
   gold: 9100
@@ -11,10 +12,27 @@ bulk: '1'
 usage:
   kind: held
   hands: 1
+weapon:
+  baseWeapon: staff
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+traits:
+- two-hand: d8
 labels:
 - uncommon
 - magical
 - staff
+- monk
 staff:
   ranks:
   - rank: 1

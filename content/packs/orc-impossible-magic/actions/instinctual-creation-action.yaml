@@ -1,0 +1,31 @@
+# Impossible Magic p. 39. When initiative is rolled, two thralls appear in spaces adjacent to the necromancer.
+id: instinctual-creation-action
+cost:
+  kind: free
+traits:
+- necromancer
+- occult
+- thrall
+trigger:
+  event: initiative
+  timing: after
+rangeFeet: 5
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - medium-thrall
+  - small-thrall
+  count: 2
+presentation:
+  name: Instinctual Creation
+  slug: instinctual-creation-action
+  description: |-
+    **Trigger** You roll initiative.
+
+    You have trained to never be caught without some semblance of necromantic defense. You create two thralls in spaces adjacent to you.

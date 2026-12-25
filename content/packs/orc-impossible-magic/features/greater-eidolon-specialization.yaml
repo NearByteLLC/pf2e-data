@@ -1,9 +1,25 @@
-# Impossible Magic p. 68. Carried for its text; the host applies the rule. It raises the eidolon’s statistics, which the
-# pack does not declare.
+# Impossible Magic p. 68. The eidolon carries it: damage by the proficiency rank of its Strike, in place of the lower
+# values of `eidolon-weapon-specialization`.
 id: greater-eidolon-specialization
 level: 15
 traits:
 - summoner
+bearer: partner
+effects:
+- kind: modify
+  fact: weaponSpecializationDamage
+  mode: atLeast
+  value:
+    of:
+      rankOf: strike
+    steps:
+    - from: expert
+      value: 4
+    - from: master
+      value: 6
+    - from: legendary
+      value: 8
+    otherwise: 0
 presentation:
   name: Greater Eidolon Specialization
   slug: greater-eidolon-specialization

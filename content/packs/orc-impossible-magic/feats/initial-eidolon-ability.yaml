@@ -1,4 +1,5 @@
-# Impossible Magic p. 91. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 91. Grants the initial ability of the type the dedication named. The void healing of an undead
+# eidolon is on its template, so the eidolon has it before this feat.
 id: initial-eidolon-ability
 level: 4
 traits:
@@ -6,6 +7,87 @@ traits:
 prerequisites:
 - kind: feat
   feat: summoner-dedication
+grants:
+- kind: feature
+  value: surprising-anatomy
+  when:
+    kind: classOption
+    classOption: aberrant-eidolon
+- kind: feature
+  value: hallowed-strikes
+  when:
+    kind: classOption
+    classOption: angel-eidolon
+- kind: feature
+  value: furious-strike
+  when:
+    kind: classOption
+    classOption: anger-phantom-eidolon
+- kind: feature
+  value: beasts-charge
+  when:
+    kind: classOption
+    classOption: beast-eidolon
+- kind: feature
+  value: construct-heart
+  when:
+    kind: classOption
+    classOption: construct-eidolon
+- kind: feature
+  value: demonic-strikes
+  when:
+    kind: classOption
+    classOption: demon-eidolon
+- kind: feature
+  value: dutiful-retaliation
+  when:
+    kind: classOption
+    classOption: devotion-phantom-eidolon
+- kind: feature
+  value: dragon-breath-arcane
+  when:
+    kind: classOption
+    classOption: dragon-eidolon-arcane
+- kind: feature
+  value: dragon-breath-divine
+  when:
+    kind: classOption
+    classOption: dragon-eidolon-divine
+- kind: feature
+  value: dragon-breath-occult
+  when:
+    kind: classOption
+    classOption: dragon-eidolon-occult
+- kind: feature
+  value: dragon-breath-primal
+  when:
+    kind: classOption
+    classOption: dragon-eidolon-primal
+- kind: feature
+  value: fey-gift-spells
+  when:
+    kind: classOption
+    classOption: fey-eidolon
+- kind: feature
+  value: ooze-physiology
+  when:
+    kind: classOption
+    classOption: ooze-eidolon
+- kind: feature
+  value: tendril-strike
+  when:
+    kind: classOption
+    classOption: plant-eidolon
+- kind: feature
+  value: shepherds-touch
+  when:
+    kind: classOption
+    classOption: psychopomp-eidolon
+- kind: feature
+  value: void-essence
+  when:
+    kind: classOption
+    classOption: undead-eidolon
 category: archetype
 presentation:
   name: Initial Eidolon Ability

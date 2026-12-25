@@ -1,0 +1,17 @@
+# Impossible Magic p. 72. Not declared: one Intimidation check compared with the Will DC of every enemy that hears it.
+# An activity’s one check is made against its first target only. The action reports itself to the host, which runs it.
+id: primal-roar-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- auditory
+- eidolon
+effects:
+- kind: reportInformation
+  topic: primal-roar-action
+presentation:
+  name: Primal Roar
+  slug: primal-roar-action
+  description: |-
+    [two-actions] (auditory, eidolon) Your eidolon unleashes a primal roar or other terrifying noise that fits your eidolon’s form. Your eidolon attempts to Demoralize each enemy that can hear the roar, comparing the result of a single Intimidation check to the Will DC of each target; this check doesn’t take any penalty for not sharing a language.

@@ -1,5 +1,6 @@
-# Impossible Magic p. 184. Carried for spell lists, builds, and its stat-block text: the cast reports `skeletal-lancers-
-# spell` to the host, which runs the spell.
+# Impossible Magic p. 184. Creates up to five skeletal lancers. The feat grants the action that has them Stride
+# together, and *thrall charge* carries their additional damage. Not declared: the 5 piercing damage to an enemy that
+# Strikes within 10 feet of one.
 id: skeletal-lancers-spell
 rank: 7
 focus: true
@@ -20,8 +21,15 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: skeletal-lancers-spell
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - medium-skeletal-lancer
+  - small-skeletal-lancer
+  count: 5
+  fewer: true
 presentation:
   name: Skeletal Lancers
   slug: skeletal-lancers-spell

@@ -1,4 +1,5 @@
-# Impossible Magic p. 44. Carried for its text; the host applies the rule.
+# Impossible Magic p. 44. `invokes` runs the invocations of up to two of the runesmith’s runes within 30 feet and ends
+# them. A creature that one copy of a rune affected is passed over by another copy in the same use.
 id: invoke-rune
 cost:
   kind: actions
@@ -7,6 +8,9 @@ traits:
 - invocation
 - magical
 - runesmith
+invokes:
+  withinFeet: 30
+  count: 2
 presentation:
   name: Invoke Rune
   slug: invoke-rune

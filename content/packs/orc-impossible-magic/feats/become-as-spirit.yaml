@@ -1,4 +1,7 @@
-# Impossible Magic p. 38. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 38. Whenever the necromancer destroys a thrall: resistance equal to half its level to every type
+# of damage but force, spirit, and vitality for 1 round. Not declared: that the resistance does not apply to an attack
+# with a ghost touch rune, the +2 circumstance bonus to Escape, moving through a creature’s space, and ignoring
+# natural difficult terrain.
 id: become-as-spirit
 level: 12
 traits:
@@ -7,6 +10,119 @@ prerequisites:
 - kind: classOption
   classOption: spirit-fascination
 category: class
+trigger:
+  event: dependentDestroyed
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventTrait
+      any:
+      - thrall
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: resistance
+    key: acid
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: bleed
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: bludgeoning
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: cold
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: electricity
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: fire
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: mental
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: piercing
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: poison
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: slashing
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: sonic
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
+  - kind: modify
+    fact: resistance
+    key: void
+    mode: atLeast
+    value:
+      of: level
+      every: 2
+      minimum: 1
 presentation:
   name: Become as Spirit
   slug: become-as-spirit

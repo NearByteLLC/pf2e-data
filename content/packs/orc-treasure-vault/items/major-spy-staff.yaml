@@ -4,8 +4,9 @@
 # A printed sentence, or part of one, on where in the setting the item is found or who made it is dropped.
 # Not declared: what its list takes from books no pack carries (message rune), left out of the declared list.
 # Not declared: the effects its text describes beside the spell list, which are carried as text.
+# It is also a staff weapon (Player Core p. 277).
 id: major-spy-staff
-category: gear
+category: weapon
 level: 15
 price:
   gold: 5300
@@ -13,10 +14,27 @@ bulk: '1'
 usage:
   kind: held
   hands: 1
+weapon:
+  baseWeapon: staff
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+traits:
+- two-hand: d8
 labels:
 - uncommon
 - magical
 - staff
+- monk
 staff:
   cantrips:
   - message

@@ -1,0 +1,25 @@
+# Impossible Magic p. 93. The 9th-rank spell Master Captivator Spellcasting gives at 20th level. A lower-rank spell
+# may be chosen, and is cast at the printed rank.
+id: captivator-rank-9-spell
+level: 20
+choices:
+- name: captivatorRank9Spell
+  kind: spell
+  spellList:
+    tradition: occult
+    minRank: 1
+    maxRank: 9
+    traits:
+    - illusion
+    - mental
+innateSpells:
+- choice: captivatorRank9Spell
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 9
+presentation:
+  name: Captivator Spell (9th Rank)
+  slug: captivator-rank-9-spell
+  description: |-
+    You gain one 9th-rank occult spell that has the illusion or mental trait, which you can cast as an innate occult spell.

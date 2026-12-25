@@ -1,4 +1,5 @@
-# Impossible Magic p. 94. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 94. Adds the cantrip to the keepsake, beside the ones it holds. Not declared: Detect Magic at
+# the same time as Search, which the host applies.
 id: peer-past-the-hedge
 level: 4
 traits:
@@ -7,6 +8,10 @@ traits:
 prerequisites:
 - kind: feat
   feat: hedge-mage-dedication
+grants:
+- kind: spell
+  value: detect-magic
+  source: hedge-mage-dedication
 category: archetype
 presentation:
   name: Peer Past the Hedge

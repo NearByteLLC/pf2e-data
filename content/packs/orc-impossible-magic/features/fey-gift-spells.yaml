@@ -1,0 +1,22 @@
+# Impossible Magic p. 75. The character’s own: the class’s own primal casting also takes the arcane spells with the
+# illusion or the mental trait, and it grants Magical Understudy, which the eidolon carries. The grant ignores that
+# feat’s level and prerequisites.
+id: fey-gift-spells
+level: 1
+traits:
+- summoner
+spellcasting:
+  widens:
+  - tradition: arcane
+    traits:
+    - illusion
+    - mental
+grants:
+- kind: feat
+  value: magical-understudy
+  waivesPrerequisites: true
+presentation:
+  name: Fey Gift Spells
+  slug: fey-gift-spells
+  description: |-
+    Your eidolon expands your primal magic with illusion and mental magic, allowing both of you to wield the power of fey glamour. When you add spells to your repertoire, you can choose from the primal list as well as from spells that have the illusion or mental traits that appear on the arcane spell list. As usual for when you add spells of a different tradition to your spell list, you’re still a primal spellcaster, so all your spells are primal spells. Your eidolon gains the Magical Understudy summoner feat, despite not meeting the prerequisite level, and can choose fey gift cantrips in addition to primal cantrips. As normal for a feat you are granted by name, you can’t retrain Magical Understudy into another feat.

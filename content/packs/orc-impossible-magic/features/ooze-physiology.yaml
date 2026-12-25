@@ -1,0 +1,49 @@
+# Impossible Magic p. 76. The eidolon carries it: resistance to acid of half its level, and +2 circumstance to its
+# saves against mental effects; `eidolon-stanched-bleeding` has the flat check. Not declared: the resistance to
+# critical hits and to precision damage, which the engine’s resistances cannot name in an option.
+id: ooze-physiology
+level: 1
+traits:
+- summoner
+bearer: partner
+effects:
+- kind: modify
+  fact: resistance
+  key: acid
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: fortitude
+  type: circumstance
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
+- kind: modify
+  fact: reflex
+  type: circumstance
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
+- kind: modify
+  fact: will
+  type: circumstance
+  value: 2
+  when:
+    kind: useTrait
+    any:
+    - mental
+grants:
+- kind: feature
+  value: eidolon-stanched-bleeding
+presentation:
+  name: Ooze Physiology
+  slug: ooze-physiology
+  description: |-
+    You and your ooze eidolon are directly connected in both body and mind, which renders your eidolon susceptible to effects that wouldn’t normally bother an ooze. They don’t have an ooze’s normal immunities, but do gain resistance equal to half your level (minimum 1 resistance) against acid, critical hits, and precision damage and a +2 circumstance bonus to saving throws against mental effects. Additionally, their surface closes quickly after being wounded. The flat check to remove persistent bleed damage from the eidolon is DC 10 (or DC 5 after receiving particularly effective aid).

@@ -1,9 +1,9 @@
 # Player Core p. 419. One action that mounts, or dismounts a rider already mounted. The engine forms and ends the link
-# only through the `mount` and `dismount` operations of a content activity, so the action is carried as two definitions
-# with the one printed text: this one mounts a creature while the actor is not mounted, and `dismount` ends the link
-# while it is. The target is a `dependent`, which the engine requires to be the rider's own minion, so the action is
-# offered only for the rider's own mount; the engine also refuses a mount already linked and a rider that is itself a
-# mount. Not declared: that a willing creature one size larger than the rider, not only an owned minion, may be mounted.
+# only through the `mount` and `dismount` operations of a content activity, so the action is carried as two
+# definitions with the one printed text: this one mounts a creature while the actor is not mounted, and `dismount`
+# ends the link while it is. Any adjacent creature at least one size larger may be the target; the engine asks its
+# controller whether it is willing, unless it is the rider’s own minion, and refuses a mount already linked and a
+# rider that is itself a mount.
 id: mount
 cost:
   kind: actions
@@ -11,7 +11,7 @@ cost:
 traits:
 - move
 target:
-  kind: dependent
+  kind: creature
   count: 1
 requirements:
 - kind: not

@@ -1,0 +1,25 @@
+# Impossible Magic p. 93. The 5th-rank spell Expert Captivator Spellcasting gives at 12th level. A lower-rank spell
+# may be chosen, and is cast at the printed rank.
+id: captivator-rank-5-spell
+level: 12
+choices:
+- name: captivatorRank5Spell
+  kind: spell
+  spellList:
+    tradition: occult
+    minRank: 1
+    maxRank: 5
+    traits:
+    - illusion
+    - mental
+innateSpells:
+- choice: captivatorRank5Spell
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 5
+presentation:
+  name: Captivator Spell (5th Rank)
+  slug: captivator-rank-5-spell
+  description: |-
+    You gain one 5th-rank occult spell that has the illusion or mental trait, which you can cast as an innate occult spell.

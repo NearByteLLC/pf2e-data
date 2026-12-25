@@ -1,0 +1,23 @@
+# Impossible Magic p. 55. What invoking the rune of dwarven ramparts does. The engine runs it as the runesmith’s when
+# the rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: rune-of-dwarven-ramparts-invocation
+cost:
+  kind: free
+target:
+  kind: bearer
+effects:
+- kind: lasting
+  duration:
+    kind: untilStartOfTurn
+    anchor: bearer
+  effects:
+  - kind: modify
+    fact: shieldRaised
+  - kind: modify
+    fact: armorClass
+    type: status
+    value: 1
+standalone: false
+presentation:
+  name: Rune of Dwarven Ramparts (Invocation)
+  slug: rune-of-dwarven-ramparts-invocation

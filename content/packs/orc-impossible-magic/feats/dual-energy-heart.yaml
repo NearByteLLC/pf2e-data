@@ -1,4 +1,6 @@
-# Impossible Magic p. 80. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 80. The eidolon carries it: the second energy type as a versatile trait of the attack of
+# `energy-heart`, and resistance to it, or of the level with `energy-resistance`. Not declared: that the second type
+# differs from the first.
 id: dual-energy-heart
 level: 4
 traits:
@@ -7,6 +9,172 @@ traits:
 prerequisites:
 - kind: feat
   feat: energy-heart
+bearer: partner
+choices:
+- name: dualEnergyHeartType
+  kind: option
+  count: 1
+  options:
+  - acid
+  - cold
+  - electricity
+  - fire
+- name: dualEnergyHeartAttack
+  kind: strike
+  count: 1
+  where:
+    kind: strikeDamageType
+    in:
+    - acid
+    - cold
+    - electricity
+    - fire
+changes:
+- kind: strikeTraits
+  choice: dualEnergyHeartAttack
+  traits:
+  - versatile:
+    - acid
+  when:
+    kind: choice
+    name: dualEnergyHeartType
+    is: acid
+- kind: strikeTraits
+  choice: dualEnergyHeartAttack
+  traits:
+  - versatile:
+    - cold
+  when:
+    kind: choice
+    name: dualEnergyHeartType
+    is: cold
+- kind: strikeTraits
+  choice: dualEnergyHeartAttack
+  traits:
+  - versatile:
+    - electricity
+  when:
+    kind: choice
+    name: dualEnergyHeartType
+    is: electricity
+- kind: strikeTraits
+  choice: dualEnergyHeartAttack
+  traits:
+  - versatile:
+    - fire
+  when:
+    kind: choice
+    name: dualEnergyHeartType
+    is: fire
+effects:
+- kind: modify
+  fact: resistance
+  key: acid
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: dualEnergyHeartType
+    is: acid
+- kind: modify
+  fact: resistance
+  key: acid
+  mode: atLeast
+  value:
+    of: level
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dualEnergyHeartType
+      is: acid
+    - kind: feat
+      feat: energy-resistance
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: dualEnergyHeartType
+    is: cold
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of: level
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dualEnergyHeartType
+      is: cold
+    - kind: feat
+      feat: energy-resistance
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: dualEnergyHeartType
+    is: electricity
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value:
+    of: level
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dualEnergyHeartType
+      is: electricity
+    - kind: feat
+      feat: energy-resistance
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: dualEnergyHeartType
+    is: fire
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of: level
+    minimum: 1
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dualEnergyHeartType
+      is: fire
+    - kind: feat
+      feat: energy-resistance
 category: class
 presentation:
   name: Dual Energy Heart

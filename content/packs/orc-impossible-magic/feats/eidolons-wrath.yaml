@@ -1,9 +1,73 @@
-# Impossible Magic p. 81. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 81. The eidolon carries it: the focus spell of the damage type the player names, one spell for
+# each type. The eidolon casts it with the summoner’s Focus Points.
 id: eidolons-wrath
 level: 6
 traits:
 - evolution
 - summoner
+bearer: partner
+choices:
+- name: eidolonsWrathType
+  kind: option
+  count: 1
+  options:
+  - acid
+  - cold
+  - electricity
+  - fire
+  - sonic
+  - spirit
+  - vitality
+  - void
+grants:
+- kind: spell
+  value: eidolons-wrath-acid
+  when:
+    kind: choice
+    name: eidolonsWrathType
+    is: acid
+- kind: spell
+  value: eidolons-wrath-cold
+  when:
+    kind: choice
+    name: eidolonsWrathType
+    is: cold
+- kind: spell
+  value: eidolons-wrath-electricity
+  when:
+    kind: choice
+    name: eidolonsWrathType
+    is: electricity
+- kind: spell
+  value: eidolons-wrath-fire
+  when:
+    kind: choice
+    name: eidolonsWrathType
+    is: fire
+- kind: spell
+  value: eidolons-wrath-sonic
+  when:
+    kind: choice
+    name: eidolonsWrathType
+    is: sonic
+- kind: spell
+  value: eidolons-wrath-spirit
+  when:
+    kind: choice
+    name: eidolonsWrathType
+    is: spirit
+- kind: spell
+  value: eidolons-wrath-vitality
+  when:
+    kind: choice
+    name: eidolonsWrathType
+    is: vitality
+- kind: spell
+  value: eidolons-wrath-void
+  when:
+    kind: choice
+    name: eidolonsWrathType
+    is: void
 category: class
 presentation:
   name: Eidolon’s Wrath

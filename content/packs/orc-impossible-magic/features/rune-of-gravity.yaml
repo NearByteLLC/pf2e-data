@@ -1,12 +1,27 @@
 # Impossible Magic p. 59. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it, keeps what it does to its bearer, and names its
+# invocation. Not declared: the larger creatures its bearer can Disarm, Grapple, Reposition, Shove or Trip.
 id: rune-of-gravity
 level: 9
 traits:
 - arcane
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': creature
+    wearsArmor: true
+  effects:
+  - kind: modify
+    fact: athletics
+    type: status
+    value:
+      of: level
+      steps:
+      - from: 17
+        value: 3
+      otherwise: 2
+  invocation: rune-of-gravity-invocation
 presentation:
   name: Rune of Gravity
   slug: rune-of-gravity

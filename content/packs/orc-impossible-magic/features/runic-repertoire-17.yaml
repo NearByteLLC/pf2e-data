@@ -1,5 +1,5 @@
-# Impossible Magic p. 45. The two runes the runic repertoire gains at 17th level, of that level or lower. Not declared:
-# that a rune already known is not chosen again.
+# Impossible Magic p. 45. The two runes the runic repertoire gains at 17th level, of that level or lower. A rune
+# already known is not offered again (`distinctAmong`, one set for every choice of a rune).
 id: runic-repertoire-17
 level: 17
 traits:
@@ -8,6 +8,7 @@ choices:
 - name: runesAt17
   kind: option
   count: 2
+  distinctAmong: runesmith-runes-known
   options:
   - diacritic-rune-of-contingency
   - diacritic-rune-of-continuum

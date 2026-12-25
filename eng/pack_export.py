@@ -97,6 +97,7 @@ ACTOR_FIELDS = (
     "materialWeaknesses",
     "startingItems",
     "minion",
+    "created",
     "traits",
     "living",
     "voidHealing",
@@ -118,6 +119,7 @@ ACTOR_FIELDS = (
     "telepathy",
     "fastHealing",
     "regeneration",
+    "partner",
 )
 
 # The members every option kind shares, in the engine's order.
@@ -164,9 +166,14 @@ OPTION_TRAILING_FIELDS = (
 )
 
 # heritages, feats, and features share one engine table; only a feat may declare limits. Each may declare a
-# spellcasting source of its own or extend another option's.
+# spellcasting source of its own or extend another option's. A feat or feature may be carried by the character's
+# partner (`bearer`, with `changes`) or change what the two share (`partnerSpells`, `pairRanks`).
 GENERIC_OPTION_FIELDS = (
     *OPTION_FIELDS,
+    "bearer",
+    "changes",
+    "partnerSpells",
+    "pairRanks",
     "category",
     "frequency",
     "repeatable",
@@ -214,6 +221,7 @@ DEFINITION_FIELDS = {
         "requirements",
         "upkeep",
         "target",
+        "destroys",
         "effects",
         "forms",
         "rangeFeet",
@@ -245,6 +253,8 @@ DEFINITION_FIELDS = {
         "withholds",
         "afterSteps",
         "area",
+        "inscribes",
+        "invokes",
     ),
     "ancestries": (
         *OPTION_FIELDS,
@@ -286,7 +296,7 @@ DEFINITION_FIELDS = {
     "classOptions": (*OPTION_FIELDS, "class", "choice", "keyAttribute", "domains", "spellcasting", *OPTION_TRAILING_FIELDS),
     "feats": (*GENERIC_OPTION_FIELDS, "limits"),
     # A feature may carry an aura; one an actor template grants may also bind parameters, and one a build reaches declares none.
-    "features": (*GENERIC_OPTION_FIELDS, "parameters", "aura"),
+    "features": (*GENERIC_OPTION_FIELDS, "parameters", "aura", "inscription"),
     "familiarAbilities": (
         "id",
         "level",
@@ -339,8 +349,10 @@ DEFINITION_FIELDS = {
         "components",
         "cast",
         "rangeFeet",
+        "origin",
         "target",
         "area",
+        "destroysInArea",
         "duration",
         "defense",
         "effects",

@@ -1,8 +1,268 @@
-# Impossible Magic p. 52. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 52. The two runes of 9th level or lower are the choice `glossaryRunes`, each granted as a
+# feature.
 id: expanded-glossary
 level: 12
 traits:
 - runesmith
+choices:
+- name: glossaryRunes
+  kind: option
+  count: 2
+  distinctAmong: runesmith-runes-known
+  options:
+  - diacritic-rune-of-continuum
+  - diacritic-rune-of-doubling
+  - diacritic-rune-of-expansion
+  - diacritic-rune-of-fundaments
+  - diacritic-rune-of-intensity
+  - diacritic-rune-of-mercy
+  - diacritic-rune-of-preservation
+  - diacritic-rune-of-succession
+  - rune-of-appeal
+  - rune-of-bestial-might
+  - rune-of-corrosion
+  - rune-of-cowards-bane
+  - rune-of-dragon-fury
+  - rune-of-dwarven-ramparts
+  - rune-of-fire
+  - rune-of-forlorn-sorrow
+  - rune-of-frost
+  - rune-of-gravity
+  - rune-of-holds-bravery
+  - rune-of-homecoming
+  - rune-of-illumination
+  - rune-of-impact
+  - rune-of-inarticulateness
+  - rune-of-insulation
+  - rune-of-leeching
+  - rune-of-observation
+  - rune-of-partnership
+  - rune-of-perplexity
+  - rune-of-preparedness
+  - rune-of-remonstrance
+  - rune-of-restraint
+  - rune-of-submersion
+  - rune-of-thunder
+  - rune-of-transposition
+  - rune-of-vocabulary
+  - rune-of-whetstones
+grants:
+- kind: feature
+  value: diacritic-rune-of-continuum
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: diacritic-rune-of-continuum
+- kind: feature
+  value: diacritic-rune-of-doubling
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: diacritic-rune-of-doubling
+- kind: feature
+  value: diacritic-rune-of-expansion
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: diacritic-rune-of-expansion
+- kind: feature
+  value: diacritic-rune-of-fundaments
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: diacritic-rune-of-fundaments
+- kind: feature
+  value: diacritic-rune-of-intensity
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: diacritic-rune-of-intensity
+- kind: feature
+  value: diacritic-rune-of-mercy
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: diacritic-rune-of-mercy
+- kind: feature
+  value: diacritic-rune-of-preservation
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: diacritic-rune-of-preservation
+- kind: feature
+  value: diacritic-rune-of-succession
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: diacritic-rune-of-succession
+- kind: feature
+  value: rune-of-appeal
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-appeal
+- kind: feature
+  value: rune-of-bestial-might
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-bestial-might
+- kind: feature
+  value: rune-of-corrosion
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-corrosion
+- kind: feature
+  value: rune-of-cowards-bane
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-cowards-bane
+- kind: feature
+  value: rune-of-dragon-fury
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-dragon-fury
+- kind: feature
+  value: rune-of-dwarven-ramparts
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-dwarven-ramparts
+- kind: feature
+  value: rune-of-fire
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-fire
+- kind: feature
+  value: rune-of-forlorn-sorrow
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-forlorn-sorrow
+- kind: feature
+  value: rune-of-frost
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-frost
+- kind: feature
+  value: rune-of-gravity
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-gravity
+- kind: feature
+  value: rune-of-holds-bravery
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-holds-bravery
+- kind: feature
+  value: rune-of-homecoming
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-homecoming
+- kind: feature
+  value: rune-of-illumination
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-illumination
+- kind: feature
+  value: rune-of-impact
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-impact
+- kind: feature
+  value: rune-of-inarticulateness
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-inarticulateness
+- kind: feature
+  value: rune-of-insulation
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-insulation
+- kind: feature
+  value: rune-of-leeching
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-leeching
+- kind: feature
+  value: rune-of-observation
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-observation
+- kind: feature
+  value: rune-of-partnership
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-partnership
+- kind: feature
+  value: rune-of-perplexity
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-perplexity
+- kind: feature
+  value: rune-of-preparedness
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-preparedness
+- kind: feature
+  value: rune-of-remonstrance
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-remonstrance
+- kind: feature
+  value: rune-of-restraint
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-restraint
+- kind: feature
+  value: rune-of-submersion
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-submersion
+- kind: feature
+  value: rune-of-thunder
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-thunder
+- kind: feature
+  value: rune-of-transposition
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-transposition
+- kind: feature
+  value: rune-of-vocabulary
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-vocabulary
+- kind: feature
+  value: rune-of-whetstones
+  when:
+    kind: choice
+    name: glossaryRunes
+    is: rune-of-whetstones
 category: class
 presentation:
   name: Expanded Glossary

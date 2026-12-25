@@ -1,10 +1,17 @@
-# Impossible Magic p. 49. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared. Not declared: the prerequisite one or more diacritic runes.
+# Impossible Magic p. 49. Grants the action `diacritic-fluency-action`.
 id: diacritic-fluency
 level: 6
 traits:
 - concentrate
 - runesmith
+prerequisites:
+- kind: definitionCount
+  traits:
+  - diacritic
+  minimum: 1
+grants:
+- kind: action
+  value: diacritic-fluency-action
 category: class
 presentation:
   name: Diacritic Fluency

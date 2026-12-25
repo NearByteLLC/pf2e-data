@@ -1,0 +1,32 @@
+# Impossible Magic p. 29. The reaper’s melee Strike, once a round on the turn of a cast of *create thrall*, against a
+# creature adjacent to one of its thralls.
+id: thrall-teamwork
+cost:
+  kind: free
+traits:
+- necromancer
+requirements:
+- kind: activeEffect
+  source: create-thrall-cast
+- kind: dependentWithin
+  targetWithinFeet: 5
+  where:
+    kind: trait
+    trait: thrall
+frequency:
+  period: round
+target:
+  kind: enemy
+  count: 1
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+presentation:
+  name: Thrall Teamwork
+  slug: thrall-teamwork
+  description: |-
+    Once per round after you cast *create thrall*, you can make a melee Strike as a free action against a creature within your melee reach that is adjacent to at least one of your thralls.

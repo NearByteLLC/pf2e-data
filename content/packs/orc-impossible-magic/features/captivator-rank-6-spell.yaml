@@ -1,0 +1,25 @@
+# Impossible Magic p. 93. The 6th-rank spell Expert Captivator Spellcasting gives at 14th level. A lower-rank spell
+# may be chosen, and is cast at the printed rank.
+id: captivator-rank-6-spell
+level: 14
+choices:
+- name: captivatorRank6Spell
+  kind: spell
+  spellList:
+    tradition: occult
+    minRank: 1
+    maxRank: 6
+    traits:
+    - illusion
+    - mental
+innateSpells:
+- choice: captivatorRank6Spell
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 6
+presentation:
+  name: Captivator Spell (6th Rank)
+  slug: captivator-rank-6-spell
+  description: |-
+    You gain one 6th-rank occult spell that has the illusion or mental trait, which you can cast as an innate occult spell.

@@ -1,6 +1,5 @@
-# Impossible Magic p. 29. Grants *necrotic bomb* and the two grave cantrips; the grim fascination grants the second
-# grave spell, so the focus pool holds 2 points. Not declared: destroying a thrall to regain 2 Focus Points on a
-# Refocus.
+# Impossible Magic p. 29. Grants *necrotic bomb*, the two grave cantrips, and the Refocus that destroys a thrall; the
+# grim fascination grants the second grave spell, so the focus pool holds 2 points.
 id: grave-spells
 level: 1
 traits:
@@ -12,6 +11,8 @@ grants:
   value: create-thrall
 - kind: spell
   value: thrall-charge
+- kind: action
+  value: refocus-with-a-thrall
 presentation:
   name: Grave Spells
   slug: grave-spells

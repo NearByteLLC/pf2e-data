@@ -1,8 +1,16 @@
-# Player Core p. 127. Not declared: the 10th-rank slot; the host adds it.
+# Player Core p. 127. The single 10th-rank slot, which no ability that gives more slots or casts without one can use (the engine sets
+# rank 10 apart).
 id: primal-hierophant
 level: 19
 traits:
 - druid
+spellcasting:
+  extend:
+    source: druid
+    slots:
+    - level: 19
+      rank: 10
+      count: 1
 presentation:
   name: Primal Hierophant
   slug: primal-hierophant

@@ -1,0 +1,25 @@
+# Impossible Magic p. 61. Each ally of a bearer of the poisoned star that begins its turn next to it becomes doomed 1
+# for 1 round. The rune gives it to its bearer (`inscription.features`), and it is never chosen.
+id: the-poisoned-star-dread
+level: 17
+traits:
+- magical
+- runesmith
+aura:
+  radiusFeet: 5
+  applies:
+  - startTurn
+  targetFilter:
+    sides:
+    - ally
+  program:
+    effects:
+    - kind: applyCondition
+      condition: doomed
+      value: 1
+      duration:
+        kind: rounds
+        amount: 1
+presentation:
+  name: The Poisoned Star (Dread)
+  slug: the-poisoned-star-dread

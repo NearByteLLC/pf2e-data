@@ -1,7 +1,13 @@
-# Player Core p. 212. The engine does not execute it: the ability is carried for its text and the host resolves it.
-# Not declared: the choice of save.
+# Player Core p. 212. The save is chosen with the ability.
 id: damage-avoidance
-narrative: true
+parameter:
+  name: save
+  kind: savingThrow
+  count: 1
+effects:
+- kind: modify
+  fact: savedDamageImmunity
+  parameter: save
 presentation:
   name: Damage Avoidance
   slug: damage-avoidance

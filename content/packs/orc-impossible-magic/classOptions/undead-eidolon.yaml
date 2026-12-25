@@ -1,17 +1,58 @@
 # Impossible Magic p. 77. Sets the summoner’s tradition to divine and trains the eidolon’s skills. The introductory
-# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text,
-# and the language the summoner learns. Language slot `undead-language` stands for a name the printed text gives
-# (eng/setting-terms.yaml).
+# paragraph is left out. Grants the eidolon as the summoner’s partner, with the choices its template offers, and its
+# initial, symbiosis, and transcendence abilities, the last two from 7th and 17th level, as features the eidolon
+# carries. Not declared: the language the summoner learns. Language slot `undead-language` stands for a name the
+# printed text gives (eng/setting-terms.yaml). The 1st-level evolution feat is this option’s own feat slot, because
+# the engine opens no slot for a class feature.
 id: undead-eidolon
 grants:
 - kind: proficiency
   value: religion
 - kind: proficiency
   value: intimidation
+- kind: companion
+  value: undead-eidolon-partner
+  role: partner
+- kind: feature
+  value: void-essence
+- kind: feature
+  value: drain-life
+  when:
+    kind: level
+    minimum: 7
+- kind: feature
+  value: rejuvenation
+  when:
+    kind: level
+    minimum: 17
 class: summoner
 choice: eidolon
 spellcasting:
   tradition: divine
+unlocksAdvancements:
+- strength-key
+- dexterity-key
+- primary-disarm
+- primary-shove
+- primary-trip
+- primary-fatal
+- primary-forceful
+- primary-deadly
+- primary-bludgeoning
+- primary-piercing
+- primary-slashing
+- secondary-bludgeoning
+- secondary-piercing
+- secondary-slashing
+- medium-size
+- small-size
+additionalFeats:
+- category: class
+  maxLevel: 1
+  level: 1
+  traits:
+  - summoner
+  - evolution
 presentation:
   name: Undead Eidolon
   slug: undead-eidolon

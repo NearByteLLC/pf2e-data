@@ -1,10 +1,17 @@
-# Player Core 2 p. 143. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
-# The oracle prerequisite is the class or the oracle dedication, so the archetype's feats reach it.
+# Player Core 2 p. 143. A second 10th-rank slot. The oracle prerequisite is the class or the oracle dedication, so the archetype's feats
+# reach it.
 id: oracular-providence
 level: 20
 traits:
 - oracle
 category: class
+spellcasting:
+  extend:
+    source: oracle
+    slots:
+    - level: 20
+      rank: 10
+      count: 1
 presentation:
   name: Oracular Providence
   slug: oracular-providence

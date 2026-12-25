@@ -1,8 +1,8 @@
-# Player Core p. 213. Carried for its text, and the host resolves it: no value expression reads the master’s
-# spellcasting attribute, which the skill’s modifier adds to the master’s level. The ability names its skill as a
-# parameter, any skill but Acrobatics, Stealth, and Lore, and may be selected again for a different skill.
+# Player Core p. 213. The master’s spellcasting attribute modifier is added to the skill’s modifier, which is the
+# master’s level. The ability names its skill as a parameter, any skill but Acrobatics, Stealth, and Lore, and may be
+# selected again for a different skill. A negative modifier lowers the skill, and a master with no spellcasting source
+# adds nothing.
 id: skilled
-narrative: true
 repeatable: true
 parameter:
   name: skill
@@ -23,6 +23,12 @@ parameter:
   - society
   - survival
   - thievery
+effects:
+- kind: modify
+  parameter: skill
+  type: untyped
+  value:
+    attribute: spellcasting
 presentation:
   name: Skilled
   slug: skilled

@@ -1,8 +1,14 @@
-# Impossible Magic p. 80. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 80. The character’s own: the link spell, and `lifelink-surge-eidolon`, which heals the eidolon
+# while it lasts.
 id: lifelink-surge
 level: 4
 traits:
 - summoner
+grants:
+- kind: spell
+  value: lifelink-surge-spell
+- kind: feature
+  value: lifelink-surge-eidolon
 category: class
 presentation:
   name: Lifelink Surge

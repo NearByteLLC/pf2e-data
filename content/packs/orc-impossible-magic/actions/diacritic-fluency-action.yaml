@@ -1,0 +1,24 @@
+# Impossible Magic p. 49. Until the end of the turn, the next use that traces a rune may trace a diacritic on it
+# (`inscriptionAccents`), and the effect ends with that use.
+id: diacritic-fluency-action
+cost:
+  kind: free
+traits:
+- concentrate
+- runesmith
+frequency:
+  period: tenMinutes
+duration:
+  kind: untilEndOfTurn
+effects:
+- kind: modify
+  fact: inscriptionAccents
+  type: untyped
+  value: 1
+presentation:
+  name: Diacritic Fluency
+  slug: diacritic-fluency-action
+  description: |-
+    **Frequency** once per 10 minutes
+
+    When you intensify your attention, you can modify a rune with great speed. The next time you Trace a Rune this turn, you can also Trace a diacritic Rune on that rune.

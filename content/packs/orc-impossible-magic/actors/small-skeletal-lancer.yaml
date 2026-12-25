@@ -1,0 +1,74 @@
+# Impossible Magic p. 184. A thrall of the skeletal lancers spell: Speed 30, and Strikes that reach 10 feet and deal
+# piercing damage. The Strike with spirit or void damage is the spirit fascination’s (p. 30) and is withheld from
+# other necromancers’ thralls by Thralls of Flesh and Bone. The Strike grows with its creator’s level. Not declared:
+# the 5 piercing damage to an enemy that Strikes near it.
+id: small-skeletal-lancer
+level: -1
+size: small
+traits:
+- mindless
+- thrall
+- undead
+living: false
+voidHealing: true
+attributes:
+  strength: 0
+  dexterity: 0
+  constitution: 0
+  intelligence: 0
+  wisdom: 0
+  charisma: 0
+training: []
+speedFeet: 30
+maximumHitPoints: 1
+reachFeet: 10
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- poison
+- effectTrait: poison
+created: true
+strikes:
+- key: small-skeletal-lancer-strike
+  weaponCategory: unarmed
+  damage:
+    count:
+      of: level
+      above: 1
+      every: 4
+      plus: 1
+      minimum: 1
+    sides: 6
+  damageType: piercing
+  reachFeet: 10
+  traits:
+  - unarmed
+- key: small-skeletal-lancer-spectral-strike
+  weaponCategory: unarmed
+  damage:
+    count:
+      of: level
+      above: 1
+      every: 4
+      plus: 1
+      minimum: 1
+    sides: 6
+  damageType: spirit
+  reachFeet: 10
+  traits:
+  - versatile:
+    - void
+  - unarmed
+grants:
+- kind: feature
+  value: thrall-nature
+- kind: feature
+  value: thrall-charge-spent-on-a-hit
+- kind: feature
+  value: thrall-charge-spent-on-a-miss
+presentation:
+  name: Small Skeletal Lancer
+  slug: small-skeletal-lancer

@@ -1,0 +1,27 @@
+# Impossible Magic p. 56. The emanation around a bearer of the rune of illumination: each creature in it, the bearer
+# too, takes an item penalty to Stealth. The rune gives it to its bearer (`inscription.features`), and it is never
+# chosen. Not declared: the light itself.
+id: rune-of-illumination-light
+level: 1
+traits:
+- light
+- magical
+- runesmith
+aura:
+  radiusFeet: 20
+  traits:
+  - light
+auraEffects:
+- aura: rune-of-illumination-light
+  affects:
+  - self
+  - ally
+  - enemy
+  effects:
+  - kind: modify
+    fact: stealth
+    type: item
+    value: -1
+presentation:
+  name: Rune of Illumination (Light)
+  slug: rune-of-illumination-light

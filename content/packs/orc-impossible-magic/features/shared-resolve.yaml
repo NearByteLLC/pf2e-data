@@ -1,9 +1,12 @@
-# Impossible Magic p. 68. The proficiency increase is the class’s own row. The summoner’s success on a Will save becomes
-# a critical success. Not declared: the eidolon’s.
+# Impossible Magic p. 68. The proficiency increase is the class’s own row. The summoner’s success becomes a critical
+# success. The eidolon’s half is the feature `shared-resolve-eidolon`, which the eidolon carries.
 id: shared-resolve
 level: 15
 traits:
 - summoner
+grants:
+- kind: feature
+  value: shared-resolve-eidolon
 trigger:
   event: savingThrow
   timing: after

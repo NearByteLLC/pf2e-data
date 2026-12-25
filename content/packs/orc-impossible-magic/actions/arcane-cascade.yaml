@@ -1,8 +1,9 @@
-# Impossible Magic p. 12. A lasting stance. Melee Strikes deal 1 extra force damage, 2 with weapon specialization and 3
-# with greater weapon specialization, as a separate component; the laughing shadow’s +5-foot status bonus to Speeds is
-# declared here. Not declared: the resistance to damage from spells (the engine keys a resistance by damage type), the
-# arcane trait of the Strikes, the change of the extra damage to a damage type of the spell just cast, and what each
-# other hybrid study adds to the stance.
+# Impossible Magic p. 12. A lasting stance. Melee Strikes have the arcane trait and deal extra damage as a separate
+# component, and damage from spells is resisted: 1, 2 from 7th level (weapon specialization), and 3 from 15th (greater
+# weapon specialization), the levels at which a magus gains those features. The extra damage is force, or a type that
+# a spell the magus cast this turn could deal, chosen as the stance is entered. The laughing shadow’s status bonus to
+# Speeds (p. 13) is declared here: 5 feet, or 10 feet unarmored. Not declared: what each other hybrid study adds to
+# the stance.
 id: arcane-cascade
 cost:
   kind: actions
@@ -23,42 +24,43 @@ upkeep:
     kind: condition
     condition: unconscious
 effects:
-- kind: grantStrikeDamage
-  flat: 1
-  damageType: force
+- kind: grantStrikeTraits
+  effectTraits:
+  - arcane
   where:
-    kind: all
-    requirements:
-    - kind: strikeMode
-      is: melee
-    - kind: not
-      requirement:
-        kind: feat
-        feat: magus-weapon-specialization
+    kind: strikeMode
+    is: melee
 - kind: grantStrikeDamage
-  flat: 2
-  damageType: force
+  flat:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 7
+      value: 2
+    - from: 15
+      value: 3
+    otherwise: 1
+  damageType:
+    spellCastThisTurn: true
+    otherwise: force
   where:
-    kind: all
-    requirements:
-    - kind: strikeMode
-      is: melee
-    - kind: feat
-      feat: magus-weapon-specialization
-    - kind: not
-      requirement:
-        kind: feat
-        feat: magus-greater-weapon-specialization
-- kind: grantStrikeDamage
-  flat: 3
-  damageType: force
-  where:
-    kind: all
-    requirements:
-    - kind: strikeMode
-      is: melee
-    - kind: feat
-      feat: magus-greater-weapon-specialization
+    kind: strikeMode
+    is: melee
+- kind: modify
+  fact: resistance
+  key: spells
+  mode: atLeast
+  value:
+    of: level
+    steps:
+    - from: 1
+      value: 1
+    - from: 7
+      value: 2
+    - from: 15
+      value: 3
+    otherwise: 1
 - kind: when
   when:
     kind: feat
@@ -69,6 +71,15 @@ effects:
     key: all
     type: status
     value: 5
+  - kind: modify
+    fact: speed
+    key: all
+    type: status
+    value: 10
+    when:
+      kind: wornArmor
+      in:
+      - unarmored
 presentation:
   name: Arcane Cascade
   slug: arcane-cascade

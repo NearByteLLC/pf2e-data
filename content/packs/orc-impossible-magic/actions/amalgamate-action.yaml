@@ -1,0 +1,31 @@
+# Impossible Magic p. 39. Destroys two thralls within 30 feet that are adjacent to each other, and a Large
+# amalgamation appears for as long as a thrall lasts. Not declared: that it stands where they stood; the player
+# chooses the space.
+id: amalgamate-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- necromancer
+- thrall
+destroys:
+  count: 2
+  withinFeet: 30
+  eachOtherWithinFeet: 5
+  where:
+    kind: trait
+    trait: thrall
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: summon
+  definition: amalgamation
+  count: 1
+presentation:
+  name: Amalgamate
+  slug: amalgamate-action
+  description: |-
+    You create a single mighty abomination using the pieces of two expendable thralls. You destroy two of your thralls within 30 feet that are adjacent to each other, fusing them into an amalgamation. An amalgamation is a single Large thrall with a reach of 10 feet and a Speed of 25 feet. It gains a status bonus to damage rolls on its Strikes equal to your level.

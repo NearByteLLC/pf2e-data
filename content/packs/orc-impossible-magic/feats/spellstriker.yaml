@@ -1,4 +1,5 @@
-# Impossible Magic p. 88. Grants Spellstrike. Not declared: the slower recharge.
+# Impossible Magic p. 88. Grants Spellstrike and the one-minute activity that recharges it; the abilities that
+# recharge it for a magus ask that their user lacks this feat.
 id: spellstriker
 level: 4
 traits:
@@ -7,6 +8,10 @@ prerequisites:
 - kind: feat
   feat: magus-dedication
 grants:
+- kind: feature
+  value: spellstrike-spent
+- kind: action
+  value: spellstriker-recharge
 - kind: action
   value: spellstrike
 category: archetype

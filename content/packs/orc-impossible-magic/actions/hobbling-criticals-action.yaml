@@ -1,0 +1,87 @@
+# Impossible Magic p. 85. Offered after the damage of a critical hit with an unarmed Strike, because the save has to
+# be asked for.
+id: hobbling-criticals-action
+cost:
+  kind: free
+traits:
+- eidolon
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventDegree
+      in:
+      - criticalSuccess
+    - kind: eventStrike
+      where:
+        kind: all
+        requirements:
+        - kind: strikeSource
+          is: unarmed
+target:
+  kind: creature
+  count: 1
+rangeFeet: 500
+effects:
+- kind: requestSave
+  defense: fortitude
+  spellDc: true
+  success:
+  - kind: lasting
+    duration:
+      kind: rounds
+      amount: 1
+    effects:
+    - kind: modify
+      fact: speed
+      type: circumstance
+      value: -10
+  failure:
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: lasting
+    duration:
+      kind: rounds
+      amount: 1
+    effects:
+    - kind: modify
+      fact: speed
+      type: circumstance
+      value: -10
+  criticalFailure:
+  - kind: applyCondition
+    condition: slowed
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: lasting
+    duration:
+      kind: rounds
+      amount: 1
+    effects:
+    - kind: modify
+      fact: speed
+      type: circumstance
+      value: -15
+presentation:
+  name: Hobbling Criticals
+  slug: hobbling-criticals-action
+  description: |-
+    Your eidolon’s unarmed attacks batter your foes into submission, hampering their movement. Whenever your eidolon gets a critical hit with one of their unarmed Strikes, the target must attempt a Fortitude save against your spell DC after taking the damage. This is a critical specialization effect.
+
+    **Critical Success** The target takes no additional effect.
+
+    **Success** The target takes a –10-foot circumstance penalty to its Speeds for 1 round.
+
+    **Failure** The target is slowed 1 and takes a –10-foot circumstance penalty to its Speeds for 1 round.
+
+    **Critical Failure** The target is slowed 2 and takes a –15-foot circumstance penalty to its Speeds for 1 round.

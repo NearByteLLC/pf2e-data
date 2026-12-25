@@ -1,9 +1,19 @@
-# Player Core 2 p. 149. Not declared: the single 10th-rank slot and the two 10th-rank spells added to the repertoire,
-# which slot-adding abilities cannot use; the host adds them.
+# Player Core 2 p. 149. The single 10th-rank slot, which no ability that gives more slots or casts without one can use (the engine sets
+# rank 10 apart), and the two 10th-rank spells of the repertoire. Not declared: that the slot casts only those two spells.
 id: bloodline-paragon
 level: 19
 traits:
 - sorcerer
+spellcasting:
+  extend:
+    source: sorcerer
+    slots:
+    - level: 19
+      rank: 10
+      count: 1
+    repertoire:
+    - level: 19
+      count: 2
 presentation:
   name: Bloodline Paragon
   slug: bloodline-paragon

@@ -1,0 +1,40 @@
+# Impossible Magic p. 75. Fire damage in a 60-foot line: 1d6, and 1d6 more at 3rd level and every two after, with a
+# basic Reflex save against the summoner’s spell DC, then 1d4 rounds before the next. Not declared: the trait of the
+# eidolon’s tradition, which an action cannot take from the build.
+id: dragon-breath-line-fire
+cost:
+  kind: actions
+  amount: 2
+traits:
+- eidolon
+- fire
+area:
+  kind: line
+  sizeFeet: 60
+recovery:
+  kind: rounds
+  amount:
+    count: 1
+    sides: 4
+effects:
+- kind: requestSave
+  defense: reflex
+  spellDc: true
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count:
+        of: level
+        above: 1
+        every: 2
+        plus: 1
+        minimum: 1
+      sides: 6
+presentation:
+  name: Dragon Breath
+  slug: dragon-breath-line-fire
+  description: |-
+    [two-actions] (eidolon) Your eidolon exhales a blast of destructive energy that deals 1d6 damage to all creatures in an area with a basic Reflex save against your spell DC. Your eidolon then can’t use Dragon Breath again for the next 1d4 rounds. At 3rd level and every 2 levels thereafter, the damage increases by 1d6. When the eidolon gains this ability, you choose the area—a 60-foot line or a 30-foot cone—as well as the damage type—acid, cold, electricity, fire, piercing, poison, or void. You can instead choose force if your eidolon has the arcane trait, spirit if they have the divine trait, or mental if they have the occult trait. If you model your eidolon after a specific type of dragon, your GM might allow you to choose from additional damage types.
+
+    Dragon Breath has the tradition trait of your eidolon and the trait matching the damage type chosen (unless you choose piercing damage).

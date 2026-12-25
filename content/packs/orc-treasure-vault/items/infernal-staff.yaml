@@ -5,8 +5,9 @@
 # `devil-plane` stands for a name the printed text gives (eng/setting-terms.yaml).
 # Not declared: what its list takes from books no pack carries (devil form), left out of the declared list.
 # Not declared: the effects its text describes beside the spell list, which are carried as text.
+# It is also a staff weapon (Player Core p. 277), with the runes its text prints.
 id: infernal-staff
-category: gear
+category: weapon
 level: 17
 price:
   gold: 13000
@@ -14,11 +15,33 @@ bulk: '1'
 usage:
   kind: held
   hands: 1
+weapon:
+  baseWeapon: staff
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+  etchedRunes:
+  - weapon-potency-3
+  - greater-striking
+  - flaming
+  - unholy
+traits:
+- two-hand: d8
 labels:
 - uncommon
 - magical
 - staff
 - unholy
+- monk
 staff:
   cantrips:
   - divine-lance

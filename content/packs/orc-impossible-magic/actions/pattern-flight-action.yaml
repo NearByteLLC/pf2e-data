@@ -1,0 +1,35 @@
+# Impossible Magic p. 48. A ranged Strike within the first range increment that ignores the bonus of cover, and a rune
+# traced on its target whether or not it hits. Not declared: a rune on another target in the line of the shot, which
+# nothing names.
+id: pattern-flight-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- flourish
+- runesmith
+afterSteps:
+- kind: removeEffect
+  source: first-range-increment#lasting#0
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: first-range-increment
+  - kind: strike
+    select: {}
+    mode: ranged
+    ignoreCover: true
+    targets:
+      kind: chosen
+  - kind: activity
+    action:
+      id: trace-on-the-target
+    targets:
+    - kind: sameAsStep
+      step: 2
+presentation:
+  name: Pattern Flight
+  slug: pattern-flight-action
+  description: |-
+    You place a bit of magic in a physical projectile, causing it to fly in a runic pattern through the air once you loose it. Make a ranged Strike against a target within your weapon’s first range increment. Because of the erratic nature of its flight, this Strike ignores any circumstance bonus to AC from cover. After your Strike, you can Trace a Rune on one target in a straight line between you and the target of your Strike (including the original target).

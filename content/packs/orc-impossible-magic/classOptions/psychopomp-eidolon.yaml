@@ -1,17 +1,56 @@
 # Impossible Magic p. 77. Sets the summoner’s tradition to divine and trains the eidolon’s skills. The introductory
-# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text,
-# and the language the summoner learns. Plane slot `realm-of-the-dead` stands for a name the printed text gives
-# (eng/setting-terms.yaml).
+# paragraph is left out. Grants the eidolon as the summoner’s partner, with the choices its template offers, and its
+# initial, symbiosis, and transcendence abilities, the last two from 7th and 17th level, as features the eidolon
+# carries. Not declared: the language the summoner learns. Plane slot `realm-of-the-dead` stands for a name the
+# printed text gives (eng/setting-terms.yaml). The 1st-level evolution feat is this option’s own feat slot, because
+# the engine opens no slot for a class feature.
 id: psychopomp-eidolon
 grants:
 - kind: proficiency
   value: religion
 - kind: proficiency
   value: intimidation
+- kind: companion
+  value: psychopomp-eidolon-partner
+  role: partner
+- kind: feature
+  value: shepherds-touch
+- kind: feature
+  value: hidden-watcher
+  when:
+    kind: level
+    minimum: 7
+- kind: feature
+  value: spirit-taker
+  when:
+    kind: level
+    minimum: 17
 class: summoner
 choice: eidolon
 spellcasting:
   tradition: divine
+unlocksAdvancements:
+- strength-key
+- dexterity-key
+- primary-disarm
+- primary-shove
+- primary-trip
+- primary-fatal
+- primary-forceful
+- primary-deadly
+- primary-bludgeoning
+- primary-piercing
+- primary-slashing
+- secondary-bludgeoning
+- secondary-piercing
+- secondary-slashing
+additionalFeats:
+- category: class
+  maxLevel: 1
+  level: 1
+  traits:
+  - summoner
+  - evolution
 presentation:
   name: Psychopomp Eidolon
   slug: psychopomp-eidolon

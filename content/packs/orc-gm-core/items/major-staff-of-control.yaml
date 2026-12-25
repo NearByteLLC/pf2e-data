@@ -2,8 +2,9 @@
 # GM Core p. 279. A staff, level 14; its spell list is declared as the `staff` member, each type listing the lower types' spells again.
 # Not declared: the effects its text describes beside the spell list (a bonus or a benefit while it is wielded), which
 # are carried as text.
+# It is also a staff weapon (Player Core p. 277).
 id: major-staff-of-control
-category: gear
+category: weapon
 level: 14
 price:
   gold: 4000
@@ -11,10 +12,27 @@ bulk: '1'
 usage:
   kind: held
   hands: 1
+weapon:
+  baseWeapon: staff
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+traits:
+- two-hand: d8
 labels:
 - uncommon
 - magical
 - staff
+- monk
 staff:
   cantrips:
   - daze

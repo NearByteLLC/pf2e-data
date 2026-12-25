@@ -1,0 +1,29 @@
+# Impossible Magic p. 37. Stands for no printed ability: it records until the end of the turn that the necromancer has
+# used March of the Dead, which the save that follows needs.
+id: march-of-the-dead-underway
+level: 8
+traits:
+- necromancer
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: march-of-the-dead-action
+effects:
+- kind: lasting
+  duration:
+    kind: untilEndOfTurn
+  effects:
+  - kind: modify
+    fact: effectImmunity
+    key: march-of-the-dead-underway
+presentation:
+  name: March of the Dead Underway
+  slug: march-of-the-dead-underway
+  description: |-
+    You have used March of the Dead this turn.

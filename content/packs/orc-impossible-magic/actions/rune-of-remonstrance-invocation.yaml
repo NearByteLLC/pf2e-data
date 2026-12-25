@@ -1,0 +1,89 @@
+# Impossible Magic p. 60. What invoking the rune of remonstrance does. The engine runs it as the runesmith’s when the
+# rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: rune-of-remonstrance-invocation
+cost:
+  kind: free
+target:
+  kind: ally
+  count: all
+  around: bearer
+  withinFeet: 10
+  sideOf: bearer
+effects:
+- kind: lasting
+  duration:
+    kind: rounds
+    amount: 1
+  effects:
+  - kind: modify
+    fact: attack
+    type: status
+    value: 1
+  - kind: modify
+    fact: acrobatics
+    type: status
+    value: 1
+  - kind: modify
+    fact: arcana
+    type: status
+    value: 1
+  - kind: modify
+    fact: athletics
+    type: status
+    value: 1
+  - kind: modify
+    fact: crafting
+    type: status
+    value: 1
+  - kind: modify
+    fact: deception
+    type: status
+    value: 1
+  - kind: modify
+    fact: diplomacy
+    type: status
+    value: 1
+  - kind: modify
+    fact: intimidation
+    type: status
+    value: 1
+  - kind: modify
+    fact: medicine
+    type: status
+    value: 1
+  - kind: modify
+    fact: nature
+    type: status
+    value: 1
+  - kind: modify
+    fact: occultism
+    type: status
+    value: 1
+  - kind: modify
+    fact: performance
+    type: status
+    value: 1
+  - kind: modify
+    fact: religion
+    type: status
+    value: 1
+  - kind: modify
+    fact: society
+    type: status
+    value: 1
+  - kind: modify
+    fact: stealth
+    type: status
+    value: 1
+  - kind: modify
+    fact: survival
+    type: status
+    value: 1
+  - kind: modify
+    fact: thievery
+    type: status
+    value: 1
+standalone: false
+presentation:
+  name: Rune of Remonstrance (Invocation)
+  slug: rune-of-remonstrance-invocation

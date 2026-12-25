@@ -1,0 +1,25 @@
+# Impossible Magic p. 60. What invoking the diacritic rune of corruption does. The engine runs it as the runesmith’s
+# when the rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: diacritic-rune-of-corruption-invocation
+cost:
+  kind: free
+traits:
+- fire
+target:
+  kind: bearer
+effects:
+- kind: persistentDamage
+  damage:
+    count:
+      of: level
+      above: 13
+      every: 2
+      times: 2
+      plus: 2
+      minimum: 2
+    sides: 4
+  damageType: fire
+standalone: false
+presentation:
+  name: Diacritic Rune of Corruption (Invocation)
+  slug: diacritic-rune-of-corruption-invocation

@@ -1,0 +1,65 @@
+# Impossible Magic p. 60. What invoking the rune of forlorn sorrow does. The engine runs it as the runesmith’s when
+# the rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone. Each enemy it
+# reaches is then immune for 1 hour: the effect of this action marks it, and a marked creature still rolls its save,
+# whose result does nothing.
+id: rune-of-forlorn-sorrow-invocation
+cost:
+  kind: free
+target:
+  kind: enemy
+  count: all
+  around: bearer
+  withinFeet: 15
+effects:
+- kind: requestSave
+  defense: will
+  classDc:
+    class: runesmith
+  failure:
+  - kind: when
+    when:
+      kind: not
+      requirement:
+        kind: activeEffect
+        source: rune-of-forlorn-sorrow-invocation
+    effects:
+    - kind: applyCondition
+      condition: slowed
+      value: 1
+      duration:
+        kind: rounds
+        amount: 1
+  criticalFailure:
+  - kind: when
+    when:
+      kind: not
+      requirement:
+        kind: activeEffect
+        source: rune-of-forlorn-sorrow-invocation
+    effects:
+    - kind: applyCondition
+      condition: slowed
+      value: 2
+      duration:
+        kind: rounds
+        amount: 1
+- kind: when
+  when:
+    kind: not
+    requirement:
+      kind: activeEffect
+      source: rune-of-forlorn-sorrow-invocation
+  effects:
+  - kind: lasting
+    duration:
+      kind: hours
+      amount: 1
+    effects:
+    - kind: modify
+      fact: damage
+      type: untyped
+      value: 0
+standalone: false
+presentation:
+  name: Rune of Forlorn Sorrow (Invocation)
+  slug: rune-of-forlorn-sorrow-invocation

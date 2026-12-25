@@ -1,0 +1,25 @@
+# Impossible Magic p. 61. What invoking the poisoned star does. The engine runs it as the runesmith’s when the rune is
+# invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: the-poisoned-star-invocation
+cost:
+  kind: free
+traits:
+- fire
+area:
+  kind: burst
+  sizeFeet: 40
+effects:
+- kind: requestSave
+  defense: reflex
+  classDc:
+    class: runesmith
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count: 8
+      sides: 6
+standalone: false
+presentation:
+  name: The Poisoned Star (Invocation)
+  slug: the-poisoned-star-invocation

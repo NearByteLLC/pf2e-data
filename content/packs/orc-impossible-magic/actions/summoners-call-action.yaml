@@ -1,0 +1,51 @@
+# Impossible Magic p. 84. Offered when a foe’s damage is about to be dealt to either, the window the engine opens,
+# while the eidolon is in play and farther than 5 feet: it appears in a space next to the summoner. Not declared:
+# damage from a hazard.
+id: summoners-call-action
+cost:
+  kind: reaction
+traits:
+- concentrate
+- summoner
+- teleportation
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: enemy
+    - kind: any
+      requirements:
+      - kind: eventTarget
+        is: self
+      - kind: eventTarget
+        is: dependent
+requirements:
+- kind: dependentWithin
+  withinFeet: 100
+  where:
+    kind: trait
+    trait: eidolon
+- kind: not
+  requirement:
+    kind: dependentWithin
+    withinFeet: 5
+    where:
+      kind: trait
+      trait: eidolon
+effects:
+- kind: partner
+  change: call
+presentation:
+  name: Summoner’s Call
+  slug: summoners-call-action
+  description: |-
+    **Trigger** You or your eidolon take damage from a foe or hazard.
+
+    **Requirements** Your eidolon is manifested and is more than 5 feet away from you.
+
+    In a moment of danger, you call your eidolon to your side. Your eidolon teleports to an open space adjacent to you.
+
+    **Special** This feat has the trait matching your eidolon’s tradition (arcane, divine, occult, or primal).

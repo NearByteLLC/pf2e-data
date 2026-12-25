@@ -1,5 +1,6 @@
-# Impossible Magic p. 181. Carried for spell lists, builds, and its stat-block text: the cast reports `bony-barrage-
-# spell` to the host, which runs the spell.
+# Impossible Magic p. 181. A 30-foot cone from a thrall’s space, which is destroyed, deals 2d10 piercing damage, 1d10
+# more for each rank above 2nd, with a basic Reflex save. A second thrall destroyed in the cone spares the caster and
+# its allies and gives them +1 status to AC until the start of the caster’s next turn.
 id: bony-barrage-spell
 rank: 2
 focus: true
@@ -14,13 +15,38 @@ traits:
 cast:
   variants:
   - actions: 2
-rangeFeet: 30
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+area:
+  kind: cone
+  sizeFeet: 30
+destroysInArea:
+  where:
+    kind: trait
+    trait: thrall
+  allies:
+    effects:
+    - kind: lasting
+      duration:
+        kind: untilStartOfTurn
+      effects:
+      - kind: modify
+        fact: armorClass
+        type: status
+        value: 1
 defense:
   kind: reflex
   basic: true
 effects:
-- kind: reportInformation
-  topic: bony-barrage-spell
+- kind: damage
+  damage:
+    count: castRank
+    sides: 10
+  damageType: piercing
 presentation:
   name: Bony Barrage
   slug: bony-barrage-spell

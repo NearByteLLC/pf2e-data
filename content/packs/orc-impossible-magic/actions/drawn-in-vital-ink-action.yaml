@@ -1,0 +1,37 @@
+# Impossible Magic p. 50. After a melee Strike that succeeded, marks its target for 1 minute; a new mark ends the last
+# one’s use. Not declared: that the Strike was the last action (the engine keeps the last Strike of the turn), that it
+# dealt physical damage, and that the creature can bleed.
+id: drawn-in-vital-ink-action
+cost:
+  kind: free
+traits:
+- runesmith
+requirements:
+- kind: previousStrike
+  where:
+    kind: strikeMode
+    is: melee
+  minimumDegree: success
+target:
+  kind: creature
+  count: 1
+  from: previousStrike
+effects:
+- kind: designate
+  mark: vital-ink
+- kind: lasting
+  duration:
+    kind: minutes
+    amount: 1
+  effects:
+  - kind: modify
+    fact: damage
+    type: untyped
+    value: 0
+presentation:
+  name: Drawn in Vital Ink
+  slug: drawn-in-vital-ink-action
+  description: |-
+    **Requirements** During your last action, you succeeded at a melee Strike that dealt physical damage to a creature that can bleed.
+
+    After striking the target, you run a brush or finger along your weapon to collect a bit of its blood. For the next minute, you can Trace a Rune targeting the creature you drew blood from at a range of 60 feet (even if you’re Tracing a Rune as a single action). Using Drawn in Vital Ink against a different creature requires you to wipe off the blood already on your weapon, ending the effect for the previous creature.

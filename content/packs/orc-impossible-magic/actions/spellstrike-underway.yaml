@@ -1,0 +1,26 @@
+# Impossible Magic pp. 11, 13-14. The mark a Spellstrike puts on the magus while its Strike is made: a ranged Strike
+# of a Spellstrike reaches only the first range increment, so the six increments a ranged Strike may reach are lowered
+# to one. Spellstrike references it as its first step and ends it in its own closing program, by the source key of its
+# record (a `lasting` block’s record is keyed `<action>#lasting#<position>`, ADR 0186). It stands for no printed
+# ability. Not declared: a feature that raises the limit of increments would leave more than one.
+id: spellstrike-underway
+cost:
+  kind: free
+traits:
+- magus
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: untilEndOfTurn
+  effects:
+  - kind: modify
+    fact: rangeIncrementLimit
+    type: untyped
+    value: -5
+standalone: false
+presentation:
+  name: Spellstrike Underway
+  slug: spellstrike-underway

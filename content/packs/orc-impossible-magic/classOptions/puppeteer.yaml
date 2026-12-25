@@ -1,9 +1,13 @@
-# Impossible Magic p. 29. Grants the Consume Thrall free action. Not declared: the additional thrall of a cast of
-# *create thrall*.
+# Impossible Magic p. 29. Grants the Consume Thrall free action and the additional thrall of a cast of *create
+# thrall*.
 id: puppeteer
 grants:
 - kind: action
   value: consume-thrall
+- kind: action
+  value: thrall-proliferation
+- kind: feature
+  value: create-thrall-cast
 class: necromancer
 choice: fatalMethod
 presentation:

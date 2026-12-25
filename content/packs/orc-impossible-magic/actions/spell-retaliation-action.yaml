@@ -1,0 +1,48 @@
+# Impossible Magic p. 21. A save against a spell is one that carries a tradition, which only a spell cast forces. Not
+# declared: a spell attack roll an enemy fails (no event of an attack roll tells a spell’s from another that is no
+# Strike).
+id: spell-retaliation-action
+cost:
+  kind: free
+traits:
+- magus
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: enemy
+    - kind: eventTradition
+      any:
+      - arcane
+      - divine
+      - occult
+      - primal
+    - kind: eventDegree
+      in:
+      - success
+      - criticalSuccess
+target:
+  kind: self
+  count: 1
+requirements:
+- kind: activeEffect
+  group: spellstrike-spent
+- kind: not
+  requirement:
+    kind: feat
+    feat: spellstriker
+effects:
+- kind: removeEffect
+  group: spellstrike-spent
+presentation:
+  name: Spell Retaliation
+  slug: spell-retaliation-action
+  description: |-
+    **Requirements** Your Spellstrike isn’t charged.
+
+    **Trigger** You succeed at a saving throw against an enemy’s spell, or an enemy fails a spell attack roll against you.
+
+    Battling other spellcasters is one of your major focuses, and harnessing magic from spells you defend against gives you everything you need to fight back. You recharge your Spellstrike.

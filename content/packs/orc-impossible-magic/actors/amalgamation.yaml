@@ -1,0 +1,77 @@
+# Impossible Magic p. 39. The Large thrall that Amalgamate fuses from two: a reach of 10 feet and Speed 25. The
+# Amalgamate feat gives its Strikes the status bonus to damage. The Strike with spirit or void damage is the spirit
+# fascination’s (p. 30) and is withheld from other necromancers’ thralls by Thralls of Flesh and Bone. The Strike
+# grows with its creator’s level.
+id: amalgamation
+level: -1
+size: large
+traits:
+- mindless
+- thrall
+- undead
+living: false
+voidHealing: true
+attributes:
+  strength: 0
+  dexterity: 0
+  constitution: 0
+  intelligence: 0
+  wisdom: 0
+  charisma: 0
+training: []
+speedFeet: 25
+maximumHitPoints: 1
+reachFeet: 10
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- poison
+- effectTrait: poison
+created: true
+strikes:
+- key: amalgamation-strike
+  weaponCategory: unarmed
+  damage:
+    count:
+      of: level
+      above: 1
+      every: 4
+      plus: 1
+      minimum: 1
+    sides: 6
+  damageType: bludgeoning
+  reachFeet: 10
+  traits:
+  - versatile:
+    - piercing
+    - slashing
+  - unarmed
+- key: amalgamation-spectral-strike
+  weaponCategory: unarmed
+  damage:
+    count:
+      of: level
+      above: 1
+      every: 4
+      plus: 1
+      minimum: 1
+    sides: 6
+  damageType: spirit
+  reachFeet: 10
+  traits:
+  - versatile:
+    - void
+  - unarmed
+grants:
+- kind: feature
+  value: thrall-nature
+- kind: feature
+  value: thrall-charge-spent-on-a-hit
+- kind: feature
+  value: thrall-charge-spent-on-a-miss
+presentation:
+  name: Amalgamation
+  slug: amalgamation

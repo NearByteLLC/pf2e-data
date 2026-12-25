@@ -1,12 +1,36 @@
 # Impossible Magic p. 55. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it, keeps what it does to its bearer, and names its
+# invocation.
 id: rune-of-whetstones
 level: 1
 traits:
 - magical
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': weapon
+    damageTypes:
+    - piercing
+    - slashing
+  - 'on': unarmed
+    damageTypes:
+    - piercing
+    - slashing
+  effects:
+  - kind: grantStrikeDamage
+    flat: 2
+    perWeaponDie: true
+    persistent: true
+    damageType: bleed
+    where:
+      kind: any
+      requirements:
+      - kind: strikeMode
+        is: melee
+      - kind: strikeMode
+        is: ranged
+  invocation: rune-of-whetstones-invocation
 presentation:
   name: Rune of Whetstones
   slug: rune-of-whetstones

@@ -1,0 +1,30 @@
+# Impossible Magic p. 80. A part of `lifelink-surge` that the eidolon carries: the fast healing, as each of the pair’s
+# turns starts, while *lifelink surge* lasts. The spell is always cast at half the level rounded up, so the healing is
+# counted from the level.
+id: lifelink-surge-eidolon
+level: 4
+traits:
+- summoner
+bearer: partner
+trigger:
+  event: turnStart
+  timing: after
+effects:
+- kind: when
+  when:
+    kind: activeEffect
+    source: lifelink-surge-spell
+  effects:
+  - kind: heal
+    amount:
+      of: level
+      above: 3
+      every: 2
+      times: 2
+      plus: 4
+      minimum: 4
+presentation:
+  name: Lifelink Surge Healing
+  slug: lifelink-surge-eidolon
+  description: |-
+    While *lifelink surge* lasts, your eidolon has fast healing 4, plus 2 for each rank of the spell above 2nd.

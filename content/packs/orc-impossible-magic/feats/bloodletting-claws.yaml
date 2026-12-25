@@ -1,9 +1,42 @@
-# Impossible Magic p. 80. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 80. The eidolon carries it: the bleed of a critical hit, with the attack’s item bonus. Not
+# declared: that it is a critical specialization effect.
 id: bloodletting-claws
 level: 4
 traits:
 - evolution
 - summoner
+bearer: partner
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventDegree
+      in:
+      - criticalSuccess
+    - kind: eventStrike
+      where:
+        kind: all
+        requirements:
+        - kind: strikeSource
+          is: unarmed
+        - kind: strikeMode
+          is: melee
+        - kind: strikeDamageType
+          in:
+          - piercing
+          - slashing
+effects:
+- kind: persistentDamage
+  damage:
+    count: 1
+    sides: 6
+  damageType: bleed
+  itemBonus: true
+  recipient: target
 category: class
 presentation:
   name: Bloodletting Claws

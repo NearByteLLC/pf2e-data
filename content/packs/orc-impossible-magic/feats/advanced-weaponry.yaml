@@ -1,9 +1,89 @@
-# Impossible Magic p. 78. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 78. The eidolon carries it: the player names the melee attack and the trait. Not declared: the
+# nonlethal trait, which no weapon trait of the engine is.
 id: advanced-weaponry
 level: 1
 traits:
 - evolution
 - summoner
+bearer: partner
+choices:
+- name: advancedWeaponryAttack
+  kind: strike
+  count: 1
+  where:
+    kind: strikeMode
+    is: melee
+- name: advancedWeaponryTrait
+  kind: option
+  count: 1
+  options:
+  - disarm
+  - grapple
+  - shove
+  - trip
+  - versatile-bludgeoning
+  - versatile-piercing
+  - versatile-slashing
+changes:
+- kind: strikeTraits
+  choice: advancedWeaponryAttack
+  traits:
+  - disarm
+  when:
+    kind: choice
+    name: advancedWeaponryTrait
+    is: disarm
+- kind: strikeTraits
+  choice: advancedWeaponryAttack
+  traits:
+  - grapple
+  when:
+    kind: choice
+    name: advancedWeaponryTrait
+    is: grapple
+- kind: strikeTraits
+  choice: advancedWeaponryAttack
+  traits:
+  - shove
+  when:
+    kind: choice
+    name: advancedWeaponryTrait
+    is: shove
+- kind: strikeTraits
+  choice: advancedWeaponryAttack
+  traits:
+  - trip
+  when:
+    kind: choice
+    name: advancedWeaponryTrait
+    is: trip
+- kind: strikeTraits
+  choice: advancedWeaponryAttack
+  traits:
+  - versatile:
+    - bludgeoning
+  when:
+    kind: choice
+    name: advancedWeaponryTrait
+    is: versatile-bludgeoning
+- kind: strikeTraits
+  choice: advancedWeaponryAttack
+  traits:
+  - versatile:
+    - piercing
+  when:
+    kind: choice
+    name: advancedWeaponryTrait
+    is: versatile-piercing
+- kind: strikeTraits
+  choice: advancedWeaponryAttack
+  traits:
+  - versatile:
+    - slashing
+  when:
+    kind: choice
+    name: advancedWeaponryTrait
+    is: versatile-slashing
 category: class
 presentation:
   name: Advanced Weaponry

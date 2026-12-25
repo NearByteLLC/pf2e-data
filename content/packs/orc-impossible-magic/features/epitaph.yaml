@@ -1,9 +1,16 @@
-# Impossible Magic p. 32. Not declared: the single 10th-rank slot, which slot-adding abilities cannot use; the host adds
-# it.
+# Impossible Magic p. 32. The single 10th-rank slot, which no ability that gives more slots or casts without one can use (the engine sets
+# rank 10 apart).
 id: epitaph
 level: 19
 traits:
 - necromancer
+spellcasting:
+  extend:
+    source: necromancer
+    slots:
+    - level: 19
+      rank: 10
+      count: 1
 presentation:
   name: Epitaph
   slug: epitaph

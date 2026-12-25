@@ -1,0 +1,45 @@
+# Impossible Magic p. 77. The eidolon carries it: its Strikes are ghost touch, and deal 1 void damage to a living
+# creature or 1 vitality damage to an undead one. A creature is read as living when it is neither undead nor a
+# construct.
+id: shepherds-touch
+level: 1
+traits:
+- summoner
+bearer: partner
+effects:
+- kind: grantStrikeTraits
+  where:
+    kind: strikeSource
+    is: unarmed
+  effectTraits:
+  - ghost-touch
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: void
+  where:
+    kind: all
+    requirements:
+    - kind: strikeSource
+      is: unarmed
+    - kind: not
+      requirement:
+        kind: targetTrait
+        any:
+        - construct
+        - undead
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: vitality
+  where:
+    kind: all
+    requirements:
+    - kind: strikeSource
+      is: unarmed
+    - kind: targetTrait
+      any:
+      - undead
+presentation:
+  name: Shepherd’s Touch
+  slug: shepherds-touch
+  description: |-
+    Your eidolon’s attacks possess a psychopomp’s ability to harm the living and the dead. Your eidolon’s unarmed Strikes affect incorporeal creatures as though etched with a *ghost touch* property rune and deal an extra 1 void damage to living creatures and an extra 1 vitality damage to undead.

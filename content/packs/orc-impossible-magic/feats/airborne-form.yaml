@@ -1,4 +1,4 @@
-# Impossible Magic p. 83. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 83. The eidolon carries it.
 id: airborne-form
 level: 12
 traits:
@@ -7,6 +7,14 @@ traits:
 prerequisites:
 - kind: feat
   feat: glider-form
+bearer: partner
+effects:
+- kind: modify
+  fact: speed
+  key: fly
+  mode: atLeast
+  value:
+    fact: speed
 category: class
 presentation:
   name: Airborne Form

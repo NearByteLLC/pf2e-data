@@ -1,0 +1,28 @@
+# Impossible Magic p. 65. An effect of 1 minute that its user can Dismiss: the host moves the view to the other body,
+# and the engine still judges what each perceives from its own (ADR 0562). It does not end by itself when the eidolon
+# unmanifests. Not declared: the trait of the eidolon’s tradition, which an action cannot take from the build. This is
+# the eidolon’s use of it.
+id: share-senses-eidolon
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- scrying
+- eidolon
+duration:
+  kind: minutes
+  amount: 1
+dismissible: true
+effects:
+- kind: reportInformation
+  topic: share-senses
+presentation:
+  name: Share Senses
+  slug: share-senses-eidolon
+  description: |-
+    **Requirements** Your eidolon is manifested.
+
+    You project your senses into your eidolon, allowing you to perceive through them. When you do, you lose all sensory information from your own body but can sense through your eidolon’s body for up to 1 minute. You can Dismiss this effect.
+
+    **Special** This action has the trait matching your eidolon’s tradition (arcane, divine, occult, or primal). Your eidolon can also use this ability. When they do, they project their senses into your body.

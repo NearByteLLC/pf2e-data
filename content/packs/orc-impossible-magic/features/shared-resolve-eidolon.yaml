@@ -1,0 +1,30 @@
+# Impossible Magic p. 68. The eidolon’s half of `shared-resolve`: the eidolon carries it.
+id: shared-resolve-eidolon
+level: 15
+traits:
+- summoner
+bearer: partner
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - will
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+proficiencyIncreases:
+- level: 15
+  statistic: will
+  rank: master
+presentation:
+  name: Shared Resolve (Eidolon)
+  slug: shared-resolve-eidolon
+  description: |-
+    Your eidolon’s proficiency rank for Will saves increases to master. When your eidolon rolls a success on a Will save, they get a critical success instead.

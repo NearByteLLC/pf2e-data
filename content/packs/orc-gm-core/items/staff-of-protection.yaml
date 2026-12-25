@@ -2,8 +2,9 @@
 # GM Core p. 280. A staff, level 6; its spell list is declared as the `staff` member, each type listing the lower types' spells again.
 # Not declared: the effects its text describes beside the spell list (a bonus or a benefit while it is wielded), which
 # are carried as text.
+# It is also a staff weapon (Player Core p. 277).
 id: staff-of-protection
-category: gear
+category: weapon
 level: 6
 price:
   gold: 230
@@ -11,9 +12,26 @@ bulk: '1'
 usage:
   kind: held
   hands: 1
+weapon:
+  baseWeapon: staff
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+traits:
+- two-hand: d8
 labels:
 - magical
 - staff
+- monk
 staff:
   cantrips:
   - shield

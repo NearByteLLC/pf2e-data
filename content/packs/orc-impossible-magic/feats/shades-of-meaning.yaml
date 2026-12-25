@@ -1,4 +1,5 @@
-# Impossible Magic p. 53. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 53. Each use that traces a rune may trace a diacritic on it (`inscriptionAccents`). Etching may
+# put a diacritic on what the same use etches without this feat, because one use draws up to the limit.
 id: shades-of-meaning
 level: 20
 traits:
@@ -6,6 +7,11 @@ traits:
 prerequisites:
 - kind: feat
   feat: diacritic-fluency
+effects:
+- kind: modify
+  fact: inscriptionAccents
+  type: untyped
+  value: 1
 category: class
 presentation:
   name: Shades of Meaning

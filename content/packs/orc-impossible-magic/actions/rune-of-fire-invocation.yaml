@@ -1,0 +1,33 @@
+# Impossible Magic p. 55. What invoking the rune of fire does. The engine runs it as the runesmith’s when the rune is
+# invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: rune-of-fire-invocation
+cost:
+  kind: free
+target:
+  kind: bearer
+effects:
+- kind: requestSave
+  defense: fortitude
+  classDc:
+    class: runesmith
+  basic: true
+  damage:
+  - damageType: fire
+    damage:
+      count:
+        of: level
+        above: 1
+        every: 2
+        plus: 1
+        minimum: 1
+      sides: 8
+  criticalFailure:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: rounds
+      amount: 1
+standalone: false
+presentation:
+  name: Rune of Fire (Invocation)
+  slug: rune-of-fire-invocation

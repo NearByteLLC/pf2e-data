@@ -1,4 +1,9 @@
-# Impossible Magic p. 94. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 94 and its errata. Declares the archetype’s spellcasting source: prepared spells of the chosen
+# tradition, keyed on the chosen attribute, trained, with 2 cantrips a day from a keepsake that holds 4. The keepsake
+# is the source’s store; no ranked spell enters it until the spellcasting feats. The player answers with the
+# tradition, and the feat trains its skill (another skill if already trained, by the overlap rule). Not declared:
+# expert in the skill for a character already trained in it; the loss of the keepsake and the day of downtime that
+# replaces it, which the host keeps.
 id: hedge-mage-dedication
 level: 2
 traits:
@@ -13,6 +18,61 @@ prerequisites:
   - kind: attribute
     attribute: wisdom
     minimum: 2
+choices:
+- name: hedgeMageTradition
+  kind: tradition
+  options:
+  - arcane
+  - divine
+  - occult
+  - primal
+- name: hedgeMageAttribute
+  kind: attribute
+  options:
+  - intelligence
+  - wisdom
+grants:
+- kind: proficiency
+  value: arcana
+  when:
+    kind: choice
+    name: hedgeMageTradition
+    is: arcane
+- kind: proficiency
+  value: religion
+  when:
+    kind: choice
+    name: hedgeMageTradition
+    is: divine
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: hedgeMageTradition
+    is: occult
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: hedgeMageTradition
+    is: primal
+spellcasting:
+  source:
+    tradition:
+      choice: hedgeMageTradition
+    type: prepared
+    keyAttribute:
+      choice: hedgeMageAttribute
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 2
+    storedCantrips:
+    - level: 2
+      count: 4
+    repertoire:
+    - level: 2
+      count: 0
 category: archetype
 presentation:
   name: Hedge Mage Dedication

@@ -1,0 +1,54 @@
+# Impossible Magic p. 74. A reaction when an enemy’s attack is about to damage a summoner within 15 feet: the eidolon
+# makes a melee Strike against the attacker, whose 30 feet more reach covers the two distances of 15 feet.
+# `dutiful-retaliation-flash` opens it, because a reaction whose first step is a Strike is offered only within the
+# eidolon’s own reach. The window opens before the damage is dealt, does not tell a Strike from a spell attack, and
+# reads only that the creature is a summoner, so an ally’s own is offered too. Not declared: that the attacker is
+# within 15 feet of the summoner.
+id: dutiful-retaliation-action
+cost:
+  kind: reaction
+traits:
+- eidolon
+- occult
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: ally
+    - kind: eventSource
+      is: enemy
+    - kind: eventDegree
+      in:
+      - success
+      - criticalSuccess
+target:
+  kind: ally
+  count: 1
+  where:
+    kind: any
+    requirements:
+    - kind: class
+      class: summoner
+    - kind: feat
+      feat: summoner-dedication
+rangeFeet: 15
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: dutiful-retaliation-flash
+    targets: []
+  - kind: strike
+    select: {}
+    mode: melee
+    reachBonusFeet: 30
+    targets:
+      kind: triggerSource
+presentation:
+  name: Dutiful Retaliation
+  slug: dutiful-retaliation-action
+  description: |-
+    [reaction] (eidolon, occult) **Trigger** An enemy within 15 feet of you hits you with a Strike and deals damage to you; **Requirements** Your eidolon is within 15 feet of you; **Effect** Your eidolon instinctively flashes with ectoplasmic energy, allowing them to strike back against an enemy who dares to harm you. Your eidolon makes a melee unarmed Strike against the triggering enemy, even if that enemy isn’t within your eidolon’s reach.

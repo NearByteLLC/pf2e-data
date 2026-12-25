@@ -1,5 +1,5 @@
-# Impossible Magic p. 181. Carried for spell lists, builds, and its stat-block text: the cast reports `conglomerate-of-
-# limbs-spell` to the host, which runs the spell.
+# Impossible Magic p. 181. Creates one Huge thrall whose Hit Points grow with the rank. Not declared: the two Strikes
+# thrall charge gives it in place of one, the grab, and the save against it.
 id: conglomerate-of-limbs-spell
 rank: 4
 focus: true
@@ -20,8 +20,13 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: conglomerate-of-limbs-spell
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - conglomerate-of-limbs-thrall
+  count: 1
 presentation:
   name: Conglomerate of Limbs
   slug: conglomerate-of-limbs-spell

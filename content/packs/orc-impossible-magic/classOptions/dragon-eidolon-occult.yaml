@@ -1,6 +1,9 @@
-# Impossible Magic p. 74. The dragon eidolon of the occult tradition: a class option holds one tradition, so each of the
-# four is its own option. Sets the summoner’s tradition to occult and trains the eidolon’s skills. The introductory
-# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text.
+# Impossible Magic p. 74. The dragon eidolon of the occult tradition: a class option holds one tradition, so each of
+# the four is its own option. Sets the summoner’s tradition to occult and trains the eidolon’s skills. The
+# introductory paragraph is left out. Grants the eidolon as the summoner’s partner, with the choices its template
+# offers, and its initial, symbiosis, and transcendence abilities, the last two from 7th and 17th level, as features
+# the eidolon carries. The 1st-level evolution feat is this option’s own feat slot, because the engine opens no slot
+# for a class feature.
 id: dragon-eidolon-occult
 grants:
 - kind: proficiency
@@ -9,10 +12,47 @@ grants:
   value: intimidation
 - kind: language
   value: draconic
+- kind: companion
+  value: dragon-occult-eidolon-partner
+  role: partner
+- kind: feature
+  value: dragon-breath-occult
+- kind: feature
+  value: draconic-frenzy
+  when:
+    kind: level
+    minimum: 7
+- kind: feature
+  value: empower-breath
+  when:
+    kind: level
+    minimum: 17
 class: summoner
 choice: eidolon
 spellcasting:
   tradition: occult
+unlocksAdvancements:
+- strength-key
+- dexterity-key
+- primary-disarm
+- primary-shove
+- primary-trip
+- primary-fatal
+- primary-forceful
+- primary-deadly
+- primary-bludgeoning
+- primary-piercing
+- primary-slashing
+- secondary-bludgeoning
+- secondary-piercing
+- secondary-slashing
+additionalFeats:
+- category: class
+  maxLevel: 1
+  level: 1
+  traits:
+  - summoner
+  - evolution
 presentation:
   name: Dragon Eidolon (Occult)
   slug: dragon-eidolon-occult

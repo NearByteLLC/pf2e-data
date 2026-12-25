@@ -1,0 +1,26 @@
+# Impossible Magic p. 19. Running Recharge with its Step; the other choice is a second action.
+id: running-recharge-step
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- magus
+requirements:
+- kind: activeEffect
+  group: spellstrike-spent
+- kind: not
+  requirement:
+    kind: feat
+    feat: spellstriker
+afterSteps:
+- kind: removeEffect
+  group: spellstrike-spent
+subordinateActions:
+  steps:
+  - kind: step
+presentation:
+  name: Running Recharge (Step)
+  slug: running-recharge-step
+  description: |-
+    Preparing in every way for your next assault, you both relocate yourself and ready your Spellstrike. You recharge your Spellstrike and either Stride up to half your Speed or Step.

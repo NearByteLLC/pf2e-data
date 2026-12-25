@@ -1,0 +1,74 @@
+# Impossible Magic p. 183. The Gargantuan thrall of the living graveyard spell: 400 Hit Points, Speed 60, and
+# bludgeoning Strikes that reach 15 feet. The Strike with spirit or void damage is the spirit fascination’s (p. 30)
+# and is withheld from other necromancers’ thralls by Thralls of Flesh and Bone. The Strike grows with its creator’s
+# level. Not declared: the thralls it leaves along its path when it Strides.
+id: living-graveyard-thrall
+level: -1
+size: gargantuan
+traits:
+- mindless
+- thrall
+- undead
+living: false
+voidHealing: true
+attributes:
+  strength: 0
+  dexterity: 0
+  constitution: 0
+  intelligence: 0
+  wisdom: 0
+  charisma: 0
+training: []
+speedFeet: 60
+maximumHitPoints: 400
+reachFeet: 15
+immunities:
+- bleed
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- poison
+- effectTrait: poison
+created: true
+strikes:
+- key: living-graveyard-thrall-strike
+  weaponCategory: unarmed
+  damage:
+    count:
+      of: level
+      above: 1
+      every: 4
+      plus: 1
+      minimum: 1
+    sides: 6
+  damageType: bludgeoning
+  reachFeet: 15
+  traits:
+  - unarmed
+- key: living-graveyard-thrall-spectral-strike
+  weaponCategory: unarmed
+  damage:
+    count:
+      of: level
+      above: 1
+      every: 4
+      plus: 1
+      minimum: 1
+    sides: 6
+  damageType: spirit
+  reachFeet: 15
+  traits:
+  - versatile:
+    - void
+  - unarmed
+grants:
+- kind: feature
+  value: thrall-nature
+- kind: feature
+  value: thrall-charge-spent-on-a-hit
+- kind: feature
+  value: thrall-charge-spent-on-a-miss
+presentation:
+  name: Living Graveyard
+  slug: living-graveyard-thrall

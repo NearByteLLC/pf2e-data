@@ -1,0 +1,60 @@
+# Impossible Magic p. 83. Not declared: extending a hold without a check. Usable only when the eidolon’s previous
+# Strike this turn hit with the attack that names it. It is the bestiary’s ability of the name, declared here because
+# this pack depends on no bestiary.
+id: eidolon-grab
+cost:
+  kind: actions
+  amount: 1
+requirements:
+- kind: previousStrike
+  minimumDegree: success
+  where:
+    kind: strikeRider
+    action: eidolon-grab
+target:
+  kind: creature
+  count: 1
+  from: previousStrike
+check:
+  context: skill
+  statistic: athletics
+  defense: fortitude
+  tag: grapple
+outcomes:
+  criticalSuccess:
+  - kind: applyCondition
+    condition: restrained
+    escapeDc:
+      dcOf: athletics
+    endsWhen: creatorMoves
+    duration:
+      kind: untilEndOfNextTurn
+  success:
+  - kind: applyCondition
+    condition: grabbed
+    escapeDc:
+      dcOf: athletics
+    endsWhen: creatorMoves
+    duration:
+      kind: untilEndOfNextTurn
+  failure:
+  - kind: removeCondition
+    condition: grabbed
+    appliedBy: actor
+  - kind: removeCondition
+    condition: restrained
+    appliedBy: actor
+  criticalFailure:
+  - kind: removeCondition
+    condition: grabbed
+    appliedBy: actor
+  - kind: removeCondition
+    condition: restrained
+    appliedBy: actor
+  - kind: reportInformation
+    topic: grapple-critical-failure
+presentation:
+  name: Grab
+  slug: eidolon-grab
+  description: |-
+    The eidolon attempts to Grapple the creature its last Strike hit, with no penalty for its earlier attacks this turn and adding nothing to that penalty.

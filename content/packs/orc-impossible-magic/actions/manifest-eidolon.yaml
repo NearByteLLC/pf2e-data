@@ -1,4 +1,7 @@
-# Impossible Magic p. 64. Carried for its text; the host applies the rule. The engine has no eidolon.
+# Impossible Magic p. 64. The eidolon is the summoner’s partner: the action calls it to an open space beside the
+# summoner with one action it alone can spend, or sends it away. The engine keeps the 100-foot tether and unmanifests
+# the eidolon when it is forced past it or the summoner is at 0 Hit Points. Not declared: the trait of the eidolon’s
+# tradition, which an action cannot take from the build.
 id: manifest-eidolon
 cost:
   kind: actions
@@ -8,6 +11,15 @@ traits:
 - manipulate
 - summoner
 - teleportation
+requirements:
+- kind: not
+  requirement:
+    kind: activeEffect
+    source: reactive-dismissal-action
+effects:
+- kind: partner
+  change: toggle
+  actions: 1
 presentation:
   name: Manifest Eidolon
   slug: manifest-eidolon

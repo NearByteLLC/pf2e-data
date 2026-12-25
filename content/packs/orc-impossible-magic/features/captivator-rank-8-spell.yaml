@@ -1,0 +1,25 @@
+# Impossible Magic p. 93. The 8th-rank spell Master Captivator Spellcasting gives at 18th level. A lower-rank spell
+# may be chosen, and is cast at the printed rank.
+id: captivator-rank-8-spell
+level: 18
+choices:
+- name: captivatorRank8Spell
+  kind: spell
+  spellList:
+    tradition: occult
+    minRank: 1
+    maxRank: 8
+    traits:
+    - illusion
+    - mental
+innateSpells:
+- choice: captivatorRank8Spell
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 8
+presentation:
+  name: Captivator Spell (8th Rank)
+  slug: captivator-rank-8-spell
+  description: |-
+    You gain one 8th-rank occult spell that has the illusion or mental trait, which you can cast as an innate occult spell.

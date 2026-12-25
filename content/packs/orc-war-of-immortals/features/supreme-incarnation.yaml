@@ -1,5 +1,5 @@
-# War of Immortals p. 17. The 10th-rank slot is the apparition source’s, and avatar joins that source. Not declared: the
-# primary apparition’s avatar form.
+# War of Immortals p. 17. The 10th-rank slot joins the apparition source, and so does avatar. Not declared: the primary
+# apparition’s avatar form, and that the slot casts only avatar or a heightened apparition spell.
 id: supreme-incarnation
 level: 19
 traits:
@@ -8,6 +8,13 @@ grants:
 - kind: spell
   value: avatar
   source: apparition-spellcasting
+spellcasting:
+  extend:
+    source: apparition-spellcasting
+    slots:
+    - level: 19
+      rank: 10
+      count: 1
 presentation:
   name: Supreme Incarnation
   slug: supreme-incarnation

@@ -1,0 +1,36 @@
+# Impossible Magic p. 71. The eidolon carries it: the holy trait and 1 spirit damage on its Strikes, and no penalty on
+# a nonlethal attack. Not declared: the damage against a creature that is not unholy but has weakness to holy, which a
+# Strike’s target is not asked for.
+id: hallowed-strikes
+level: 1
+traits:
+- summoner
+bearer: partner
+effects:
+- kind: grantStrikeTraits
+  where:
+    kind: strikeSource
+    is: unarmed
+  effectTraits:
+  - holy
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: spirit
+  where:
+    kind: all
+    requirements:
+    - kind: strikeSource
+      is: unarmed
+    - kind: targetTrait
+      any:
+      - unholy
+ruleExceptions:
+- key: nonlethal-attack-penalty
+  value: 0
+  scope:
+    kind: everything
+presentation:
+  name: Hallowed Strikes
+  slug: hallowed-strikes
+  description: |-
+    Your eidolon’s unarmed Strikes gain the holy trait and deal 1 extra spirit damage to unholy creatures and creatures with weakness to holy. Additionally, your eidolon can make nonlethal attacks with their unarmed attacks without taking the usual –2 circumstance penalty.

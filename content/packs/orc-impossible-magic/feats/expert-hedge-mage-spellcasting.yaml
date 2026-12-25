@@ -1,6 +1,6 @@
-# Impossible Magic p. 95. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the archetype’s spellcasting: its tradition or its spells follow a choice the schema gives no spellcasting
-# source.
+# Impossible Magic p. 95 and its errata; the expert spellcasting benefits are in Player Core p. 215. Raises the source
+# to expert and adds a 4th-rank slot at 12th level, a 5th-rank slot at 14th, and a 6th-rank slot at 16th. Each new
+# rank adds three spells to the keepsake, which then holds spells up to 2nd rank (the repertoire rows).
 id: expert-hedge-mage-spellcasting
 level: 12
 traits:
@@ -8,6 +8,32 @@ traits:
 prerequisites:
 - kind: feat
   feat: basic-hedge-mage-spellcasting
+spellcasting:
+  extend:
+    source: hedge-mage-dedication
+    slots:
+    - level: 12
+      rank: 4
+      count: 1
+    - level: 14
+      rank: 5
+      count: 1
+    - level: 16
+      rank: 6
+      count: 1
+    repertoire:
+    - level: 12
+      count: 3
+      maxRank: 2
+    - level: 14
+      count: 3
+      maxRank: 2
+    - level: 16
+      count: 3
+      maxRank: 2
+    proficiencyIncreases:
+    - level: 12
+      rank: expert
 category: archetype
 presentation:
   name: Expert Hedge Mage Spellcasting

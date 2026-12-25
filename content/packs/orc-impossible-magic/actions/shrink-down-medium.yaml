@@ -1,0 +1,28 @@
+# Impossible Magic p. 81. The Large or Huge eidolon becomes Medium until it dismisses the effect. Another size
+# replaces this one.
+id: shrink-down-medium
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- eidolon
+requirements:
+- kind: feat
+  feat: shrink-down
+target:
+  kind: self
+  count: 1
+duration:
+  kind: permanent
+dismissible: true
+exclusiveGroup: shrink-down
+effects:
+- kind: changeSize
+  size: medium
+  reachFeet: 5
+presentation:
+  name: Shrink Down (Medium)
+  slug: shrink-down-medium
+  description: |-
+    Your eidolon can shrink to fit into small spaces. Your eidolon reduces to a smaller size of your choosing, to a minimum of size Small. They can Dismiss this action to return to their normal size. Their reach becomes 5 feet, or 10 feet if shrinking to Large with Towering Size.

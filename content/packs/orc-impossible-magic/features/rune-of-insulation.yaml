@@ -1,12 +1,18 @@
 # Impossible Magic p. 59. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it and keeps what it does. Not declared: the
+# resistance and the damage to whoever touches the bearer, both of an energy type chosen as the rune is drawn, and the
+# invocation, which deals that type to whatever holds the wearer. The engine keeps where the rune is and how long it
+# lasts, and the host applies them. The engine reads what a rune deals from its invocation, so it offers no diacritic
+# that asks for damage.
 id: rune-of-insulation
 level: 9
 traits:
 - arcane
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': armor
 presentation:
   name: Rune of Insulation
   slug: rune-of-insulation

@@ -1,0 +1,121 @@
+# Impossible Magic p. 81. Resistance of half the level to every damage type but force, spirit, and vitality, and no
+# Strike or other attack, until the eidolon dismisses it. Not declared: an action of a fully physical form that has no
+# attack trait.
+id: phase-out-action
+cost:
+  kind: actions
+  amount: 3
+traits:
+- concentrate
+- summoner
+target:
+  kind: self
+  count: 1
+duration:
+  kind: permanent
+dismissible: true
+withholds:
+  traits:
+  - attack
+effects:
+- kind: modify
+  fact: resistance
+  key: bludgeoning
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: piercing
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: slashing
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: acid
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: mental
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: poison
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: sonic
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: void
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: bleed
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+presentation:
+  name: Phase Out
+  slug: phase-out-action
+  description: |-
+    Your eidolon phases out of reality slightly, gaining resistance to all damage (except force, spirit, and vitality) equal to half your level. They’re not incorporeal, but can’t use Strikes or actions that require a fully physical form, such as Grapple, Reposition, Shove, or Trip. Your eidolon can Dismiss this effect to return to their normal form.

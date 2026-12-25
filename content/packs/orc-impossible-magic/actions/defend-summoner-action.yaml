@@ -1,0 +1,21 @@
+# Impossible Magic p. 80. The guard, which lasts until the pair’s next turn starts; `defended-summoner` holds the
+# bonus only while it does.
+id: defend-summoner-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- eidolon
+target:
+  kind: self
+  count: 1
+duration:
+  kind: untilStartOfTurn
+effects:
+- kind: reportInformation
+  topic: defend-summoner-action
+presentation:
+  name: Defend Summoner
+  slug: defend-summoner-action
+  description: |-
+    Your eidolon blocks attacks against you. After your eidolon uses this action, you gain a +2 circumstance bonus to AC until the beginning of your next turn. This bonus applies only while you’re within your eidolon’s reach (in most cases, this means your eidolon is adjacent to you or in your space).

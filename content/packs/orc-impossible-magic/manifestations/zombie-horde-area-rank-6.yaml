@@ -1,0 +1,41 @@
+# Impossible Magic p. 184. Zombie horde cast at rank 6: a 10-foot burst of difficult terrain for 1 minute. A creature
+# that starts its turn there takes 6d4 bludgeoning damage with a basic Fortitude save against the spell DC.
+id: zombie-horde-area-rank-6
+kind: terrain
+area:
+  kind: burst
+  sizeFeet: 10
+movementCost:
+  extraFeet: 5
+zoneTriggers:
+- when:
+  - startTurn
+  respondsWith:
+  - fortitude
+  spellDc: true
+  basic: true
+  outcomes:
+    success:
+    - kind: damage
+      damage:
+        count: 6
+        sides: 4
+      damageType: bludgeoning
+    failure:
+    - kind: damage
+      damage:
+        count: 6
+        sides: 4
+      damageType: bludgeoning
+    criticalFailure:
+    - kind: damage
+      damage:
+        count: 6
+        sides: 4
+      damageType: bludgeoning
+duration:
+  kind: minutes
+  amount: 1
+presentation:
+  name: Zombie Horde (Rank 6)
+  slug: zombie-horde-rank-6

@@ -1,12 +1,16 @@
 # Impossible Magic p. 56. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it and keeps what it does. Not declared: the bonus
+# to Hardness, which no fact holds for a shield in hand, and the invocation, a bar on moving away. The engine keeps
+# where the rune is and how long it lasts, and the host applies both.
 id: rune-of-cowards-bane
 level: 1
 traits:
 - arcane
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': shield
 presentation:
   name: Rune of Cowards’ Bane
   slug: rune-of-cowards-bane

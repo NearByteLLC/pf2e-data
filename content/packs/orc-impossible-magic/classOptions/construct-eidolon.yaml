@@ -1,16 +1,68 @@
 # Impossible Magic p. 72. Sets the summoner’s tradition to arcane and trains the eidolon’s skills. The introductory
-# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text,
-# and the language the summoner learns.
+# paragraph is left out. Grants the eidolon as the summoner’s partner, with the choices its template offers, and its
+# initial, symbiosis, and transcendence abilities, the last two from 7th and 17th level, as features the eidolon
+# carries. Not declared: the language the summoner learns. The evolution feats of 1st level, of 6th or lower at 7th
+# level, and of 16th or lower at 17th are this option’s own feat slots, because the engine opens no slot for a class
+# feature.
 id: construct-eidolon
 grants:
 - kind: proficiency
   value: arcana
 - kind: proficiency
   value: crafting
+- kind: companion
+  value: construct-eidolon-partner
+  role: partner
+- kind: feature
+  value: construct-heart
+- kind: feature
+  value: reconfigured-evolution
+  when:
+    kind: level
+    minimum: 7
+- kind: feature
+  value: ultimate-reconfiguration
+  when:
+    kind: level
+    minimum: 17
 class: summoner
 choice: eidolon
 spellcasting:
   tradition: arcane
+unlocksAdvancements:
+- strength-key
+- dexterity-key
+- primary-disarm
+- primary-shove
+- primary-trip
+- primary-fatal
+- primary-forceful
+- primary-deadly
+- primary-bludgeoning
+- primary-piercing
+- primary-slashing
+- secondary-bludgeoning
+- secondary-piercing
+- secondary-slashing
+additionalFeats:
+- category: class
+  maxLevel: 1
+  level: 1
+  traits:
+  - summoner
+  - evolution
+- category: class
+  maxLevel: 6
+  level: 7
+  traits:
+  - summoner
+  - evolution
+- category: class
+  maxLevel: 16
+  level: 17
+  traits:
+  - summoner
+  - evolution
 presentation:
   name: Construct Eidolon
   slug: construct-eidolon

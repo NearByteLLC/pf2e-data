@@ -1,5 +1,5 @@
-# Impossible Magic p. 180. Carried for spell lists, builds, and its stat-block text: the cast reports `bloody-tendrils-
-# spell` to the host, which runs the spell.
+# Impossible Magic p. 180. Creates up to three bloody tendrils, one more for each three ranks above 3rd. Not declared:
+# the damage to an enemy that ends its turn within reach of a tendril.
 id: bloody-tendrils-spell
 rank: 3
 focus: true
@@ -20,8 +20,19 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: bloody-tendrils-spell
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - bloody-tendril
+  count:
+    of: castRank
+    above: 3
+    every: 3
+    plus: 3
+    minimum: 3
+  fewer: true
 presentation:
   name: Bloody Tendrils
   slug: bloody-tendrils-spell

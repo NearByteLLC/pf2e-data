@@ -1,7 +1,7 @@
-# generated
-# Impossible Magic p. 236. A spellheart, level 8; the spells it casts declared as activations.
-# Not declared: the casting of aqueous orb or feet to fins at rank 2, below the rank of the spell.
-# Not declared: the other effects its text describes, which are carried as text.
+# Impossible Magic p. 236. A spellheart, level 8; the spells it casts declared as activations. The daily one is
+# printed as 2nd rank, a slip the errata does not mention: aqueous orb and feet to fins are both 3rd rank (Player Core
+# pp. 315, 331), so no rank is declared and each is cast at its own. Not declared: the other effects its text
+# describes, which are carried as text.
 id: greater-perfect-droplet
 category: gear
 level: 8
@@ -23,7 +23,17 @@ activations:
     spells:
     - spout
     dc: 24
-undeclaredActivations: 1
+- cost:
+    kind: actions
+    amount: 2
+  casts:
+    spells:
+    - aqueous-orb
+    - feet-to-fins
+    dc: 24
+  frequency:
+    period: day
+    count: 1
 presentation:
   name: Greater Perfect Droplet
   slug: greater-perfect-droplet

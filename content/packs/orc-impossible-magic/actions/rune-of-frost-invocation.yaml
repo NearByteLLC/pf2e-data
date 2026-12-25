@@ -1,0 +1,27 @@
+# Impossible Magic p. 55. What invoking the rune of frost does. The engine runs it as the runesmith’s when the rune is
+# invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: rune-of-frost-invocation
+cost:
+  kind: free
+target:
+  kind: bearer
+effects:
+- kind: requestSave
+  defense: fortitude
+  classDc:
+    class: runesmith
+  basic: true
+  damage:
+  - damageType: cold
+    damage:
+      count:
+        of: level
+        above: 1
+        every: 2
+        plus: 1
+        minimum: 1
+      sides: 4
+standalone: false
+presentation:
+  name: Rune of Frost (Invocation)
+  slug: rune-of-frost-invocation

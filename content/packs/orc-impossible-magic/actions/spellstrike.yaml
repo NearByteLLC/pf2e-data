@@ -1,11 +1,47 @@
-# Impossible Magic p. 11. Carried for its text: the engine has no activity that casts a spell through a Strike and reads
-# one roll for both, so the host runs the Strike, the spell, and the recharge.
+# Impossible Magic p. 11. A Strike that delivers a spell of 1 or 2 actions which needs a spell attack roll or a saving
+# throw: the Strike’s degree is the spell’s, a save is rolled whatever the degree except that a critical failure
+# disrupts the spell, the spell affects only the Strike’s target, and the damage of both meets resistances and
+# weaknesses once. The Strike and the spell count as two attacks once both are done. Its use leaves the group
+# `spellstrike-spent` (a feature), which bars it until something recharges it. The ranged Strike the starlit span and
+# the volatile spark allow is `ranged-spellstrike`. Not declared: a Strike against a creature on the magus’s own side.
 id: spellstrike
 cost:
   kind: actions
   amount: 2
 traits:
 - magus
+target:
+  kind: enemy
+  count: 1
+requirements:
+- kind: not
+  requirement:
+    kind: activeEffect
+    group: spellstrike-spent
+subordinateActions:
+  increment: deferred
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    effectTraits:
+    - arcane
+  - kind: castSpell
+    withStrike: 1
+    actions:
+      atLeast: 1
+      atMost: 2
+    eligibility:
+      kind: any
+      requirements:
+      - kind: spellDefense
+        is: attack
+      - kind: spellDefense
+        is: save
+    disruptedOn:
+    - criticalFailure
 presentation:
   name: Spellstrike
   slug: spellstrike

@@ -1,0 +1,30 @@
+# Impossible Magic p. 29. The puppeteer’s additional thrall within the range of create thrall, once a round, on the
+# turn of a cast of it. It gets no command, because the spell commands only the one thrall made in place of two.
+id: thrall-proliferation
+cost:
+  kind: free
+traits:
+- necromancer
+requirements:
+- kind: activeEffect
+  source: create-thrall-cast
+frequency:
+  period: round
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - medium-thrall
+  - small-thrall
+  count: 1
+presentation:
+  name: Thrall Proliferation
+  slug: thrall-proliferation
+  description: |-
+    Once per round when you cast *create thrall*, you can create one additional thrall in range.

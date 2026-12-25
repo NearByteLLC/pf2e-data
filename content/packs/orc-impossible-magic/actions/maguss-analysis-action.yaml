@@ -1,0 +1,35 @@
+# Impossible Magic p. 17. Recall Knowledge about a creature, then the recharge, whatever the check’s result; one use
+# against each creature a day. Not declared: the bonus against a creature hit with a Strike this turn.
+id: maguss-analysis-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- magus
+frequency:
+  period: day
+  scope: target
+target:
+  kind: creature
+  count: 1
+requirements:
+- kind: not
+  requirement:
+    kind: feat
+    feat: spellstriker
+afterSteps:
+- kind: removeEffect
+  group: spellstrike-spent
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      packId: orc-player-core
+      id: recall-knowledge
+    targets:
+    - kind: chosen
+presentation:
+  name: Magus’s Analysis
+  slug: maguss-analysis-action
+  description: |-
+    You make an assessment informed by your knowledge of how a creature fights. Attempt a check to Recall Knowledge about a creature, then recharge your Spellstrike. You gain a +1 circumstance bonus to your check if you previously hit the creature with a Strike this turn. The subject of your check is temporarily immune to Magus’s Analysis for 1 day.

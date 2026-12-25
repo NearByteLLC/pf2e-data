@@ -1,0 +1,65 @@
+# Impossible Magic p. 19. A Spellstrike with a Feint against the same target immediately before its Strike. The Feint
+# is the basic one, with the arcane and visual traits. The rest is as the Spellstrike action declares it.
+id: distracting-spellstrike-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- magus
+requirements:
+- kind: freeHands
+  minimum: 1
+- kind: not
+  requirement:
+    kind: activeEffect
+    group: spellstrike-spent
+afterSteps:
+- kind: removeEffect
+  source: distracting-spellstrike-underway#lasting#0
+subordinateActions:
+  increment: deferred
+  steps:
+  - kind: activity
+    action:
+      id: distracting-spellstrike-underway
+  - kind: activity
+    action:
+      packId: orc-player-core
+      id: feint
+    targets:
+    - kind: chosen
+    traits:
+      add:
+      - arcane
+      - visual
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: sameAsStep
+      step: 2
+    effectTraits:
+    - arcane
+  - kind: castSpell
+    withStrike: 3
+    actions:
+      atLeast: 1
+      atMost: 2
+    eligibility:
+      kind: any
+      requirements:
+      - kind: spellDefense
+        is: attack
+      - kind: spellDefense
+        is: save
+    disruptedOn:
+    - criticalFailure
+presentation:
+  name: Distracting Spellstrike
+  slug: distracting-spellstrike-action
+  description: |-
+    **Requirements** You have a hand free, and your Spellstrike is charged.
+
+    You weave distracting magic with one hand to enhance the efficacy of your Spellstrike. Make a Spellstrike and Feint against the target of your Strike. Execute your Feint immediately before making the Strike, but after choosing your target. The Feint gains the arcane and visual traits, and it always has the basic effects of a Feint, rather than applying any adjustments or alternate effects from other feats or abilities.
+
+    If you’re in the Arcane Cascade stance, you gain a status bonus to your Deception check equal to your extra damage from Arcane Cascade (typically 1, increasing to 2 if you have weapon specialization and 3 if you have greater weapon specialization).

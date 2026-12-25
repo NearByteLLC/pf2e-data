@@ -1,0 +1,53 @@
+# Impossible Magic p. 37. Resolves the save of March of the Dead for one enemy that is adjacent to three or more of
+# the necromancer’s thralls once they have moved. The book makes every such enemy save and asks for no action; use
+# this once for each.
+id: march-of-the-dead-press
+cost:
+  kind: free
+traits:
+- necromancer
+- occult
+requirements:
+- kind: activeEffect
+  source: march-of-the-dead-underway
+- kind: dependentWithin
+  targetWithinFeet: 5
+  minimum: 3
+  where:
+    kind: trait
+    trait: thrall
+target:
+  kind: enemy
+  count: 1
+rangeFeet: 500
+effects:
+- kind: requestSave
+  defense: fortitude
+  spellDc: true
+  failure:
+  - kind: applyCondition
+    condition: encumbered
+    duration:
+      kind: untilStartOfTurn
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+    duration:
+      kind: untilStartOfTurn
+  criticalFailure:
+  - kind: applyCondition
+    condition: encumbered
+    duration:
+      kind: untilStartOfTurn
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+    duration:
+      kind: untilStartOfTurn
+presentation:
+  name: March of the Dead (Press)
+  slug: march-of-the-dead-press
+  description: |-
+    **Frequency** once per day
+
+    You compel your horde of thralls, overwhelming your enemies. You command any number of thralls within 60 feet to Stride. After all their movement is complete, any enemy adjacent to three or more thralls must succeed at a Fortitude saving throw against your spell DC or become encumbered and slowed 1 until the start of your next turn.

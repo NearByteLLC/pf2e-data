@@ -1,6 +1,7 @@
-# Impossible Magic p. 93. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the archetype’s spellcasting: its tradition or its spells follow a choice the schema gives no spellcasting
-# source.
+# Impossible Magic p. 93. One 7th-rank occult spell that has the illusion or the mental trait, cast once a day as an
+# innate spell. The spells of the two later levels are features it grants at those levels. A lower-rank spell may be
+# chosen, and is cast at the printed rank. Not declared: master in the statistics of its innate spells, whose
+# proficiency the engine keeps at trained.
 id: master-captivator-spellcasting
 level: 16
 traits:
@@ -8,6 +9,33 @@ traits:
 prerequisites:
 - kind: feat
   feat: expert-captivator-spellcasting
+choices:
+- name: captivatorRank7Spell
+  kind: spell
+  spellList:
+    tradition: occult
+    minRank: 1
+    maxRank: 7
+    traits:
+    - illusion
+    - mental
+innateSpells:
+- choice: captivatorRank7Spell
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 7
+grants:
+- kind: feature
+  value: captivator-rank-8-spell
+  when:
+    kind: level
+    minimum: 18
+- kind: feature
+  value: captivator-rank-9-spell
+  when:
+    kind: level
+    minimum: 20
 category: archetype
 presentation:
   name: Master Captivator Spellcasting

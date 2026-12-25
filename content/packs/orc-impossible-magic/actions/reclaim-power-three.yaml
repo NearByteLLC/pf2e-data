@@ -1,0 +1,82 @@
+# Impossible Magic p. 36. Destroys three of the necromancer’s thralls within 60 feet for as many Hit Points as its
+# level for each, and lowers one condition of its choice by 1. The three actions share one use every 10 minutes: each
+# leaves an effect that lasts that long and withholds all three.
+id: reclaim-power-three
+cost:
+  kind: actions
+  amount: 1
+traits:
+- healing
+- necromancer
+- occult
+requirements:
+- kind: not
+  requirement:
+    kind: activeEffect
+    source: reclaim-power-one
+- kind: not
+  requirement:
+    kind: activeEffect
+    source: reclaim-power-two
+- kind: not
+  requirement:
+    kind: activeEffect
+    source: reclaim-power-three
+target:
+  kind: self
+destroys:
+  count: 3
+  withinFeet: 60
+  where:
+    kind: trait
+    trait: thrall
+effects:
+- kind: heal
+  amount:
+    of: level
+    times: 3
+    minimum: 1
+- kind: choice
+  choice: reclaimPowerCondition
+  options:
+  - none
+  - id: clumsy
+    effects:
+    - kind: changeConditionValue
+      condition: clumsy
+      delta: -1
+  - id: enfeebled
+    effects:
+    - kind: changeConditionValue
+      condition: enfeebled
+      delta: -1
+  - id: frightened
+    effects:
+    - kind: changeConditionValue
+      condition: frightened
+      delta: -1
+  - id: sickened
+    effects:
+    - kind: changeConditionValue
+      condition: sickened
+      delta: -1
+  - id: stupefied
+    effects:
+    - kind: changeConditionValue
+      condition: stupefied
+      delta: -1
+- kind: lasting
+  duration:
+    kind: minutes
+    amount: 10
+  effects:
+  - kind: modify
+    fact: effectImmunity
+    key: reclaim-power-spent
+presentation:
+  name: Reclaim Power (Three Thralls)
+  slug: reclaim-power-three
+  description: |-
+    **Frequency** once per 10 minutes
+
+    You use your thralls to restore yourself. Destroy up to three of your thralls within 60 feet and regain Hit Points equal to your level per thrall destroyed. If you destroy three thralls total, you can also decrease one of your clumsy, enfeebled, frightened, sickened, or stupefied condition values by 1.

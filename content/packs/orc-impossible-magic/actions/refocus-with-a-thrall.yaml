@@ -1,0 +1,22 @@
+# Impossible Magic p. 29. Refocus for a necromancer who has a thrall when it begins: the thrall is destroyed and 2
+# Focus Points return in place of 1. The book gives no distance to the thrall; 500 feet stands for any.
+id: refocus-with-a-thrall
+cost:
+  kind: clock
+  minutes: 10
+traits:
+- concentrate
+- exploration
+destroys:
+  withinFeet: 500
+  where:
+    kind: trait
+    trait: thrall
+effects:
+- kind: restoreFocus
+  amount: 2
+presentation:
+  name: Refocus with a Thrall
+  slug: refocus-with-a-thrall
+  description: |-
+    If you have a thrall when you begin Refocusing, you can destroy it to regain 2 Focus Points when you Refocus.

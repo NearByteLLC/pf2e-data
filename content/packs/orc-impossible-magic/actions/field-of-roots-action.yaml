@@ -1,0 +1,24 @@
+# Impossible Magic p. 76. Not declared: damage of the type and amount of the eidolon’s best Strike, dealt again at the
+# end of each of the enemies’ turns while they stay in reach. The action reports itself to the host, which runs it.
+id: field-of-roots-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- eidolon
+effects:
+- kind: reportInformation
+  topic: field-of-roots-action
+presentation:
+  name: Field of Roots
+  slug: field-of-roots-action
+  description: |-
+    [two-actions] (eidolon) Your eidolon extends their roots underground to entangle and possibly damage all foes nearby. All enemies within your eidolon’s reach take damage of the same type and amount as your eidolon’s most damaging Strike, depending on their Reflex saves against your spell DC. Any ongoing effects of the save last until the enemy either Escapes (rolling against your spell DC) or leaves your eidolon’s reach. After using Field of Roots, your eidolon is immobilized until they take an Interact action to detach from the ground; this also ends any remaining effects on enemies from Field of Roots.
+
+    **Critical Success** The enemy is unaffected.
+
+    **Success** The enemy takes no damage, but takes a –10 foot circumstance penalty to its Speeds.
+
+    **Failure** The enemy takes half damage, takes a –10-foot circumstance penalty to its Speeds, and at the end of each of its turns, takes half damage again.
+
+    **Critical Failure** The enemy is immobilized, takes full damage, and at the end of each of its turns, takes full damage again.

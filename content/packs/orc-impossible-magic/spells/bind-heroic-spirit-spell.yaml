@@ -1,5 +1,6 @@
-# Impossible Magic p. 180. Carried for spell lists, builds, and its stat-block text: the cast reports `bind-heroic-
-# spirit-spell` to the host, which runs the spell.
+# Impossible Magic p. 180. Destroys a thrall within 30 feet; for 1 minute the caster has a +1 status bonus to attack
+# rolls and saving throws, or +2 from 6th rank. The feat grants the free action that creates a thrall after a critical
+# Strike.
 id: bind-heroic-spirit-spell
 rank: 3
 focus: true
@@ -15,13 +16,54 @@ traits:
 cast:
   variants:
   - actions: 2
-rangeFeet: 30
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+target:
+  kind: self
 duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: bind-heroic-spirit-spell
+- kind: modify
+  fact: attack
+  type: status
+  value:
+    of: castRank
+    steps:
+    - from: 6
+      value: 2
+    otherwise: 1
+- kind: modify
+  fact: fortitude
+  type: status
+  value:
+    of: castRank
+    steps:
+    - from: 6
+      value: 2
+    otherwise: 1
+- kind: modify
+  fact: reflex
+  type: status
+  value:
+    of: castRank
+    steps:
+    - from: 6
+      value: 2
+    otherwise: 1
+- kind: modify
+  fact: will
+  type: status
+  value:
+    of: castRank
+    steps:
+    - from: 6
+      value: 2
+    otherwise: 1
 presentation:
   name: Bind Heroic Spirit
   slug: bind-heroic-spirit-spell

@@ -1,0 +1,18 @@
+# Impossible Magic p. 184. Stands for no printed ability. Granted to every thrall template: the additional damage of
+# *thrall charge* is for the one Strike the spell commands, so it ends once the thrall has dealt it.
+id: thrall-charge-spent-on-a-hit
+level: 1
+traits:
+- necromancer
+trigger:
+  event: damageDealt
+  timing: after
+  filter:
+    kind: eventSource
+    is: self
+effects:
+- kind: removeEffect
+  source: thrall-charge#lasting#2
+presentation:
+  name: Thrall Charge Spent
+  slug: thrall-charge-spent-on-a-hit

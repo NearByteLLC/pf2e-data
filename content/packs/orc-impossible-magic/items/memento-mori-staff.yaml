@@ -1,11 +1,10 @@
 # generated
 # Impossible Magic p. 239. A staff, level 12; its spell list declared as the `staff` member.
 # Deity slot `death-deity` stands for a name the printed text gives (eng/setting-terms.yaml).
-# Not declared: that the staff is also a +2 striking astral staff (a staff with a spell list is a gear item, so it has
-# no weapon profile).
 # Not declared: the other effects its text describes, which are carried as text.
+# It is also a staff weapon (Player Core p. 277), with the runes its text prints.
 id: memento-mori-staff
-category: gear
+category: weapon
 level: 12
 price:
   gold: 2000
@@ -13,10 +12,31 @@ bulk: '1'
 usage:
   kind: held
   hands: 1
+weapon:
+  baseWeapon: staff
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+  etchedRunes:
+  - weapon-potency-2
+  - striking
+  - astral
+traits:
+- two-hand: d8
 labels:
 - uncommon
 - magical
 - staff
+- monk
 staff:
   cantrips:
   - vitality-lash

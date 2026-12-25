@@ -1,9 +1,23 @@
-# Impossible Magic p. 79. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 79. The eidolon carries it: two cantrips of its tradition as innate spells.
 id: magical-understudy
 level: 2
 traits:
 - evolution
 - summoner
+bearer: partner
+choices:
+- name: magicalUnderstudyCantrips
+  kind: spell
+  count: 2
+  spellList:
+    tradition:
+      of: partner
+    cantripOnly: true
+innateSpells:
+- choice: magicalUnderstudyCantrips
+  tradition:
+    of: partner
+  uses: atWill
 category: class
 presentation:
   name: Magical Understudy
