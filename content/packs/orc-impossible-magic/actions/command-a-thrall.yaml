@@ -1,4 +1,6 @@
-# Impossible Magic p. 31. Carried for its text; the host applies the rule. The engine has no thrall.
+# Impossible Magic p. 31. One thrall gains an action for a Crawl, an Escape, an Interact, a Stand, a Stride or a
+# Strike, to use on this turn. The book gives no range; the engine needs one, so 500 feet stands for any distance. Not
+# declared: Drop Prone, and that a thrall can take only simple Interact actions.
 id: command-a-thrall
 cost:
   kind: actions
@@ -7,6 +9,19 @@ traits:
 - concentrate
 - necromancer
 - thrall
+target:
+  kind: dependent
+  count: 1
+rangeFeet: 500
+effects:
+- kind: command
+  uses:
+  - crawl
+  - escape
+  - interact
+  - stand
+  - stride
+  - strike
 presentation:
   name: Command a Thrall
   slug: command-a-thrall

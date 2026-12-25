@@ -1,9 +1,41 @@
-# Impossible Magic p. 84. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 84. The eidolon carries it: resistance 5 to physical damage, 6 from 17th level.
 id: resilient-shell
 level: 14
 traits:
 - evolution
 - summoner
+bearer: partner
+effects:
+- kind: modify
+  fact: resistance
+  key: bludgeoning
+  mode: atLeast
+  value:
+    of: level
+    steps:
+    - from: 17
+      value: 6
+    otherwise: 5
+- kind: modify
+  fact: resistance
+  key: piercing
+  mode: atLeast
+  value:
+    of: level
+    steps:
+    - from: 17
+      value: 6
+    otherwise: 5
+- kind: modify
+  fact: resistance
+  key: slashing
+  mode: atLeast
+  value:
+    of: level
+    steps:
+    - from: 17
+      value: 6
+    otherwise: 5
 category: class
 presentation:
   name: Resilient Shell

@@ -1,0 +1,27 @@
+# Impossible Magic p. 59. What invoking the rune of gravity does. The engine runs it as the runesmith’s when the rune
+# is invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: rune-of-gravity-invocation
+cost:
+  kind: free
+target:
+  kind: creature
+  count: all
+  around: bearer
+  withinFeet: 15
+effects:
+- kind: requestSave
+  defense: fortitude
+  classDc:
+    class: runesmith
+  failure:
+  - kind: forcedMove
+    movement: pull
+    distanceFeet: 5
+  criticalFailure:
+  - kind: forcedMove
+    movement: pull
+    distanceFeet: 10
+standalone: false
+presentation:
+  name: Rune of Gravity (Invocation)
+  slug: rune-of-gravity-invocation

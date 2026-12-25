@@ -1,5 +1,4 @@
-# Impossible Magic p. 81. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared.
+# Impossible Magic p. 81. The eidolon carries it: it grants the free action.
 id: blood-frenzy
 level: 6
 traits:
@@ -9,6 +8,10 @@ traits:
 prerequisites:
 - kind: feat
   feat: bloodletting-claws
+bearer: partner
+grants:
+- kind: action
+  value: blood-frenzy-action
 category: class
 presentation:
   name: Blood Frenzy

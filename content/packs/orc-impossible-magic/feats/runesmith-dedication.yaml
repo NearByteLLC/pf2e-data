@@ -1,6 +1,6 @@
-# Impossible Magic p. 90. Trains Crafting (another skill if already trained, by the overlap rule) and grants the
-# Solitary Invocation action and the two chosen runes. Not declared: training in the runesmith class DC: a character has
-# one class DC; etching, and the limit on etched runes.
+# Impossible Magic p. 90. Trains Crafting (another skill if already trained, by the overlap rule) and, by the errata
+# of the Summer 2026 release, the runesmith class DC, and grants etching, the Solitary Invocation action and the two
+# chosen runes. It sustains one etched rune, two at 9th level and three at 17th.
 id: runesmith-dedication
 level: 2
 traits:
@@ -19,6 +19,7 @@ choices:
 - name: runesmithDedicationRunes
   kind: option
   count: 2
+  distinctAmong: runesmith-runes-known
   options:
   - rune-of-appeal
   - rune-of-bestial-might
@@ -39,6 +40,8 @@ choices:
 grants:
 - kind: proficiency
   value: crafting
+- kind: action
+  value: etch-rune
 - kind: action
   value: solitary-invocation
 - kind: feature
@@ -137,6 +140,23 @@ grants:
     kind: choice
     name: runesmithDedicationRunes
     is: rune-of-whetstones
+effects:
+- kind: modify
+  fact: inscriptionLimit
+  type: untyped
+  value:
+    of: level
+    steps:
+    - from: 9
+      value: 2
+    - from: 17
+      value: 3
+    otherwise: 1
+proficiencyIncreases:
+- level: 2
+  statistic: classDc
+  class: runesmith
+  rank: trained
 category: archetype
 presentation:
   name: Runesmith Dedication

@@ -1,5 +1,7 @@
-# Impossible Magic p. 184. Carried for spell lists, builds, and its stat-block text: the cast reports `thrall-charge` to
-# the host, which runs the spell.
+# Impossible Magic p. 184. The target thrall gains an action to Stride and an action to Strike; its next Strike deals
+# the additional damage of the spell’s rank, and that of the spell which made a skeletal lancer, a perfected thrall,
+# or the living graveyard. The engine does not hold the two actions to their order. Not declared: destroying the
+# thrall as part of the Strike for a status bonus to its damage, and the second Strike of the conglomerate of limbs.
 id: thrall-charge
 rank: 1
 cantrip: true
@@ -16,9 +18,82 @@ cast:
   variants:
   - actions: 2
 rangeFeet: 30
+target:
+  kind: dependent
+  count: 1
 effects:
-- kind: reportInformation
-  topic: thrall-charge
+- kind: command
+  uses:
+  - stride
+- kind: command
+  uses:
+  - strike
+- kind: lasting
+  duration:
+    kind: untilEndOfTurn
+  effects:
+  - kind: grantStrikeDamage
+    dice:
+      count:
+        of: castRank
+        steps:
+        - from: 2
+          value: 2
+        - from: 6
+          value: 3
+        - from: 10
+          value: 4
+        otherwise: 1
+      sides: 6
+    where:
+      kind: strikeCategory
+      is: unarmed
+  - kind: grantStrikeDamage
+    dice:
+      count:
+        of: castRank
+        steps:
+        - from: 8
+          value: 3
+        otherwise: 2
+      sides: 6
+    where:
+      kind: any
+      requirements:
+      - kind: strikeKey
+        is: medium-skeletal-lancer-strike
+      - kind: strikeKey
+        is: medium-skeletal-lancer-spectral-strike
+      - kind: strikeKey
+        is: small-skeletal-lancer-strike
+      - kind: strikeKey
+        is: small-skeletal-lancer-spectral-strike
+  - kind: grantStrikeDamage
+    dice:
+      count: 6
+      sides: 6
+    where:
+      kind: any
+      requirements:
+      - kind: strikeKey
+        is: medium-perfected-thrall-strike
+      - kind: strikeKey
+        is: medium-perfected-thrall-spectral-strike
+      - kind: strikeKey
+        is: small-perfected-thrall-strike
+      - kind: strikeKey
+        is: small-perfected-thrall-spectral-strike
+  - kind: grantStrikeDamage
+    dice:
+      count: 3
+      sides: 6
+    where:
+      kind: any
+      requirements:
+      - kind: strikeKey
+        is: living-graveyard-thrall-strike
+      - kind: strikeKey
+        is: living-graveyard-thrall-spectral-strike
 presentation:
   name: Thrall Charge
   slug: thrall-charge

@@ -1,0 +1,47 @@
+# Impossible Magic p. 55. The mental damage a bearer of the rune of perplexity takes the first time each round it uses
+# an action or casts a spell that has the concentrate trait. The rune gives it to its bearer (`inscription.features`),
+# and it is never chosen.
+id: rune-of-perplexity-turmoil
+level: 1
+traits:
+- mental
+- occult
+- runesmith
+frequency:
+  period: round
+trigger:
+  anyOf:
+  - event: activityUse
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventSource
+        is: self
+      - kind: eventActivity
+        traits:
+        - concentrate
+  - event: spellCast
+    timing: after
+    filter:
+      kind: all
+      requirements:
+      - kind: eventSource
+        is: self
+      - kind: eventSpell
+        where:
+          kind: spellTrait
+          is: concentrate
+effects:
+- kind: damage
+  damage:
+    flat:
+      of: level
+      above: 1
+      every: 2
+      plus: 2
+      minimum: 2
+  damageType: mental
+presentation:
+  name: Rune of Perplexity (Turmoil)
+  slug: rune-of-perplexity-turmoil

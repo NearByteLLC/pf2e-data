@@ -1,0 +1,29 @@
+# Impossible Magic p. 30. The flesh fascination: the space of a destroyed thrall is difficult terrain for 10 minutes.
+id: flesh-fascination-mire
+cost:
+  kind: free
+traits:
+- necromancer
+trigger:
+  event: dependentDestroyed
+  timing: after
+  filter:
+    kind: eventTrait
+    any:
+    - thrall
+target:
+  kind: creature
+  count: 1
+rangeFeet: 500
+duration:
+  kind: minutes
+  amount: 10
+effects:
+- kind: createManifestation
+  manifestation: flesh-fascination-mire-area
+  anchor: target
+presentation:
+  name: Thrall Enhancement (Flesh)
+  slug: flesh-fascination-mire
+  description: |-
+    Whenever a thrall is destroyed, you can have its space become difficult terrain for 10 minutes.

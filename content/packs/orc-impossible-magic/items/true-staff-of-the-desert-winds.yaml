@@ -2,8 +2,9 @@
 # Impossible Magic p. 240. A staff, level 20; its spell list declared as the `staff` member, each type listing the lower
 # types’ spells again.
 # Not declared: the other effects its text describes, which are carried as text.
+# It is also a staff weapon (Player Core p. 277).
 id: true-staff-of-the-desert-winds
-category: gear
+category: weapon
 level: 20
 price:
   gold: 70000
@@ -11,9 +12,26 @@ bulk: '1'
 usage:
   kind: held
   hands: 1
+weapon:
+  baseWeapon: staff
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+traits:
+- two-hand: d8
 labels:
 - magical
 - staff
+- monk
 staff:
   cantrips:
   - know-the-way

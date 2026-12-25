@@ -1,5 +1,6 @@
-# Impossible Magic p. 183. Carried for spell lists, builds, and its stat-block text: the cast reports `muscle-barrier-
-# spell` to the host, which runs the spell.
+# Impossible Magic p. 183. A thrall is destroyed and gives a creature within 15 feet of it 10 temporary Hit Points for
+# each rank and a +1 status bonus to Athletics for 1 minute. Not declared: that the creature is willing, and that the
+# spell ends with the last of the temporary Hit Points.
 id: muscle-barrier-spell
 rank: 1
 focus: true
@@ -14,13 +15,28 @@ traits:
 cast:
   variants:
   - actions: 2
-rangeFeet: 30
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+rangeFeet: 15
+target:
+  kind: creature
+  count: 1
 duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: muscle-barrier-spell
+- kind: temporaryHitPoints
+  amount:
+    of: castRank
+    times: 10
+- kind: modify
+  fact: athletics
+  type: status
+  value: 1
 presentation:
   name: Muscle Barrier
   slug: muscle-barrier-spell

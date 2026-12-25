@@ -1,17 +1,59 @@
 # Impossible Magic p. 70. Sets the summoner’s tradition to occult and trains the eidolon’s skills. The introductory
-# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text,
-# and the language the summoner learns. Plane slot `dream-realm` stands for a name the printed text gives (eng/setting-
-# terms.yaml). Language slot `otherworldly-language` stands for a name the printed text gives (eng/setting-terms.yaml).
+# paragraph is left out. Grants the eidolon as the summoner’s partner, with the choices its template offers, and its
+# initial, symbiosis, and transcendence abilities, the last two from 7th and 17th level, as features the eidolon
+# carries. Not declared: the language the summoner learns. Plane slot `dream-realm` stands for a name the printed text
+# gives (eng/setting- terms.yaml). Language slot `otherworldly-language` stands for a name the printed text gives
+# (eng/setting-terms.yaml). The 1st-level evolution feat is this option’s own feat slot, because the engine opens no
+# slot for a class feature.
 id: aberrant-eidolon
 grants:
 - kind: proficiency
   value: occultism
 - kind: proficiency
   value: athletics
+- kind: companion
+  value: aberrant-eidolon-partner
+  role: partner
+- kind: feature
+  value: surprising-anatomy
+- kind: feature
+  value: unfathomable-mind
+  when:
+    kind: level
+    minimum: 7
+- kind: feature
+  value: maddening-whispers
+  when:
+    kind: level
+    minimum: 17
 class: summoner
 choice: eidolon
 spellcasting:
   tradition: occult
+unlocksAdvancements:
+- strength-key
+- dexterity-key
+- primary-disarm
+- primary-shove
+- primary-trip
+- primary-fatal
+- primary-forceful
+- primary-deadly
+- primary-bludgeoning
+- primary-piercing
+- primary-slashing
+- secondary-bludgeoning
+- secondary-piercing
+- secondary-slashing
+- medium-size
+- small-size
+additionalFeats:
+- category: class
+  maxLevel: 1
+  level: 1
+  traits:
+  - summoner
+  - evolution
 presentation:
   name: Aberrant Eidolon
   slug: aberrant-eidolon

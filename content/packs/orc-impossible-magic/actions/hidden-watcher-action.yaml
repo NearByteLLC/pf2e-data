@@ -1,0 +1,22 @@
+# Impossible Magic p. 77. Invisibility, once an hour, on the eidolon, the summoner, or both. An innate spell counts
+# its uses by the day, so this is an action; invisibility itself only reports to the host. The action reports itself
+# to the host, which runs it.
+id: hidden-watcher-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- concentrate
+- eidolon
+- illusion
+- manipulate
+frequency:
+  period: hour
+effects:
+- kind: reportInformation
+  topic: hidden-watcher-action
+presentation:
+  name: Hidden Watcher
+  slug: hidden-watcher-action
+  description: |-
+    Your eidolon can render both of you unseen. Once per hour, they can cast *invisibility* as a divine innate spell targeting you, them, or both of you at once. If the spell targeted both of you, the spell ends for both of you if either of you uses a hostile action.

@@ -1,0 +1,24 @@
+# Impossible Magic p. 81. The eidolon becomes Small until it dismisses the effect. Another size replaces this one.
+id: shrink-down-small
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- eidolon
+target:
+  kind: self
+  count: 1
+duration:
+  kind: permanent
+dismissible: true
+exclusiveGroup: shrink-down
+effects:
+- kind: changeSize
+  size: small
+  reachFeet: 5
+presentation:
+  name: Shrink Down (Small)
+  slug: shrink-down-small
+  description: |-
+    Your eidolon can shrink to fit into small spaces. Your eidolon reduces to a smaller size of your choosing, to a minimum of size Small. They can Dismiss this action to return to their normal size. Their reach becomes 5 feet, or 10 feet if shrinking to Large with Towering Size.

@@ -1,9 +1,12 @@
-# Player Core 2 p. 9. +2 circumstance to Seek within 30 feet. Not declared: that the creature must be one you could
-# hear, and the once-per-round Point Out as a free action.
+# Player Core 2 p. 9. +2 circumstance to Seek within 30 feet. Grants the once-per-round Point Out as a free action.
+# Not declared: that the creature must be one you could hear.
 id: sharp-eared-catfolk
 prerequisites:
 - kind: ancestry
   ancestry: catfolk
+grants:
+- kind: action
+  value: sharp-eared-point-out
 effects:
 - kind: modify
   fact: check

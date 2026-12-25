@@ -1,8 +1,25 @@
-# Impossible Magic p. 39. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 39. A Refocus, or a Refocus with a Thrall, refills the focus pool.
 id: grave-focus
 level: 12
 traits:
 - necromancer
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: any
+      requirements:
+      - kind: eventActivity
+        id: refocus
+      - kind: eventActivity
+        id: refocus-with-a-thrall
+effects:
+- kind: restoreFocus
+  amount: 3
 category: class
 presentation:
   name: Grave Focus

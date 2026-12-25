@@ -1,0 +1,33 @@
+# Impossible Magic p. 70. Declared as a reaction offered when the damage is about to be dealt, the window the engine
+# opens for the creature that takes it, against an enemy within 5 feet.
+id: surprising-anatomy-action
+cost:
+  kind: reaction
+traits:
+- eidolon
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: all
+    requirements:
+    - kind: eventTarget
+      is: self
+    - kind: eventSource
+      is: enemy
+target:
+  kind: enemy
+  count: 1
+rangeFeet: 5
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: triggerSource
+presentation:
+  name: Surprising Anatomy
+  slug: surprising-anatomy-action
+  description: |-
+    [reaction] (eidolon) **Trigger** An enemy adjacent to your eidolon deals damage to your eidolon; **Effect** Your eidolon’s form shifts horribly to retaliate against the attacker. Your eidolon makes a melee unarmed Strike against the triggering enemy.

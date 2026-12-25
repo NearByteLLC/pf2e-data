@@ -1,0 +1,21 @@
+# Player Core 2 p. 111. Point Out without the auditory trait, so an ally that cannot hear or understand the
+# investigator follows it too. Not declared: that the creature is off-guard to your allies until the start of your
+# next turn, since an off-guard condition cannot name the actor’s allies as the attackers it covers, and the
+# Blind-Fight benefit that follows from it; the host applies both.
+id: empiricists-eye-point-out
+cost:
+  kind: actions
+  amount: 1
+traits:
+- manipulate
+- visual
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: pointOut
+presentation:
+  name: Point Out (Empiricist’s Eye)
+  slug: empiricists-eye-point-out
+  description: |-
+    Your Point Out actions lose the auditory trait, and you don’t need to be heard to convey the information to your allies. In addition, a creature you Point Out is off-guard to your allies until the start of your next turn.

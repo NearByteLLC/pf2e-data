@@ -1,6 +1,6 @@
 # Impossible Magic p. 55. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it, keeps what it does to its bearer, and names its
+# invocation. Not declared: the lowered fire resistance.
 id: rune-of-fire
 level: 1
 traits:
@@ -8,6 +8,11 @@ traits:
 - primal
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': creature
+  - 'on': object
+  invocation: rune-of-fire-invocation
 presentation:
   name: Rune of Fire
   slug: rune-of-fire

@@ -1,0 +1,29 @@
+# Impossible Magic p. 81. A Stride, or another of its movements, for each of the two, in the order the player chooses.
+id: tandem-movement-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- summoner
+- tandem
+subordinateActions:
+  order: either
+  steps:
+  - kind: stride
+    by: partner
+    instead:
+    - burrow
+    - climb
+    - fly
+    - swim
+  - kind: stride
+    instead:
+    - burrow
+    - climb
+    - fly
+    - swim
+presentation:
+  name: Tandem Movement
+  slug: tandem-movement-action
+  description: |-
+    You and your eidolon move together. You each use a single action to Stride. Either of you that has the corresponding movement type can Burrow, Climb, Fly, or Swim instead.

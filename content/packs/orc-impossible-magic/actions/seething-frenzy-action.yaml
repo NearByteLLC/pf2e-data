@@ -1,0 +1,47 @@
+# Impossible Magic p. 72. The bonus of boost eidolon (2 for each weapon damage die), temporary Hit Points, and –1 AC
+# for 1 minute, then 1 minute before the next. Not declared: the end of the frenzy when the eidolon unmanifests.
+id: seething-frenzy-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- eidolon
+- emotion
+- mental
+requirements:
+- kind: not
+  requirement:
+    kind: activeEffect
+    source: seething-frenzy-action
+target:
+  kind: self
+  count: 1
+duration:
+  kind: minutes
+  amount: 1
+recovery:
+  kind: minutes
+  amount: 1
+effects:
+- kind: temporaryHitPoints
+  amount:
+    of: level
+    minimum: 1
+- kind: modify
+  fact: armorClass
+  type: untyped
+  value: -1
+- kind: grantStrikeDamage
+  flat: 2
+  perWeaponDie: true
+  where:
+    kind: strikeSource
+    is: unarmed
+presentation:
+  name: Seething Frenzy
+  slug: seething-frenzy-action
+  description: |-
+    [one-action] (concentrate, eidolon, emotion, mental) Your eidolon’s fury boils over into a reckless, out-of-control frenzy. While frenzied, your eidolon is affected by *boost eidolon* and gains temporary Hit Points equal to your level, but takes a –1 penalty to AC. Your eidolon can’t voluntarily end the frenzy or start another frenzy while in the frenzy. The frenzy and the accompanying temporary Hit Points last for 1 minute or until your eidolon is no longer manifested, whichever comes first, after which they can’t start another frenzy for 1 minute. When your eidolon makes a Furious Strike while in a
+
+    Seething Frenzy, the status bonus from *boost eidolon* is 3 per damage die. The extra damage die from Furious Strike still doesn’t count toward *boost eidolon*’s bonus, as normal for weapon dice added by abilities.

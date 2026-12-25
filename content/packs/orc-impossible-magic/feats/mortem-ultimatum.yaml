@@ -1,9 +1,16 @@
-# Impossible Magic p. 41. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 41. A second 10th-rank slot.
 id: mortem-ultimatum
 level: 20
 traits:
 - necromancer
 category: class
+spellcasting:
+  extend:
+    source: necromancer
+    slots:
+    - level: 20
+      rank: 10
+      count: 1
 presentation:
   name: Mortem Ultimatum
   slug: mortem-ultimatum

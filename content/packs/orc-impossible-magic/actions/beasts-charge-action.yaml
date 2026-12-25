@@ -1,0 +1,26 @@
+# Impossible Magic p. 72. Two Strides and a melee Strike, by any path and so without the bonus; the Strike is skipped
+# when no enemy is in reach.
+id: beasts-charge-action
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: 1
+traits:
+- eidolon
+subordinateActions:
+  steps:
+  - kind: stride
+  - kind: stride
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    optional: true
+presentation:
+  name: Beast’s Charge
+  slug: beasts-charge-action
+  description: |-
+    [two-actions] (eidolon) Your eidolon rushes forward, using their momentum to increase the power of their attack. Your eidolon Strides twice and then Strikes. If the eidolon moved at least 20 feet away from their starting position and moved entirely in a straight line, they gain a +1 circumstance bonus to this attack roll.

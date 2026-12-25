@@ -1,0 +1,34 @@
+# Impossible Magic p. 72. Two Strides in one straight line and a melee Strike, with a +1 circumstance bonus to the
+# attack when the two cover at least 20 feet; the Strike is skipped when no enemy is in reach.
+id: beasts-charge-straight
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: 1
+traits:
+- eidolon
+subordinateActions:
+  steps:
+  - kind: stride
+    straightLine: true
+  - kind: stride
+    straightLine: true
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+    attackModifiers:
+    - value: 1
+      type: circumstance
+      when:
+        kind: movedThisActivity
+        minimumFeet: 20
+    optional: true
+presentation:
+  name: Beast’s Charge (Straight Line)
+  slug: beasts-charge-straight
+  description: |-
+    [two-actions] (eidolon) Your eidolon rushes forward, using their momentum to increase the power of their attack. Your eidolon Strides twice and then Strikes. If the eidolon moved at least 20 feet away from their starting position and moved entirely in a straight line, they gain a +1 circumstance bonus to this attack roll.

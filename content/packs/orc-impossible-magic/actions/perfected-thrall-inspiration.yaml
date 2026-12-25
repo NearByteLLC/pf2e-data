@@ -1,0 +1,53 @@
+# Impossible Magic p. 183. A critical hit by the perfected thrall may create up to four thralls, each adjacent to it
+# or to the target of its Strike.
+id: perfected-thrall-inspiration
+cost:
+  kind: free
+traits:
+- necromancer
+trigger:
+  event: attack
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: dependent
+    - kind: eventAttack
+      strike: true
+    - kind: eventDegree
+      in:
+      - criticalSuccess
+    - kind: eventStrike
+      where:
+        kind: any
+        requirements:
+        - kind: strikeKey
+          is: medium-perfected-thrall-strike
+        - kind: strikeKey
+          is: medium-perfected-thrall-spectral-strike
+        - kind: strikeKey
+          is: small-perfected-thrall-strike
+        - kind: strikeKey
+          is: small-perfected-thrall-spectral-strike
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - medium-thrall
+  - small-thrall
+  count: 4
+  fewer: true
+  adjacentTo:
+  - eventSource
+  - eventTarget
+presentation:
+  name: Perfected Thrall
+  slug: perfected-thrall-inspiration
+  description: |-
+    Whenever the perfected thrall critically hits a creature, you create up to 4 thralls, each of which must be adjacent to either the perfected thrall or the Strike’s target.

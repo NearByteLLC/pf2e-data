@@ -1,5 +1,5 @@
-# Impossible Magic p. 36. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared.
+# Impossible Magic p. 36. Grants one action for each number of thralls to destroy, because the number an action
+# destroys is fixed.
 id: reclaim-power
 level: 6
 traits:
@@ -7,6 +7,13 @@ traits:
 - necromancer
 - occult
 category: class
+grants:
+- kind: action
+  value: reclaim-power-one
+- kind: action
+  value: reclaim-power-two
+- kind: action
+  value: reclaim-power-three
 presentation:
   name: Reclaim Power
   slug: reclaim-power

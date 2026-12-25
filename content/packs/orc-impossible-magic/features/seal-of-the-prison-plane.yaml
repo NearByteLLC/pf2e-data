@@ -1,7 +1,9 @@
 # Impossible Magic p. 61. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it. Plane slot `prison-plane` stands for a name the printed text gives (eng/setting-
-# terms.yaml). Deity slot `destruction-deity` stands for a name the printed text gives (eng/setting-terms.yaml).
+# left out until the owner clears such names. `inscription` draws it, keeps what it does to its bearer, and names its
+# invocation. Not declared: the Fly and the Arrest a Fall it bars at a fly Speed of 0, the difficult terrain, and
+# petrification after 3 rounds in the sphere. Plane slot `prison-plane` stands for a name the printed text gives
+# (eng/setting-terms.yaml). Deity slot `destruction-deity` stands for a name the printed text gives
+# (eng/setting-terms.yaml).
 id: seal-of-the-prison-plane
 level: 17
 traits:
@@ -9,6 +11,36 @@ traits:
 - earth
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': creature
+  effects:
+  - kind: modify
+    fact: speed
+    key: land
+    type: status
+    value: -20
+  - kind: modify
+    fact: speed
+    key: burrow
+    type: status
+    value: -40
+  - kind: modify
+    fact: speed
+    key: climb
+    type: status
+    value: -40
+  - kind: modify
+    fact: speed
+    key: fly
+    type: status
+    value: -40
+  - kind: modify
+    fact: speed
+    key: swim
+    type: status
+    value: -40
+  invocation: seal-of-the-prison-plane-invocation
 presentation:
   name: 'Seal of {{slot:prisonPlane}}'
   slug: seal-of-the-prison-plane

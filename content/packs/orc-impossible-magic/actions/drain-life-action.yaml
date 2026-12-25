@@ -1,0 +1,117 @@
+# Impossible Magic p. 78. A melee Strike against a living enemy; when it deals damage the target makes a Fortitude
+# save against the summoner’s spell DC, and a critical hit moves the result one degree down. Not declared: the
+# temporary Hit Points of a failed save, which a save’s program cannot give its maker.
+id: drain-life-action
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: 1
+traits:
+- divine
+- eidolon
+- void
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: chosen
+      where:
+        kind: living
+    outcomesRequire: damageDealt
+    outcomes:
+      success:
+      - kind: requestSave
+        defense: fortitude
+        spellDc: true
+        success:
+        - kind: damage
+          damageType: void
+          damage:
+            flat:
+              of: level
+              every: 2
+              minimum: 1
+        failure:
+        - kind: damage
+          damageType: void
+          damage:
+            flat:
+              of: level
+              every: 2
+              minimum: 1
+        - kind: applyCondition
+          condition: drained
+          value: 1
+        criticalFailure:
+        - kind: damage
+          damageType: void
+          damage:
+            flat:
+              of: level
+              every: 2
+              minimum: 1
+        - kind: applyCondition
+          condition: drained
+          value: 2
+      criticalSuccess:
+      - kind: requestSave
+        defense: fortitude
+        spellDc: true
+        criticalSuccess:
+        - kind: damage
+          damageType: void
+          damage:
+            flat:
+              of: level
+              every: 2
+              minimum: 1
+        success:
+        - kind: damage
+          damageType: void
+          damage:
+            flat:
+              of: level
+              every: 2
+              minimum: 1
+        - kind: applyCondition
+          condition: drained
+          value: 1
+        failure:
+        - kind: damage
+          damageType: void
+          damage:
+            flat:
+              of: level
+              every: 2
+              minimum: 1
+        - kind: applyCondition
+          condition: drained
+          value: 2
+        criticalFailure:
+        - kind: damage
+          damageType: void
+          damage:
+            flat:
+              of: level
+              every: 2
+              minimum: 1
+        - kind: applyCondition
+          condition: drained
+          value: 2
+presentation:
+  name: Drain Life
+  slug: drain-life-action
+  description: |-
+    [two-actions] (divine, eidolon, void) Your eidolon attacks a living creature and drains some of the creature’s life force to feed your shared link. Your eidolon Strikes a living enemy. If the Strike hits and deals damage, the target must attempt a Fortitude save against your spell DC, with the following effects. On a critical hit, the enemy uses the result one degree worse than it rolled.
+
+    **Critical Success** No effect.
+
+    **Success** Your eidolon drains a small amount of life force. The enemy takes additional void damage equal to half your level.
+
+    **Failure** Your eidolon drains enough life force to satisfy itself. The enemy takes additional void damage equal to half your level and is drained 1. Your eidolon gains temporary Hit Points equal to the enemy’s level, which last for 1 minute.
+
+    **Critical Failure** Your eidolon drains an incredible amount of life force and is thoroughly glutted with energy. As failure, but the enemy is drained 2 and the temporary Hit Points are equal to double the enemy’s level.

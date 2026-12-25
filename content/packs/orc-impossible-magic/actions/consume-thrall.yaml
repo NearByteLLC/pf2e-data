@@ -1,4 +1,5 @@
-# Impossible Magic p. 29. Carried for its text; the host applies the rule.
+# Impossible Magic p. 29. Once a day with no Focus Points, destroys a thrall within 30 feet and restores 1 Focus
+# Point, which pays only for a grave spell: every focus spell with the necromancer trait is one.
 id: consume-thrall
 cost:
   kind: free
@@ -8,6 +9,18 @@ traits:
 - occult
 frequency:
   period: day
+requirements:
+- kind: focusPoints
+  atMost: 0
+destroys:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+effects:
+- kind: restoreFocus
+  amount: 1
+  spellTrait: necromancer
 presentation:
   name: Consume Thrall
   slug: consume-thrall

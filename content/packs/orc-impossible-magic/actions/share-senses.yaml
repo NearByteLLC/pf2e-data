@@ -1,4 +1,6 @@
-# Impossible Magic p. 65. Carried for its text; the host applies the rule.
+# Impossible Magic p. 65. An effect of 1 minute that its user can Dismiss: the host moves the view to the other body,
+# and the engine still judges what each perceives from its own (ADR 0562). It does not end by itself when the eidolon
+# unmanifests. Not declared: the trait of the eidolon’s tradition, which an action cannot take from the build.
 id: share-senses
 cost:
   kind: actions
@@ -7,6 +9,19 @@ traits:
 - concentrate
 - scrying
 - summoner
+requirements:
+- kind: dependentWithin
+  withinFeet: 100
+  where:
+    kind: trait
+    trait: eidolon
+duration:
+  kind: minutes
+  amount: 1
+dismissible: true
+effects:
+- kind: reportInformation
+  topic: share-senses
 presentation:
   name: Share Senses
   slug: share-senses

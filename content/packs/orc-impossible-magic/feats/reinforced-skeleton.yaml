@@ -1,4 +1,6 @@
-# Impossible Magic p. 39. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 39. Resistance equal to half the necromancer’s level to two damage types it chooses, and a
+# +5-foot status bonus to its Speeds. The feature it grants raises the bonus for 1 round when the necromancer destroys
+# a thrall.
 id: reinforced-skeleton
 level: 12
 traits:
@@ -7,6 +9,87 @@ prerequisites:
 - kind: classOption
   classOption: bone-fascination
 category: class
+choices:
+- name: reinforcedSkeletonEnergy
+  kind: option
+  options:
+  - cold
+  - electricity
+  - fire
+- name: reinforcedSkeletonPhysical
+  kind: option
+  options:
+  - piercing
+  - slashing
+grants:
+- kind: feature
+  value: reinforced-skeleton-surge
+effects:
+- kind: modify
+  fact: resistance
+  key: cold
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: reinforcedSkeletonEnergy
+    is: cold
+- kind: modify
+  fact: resistance
+  key: electricity
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: reinforcedSkeletonEnergy
+    is: electricity
+- kind: modify
+  fact: resistance
+  key: fire
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: reinforcedSkeletonEnergy
+    is: fire
+- kind: modify
+  fact: resistance
+  key: piercing
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: reinforcedSkeletonPhysical
+    is: piercing
+- kind: modify
+  fact: resistance
+  key: slashing
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
+  when:
+    kind: choice
+    name: reinforcedSkeletonPhysical
+    is: slashing
+- kind: modify
+  fact: speed
+  key: all
+  type: status
+  value: 5
 presentation:
   name: Reinforced Skeleton
   slug: reinforced-skeleton

@@ -1,0 +1,57 @@
+# Impossible Magic p. 39. When the necromancer destroys a thrall, a creature adjacent to it takes 1 persistent bleed
+# damage, or 1 more if it is bleeding already, which happens to a creature once a round at most.
+id: sanguine-mastery-bleed
+cost:
+  kind: free
+traits:
+- necromancer
+trigger:
+  event: dependentDestroyed
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventTrait
+      any:
+      - thrall
+target:
+  kind: creature
+  count: 1
+  around: eventTarget
+  withinFeet: 5
+effects:
+- kind: when
+  when:
+    kind: all
+    requirements:
+    - kind: persistentDamage
+      type: bleed
+    - kind: not
+      requirement:
+        kind: activeEffect
+        source: sanguine-mastery-bleed
+  effects:
+  - kind: persistentDamage
+    damage:
+      flat: 1
+    damageType: bleed
+    increases: true
+  - kind: lasting
+    duration:
+      kind: untilStartOfTurn
+    effects:
+    - kind: modify
+      fact: effectImmunity
+      key: sanguine-mastery-increased
+  otherwise:
+  - kind: persistentDamage
+    damage:
+      flat: 1
+    damageType: bleed
+presentation:
+  name: Sanguine Mastery
+  slug: sanguine-mastery-bleed
+  description: |-
+    Whenever you destroy a thrall, a creature adjacent to the thrall takes 1 persistent bleed damage. If that creature is already taking bleed damage, instead increase its bleed damage by 1. A creature can have its bleed damage increased in this way only once per round.

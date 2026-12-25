@@ -1,8 +1,23 @@
-# Player Core p. 204. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 204. Refocusing restores every Focus Point of the pool (the amount is the largest pool, 3, and a
+# restore stops at the pool’s maximum), declared by a trigger on the Refocus activity. Not declared: that the bonded
+# item must be in your possession, since nothing records which item is bonded.
 id: bonded-focus
 level: 14
 traits:
 - wizard
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: refocus
+effects:
+- kind: restoreFocus
+  amount: 3
 category: class
 presentation:
   name: Bonded Focus

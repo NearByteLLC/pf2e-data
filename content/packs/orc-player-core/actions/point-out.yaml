@@ -1,5 +1,6 @@
-# Player Core p. 419. Carried for its text and display only: the engine has no Point Out and no operation that changes
-# one creature's awareness of another, so the host resolves it and offers it from this text.
+# Player Core p. 419. The target must be undetected by an ally and not by the actor. An ally that sees the actor and
+# could detect the creature then has it hidden; one that is deafened or shares no language with the actor needs the
+# Perception check. Not declared: where an ally that fails the check believes the creature is.
 id: point-out
 cost:
   kind: actions
@@ -8,7 +9,11 @@ traits:
 - auditory
 - manipulate
 - visual
-displayOnly: true
+target:
+  kind: creature
+  count: 1
+effects:
+- kind: pointOut
 presentation:
   name: Point Out
   slug: point-out

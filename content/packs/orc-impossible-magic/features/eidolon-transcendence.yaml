@@ -1,9 +1,18 @@
-# Impossible Magic p. 69. Carried for its text; the host applies the rule. It raises the eidolon’s statistics, which the
-# pack does not declare.
+# Impossible Magic p. 69. The eidolon carries it: one attribute modifier of the player’s choice rises by 1. The new
+# ability is a feature the eidolon’s class option grants at 17th level.
 id: eidolon-transcendence
 level: 17
 traits:
 - summoner
+bearer: partner
+choices:
+- name: eidolonTranscendenceAttribute
+  kind: attribute
+  count: 1
+changes:
+- kind: attributeModifier
+  choice: eidolonTranscendenceAttribute
+  delta: 1
 presentation:
   name: Eidolon Transcendence
   slug: eidolon-transcendence

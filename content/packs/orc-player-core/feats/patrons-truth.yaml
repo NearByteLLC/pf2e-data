@@ -1,9 +1,16 @@
-# Player Core p. 191. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 191. A second 10th-rank slot.
 id: patrons-truth
 level: 20
 traits:
 - witch
 category: class
+spellcasting:
+  extend:
+    source: witch
+    slots:
+    - level: 20
+      rank: 10
+      count: 1
 presentation:
   name: Patron’s Truth
   slug: patrons-truth

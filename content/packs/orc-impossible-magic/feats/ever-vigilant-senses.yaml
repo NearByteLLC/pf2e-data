@@ -1,9 +1,22 @@
-# Impossible Magic p. 85. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 85. The eidolon carries it. Not declared: the secret check against an illusion within 30 feet.
 id: ever-vigilant-senses
 level: 16
 traits:
 - evolution
 - summoner
+bearer: partner
+ruleExceptions:
+- key: flanking
+  value: higher-level-only
+  scope:
+    kind: everything
+effects:
+- kind: modify
+  fact: perception
+  type: circumstance
+  value: 2
+- kind: modify
+  fact: seesInvisible
 category: class
 presentation:
   name: Ever-Vigilant Senses

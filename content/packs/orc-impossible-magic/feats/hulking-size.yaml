@@ -1,9 +1,18 @@
-# Impossible Magic p. 82. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 82. The eidolon carries it: Large, with a reach of 10 feet, and the action that shrinks it to
+# Medium with `shrink-down`.
 id: hulking-size
 level: 8
 traits:
 - evolution
 - summoner
+bearer: partner
+grants:
+- kind: action
+  value: shrink-down-medium
+changes:
+- kind: size
+  size: large
+  reachFeet: 10
 category: class
 presentation:
   name: Hulking Size

@@ -1,9 +1,16 @@
-# Player Core p. 205. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 205. A second 10th-rank slot.
 id: archwizards-might
 level: 20
 traits:
 - wizard
 category: class
+spellcasting:
+  extend:
+    source: wizard
+    slots:
+    - level: 20
+      rank: 10
+      count: 1
 presentation:
   name: Archwizard’s Might
   slug: archwizards-might

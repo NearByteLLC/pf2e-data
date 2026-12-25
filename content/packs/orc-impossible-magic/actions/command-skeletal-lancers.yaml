@@ -1,0 +1,26 @@
+# Impossible Magic p. 184. Command a Thrall for a Stride, given to every skeletal lancer the necromancer has: the host
+# spends it for as many as the player wants. Not declared: the same for the Stride of *thrall charge*.
+id: command-skeletal-lancers
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- necromancer
+- thrall
+target:
+  kind: dependent
+  count: all
+  where:
+    kind: activeEffect
+    source: skeletal-lancers-spell
+  withinFeet: 500
+effects:
+- kind: command
+  uses:
+  - stride
+presentation:
+  name: Command Skeletal Lancers
+  slug: command-skeletal-lancers
+  description: |-
+    When you command a skeletal lancer to Stride, you can have any number of your skeletal lancers Stride instead of just one.

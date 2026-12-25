@@ -1,0 +1,32 @@
+# Impossible Magic p. 29. Stands for no printed ability: it records until the end of the turn that the necromancer has
+# cast *create thrall*, which the free action of its fatal method needs.
+id: create-thrall-cast
+level: 1
+traits:
+- necromancer
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventSpell
+      where:
+        kind: spellIn
+        spells:
+        - create-thrall
+effects:
+- kind: lasting
+  duration:
+    kind: untilEndOfTurn
+  effects:
+  - kind: modify
+    fact: effectImmunity
+    key: create-thrall-cast
+presentation:
+  name: Create Thrall Cast
+  slug: create-thrall-cast
+  description: |-
+    You have cast *create thrall* this turn.

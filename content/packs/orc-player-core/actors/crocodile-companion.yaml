@@ -1,11 +1,12 @@
 # Player Core p. 208. A young animal companion (small), with its mature, nimble, savage, and specialized advancements
 # (p. 211). Its level is its owner’s, and its Hit Points are its type’s plus 6 and its Constitution modifier for each
 # level. Each specialization is its own entry and the first one’s shared benefits are `specialized-nimble` or
-# `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six specializations requires one of
-# those two, and a build holds one specialization for each selection of Specialized Companion. The Support benefit is
-# carried as text: the crocodile latches on, which no rider declares. Not declared: holding its breath; and the
-# text-only benefits of the ambusher, daredevil, tracker, and wrecker. A finesse attack is declared on Dexterity, the
-# higher modifier of every type that has one.
+# `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six specializations requires one
+# of those two, and a build holds one specialization for each selection of Specialized Companion. The Support benefit
+# is declared as two riders: the crocodile latches onto the struck creature and is carried along until the end of the
+# owner’s next turn or a jaws Strike, and a creature smaller than it also takes –10 feet to its Speeds and can’t Fly.
+# Not declared: holding its breath; and the text-only benefits of the ambusher, daredevil, tracker, and wrecker. A
+# finesse attack is declared on Dexterity, the higher modifier of every type that has one.
 id: crocodile-companion
 levelFrom: owner
 minion: true
@@ -78,6 +79,38 @@ forms:
 - key: large
   battleForm: false
   size: large
+support:
+  range: reach
+  riders:
+  - kind: effects
+    when:
+      kind: relativeSize
+      relation: smaller
+      to: supporter
+    effects:
+    - kind: modify
+      fact: speed
+      key: all
+      type: circumstance
+      value: -10
+    - kind: modify
+      fact: cannotFly
+    duration:
+      kind: untilEndOfNextTurn
+    attaches:
+      releasedByStrikes:
+      - jaws
+  - kind: effects
+    when:
+      kind: relativeSize
+      relation: notSmaller
+      to: supporter
+    effects: []
+    duration:
+      kind: untilEndOfNextTurn
+    attaches:
+      releasedByStrikes:
+      - jaws
 advancement:
 - key: mature
   level: 4

@@ -1,8 +1,25 @@
-# Impossible Magic p. 78. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 78. The character’s own: the summoner’s skill, which the eidolon does not share, and
+# `dual-studies-eidolon`, which gives the eidolon its own.
 id: dual-studies
 level: 1
 traits:
 - summoner
+choices:
+- name: dualStudiesSummoner
+  kind: skill
+  applies: training
+  count: 1
+  distinctAmong: dual-studies
+proficiencyIncreases:
+- level: 7
+  choice: dualStudiesSummoner
+  rank: expert
+pairRanks:
+  keep:
+  - dualStudiesSummoner
+grants:
+- kind: feature
+  value: dual-studies-eidolon
 category: class
 presentation:
   name: Dual Studies

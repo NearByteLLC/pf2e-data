@@ -1,0 +1,30 @@
+# Impossible Magic p. 68. The eidolon’s half of `twin-juggernauts`: the eidolon carries it.
+id: twin-juggernauts-eidolon
+level: 11
+traits:
+- summoner
+bearer: partner
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventStatistic
+      in:
+      - fortitude
+    - kind: eventDegree
+      in:
+      - success
+effects:
+- kind: adjustDegree
+  steps: 1
+proficiencyIncreases:
+- level: 11
+  statistic: fortitude
+  rank: master
+presentation:
+  name: Twin Juggernauts (Eidolon)
+  slug: twin-juggernauts-eidolon
+  description: |-
+    Your eidolon’s proficiency rank for Fortitude saves increases to master. When your eidolon rolls a success on a Fortitude save, they get a critical success instead.

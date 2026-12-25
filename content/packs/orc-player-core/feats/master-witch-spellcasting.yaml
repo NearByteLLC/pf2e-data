@@ -10,46 +10,9 @@ traits:
 prerequisites:
 - kind: feat
   feat: expert-witch-spellcasting
-- kind: any
-  requirements:
-  - kind: all
-    requirements:
-    - kind: classOption
-      classOption: the-inscribed-one
-    - kind: training
-      statistic: arcana
-      rank: legendary
-  - kind: all
-    requirements:
-    - kind: any
-      requirements:
-      - kind: classOption
-        classOption: silence-in-snow
-      - kind: classOption
-        classOption: wilding-steward
-    - kind: training
-      statistic: nature
-      rank: legendary
-  - kind: all
-    requirements:
-    - kind: any
-      requirements:
-      - kind: classOption
-        classOption: spinner-of-threads
-      - kind: classOption
-        classOption: starless-shadow
-      - kind: classOption
-        classOption: the-resentment
-    - kind: training
-      statistic: occultism
-      rank: legendary
-  - kind: all
-    requirements:
-    - kind: classOption
-      classOption: faiths-flamekeeper
-    - kind: training
-      statistic: religion
-      rank: legendary
+- kind: traditionTraining
+  rank: legendary
+  source: witch-dedication
 spellcasting:
   extend:
     source: witch-dedication

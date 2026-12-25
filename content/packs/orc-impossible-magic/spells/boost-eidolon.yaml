@@ -1,5 +1,7 @@
-# Impossible Magic p. 185. Carried for spell lists, builds, and its stat-block text: the cast reports `boost-eidolon` to
-# the host, which runs the spell.
+# Impossible Magic p. 185. 2 damage for each weapon damage die on the eidolon’s unarmed Strikes for 1 round; at most
+# four dice count because no attack has more. The newer of this and `reinforce-eidolon-spell` replaces the older.
+# Seething Frenzy and Blood Frenzy already give the eidolon this spell, so the two do not add up. Not declared: the
+# bonus’s type, status: damage for each die has none.
 id: boost-eidolon
 rank: 1
 cantrip: true
@@ -18,12 +20,36 @@ cast:
   variants:
   - actions: 1
 rangeFeet: 100
+target:
+  kind: dependent
+  count: 1
 duration:
   kind: rounds
   amount: 1
 effects:
-- kind: reportInformation
-  topic: boost-eidolon
+- kind: when
+  when:
+    kind: trait
+    trait: eidolon
+  effects:
+  - kind: removeEffect
+    source: reinforce-eidolon-spell
+  - kind: grantStrikeDamage
+    flat: 2
+    perWeaponDie: true
+    where:
+      kind: all
+      requirements:
+      - kind: strikeSource
+        is: unarmed
+      - kind: not
+        requirement:
+          kind: any
+          requirements:
+          - kind: activeEffect
+            source: blood-frenzy-action
+          - kind: activeEffect
+            source: seething-frenzy-action
 presentation:
   name: Boost Eidolon
   slug: boost-eidolon

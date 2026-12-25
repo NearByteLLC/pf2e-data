@@ -1,6 +1,8 @@
-# Impossible Magic p. 64. The eidolon is the class option chosen for eidolon: it sets the tradition and trains its
-# skills. Grants Manifest Eidolon, Act Together, and Share Senses. Not declared: the eidolon itself, its statistics, its
-# Strikes, the Hit Points and the actions it shares; the host keeps them.
+# Impossible Magic p. 64. The eidolon is the class option chosen for eidolon: it grants the creature, sets the
+# tradition, and trains its skills. Grants Manifest Eidolon, Act Together, and Share Senses. The eidolon is the
+# summoner’s partner: the engine shares the level, Hit Points, skill ranks, actions, and multiple attack penalty, and
+# lends the runes and item bonuses of the summoner’s items. Not declared: the sigil and the telepathy between the two,
+# which are the host’s.
 id: eidolon
 level: 1
 traits:
@@ -12,6 +14,10 @@ grants:
   value: act-together
 - kind: action
   value: share-senses
+- kind: feature
+  value: eidolon-link
+- kind: feature
+  value: eidolon-saving-throws
 presentation:
   name: Eidolon
   slug: eidolon

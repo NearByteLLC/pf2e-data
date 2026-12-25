@@ -1,0 +1,50 @@
+# Impossible Magic p. 180. While *bind heroic spirit* lasts, or always with Final Union, a critical hit with the
+# necromancer’s Strike may create a thrall in a space adjacent to the target.
+id: heroic-inspiration
+cost:
+  kind: free
+traits:
+- necromancer
+trigger:
+  event: attack
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventAttack
+      strike: true
+    - kind: eventDegree
+      in:
+      - criticalSuccess
+requirements:
+- kind: any
+  requirements:
+  - kind: activeEffect
+    source: bind-heroic-spirit-spell
+  - kind: feat
+    feat: final-union
+target:
+  kind: creature
+  count: 1
+rangeFeet: 500
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - medium-thrall
+  - small-thrall
+  count: 1
+  adjacentTo:
+  - eventTarget
+presentation:
+  name: Heroic Inspiration
+  slug: heroic-inspiration
+  description: |-
+    Whenever you critically hit a creature with a Strike, you can create a thrall in a space adjacent to the target of the Strike.

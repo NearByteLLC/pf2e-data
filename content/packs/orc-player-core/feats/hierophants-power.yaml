@@ -1,9 +1,16 @@
-# Player Core p. 135. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 135. A second 10th-rank slot.
 id: hierophants-power
 level: 20
 traits:
 - druid
 category: class
+spellcasting:
+  extend:
+    source: druid
+    slots:
+    - level: 20
+      rank: 10
+      count: 1
 presentation:
   name: Hierophant’s Power
   slug: hierophants-power

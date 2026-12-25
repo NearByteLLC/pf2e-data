@@ -1,4 +1,5 @@
-# Impossible Magic p. 84. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 84. The eidolon carries it: Huge, with a reach of 15 feet, and the action that shrinks it to
+# Large with `shrink-down`.
 id: towering-size
 level: 12
 traits:
@@ -7,6 +8,14 @@ traits:
 prerequisites:
 - kind: feat
   feat: hulking-size
+bearer: partner
+grants:
+- kind: action
+  value: shrink-down-large
+changes:
+- kind: size
+  size: huge
+  reachFeet: 15
 category: class
 presentation:
   name: Towering Size

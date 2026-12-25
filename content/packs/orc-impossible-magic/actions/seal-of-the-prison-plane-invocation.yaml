@@ -1,0 +1,97 @@
+# Impossible Magic p. 61. What invoking the seal of the prison plane does. The engine runs it as the runesmith’s when
+# the rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone. The Escape DC of
+# the sphere is the runesmith’s class DC; the book names none. The bearer is then immune for 24 hours: the effect of
+# this action marks it, and a marked creature still rolls its save, whose result does nothing.
+id: seal-of-the-prison-plane-invocation
+cost:
+  kind: free
+traits:
+- incapacitation
+target:
+  kind: bearer
+effects:
+- kind: requestSave
+  defense: fortitude
+  classDc:
+    class: runesmith
+  success:
+  - kind: when
+    when:
+      kind: not
+      requirement:
+        kind: activeEffect
+        source: seal-of-the-prison-plane-invocation
+    effects:
+    - kind: applyCondition
+      condition: slowed
+      value: 1
+      duration:
+        kind: rounds
+        amount: 1
+  failure:
+  - kind: when
+    when:
+      kind: not
+      requirement:
+        kind: activeEffect
+        source: seal-of-the-prison-plane-invocation
+    effects:
+    - kind: applyCondition
+      condition: slowed
+      value: 2
+      duration:
+        kind: rounds
+        amount: 1
+  criticalFailure:
+  - kind: when
+    when:
+      kind: not
+      requirement:
+        kind: activeEffect
+        source: seal-of-the-prison-plane-invocation
+    effects:
+    - kind: applyCondition
+      condition: restrained
+      escapeDc:
+        sum:
+        - 10
+        - level
+        - of:
+            attribute: intelligence
+        - of: level
+          steps:
+          - from: 19
+            value: 8
+          otherwise: 6
+    - kind: applyCondition
+      condition: blinded
+      endsWhen:
+        conditionEnds: restrained
+    - kind: applyCondition
+      condition: slowed
+      value: 2
+      endsWhen:
+        conditionEnds: restrained
+- kind: when
+  when:
+    kind: not
+    requirement:
+      kind: activeEffect
+      source: seal-of-the-prison-plane-invocation
+  effects:
+  - kind: lasting
+    duration:
+      kind: hours
+      amount: 24
+    effects:
+    - kind: modify
+      fact: damage
+      type: untyped
+      value: 0
+standalone: false
+presentation:
+  name: Seal of {{slot:prisonPlane}} (Invocation)
+  slug: seal-of-the-prison-plane-invocation
+  slots:
+    prisonPlane:
+      id: prison-plane

@@ -1,11 +1,11 @@
 # Player Core p. 207. A young animal companion (small), with its mature, nimble, savage, and specialized advancements
 # (p. 211). Its level is its owner’s, and its Hit Points are its type’s plus 6 and its Constitution modifier for each
 # level. Each specialization is its own entry and the first one’s shared benefits are `specialized-nimble` or
-# `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six specializations requires one of
-# those two, and a build holds one specialization for each selection of Specialized Companion. The Support benefit is
-# declared: the struck creature cannot Step until it leaves its square. Not declared: the exception for a creature that
-# can Step through difficult terrain; the text-only benefits of the ambusher, daredevil, tracker, and wrecker. A finesse
-# attack is declared on Dexterity, the higher modifier of every type that has one.
+# `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six specializations requires one
+# of those two, and a build holds one specialization for each selection of Specialized Companion. The Support benefit
+# is declared: the struck creature cannot Step until it leaves its square, unless it can Step through difficult
+# terrain. Not declared: the text-only benefits of the ambusher, daredevil, tracker, and wrecker. A finesse attack is
+# declared on Dexterity, the higher modifier of every type that has one.
 id: badger-companion
 levelFrom: owner
 minion: true
@@ -352,7 +352,7 @@ support:
   - kind: effects
     effects:
     - kind: modify
-      fact: cannotStep
+      fact: stepNeedsFooting
     duration:
       kind: encounter
     endsWhen: bearerMoves

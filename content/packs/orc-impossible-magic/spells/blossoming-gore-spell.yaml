@@ -1,5 +1,6 @@
-# Impossible Magic p. 180. Carried for spell lists, builds, and its stat-block text: the cast reports `blossoming-gore-
-# spell` to the host, which runs the spell.
+# Impossible Magic p. 180. A 20-foot burst centered on a corner of a thrall’s space, which is destroyed, for 1 minute.
+# Each rank places an area of its own, because an area’s effects do not read the rank of the casting. Not declared:
+# the thralls that grow beside the field.
 id: blossoming-gore-spell
 rank: 5
 focus: true
@@ -15,16 +16,57 @@ traits:
 cast:
   variants:
   - actions: 2
-rangeFeet: 60
+origin:
+  withinFeet: 60
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+rangeFeet: 5
 duration:
   kind: minutes
   amount: 1
-defense:
-  kind: fortitude
-  basic: false
 effects:
-- kind: reportInformation
-  topic: blossoming-gore-spell
+- kind: createManifestation
+  manifestation: blossoming-gore-area-rank-5
+  anchor: caller
+  rangeFeet: 5
+heightening:
+- rank: 6
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: blossoming-gore-area-rank-6
+    anchor: caller
+    rangeFeet: 5
+- rank: 7
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: blossoming-gore-area-rank-7
+    anchor: caller
+    rangeFeet: 5
+- rank: 8
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: blossoming-gore-area-rank-8
+    anchor: caller
+    rangeFeet: 5
+- rank: 9
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: blossoming-gore-area-rank-9
+    anchor: caller
+    rangeFeet: 5
+- rank: 10
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: blossoming-gore-area-rank-10
+    anchor: caller
+    rangeFeet: 5
 presentation:
   name: Blossoming Gore
   slug: blossoming-gore-spell

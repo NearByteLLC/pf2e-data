@@ -1,0 +1,25 @@
+# Impossible Magic p. 92. The 3rd-rank spell Basic Captivator Spellcasting gives at 8th level. A lower-rank spell may
+# be chosen, and is cast at the printed rank.
+id: captivator-rank-3-spell
+level: 8
+choices:
+- name: captivatorRank3Spell
+  kind: spell
+  spellList:
+    tradition: occult
+    minRank: 1
+    maxRank: 3
+    traits:
+    - illusion
+    - mental
+innateSpells:
+- choice: captivatorRank3Spell
+  tradition: occult
+  uses: 1
+  heighten:
+    spellRank: 3
+presentation:
+  name: Captivator Spell (3rd Rank)
+  slug: captivator-rank-3-spell
+  description: |-
+    You gain one 3rd-rank occult spell that has the illusion or mental trait, which you can cast as an innate occult spell.

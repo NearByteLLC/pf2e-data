@@ -1,8 +1,7 @@
 # Player Core p. 212. Replaces the animal trait with the elemental trait and adds the trait of the element chosen with
 # the ability; a familiar takes one such ability at most. Requires the resistance ability. Declared: the immunities to
-# bleed and poison damage, to effects with the poison or sleep trait or the chosen element’s trait, and to the paralyzed
-# condition. Not declared: the immunity to fire damage of a fire familiar, since a damage-type immunity cannot read the
-# ability’s choice.
+# bleed and poison damage, to effects with the poison or sleep trait or the chosen element’s trait, to the paralyzed
+# condition, and, for fire, to fire damage; no other element names a damage type.
 id: elemental-familiar
 parameter:
   name: element
@@ -36,6 +35,9 @@ effects:
 - kind: modify
   fact: effectImmunity
   key: sleep
+- kind: modify
+  fact: immunity
+  parameter: element
 - kind: modify
   fact: effectImmunity
   parameter: element

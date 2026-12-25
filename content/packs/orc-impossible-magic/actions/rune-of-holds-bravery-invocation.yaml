@@ -1,0 +1,24 @@
+# Impossible Magic p. 55. What invoking the rune of Hold’s bravery does. The engine runs it as the runesmith’s when
+# the rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone. Lowering a
+# condition a creature does not have refuses the whole use, so each ally first gains frightened 1, which the same
+# program ends with the rest. An ally immune to frightened would still refuse it.
+id: rune-of-holds-bravery-invocation
+cost:
+  kind: free
+target:
+  kind: ally
+  count: all
+  around: bearer
+  withinFeet: 10
+  sideOf: bearer
+effects:
+- kind: applyCondition
+  condition: frightened
+  value: 1
+- kind: changeConditionValue
+  condition: frightened
+  delta: -2
+standalone: false
+presentation:
+  name: Rune of Hold’s Bravery (Invocation)
+  slug: rune-of-holds-bravery-invocation

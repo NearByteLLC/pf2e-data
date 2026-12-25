@@ -1,5 +1,5 @@
-# Impossible Magic p. 81. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared.
+# Impossible Magic p. 81. The eidolon carries it: it grants the action, which the book has the summoner take. The two
+# share their actions, so the cost is the same, and only a creature’s own effect withholds its attacks.
 id: phase-out
 level: 6
 traits:
@@ -13,6 +13,10 @@ prerequisites:
     classOption: anger-phantom-eidolon
   - kind: classOption
     classOption: devotion-phantom-eidolon
+bearer: partner
+grants:
+- kind: action
+  value: phase-out-action
 category: class
 presentation:
   name: Phase Out

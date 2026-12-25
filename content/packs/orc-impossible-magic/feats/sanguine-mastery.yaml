@@ -1,4 +1,5 @@
-# Impossible Magic p. 39. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 39. Resistance to bleed damage equal to half the necromancer’s level; grants the bleed that
+# follows a destroyed thrall. Not declared: the fast healing while an enemy within 30 feet is bleeding.
 id: sanguine-mastery
 level: 12
 traits:
@@ -7,6 +8,18 @@ prerequisites:
 - kind: classOption
   classOption: blood-fascination
 category: class
+grants:
+- kind: action
+  value: sanguine-mastery-bleed
+effects:
+- kind: modify
+  fact: resistance
+  key: bleed
+  mode: atLeast
+  value:
+    of: level
+    every: 2
+    minimum: 1
 presentation:
   name: Sanguine Mastery
   slug: sanguine-mastery

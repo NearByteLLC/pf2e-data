@@ -1,4 +1,5 @@
-# Impossible Magic p. 39. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 39. Maximum Hit Points rise by the necromancer’s level. Grants the save against being sickened
+# when it destroys a thrall.
 id: thick-skin
 level: 12
 traits:
@@ -7,6 +8,16 @@ prerequisites:
 - kind: classOption
   classOption: flesh-fascination
 category: class
+grants:
+- kind: action
+  value: thick-skin-revulsion
+effects:
+- kind: modify
+  fact: maximumHitPoints
+  type: untyped
+  value:
+    of: level
+    minimum: 1
 presentation:
   name: Thick Skin
   slug: thick-skin

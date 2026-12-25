@@ -1,0 +1,32 @@
+# Impossible Magic p. 56. What invoking the rune of illumination does. The engine runs it as the runesmith’s when the
+# rune is invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: rune-of-illumination-invocation
+cost:
+  kind: free
+target:
+  kind: creature
+  count: all
+  around: bearer
+  withinFeet: 20
+  withBearer: true
+effects:
+- kind: requestSave
+  defense: fortitude
+  classDc:
+    class: runesmith
+  failure:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: rounds
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: dazzled
+    duration:
+      kind: rounds
+      amount: 1
+standalone: false
+presentation:
+  name: Rune of Illumination (Invocation)
+  slug: rune-of-illumination-invocation

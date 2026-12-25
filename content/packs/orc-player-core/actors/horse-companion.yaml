@@ -1,14 +1,14 @@
 # Player Core p. 209. A young animal companion (medium), with its mature, nimble, savage, and specialized advancements
 # (p. 211). Its level is its owner’s, and its Hit Points are its type’s plus 6 and its Constitution modifier for each
 # level. Each specialization is its own entry and the first one’s shared benefits are `specialized-nimble` or
-# `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six specializations requires one of
-# those two, and a build holds one specialization for each selection of Specialized Companion. The Support benefit is
-# declared: while the owner rides the horse and moved 10 feet on the action before the Strike (a ridden move counts), a
-# circumstance bonus to damage of twice the weapon’s damage dice. Not declared: that only a melee Strike gains it, which
-# a rider’s `when` cannot read, and the jousting trait’s larger bonus in its place. The horse has the mount ability, and
-# a build may select `starts-large` to begin at Large size in place of Medium. Not declared: the text-only benefits of
-# the ambusher, daredevil, tracker, and wrecker. A finesse attack is declared on Dexterity, the higher modifier of every
-# type that has one.
+# `specialized-savage`, which also sets the additional damage to 4 or 6; each of the six specializations requires one
+# of those two, and a build holds one specialization for each selection of Specialized Companion. The Support benefit
+# is declared: while the owner rides the horse and moved 10 feet on the action before a melee Strike (a ridden move
+# counts), a circumstance bonus to damage of twice the weapon’s damage dice; a jousting weapon’s own bonus rises by
+# that much instead (`raises`). The benefit names no reach. The horse has the mount ability, and a build may select
+# `starts-large` to begin at Large size in place of Medium. Not declared: the text-only benefits of the ambusher,
+# daredevil, tracker, and wrecker. A finesse attack is declared on Dexterity, the higher modifier of every type that
+# has one.
 id: horse-companion
 levelFrom: owner
 minion: true
@@ -324,13 +324,14 @@ advancement:
     delta: 1
 mountAbility: true
 support:
-  range: reach
+  range: any
   riders:
   - kind: damageBonus
     type: circumstance
     value:
       of: strikeDice
       times: 2
+    raises: jousting
     when:
       kind: all
       requirements:
@@ -338,6 +339,8 @@ support:
         mount: supporter
       - kind: movedOnPreviousAction
         minimumFeet: 10
+      - kind: strikeMode
+        is: melee
 senses:
 - kind: lowLightVision
   acuity: precise

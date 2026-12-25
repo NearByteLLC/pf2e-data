@@ -1,0 +1,30 @@
+# Impossible Magic p. 78. The eidolon carries it: +2 circumstance to its saves against death effects, disease, and
+# poison; `eidolon-stanched-bleeding` has the flat check. The void healing is the eidolon’s own, on its template. Not
+# declared: the bonus against an effect that targets only undead.
+id: void-essence
+level: 1
+traits:
+- summoner
+bearer: partner
+trigger:
+  event: savingThrow
+  timing: before
+  filter:
+    kind: eventTrait
+    any:
+    - death
+    - disease
+    - poison
+effects:
+- kind: modify
+  fact: check
+  type: circumstance
+  value: 2
+grants:
+- kind: feature
+  value: eidolon-stanched-bleeding
+presentation:
+  name: Void Essence
+  slug: void-essence
+  description: |-
+    Your undead eidolon has a link directly to your life force, which grants them a twilight state between living and undead. This renders them a living creature and therefore susceptible to many ailments that bother only the living, though they possess some resistances to these effects. The eidolon has void healing, meaning they heal from void effects that heal undead and are damaged by vitality effects that damage undead. They don’t have an undead’s normal immunities, but they do gain a +2 circumstance bonus to saving throws against death effects, disease, poison effects, and non-damaging effects that target only undead. Additionally, their necrotic essence stanches their wounds easily. The flat check to remove persistent bleed damage from the eidolon is DC 10 (or DC 5 after receiving particularly effective aid).

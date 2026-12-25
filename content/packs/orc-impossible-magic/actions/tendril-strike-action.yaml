@@ -1,0 +1,24 @@
+# Impossible Magic p. 76. A melee Strike with 5 feet more reach. Not declared: a Disarm, Shove, or Trip in place of
+# the Strike.
+id: tendril-strike-action
+cost:
+  kind: actions
+  amount: 1
+target:
+  kind: enemy
+  count: 1
+traits:
+- eidolon
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    reachBonusFeet: 5
+    targets:
+      kind: chosen
+presentation:
+  name: Tendril Strike
+  slug: tendril-strike-action
+  description: |-
+    [one-action] (eidolon) Stretching to extend their body to its limits, your eidolon attacks a foe that would normally be beyond their reach. Your eidolon makes a melee unarmed Strike, increasing their reach by 5 feet for that Strike. If the unarmed attack has the disarm, shove, or trip trait, the eidolon can use the corresponding action instead of a Strike.

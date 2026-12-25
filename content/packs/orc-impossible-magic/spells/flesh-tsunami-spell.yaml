@@ -1,5 +1,6 @@
-# Impossible Magic p. 182. Carried for spell lists, builds, and its stat-block text: the cast reports `flesh-tsunami-
-# spell` to the host, which runs the spell.
+# Impossible Magic p. 182. A 60-foot cone from a thrall’s space, which is destroyed, is greater difficult terrain for
+# 1 minute. A second thrall destroyed in the cone makes each enemy there save or be immobilized for 1 round. Not
+# declared: that an Escape against the caster’s spell DC ends the immobilized condition.
 id: flesh-tsunami-spell
 rank: 8
 focus: true
@@ -14,16 +15,47 @@ traits:
 cast:
   variants:
   - actions: 2
-rangeFeet: 30
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+area:
+  kind: cone
+  sizeFeet: 60
 duration:
   kind: minutes
   amount: 1
+destroysInArea:
+  where:
+    kind: trait
+    trait: thrall
+  enemies:
+    outcomes:
+      criticalSuccess:
+        noEffect: true
+      success:
+        noEffect: true
+      failure:
+      - kind: applyCondition
+        condition: immobilized
+        duration:
+          kind: rounds
+          amount: 1
+      criticalFailure:
+      - kind: applyCondition
+        condition: immobilized
+        duration:
+          kind: rounds
+          amount: 1
 defense:
   kind: fortitude
-  basic: false
 effects:
-- kind: reportInformation
-  topic: flesh-tsunami-spell
+- kind: createManifestation
+  manifestation: flesh-tsunami-area
+  anchor: caller
+  rangeFeet: 5
 presentation:
   name: Flesh Tsunami
   slug: flesh-tsunami-spell

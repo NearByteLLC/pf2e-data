@@ -1,0 +1,35 @@
+# Impossible Magic pp. 44, 90. Etching, which the book describes and does not name as an action: 10 minutes in
+# exploration, any number of runes up to the limit (`inscriptionLimit`, on the feature or the dedication), each until
+# something ends it, and the oldest fades beyond the limit. The errata of the Summer 2026 release is applied: only
+# etching needs an artisan’s toolkit, held or worn, and Smithing Weapons lets a melee weapon stand in for it. Not
+# declared: that this weapon is of the hammer, knife or pick group, which no requirement reads, and etching during
+# daily preparations, where the host uses this action.
+id: etch-rune
+cost:
+  kind: clock
+  minutes: 10
+traits:
+- exploration
+- runesmith
+requirements:
+- kind: any
+  requirements:
+  - kind: equippedItem
+    item: artisans-toolkit
+  - kind: equippedItem
+    item: sterling-artisans-toolkit
+  - kind: all
+    requirements:
+    - kind: feat
+      feat: smithing-weapons
+    - kind: wieldedWeaponCount
+      minimum: 1
+      type: melee
+inscribes:
+  withinFeet: 5
+  etched: true
+presentation:
+  name: Etch Rune
+  slug: etch-rune
+  description: |-
+    **Applying Runes** All runes can be applied in one of two ways: a rune can be **etched** on or merely **traced**. An etched rune is carved, inked, or branded in; this application doesn’t damage the creature or item. Etching runes requires an artisan’s toolkit. Your magic can sustain up to two etched runes at a time, and this maximum increases as you go up in level. You can etch any number of runes up to your maximum during your daily preparations or by spending 10 minutes in exploration mode. Your etched runes remain indefinitely until they are expended or removed or until you etch more runes than your maximum, which causes your oldest rune to fade.

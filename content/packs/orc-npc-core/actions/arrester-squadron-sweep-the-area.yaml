@@ -1,12 +1,16 @@
 # generated
-# NPC Core p. 118. Arrester Squadron: carried for its stat-block text.
+# NPC Core p. 118. Arrester Squadron: the host runs the Seek over the printed area first, as part of this action and
+# at no cost of its own (no step of an activity is a Seek), and then names here up to four creatures to Point Out.
 id: arrester-squadron-sweep-the-area
 cost:
   kind: actions
   amount: 1
+target:
+  kind: creature
+  minimum: 1
+  maximum: 4
 effects:
-- kind: reportInformation
-  topic: arrester-squadron-sweep-the-area
+- kind: pointOut
 presentation:
   name: Sweep the Area
   slug: arrester-squadron-sweep-the-area

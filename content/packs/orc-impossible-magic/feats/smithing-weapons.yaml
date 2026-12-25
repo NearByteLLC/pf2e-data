@@ -1,8 +1,119 @@
-# Impossible Magic p. 48. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 48. The fire damage of a Strike with a hammer, knife or pick against an enemy that bears one of
+# the runesmith’s runes, which are named one by one because nothing reads an inscription’s bearer. The errata of the
+# Summer 2026 release is applied: such a weapon stands in for the toolkit in etching, which `etch-rune` states.
 id: smithing-weapons
 level: 1
 traits:
 - runesmith
+effects:
+- kind: grantStrikeDamage
+  flat: 1
+  damageType: fire
+  where:
+    kind: all
+    requirements:
+    - kind: strikeSource
+      is: weapon
+    - kind: strikeGroup
+      in:
+      - hammer
+      - knife
+      - pick
+    - kind: any
+      requirements:
+      - kind: targetEffect
+        source: rune-of-fire
+        creator: self
+      - kind: targetEffect
+        source: rune-of-holds-bravery
+        creator: self
+      - kind: targetEffect
+        source: rune-of-perplexity
+        creator: self
+      - kind: targetEffect
+        source: rune-of-whetstones
+        creator: self
+      - kind: targetEffect
+        source: rune-of-dwarven-ramparts
+        creator: self
+      - kind: targetEffect
+        source: rune-of-appeal
+        creator: self
+      - kind: targetEffect
+        source: rune-of-frost
+        creator: self
+      - kind: targetEffect
+        source: rune-of-impact
+        creator: self
+      - kind: targetEffect
+        source: rune-of-cowards-bane
+        creator: self
+      - kind: targetEffect
+        source: rune-of-illumination
+        creator: self
+      - kind: targetEffect
+        source: rune-of-thunder
+        creator: self
+      - kind: targetEffect
+        source: rune-of-bestial-might
+        creator: self
+      - kind: targetEffect
+        source: rune-of-preparedness
+        creator: self
+      - kind: targetEffect
+        source: rune-of-corrosion
+        creator: self
+      - kind: targetEffect
+        source: rune-of-vocabulary
+        creator: self
+      - kind: targetEffect
+        source: rune-of-homecoming
+        creator: self
+      - kind: targetEffect
+        source: rune-of-submersion
+        creator: self
+      - kind: targetEffect
+        source: rune-of-leeching
+        creator: self
+      - kind: targetEffect
+        source: rune-of-gravity
+        creator: self
+      - kind: targetEffect
+        source: rune-of-partnership
+        creator: self
+      - kind: targetEffect
+        source: rune-of-observation
+        creator: self
+      - kind: targetEffect
+        source: rune-of-dragon-fury
+        creator: self
+      - kind: targetEffect
+        source: rune-of-insulation
+        creator: self
+      - kind: targetEffect
+        source: rune-of-inarticulateness
+        creator: self
+      - kind: targetEffect
+        source: rune-of-transposition
+        creator: self
+      - kind: targetEffect
+        source: rune-of-forlorn-sorrow
+        creator: self
+      - kind: targetEffect
+        source: rune-of-restraint
+        creator: self
+      - kind: targetEffect
+        source: rune-of-remonstrance
+        creator: self
+      - kind: targetEffect
+        source: the-elf-gate-key
+        creator: self
+      - kind: targetEffect
+        source: the-poisoned-star
+        creator: self
+      - kind: targetEffect
+        source: seal-of-the-prison-plane
+        creator: self
 category: class
 presentation:
   name: Smithing Weapons

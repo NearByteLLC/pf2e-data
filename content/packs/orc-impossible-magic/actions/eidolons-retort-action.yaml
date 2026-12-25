@@ -1,0 +1,39 @@
+# Impossible Magic p. 81. A melee Strike with any attack that reaches the triggering creature, outside the multiple
+# attack penalty; a critical hit disrupts a manipulate action.
+id: eidolons-retort-action
+cost:
+  kind: reaction
+traits:
+- eidolon
+trigger:
+  anyOf:
+  - event: manipulate
+    timing: before
+  - event: movement
+    timing: before
+  - event: rangedAttack
+    timing: before
+  - event: leaveReach
+    timing: before
+disrupts:
+  points:
+  - manipulate
+  "on": criticalHit
+subordinateActions:
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: triggerSource
+    penalty:
+      kind: none
+    contribution:
+      kind: zero
+presentation:
+  name: Eidolon’s Retort
+  slug: eidolons-retort-action
+  description: |-
+    **Trigger** A creature within your eidolon’s reach uses a manipulate action or a move action, makes a ranged attack, or leaves a square during a move action it’s using.
+
+    Your eidolon makes a melee Strike against the triggering creature. If the attack is a critical hit and the trigger was a manipulate action, your eidolon disrupts that action. This Strike doesn’t count toward your multiple attack penalty, and your multiple attack penalty doesn’t apply to this Strike.

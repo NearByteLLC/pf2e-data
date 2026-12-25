@@ -1,16 +1,57 @@
 # Impossible Magic p. 71. Sets the summoner’s tradition to occult and trains the eidolon’s skills. The introductory
-# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text,
-# and the language the summoner learns.
+# paragraph is left out. Grants the eidolon as the summoner’s partner, with the choices its template offers, and its
+# initial, symbiosis, and transcendence abilities, the last two from 7th and 17th level, as features the eidolon
+# carries. Not declared: the language the summoner learns. The 1st-level evolution feat is this option’s own feat
+# slot, because the engine opens no slot for a class feature.
 id: anger-phantom-eidolon
 grants:
 - kind: proficiency
   value: occultism
 - kind: proficiency
   value: intimidation
+- kind: companion
+  value: anger-phantom-eidolon-partner
+  role: partner
+- kind: feature
+  value: furious-strike
+- kind: feature
+  value: seething-frenzy
+  when:
+    kind: level
+    minimum: 7
+- kind: feature
+  value: anger-aura
+  when:
+    kind: level
+    minimum: 17
 class: summoner
 choice: eidolon
 spellcasting:
   tradition: occult
+unlocksAdvancements:
+- strength-key
+- dexterity-key
+- primary-disarm
+- primary-shove
+- primary-trip
+- primary-fatal
+- primary-forceful
+- primary-deadly
+- primary-bludgeoning
+- primary-piercing
+- primary-slashing
+- secondary-bludgeoning
+- secondary-piercing
+- secondary-slashing
+- medium-size
+- small-size
+additionalFeats:
+- category: class
+  maxLevel: 1
+  level: 1
+  traits:
+  - summoner
+  - evolution
 presentation:
   name: Anger Phantom Eidolon
   slug: anger-phantom-eidolon

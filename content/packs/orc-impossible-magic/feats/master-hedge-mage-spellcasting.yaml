@@ -1,6 +1,6 @@
-# Impossible Magic p. 95. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the archetype’s spellcasting: its tradition or its spells follow a choice the schema gives no spellcasting
-# source.
+# Impossible Magic p. 95 and its errata; the master spellcasting benefits are in Player Core p. 215. Raises the source
+# to master and adds a 7th-rank slot at 18th level and an 8th-rank slot at 20th. Each new rank adds three spells to
+# the keepsake, which then holds spells up to 3rd rank (the repertoire rows).
 id: master-hedge-mage-spellcasting
 level: 18
 traits:
@@ -8,6 +8,26 @@ traits:
 prerequisites:
 - kind: feat
   feat: expert-hedge-mage-spellcasting
+spellcasting:
+  extend:
+    source: hedge-mage-dedication
+    slots:
+    - level: 18
+      rank: 7
+      count: 1
+    - level: 20
+      rank: 8
+      count: 1
+    repertoire:
+    - level: 18
+      count: 3
+      maxRank: 3
+    - level: 20
+      count: 3
+      maxRank: 3
+    proficiencyIncreases:
+    - level: 18
+      rank: master
 category: archetype
 presentation:
   name: Master Hedge Mage Spellcasting

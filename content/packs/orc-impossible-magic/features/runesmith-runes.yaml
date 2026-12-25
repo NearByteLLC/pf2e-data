@@ -1,5 +1,7 @@
-# Impossible Magic p. 44. Grants Trace Rune and Invoke Rune. The errata of the Summer 2026 release is applied: only
-# etching needs an artisan’s toolkit. Not declared: etching, and the limit on etched runes, which the host keeps.
+# Impossible Magic p. 44. Grants Trace Rune (with one action and with two), etching and Invoke Rune, and the number of
+# etched runes the runesmith sustains: 2, and 3, 4, 5 and 6 at 5th, 9th, 13th and 17th level (p. 45). The errata of
+# the Summer 2026 release is applied: only etching needs an artisan’s toolkit. Not declared: a tradition trait in
+# place of the magical trait.
 id: runesmith-runes
 level: 1
 traits:
@@ -8,7 +10,27 @@ grants:
 - kind: action
   value: trace-rune
 - kind: action
+  value: trace-rune-two-actions
+- kind: action
+  value: etch-rune
+- kind: action
   value: invoke-rune
+effects:
+- kind: modify
+  fact: inscriptionLimit
+  type: untyped
+  value:
+    of: level
+    steps:
+    - from: 5
+      value: 3
+    - from: 9
+      value: 4
+    - from: 13
+      value: 5
+    - from: 17
+      value: 6
+    otherwise: 2
 presentation:
   name: Runes
   slug: runesmith-runes

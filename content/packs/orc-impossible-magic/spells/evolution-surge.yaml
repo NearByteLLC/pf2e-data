@@ -1,5 +1,6 @@
-# Impossible Magic p. 185. Carried for spell lists, builds, and its stat-block text: the cast reports `evolution-surge`
-# to the host, which runs the spell.
+# Impossible Magic p. 185. One effect chosen as the spell is cast, from four, six from 3rd rank, and eight from 5th,
+# for 1 minute. Not declared: air to breathe and a land Speed for an aquatic eidolon, the amphibious trait, and the
+# summoner riding the Large or Huge eidolon with all the pair’s actions, which only an option gives.
 id: evolution-surge
 rank: 1
 focus: true
@@ -19,12 +20,257 @@ cast:
   variants:
   - actions: 2
 rangeFeet: 100
+target:
+  kind: dependent
+  count: 1
 duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: evolution-surge
+- kind: choice
+  choice: evolutionSurge
+  options:
+  - id: darkvision
+    effects:
+    - kind: when
+      when:
+        kind: trait
+        trait: eidolon
+      effects:
+      - kind: grantSense
+        sense: lowLightVision
+        acuity: precise
+      - kind: grantSense
+        sense: darkvision
+        acuity: precise
+  - id: scent
+    effects:
+    - kind: when
+      when:
+        kind: trait
+        trait: eidolon
+      effects:
+      - kind: grantSense
+        sense: scent
+        acuity: imprecise
+        rangeFeet: 30
+  - id: swim
+    effects:
+    - kind: when
+      when:
+        kind: trait
+        trait: eidolon
+      effects:
+      - kind: modify
+        fact: breathesWater
+      - kind: modify
+        fact: speed
+        key: swim
+        mode: atLeast
+        value:
+          of:
+            fact: speed
+          minimum: 0
+          maximum: 30
+  - id: speed
+    effects:
+    - kind: when
+      when:
+        kind: trait
+        trait: eidolon
+      effects:
+      - kind: modify
+        fact: speed
+        type: status
+        value: 20
+heightening:
+- rank: 3
+  cumulative: false
+  effects:
+  - kind: choice
+    choice: evolutionSurge
+    options:
+    - id: darkvision
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: grantSense
+          sense: lowLightVision
+          acuity: precise
+        - kind: grantSense
+          sense: darkvision
+          acuity: precise
+    - id: scent
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: grantSense
+          sense: scent
+          acuity: imprecise
+          rangeFeet: 30
+    - id: swim
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: modify
+          fact: breathesWater
+        - kind: modify
+          fact: speed
+          key: swim
+          mode: atLeast
+          value:
+            of:
+              fact: speed
+            minimum: 0
+            maximum: 30
+    - id: speed
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: modify
+          fact: speed
+          type: status
+          value: 20
+    - id: large
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: changeSize
+          size: large
+          reachFeet: 10
+    - id: climb
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: modify
+          fact: speed
+          key: climb
+          mode: atLeast
+          value:
+            fact: speed
+- rank: 5
+  cumulative: false
+  effects:
+  - kind: choice
+    choice: evolutionSurge
+    options:
+    - id: darkvision
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: grantSense
+          sense: lowLightVision
+          acuity: precise
+        - kind: grantSense
+          sense: darkvision
+          acuity: precise
+    - id: scent
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: grantSense
+          sense: scent
+          acuity: imprecise
+          rangeFeet: 30
+    - id: swim
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: modify
+          fact: breathesWater
+        - kind: modify
+          fact: speed
+          key: swim
+          mode: atLeast
+          value:
+            of:
+              fact: speed
+            minimum: 0
+            maximum: 30
+    - id: speed
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: modify
+          fact: speed
+          type: status
+          value: 20
+    - id: large
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: changeSize
+          size: large
+          reachFeet: 10
+    - id: climb
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: modify
+          fact: speed
+          key: climb
+          mode: atLeast
+          value:
+            fact: speed
+    - id: huge
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: changeSize
+          size: huge
+          reachFeet: 15
+    - id: fly
+      effects:
+      - kind: when
+        when:
+          kind: trait
+          trait: eidolon
+        effects:
+        - kind: modify
+          fact: speed
+          key: fly
+          mode: atLeast
+          value:
+            fact: speed
 presentation:
   name: Evolution Surge
   slug: evolution-surge

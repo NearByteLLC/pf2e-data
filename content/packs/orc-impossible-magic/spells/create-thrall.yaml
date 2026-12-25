@@ -1,5 +1,6 @@
-# Impossible Magic p. 181. Carried for spell lists, builds, and its stat-block text: the cast reports `create-thrall` to
-# the host, which runs the spell.
+# Impossible Magic p. 181. Creates two thralls, or one that is commanded at once: with fewer than two made, the one
+# made gains one action for what Command a Thrall allows. Each is Small or Medium, the same for both of one cast. Not
+# declared: the command to Drop Prone.
 id: create-thrall
 rank: 1
 cantrip: true
@@ -21,8 +22,23 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: create-thrall
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - medium-thrall
+  - small-thrall
+  count: 2
+  fewer: true
+  command:
+    uses:
+    - crawl
+    - escape
+    - interact
+    - stand
+    - stride
+    - strike
 presentation:
   name: Create Thrall
   slug: create-thrall

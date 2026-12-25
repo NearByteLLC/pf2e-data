@@ -1,0 +1,80 @@
+# Impossible Magic p. 180. A thrall of the bloody tendrils spell: Medium, unable to move, immune to physical damage,
+# with a reach of 10 feet. The Strike with spirit or void damage is the spirit fascination’s (p. 30) and is withheld
+# from other necromancers’ thralls by Thralls of Flesh and Bone. The Strike grows with its creator’s level. Not
+# declared: the damage to an enemy that ends its turn within its reach.
+id: bloody-tendril
+level: -1
+size: medium
+traits:
+- mindless
+- thrall
+- undead
+living: false
+voidHealing: true
+attributes:
+  strength: 0
+  dexterity: 0
+  constitution: 0
+  intelligence: 0
+  wisdom: 0
+  charisma: 0
+training: []
+speedFeet: 0
+maximumHitPoints: 1
+reachFeet: 10
+immunities:
+- bleed
+- bludgeoning
+- piercing
+- slashing
+- effectTrait: death
+- effectTrait: disease
+- mental
+- effectTrait: mental
+- poison
+- effectTrait: poison
+created: true
+strikes:
+- key: bloody-tendril-strike
+  weaponCategory: unarmed
+  damage:
+    count:
+      of: level
+      above: 1
+      every: 4
+      plus: 1
+      minimum: 1
+    sides: 6
+  damageType: bludgeoning
+  reachFeet: 10
+  traits:
+  - versatile:
+    - piercing
+    - slashing
+  - unarmed
+- key: bloody-tendril-spectral-strike
+  weaponCategory: unarmed
+  damage:
+    count:
+      of: level
+      above: 1
+      every: 4
+      plus: 1
+      minimum: 1
+    sides: 6
+  damageType: spirit
+  reachFeet: 10
+  traits:
+  - versatile:
+    - void
+  - unarmed
+grants:
+- kind: feature
+  value: thrall-nature
+- kind: feature
+  value: thrall-charge-spent-on-a-hit
+- kind: feature
+  value: thrall-charge-spent-on-a-miss
+presentation:
+  name: Bloody Tendril
+  slug: bloody-tendril

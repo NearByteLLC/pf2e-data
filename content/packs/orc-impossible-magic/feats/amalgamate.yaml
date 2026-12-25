@@ -1,5 +1,5 @@
-# Impossible Magic p. 39. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared.
+# Impossible Magic p. 39. Grants the action. The aura of the Thralls feature gives the amalgamation the status bonus
+# to the damage of its Strikes, equal to the necromancer’s level.
 id: amalgamate
 level: 14
 traits:
@@ -7,6 +7,23 @@ traits:
 - necromancer
 - thrall
 category: class
+grants:
+- kind: action
+  value: amalgamate-action
+auraEffects:
+- aura: thralls
+  affects:
+  - ally
+  requirement:
+    kind: activeEffect
+    source: amalgamate-action
+  effects:
+  - kind: modify
+    fact: damage
+    type: status
+    value:
+      of: level
+      minimum: 1
 presentation:
   name: Amalgamate
   slug: amalgamate

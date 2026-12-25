@@ -1,0 +1,39 @@
+# Impossible Magic p. 82. The target must hold a grabbed or restrained condition the eidolon gave it.
+id: constricting-hold-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- eidolon
+target:
+  kind: creature
+  count: 1
+  where:
+    kind: any
+    requirements:
+    - kind: condition
+      condition: grabbed
+      appliedBy: actor
+    - kind: condition
+      condition: restrained
+      appliedBy: actor
+effects:
+- kind: requestSave
+  defense: fortitude
+  spellDc: true
+  basic: true
+  damage:
+  - damageType: bludgeoning
+    damage:
+      flat:
+        sum:
+        - level
+        - attribute: strength
+        minimum: 1
+presentation:
+  name: Constricting Hold
+  slug: constricting-hold-action
+  description: |-
+    **Requirements** Your eidolon has a creature grabbed or restrained.
+
+    Your eidolon constricts the creature, dealing bludgeoning damage equal to your eidolon’s level plus their Strength modifier, with a basic Fortitude save against your spell DC.

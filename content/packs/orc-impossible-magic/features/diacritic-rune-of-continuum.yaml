@@ -1,6 +1,5 @@
 # Impossible Magic p. 58. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it and keeps what it does.
 id: diacritic-rune-of-continuum
 level: 5
 traits:
@@ -8,6 +7,14 @@ traits:
 - magical
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': inscription
+  single: true
+  restMinutes: 10
+  after:
+    redraws:
+      withinFeet: 15
 presentation:
   name: Diacritic Rune of Continuum
   slug: diacritic-rune-of-continuum

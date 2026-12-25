@@ -1,7 +1,7 @@
-# Player Core p. 64. The prerequisite of casting 3rd-rank spells is a slot of that rank on any slot-casting source. The
-# spell choice takes a cantrip or 1st-rank spell of the tradition Adapted Cantrip chose. Not declared: adding the answer
-# to the class’s source, which no `applies` value does for a 1st-rank spell, and that its heightened versions are not
-# available; the host applies the answer.
+# Player Core p. 64. The prerequisite of casting 3rd-rank spells is a slot of that rank on any slot-casting source.
+# The spell choice takes a cantrip or 1st-rank spell of the tradition Adapted Cantrip chose. The class’s source gains
+# the answer and casts it as a spell of its own tradition; a 1st-rank spell comes without its heightened versions
+# (`ownRankOnly`).
 id: adaptive-adept
 level: 5
 traits:
@@ -21,6 +21,10 @@ choices:
       option: adapted-cantrip
       choice: adaptedTradition
     maxRank: 1
+grants:
+- kind: spell
+  choice: adaptiveSpell
+  ownRankOnly: true
 category: ancestry
 presentation:
   name: Adaptive Adept

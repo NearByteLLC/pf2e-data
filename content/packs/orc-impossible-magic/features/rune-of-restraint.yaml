@@ -1,12 +1,16 @@
 # Impossible Magic p. 60. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it and keeps what it does. Not declared: the flat
+# check against drained, enfeebled and sickened, and the invocation, a resistance to critical hits. The engine keeps
+# where the rune is and how long it lasts, and the host applies both.
 id: rune-of-restraint
 level: 9
 traits:
 - magical
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': armor
 presentation:
   name: Rune of Restraint
   slug: rune-of-restraint

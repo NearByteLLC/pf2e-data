@@ -1,5 +1,7 @@
-# Impossible Magic p. 184. Carried for spell lists, builds, and its stat-block text: the cast reports `zombie-horde-
-# spell` to the host, which runs the spell.
+# Impossible Magic p. 184. A thrall is destroyed and a 10-foot burst beside its space fills with zombies for 1 minute.
+# Each rank places an area of its own, because an area’s dice do not read the rank of the casting. Not declared: that
+# the burst must hold a square of the thrall’s space, moving the horde by Sustaining the spell, and the thralls it
+# takes in to grow.
 id: zombie-horde-spell
 rank: 3
 focus: true
@@ -14,16 +16,71 @@ traits:
 cast:
   variants:
   - actions: 2
-rangeFeet: 30
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+rangeFeet: 10
 duration:
   kind: minutes
   amount: 1
-defense:
-  kind: fortitude
-  basic: false
 effects:
-- kind: reportInformation
-  topic: zombie-horde-spell
+- kind: createManifestation
+  manifestation: zombie-horde-area-rank-3
+  anchor: caller
+  rangeFeet: 10
+heightening:
+- rank: 4
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: zombie-horde-area-rank-4
+    anchor: caller
+    rangeFeet: 10
+- rank: 5
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: zombie-horde-area-rank-5
+    anchor: caller
+    rangeFeet: 10
+- rank: 6
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: zombie-horde-area-rank-6
+    anchor: caller
+    rangeFeet: 10
+- rank: 7
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: zombie-horde-area-rank-7
+    anchor: caller
+    rangeFeet: 10
+- rank: 8
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: zombie-horde-area-rank-8
+    anchor: caller
+    rangeFeet: 10
+- rank: 9
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: zombie-horde-area-rank-9
+    anchor: caller
+    rangeFeet: 10
+- rank: 10
+  cumulative: false
+  effects:
+  - kind: createManifestation
+    manifestation: zombie-horde-area-rank-10
+    anchor: caller
+    rangeFeet: 10
 presentation:
   name: Zombie Horde
   slug: zombie-horde-spell

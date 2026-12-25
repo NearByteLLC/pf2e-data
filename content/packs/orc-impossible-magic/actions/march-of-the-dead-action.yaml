@@ -1,0 +1,29 @@
+# Impossible Magic p. 37. Every thrall within 60 feet gains an action to Stride; the host spends it for as many as the
+# player wants. Once they have moved, March of the Dead (Press) resolves the save.
+id: march-of-the-dead-action
+cost:
+  kind: actions
+  amount: 3
+traits:
+- necromancer
+- occult
+frequency:
+  period: day
+target:
+  kind: dependent
+  count: all
+  where:
+    kind: trait
+    trait: thrall
+  withinFeet: 60
+effects:
+- kind: command
+  uses:
+  - stride
+presentation:
+  name: March of the Dead
+  slug: march-of-the-dead-action
+  description: |-
+    **Frequency** once per day
+
+    You compel your horde of thralls, overwhelming your enemies. You command any number of thralls within 60 feet to Stride. After all their movement is complete, any enemy adjacent to three or more thralls must succeed at a Fortitude saving throw against your spell DC or become encumbered and slowed 1 until the start of your next turn.

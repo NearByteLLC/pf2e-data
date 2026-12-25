@@ -1,0 +1,46 @@
+# Impossible Magic p. 30. Stands for no printed ability. Granted to a necromancer without the spirit fascination: its
+# thralls do not have the Strike that deals spirit or void damage. The engine cannot tell them from the thralls of an
+# allied necromancer, which lose it too.
+id: thralls-of-flesh-and-bone
+level: 1
+traits:
+- necromancer
+auraEffects:
+- aura: thralls
+  affects:
+  - ally
+  requirement:
+    kind: trait
+    trait: thrall
+  effects:
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: any
+        requirements:
+        - kind: strikeKey
+          is: medium-thrall-spectral-strike
+        - kind: strikeKey
+          is: small-thrall-spectral-strike
+        - kind: strikeKey
+          is: bloody-tendril-spectral-strike
+        - kind: strikeKey
+          is: conglomerate-of-limbs-thrall-spectral-strike
+        - kind: strikeKey
+          is: amalgamation-spectral-strike
+        - kind: strikeKey
+          is: medium-skeletal-lancer-spectral-strike
+        - kind: strikeKey
+          is: small-skeletal-lancer-spectral-strike
+        - kind: strikeKey
+          is: medium-perfected-thrall-spectral-strike
+        - kind: strikeKey
+          is: small-perfected-thrall-spectral-strike
+        - kind: strikeKey
+          is: living-graveyard-thrall-spectral-strike
+presentation:
+  name: Thralls of Flesh and Bone
+  slug: thralls-of-flesh-and-bone
+  description: |-
+    Your thralls’ Strikes deal bludgeoning, piercing, or slashing damage.

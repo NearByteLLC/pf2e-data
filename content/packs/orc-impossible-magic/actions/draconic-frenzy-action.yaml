@@ -1,0 +1,34 @@
+# Impossible Magic p. 75. One Strike with the primary attack and two with the secondary, each against a chosen enemy.
+# Not declared: another order of the three, and the breath recovered by a critical hit, which no operation can do; the
+# host ends the breath’s wait.
+id: draconic-frenzy-action
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: enemy
+  count: 1
+traits:
+- eidolon
+subordinateActions:
+  steps:
+  - kind: strike
+    strike: primary
+    mode: melee
+    targets:
+      kind: chosen
+  - kind: strike
+    strike: secondary
+    mode: melee
+    targets:
+      kind: chosen
+  - kind: strike
+    strike: secondary
+    mode: melee
+    targets:
+      kind: chosen
+presentation:
+  name: Draconic Frenzy
+  slug: draconic-frenzy-action
+  description: |-
+    [two-actions] (eidolon) Your eidolon makes one Strike with their primary unarmed attack and two Strikes with their secondary unarmed attack (in any order). If any of these attacks critically hits an enemy, your eidolon instantly recovers the use of their Dragon Breath.

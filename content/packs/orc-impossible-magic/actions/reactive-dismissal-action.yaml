@@ -1,0 +1,39 @@
+# Impossible Magic p. 81. Offered when the eidolon is about to take damage: the damage falls by twice the level and
+# the eidolon goes. `manifest-eidolon`, its other forms, and `meld-into-eidolon-action` are refused while its effect
+# lasts, until the end of the summoner’s next turn; a change of 0 feet to Speed is only what holds that effect,
+# because a lasting effect must change something.
+id: reactive-dismissal-action
+cost:
+  kind: reaction
+traits:
+- summoner
+trigger:
+  event: damageTaken
+  timing: before
+  filter:
+    kind: eventTarget
+    is: dependent
+effects:
+- kind: modify
+  fact: damage
+  type: untyped
+  value:
+    of: level
+    times: -2
+- kind: partner
+  change: dismiss
+- kind: lasting
+  duration:
+    kind: untilEndOfNextTurn
+  effects:
+  - kind: modify
+    fact: speed
+    type: untyped
+    value: 0
+presentation:
+  name: Reactive Dismissal
+  slug: reactive-dismissal-action
+  description: |-
+    **Trigger** Your eidolon would take damage.
+
+    You abruptly dismiss your eidolon to reduce the damage they take, though this makes summoning them again more difficult. Reduce the triggering damage to your eidolon by double your level, and your eidolon unmanifests. You can’t Manifest your Eidolon again until after the end of your next turn.

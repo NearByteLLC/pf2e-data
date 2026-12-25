@@ -1,0 +1,57 @@
+# Impossible Magic p. 180. Blossoming gore cast at rank 9: a 20-foot burst for 1 minute. A creature that enters it or
+# starts its turn there takes 18 persistent bleed damage; one that ends its turn there while bleeding is drained by
+# its Fortitude save against the spell DC. A creature that is not bleeding rolls the save too, to no effect. Not
+# declared: the thralls a failed save creates.
+id: blossoming-gore-area-rank-9
+kind: terrain
+area:
+  kind: burst
+  sizeFeet: 20
+zoneTriggers:
+- when:
+  - enter
+  - startTurn
+  effects:
+  - kind: persistentDamage
+    damage:
+      flat: 18
+    damageType: bleed
+- when:
+  - endTurn
+  respondsWith:
+  - fortitude
+  spellDc: true
+  outcomes:
+    success:
+    - kind: when
+      when:
+        kind: persistentDamage
+        type: bleed
+      effects:
+      - kind: applyCondition
+        condition: drained
+        value: 1
+    failure:
+    - kind: when
+      when:
+        kind: persistentDamage
+        type: bleed
+      effects:
+      - kind: applyCondition
+        condition: drained
+        value: 1
+    criticalFailure:
+    - kind: when
+      when:
+        kind: persistentDamage
+        type: bleed
+      effects:
+      - kind: applyCondition
+        condition: drained
+        value: 2
+duration:
+  kind: minutes
+  amount: 1
+presentation:
+  name: Blossoming Gore (Rank 9)
+  slug: blossoming-gore-rank-9

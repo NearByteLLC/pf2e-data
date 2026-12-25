@@ -1,0 +1,64 @@
+# Impossible Magic pp. 11, 13-14. Spellstrike with a ranged Strike: any ranged weapon or unarmed attack for the
+# starlit span, and a firearm for the volatile spark, within the first range increment (`spellstrike-underway`, its
+# first step). The rest is as the Spellstrike action declares it. The Strike asks for its own target, so that the
+# weapon’s range decides who may be named. Not declared: the target’s weakest resistance for a concussive firearm.
+id: ranged-spellstrike
+cost:
+  kind: actions
+  amount: 2
+traits:
+- magus
+requirements:
+- kind: not
+  requirement:
+    kind: activeEffect
+    group: spellstrike-spent
+afterSteps:
+- kind: removeEffect
+  source: spellstrike-underway#lasting#0
+subordinateActions:
+  increment: deferred
+  steps:
+  - kind: activity
+    action:
+      id: spellstrike-underway
+  - kind: strike
+    select:
+      where:
+        kind: any
+        requirements:
+        - kind: feat
+          feat: starlit-span
+        - kind: strikeGroup
+          in:
+          - firearm
+    mode: ranged
+    targets:
+      kind: chosen
+    effectTraits:
+    - arcane
+  - kind: castSpell
+    withStrike: 2
+    actions:
+      atLeast: 1
+      atMost: 2
+    eligibility:
+      kind: any
+      requirements:
+      - kind: spellDefense
+        is: attack
+      - kind: spellDefense
+        is: save
+    disruptedOn:
+    - criticalFailure
+presentation:
+  name: Spellstrike (Ranged)
+  slug: ranged-spellstrike
+  description: |-
+    **Frequency** until recharged
+
+    You channel a spell into a punch or sword thrust to deliver a combined attack. You cast a spell that takes 1 or 2 actions to cast and requires either a spell attack roll or a saving throw. You imbue its effects into an attack instead of executing the spell normally. Make a melee Strike with a weapon or unarmed attack. This counts as two attacks for your multiple attack penalty, but you don’t apply the penalty until after you’ve completed the Spellstrike. The infusion of spell energy grants your Strike the arcane trait, making it magical. If the spell required a spell attack roll, use your Strike’s results to determine the effects of both the Strike and the spell.
+
+    If the spell required a save, the target of the Strike rolls its saving throw normally regardless of your attack roll’s result unless your Strike was a critical failure, in which case your spell is disrupted. Combine the Strike and spell’s damage for the purpose of resistances and weaknesses.
+
+    After you use Spellstrike, you can’t do so again until you recharge your Spellstrike as a single action, which has the concentrate trait. You also recharge your Spellstrike when you cast a conflux spell that takes at least 1 action to cast; casting a focus spell of another type doesn’t recharge your Spellstrike.

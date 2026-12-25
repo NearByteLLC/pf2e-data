@@ -1,0 +1,26 @@
+# Impossible Magic p. 48. The two-action Trace Rune sung as a single action, without the manipulate trait, once per 10
+# minutes. The later feats grant a freer one in its place.
+id: rune-singer-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- magical
+- runesmith
+requirements:
+- kind: not
+  requirement:
+    kind: feat
+    feat: prodigal-rune-singer
+frequency:
+  period: tenMinutes
+inscribes:
+  withinFeet: 30
+presentation:
+  name: Trace Rune (Song)
+  slug: rune-singer-action
+  description: |-
+    You practice the lost art of using music to guide your rune-carving, singing the runes into existence as much as crafting them. You can use Performance instead of Crafting when attempting Crafting checks related to runes.
+
+    Once per 10 minutes, you can Trace a Rune with song alone. When you do, you use the 2-action version of Trace Rune as a single action without needing an artisan’s toolkit, and you remove the action’s manipulate trait. You don’t need to be able to move your hands when Tracing a Rune using song, but you do need to be able to sing in a clear voice.

@@ -1,6 +1,10 @@
-# Impossible Magic p. 91. The eidolon is chosen for membership only, so it meets an eidolon prerequisite and grants
-# nothing else; this feat trains the eidolon’s two skills by the answer (another skill for each already trained, by the
-# overlap rule) and grants Manifest Eidolon. Not declared: the eidolon.
+# Impossible Magic p. 91. The eidolon is chosen twice, and the two answers must agree, which the build does not check:
+# `archetypeEidolon` names the type for membership, so it meets an eidolon prerequisite, gives the spellcasting its
+# tradition, and trains the type’s two skills (another skill for each already trained, by the overlap rule);
+# `archetypeEidolonPartner` names the creature, which is the character’s partner. It starts at +3 in place of +4, by
+# the two keys only this feat unlocks, and `archetype-eidolon-growth` raises that at 5th level before the boosts. The
+# eidolon has the character’s ranks in Perception and the saves. Grants Manifest Eidolon and Share Senses. Not
+# declared: that the character cannot gain or use tandem actions.
 id: summoner-dedication
 level: 2
 traits:
@@ -23,9 +27,61 @@ choices:
   classOptionList:
     class: summoner
     choice: eidolon
+- name: archetypeEidolonPartner
+  kind: option
+  count: 1
+  options:
+  - aberrant-eidolon-partner
+  - angel-eidolon-partner
+  - anger-phantom-eidolon-partner
+  - beast-eidolon-partner
+  - construct-eidolon-partner
+  - demon-eidolon-partner
+  - devotion-phantom-eidolon-partner
+  - dragon-arcane-eidolon-partner
+  - dragon-divine-eidolon-partner
+  - dragon-occult-eidolon-partner
+  - dragon-primal-eidolon-partner
+  - fey-eidolon-partner
+  - ooze-eidolon-partner
+  - plant-eidolon-partner
+  - psychopomp-eidolon-partner
+  - undead-eidolon-partner
 grants:
+- kind: companion
+  choice: archetypeEidolonPartner
+  role: partner
 - kind: action
   value: manifest-eidolon
+- kind: action
+  value: share-senses
+- kind: feature
+  value: eidolon-link
+- kind: feature
+  value: archetype-eidolon-growth
+  when:
+    kind: level
+    minimum: 5
+- kind: feature
+  value: eidolon-attribute-boosts-5
+  when:
+    kind: level
+    minimum: 5
+- kind: feature
+  value: eidolon-attribute-boosts-10
+  when:
+    kind: level
+    minimum: 10
+- kind: feature
+  value: eidolon-attribute-boosts-15
+  when:
+    kind: level
+    minimum: 15
+- kind: feature
+  value: eidolon-attribute-boosts-20
+  when:
+    kind: level
+    minimum: 20
 - kind: proficiency
   value: occultism
   when:
@@ -218,6 +274,29 @@ grants:
     kind: choice
     name: archetypeEidolon
     is: undead-eidolon
+pairRanks:
+  share:
+  - perception
+  - fortitude
+  - reflex
+  - will
+unlocksAdvancements:
+- archetype-strength-key
+- archetype-dexterity-key
+- primary-disarm
+- primary-shove
+- primary-trip
+- primary-fatal
+- primary-forceful
+- primary-deadly
+- primary-bludgeoning
+- primary-piercing
+- primary-slashing
+- secondary-bludgeoning
+- secondary-piercing
+- secondary-slashing
+- medium-size
+- small-size
 category: archetype
 presentation:
   name: Summoner Dedication

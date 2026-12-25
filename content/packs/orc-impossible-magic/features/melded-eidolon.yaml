@@ -1,0 +1,43 @@
+# Impossible Magic p. 78. A part of `meld-into-eidolon` that the eidolon carries: an aura that holds the damage of
+# *boost eidolon* on the eidolon itself while the two are one, not added to that of a frenzy, and the action by which
+# it unmanifests.
+id: melded-eidolon
+level: 1
+traits:
+- summoner
+bearer: partner
+grants:
+- kind: action
+  value: unmeld-eidolon
+aura:
+  radiusFeet: 5
+auraEffects:
+- aura: melded-eidolon
+  affects:
+  - self
+  while:
+    kind: merged
+  effects:
+  - kind: grantStrikeDamage
+    flat: 2
+    perWeaponDie: true
+    where:
+      kind: all
+      requirements:
+      - kind: strikeSource
+        is: unarmed
+      - kind: not
+        requirement:
+          kind: any
+          requirements:
+          - kind: activeEffect
+            source: blood-frenzy-action
+          - kind: activeEffect
+            source: seething-frenzy-action
+presentation:
+  name: Meld Into Eidolon
+  slug: melded-eidolon
+  description: |-
+    Your physical form can combine with that of your eidolon. You Manifest your Eidolon, but instead of summoning them into an adjacent open space, you become them. You can also Meld into Eidolon while your eidolon is manifested in an adjacent space. While Manifested in this way, you use your eidolon’s statistics, and you can’t act except to direct the eidolon to use Manifest an Eidolon to unmanifest themself. Your eidolon is affected by *boost eidolon* while Manifested in this way.
+
+    Since you can’t act, you can’t cast spells, activate or benefit from magic items that normally benefit you and not your eidolon, perform actions that have the tandem trait, or use other abilities that require you, and not the eidolon, to act. You can’t be separately targeted while you are melded into the eidolon. When you reach 0 HP, your eidolon unmanifests, leaving your body behind, unconscious and dying.

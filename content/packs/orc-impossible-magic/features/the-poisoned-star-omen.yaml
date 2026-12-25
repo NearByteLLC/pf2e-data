@@ -1,0 +1,52 @@
+# Impossible Magic p. 61. A bearer of the poisoned star takes 10 mental damage the first time each round it attempts
+# an attack roll or a skill check. The rune gives it to its bearer (`inscription.features`), and it is never chosen.
+# Not declared: a Lore check.
+id: the-poisoned-star-omen
+level: 17
+traits:
+- magical
+- runesmith
+frequency:
+  period: round
+trigger:
+  anyOf:
+  - event: attack
+    timing: before
+    filter:
+      kind: all
+      requirements:
+      - kind: eventSource
+        is: self
+  - event: check
+    timing: before
+    filter:
+      kind: all
+      requirements:
+      - kind: eventSource
+        is: self
+      - kind: eventStatistic
+        in:
+        - acrobatics
+        - arcana
+        - athletics
+        - crafting
+        - deception
+        - diplomacy
+        - intimidation
+        - medicine
+        - nature
+        - occultism
+        - performance
+        - religion
+        - society
+        - stealth
+        - survival
+        - thievery
+effects:
+- kind: damage
+  damage:
+    flat: 10
+  damageType: mental
+presentation:
+  name: The Poisoned Star (Omen)
+  slug: the-poisoned-star-omen

@@ -1,8 +1,33 @@
 # Impossible Magic p. 15. The hybrid study grants the first conflux spell, a focus spell, which makes the focus pool.
+# Casting a conflux spell (a magus focus spell) of at least 1 action recharges Spellstrike (p. 11).
 id: conflux-spells
 level: 1
 traits:
 - magus
+trigger:
+  event: spellCast
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventSpell
+      where:
+        kind: all
+        requirements:
+        - kind: spellTrait
+          is: magus
+        - kind: spellTrait
+          is: focus
+        - kind: spellCastTime
+          atLeast: 1
+requirements:
+- kind: activeEffect
+  group: spellstrike-spent
+effects:
+- kind: removeEffect
+  group: spellstrike-spent
 presentation:
   name: Conflux Spells
   slug: conflux-spells

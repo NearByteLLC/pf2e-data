@@ -1,9 +1,32 @@
-# Impossible Magic p. 85. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 85. The eidolon carries it.
 id: spell-repelling-form
 level: 14
 traits:
 - evolution
 - summoner
+bearer: partner
+effects:
+- kind: modify
+  fact: fortitude
+  type: status
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+- kind: modify
+  fact: reflex
+  type: status
+  value: 1
+  when:
+    kind: useMagical
+    is: true
+- kind: modify
+  fact: will
+  type: status
+  value: 1
+  when:
+    kind: useMagical
+    is: true
 category: class
 presentation:
   name: Spell-Repelling Form

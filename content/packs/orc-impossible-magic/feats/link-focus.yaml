@@ -1,8 +1,22 @@
-# Impossible Magic p. 83. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 83. Refocusing restores every Focus Point of the pool (the amount is the largest pool, 3, and a
+# restore stops at the pool’s maximum), declared by a trigger on the Refocus activity.
 id: link-focus
 level: 12
 traits:
 - summoner
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventSource
+      is: self
+    - kind: eventActivity
+      id: refocus
+effects:
+- kind: restoreFocus
+  amount: 3
 category: class
 presentation:
   name: Link Focus

@@ -1,4 +1,6 @@
-# Impossible Magic p. 91. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 91. The eidolon’s expert unarmed attacks, and the two advances that depend on the character. No
+# grant can ask for the character’s rank in unarmored defense or for weapon specialization, so the player answers for
+# each, and the build does not check it.
 id: expert-combat-eidolon
 level: 12
 traits:
@@ -6,6 +8,34 @@ traits:
 prerequisites:
 - kind: feat
   feat: summoner-dedication
+choices:
+- name: expertCombatEidolonDefense
+  kind: option
+  count: 1
+  options:
+  - trained
+  - expert
+- name: expertCombatEidolonSpecialization
+  kind: option
+  count: 1
+  options:
+  - without
+  - with
+grants:
+- kind: feature
+  value: eidolon-unarmed-expertise
+- kind: feature
+  value: eidolon-defensive-expertise
+  when:
+    kind: choice
+    name: expertCombatEidolonDefense
+    is: expert
+- kind: feature
+  value: eidolon-weapon-specialization
+  when:
+    kind: choice
+    name: expertCombatEidolonSpecialization
+    is: with
 category: archetype
 presentation:
   name: Expert Combat Eidolon

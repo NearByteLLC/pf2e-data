@@ -1,5 +1,6 @@
-# Impossible Magic p. 45. The four runes known at 1st level, each granted as a feature. The later pairs are the features
-# runic-repertoire-5, -9, -13, and -17. Not declared: the limit on etched runes.
+# Impossible Magic p. 45. The four runes known at 1st level, each granted as a feature. The later pairs are the
+# features runic-repertoire-5, -9, -13, and -17. No rune is offered twice (`distinctAmong`, one set for every choice
+# of a rune).
 id: runic-repertoire
 level: 1
 traits:
@@ -8,6 +9,7 @@ choices:
 - name: firstRunes
   kind: option
   count: 4
+  distinctAmong: runesmith-runes-known
   options:
   - rune-of-appeal
   - rune-of-bestial-might

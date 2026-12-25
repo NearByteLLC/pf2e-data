@@ -1,9 +1,16 @@
-# War of Immortals p. 27. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# War of Immortals p. 27. A second 10th-rank slot. It is prepared with animist spellcasting; the apparition slot is Supreme Incarnation's.
 id: true-channel-spell
 level: 20
 traits:
 - animist
 category: class
+spellcasting:
+  extend:
+    source: animist
+    slots:
+    - level: 20
+      rank: 10
+      count: 1
 presentation:
   name: True Channel Spell
   slug: true-channel-spell

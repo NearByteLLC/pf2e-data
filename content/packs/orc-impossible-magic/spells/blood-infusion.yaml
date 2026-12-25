@@ -1,5 +1,6 @@
-# Impossible Magic p. 180. Carried for spell lists, builds, and its stat-block text: the cast reports `blood-infusion`
-# to the host, which runs the spell.
+# Impossible Magic p. 180. A creature within 15 feet of a thrall, which is destroyed, saves against persistent bleed
+# damage that grows with each rank. Not declared: that the creature loses an immunity to bleed and counts as one with
+# blood.
 id: blood-infusion
 rank: 1
 focus: true
@@ -14,16 +15,43 @@ traits:
 cast:
   variants:
   - actions: 2
-rangeFeet: 30
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+rangeFeet: 15
+target:
+  kind: creature
+  count: 1
 duration:
   kind: minutes
   amount: 1
 defense:
   kind: fortitude
-  basic: false
-effects:
-- kind: reportInformation
-  topic: blood-infusion
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: persistentDamage
+    damage:
+      flat: castRank
+    damageType: bleed
+  failure:
+  - kind: persistentDamage
+    damage:
+      count: castRank
+      sides: 6
+    damageType: bleed
+  criticalFailure:
+  - kind: persistentDamage
+    damage:
+      count:
+        of: castRank
+        times: 2
+      sides: 6
+    damageType: bleed
 presentation:
   name: Blood Infusion
   slug: blood-infusion

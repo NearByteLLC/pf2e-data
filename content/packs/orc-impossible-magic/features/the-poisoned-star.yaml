@@ -1,12 +1,23 @@
 # Impossible Magic p. 61. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it. The name of the cataclysm is dropped (Impossible Magic p. 61).
+# left out until the owner clears such names. `inscription` draws it, keeps what it does to its bearer, and names its
+# invocation. What it does to those next to the bearer is the feature `the-poisoned-star-dread`, and the mental damage
+# of a creature it dooms is `the-poisoned-star-omen`, which the bearer has. The invocation declares the 40-foot burst.
+# Not declared: doomed 1 on the bearer, the mental damage of the allies it dooms, the 10-foot burst inside the other
+# (an action has one area), and the death trait against doomed creatures. The name of the cataclysm is dropped
+# (Impossible Magic p. 61).
 id: the-poisoned-star
 level: 17
 traits:
 - magical
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': creature
+  features:
+  - the-poisoned-star-dread
+  - the-poisoned-star-omen
+  invocation: the-poisoned-star-invocation
 presentation:
   name: The Poisoned Star
   slug: the-poisoned-star

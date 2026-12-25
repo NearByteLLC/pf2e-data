@@ -1,4 +1,5 @@
-# Impossible Magic p. 35. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 35. Grants its grave spell as a focus spell and the free action that creates a thrall after a
+# critical Strike.
 id: bind-heroic-spirit
 level: 6
 traits:
@@ -7,6 +8,11 @@ prerequisites:
 - kind: classOption
   classOption: reaper
 category: class
+grants:
+- kind: spell
+  value: bind-heroic-spirit-spell
+- kind: action
+  value: heroic-inspiration
 presentation:
   name: Bind Heroic Spirit
   slug: bind-heroic-spirit

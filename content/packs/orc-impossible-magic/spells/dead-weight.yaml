@@ -1,5 +1,5 @@
-# Impossible Magic p. 181. Carried for spell lists, builds, and its stat-block text: the cast reports `dead-weight` to
-# the host, which runs the spell.
+# Impossible Magic p. 181. A thrall hurls itself at a creature within 15 feet and is destroyed; by its Fortitude save
+# the creature is off-guard, or also slowed 1 or 2, for 1 round.
 id: dead-weight
 rank: 1
 focus: true
@@ -14,15 +14,54 @@ traits:
 cast:
   variants:
   - actions: 2
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+rangeFeet: 15
+target:
+  kind: creature
+  count: 1
 duration:
   kind: rounds
   amount: 1
 defense:
   kind: fortitude
-  basic: false
-effects:
-- kind: reportInformation
-  topic: dead-weight
+outcomes:
+  criticalSuccess:
+    noEffect: true
+  success:
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: rounds
+      amount: 1
+  failure:
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: rounds
+      amount: 1
+  criticalFailure:
+  - kind: applyCondition
+    condition: slowed
+    value: 2
+    duration:
+      kind: rounds
+      amount: 1
+  - kind: applyCondition
+    condition: off-guard
+    duration:
+      kind: rounds
+      amount: 1
 presentation:
   name: Dead Weight
   slug: dead-weight

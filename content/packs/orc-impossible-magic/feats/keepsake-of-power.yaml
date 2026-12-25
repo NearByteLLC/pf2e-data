@@ -1,4 +1,5 @@
-# Impossible Magic p. 95. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 95. Raises the limit on invested items by 2, which gives the printed 12, and 14 with Incredible
+# Investiture.
 id: keepsake-of-power
 level: 10
 traits:
@@ -20,6 +21,11 @@ prerequisites:
   - kind: training
     statistic: religion
     rank: master
+effects:
+- kind: modify
+  fact: investmentLimit
+  type: untyped
+  value: 2
 category: archetype
 presentation:
   name: Keepsake of Power

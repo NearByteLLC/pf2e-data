@@ -1,0 +1,32 @@
+# Impossible Magic p. 89, with the traits of the errata. The necromancer archetype’s action: once a turn, a thrall
+# appears within 30 feet.
+id: raise-a-thrall
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- manipulate
+- necromancer
+- occult
+- thrall
+frequency:
+  period: turn
+rangeFeet: 30
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - medium-thrall
+  - small-thrall
+  count: 1
+presentation:
+  name: Raise a Thrall
+  slug: raise-a-thrall
+  description: |-
+    Once per turn you can use a single action to create a single thrall within 30 feet.

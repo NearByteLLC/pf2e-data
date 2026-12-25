@@ -1,24 +1,16 @@
-# Player Core 2 p. 119. Declares the monk's qi spells source: a focus pool keyed on Wisdom, trained in spell attack
-# modifier and spell DC, divine or occult by the answer to the tradition choice (its class options are membership only),
-# expert at 9th level and master at 17th (monk expertise and graceful legend). Grants the one qi spell chosen, a 1st-
-# rank qi spell: inner upheaval or qi rush. Not declared: selecting the feat more than once, choosing a different spell
-# each time (each copy would answer the tradition choice again, which the printed feat asks once). Another 1st-rank qi
-# spell you have access to is admitted by `another` (monk and focus traits, rank 1) and judged by access (ADR 0380).
+# Player Core 2 p. 119. Grants the one qi spell chosen, a 1st-rank qi spell: inner upheaval or qi rush. Another 1st-rank
+# qi spell you have access to is admitted by `another` (monk and focus traits, rank 1) and judged by access (ADR 0380).
+# Repeatable, a different spell each time (distinctAnswers). The feature `qi-spellcasting`, which every copy grants and
+# the build holds once, declares the source and asks once whether the qi spells are divine or occult.
 id: qi-spells
 level: 1
 traits:
 - monk
 choices:
-- name: qiTradition
-  kind: classOption
-  count: 1
-  applies: membership
-  options:
-  - qi-tradition-divine
-  - qi-tradition-occult
 - name: qiSpell
   kind: spell
   count: 1
+  distinctAnswers: true
   options:
   - inner-upheaval
   - qi-rush
@@ -28,21 +20,12 @@ choices:
     - focus
     rank: 1
 grants:
+- kind: feature
+  value: qi-spellcasting
 - kind: spell
   choice: qiSpell
-spellcasting:
-  source:
-    tradition:
-      classOption: qiTradition
-    type: focus
-    keyAttribute: wisdom
-    proficiency: trained
-  extend:
-    proficiencyIncreases:
-    - level: 9
-      rank: expert
-    - level: 17
-      rank: master
+  source: qi-spellcasting
+repeatable: true
 category: class
 presentation:
   name: Qi Spells

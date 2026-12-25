@@ -1,5 +1,6 @@
-# Impossible Magic p. 65. Carried for its text; the host applies the rule. It takes one to three actions, as the
-# summoner chooses; the least is declared.
+# Impossible Magic p. 65. It takes one to three actions, as the summoner chooses: one of the two then takes an
+# activity of as many actions and the other a single action.. Not declared: separate exploration activities, which the
+# host allows.
 id: act-together
 cost:
   kind: actions
@@ -9,6 +10,9 @@ traits:
 - tandem
 frequency:
   period: round
+effects:
+- kind: tandem
+  upTo: 3
 presentation:
   name: Act Together
   slug: act-together

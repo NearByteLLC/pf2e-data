@@ -1,9 +1,109 @@
-# Impossible Magic p. 79. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 79. The eidolon carries it: the ranged attack, of the damage type the player names.
 id: ranged-combatant
 level: 2
 traits:
 - evolution
 - summoner
+bearer: partner
+choices:
+- name: rangedCombatantType
+  kind: option
+  count: 1
+  options:
+  - acid
+  - bludgeoning
+  - cold
+  - electricity
+  - fire
+  - piercing
+  - slashing
+  - spirit
+  - vitality
+  - void
+strikes:
+- key: ranged
+  damage:
+    count: 1
+    sides: 4
+  damageType: piercing
+  group: brawling
+  weaponCategory: unarmed
+  traits:
+  - magical
+  - propulsive
+  - unarmed
+  rangeIncrementFeet: 30
+changes:
+- kind: strikeDamageType
+  strike: ranged
+  damageType: acid
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: acid
+- kind: strikeDamageType
+  strike: ranged
+  damageType: bludgeoning
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: bludgeoning
+- kind: strikeDamageType
+  strike: ranged
+  damageType: cold
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: cold
+- kind: strikeDamageType
+  strike: ranged
+  damageType: electricity
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: electricity
+- kind: strikeDamageType
+  strike: ranged
+  damageType: fire
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: fire
+- kind: strikeDamageType
+  strike: ranged
+  damageType: piercing
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: piercing
+- kind: strikeDamageType
+  strike: ranged
+  damageType: slashing
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: slashing
+- kind: strikeDamageType
+  strike: ranged
+  damageType: spirit
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: spirit
+- kind: strikeDamageType
+  strike: ranged
+  damageType: vitality
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: vitality
+- kind: strikeDamageType
+  strike: ranged
+  damageType: void
+  when:
+    kind: choice
+    name: rangedCombatantType
+    is: void
 category: class
 presentation:
   name: Ranged Combatant

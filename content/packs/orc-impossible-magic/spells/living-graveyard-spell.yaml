@@ -1,5 +1,6 @@
-# Impossible Magic p. 183. Carried for spell lists, builds, and its stat-block text: the cast reports `living-graveyard-
-# spell` to the host, which runs the spell.
+# Impossible Magic p. 183. Creates the living graveyard. *Thrall charge* carries its additional damage. Not declared:
+# the save against falling prone when it appears, the five thralls that appear beside it, and those it leaves when it
+# Strides.
 id: living-graveyard-spell
 rank: 10
 focus: true
@@ -19,12 +20,14 @@ rangeFeet: 120
 duration:
   kind: minutes
   amount: 1
-defense:
-  kind: fortitude
-  basic: false
 effects:
-- kind: reportInformation
-  topic: living-graveyard-spell
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - living-graveyard-thrall
+  count: 1
 presentation:
   name: Living Graveyard
   slug: living-graveyard-spell

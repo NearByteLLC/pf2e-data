@@ -1,7 +1,6 @@
-# Impossible Magic p. 91. Declares the archetype’s spellcasting source: spontaneous spells of the eidolon’s tradition
-# keyed on Charisma, trained, with two cantrips, and the basic spellcasting benefits. A source reads its tradition from
-# a choice of its own option, so the eidolon is chosen again here and must be the dedication’s; the build does not check
-# that.
+# Impossible Magic p. 91. Declares the archetype’s spellcasting source: spontaneous spells of the eidolon’s tradition,
+# which the dedication’s choice of type gives, keyed on Charisma, trained, with two cantrips, and the basic
+# spellcasting benefits.
 id: basic-summoner-spellcasting
 level: 4
 traits:
@@ -9,18 +8,10 @@ traits:
 prerequisites:
 - kind: feat
   feat: summoner-dedication
-choices:
-- name: summonerArchetypeEidolon
-  kind: classOption
-  count: 1
-  applies: membership
-  classOptionList:
-    class: summoner
-    choice: eidolon
 spellcasting:
   source:
     tradition:
-      classOption: summonerArchetypeEidolon
+      of: partner
     type: spontaneous
     keyAttribute: charisma
     proficiency: trained

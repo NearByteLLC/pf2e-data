@@ -1,5 +1,6 @@
-# Impossible Magic p. 32. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite You aren’t holy.
+# Impossible Magic p. 32. The necromancer has the unholy trait, and its thralls’ Strikes have it and deal 1 additional
+# spirit damage, 2 from 10th level, through the aura of the Thralls feature. Not declared: the unholy trait of the
+# thralls themselves; an aura cannot give a creature a trait.
 id: the-unholy-dead
 level: 1
 traits:
@@ -7,6 +8,55 @@ traits:
 - unholy
 - uncommon
 category: class
+creatureTraits:
+- unholy
+auraEffects:
+- aura: thralls
+  affects:
+  - ally
+  while:
+    kind: not
+    requirement:
+      kind: level
+      minimum: 10
+  requirement:
+    kind: trait
+    trait: thrall
+  effects:
+  - kind: grantStrikeTraits
+    where:
+      kind: strikeMode
+      is: melee
+    effectTraits:
+    - unholy
+  - kind: grantStrikeDamage
+    flat: 1
+    damageType: spirit
+    where:
+      kind: strikeMode
+      is: melee
+- aura: thralls
+  affects:
+  - ally
+  while:
+    kind: level
+    minimum: 10
+  requirement:
+    kind: trait
+    trait: thrall
+  effects:
+  - kind: grantStrikeTraits
+    where:
+      kind: strikeMode
+      is: melee
+    effectTraits:
+    - unholy
+  - kind: grantStrikeDamage
+    flat: 2
+    damageType: spirit
+    where:
+      kind: strikeMode
+      is: melee
 presentation:
   name: The Unholy Dead
   slug: the-unholy-dead

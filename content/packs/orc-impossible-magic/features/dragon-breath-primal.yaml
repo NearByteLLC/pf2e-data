@@ -1,0 +1,187 @@
+# Impossible Magic p. 75. The eidolon carries it: it grants the breath of the chosen area and damage type. The feature
+# of the primal dragon. Not declared: another damage type the GM allows.
+id: dragon-breath-primal
+level: 1
+traits:
+- summoner
+bearer: partner
+choices:
+- name: dragonBreathArea
+  kind: option
+  count: 1
+  options:
+  - cone
+  - line
+- name: dragonBreathType
+  kind: option
+  count: 1
+  options:
+  - acid
+  - cold
+  - electricity
+  - fire
+  - piercing
+  - poison
+  - void
+grants:
+- kind: action
+  value: dragon-breath-cone-acid
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: cone
+    - kind: choice
+      name: dragonBreathType
+      is: acid
+- kind: action
+  value: dragon-breath-cone-cold
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: cone
+    - kind: choice
+      name: dragonBreathType
+      is: cold
+- kind: action
+  value: dragon-breath-cone-electricity
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: cone
+    - kind: choice
+      name: dragonBreathType
+      is: electricity
+- kind: action
+  value: dragon-breath-cone-fire
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: cone
+    - kind: choice
+      name: dragonBreathType
+      is: fire
+- kind: action
+  value: dragon-breath-cone-piercing
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: cone
+    - kind: choice
+      name: dragonBreathType
+      is: piercing
+- kind: action
+  value: dragon-breath-cone-poison
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: cone
+    - kind: choice
+      name: dragonBreathType
+      is: poison
+- kind: action
+  value: dragon-breath-cone-void
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: cone
+    - kind: choice
+      name: dragonBreathType
+      is: void
+- kind: action
+  value: dragon-breath-line-acid
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: line
+    - kind: choice
+      name: dragonBreathType
+      is: acid
+- kind: action
+  value: dragon-breath-line-cold
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: line
+    - kind: choice
+      name: dragonBreathType
+      is: cold
+- kind: action
+  value: dragon-breath-line-electricity
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: line
+    - kind: choice
+      name: dragonBreathType
+      is: electricity
+- kind: action
+  value: dragon-breath-line-fire
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: line
+    - kind: choice
+      name: dragonBreathType
+      is: fire
+- kind: action
+  value: dragon-breath-line-piercing
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: line
+    - kind: choice
+      name: dragonBreathType
+      is: piercing
+- kind: action
+  value: dragon-breath-line-poison
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: line
+    - kind: choice
+      name: dragonBreathType
+      is: poison
+- kind: action
+  value: dragon-breath-line-void
+  when:
+    kind: all
+    requirements:
+    - kind: choice
+      name: dragonBreathArea
+      is: line
+    - kind: choice
+      name: dragonBreathType
+      is: void
+presentation:
+  name: Dragon Breath
+  slug: dragon-breath-primal
+  description: |-
+    [two-actions] (eidolon) Your eidolon exhales a blast of destructive energy that deals 1d6 damage to all creatures in an area with a basic Reflex save against your spell DC. Your eidolon then can’t use Dragon Breath again for the next 1d4 rounds. At 3rd level and every 2 levels thereafter, the damage increases by 1d6. When the eidolon gains this ability, you choose the area—a 60-foot line or a 30-foot cone—as well as the damage type—acid, cold, electricity, fire, piercing, poison, or void. You can instead choose force if your eidolon has the arcane trait, spirit if they have the divine trait, or mental if they have the occult trait. If you model your eidolon after a specific type of dragon, your GM might allow you to choose from additional damage types.
+
+    Dragon Breath has the tradition trait of your eidolon and the trait matching the damage type chosen (unless you choose piercing damage).

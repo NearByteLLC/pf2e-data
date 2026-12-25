@@ -1,0 +1,28 @@
+# Impossible Magic p. 59. What invoking the rune of leeching does. The engine runs it as the runesmith’s when the rune
+# is invoked, with the rune’s traits and from the bearer’s space. It is never used alone.
+id: rune-of-leeching-invocation
+cost:
+  kind: free
+area:
+  kind: cone
+  sizeFeet: 30
+effects:
+- kind: requestSave
+  defense: fortitude
+  classDc:
+    class: runesmith
+  basic: true
+  damage:
+  - damageType: void
+    damage:
+      count:
+        of: level
+        above: 9
+        every: 2
+        plus: 4
+        minimum: 4
+      sides: 10
+standalone: false
+presentation:
+  name: Rune of Leeching (Invocation)
+  slug: rune-of-leeching-invocation

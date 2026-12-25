@@ -1,9 +1,14 @@
-# Impossible Magic p. 38. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 38. An additional reaction each turn, only for Inevitable Return.
 id: endless-return
 level: 12
 traits:
 - necromancer
 category: class
+effects:
+- kind: grantReaction
+  uses:
+  - inevitable-return
+  count: 1
 presentation:
   name: Endless Return
   slug: endless-return

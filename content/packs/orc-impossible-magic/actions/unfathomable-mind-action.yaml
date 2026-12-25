@@ -1,0 +1,33 @@
+# Impossible Magic p. 70. Offered as a free action after the eidolon succeeds against a mental effect, because an
+# automatic binding cannot reach the creature whose effect it was; `unfathomable-mind-harm` is what it does to that
+# creature.
+id: unfathomable-mind-action
+cost:
+  kind: free
+traits:
+- eidolon
+trigger:
+  event: savingThrow
+  timing: after
+  filter:
+    kind: all
+    requirements:
+    - kind: eventDegree
+      in:
+      - success
+      - criticalSuccess
+    - kind: eventTrait
+      any:
+      - mental
+subordinateActions:
+  steps:
+  - kind: activity
+    action:
+      id: unfathomable-mind-harm
+    targets:
+    - kind: triggerSource
+presentation:
+  name: Unfathomable Mind
+  slug: unfathomable-mind-action
+  description: |-
+    (mental, nonlethal) Those who try to touch your eidolon’s mind find their own minds shattered. When your eidolon succeeds at a saving throw against a mental effect from a creature, that creature takes 4d6 mental damage with a basic Will save against your spell DC. A creature who fails this save is also stupefied 1 (stupefied 2 on a critical failure). At 9th level and every 2 levels thereafter, the damage increases by 1d6.

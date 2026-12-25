@@ -1,6 +1,7 @@
 # Impossible Magic p. 60. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it, keeps what it does to its bearer, and names its
+# invocation. Not declared: the aura of the raised shield, because no test reads a raised shield; the Hit Points the
+# invocation gives the shield; and its bonus to Lore checks.
 id: rune-of-remonstrance
 level: 9
 traits:
@@ -9,6 +10,10 @@ traits:
 - magical
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': shield
+  invocation: rune-of-remonstrance-invocation
 presentation:
   name: Rune of Remonstrance
   slug: rune-of-remonstrance

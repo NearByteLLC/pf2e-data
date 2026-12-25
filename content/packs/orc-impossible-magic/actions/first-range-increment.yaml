@@ -1,0 +1,24 @@
+# Impossible Magic p. 48. A ranged Strike of Remote Detonation or Pattern Flight reaches only the first range
+# increment, so the six increments a ranged Strike may reach are lowered to one. Each references this as its first
+# step and ends it in its own closing program. It stands for no printed action.
+id: first-range-increment
+cost:
+  kind: free
+traits:
+- runesmith
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: untilEndOfTurn
+  effects:
+  - kind: modify
+    fact: rangeIncrementLimit
+    type: untyped
+    value: -5
+standalone: false
+presentation:
+  name: First Range Increment
+  slug: first-range-increment

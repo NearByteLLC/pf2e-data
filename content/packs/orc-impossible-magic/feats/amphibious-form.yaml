@@ -1,9 +1,26 @@
-# Impossible Magic p. 79. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 79. The eidolon carries it: no eidolon of the book is aquatic, so only the swim Speed is
+# declared. Not declared: no penalty on bludgeoning and slashing Strikes under water, which the engine does not take
+# from anyone.
 id: amphibious-form
 level: 2
 traits:
 - evolution
 - summoner
+bearer: partner
+creatureTraits:
+- amphibious
+effects:
+- kind: modify
+  fact: breathesWater
+- kind: modify
+  fact: speed
+  key: swim
+  mode: atLeast
+  value:
+    of:
+      fact: speed
+    minimum: 0
+    maximum: 25
 category: class
 presentation:
   name: Amphibious Form

@@ -1,0 +1,24 @@
+# Impossible Magic p. 11. The single action that recharges Spellstrike. A magus archetype’s Spellstriker (p. 88) can’t
+# use it.
+id: recharge-spellstrike
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- magus
+requirements:
+- kind: activeEffect
+  group: spellstrike-spent
+- kind: not
+  requirement:
+    kind: feat
+    feat: spellstriker
+effects:
+- kind: removeEffect
+  group: spellstrike-spent
+presentation:
+  name: Recharge Spellstrike
+  slug: recharge-spellstrike
+  description: |-
+    You recharge your Spellstrike.

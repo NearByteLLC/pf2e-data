@@ -1,5 +1,8 @@
 # Impossible Magic p. 72. Sets the summoner’s tradition to primal and trains the eidolon’s skills. The introductory
-# paragraph is left out. Not declared: the eidolon, its statistics, and its three abilities, which are carried as text.
+# paragraph is left out. Grants the eidolon as the summoner’s partner, with the choices its template offers, and its
+# initial, symbiosis, and transcendence abilities, the last two from 7th and 17th level, as features the eidolon
+# carries. The 1st-level evolution feat is this option’s own feat slot, because the engine opens no slot for a class
+# feature.
 id: beast-eidolon
 grants:
 - kind: proficiency
@@ -8,10 +11,47 @@ grants:
   value: intimidation
 - kind: language
   value: fey
+- kind: companion
+  value: beast-eidolon-partner
+  role: partner
+- kind: feature
+  value: beasts-charge
+- kind: feature
+  value: primal-roar
+  when:
+    kind: level
+    minimum: 7
+- kind: feature
+  value: whirlwind-maul
+  when:
+    kind: level
+    minimum: 17
 class: summoner
 choice: eidolon
 spellcasting:
   tradition: primal
+unlocksAdvancements:
+- strength-key
+- dexterity-key
+- primary-disarm
+- primary-shove
+- primary-trip
+- primary-fatal
+- primary-forceful
+- primary-deadly
+- primary-bludgeoning
+- primary-piercing
+- primary-slashing
+- secondary-bludgeoning
+- secondary-piercing
+- secondary-slashing
+additionalFeats:
+- category: class
+  maxLevel: 1
+  level: 1
+  traits:
+  - summoner
+  - evolution
 presentation:
   name: Beast Eidolon
   slug: beast-eidolon

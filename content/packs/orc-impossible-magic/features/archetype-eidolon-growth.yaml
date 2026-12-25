@@ -1,0 +1,24 @@
+# Impossible Magic p. 91. The eidolon carries it: at 5th level the attribute that started at +3 rises to +4, before
+# the boosts of the level, which the feat grants after this. The player names the attribute again, and the build does
+# not check that it is the one that started at +3.
+id: archetype-eidolon-growth
+level: 5
+traits:
+- summoner
+bearer: partner
+choices:
+- name: archetypeEidolonGrowth
+  kind: attribute
+  count: 1
+  options:
+  - strength
+  - dexterity
+changes:
+- kind: attributeModifier
+  choice: archetypeEidolonGrowth
+  delta: 1
+presentation:
+  name: Eidolon Growth
+  slug: archetype-eidolon-growth
+  description: |-
+    At 5th level, the eidolon’s attribute modifier that was reduced to +3 increases to +4, before applying attribute boosts.

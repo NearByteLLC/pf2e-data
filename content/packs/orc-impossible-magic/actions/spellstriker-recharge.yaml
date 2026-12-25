@@ -1,0 +1,19 @@
+# Impossible Magic p. 88. The one way a Spellstriker recharges Spellstrike. Every other ability of the pack that
+# recharges it asks that its user lacks the Spellstriker feat.
+id: spellstriker-recharge
+cost:
+  kind: clock
+  minutes: 1
+traits:
+- archetype
+requirements:
+- kind: activeEffect
+  group: spellstrike-spent
+effects:
+- kind: removeEffect
+  group: spellstrike-spent
+presentation:
+  name: Recharge Spellstrike (1 minute)
+  slug: spellstriker-recharge
+  description: |-
+    You recharge your Spellstrike. You can recharge it only as an activity that takes 1 minute.

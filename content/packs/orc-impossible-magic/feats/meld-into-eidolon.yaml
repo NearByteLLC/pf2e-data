@@ -1,9 +1,13 @@
-# Impossible Magic p. 78. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared.
+# Impossible Magic p. 78. The character’s own: it grants the action, and `melded-eidolon`, which the eidolon carries.
 id: meld-into-eidolon
 level: 1
 traits:
 - summoner
+grants:
+- kind: action
+  value: meld-into-eidolon-action
+- kind: feature
+  value: melded-eidolon
 category: class
 presentation:
   name: Meld Into Eidolon

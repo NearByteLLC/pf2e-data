@@ -1,0 +1,33 @@
+# Impossible Magic p. 41. Once a day, up to 20 thralls appear within 120 feet, all of one size.
+id: instant-army-action
+cost:
+  kind: actions
+  amount: 1
+traits:
+- concentrate
+- necromancer
+- occult
+- thrall
+frequency:
+  period: day
+rangeFeet: 120
+duration:
+  kind: minutes
+  amount: 1
+effects:
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - medium-thrall
+  - small-thrall
+  count: 20
+  fewer: true
+presentation:
+  name: Instant Army
+  slug: instant-army-action
+  description: |-
+    **Frequency** once per day
+
+    You keep a reserve cache of thralls ready in case of an emergency. You create up to 20 thralls within 120 feet.

@@ -32,18 +32,18 @@ engine consumes.
 > 76 creatures, and 19 animal companions, with the errata applied. It depends on the packs above other than `orc-npc-core`, `orc-battlecry`, and `orc-war-of-immortals`. Its siege weapons
 > and creature adjustments are held.
 > `orc-treasure-vault` is a first draft of Treasure Vault (Remastered): 1,034 items (base armor, shields, and weapons, runes, specific items, bombs, poisons, other
-> consumables, tattoos, spellhearts, staves, and wands) and three general feats. It depends on the packs above other than `orc-npc-core`, `orc-battlecry`,
+> consumables, tattoos, spellhearts, staves, and wands) and three general feats. It depends on the packs above other than `orc-battlecry`,
 > `orc-war-of-immortals`, and `orc-howl-of-the-wild`. Its artifacts, cursed items, intelligent items, and relics are held.
 > `orc-dark-archive` is a first draft of Dark Archive (Remastered): the psychic and the thaumaturge, nine archetypes, 236 feats, 69 spells, seven rituals,
 > four backgrounds, a heritage, an oracle mystery, a witch patron, and 23 items, with the errata applied. It depends on the packs above other than `orc-npc-core`,
 > `orc-war-of-immortals`, `orc-howl-of-the-wild`, and `orc-treasure-vault`. Its mindscapes, hazards, curses, and case creatures are held.
 > `orc-feybound` is a first draft of Feybound: four ancestries, a versatile heritage, seven backgrounds, a bard muse, three archetypes, 134 feats, 12 spells,
 > six rituals, 50 items, 87 creatures, three animal companions, and three specific familiars. No errata had been published for the book when it was written. It depends on
-> `orc-player-core`, `orc-gm-core`, `orc-player-core-2`, and `orc-monster-core`. Its curses, oaths, one unique weapon, and creature adjustments are held.
+> `orc-player-core`, `orc-gm-core`, `orc-player-core-2`, `orc-monster-core`, and `orc-treasure-vault`, whose own dependencies include `orc-npc-core`. Its curses, oaths, one unique weapon, and creature adjustments are held.
 > `orc-monster-core-2` is a first draft of Monster Core 2: 393 of its 395 stat blocks (two named individuals are left out), generated from the book, with the two items and
 > six rituals printed beside them. It depends on `orc-monster-core` and the three packs that needs or shares names with (`orc-player-core`, `orc-gm-core`, `orc-player-core-2`).
 > `orc-impossible-magic` is a first draft of Impossible Magic: the magus, necromancer, runesmith, and summoner with their options and feats, seven more archetypes, four
-> wizard schools, 301 spells, 30 rituals, and 312 magic items. What the engine cannot run yet (Spellstrike, thralls, the runesmith's runes, eidolons) is carried as text.
+> wizard schools, 301 spells, 30 rituals, and 312 magic items. Spellstrike, thralls, the runesmith's runes, and eidolons run; what the engine cannot say is carried as text.
 > It depends on `orc-player-core`, `orc-gm-core`, and `orc-player-core-2`.
 > `test-pack` is synthetic and exists only to exercise the pipeline.
 

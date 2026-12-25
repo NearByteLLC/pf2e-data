@@ -1,0 +1,36 @@
+# Impossible Magic p. 19. The mark Distracting Spellstrike puts on the magus before its Feint: in the Arcane Cascade
+# stance, a status bonus to Deception equal to the stance’s base extra damage (1, 2 from 7th level, 3 from 15th). The
+# activity references it as its first step and ends it in its closing program. It stands for no printed ability.
+id: distracting-spellstrike-underway
+cost:
+  kind: free
+traits:
+- magus
+target:
+  kind: self
+  count: 1
+effects:
+- kind: lasting
+  duration:
+    kind: untilEndOfTurn
+  effects:
+  - kind: modify
+    fact: deception
+    type: status
+    value:
+      of: level
+      steps:
+      - from: 1
+        value: 1
+      - from: 7
+        value: 2
+      - from: 15
+        value: 3
+      otherwise: 1
+    when:
+      kind: activeEffect
+      source: arcane-cascade
+standalone: false
+presentation:
+  name: Distracting Spellstrike Underway
+  slug: distracting-spellstrike-underway

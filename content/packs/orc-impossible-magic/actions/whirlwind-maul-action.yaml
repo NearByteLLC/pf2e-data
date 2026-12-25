@@ -1,0 +1,28 @@
+# Impossible Magic p. 72. A melee Strike against every enemy in reach, all at the penalty in force when the activity
+# began; each counts once all are made. Not declared: the limit of four enemies, because a step that chooses several
+# strikes only the last one when no more than its count are in reach, and a different unarmed attack for each enemy,
+# because one step makes them all with the attack chosen first.
+id: whirlwind-maul-action
+cost:
+  kind: actions
+  amount: 2
+target:
+  kind: self
+  count: 1
+traits:
+- eidolon
+subordinateActions:
+  increment: deferred
+  steps:
+  - kind: strike
+    select: {}
+    mode: melee
+    targets:
+      kind: everyInReach
+    penalty:
+      kind: snapshot
+presentation:
+  name: Whirlwind Maul
+  slug: whirlwind-maul-action
+  description: |-
+    [two-actions] (eidolon) Your eidolon lashes out in all directions. They make a melee unarmed Strike against up to four enemies within reach. They can choose different unarmed attacks for each enemy. Each attack counts toward your multiple attack penalty, but you don’t increase your penalty until the eidolon has made all their attacks.

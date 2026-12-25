@@ -1,0 +1,23 @@
+# Impossible Magic pp. 73, 76, and 78. The easier flat check against persistent bleed damage that Construct Heart,
+# Ooze Physiology, and Void Essence give the eidolon, which carries it.
+id: eidolon-stanched-bleeding
+level: 1
+traits:
+- summoner
+bearer: partner
+effects:
+- kind: modify
+  fact: persistentDamageCheckDc
+  key: bleed
+  mode: replace
+  value: 10
+- kind: modify
+  fact: persistentDamageAssistedCheckDc
+  key: bleed
+  mode: replace
+  value: 5
+presentation:
+  name: Slow Bleeding
+  slug: eidolon-stanched-bleeding
+  description: |-
+    The flat check to remove persistent bleed damage from the eidolon is DC 10 (or DC 5 after receiving particularly effective aid).

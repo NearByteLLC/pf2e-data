@@ -1,0 +1,23 @@
+# Impossible Magic p. 30. The bone fascination: the necromancer’s thralls are 5 feet faster, through the aura of the
+# Thralls feature. The engine cannot tell them from the thralls of an allied necromancer, which gain it too.
+id: thrall-enhancement-bone
+level: 1
+traits:
+- necromancer
+auraEffects:
+- aura: thralls
+  affects:
+  - ally
+  requirement:
+    kind: trait
+    trait: thrall
+  effects:
+  - kind: modify
+    fact: speed
+    type: untyped
+    value: 5
+presentation:
+  name: Thrall Enhancement (Bone)
+  slug: thrall-enhancement-bone
+  description: |-
+    Your thralls’ Speeds increase by 5 feet.

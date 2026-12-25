@@ -1,0 +1,47 @@
+# Impossible Magic p. 185. *Eidolon’s wrath* of the eidolon whose player chose vitality damage: 5d6 in a 20-foot
+# emanation, and 2d6 more for each rank above 3rd, with a basic Reflex save.
+id: eidolons-wrath-vitality
+rank: 3
+focus: true
+traditions:
+- arcane
+- divine
+- occult
+- primal
+traits:
+- vitality
+- uncommon
+- concentrate
+- eidolon
+- focus
+- manipulate
+- summoner
+cast:
+  variants:
+  - actions: 2
+area:
+  kind: emanation
+  sizeFeet: 20
+defense:
+  kind: reflex
+  basic: true
+effects:
+- kind: damage
+  damageType: vitality
+  damage:
+    count:
+      of: castRank
+      above: 3
+      times: 2
+      plus: 5
+      minimum: 5
+    sides: 6
+presentation:
+  name: Eidolon’s Wrath (Vitality)
+  slug: eidolons-wrath-vitality
+  description: |-
+    **Area** 20-foot emanation around your eidolon
+
+    Your eidolon releases a powerful explosion of energy that deals 5d6 damage of the type you chose when you took the Eidolon’s Wrath feat, with a basic Reflex save.
+
+    **Heightened (+1)** The damage increases by 2d6.

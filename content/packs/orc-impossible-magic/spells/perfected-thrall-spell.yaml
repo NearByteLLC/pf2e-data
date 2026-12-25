@@ -1,5 +1,5 @@
-# Impossible Magic p. 183. Carried for spell lists, builds, and its stat-block text: the cast reports `perfected-thrall-
-# spell` to the host, which runs the spell.
+# Impossible Magic p. 183. Creates the perfected thrall. The feat grants the free action that creates thralls after
+# its critical hit, and *thrall charge* carries its additional damage.
 id: perfected-thrall-spell
 rank: 10
 focus: true
@@ -20,8 +20,14 @@ duration:
   kind: minutes
   amount: 1
 effects:
-- kind: reportInformation
-  topic: perfected-thrall-spell
+- kind: summon
+  maximumLevel: -1
+  traits:
+  - thrall
+  candidates:
+  - medium-perfected-thrall
+  - small-perfected-thrall
+  count: 1
 presentation:
   name: Perfected Thrall
   slug: perfected-thrall-spell

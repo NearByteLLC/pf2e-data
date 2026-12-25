@@ -1,4 +1,6 @@
-# Impossible Magic p. 82. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 82. The eidolon carries it: a 2nd-rank and a 1st-rank spell of its tradition, each once a day.
+# From 10th level either may be of any rank 2 below the highest slot’s, as the swaps allow, so a build of a later
+# level is not checked for swapping only one at each even level.
 id: magical-adept
 level: 8
 traits:
@@ -7,6 +9,63 @@ traits:
 prerequisites:
 - kind: feat
   feat: magical-understudy
+bearer: partner
+choices:
+- name: magicalAdeptHigh
+  kind: spell
+  count: 1
+  spellList:
+    tradition:
+      of: partner
+    minRank: 1
+    maxRank:
+      of: level
+      steps:
+      - from: 10
+        value: 3
+      - from: 12
+        value: 4
+      - from: 14
+        value: 5
+      - from: 16
+        value: 6
+      - from: 18
+        value: 7
+      - from: 20
+        value: 8
+      otherwise: 2
+- name: magicalAdeptLow
+  kind: spell
+  count: 1
+  spellList:
+    tradition:
+      of: partner
+    minRank: 1
+    maxRank:
+      of: level
+      steps:
+      - from: 10
+        value: 3
+      - from: 12
+        value: 4
+      - from: 14
+        value: 5
+      - from: 16
+        value: 6
+      - from: 18
+        value: 7
+      - from: 20
+        value: 8
+      otherwise: 1
+innateSpells:
+- choice: magicalAdeptHigh
+  tradition:
+    of: partner
+  uses: 1
+- choice: magicalAdeptLow
+  tradition:
+    of: partner
+  uses: 1
 category: class
 presentation:
   name: Magical Adept

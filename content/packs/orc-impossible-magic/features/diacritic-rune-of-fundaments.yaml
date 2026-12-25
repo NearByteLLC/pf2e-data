@@ -1,6 +1,6 @@
 # Impossible Magic p. 58. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it and keeps what it does. What the base rune deals
+# is read from its invocation.
 id: diacritic-rune-of-fundaments
 level: 5
 traits:
@@ -8,6 +8,26 @@ traits:
 - magical
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': inscription
+    damageTypes:
+    - acid
+    - cold
+    - electricity
+    - fire
+  amends:
+    damageType:
+      from:
+      - acid
+      - cold
+      - electricity
+      - fire
+      to:
+      - acid
+      - cold
+      - electricity
+      - fire
 presentation:
   name: Diacritic Rune of Fundaments
   slug: diacritic-rune-of-fundaments

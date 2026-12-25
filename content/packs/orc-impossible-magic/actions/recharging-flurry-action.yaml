@@ -1,0 +1,51 @@
+# Impossible Magic p. 19. One Strike with each of two melee weapons, then the recharge, whatever the Strikes did. Each
+# Strike raises the multiple attack penalty as normal. Not declared: the smaller penalty of a second Strike against a
+# creature not attacked yet this turn.
+id: recharging-flurry-action
+cost:
+  kind: actions
+  amount: 2
+traits:
+- magus
+target:
+  kind: enemy
+  count: 1
+requirements:
+- kind: wieldedWeaponCount
+  minimum: 2
+  type: melee
+- kind: not
+  requirement:
+    kind: feat
+    feat: spellstriker
+afterSteps:
+- kind: removeEffect
+  group: spellstrike-spent
+subordinateActions:
+  steps:
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: melee
+    targets:
+      kind: chosen
+  - kind: strike
+    select:
+      where:
+        kind: strikeSource
+        is: weapon
+    mode: melee
+    targets:
+      kind: chosen
+    hands:
+      kind: differentFromStep
+      step: 1
+presentation:
+  name: Recharging Flurry
+  slug: recharging-flurry-action
+  description: |-
+    **Requirements** You’re wielding two melee weapons, each in a different hand.
+
+    The clash of steel fuels your magic, preparing you to unleash another magic-infused assault. Make one Strike with each of your weapons, then recharge your Spellstrike (regardless of whether the Strikes hit). Your multiple attack penalty increases after each Strike as normal. If the second Strike targets a creature you haven’t attacked yet this turn, its multiple attack penalty is –4 if it’s your second attack this turn (–3 if you’re using an agile weapon) or –8 if it’s your third or further Strike (–6 with an agile weapon).

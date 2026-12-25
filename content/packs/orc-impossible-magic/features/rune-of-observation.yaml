@@ -1,12 +1,22 @@
 # Impossible Magic p. 59. A runesmith’s rune, chosen for the runic repertoire. The coined word the book calls it by is
-# left out until the owner clears such names. Carried for its text: the engine has no runesmith’s rune, so the host
-# applies, invokes, and removes it.
+# left out until the owner clears such names. `inscription` draws it and keeps what it does. The spell the rune names
+# shows invisible creatures as concealed; the engine’s flag shows them. Not declared: what the spell shows of
+# incorporeal creatures, its bonus to disbelieve, and the invocation, which changes how the creatures near the bearer
+# are seen; the engine ends the rune and the host applies it.
 id: rune-of-observation
 level: 9
 traits:
 - occult
 - rune
 - runesmith
+inscription:
+  usage:
+  - 'on': creature
+  effects:
+  - kind: modify
+    fact: seesInvisible
+  - kind: modify
+    fact: cannotBeFlanked
 presentation:
   name: Rune of Observation
   slug: rune-of-observation

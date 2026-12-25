@@ -1,9 +1,12 @@
-# Impossible Magic p. 30. Carried for its text; the host applies the rule. The engine has no rule that a caster chooses
-# void or vitality for each target.
+# Impossible Magic p. 30. For each target of a spell or an ability that deals void or vitality damage the necromancer
+# chooses which, and one that reaches only living or only undead creatures reaches both. Healing is not extended.
 id: mastery-of-life-and-death
 level: 1
 traits:
 - necromancer
+effects:
+- kind: modify
+  fact: choosesLifeEnergy
 presentation:
   name: Mastery of Life and Death
   slug: mastery-of-life-and-death

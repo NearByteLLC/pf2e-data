@@ -1,9 +1,16 @@
-# Player Core p. 107. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 107. A second 10th-rank slot.
 id: perfect-encore
 level: 20
 traits:
 - bard
 category: class
+spellcasting:
+  extend:
+    source: bard
+    slots:
+    - level: 20
+      rank: 10
+      count: 1
 presentation:
   name: Perfect Encore
   slug: perfect-encore

@@ -1,9 +1,19 @@
-# Player Core 2 p. 134. Not declared: the two 10th-rank spells and the single 10th-rank slot, which slot-adding
-# abilities cannot use; the host adds it, as it does the witch's.
+# Player Core 2 p. 134. The single 10th-rank slot, which no ability that gives more slots or casts without one can use (the engine sets
+# rank 10 apart), and the two 10th-rank spells of the repertoire. Not declared: that the slot casts only those two spells.
 id: oracular-clarity
 level: 19
 traits:
 - oracle
+spellcasting:
+  extend:
+    source: oracle
+    slots:
+    - level: 19
+      rank: 10
+      count: 1
+    repertoire:
+    - level: 19
+      count: 2
 presentation:
   name: Oracular Clarity
   slug: oracular-clarity

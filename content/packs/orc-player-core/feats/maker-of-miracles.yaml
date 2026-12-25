@@ -1,9 +1,16 @@
-# Player Core p. 121. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 121. A second 10th-rank slot.
 id: maker-of-miracles
 level: 20
 traits:
 - cleric
 category: class
+spellcasting:
+  extend:
+    source: cleric
+    slots:
+    - level: 20
+      rank: 10
+      count: 1
 presentation:
   name: Maker of Miracles
   slug: maker-of-miracles

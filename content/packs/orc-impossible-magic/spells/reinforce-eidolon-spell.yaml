@@ -1,5 +1,5 @@
-# Impossible Magic p. 185. Carried for spell lists, builds, and its stat-block text: the cast reports `reinforce-
-# eidolon-spell` to the host, which runs the spell.
+# Impossible Magic p. 185. +1 status bonus to the eidolon’s AC and saves and resistance to all damage of half the
+# spell’s rank for 1 round. The newer of this and `boost-eidolon` replaces the older.
 id: reinforce-eidolon-spell
 rank: 1
 cantrip: true
@@ -18,12 +18,44 @@ cast:
   variants:
   - actions: 1
 rangeFeet: 100
+target:
+  kind: dependent
+  count: 1
 duration:
   kind: rounds
   amount: 1
 effects:
-- kind: reportInformation
-  topic: reinforce-eidolon-spell
+- kind: when
+  when:
+    kind: trait
+    trait: eidolon
+  effects:
+  - kind: removeEffect
+    source: boost-eidolon
+  - kind: modify
+    fact: armorClass
+    type: status
+    value: 1
+  - kind: modify
+    fact: fortitude
+    type: status
+    value: 1
+  - kind: modify
+    fact: reflex
+    type: status
+    value: 1
+  - kind: modify
+    fact: will
+    type: status
+    value: 1
+  - kind: modify
+    fact: resistance
+    key: all
+    mode: atLeast
+    value:
+      of: castRank
+      every: 2
+      minimum: 1
 presentation:
   name: Reinforce Eidolon
   slug: reinforce-eidolon-spell

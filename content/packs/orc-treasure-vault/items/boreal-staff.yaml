@@ -3,8 +3,9 @@
 # types' spells again.
 # Not declared: what its list takes from books no pack carries (elemental absorption), left out of the declared list.
 # Not declared: the effects its text describes beside the spell list, which are carried as text.
+# It is also a staff weapon (Player Core p. 277), with the runes its text prints.
 id: boreal-staff
-category: gear
+category: weapon
 level: 8
 price:
   gold: 500
@@ -12,9 +13,29 @@ bulk: '1'
 usage:
   kind: held
   hands: 1
+weapon:
+  baseWeapon: staff
+  category: simple
+  damage:
+    count: 1
+    sides: 4
+  damageType: bludgeoning
+  group: club
+  criticalSpecialization:
+    group: club
+    effects:
+    - kind: push
+      distanceFeet: 10
+      direction: chosen
+  etchedRunes:
+  - weapon-potency-1
+  - striking
+traits:
+- two-hand: d8
 labels:
 - magical
 - staff
+- monk
 staff:
   cantrips:
   - frostbite

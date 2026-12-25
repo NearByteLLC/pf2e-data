@@ -1,5 +1,5 @@
-# Impossible Magic p. 183. Carried for spell lists, builds, and its stat-block text: the cast reports `necrotic-bomb` to
-# the host, which runs the spell.
+# Impossible Magic p. 183. Each creature within 10 feet of a thrall takes 1d12 void damage for each rank, with a basic
+# Fortitude save; the spell comes from the thrall, which it destroys.
 id: necrotic-bomb
 rank: 1
 focus: true
@@ -15,13 +15,24 @@ traits:
 cast:
   variants:
   - actions: 2
-rangeFeet: 30
+origin:
+  withinFeet: 30
+  where:
+    kind: trait
+    trait: thrall
+  destroyed: true
+area:
+  kind: emanation
+  sizeFeet: 10
 defense:
   kind: fortitude
   basic: true
 effects:
-- kind: reportInformation
-  topic: necrotic-bomb
+- kind: damage
+  damage:
+    count: castRank
+    sides: 12
+  damageType: void
 presentation:
   name: Necrotic Bomb
   slug: necrotic-bomb

@@ -1,9 +1,12 @@
-# Impossible Magic p. 21. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Its
-# action is not declared.
+# Impossible Magic p. 21. Grants the Spell Retaliation free action, which answers a save made against an enemy’s spell
+# and not a failed spell attack roll.
 id: spell-retaliation
 level: 6
 traits:
 - magus
+grants:
+- kind: action
+  value: spell-retaliation-action
 category: class
 presentation:
   name: Spell Retaliation
