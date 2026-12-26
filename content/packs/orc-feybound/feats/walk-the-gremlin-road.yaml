@@ -1,6 +1,5 @@
-# Feybound p. 73. An innate spell, declared as once per day because an innate use is counted by the day. Not declared:
-# that it may be cast only twice per week and only to and from the plane the text names, and that it needs no planar
-# key.
+# Feybound p. 73. An innate spell twice per week. Not declared: that it may be cast only to and from the plane the text
+# names, and that it needs no planar key.
 id: walk-the-gremlin-road
 level: 17
 traits:
@@ -12,7 +11,9 @@ prerequisites:
 innateSpells:
 - spell: interplanar-teleport
   tradition: primal
-  uses: 1
+  uses:
+    period: week
+    count: 2
 category: ancestry
 presentation:
   name: Walk the Gremlin Road

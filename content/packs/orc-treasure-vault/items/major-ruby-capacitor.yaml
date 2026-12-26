@@ -1,7 +1,5 @@
 # generated
 # Treasure Vault p. 95. A talisman, level 18; its traits are carried as labels.
-# Not declared: its usage, “affixed to a magical staff” (not an item the engine can be affixed to, so it is carried as
-# held in one hand).
 # Not declared: its activation and the effects its text describes, which are carried as text.
 id: major-ruby-capacitor
 category: gear
@@ -9,9 +7,13 @@ level: 18
 price:
   gold: 4500
 bulk: '-'
-usage:
-  kind: held
-  hands: 1
+affixesTo:
+- item: weapon
+  traits:
+  - staff
+- item: gear
+  traits:
+  - staff
 labels:
 - consumable
 - magical

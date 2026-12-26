@@ -1,6 +1,5 @@
-# Feybound p. 72. Maximum Hit Points equal to the level, and a recovery DC 1 lower. Not declared: the weakness to cold
-# iron, which a character’s weakness, keyed by damage type, cannot name, and the recovery DC beside Toughness, which the
-# text makes lower than the two reductions together.
+# Feybound p. 72. Maximum Hit Points equal to the level, a recovery DC 1 lower, and a weakness to cold iron of half the
+# level. Not declared: the recovery DC beside Toughness, which the text makes lower than the two reductions together.
 id: gremlin-hide
 level: 9
 traits:
@@ -15,6 +14,15 @@ effects:
   value:
     of: level
     times: 1
+    minimum: 1
+- kind: modify
+  fact: weakness
+  key:
+    material: cold-iron
+  mode: atLeast
+  value:
+    of: level
+    every: 2
     minimum: 1
 ruleExceptions:
 - key: recovery-check-dc

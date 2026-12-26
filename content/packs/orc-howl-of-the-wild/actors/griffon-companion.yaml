@@ -1,10 +1,19 @@
 # Howl of the Wild p. 93. An animal companion (large, offered from level 14), with its mature, nimble, savage, and
 # specialized advancements (Player Core p. 211). Not declared: the Support benefit, a bonus to saves against emotion
-# effects; the level it asks of its owner; the text-only benefits of the ambusher, daredevil, tracker, and wrecker. A
-# build cannot select it yet: the feats that grant a companion list Player Core’s companions, and a list takes no
-# additions from another pack.
+# effects; the text-only benefits of the ambusher, daredevil, tracker, and wrecker. It joins the list of the feats that
+# grant a companion.
 id: griffon-companion
+joins:
+- option: animal-companion-ranger
+  choice: companion
+- option: animal-companion
+  choice: companion
+- option: additional-companion
+  choice: companion
+- option: beastmaster-dedication
+  choice: companion
 levelFrom: owner
+minimumOwnerLevel: 14
 minion: true
 size: large
 traits:

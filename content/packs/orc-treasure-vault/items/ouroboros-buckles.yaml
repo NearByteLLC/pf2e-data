@@ -1,11 +1,9 @@
 # generated
 # Treasure Vault p. 18. A specific magic armor, level 19: buckle armor, with the base item's profile and its runes
-# (armor-potency-3, greater-resilient).
+# (armor-potency-3, greater-resilient, greater-energy-resistant (acid)).
 # Deity slot `contract-devil-deity` stands for a name the printed text gives (eng/setting-terms.yaml). Language slot
 # `otherworldly-language` stands for a name the printed text gives (eng/setting-terms.yaml). Deity slot `secrets-deity`
 # stands for a name the printed text gives (eng/setting-terms.yaml).
-# Not declared: its greater acid-resistant rune (an energy-resistant rune’s type is chosen when it is etched, which a
-# definition cannot do).
 # Not declared: its activations and the effects its text describes, which are carried as text.
 id: ouroboros-buckles
 category: armor
@@ -25,6 +23,8 @@ armor:
   etchedRunes:
   - armor-potency-3
   - greater-resilient
+  - rune: greater-energy-resistant
+    choice: acid
 traits:
 - noisy
 labels:

@@ -1,0 +1,89 @@
+# Howl of the Wild p. 57. Joins the animals of the animal instinct (Player Core 2 p. 74). The form starts when the
+# barbarian Rages and ends with the rage, with the die a step larger once the barbarian has weapon specialization, and
+# allows no Strike made with a weapon. Not declared: the razing trait, which the engine does not read.
+id: bestial-rage-crab
+joins:
+- option: animal-instinct
+  choice: animalInstinctAnimal
+level: 1
+traits:
+- barbarian
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: eventActivity
+    id: rage
+duration:
+  kind: minutes
+  amount: 1
+upkeep:
+- kind: activeEffect
+  group: rage
+exclusiveGroup: bestial-rage
+effects:
+- kind: when
+  when:
+    kind: not
+    requirement:
+      kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: big-claw
+      damage:
+        count: 1
+        sides: 10
+      damageType: bludgeoning
+      group: brawling
+      weaponCategory: unarmed
+    - key: claw
+      damage:
+        count: 1
+        sides: 4
+      damageType: slashing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - parry
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: feat
+    feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: big-claw
+      damage:
+        count: 1
+        sides: 12
+      damageType: bludgeoning
+      group: brawling
+      weaponCategory: unarmed
+    - key: claw
+      damage:
+        count: 1
+        sides: 6
+      damageType: slashing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - parry
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+presentation:
+  name: Bestial Rage (Crab)
+  slug: bestial-rage-crab
+  description: |-
+    The animal’s unarmed attacks from bestial rage: Big claw 1d10 B, razing, unarmed; Claw 1d4 S, parry, unarmed.

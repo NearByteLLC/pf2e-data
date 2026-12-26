@@ -1,5 +1,5 @@
-# Feybound p. 85. Maximum Hit Points equal to the level. Not declared: the weakness to cold iron, which a character’s
-# weakness, keyed by damage type, cannot name, and the Hit Points a rest restores.
+# Feybound p. 85. Maximum Hit Points equal to the level, and weakness 5 to cold iron. Not declared: the Hit Points a
+# rest restores.
 id: fey-skin
 level: 13
 traits:
@@ -15,6 +15,12 @@ effects:
     of: level
     times: 1
     minimum: 1
+- kind: modify
+  fact: weakness
+  key:
+    material: cold-iron
+  mode: atLeast
+  value: 5
 category: ancestry
 presentation:
   name: Fey Skin

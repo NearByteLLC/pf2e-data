@@ -1,5 +1,4 @@
-# Feybound p. 78. One innate spell once per day, which the player chooses by heritage. Not declared: that a dryad has
-# the first and a lampad the second, and the second daily casting of a dryad.
+# Feybound p. 78. An innate spell by heritage: one twice per day for a dryad, and one once per day for a lampad.
 id: one-with-the-earth
 level: 9
 traits:
@@ -13,16 +12,19 @@ prerequisites:
     heritage: dryad-nymph
   - kind: heritage
     heritage: lampad-nymph
-choices:
-- name: oneWithTheEarthSpell
-  kind: spell
-  options:
-  - one-with-plants
-  - one-with-stone
 innateSpells:
-- choice: oneWithTheEarthSpell
+- spell: one-with-plants
+  tradition: primal
+  uses: 2
+  when:
+    kind: heritage
+    heritage: dryad-nymph
+- spell: one-with-stone
   tradition: primal
   uses: 1
+  when:
+    kind: heritage
+    heritage: lampad-nymph
 category: ancestry
 presentation:
   name: One with the Earth

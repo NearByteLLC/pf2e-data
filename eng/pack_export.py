@@ -76,8 +76,10 @@ ITEM_FIELDS = (
 
 ACTOR_FIELDS = (
     "id",
+    "joins",
     "level",
     "levelFrom",
+    "minimumOwnerLevel",
     "attributes",
     "training",
     "speedFeet",
@@ -150,6 +152,7 @@ OPTION_FIELDS = (
 OPTION_TRAILING_FIELDS = (
     "ruleExceptions",
     "duration",
+    "upkeep",
     "exclusiveGroup",
     "exclusiveGroupScope",
     "endsWhen",
@@ -297,7 +300,7 @@ DEFINITION_FIELDS = {
     "classOptions": (*OPTION_FIELDS, "class", "choice", "keyAttribute", "domains", "spellcasting", *OPTION_TRAILING_FIELDS),
     "feats": (*GENERIC_OPTION_FIELDS, "limits"),
     # A feature may carry an aura; one an actor template grants may also bind parameters, and one a build reaches declares none.
-    "features": (*GENERIC_OPTION_FIELDS, "parameters", "aura", "inscription"),
+    "features": (*GENERIC_OPTION_FIELDS, "joins", "parameters", "aura", "inscription"),
     "familiarAbilities": (
         "id",
         "level",
@@ -341,6 +344,7 @@ DEFINITION_FIELDS = {
     "traditions": ("id", "skill"),
     "spells": (
         "id",
+        "joins",
         "rank",
         "cantrip",
         "focus",

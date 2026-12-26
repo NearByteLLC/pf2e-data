@@ -1,9 +1,12 @@
-# Howl of the Wild p. 42. The horns deal 1d6 and gain the agile trait. Not declared: the Medium size in place of Large
-# (a heritage cannot change the creature’s size).
+# Howl of the Wild p. 42. The horns deal 1d6 and gain the agile trait. Medium in place of Large.
 id: littlehorn-minotaur
 prerequisites:
 - kind: ancestry
   ancestry: minotaur
+changes:
+- kind: size
+  size: medium
+  reachFeet: 5
 strikes:
 - key: horns
   damage:

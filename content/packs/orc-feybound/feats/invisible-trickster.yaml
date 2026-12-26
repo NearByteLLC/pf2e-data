@@ -1,4 +1,4 @@
-# Feybound p. 85. An innate spell. Not declared: that it may be cast once per hour (one use a day is).
+# Feybound p. 85. An innate spell once per hour.
 id: invisible-trickster
 level: 13
 traits:
@@ -9,7 +9,9 @@ prerequisites:
 innateSpells:
 - spell: invisibility
   tradition: primal
-  uses: 1
+  uses:
+    period: hour
+    count: 1
   heighten:
     spellRank: 4
 category: ancestry

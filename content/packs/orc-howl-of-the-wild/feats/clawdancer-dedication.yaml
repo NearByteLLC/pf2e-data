@@ -1,11 +1,13 @@
 # Howl of the Wild p. 68. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Grants the Claw Stance action and grants the Talon Stance action. Not declared: the prerequisite permanent
-# unarmed claw or talon attack (such as one granted by your ancestry or a graft).
+# rule. Grants the Claw Stance action and grants the Talon Stance action.
 id: clawdancer-dedication
 level: 2
 traits:
 - archetype
 - dedication
+prerequisites:
+- kind: unarmedAttack
+  keys: [claw, claws, talon, talons]
 grants:
 - kind: action
   value: claw-stance

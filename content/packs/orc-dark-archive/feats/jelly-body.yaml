@@ -1,11 +1,30 @@
-# Dark Archive p. 56. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite You’ve been reduced to 0 Hit Points while engulfed by an ooze.
+# Dark Archive p. 56. Resistance equal to the level to precision damage and to the damage of critical hits. Not
+# declared: the items held in the body. Not declared: the prerequisite You’ve been reduced to 0 Hit Points while
+# engulfed by an ooze.
 id: jelly-body
 level: 6
 traits:
 - rare
 - aftermath
 - magical
+effects:
+- kind: modify
+  fact: resistance
+  key:
+    category: precision
+  mode: atLeast
+  value:
+    of: level
+    times: 1
+    minimum: 1
+- kind: modify
+  fact: resistance
+  key: criticalHits
+  mode: atLeast
+  value:
+    of: level
+    times: 1
+    minimum: 1
 category: archetype
 presentation:
   name: Jelly Body

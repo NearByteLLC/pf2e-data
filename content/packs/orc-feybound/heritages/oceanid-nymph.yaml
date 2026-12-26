@@ -1,9 +1,11 @@
-# Feybound p. 77. A swim Speed of 15 feet, and breathes water. Not declared: the amphibious and water traits the
-# heritage adds to the character.
+# Feybound p. 77. A swim Speed of 15 feet, and breathes water. It adds the amphibious and water traits.
 id: oceanid-nymph
 prerequisites:
 - kind: ancestry
   ancestry: nymph
+creatureTraits:
+- amphibious
+- water
 effects:
 - kind: modify
   fact: speed

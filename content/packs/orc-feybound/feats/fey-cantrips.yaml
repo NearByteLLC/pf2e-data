@@ -1,4 +1,5 @@
-# Feybound p. 83. Two at-will innate cantrips. Not declared: the cantrip a kirakor or a draxie also gains.
+# Feybound p. 83. Two at-will innate cantrips, and a third for a kirakor or a draxie. Not declared: what a kirakor may
+# also make with the first.
 id: fey-cantrips
 level: 1
 traits:
@@ -13,6 +14,18 @@ innateSpells:
 - spell: light
   tradition: primal
   uses: atWill
+- spell: detect-magic
+  tradition: primal
+  uses: atWill
+  when:
+    kind: heritage
+    heritage: kirakor-sprite
+- spell: prestidigitation
+  tradition: primal
+  uses: atWill
+  when:
+    kind: heritage
+    heritage: draxie-sprite
 category: ancestry
 presentation:
   name: Fey Cantrips

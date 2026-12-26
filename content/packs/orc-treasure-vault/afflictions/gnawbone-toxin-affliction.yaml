@@ -1,0 +1,43 @@
+# generated
+# Treasure Vault p. 69. Gnawbone Toxin: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+id: gnawbone-toxin-affliction
+level: 11
+traits:
+- contact
+- poison
+save: fortitude
+dc: 30
+onset:
+  kind: minutes
+  amount: 1
+maximumDuration:
+  kind: minutes
+  amount: 6
+stages:
+- effects:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 2
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 3
+  duration:
+    kind: minutes
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: enfeebled
+    value: 4
+  duration:
+    kind: minutes
+    amount:
+      count: 1
+      sides: 4
+presentation:
+  name: Gnawbone Toxin
+  slug: gnawbone-toxin-affliction

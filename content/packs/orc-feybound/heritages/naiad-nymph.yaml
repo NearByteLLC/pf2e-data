@@ -1,9 +1,12 @@
-# Feybound p. 77. Breathes water. Not declared: the amphibious and water traits the heritage adds to the character, and
-# the Hit Points a rest in water adds.
+# Feybound p. 77. Breathes water, and adds the amphibious and water traits. Not declared: the Hit Points a rest in water
+# adds.
 id: naiad-nymph
 prerequisites:
 - kind: ancestry
   ancestry: nymph
+creatureTraits:
+- amphibious
+- water
 effects:
 - kind: modify
   fact: breathesWater

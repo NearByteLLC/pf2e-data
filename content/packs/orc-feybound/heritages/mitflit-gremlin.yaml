@@ -1,9 +1,12 @@
-# Feybound p. 71. The 8 ancestry Hit Points are declared as 2 more. Not declared: the Small size in place of Tiny (a
-# heritage cannot change the creature’s size).
+# Feybound p. 71. The 8 ancestry Hit Points are declared as 2 more. Small in place of Tiny.
 id: mitflit-gremlin
 prerequisites:
 - kind: ancestry
   ancestry: gremlin
+changes:
+- kind: size
+  size: small
+  reachFeet: 5
 effects:
 - kind: modify
   fact: maximumHitPoints

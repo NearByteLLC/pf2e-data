@@ -1,5 +1,4 @@
-# Dark Archive p. 167. An innate spell. Not declared: that it may be cast once per hour (one use a day is), and the Lore
-# of each morning.
+# Dark Archive p. 167. An innate spell once per hour. Not declared: the Lore of each morning.
 id: pact-of-eldritch-eyes
 level: 14
 traits:
@@ -12,7 +11,9 @@ prerequisites:
 innateSpells:
 - spell: scouting-eye
   tradition: occult
-  uses: 1
+  uses:
+    period: hour
+    count: 1
 category: archetype
 presentation:
   name: Pact of Eldritch Eyes

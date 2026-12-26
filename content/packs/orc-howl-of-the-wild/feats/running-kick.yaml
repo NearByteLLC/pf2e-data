@@ -1,9 +1,16 @@
-# Howl of the Wild p. 67. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite Beastmaster Dedication, animal companion with a foot, hoof, or talon unarmed attack.
+# Howl of the Wild p. 67. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
 id: running-kick
 level: 10
 traits:
 - archetype
+prerequisites:
+- kind: feat
+  feat: beastmaster-dedication
+- kind: companionCount
+  minimum: 1
+  where:
+    kind: unarmedAttack
+    keys: [foot, hoof, talon, talons]
 category: archetype
 presentation:
   name: Running Kick

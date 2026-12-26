@@ -1,7 +1,5 @@
 # generated
 # Treasure Vault p. 93. A talisman, level 16; its traits are carried as labels.
-# Not declared: its usage, “affixed to explorer’s clothing (or another item in the unarmored defense category)” (not an
-# item the engine can be affixed to, so it is carried as held in one hand).
 # Not declared: its activation and the effects its text describes, which are carried as text.
 id: greater-false-death-vial
 category: gear
@@ -9,9 +7,10 @@ level: 16
 price:
   gold: 2000
 bulk: '-'
-usage:
-  kind: held
-  hands: 1
+affixesTo:
+- item: armor
+  armorCategories:
+  - unarmored
 labels:
 - uncommon
 - consumable

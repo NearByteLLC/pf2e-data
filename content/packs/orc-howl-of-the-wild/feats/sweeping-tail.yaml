@@ -1,5 +1,4 @@
-# Howl of the Wild p. 67. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite animal companion with a tail unarmed attack.
+# Howl of the Wild p. 67. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
 id: sweeping-tail
 level: 10
 traits:
@@ -7,6 +6,11 @@ traits:
 prerequisites:
 - kind: feat
   feat: beastmaster-dedication
+- kind: companionCount
+  minimum: 1
+  where:
+    kind: unarmedAttack
+    keys: [tail]
 category: archetype
 presentation:
   name: Sweeping Tail

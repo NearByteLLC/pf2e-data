@@ -1,0 +1,78 @@
+# Howl of the Wild p. 57. Joins the animals of the animal instinct (Player Core 2 p. 74). The form starts when the
+# barbarian Rages and ends with the rage, with the die a step larger once the barbarian has weapon specialization, and
+# allows no Strike made with a weapon. Not declared: the venomous trait, which the engine does not read. Not declared:
+# the web, an attack that deals no damage.
+id: bestial-rage-spider
+joins:
+- option: animal-instinct
+  choice: animalInstinctAnimal
+level: 1
+traits:
+- barbarian
+trigger:
+  event: activityUse
+  timing: after
+  filter:
+    kind: eventActivity
+    id: rage
+duration:
+  kind: minutes
+  amount: 1
+upkeep:
+- kind: activeEffect
+  group: rage
+exclusiveGroup: bestial-rage
+effects:
+- kind: when
+  when:
+    kind: not
+    requirement:
+      kind: feat
+      feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: fangs
+      damage:
+        count: 1
+        sides: 8
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+- kind: when
+  when:
+    kind: feat
+    feat: barbarian-weapon-specialization
+  effects:
+  - kind: grantStrikes
+    strikes:
+    - key: fangs
+      damage:
+        count: 1
+        sides: 10
+      damageType: piercing
+      group: brawling
+      weaponCategory: unarmed
+      traits:
+      - grapple
+  - kind: restrictStrikes
+    only:
+      kind: not
+      requirement:
+        kind: strikeSource
+        is: weapon
+presentation:
+  name: Bestial Rage (Spider)
+  slug: bestial-rage-spider
+  description: |-
+    The animal’s unarmed attacks from bestial rage: Fangs 1d8 P, grapple, unarmed, venomous; Web, range increment 15 feet, which deals no damage.
+
+    The spider’s web attack deals no damage, but the target takes a –10-foot circumstance penalty to its Speeds for 1 round on a hit. If a target is hit a second time by the same character’s web attack while they have this penalty, they’re instead immobilized until they succeed at a check to Escape against your class DC.

@@ -1,10 +1,16 @@
-# Howl of the Wild p. 67. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite Beastmaster Dedication, animal companion with a claw, fist, pincer, or talon unarmed
-# attack.
+# Howl of the Wild p. 67. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
 id: vicious-rend
 level: 10
 traits:
 - archetype
+prerequisites:
+- kind: feat
+  feat: beastmaster-dedication
+- kind: companionCount
+  minimum: 1
+  where:
+    kind: unarmedAttack
+    keys: [claw, claws, fist, pincer, talon, talons]
 category: archetype
 presentation:
   name: Vicious Rend

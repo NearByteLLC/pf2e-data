@@ -1,0 +1,44 @@
+# generated
+# Treasure Vault p. 70. Sightless Tincture: its saving throw, DC, onset, maximum duration, and stages, with the damage
+# and conditions each stage applies.
+# Not declared: in the affliction, in stage 1, “a –2 status penalty to visual Perception checks”; in stage 2, “a –4
+# status penalty to visual Perception checks”; in stage 3, “stage 3 is an incapacitation effect, and if the victim is
+# still blinded from the poison when the poison has run its course, the blindness lasts for an additional 24 hours
+# afterward”.
+id: sightless-tincture-affliction
+level: 9
+traits:
+- ingested
+- poison
+save: fortitude
+dc: 28
+onset:
+  kind: minutes
+  amount: 10
+maximumDuration:
+  kind: hours
+  amount: 14
+stages:
+- effects:
+  - kind: applyCondition
+    condition: dazzled
+  duration:
+    kind: hours
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: dazzled
+  duration:
+    kind: hours
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: blinded
+  duration:
+    kind: hours
+    amount:
+      count: 2
+      sides: 6
+presentation:
+  name: Sightless Tincture
+  slug: sightless-tincture-affliction

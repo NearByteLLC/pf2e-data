@@ -1,5 +1,4 @@
-# Howl of the Wild p. 66. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite animal companion with an agile or finesse unarmed attack.
+# Howl of the Wild p. 66. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
 id: natures-precision
 level: 6
 traits:
@@ -7,6 +6,11 @@ traits:
 prerequisites:
 - kind: feat
   feat: beastmaster-dedication
+- kind: companionCount
+  minimum: 1
+  where:
+    kind: unarmedAttack
+    traits: [agile, finesse]
 category: archetype
 presentation:
   name: Nature’s Precision

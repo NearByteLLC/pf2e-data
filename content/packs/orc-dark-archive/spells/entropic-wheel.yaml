@@ -1,6 +1,6 @@
 # Dark Archive p. 20. Cast as a reaction in answer to its trigger. Carried for spell lists, builds, and its stat-block
-# text: the cast reports `entropic-wheel` to the host, which runs the spell. Not declared: that the caster deals the
-# damage, that it is cold or fire damage, and that the wheel comes after it: a reaction is offered before damage only.
+# text: the cast reports `entropic-wheel` to the host, which runs the spell. Not declared: damage that is neither a
+# Strike’s nor a spell’s as it is cast, such as persistent damage.
 id: entropic-wheel
 rank: 1
 cantrip: true
@@ -15,11 +15,29 @@ cast:
   cost:
     kind: reaction
   trigger:
-    event: damageTaken
-    timing: before
-    filter:
-      kind: eventTarget
-      is: enemy
+    anyOf:
+    - event: damageDealt
+      timing: after
+      filter:
+        kind: all
+        requirements:
+        - kind: eventTarget
+          is: enemy
+        - kind: eventDamageType
+          in:
+          - cold
+          - fire
+    - event: spellCast
+      timing: after
+      filter:
+        kind: all
+        requirements:
+        - kind: eventTarget
+          is: enemy
+        - kind: eventDamageType
+          in:
+          - cold
+          - fire
 duration:
   kind: minutes
   amount: 1

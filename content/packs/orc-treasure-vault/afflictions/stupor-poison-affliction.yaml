@@ -1,0 +1,49 @@
+# generated
+# Treasure Vault p. 71. Stupor Poison: its saving throw, DC, onset, maximum duration, and stages, with the damage and
+# conditions each stage applies.
+# Not declared: in the affliction, in stage 3, “unconscious with no Perception check to wake up”; in stage 4,
+# “unconscious with no Perception check to wake up”.
+id: stupor-poison-affliction
+level: 7
+traits:
+- incapacitation
+- injury
+- poison
+- sleep
+save: fortitude
+dc: 20
+maximumDuration:
+  kind: hours
+  amount: 6
+stages:
+- effects:
+  - kind: applyCondition
+    condition: slowed
+    value: 1
+  - kind: applyCondition
+    condition: off-guard
+  duration:
+    kind: rounds
+    amount: 1
+- effects:
+  - kind: applyCondition
+    condition: slowed
+    value: 2
+  - kind: applyCondition
+    condition: off-guard
+  duration:
+    kind: rounds
+    amount: 1
+- effects: []
+  duration:
+    kind: rounds
+    amount: 1
+- effects: []
+  duration:
+    kind: hours
+    amount:
+      count: 1
+      sides: 6
+presentation:
+  name: Stupor Poison
+  slug: stupor-poison-affliction

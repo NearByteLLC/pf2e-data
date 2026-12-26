@@ -1,10 +1,15 @@
-# Dark Archive pp. 10-12. The errata’s sentence on a reaction or triggered free action is added. Not declared: the focus
-# pool of 2 Focus Points (a pool is counted from the focus spells a build holds, and an amp is none), the amps, which
-# each psi cantrip carries as text, and the 2 Focus Points a Refocus returns.
+# Dark Archive pp. 10-12. The errata’s sentence on a reaction or triggered free action is added. The focus pool starts
+# at 2 Focus Points, to which each focus spell gained elsewhere adds its own. Not declared: the amps, which each psi
+# cantrip carries as text, and the 2 Focus Points a Refocus returns.
 id: psi-cantrips-and-amps
 level: 1
 traits:
 - psychic
+effects:
+- kind: modify
+  fact: focusPool
+  type: untyped
+  value: 2
 presentation:
   name: Psi Cantrips and Amps
   slug: psi-cantrips-and-amps
