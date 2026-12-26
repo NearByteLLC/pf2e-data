@@ -1,5 +1,6 @@
-# Player Core p. 233. A Stride whose move through one enemy's space checks Acrobatics against its Reflex DC. Tumbling
-# Through with Climb, Fly, or Swim is not declared.
+# Player Core p. 233. A Stride, or a Climb, Fly, or Swim by a creature with that Speed, whose move through one enemy's
+# space checks Acrobatics against its Reflex DC. Not declared: tumbling through with any other action, or with a Climb or
+# Swim made by an Athletics check.
 id: tumble-through
 cost:
   kind: actions
@@ -9,6 +10,10 @@ traits:
 subordinateActions:
   steps:
   - kind: stride
+    instead:
+    - climb
+    - fly
+    - swim
     check:
       purpose: tumbleThrough
       statistic: acrobatics
