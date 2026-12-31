@@ -1,8 +1,14 @@
-# Player Core 2 p. 169. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 169. A reaction on each enemy's turn, for Opportune Riposte or Reactive Strike only.
 id: inexhaustible-countermoves
 level: 20
 traits:
 - swashbuckler
+effects:
+- kind: grantReaction
+  uses:
+  - opportune-riposte
+  - reactive-strike
+  onEnemyTurns: true
 category: class
 presentation:
   name: Inexhaustible Countermoves

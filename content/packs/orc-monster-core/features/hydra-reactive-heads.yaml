@@ -1,6 +1,11 @@
-# generated
-# Monster Core p. 204. Hydra: carried for its stat-block text.
+# Monster Core p. 204. Hydra: four extra reactions each turn for Reactive Strike only, one for each of its five heads
+# beyond the first. Not declared: the loss of one with each severed head, since a head is no part the engine tracks.
 id: hydra-reactive-heads
+effects:
+- kind: grantReaction
+  uses:
+  - reactive-strike
+  count: 4
 presentation:
   name: Reactive Heads
   slug: hydra-reactive-heads

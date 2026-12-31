@@ -1,8 +1,21 @@
-# Player Core p. 151. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 151. A reaction on each enemy's turn, for the reactions of the fighter's feats and class features that
+# this pack carries as actions, and for Shield Block, which the class gives. Not declared: Desperate Finisher, which is
+# carried as text.
 id: boundless-reprisals
 level: 20
 traits:
 - fighter
+effects:
+- kind: grantReaction
+  uses:
+  - reactive-strike
+  - shield-block
+  - reactive-shield-action
+  - guardians-deflection-action
+  - dueling-riposte-action
+  - twin-riposte-action
+  - cut-from-the-air-action
+  onEnemyTurns: true
 category: class
 presentation:
   name: Boundless Reprisals

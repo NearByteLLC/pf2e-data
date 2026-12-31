@@ -1,9 +1,13 @@
-# Player Core 2 p. 167. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite Opportune Riposte, a class feature that a prerequisite cannot name.
+# Player Core 2 p. 167. An extra reaction each turn for Opportune Riposte only. Not declared: the
+# prerequisite Opportune Riposte, a class feature that a prerequisite cannot name.
 id: reflexive-riposte
 level: 10
 traits:
 - swashbuckler
+effects:
+- kind: grantReaction
+  uses:
+  - opportune-riposte
 category: class
 presentation:
   name: Reflexive Riposte
