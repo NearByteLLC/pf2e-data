@@ -1,5 +1,5 @@
 # Player Core pp. 290-291. The Price is for five sacks. A sack holds 8 Bulk, and one that holds 2 Bulk or less can be
-# worn. Not declared: the two hands it takes to move items in and out.
+# worn. Moving an item in or out takes two hands, and no other action is printed for it.
 id: sack
 category: gear
 level: 0
@@ -9,6 +9,8 @@ bulk: 'L'
 container:
   capacity: '8'
   wornCapacity: 2
+  closes: false
+  hands: 2
 usage:
   kind: held
   hands: 1
