@@ -1,5 +1,5 @@
-# Player Core p. 379. A cone that dazzles or blinds by Fortitude save, the area doubling from 3rd rank. Not declared:
-# the Interact action that ends blinded early.
+# Player Core p. 379. A cone that dazzles or blinds by Fortitude save, the area doubling from 3rd rank. On a failure an
+# Interact action of the creature ends blinded early.
 id: dazzling-flash
 rank: 1
 focus: true
@@ -42,6 +42,7 @@ outcomes:
     duration:
       kind: rounds
       amount: 1
+    endsWhen: bearerInteracts
   - kind: applyCondition
     condition: dazzled
     duration:

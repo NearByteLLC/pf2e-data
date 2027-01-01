@@ -1,7 +1,6 @@
 # Player Core 2 p. 229. Thievery against the target’s Reflex DC under the content tag `dirty-trick`, which a rascal’s
-# panache feature reads. The condition on a success ends after 1 round; on a critical success it has no timed end, so
-# it stays until the host ends it (the target’s Interact action). Not declared: that the target is within melee reach,
-# which the host checks.
+# panache feature reads. The target ends the condition with an Interact action; on a success it also ends after 1 round.
+# Not declared: that the target is within melee reach, which the host checks.
 id: dirty-trick-action
 cost:
   kind: actions
@@ -25,10 +24,12 @@ outcomes:
   - kind: applyCondition
     condition: clumsy
     value: 1
+    endsWhen: bearerInteracts
   success:
   - kind: applyCondition
     condition: clumsy
     value: 1
+    endsWhen: bearerInteracts
     duration:
       kind: rounds
       amount: 1
