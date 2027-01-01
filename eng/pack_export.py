@@ -48,6 +48,7 @@ ITEM_FIELDS = (
     "bulk",
     "carriedBulk",
     "container",
+    "toolkit",
     "bundle",
     "comesWith",
     "formulas",

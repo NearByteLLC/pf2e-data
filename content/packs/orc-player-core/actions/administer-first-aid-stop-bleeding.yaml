@@ -1,0 +1,48 @@
+# Player Core p. 241. The second use of Administer First Aid: a creature that takes persistent bleed damage. The DC is that of the
+# effect that caused the bleed. A success is assisted recovery with the lowered DC, which counts as the round's one (p. 445).
+id: administer-first-aid-stop-bleeding
+cost:
+  kind: actions
+  amount: 2
+traits:
+- manipulate
+requirements:
+- kind: tool
+  any:
+  - healers-toolkit
+  - expanded-healers-toolkit
+rangeFeet: 5
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: medicine
+  dc:
+    of: persistentDamage
+    damageType: bleed
+outcomes:
+  criticalSuccess:
+  - kind: assistRecovery
+    damageType: bleed
+    fitting: true
+  success:
+  - kind: assistRecovery
+    damageType: bleed
+    fitting: true
+  criticalFailure:
+  - kind: takePersistentDamage
+    damageType: bleed
+presentation:
+  name: 'Administer First Aid: Stop Bleeding'
+  slug: administer-first-aid-stop-bleeding
+  description: |-
+    **Requirements** You’re wearing or holding a healer’s toolkit.
+
+    You perform first aid on an adjacent creature that is dying or bleeding. If a creature is both dying and bleeding, choose which ailment you’re trying to treat before you roll. You can Administer First Aid again to attempt to remedy the other effect.
+
+    - **Stop Bleeding** Attempt a Medicine check on a creature that is taking persistent bleed damage. The DC is usually the DC of the effect that caused the bleed.
+
+    **Success** If you’re trying to stabilize, the target loses the dying condition (but remains unconscious). If you’re trying to stop bleeding, the target benefits from an assisted recovery with the lowered DC for particularly appropriate help.
+
+    **Critical Failure** If you were trying to stabilize, the target’s dying value increases by 1. If you were trying to stop bleeding, the target immediately takes an amount of damage equal to its persistent bleed damage.

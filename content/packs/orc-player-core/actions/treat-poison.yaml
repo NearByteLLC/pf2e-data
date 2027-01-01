@@ -1,14 +1,46 @@
-# Player Core p. 242. A Medicine action (trained). Carried for its stat-block text: the action reports `treat-poison` to
-# the host, which runs it.
+# Player Core p. 242. A Medicine action (trained). A failure still counts as the one attempt before the creature's next save
+# against the poison, so it declares a modifier of 0.
 id: treat-poison
 cost:
   kind: actions
   amount: 1
 traits:
 - manipulate
-effects:
-- kind: reportInformation
-  topic: treat-poison
+requirements:
+- kind: training
+  statistic: medicine
+  rank: trained
+- kind: tool
+  any:
+  - healers-toolkit
+  - expanded-healers-toolkit
+rangeFeet: 5
+target:
+  kind: creature
+  count: 1
+check:
+  context: skill
+  statistic: medicine
+  dc:
+    of: affliction
+    trait: poison
+outcomes:
+  criticalSuccess:
+  - kind: treatAffliction
+    trait: poison
+    modifier: 4
+  success:
+  - kind: treatAffliction
+    trait: poison
+    modifier: 2
+  failure:
+  - kind: treatAffliction
+    trait: poison
+    modifier: 0
+  criticalFailure:
+  - kind: treatAffliction
+    trait: poison
+    modifier: -2
 presentation:
   name: Treat Poison
   slug: treat-poison

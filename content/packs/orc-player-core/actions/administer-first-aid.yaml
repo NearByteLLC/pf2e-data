@@ -1,12 +1,13 @@
-# Player Core p. 241. A Medicine action (untrained). Carried for its stat-block text: the action reports `administer-
-# first-aid` to the host, which runs it. Not declared: the Medicine check against the recovery or bleed DC, and its
-# results.
+# Player Core p. 241. A Medicine action (untrained). The actor chooses which ailment to treat before the roll, so each of the
+# two is an action of its own: administer-first-aid-stabilize and administer-first-aid-stop-bleeding. This entry carries the
+# printed block.
 id: administer-first-aid
 cost:
   kind: actions
   amount: 2
 traits:
 - manipulate
+displayOnly: true
 effects:
 - kind: reportInformation
   topic: administer-first-aid
