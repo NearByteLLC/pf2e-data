@@ -193,6 +193,8 @@ fixture is explicitly marked and describes no published content.
   that leaves the ORC set or targets the synthetic fixture fails.
 - **Expected counts** — a pack declares how many definitions of each kind it should export,
   including `deities: 0`. A stray entry fails before the scan runs.
+- **Feat levels** — every feat states its printed level, a whole number from 1 to 20. The engine reads a missing
+  level as 0 and reports no issue, so the gate is the only place the omission is caught.
 - **Gate self-tests** — the gate is tested against seeded violations, so a gate that silently stops
   working fails the build.
 

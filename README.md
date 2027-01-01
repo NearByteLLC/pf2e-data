@@ -195,6 +195,8 @@ The engine deliberately does not enforce content policy. This repository does:
   game pack, not an ORC source pack.
 - **Provenance and counts.** Every pack has a provenance manifest that records its role, source, reviewed pages,
   excluded categories, per-pack kind allowlist, and expected count for each schema kind.
+- **Feat levels.** Every feat states its printed level, from 1 to 20. The engine reads a missing level as 0 and
+  reports no issue, so the omission is refused here.
 - **Reserved-material scan.** `eng/reserved-terms.txt` lists the reserved names, and every ORC pack is scanned
   against it; an ORC pack fails when the list is empty. The preflight scans authored YAML and the generated
   presentation entries; license and provenance fields are excluded from the scan. The list lives in the

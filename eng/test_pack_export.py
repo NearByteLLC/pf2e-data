@@ -599,6 +599,34 @@ class PackExportTests(unittest.TestCase):
         self.assertIn("setting slot 'fixture-order': its kind differs from the 'organization'", joined)
         self.assertIn("its presentation name must be the fallback", joined)
 
+    def test_a_feat_must_state_its_level(self) -> None:
+        def feat(name: str, **members: object) -> dict:
+            return {"id": name, **members, "presentation": {"name": "Test Feat"}}
+
+        refused = [
+            feat("feat-without-level"),
+            feat("feat-level-null", level=None),
+            feat("feat-level-zero", level=0),
+            feat("feat-level-too-high", level=21),
+            feat("feat-level-text", level="1"),
+            feat("feat-level-boolean", level=True),
+        ]
+        accepted = [feat("feat-level-one", level=1), feat("feat-level-twenty", level=20)]
+
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            _write_pack(root, {"feats": refused + accepted})
+            _write_policy(root)
+
+            problems = [
+                problem for problem in pack_export.check_policy(root) if "printed 'level'" in problem
+            ]
+
+        self.assertEqual(len(problems), len(refused))
+
+        for entry in refused:
+            self.assertTrue(any(f"feat '{entry['id']}'" in problem for problem in problems))
+
     def test_expected_counts_are_enforced(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

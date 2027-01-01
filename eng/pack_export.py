@@ -1868,6 +1868,22 @@ def _check_declared_slots(
             )
 
 
+def _check_feat_levels(pack: Pack, problems: list[str]) -> None:
+    """Every feat states its printed level, from 1 to 20.
+
+    The engine reads a feat without a level as level 0, which no book prints, so the omission loads without an
+    issue and shows only where a game lists the feat.
+    """
+    for feat in pack.definitions.get("feats", []):
+        level = feat.get("level")
+
+        if type(level) is not int or not 1 <= level <= 20:
+            problems.append(
+                f"{pack.directory}: feat '{feat.get('id')}' must state its printed 'level', "
+                "a whole number from 1 to 20."
+            )
+
+
 def check_policy(root: Path) -> list[str]:
     problems: list[str] = []
     packs, shape_problems = collect(root)
@@ -1959,6 +1975,8 @@ def check_policy(root: Path) -> list[str]:
                     f"{pack.directory}: definition kind '{kind}' is not permitted "
                     "by policy."
                 )
+
+        _check_feat_levels(pack, problems)
 
         if role == "orc":
             _check_declared_slots(pack, setting_slots, problems)
