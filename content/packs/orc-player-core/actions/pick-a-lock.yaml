@@ -1,14 +1,25 @@
-# Player Core p. 247. A Thievery action (trained). Carried for its stat-block text: the action reports `pick-a-lock` to
-# the host, which runs it.
+# Player Core p. 247. A Thievery action (trained). The check is tagged so that it may name a locked door of the
+# battlefield, which supplies its DC and keeps the successes, or otherwise takes a DC from the host. Not declared: the
+# toolkit that breaks on a critical failure, and improvised picks, which the GM allows.
 id: pick-a-lock
 cost:
   kind: actions
   amount: 2
 traits:
 - manipulate
-effects:
-- kind: reportInformation
-  topic: pick-a-lock
+requirements:
+- kind: training
+  statistic: thievery
+  rank: trained
+- kind: tool
+  any:
+  - thieves-toolkit
+  - infiltrator-thieves-toolkit
+check:
+  context: skill
+  statistic: thievery
+  dc: host
+  tag: pickLock
 presentation:
   name: Pick a Lock
   slug: pick-a-lock

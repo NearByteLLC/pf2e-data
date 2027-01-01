@@ -1,15 +1,17 @@
-# Player Core p. 234. An Athletics action (untrained). Carried for its stat-block text: the action reports `force-open`
-# to the host, which runs it. Not declared: the Athletics check against the object’s DC, and the –2 item penalty without
-# a crowbar.
+# Player Core p. 234. An Athletics action (untrained). The check is tagged so that it may name a door of the battlefield,
+# which supplies its DC and changes by the degree, or otherwise takes a DC from the host. Not declared: the –2 item
+# penalty without a crowbar, which waits on an engine member that reads the tool held.
 id: force-open
 cost:
   kind: actions
   amount: 1
 traits:
 - attack
-effects:
-- kind: reportInformation
-  topic: force-open
+check:
+  context: skill
+  statistic: athletics
+  dc: host
+  tag: forceOpen
 presentation:
   name: Force Open
   slug: force-open
