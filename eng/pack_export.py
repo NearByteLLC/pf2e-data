@@ -49,6 +49,7 @@ ITEM_FIELDS = (
     "carriedBulk",
     "container",
     "bundle",
+    "comesWith",
     "formulas",
     "formulaOf",
     "usage",
