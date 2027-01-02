@@ -1,4 +1,6 @@
-# Howl of the Wild p. 25. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Howl of the Wild p. 25. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Trains Crafting, Medicine, or Performance, as chosen (another skill when the answer is already trained, by the
+# overlap rule). Not declared: the proficiency bonus while Following the Expert untrained.
 id: learn-by-watching
 level: 1
 traits:
@@ -6,6 +8,14 @@ traits:
 prerequisites:
 - kind: trait
   trait: awakened-animal
+choices:
+- name: learnByWatchingSkill
+  kind: skill
+  applies: training
+  options:
+  - crafting
+  - medicine
+  - performance
 category: ancestry
 presentation:
   name: Learn by Watching

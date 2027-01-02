@@ -1,5 +1,6 @@
 # Battlecry! p. 15. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Grants the Dirty Trick feat. Its action is not declared.
+# Trains Thievery (another skill if already trained, by the overlap rule) and Underworld Lore, and grants the Dirty
+# Trick feat. Its action is not declared.
 id: planar-traveler
 level: 17
 traits:
@@ -10,6 +11,10 @@ prerequisites:
 - kind: feat
   feat: plane-hop
 grants:
+- kind: proficiency
+  value: thievery
+- kind: lore
+  value: Underworld
 - kind: feat
   value: dirty-trick
 category: ancestry

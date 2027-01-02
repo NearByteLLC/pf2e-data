@@ -1,0 +1,41 @@
+# Player Core 2 p. 220. The Additional Lore of Viking Dedication. Not a grant of the feat itself: the engine keeps one copy of a granted
+# feat, so a second Additional Lore, from an ancestry’s Lore feat or a background, would refuse the build.
+id: viking-dedication-lore
+level: 2
+traits:
+- archetype
+choices:
+- name: vikingDedicationSailingLore
+  kind: lore
+  applies: lore
+  options:
+  - Sailing
+- name: vikingDedicationWarfareLore
+  kind: lore
+  applies: lore
+  options:
+  - Warfare
+proficiencyIncreases:
+- level: 3
+  choice: vikingDedicationSailingLore
+  rank: expert
+- level: 7
+  choice: vikingDedicationSailingLore
+  rank: master
+- level: 15
+  choice: vikingDedicationSailingLore
+  rank: legendary
+- level: 3
+  choice: vikingDedicationWarfareLore
+  rank: expert
+- level: 7
+  choice: vikingDedicationWarfareLore
+  rank: master
+- level: 15
+  choice: vikingDedicationWarfareLore
+  rank: legendary
+presentation:
+  name: Viking Dedication (Lore)
+  slug: viking-dedication-lore
+  description: |-
+    You become trained in Sailing Lore and Warfare Lore. At 3rd, 7th, and 15th levels, you gain an additional skill increase you can apply only to each of those Lores.

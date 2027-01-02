@@ -1,7 +1,8 @@
 # Player Core p. 82. A feat of the elf mixed-ancestry heritage: it requires mixed-ancestry-elf and carries the elf
-# trait, since the heritage's own coined trait is Reserved Material. Carried for builds, prerequisites, and its stat-
-# block text; the host applies the rule.
-# The heritage's coined name is Reserved Material; the text names the mixed-ancestry heritage generically.
+# trait, since the heritage's own coined trait is Reserved Material. Carried for builds, prerequisites, and its
+# stat-block text; the host applies the rest of the rule. Trains Performance (another skill if already trained, by the
+# overlap rule) and grants the Impressive Performance feat. The heritage's coined name is Reserved Material; the text
+# names the mixed-ancestry heritage generically.
 id: earned-glory
 level: 1
 traits:
@@ -9,6 +10,11 @@ traits:
 prerequisites:
 - kind: heritage
   heritage: mixed-ancestry-elf
+grants:
+- kind: proficiency
+  value: performance
+- kind: feat
+  value: impressive-performance
 category: ancestry
 presentation:
   name: Earned Glory

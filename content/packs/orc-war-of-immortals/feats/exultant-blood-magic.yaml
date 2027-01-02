@@ -1,5 +1,6 @@
-# War of Immortals p. 61. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite legendary in Arcana or Religion, depending on your chosen tradition.
+# War of Immortals p. 61. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Raises the bloodrager archetype’s source to master. Not declared: the spell slots and the repertoire, which no
+# feat of the archetype declares; the prerequisite legendary in Arcana or Religion, depending on your chosen tradition.
 id: exultant-blood-magic
 level: 18
 traits:
@@ -7,6 +8,12 @@ traits:
 prerequisites:
 - kind: feat
   feat: surging-blood-magic
+spellcasting:
+  extend:
+    source: bloodrager-dedication
+    proficiencyIncreases:
+    - level: 18
+      rank: master
 category: archetype
 presentation:
   name: Exultant Blood Magic

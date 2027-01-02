@@ -1,5 +1,8 @@
 # War of Immortals p. 60. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Grants the Harvest Blood action.
+# rule. Declares the archetype’s spellcasting source: spontaneous spells of the chosen tradition, arcane or divine,
+# keyed on Charisma, trained, with 2 cantrips. Trains the tradition’s skill (another skill if already trained, by the
+# overlap rule) and grants the Harvest Blood action. Not declared: that one cantrip needs a spell attack roll, the rage
+# trait of the spells, and the drained condition they cost.
 id: bloodrager-dedication
 level: 2
 traits:
@@ -10,8 +13,36 @@ prerequisites:
 - kind: classOption
   classOption: bloodrager-instinct
 grants:
+- kind: proficiency
+  value: arcana
+  when:
+    kind: choice
+    name: bloodragerTradition
+    is: arcane
+- kind: proficiency
+  value: religion
+  when:
+    kind: choice
+    name: bloodragerTradition
+    is: divine
 - kind: action
   value: harvest-blood
+choices:
+- name: bloodragerTradition
+  kind: tradition
+  options:
+  - arcane
+  - divine
+spellcasting:
+  source:
+    tradition:
+      choice: bloodragerTradition
+    type: spontaneous
+    keyAttribute: charisma
+    proficiency: trained
+    cantrips:
+    - level: 2
+      count: 2
 category: archetype
 presentation:
   name: Bloodrager Dedication

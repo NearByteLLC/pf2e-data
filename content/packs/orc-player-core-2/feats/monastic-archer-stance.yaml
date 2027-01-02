@@ -1,11 +1,16 @@
-# Player Core 2 p. 118. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Grants
-# its stance action, monastic-archer-stance-action, which carries the stance rule as far as the engine expresses it. Not
-# declared: the Special training in longbows, shortbows, and monk bows and its rise with expert and master strikes.
+# Player Core 2 p. 118. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Trains the longbow and the shortbow, and grants its stance action, monastic-archer-stance-action, which carries
+# the stance rule as far as the engine expresses it. Not declared: the bows with the monk trait, which are all in a
+# later book this pack cannot name, and the rise with expert and master strikes, since no row names a weapon.
 id: monastic-archer-stance
 level: 1
 traits:
 - monk
 grants:
+- kind: weaponTraining
+  value: longbow
+- kind: weaponTraining
+  value: shortbow
 - kind: action
   value: monastic-archer-stance-action
 category: class

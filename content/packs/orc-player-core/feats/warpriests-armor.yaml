@@ -1,4 +1,6 @@
-# Player Core p. 116. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 116. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains heavy armor, and makes it expert at 13th level, when the doctrine the feat requires makes medium armor expert.
+# Not declared: the lower Bulk of the armor.
 id: warpriests-armor
 level: 2
 traits:
@@ -6,6 +8,13 @@ traits:
 prerequisites:
 - kind: classOption
   classOption: warpriest
+proficiencyIncreases:
+- level: 2
+  armorCategory: heavy
+  rank: trained
+- level: 13
+  armorCategory: heavy
+  rank: expert
 category: class
 presentation:
   name: Warpriest’s Armor

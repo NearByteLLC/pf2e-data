@@ -1,6 +1,8 @@
-# Player Core 2 p. 178. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite trained in at least one skill and expert in at least one skill; the two skill increases,
-# the skill feat, and the limit of five selections.
+# Player Core 2 p. 178. Raises one chosen skill from expert to master and another from trained to expert, each only from
+# the rank printed, gives a skill feat, and may be taken five times. The printed prerequisite is Investigator
+# Dedication, trained in at least one skill and expert in at least one skill; a skill held at expert or higher is also
+# trained, so the pack declares the expert test over the sixteen skills, as Player Core's Skill Mastery does. Not
+# declared: that the skill feat belongs to one of the two skills.
 id: skill-mastery-archetype
 level: 8
 traits:
@@ -8,7 +10,80 @@ traits:
 prerequisites:
 - kind: feat
   feat: investigator-dedication
+- kind: any
+  requirements:
+  - kind: training
+    statistic: acrobatics
+    rank: expert
+  - kind: training
+    statistic: arcana
+    rank: expert
+  - kind: training
+    statistic: athletics
+    rank: expert
+  - kind: training
+    statistic: crafting
+    rank: expert
+  - kind: training
+    statistic: deception
+    rank: expert
+  - kind: training
+    statistic: diplomacy
+    rank: expert
+  - kind: training
+    statistic: intimidation
+    rank: expert
+  - kind: training
+    statistic: medicine
+    rank: expert
+  - kind: training
+    statistic: nature
+    rank: expert
+  - kind: training
+    statistic: occultism
+    rank: expert
+  - kind: training
+    statistic: performance
+    rank: expert
+  - kind: training
+    statistic: religion
+    rank: expert
+  - kind: training
+    statistic: society
+    rank: expert
+  - kind: training
+    statistic: stealth
+    rank: expert
+  - kind: training
+    statistic: survival
+    rank: expert
+  - kind: training
+    statistic: thievery
+    rank: expert
 repeatable: true
+limits:
+  maxSelections: 5
+choices:
+- name: skillMasteryArchetypeMaster
+  kind: skill
+  count: 1
+- name: skillMasteryArchetypeExpert
+  kind: skill
+  count: 1
+additionalFeats:
+- category: skill
+  maxLevel:
+    of: level
+    minimum: 1
+proficiencyIncreases:
+- level: 8
+  choice: skillMasteryArchetypeMaster
+  rank: master
+  from: expert
+- level: 8
+  choice: skillMasteryArchetypeExpert
+  rank: expert
+  from: trained
 category: archetype
 presentation:
   name: Skill Mastery

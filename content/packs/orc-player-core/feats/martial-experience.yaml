@@ -1,4 +1,6 @@
-# Player Core p. 48. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 48. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains every weapon category at 11th level. Not declared: the level as the proficiency bonus with a weapon the
+# character is untrained in.
 id: martial-experience
 level: 5
 traits:
@@ -6,6 +8,19 @@ traits:
 prerequisites:
 - kind: trait
   trait: elf
+proficiencyIncreases:
+- level: 11
+  weaponCategory: unarmed
+  rank: trained
+- level: 11
+  weaponCategory: simple
+  rank: trained
+- level: 11
+  weaponCategory: martial
+  rank: trained
+- level: 11
+  weaponCategory: advanced
+  rank: trained
 category: ancestry
 presentation:
   name: Martial Experience

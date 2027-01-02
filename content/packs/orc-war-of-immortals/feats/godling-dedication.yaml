@@ -1,4 +1,7 @@
-# War of Immortals p. 131. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# War of Immortals p. 131. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. The domain is one of the table on p. 39 of Player Core, and its initial spell joins a divine focus source keyed
+# on the chosen attribute, expert in spell attack modifier and spell DC. Not declared: another domain the character has
+# access to, and the hierophant.
 id: godling-dedication
 level: 12
 traits:
@@ -7,6 +10,60 @@ traits:
 - mythic
 access:
 - mythic-character
+choices:
+- name: godlingAttribute
+  kind: attribute
+  options:
+  - wisdom
+  - charisma
+- name: godlingDomain
+  kind: domain
+  applies: initialSpell
+  options:
+  - air-domain
+  - ambition-domain
+  - cities-domain
+  - confidence-domain
+  - creation-domain
+  - darkness-domain
+  - death-domain
+  - destruction-domain
+  - dreams-domain
+  - earth-domain
+  - family-domain
+  - fate-domain
+  - fire-domain
+  - freedom-domain
+  - healing-domain
+  - indulgence-domain
+  - knowledge-domain
+  - luck-domain
+  - magic-domain
+  - might-domain
+  - moon-domain
+  - nature-domain
+  - nightmares-domain
+  - pain-domain
+  - passion-domain
+  - perfection-domain
+  - protection-domain
+  - secrecy-domain
+  - sun-domain
+  - travel-domain
+  - trickery-domain
+  - truth-domain
+  - tyranny-domain
+  - undeath-domain
+  - water-domain
+  - wealth-domain
+  - zeal-domain
+spellcasting:
+  source:
+    tradition: divine
+    type: focus
+    keyAttribute:
+      choice: godlingAttribute
+    proficiency: expert
 category: archetype
 presentation:
   name: Godling Dedication

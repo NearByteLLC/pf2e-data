@@ -1,4 +1,5 @@
-# Player Core p. 72. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 72. Trains Nature (another skill if already trained, by the overlap rule) and grants Pet or Train
+# Animal, as chosen.
 id: beast-trainer
 level: 1
 traits:
@@ -6,6 +7,27 @@ traits:
 prerequisites:
 - kind: trait
   trait: orc
+choices:
+- name: beastTrainerFeat
+  kind: option
+  options:
+  - pet
+  - train-animal
+grants:
+- kind: proficiency
+  value: nature
+- kind: feat
+  value: pet
+  when:
+    kind: choice
+    name: beastTrainerFeat
+    is: pet
+- kind: feat
+  value: train-animal
+  when:
+    kind: choice
+    name: beastTrainerFeat
+    is: train-animal
 category: ancestry
 presentation:
   name: Beast Trainer

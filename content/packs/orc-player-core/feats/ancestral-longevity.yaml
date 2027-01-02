@@ -1,5 +1,6 @@
-# Player Core p. 48. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite at least 100 years old.
+# Player Core p. 48. Carried for builds, prerequisites, and its stat-block text. Grants its action, offered at each
+# daily preparation, which trains one skill until the next. Not declared: a Lore skill as the chosen skill; the
+# prerequisite at least 100 years old.
 id: ancestral-longevity
 level: 1
 traits:
@@ -7,6 +8,9 @@ traits:
 prerequisites:
 - kind: trait
   trait: elf
+grants:
+- kind: action
+  value: ancestral-longevity-action
 category: ancestry
 presentation:
   name: Ancestral Longevity

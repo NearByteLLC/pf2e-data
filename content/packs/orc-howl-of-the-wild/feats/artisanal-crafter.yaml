@@ -1,4 +1,5 @@
-# Howl of the Wild p. 42. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Howl of the Wild p. 42. Trains Crafting (another skill if already trained, by the overlap rule) and grants Specialty
+# Crafting in one of the three specialties printed.
 id: artisanal-crafter
 level: 1
 traits:
@@ -6,6 +7,20 @@ traits:
 prerequisites:
 - kind: trait
   trait: minotaur
+choices:
+- name: artisanalCrafterSpecialty
+  kind: option
+  options:
+  - blacksmithing
+  - leatherworking
+  - stonemasonry
+grants:
+- kind: proficiency
+  value: crafting
+- kind: feat
+  value: specialty-crafting
+  bind:
+    specialtyCraftingSpecialty: artisanalCrafterSpecialty
 category: ancestry
 presentation:
   name: Artisanal Crafter

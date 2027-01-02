@@ -1,9 +1,19 @@
-# Player Core 2 p. 190. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 190. Declares a divine focus source keyed on Charisma, trained in spell attack modifier and spell DC,
+# and grants *lay on hands*.
 id: blessed-one-dedication
 level: 2
 traits:
 - archetype
 - dedication
+grants:
+- kind: spell
+  value: lay-on-hands
+spellcasting:
+  source:
+    tradition: divine
+    type: focus
+    keyAttribute: charisma
+    proficiency: trained
 category: archetype
 presentation:
   name: Blessed One Dedication

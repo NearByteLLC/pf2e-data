@@ -1,5 +1,5 @@
-# Player Core 2 p. 179. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: the prerequisite expert in at least one saving throw.
+# Player Core 2 p. 179. Raises the chosen saving throw from expert to master. The row requires expert in it, which
+# stands for the printed prerequisite expert in at least one saving throw.
 id: perfections-path
 level: 12
 traits:
@@ -7,6 +7,18 @@ traits:
 prerequisites:
 - kind: feat
   feat: monk-dedication
+choices:
+- name: perfectionsPathSave
+  kind: skill
+  options:
+  - fortitude
+  - reflex
+  - will
+proficiencyIncreases:
+- level: 12
+  choice: perfectionsPathSave
+  rank: master
+  from: expert
 category: archetype
 presentation:
   name: Perfection’s Path

@@ -1,6 +1,8 @@
-# Player Core 2 p. 118. Grants access to every uncommon weapon with the monk trait. Not declared: the training in simple
-# and martial monk weapons and its rise with unarmed attacks, the monk trait for a familiar agile or finesse weapon, using
-# monk weapons with monk feats, and the critical specialization, which the host applies.
+# Player Core 2 p. 118. Grants access to every uncommon weapon with the monk trait, and trains the simple and martial
+# monk weapons of Player Core by name. The trait alone would also train the advanced ones a later book adds. Not
+# declared: the simple and martial monk weapons of later books, the rise with unarmed attacks (counting a weapon as an
+# unarmed attack would clash with a familiarity feat that counts it as simple), the monk trait for a familiar agile or
+# finesse weapon, using monk weapons with monk feats, and the critical specialization, which the host applies.
 id: monastic-weaponry
 accessGrants:
 - category: weapon
@@ -9,6 +11,25 @@ accessGrants:
 level: 1
 traits:
 - monk
+grants:
+- kind: weaponTraining
+  value: bo-staff
+- kind: weaponTraining
+  value: kama
+- kind: weaponTraining
+  value: katar
+- kind: weaponTraining
+  value: khakkara
+- kind: weaponTraining
+  value: nunchaku
+- kind: weaponTraining
+  value: sai
+- kind: weaponTraining
+  value: shuriken
+- kind: weaponTraining
+  value: staff
+- kind: weaponTraining
+  value: temple-sword
 category: class
 presentation:
   name: Monastic Weaponry

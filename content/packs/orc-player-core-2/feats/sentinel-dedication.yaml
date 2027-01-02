@@ -1,9 +1,18 @@
-# Player Core 2 p. 215. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 215. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Trains light and medium armor. Not declared: heavy armor for a character already trained in both, and the armor
+# ranks that follow the class’s.
 id: sentinel-dedication
 level: 2
 traits:
 - archetype
 - dedication
+proficiencyIncreases:
+- level: 2
+  armorCategory: light
+  rank: trained
+- level: 2
+  armorCategory: medium
+  rank: trained
 category: archetype
 presentation:
   name: Sentinel Dedication

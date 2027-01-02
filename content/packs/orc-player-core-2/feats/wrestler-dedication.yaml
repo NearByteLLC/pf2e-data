@@ -1,6 +1,7 @@
-# Player Core 2 p. 222. Carried for builds, prerequisites, and its stat-block text. Declared: the exemption from the -2
-# on a lethal attack with a nonlethal unarmed attack, a rule exception scoped to the unarmed trait (ADR 0379). Not
-# declared: expert Athletics and Titan Wrestler, and the bonus to Fortitude DC against Grapple and Swallow Whole.
+# Player Core 2 p. 222. Carried for builds, prerequisites, and its stat-block text. Raises Athletics to expert and
+# grants Titan Wrestler. Declared: the exemption from the -2 on a lethal attack with a nonlethal unarmed attack, a rule
+# exception scoped to the unarmed trait (ADR 0379). Not declared: the bonus to Fortitude DC against Grapple and Swallow
+# Whole.
 id: wrestler-dedication
 level: 2
 traits:
@@ -16,6 +17,13 @@ ruleExceptions:
   scope:
     kind: trait
     name: unarmed
+grants:
+- kind: feat
+  value: titan-wrestler
+proficiencyIncreases:
+- level: 2
+  statistic: athletics
+  rank: expert
 category: archetype
 presentation:
   name: Wrestler Dedication

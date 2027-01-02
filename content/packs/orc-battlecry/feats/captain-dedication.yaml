@@ -1,5 +1,7 @@
-# Battlecry! p. 82. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not declared:
-# the prerequisite you don’t have an animal companion; the prerequisite construct companion, or other companion that
+# Battlecry! p. 82. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains Diplomacy or Intimidation (another skill when the answer is already trained, by the overlap rule) and grants
+# Group Impression or Group Coercion. Not declared: another skill feat for a character who has both; the follower; the
+# prerequisite you don’t have an animal companion; the prerequisite construct companion, or other companion that
 # functions similarly.
 id: captain-dedication
 level: 2
@@ -11,6 +13,31 @@ prerequisites:
 - kind: attribute
   attribute: charisma
   minimum: 2
+choices:
+- name: captainDedicationSkill
+  kind: skill
+  applies: training
+  options:
+  - diplomacy
+  - intimidation
+- name: captainDedicationFeat
+  kind: option
+  options:
+  - group-impression
+  - group-coercion
+grants:
+- kind: feat
+  value: group-impression
+  when:
+    kind: choice
+    name: captainDedicationFeat
+    is: group-impression
+- kind: feat
+  value: group-coercion
+  when:
+    kind: choice
+    name: captainDedicationFeat
+    is: group-coercion
 category: archetype
 presentation:
   name: Captain Dedication

@@ -1,8 +1,33 @@
-# Battlecry! p. 32. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Battlecry! p. 32. Trains two skills (another skill when an answer is already trained, by the overlap rule), raises one
+# trained skill to expert, teaches one common language, and gives a general feat. May be taken twice. Not declared: that
+# the skill raised was trained before the feat and is not one of the two it trains.
 id: officers-education
 level: 8
 traits:
 - commander
+repeatable: true
+limits:
+  maxSelections: 2
+choices:
+- name: officersEducationTrained
+  kind: skill
+  count: 2
+  applies: training
+- name: officersEducationExpert
+  kind: skill
+- name: officersEducationLanguage
+  kind: language
+  applies: language
+additionalFeats:
+- category: general
+  maxLevel:
+    of: level
+    minimum: 1
+proficiencyIncreases:
+- level: 8
+  choice: officersEducationExpert
+  rank: expert
+  from: trained
 category: class
 presentation:
   name: Officer’s Education

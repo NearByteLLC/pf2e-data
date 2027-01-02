@@ -1,4 +1,6 @@
-# Battlecry! p. 68. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Battlecry! p. 68. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains advanced weapons. Not declared: expert in martial and advanced weapons with the weapon expertise class feature,
+# since no row or grant can depend on a class feature, and the damage of Bespell Strikes.
 id: arcana-of-iron
 level: 6
 traits:
@@ -14,6 +16,9 @@ prerequisites:
     feat: bespell-strikes-oracle
   - kind: feat
     feat: bespell-strikes-sorcerer
+grants:
+- kind: proficiency
+  value: advanced
 category: archetype
 presentation:
   name: Arcana of Iron

@@ -1,7 +1,8 @@
-# Player Core p. 72. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
-# The printed table names four orc holds, which are setting organizations: each is carried as a setting slot
-# (eng/setting-terms.yaml) in a list of each option's hold, skill, and tradition. The example that describes two of
-# their emblems is dropped.
+# Player Core p. 72. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains the skill of the option chosen (another skill when it is already trained, by the overlap rule); the skill names
+# the option. Not declared: the bonus to saves against spells of its tradition. The printed table names four orc holds,
+# which are setting organizations: each is carried as a setting slot (eng/setting-terms.yaml) in a list of each option's
+# hold, skill, and tradition. The example that describes two of their emblems is dropped.
 id: hold-mark
 level: 1
 traits:
@@ -9,6 +10,15 @@ traits:
 prerequisites:
 - kind: trait
   trait: orc
+choices:
+- name: holdMarkSkill
+  kind: skill
+  applies: training
+  options:
+  - diplomacy
+  - survival
+  - religion
+  - intimidation
 category: ancestry
 presentation:
   name: Hold Mark

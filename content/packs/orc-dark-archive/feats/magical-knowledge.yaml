@@ -1,5 +1,6 @@
-# Dark Archive p. 49. Carried for builds, prerequisites, and its stat-block text; the host applies the rule. Not
-# declared: training in a second of the four skills, the ranks gained, and the skill feats.
+# Dark Archive p. 49. Raises one of the four skills from expert to master and another from trained to expert, each only
+# from the rank printed, and gives two skill feats. Not declared: the prerequisite training in a second of the four
+# skills, which the second row requires in its place, and that each skill feat belongs to one of the two skills.
 id: magical-knowledge
 level: 8
 traits:
@@ -21,6 +22,38 @@ prerequisites:
   - kind: training
     statistic: religion
     rank: expert
+choices:
+- name: magicalKnowledgeMaster
+  kind: skill
+  count: 1
+  options:
+  - arcana
+  - nature
+  - occultism
+  - religion
+- name: magicalKnowledgeExpert
+  kind: skill
+  count: 1
+  options:
+  - arcana
+  - nature
+  - occultism
+  - religion
+additionalFeats:
+- category: skill
+  count: 2
+  maxLevel:
+    of: level
+    minimum: 1
+proficiencyIncreases:
+- level: 8
+  choice: magicalKnowledgeMaster
+  rank: master
+  from: expert
+- level: 8
+  choice: magicalKnowledgeExpert
+  rank: expert
+  from: trained
 category: archetype
 presentation:
   name: Magical Knowledge

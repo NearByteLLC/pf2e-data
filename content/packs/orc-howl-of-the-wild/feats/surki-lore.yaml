@@ -1,5 +1,6 @@
 # Howl of the Wild p. 50. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Trains Surki Lore.
+# rule. Trains Survival and the skill of the magiphage tradition (another skill for each already trained, by the overlap
+# rule), and Surki Lore. The choice has the name of the magiphage feature’s own, so the two share one answer.
 id: surki-lore
 level: 1
 traits:
@@ -8,8 +9,37 @@ prerequisites:
 - kind: trait
   trait: surki
 grants:
+- kind: proficiency
+  value: survival
+- kind: proficiency
+  value: arcana
+  when:
+    kind: choice
+    name: magiphageTradition
+    is: arcane
+- kind: proficiency
+  value: religion
+  when:
+    kind: choice
+    name: magiphageTradition
+    is: divine
+- kind: proficiency
+  value: occultism
+  when:
+    kind: choice
+    name: magiphageTradition
+    is: occult
+- kind: proficiency
+  value: nature
+  when:
+    kind: choice
+    name: magiphageTradition
+    is: primal
 - kind: lore
   value: Surki
+choices:
+- name: magiphageTradition
+  kind: tradition
 category: ancestry
 presentation:
   name: Surki Lore

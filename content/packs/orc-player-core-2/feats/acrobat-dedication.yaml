@@ -1,4 +1,5 @@
-# Player Core 2 p. 183. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 183. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Raises Acrobatics to expert, to master at 7th level, and to legendary at 15th.
 id: acrobat-dedication
 level: 2
 traits:
@@ -8,6 +9,16 @@ prerequisites:
 - kind: training
   statistic: acrobatics
   rank: trained
+proficiencyIncreases:
+- level: 2
+  statistic: acrobatics
+  rank: expert
+- level: 7
+  statistic: acrobatics
+  rank: master
+- level: 15
+  statistic: acrobatics
+  rank: legendary
 category: archetype
 presentation:
   name: Acrobat Dedication

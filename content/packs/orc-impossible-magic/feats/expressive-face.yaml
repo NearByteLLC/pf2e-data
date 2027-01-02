@@ -1,4 +1,6 @@
-# Impossible Magic p. 110. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Impossible Magic p. 110. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Trains Diplomacy (another skill if already trained, by the overlap rule) and grants the Glad-Hand feat, waiving
+# its prerequisites.
 id: expressive-face
 level: 1
 traits:
@@ -6,6 +8,12 @@ traits:
 prerequisites:
 - kind: trait
   trait: automaton
+grants:
+- kind: proficiency
+  value: diplomacy
+- kind: feat
+  value: glad-hand
+  waivesPrerequisites: true
 category: ancestry
 presentation:
   name: Expressive Face

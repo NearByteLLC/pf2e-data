@@ -1,4 +1,5 @@
-# Battlecry! p. 52. Raises the commander class DC to expert. Not declared: the Warfare Lore rank.
+# Battlecry! p. 52. Raises the commander class DC and Warfare Lore to expert; the Lore rank is the paired feature’s. Not
+# declared: the other Lore a character who is already an expert in Warfare Lore raises or trains instead.
 id: officers-expertise
 level: 12
 traits:
@@ -11,6 +12,12 @@ proficiencyIncreases:
   statistic: classDc
   class: commander
   rank: expert
+grants:
+- kind: feature
+  value: officers-expertise-warfare-lore
+  answers:
+    officersExpertiseLore:
+    - Warfare
 category: archetype
 presentation:
   name: Officer’s Expertise

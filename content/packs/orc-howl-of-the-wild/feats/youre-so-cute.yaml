@@ -1,4 +1,6 @@
-# Howl of the Wild p. 26. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Howl of the Wild p. 26. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
+# rule. Trains Performance (another skill if already trained, by the overlap rule) and grants the Impressive Performance
+# feat.
 id: youre-so-cute
 level: 1
 traits:
@@ -6,6 +8,11 @@ traits:
 prerequisites:
 - kind: trait
   trait: awakened-animal
+grants:
+- kind: proficiency
+  value: performance
+- kind: feat
+  value: impressive-performance
 category: ancestry
 presentation:
   name: You’re So Cute!

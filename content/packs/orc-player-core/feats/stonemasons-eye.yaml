@@ -1,4 +1,6 @@
-# Player Core p. 44. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 44. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Trains Crafting. Not declared: Specialty Crafting for a character already trained in it, since no grant can depend on
+# a rank.
 id: stonemasons-eye
 level: 1
 traits:
@@ -6,6 +8,10 @@ traits:
 prerequisites:
 - kind: trait
   trait: dwarf
+proficiencyIncreases:
+- level: 1
+  statistic: crafting
+  rank: trained
 category: ancestry
 presentation:
   name: Stonemason’s Eye

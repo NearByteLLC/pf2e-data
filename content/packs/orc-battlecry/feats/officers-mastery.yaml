@@ -1,4 +1,5 @@
-# Battlecry! p. 52. Raises the commander class DC to master. Not declared: the Warfare Lore rank.
+# Battlecry! p. 52. Raises the commander class DC and Warfare Lore to master; the Lore rank is the paired feature’s. Not
+# declared: the other Lore a character who is already a master in Warfare Lore raises or trains instead.
 id: officers-mastery
 level: 18
 traits:
@@ -11,6 +12,12 @@ proficiencyIncreases:
   statistic: classDc
   class: commander
   rank: master
+grants:
+- kind: feature
+  value: officers-mastery-warfare-lore
+  answers:
+    officersMasteryLore:
+    - Warfare
 category: archetype
 presentation:
   name: Officer’s Mastery
