@@ -1,5 +1,6 @@
 # Feybound p. 65. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Trains Acrobatics and Performance (another skill if already trained, by the overlap rule) and trains Faun Lore.
+# Trains Acrobatics and Performance (another skill if already trained, by the overlap rule) and grants Additional Lore
+# with its subject fixed to Faun.
 id: faun-lore
 level: 1
 traits:
@@ -12,8 +13,11 @@ grants:
   value: acrobatics
 - kind: proficiency
   value: performance
-- kind: lore
-  value: Faun
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Faun
 category: ancestry
 presentation:
   name: Faun Lore

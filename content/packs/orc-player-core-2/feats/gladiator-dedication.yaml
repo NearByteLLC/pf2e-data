@@ -1,6 +1,6 @@
 # Player Core 2 p. 201. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Additional Lore for Gladiatorial Lore is the granted feature’s: trained, or another Lore if already trained, and
-# the ranks at 3rd, 7th, and 15th level. Not declared: holding the Additional Lore feat itself.
+# rule. Grants Additional Lore with its subject fixed to Gladiatorial (another Lore if already trained, by the overlap
+# rule).
 id: gladiator-dedication
 level: 2
 traits:
@@ -10,10 +10,10 @@ prerequisites:
 - kind: feat
   feat: impressive-performance
 grants:
-- kind: feature
-  value: gladiator-dedication-lore
+- kind: feat
+  value: additional-lore
   answers:
-    gladiatorDedicationLore:
+    additionalLoreSubject:
     - Gladiatorial
 category: archetype
 presentation:

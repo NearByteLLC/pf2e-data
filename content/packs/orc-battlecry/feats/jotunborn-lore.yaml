@@ -1,5 +1,6 @@
 # Battlecry! p. 13. Trains Occultism and Survival (another skill for each already trained, by the overlap rule) and
-# Jotunborn Lore. Not declared: the later ranks Additional Lore gives, and the sage jotunborn’s second Lore.
+# grants Additional Lore with its subject fixed to Jotunborn. The sage jotunborn’s second Additional Lore is the granted
+# feature’s.
 id: jotunborn-lore
 level: 1
 traits:
@@ -12,8 +13,16 @@ grants:
   value: occultism
 - kind: proficiency
   value: survival
-- kind: lore
-  value: Jotunborn
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Jotunborn
+- kind: feature
+  value: jotunborn-lore-sage
+  when:
+    kind: heritage
+    heritage: sage-jotunborn
 category: ancestry
 presentation:
   name: Jotunborn Lore

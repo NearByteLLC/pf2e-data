@@ -1,6 +1,5 @@
-# Impossible Magic p. 92. Trains the chosen skill (another skill if already trained, by the overlap rule), and gives
-# two occult cantrips that have the illusion or the mental trait as innate spells. Not declared: expert in the skill
-# for a character already trained in it.
+# Impossible Magic p. 92. Trains the chosen skill, or makes the character an expert in it if already trained, and gives
+# two occult cantrips that have the illusion or the mental trait as innate spells.
 id: captivator-dedication
 level: 2
 traits:
@@ -21,7 +20,6 @@ prerequisites:
 choices:
 - name: captivatorDedicationSkill
   kind: skill
-  applies: training
   options:
   - deception
   - diplomacy
@@ -34,6 +32,12 @@ choices:
     traits:
     - illusion
     - mental
+proficiencyIncreases:
+- level: 2
+  choice: captivatorDedicationSkill
+  rank: trained
+  ifHeld:
+    rank: expert
 innateSpells:
 - choice: captivatorDedicationCantrips
   tradition: occult

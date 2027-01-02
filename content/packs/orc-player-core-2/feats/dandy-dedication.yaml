@@ -1,6 +1,6 @@
 # Player Core 2 p. 195. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Trains Deception and Society. Not declared: expert in either for a character already trained in it, which the
-# schema cannot state; and the Influence Rumor activity.
+# rule. Trains Deception and Society, or makes the character an expert in either one already trained. Not declared: the
+# Influence Rumor activity.
 id: dandy-dedication
 level: 2
 traits:
@@ -14,9 +14,13 @@ proficiencyIncreases:
 - level: 2
   statistic: deception
   rank: trained
+  ifHeld:
+    rank: expert
 - level: 2
   statistic: society
   rank: trained
+  ifHeld:
+    rank: expert
 category: archetype
 presentation:
   name: Dandy Dedication

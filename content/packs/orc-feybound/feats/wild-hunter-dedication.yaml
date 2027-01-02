@@ -1,4 +1,5 @@
-# Feybound p. 30. Knows Fey, grants darkvision, and trains Hunting Lore. Not declared: the hunting partner and the aura.
+# Feybound p. 30. Knows Fey, grants darkvision, and grants Additional Lore with its subject fixed to Hunting. Not
+# declared: the hunting partner and the aura.
 id: wild-hunter-dedication
 level: 8
 traits:
@@ -26,8 +27,11 @@ grants:
 - kind: sense
   value: darkvision
   acuity: precise
-- kind: lore
-  value: Hunting
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Hunting
 category: archetype
 presentation:
   name: Wild Hunter Dedication

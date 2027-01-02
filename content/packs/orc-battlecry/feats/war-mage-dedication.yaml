@@ -1,5 +1,5 @@
 # Battlecry! p. 68. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Trains Warfare Lore.
+# Grants Additional Lore with its subject fixed to Warfare (another Lore if already trained, by the overlap rule).
 id: war-mage-dedication
 level: 2
 traits:
@@ -11,8 +11,11 @@ prerequisites:
 - kind: spellcasting
   from: class
 grants:
-- kind: lore
-  value: Warfare
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Warfare
 category: archetype
 presentation:
   name: War Mage Dedication

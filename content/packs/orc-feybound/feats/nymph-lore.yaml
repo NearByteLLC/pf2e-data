@@ -1,5 +1,6 @@
 # Feybound p. 77. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Trains Nature and Survival (another skill if already trained, by the overlap rule) and trains Nymph Lore.
+# Trains Nature and Survival (another skill if already trained, by the overlap rule) and grants Additional Lore with its
+# subject fixed to Nymph.
 id: nymph-lore
 level: 1
 traits:
@@ -12,8 +13,11 @@ grants:
   value: nature
 - kind: proficiency
   value: survival
-- kind: lore
-  value: Nymph
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Nymph
 category: ancestry
 presentation:
   name: Nymph Lore

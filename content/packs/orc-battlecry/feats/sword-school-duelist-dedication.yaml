@@ -1,8 +1,9 @@
 # Battlecry! p. 54. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Trains Dueling Lore and Acrobatics or Athletics, whichever is chosen. Not declared: expert in the skill for a
-# character already trained in it, which the schema cannot state. Not declared: the prerequisite trained in martial
-# weapons; Organization slot `sword-school` stands for a name the printed text gives (eng/setting-terms.yaml). Region
-# slot `sword-school-region` stands for a name the printed text gives (eng/setting-terms.yaml).
+# Trains Acrobatics or Athletics, whichever is chosen, or makes the character an expert in it if already trained, and
+# grants Additional Lore with its subject fixed to Dueling (another Lore if already trained, by the overlap rule). Not
+# declared: the prerequisite trained in martial weapons; Organization slot `sword-school` stands for a name the printed
+# text gives (eng/setting-terms.yaml). Region slot `sword-school-region` stands for a name the printed text gives
+# (eng/setting-terms.yaml).
 id: sword-school-duelist-dedication
 level: 2
 traits:
@@ -10,8 +11,11 @@ traits:
 - archetype
 - dedication
 grants:
-- kind: lore
-  value: Dueling
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Dueling
 choices:
 - name: swordSchoolDuelistSkill
   kind: skill
@@ -22,6 +26,8 @@ proficiencyIncreases:
 - level: 2
   choice: swordSchoolDuelistSkill
   rank: trained
+  ifHeld:
+    rank: expert
 category: archetype
 presentation:
   name: '{{slot:swordSchool.adjective}} Duelist Dedication'

@@ -1,5 +1,6 @@
 # Feybound p. 83. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Trains Nature and Performance (another skill if already trained, by the overlap rule) and trains Sprite Lore.
+# Trains Nature and Performance (another skill if already trained, by the overlap rule) and grants Additional Lore with
+# its subject fixed to Sprite.
 id: sprite-lore
 level: 1
 traits:
@@ -12,8 +13,11 @@ grants:
   value: nature
 - kind: proficiency
   value: performance
-- kind: lore
-  value: Sprite
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Sprite
 category: ancestry
 presentation:
   name: Sprite Lore

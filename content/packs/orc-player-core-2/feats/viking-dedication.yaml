@@ -1,6 +1,6 @@
 # Player Core 2 p. 220. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Additional Lore for Sailing Lore and Warfare Lore is the granted feature’s: trained, or another Lore if already
-# trained, and the ranks at 3rd, 7th, and 15th level. Not declared: holding the Additional Lore feat itself.
+# rule. Grants Additional Lore twice, for Sailing and for Warfare (another Lore for each already trained, by the overlap
+# rule).
 id: viking-dedication
 level: 2
 traits:
@@ -11,12 +11,15 @@ prerequisites:
   statistic: athletics
   rank: trained
 grants:
-- kind: feature
-  value: viking-dedication-lore
+- kind: feat
+  value: additional-lore
   answers:
-    vikingDedicationSailingLore:
+    additionalLoreSubject:
     - Sailing
-    vikingDedicationWarfareLore:
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
     - Warfare
 category: archetype
 presentation:

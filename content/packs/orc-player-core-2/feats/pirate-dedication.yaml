@@ -1,8 +1,6 @@
 # Player Core 2 p. 209. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Additional Lore for Sailing or a coastal city is the choice and its rows: trained, or another Lore if already
-# trained, and the ranks at 3rd, 7th, and 15th level. The player names the subject, which the build does not check. Not
-# declared: holding the Additional Lore feat itself, since the engine keeps one copy of a granted feat and a second one,
-# from an ancestry’s Lore feat, would refuse the build.
+# rule. Grants Additional Lore for Sailing or a coastal city (another Lore if already trained, by the overlap rule). The
+# player names the subject, which the build does not check.
 id: pirate-dedication
 level: 2
 traits:
@@ -15,17 +13,11 @@ prerequisites:
 choices:
 - name: pirateDedicationLore
   kind: lore
-  applies: lore
-proficiencyIncreases:
-- level: 3
-  choice: pirateDedicationLore
-  rank: expert
-- level: 7
-  choice: pirateDedicationLore
-  rank: master
-- level: 15
-  choice: pirateDedicationLore
-  rank: legendary
+grants:
+- kind: feat
+  value: additional-lore
+  bind:
+    additionalLoreSubject: pirateDedicationLore
 category: archetype
 presentation:
   name: Pirate Dedication

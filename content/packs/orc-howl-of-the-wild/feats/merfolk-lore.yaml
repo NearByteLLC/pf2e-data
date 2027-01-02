@@ -1,5 +1,6 @@
 # Howl of the Wild p. 36. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Trains Arcana and Society (another skill if already trained, by the overlap rule) and trains Merfolk Lore.
+# rule. Trains Arcana and Society (another skill if already trained, by the overlap rule) and grants Additional Lore
+# with its subject fixed to Merfolk.
 id: merfolk-lore
 level: 1
 traits:
@@ -12,8 +13,11 @@ grants:
   value: arcana
 - kind: proficiency
   value: society
-- kind: lore
-  value: Merfolk
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Merfolk
 category: ancestry
 presentation:
   name: Merfolk Lore

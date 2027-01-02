@@ -1,7 +1,7 @@
 # Player Core 2 p. 204. Carried for builds, prerequisites, and its stat-block text. Grants the marshals-aura feature,
-# the marshal's aura and the bonus it gives, and trains Diplomacy or Intimidation, whichever is chosen. Not declared:
-# expert in the skill for a character already trained in it, which the schema cannot state; the prerequisite trained in
-# martial weapons and either Diplomacy or Intimidation.
+# the marshal's aura and the bonus it gives, and trains Diplomacy or Intimidation, whichever is chosen, or makes the
+# character an expert in it if already trained. Not declared: the prerequisite trained in martial weapons and either
+# Diplomacy or Intimidation.
 id: marshal-dedication
 level: 2
 traits:
@@ -20,6 +20,8 @@ proficiencyIncreases:
 - level: 2
   choice: marshalDedicationSkill
   rank: trained
+  ifHeld:
+    rank: expert
 category: archetype
 presentation:
   name: Marshal Dedication

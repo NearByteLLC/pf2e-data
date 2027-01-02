@@ -1,5 +1,6 @@
 # Howl of the Wild p. 43. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Trains Society and Stealth (another skill if already trained, by the overlap rule) and trains Minotaur Lore.
+# rule. Trains Society and Stealth (another skill if already trained, by the overlap rule) and grants Additional Lore
+# with its subject fixed to Minotaur.
 id: minotaur-lore
 level: 1
 traits:
@@ -12,8 +13,11 @@ grants:
   value: society
 - kind: proficiency
   value: stealth
-- kind: lore
-  value: Minotaur
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Minotaur
 category: ancestry
 presentation:
   name: Minotaur Lore

@@ -1,9 +1,8 @@
 # Impossible Magic p. 94 and its errata. Declares the archetype’s spellcasting source: prepared spells of the chosen
-# tradition, keyed on the chosen attribute, trained, with 2 cantrips a day from a keepsake that holds 4. The keepsake
-# is the source’s store; no ranked spell enters it until the spellcasting feats. The player answers with the
-# tradition, and the feat trains its skill (another skill if already trained, by the overlap rule). Not declared:
-# expert in the skill for a character already trained in it; the loss of the keepsake and the day of downtime that
-# replaces it, which the host keeps.
+# tradition, keyed on the chosen attribute, trained, with 2 cantrips a day from a keepsake that holds 4. The keepsake is
+# the source’s store; no ranked spell enters it until the spellcasting feats. The player answers with the tradition, and
+# the feature granted for it trains its skill, or makes the character an expert if already trained. Not declared: the
+# loss of the keepsake and the day of downtime that replaces it, which the host keeps.
 id: hedge-mage-dedication
 level: 2
 traits:
@@ -32,26 +31,26 @@ choices:
   - intelligence
   - wisdom
 grants:
-- kind: proficiency
-  value: arcana
+- kind: feature
+  value: hedge-mage-dedication-arcana
   when:
     kind: choice
     name: hedgeMageTradition
     is: arcane
-- kind: proficiency
-  value: religion
+- kind: feature
+  value: hedge-mage-dedication-religion
   when:
     kind: choice
     name: hedgeMageTradition
     is: divine
-- kind: proficiency
-  value: occultism
+- kind: feature
+  value: hedge-mage-dedication-occultism
   when:
     kind: choice
     name: hedgeMageTradition
     is: occult
-- kind: proficiency
-  value: nature
+- kind: feature
+  value: hedge-mage-dedication-nature
   when:
     kind: choice
     name: hedgeMageTradition

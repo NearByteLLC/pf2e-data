@@ -1,5 +1,6 @@
 # Howl of the Wild p. 18. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Trains Athletics and Nature (another skill if already trained, by the overlap rule) and trains Athamaru Lore.
+# rule. Trains Athletics and Nature (another skill if already trained, by the overlap rule) and grants Additional Lore
+# with its subject fixed to Athamaru.
 id: athamaru-lore
 level: 1
 traits:
@@ -12,8 +13,11 @@ grants:
   value: athletics
 - kind: proficiency
   value: nature
-- kind: lore
-  value: Athamaru
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Athamaru
 category: ancestry
 presentation:
   name: Athamaru Lore

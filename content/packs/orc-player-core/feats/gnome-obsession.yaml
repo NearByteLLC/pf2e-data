@@ -1,4 +1,6 @@
-# Player Core p. 52. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core p. 52. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
+# Grants Additional Lore for the Lore the player names. Not declared: the Assurance feat for that Lore, since its choice
+# is a skill choice and a grant binds only choices of one kind; and the retraining in 1 day.
 id: gnome-obsession
 level: 1
 traits:
@@ -6,6 +8,14 @@ traits:
 prerequisites:
 - kind: trait
   trait: gnome
+choices:
+- name: gnomeObsessionLore
+  kind: lore
+grants:
+- kind: feat
+  value: additional-lore
+  bind:
+    additionalLoreSubject: gnomeObsessionLore
 category: ancestry
 presentation:
   name: Gnome Obsession

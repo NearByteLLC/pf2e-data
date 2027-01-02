@@ -1,5 +1,6 @@
 # Feybound p. 71. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Trains Stealth and Thievery (another skill if already trained, by the overlap rule) and trains Gremlin Lore.
+# Trains Stealth and Thievery (another skill if already trained, by the overlap rule) and grants Additional Lore with
+# its subject fixed to Gremlin.
 id: gremlin-lore
 level: 1
 traits:
@@ -12,8 +13,11 @@ grants:
   value: stealth
 - kind: proficiency
   value: thievery
-- kind: lore
-  value: Gremlin
+- kind: feat
+  value: additional-lore
+  answers:
+    additionalLoreSubject:
+    - Gremlin
 category: ancestry
 presentation:
   name: Gremlin Lore

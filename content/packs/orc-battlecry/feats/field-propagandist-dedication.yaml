@@ -1,5 +1,5 @@
 # Battlecry! p. 58. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Trains Society (another skill if already trained, by the overlap rule).
+# Trains Society, or makes the character an expert in it if already trained.
 id: field-propagandist-dedication
 level: 2
 traits:
@@ -16,9 +16,12 @@ prerequisites:
 - kind: training
   statistic: diplomacy
   rank: trained
-grants:
-- kind: proficiency
-  value: society
+proficiencyIncreases:
+- level: 2
+  statistic: society
+  rank: trained
+  ifHeld:
+    rank: expert
 category: archetype
 presentation:
   name: Field Propagandist Dedication

@@ -1,5 +1,6 @@
 # Howl of the Wild p. 70. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the
-# rule. Trains Ostilli Lore, grants the Repel Ambient Magic action, and grants the Spit Ambient Magic action.
+# rule. Trains Ostilli Lore, or makes the character an expert in it if already trained, through the granted feature;
+# grants the Repel Ambient Magic action, and grants the Spit Ambient Magic action.
 id: ostilli-host-dedication
 level: 2
 traits:
@@ -16,8 +17,11 @@ prerequisites:
     statistic: nature
     rank: trained
 grants:
-- kind: lore
-  value: Ostilli
+- kind: feature
+  value: ostilli-host-dedication-lore
+  answers:
+    ostilliHostDedicationLore:
+    - Ostilli
 - kind: action
   value: repel-ambient-magic
 - kind: action

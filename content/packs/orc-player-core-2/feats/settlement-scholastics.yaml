@@ -1,4 +1,6 @@
-# Player Core 2 p. 184. Carried for builds, prerequisites, and its stat-block text; the host applies the rule.
+# Player Core 2 p. 184. Grants Additional Lore for the settlement the player names and teaches one language, and may be
+# taken again for another settlement. The player names both, and the build does not check that the language is prevalent
+# there. The uncommon language the base pack carries is listed so that its access does not refuse it.
 id: settlement-scholastics
 level: 4
 traits:
@@ -7,6 +9,20 @@ traits:
 prerequisites:
 - kind: feat
   feat: archaeologist-dedication
+repeatable: true
+choices:
+- name: settlementScholasticsLore
+  kind: lore
+- name: settlementScholasticsLanguage
+  kind: language
+  applies: language
+  options:
+  - empyrean
+grants:
+- kind: feat
+  value: additional-lore
+  bind:
+    additionalLoreSubject: settlementScholasticsLore
 category: archetype
 presentation:
   name: Settlement Scholastics

@@ -1,7 +1,7 @@
 # Battlecry! p. 60. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Trains Deception or Thievery, whichever is chosen. Not declared: expert in the skill for a character already trained
-# in it, which the schema cannot state. Not declared: The printed examples, which are places of the setting, are dropped
-# (Battlecry! p. 60).
+# Trains Deception or Thievery, whichever is chosen, or raises one to expert for a character already trained in both.
+# Not declared: the favored location. The printed examples, which are places of the setting, are dropped (Battlecry! p.
+# 60).
 id: guerrilla-dedication
 level: 2
 traits:
@@ -24,6 +24,9 @@ proficiencyIncreases:
 - level: 2
   choice: guerrillaDedicationSkill
   rank: trained
+  ifHeld:
+    rank: expert
+    every: true
 category: archetype
 presentation:
   name: Guerrilla Dedication

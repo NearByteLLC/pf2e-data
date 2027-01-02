@@ -1,5 +1,5 @@
-# Feybound p. 87. Trains Nature and Stealth (another skill for each already trained, by the overlap rule) and the Lore
-# the player names, one of the two the text gives.
+# Feybound p. 87. Trains Nature and Stealth (another skill for each already trained, by the overlap rule) and grants
+# Additional Lore for the Lore the player names, one of the two the text gives.
 id: knowledge-of-the-realm-before
 level: 1
 traits:
@@ -10,12 +10,15 @@ prerequisites:
 choices:
 - name: realmBeforeLore
   kind: lore
-  applies: lore
 grants:
 - kind: proficiency
   value: nature
 - kind: proficiency
   value: stealth
+- kind: feat
+  value: additional-lore
+  bind:
+    additionalLoreSubject: realmBeforeLore
 category: ancestry
 presentation:
   name: Knowledge of the Realm Before

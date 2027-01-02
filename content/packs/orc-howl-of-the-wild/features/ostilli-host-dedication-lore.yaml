@@ -1,0 +1,22 @@
+# Howl of the Wild p. 70. The Lore Ostilli Host Dedication trains. A feat’s row cannot name a Lore subject, so this
+# feature holds the rank and the feat grants it with the subject fixed.
+id: ostilli-host-dedication-lore
+level: 2
+traits:
+- archetype
+choices:
+- name: ostilliHostDedicationLore
+  kind: lore
+  options:
+  - Ostilli
+proficiencyIncreases:
+- level: 2
+  choice: ostilliHostDedicationLore
+  rank: trained
+  ifHeld:
+    rank: expert
+presentation:
+  name: Ostilli Host Dedication (Ostilli Lore)
+  slug: ostilli-host-dedication-lore
+  description: |-
+    You become trained in Ostilli Lore; if you were already trained, you become an expert.
