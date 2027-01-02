@@ -1,5 +1,5 @@
-# Player Core p. 160. Unlocks the companion’s `mature` advancement. Not declared: the one action the companion may take
-# on a turn it is not commanded. The text follows the errata, which adds Fly to the moves that action may be.
+# Player Core p. 160. Unlocks the companion’s `mature` advancement. `uncommandedUses` are what the companion may spend its
+# one action on in a turn it is not commanded, as the errata list them: Fly is one of the moves.
 id: mature-animal-companion-ranger
 level: 6
 traits:
@@ -13,6 +13,13 @@ prerequisites:
     feat: animal-companion-ranger
 unlocksAdvancements:
 - mature
+uncommandedUses:
+- strike
+- stride
+- burrow
+- climb
+- fly
+- swim
 category: class
 presentation:
   name: Mature Animal Companion

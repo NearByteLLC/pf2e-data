@@ -164,6 +164,7 @@ OPTION_TRAILING_FIELDS = (
     "preparedRestoreFocus",
     "innateFamiliarAbilities",
     "unlocksAdvancements",
+    "uncommandedUses",
     "innateSpells",
     "additionalFeats",
     "formulas",

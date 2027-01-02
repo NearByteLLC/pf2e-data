@@ -1,5 +1,6 @@
 # Player Core 2 p. 188. Unlocks the `mature` advancement, open to each of the character's companions, the ranger's or
-# druid's among them. Not declared: the one action an active companion may take on a turn it is not commanded.
+# druid's among them. `uncommandedUses` are what an active companion may spend its one action on in a turn it is not
+# commanded, as the errata list them.
 id: mature-beastmaster-companion
 level: 4
 traits:
@@ -9,6 +10,13 @@ prerequisites:
   feat: beastmaster-dedication
 unlocksAdvancements:
 - mature
+uncommandedUses:
+- strike
+- stride
+- burrow
+- climb
+- fly
+- swim
 category: archetype
 presentation:
   name: Mature Beastmaster Companion
