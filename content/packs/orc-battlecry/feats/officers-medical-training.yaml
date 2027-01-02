@@ -1,10 +1,12 @@
 # Battlecry! p. 30. Carried for builds, prerequisites, and its stat-block text; the host applies the rest of the rule.
-# Grants the Battle Medicine feat.
+# Trains Medicine (another skill if already trained, by the overlap rule) and grants the Battle Medicine feat.
 id: officers-medical-training
 level: 1
 traits:
 - commander
 grants:
+- kind: proficiency
+  value: medicine
 - kind: feat
   value: battle-medicine
 category: class
